@@ -1,0 +1,3603 @@
+{
+ "lookups": {
+  "100-42-5": {
+   "candidates": [
+    7501
+   ],
+   "cid": 7501,
+   "note": "",
+   "smiles": "C=CC1=CC=CC=C1",
+   "smiles_candidates": [
+    7501
+   ],
+   "via": "cas"
+  },
+  "100-84-5": {
+   "candidates": [
+    7530
+   ],
+   "cid": 7530,
+   "note": "",
+   "smiles": "CC1=CC(=CC=C1)OC",
+   "smiles_candidates": [
+    7530
+   ],
+   "via": "cas"
+  },
+  "101-48-4": {
+   "candidates": [
+    60995
+   ],
+   "cid": 60995,
+   "note": "",
+   "smiles": "COC(CC1=CC=CC=C1)OC",
+   "smiles_candidates": [
+    60995
+   ],
+   "via": "cas"
+  },
+  "101-97-3": {
+   "candidates": [
+    7590
+   ],
+   "cid": 7590,
+   "note": "",
+   "smiles": "CCOC(=O)CC1=CC=CC=C1",
+   "smiles_candidates": [
+    7590
+   ],
+   "via": "cas"
+  },
+  "103-09-3": {
+   "candidates": [
+    7635
+   ],
+   "cid": 7635,
+   "note": "",
+   "smiles": "CCCCC(CC)COC(=O)C",
+   "smiles_candidates": [
+    7635
+   ],
+   "via": "cas"
+  },
+  "103-37-7": {
+   "candidates": [
+    7650
+   ],
+   "cid": 7650,
+   "note": "",
+   "smiles": "CCCC(=O)OCC1=CC=CC=C1",
+   "smiles_candidates": [
+    7650
+   ],
+   "via": "cas"
+  },
+  "103-54-8": {
+   "candidates": [
+    5282110
+   ],
+   "cid": 5282110,
+   "note": "",
+   "smiles": "CC(=O)OCC=CC1=CC=CC=C1",
+   "smiles_candidates": [
+    7660
+   ],
+   "via": "cas"
+  },
+  "104-61-0": {
+   "candidates": [
+    7710
+   ],
+   "cid": 7710,
+   "note": "",
+   "smiles": "CCCCCC1CCC(=O)O1",
+   "smiles_candidates": [
+    7710
+   ],
+   "via": "cas"
+  },
+  "104-62-1": {
+   "candidates": [
+    7711
+   ],
+   "cid": 7711,
+   "note": "",
+   "smiles": "C1=CC=C(C=C1)CCOC=O",
+   "smiles_candidates": [
+    7711
+   ],
+   "via": "cas"
+  },
+  "105-13-5": {
+   "candidates": [
+    7738
+   ],
+   "cid": 7738,
+   "note": "",
+   "smiles": "COC1=CC=C(C=C1)CO",
+   "smiles_candidates": [
+    7738
+   ],
+   "via": "cas"
+  },
+  "105-21-5": {
+   "candidates": [
+    7742
+   ],
+   "cid": 7742,
+   "note": "",
+   "smiles": "CCCC1CCC(=O)O1",
+   "smiles_candidates": [
+    7742
+   ],
+   "via": "cas"
+  },
+  "105-30-6": {
+   "candidates": [
+    7745
+   ],
+   "cid": 7745,
+   "note": "",
+   "smiles": "CCCC(C)CO",
+   "smiles_candidates": [
+    7745
+   ],
+   "via": "cas"
+  },
+  "105-43-1": {
+   "candidates": [
+    7755
+   ],
+   "cid": 7755,
+   "note": "",
+   "smiles": "CCC(C)CC(=O)O",
+   "smiles_candidates": [
+    7755
+   ],
+   "via": "cas"
+  },
+  "105-57-7": {
+   "candidates": [
+    7765
+   ],
+   "cid": 7765,
+   "note": "",
+   "smiles": "CCOC(C)OCC",
+   "smiles_candidates": [
+    7765
+   ],
+   "via": "cas"
+  },
+  "105-86-2": {
+   "candidates": [
+    5282109
+   ],
+   "cid": 5282109,
+   "note": "",
+   "smiles": "CC(=CCCC(=CCOC=O)C)C",
+   "smiles_candidates": [
+    7779
+   ],
+   "via": "cas"
+  },
+  "105-95-3": {
+   "candidates": [
+    61014
+   ],
+   "cid": 61014,
+   "note": "",
+   "smiles": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+   "smiles_candidates": [
+    61014
+   ],
+   "via": "cas"
+  },
+  "1073-72-9": {
+   "candidates": [
+    14086
+   ],
+   "cid": 14086,
+   "note": "",
+   "smiles": "CSC1=CC=C(C=C1)O",
+   "smiles_candidates": [
+    14086
+   ],
+   "via": "cas"
+  },
+  "108-70-3": {
+   "candidates": [
+    7950
+   ],
+   "cid": 7950,
+   "note": "",
+   "smiles": "C1=C(C=C(C=C1Cl)Cl)Cl",
+   "smiles_candidates": [
+    7950
+   ],
+   "via": "cas"
+  },
+  "109-21-7": {
+   "candidates": [
+    7983
+   ],
+   "cid": 7983,
+   "note": "",
+   "smiles": "CCCCOC(=O)CCC",
+   "smiles_candidates": [
+    7983
+   ],
+   "via": "cas"
+  },
+  "110-12-3": {
+   "candidates": [
+    8034
+   ],
+   "cid": 8034,
+   "note": "",
+   "smiles": "CC(C)CCC(=O)C",
+   "smiles_candidates": [
+    8034
+   ],
+   "via": "cas"
+  },
+  "110-42-9": {
+   "candidates": [
+    8050
+   ],
+   "cid": 8050,
+   "note": "",
+   "smiles": "CCCCCCCCCC(=O)OC",
+   "smiles_candidates": [
+    8050
+   ],
+   "via": "cas"
+  },
+  "110-59-8": {
+   "candidates": [
+    8061
+   ],
+   "cid": 8061,
+   "note": "",
+   "smiles": "CCCCC#N",
+   "smiles_candidates": [
+    8061
+   ],
+   "via": "cas"
+  },
+  "110-62-3": {
+   "candidates": [
+    8063
+   ],
+   "cid": 8063,
+   "note": "",
+   "smiles": "CCCCC=O",
+   "smiles_candidates": [
+    8063
+   ],
+   "via": "cas"
+  },
+  "110-77-0": {
+   "candidates": [
+    8075
+   ],
+   "cid": 8075,
+   "note": "",
+   "smiles": "CCSCCO",
+   "smiles_candidates": [
+    8075
+   ],
+   "via": "cas"
+  },
+  "110-93-0": {
+   "candidates": [
+    9862
+   ],
+   "cid": 9862,
+   "note": "",
+   "smiles": "CC(=CCCC(=O)C)C",
+   "smiles_candidates": [
+    9862
+   ],
+   "via": "cas"
+  },
+  "111-11-5": {
+   "candidates": [
+    8091
+   ],
+   "cid": 8091,
+   "note": "",
+   "smiles": "CCCCCCCC(=O)OC",
+   "smiles_candidates": [
+    8091
+   ],
+   "via": "cas"
+  },
+  "111-66-0": {
+   "candidates": [
+    8125
+   ],
+   "cid": 8125,
+   "note": "",
+   "smiles": "CCCCCCC=C",
+   "smiles_candidates": [
+    8125
+   ],
+   "via": "cas"
+  },
+  "1119-44-4": {
+   "candidates": [
+    5364578
+   ],
+   "cid": 5364578,
+   "note": "",
+   "smiles": "CCCC=CC(=O)C",
+   "smiles_candidates": [
+    14243
+   ],
+   "via": "cas"
+  },
+  "112-06-1": {
+   "candidates": [
+    8159
+   ],
+   "cid": 8159,
+   "note": "",
+   "smiles": "CCCCCCCOC(=O)C",
+   "smiles_candidates": [
+    8159
+   ],
+   "via": "cas"
+  },
+  "1120-06-5": {
+   "candidates": [
+    14254
+   ],
+   "cid": 14254,
+   "note": "",
+   "smiles": "CCCCCCCCC(C)O",
+   "smiles_candidates": [
+    14254
+   ],
+   "via": "cas"
+  },
+  "1124-11-4": {
+   "candidates": [
+    14296
+   ],
+   "cid": 14296,
+   "note": "",
+   "smiles": "CC1=C(N=C(C(=N1)C)C)C",
+   "smiles_candidates": [
+    14296
+   ],
+   "via": "cas"
+  },
+  "1139-30-6": {
+   "candidates": [
+    1742210
+   ],
+   "cid": 1742210,
+   "note": "",
+   "smiles": "CC1(CC2C1CCC3(C(O3)CCC2=C)C)C",
+   "smiles_candidates": [
+    14350
+   ],
+   "via": "cas"
+  },
+  "115-95-7": {
+   "candidates": [
+    8294
+   ],
+   "cid": 8294,
+   "note": "",
+   "smiles": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "smiles_candidates": [
+    8294
+   ],
+   "via": "cas"
+  },
+  "118-58-1": {
+   "candidates": [
+    8363
+   ],
+   "cid": 8363,
+   "note": "",
+   "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O",
+   "smiles_candidates": [
+    8363
+   ],
+   "via": "cas"
+  },
+  "118-61-6": {
+   "candidates": [
+    8365
+   ],
+   "cid": 8365,
+   "note": "",
+   "smiles": "CCOC(=O)C1=CC=CC=C1O",
+   "smiles_candidates": [
+    8365
+   ],
+   "via": "cas"
+  },
+  "119-36-8": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "note": "",
+   "smiles": "COC(=O)C1=CC=CC=C1O",
+   "smiles_candidates": [
+    4133
+   ],
+   "via": "cas"
+  },
+  "1192-58-1": {
+   "candidates": [
+    14504
+   ],
+   "cid": 14504,
+   "note": "",
+   "smiles": "CN1C=CC=C1C=O",
+   "smiles_candidates": [
+    14504
+   ],
+   "via": "cas"
+  },
+  "1195-92-2": {
+   "candidates": [
+    91496
+   ],
+   "cid": 91496,
+   "note": "",
+   "smiles": "CC(=C)C1CCC2(C(C1)O2)C",
+   "smiles_candidates": [
+    91496
+   ],
+   "via": "cas"
+  },
+  "120-37-6": {
+   "candidates": [
+    8428
+   ],
+   "cid": 8428,
+   "note": "",
+   "smiles": "CCNC1=C(C=CC(=C1)O)C",
+   "smiles_candidates": [
+    8428
+   ],
+   "via": "cas"
+  },
+  "120-51-4": {
+   "candidates": [
+    2345
+   ],
+   "cid": 2345,
+   "note": "",
+   "smiles": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+   "smiles_candidates": [
+    2345
+   ],
+   "via": "cas"
+  },
+  "120-94-5": {
+   "candidates": [
+    8454
+   ],
+   "cid": 8454,
+   "note": "",
+   "smiles": "CN1CCCC1",
+   "smiles_candidates": [
+    8454
+   ],
+   "via": "cas"
+  },
+  "122-03-2": {
+   "candidates": [
+    326
+   ],
+   "cid": 326,
+   "note": "",
+   "smiles": "CC(C)C1=CC=C(C=C1)C=O",
+   "smiles_candidates": [
+    326
+   ],
+   "via": "cas"
+  },
+  "122-84-9": {
+   "candidates": [
+    31231
+   ],
+   "cid": 31231,
+   "note": "",
+   "smiles": "CC(=O)CC1=CC=C(C=C1)OC",
+   "smiles_candidates": [
+    31231
+   ],
+   "via": "cas"
+  },
+  "123-19-3": {
+   "candidates": [
+    31246
+   ],
+   "cid": 31246,
+   "note": "",
+   "smiles": "CCCC(=O)CCC",
+   "smiles_candidates": [
+    31246
+   ],
+   "via": "cas"
+  },
+  "123-54-6": {
+   "candidates": [
+    31261
+   ],
+   "cid": 31261,
+   "note": "",
+   "smiles": "CC(=O)CC(=O)C",
+   "smiles_candidates": [
+    31261
+   ],
+   "via": "cas"
+  },
+  "123-72-8": {
+   "candidates": [
+    261
+   ],
+   "cid": 261,
+   "note": "",
+   "smiles": "CCCC=O",
+   "smiles_candidates": [
+    261
+   ],
+   "via": "cas"
+  },
+  "123-96-6": {
+   "candidates": [
+    20083
+   ],
+   "cid": 20083,
+   "note": "",
+   "smiles": "CCCCCCC(C)O",
+   "smiles_candidates": [
+    20083
+   ],
+   "via": "cas"
+  },
+  "124-12-9": {
+   "candidates": [
+    31286
+   ],
+   "cid": 31286,
+   "note": "",
+   "smiles": "CCCCCCCC#N",
+   "smiles_candidates": [
+    31286
+   ],
+   "via": "cas"
+  },
+  "128-39-2": {
+   "candidates": [
+    31405
+   ],
+   "cid": 31405,
+   "note": "",
+   "smiles": "CC(C)(C)C1=C(C(=CC=C1)C(C)(C)C)O",
+   "smiles_candidates": [
+    31405
+   ],
+   "via": "cas"
+  },
+  "134-20-3": {
+   "candidates": [
+    8635
+   ],
+   "cid": 8635,
+   "note": "",
+   "smiles": "COC(=O)C1=CC=CC=C1N",
+   "smiles_candidates": [
+    8635
+   ],
+   "via": "cas"
+  },
+  "13494-07-0": {
+   "candidates": [
+    61634
+   ],
+   "cid": 61634,
+   "note": "",
+   "smiles": "CC1CC(C(=O)C1=O)C",
+   "smiles_candidates": [
+    61634
+   ],
+   "via": "cas"
+  },
+  "13532-18-8": {
+   "candidates": [
+    61641
+   ],
+   "cid": 61641,
+   "note": "",
+   "smiles": "COC(=O)CCSC",
+   "smiles_candidates": [
+    61641
+   ],
+   "via": "cas"
+  },
+  "13623-11-5": {
+   "candidates": [
+    61653
+   ],
+   "cid": 61653,
+   "note": "",
+   "smiles": "CC1=C(SC(=N1)C)C",
+   "smiles_candidates": [
+    61653
+   ],
+   "via": "cas"
+  },
+  "13925-07-0": {
+   "candidates": [
+    26334
+   ],
+   "cid": 26334,
+   "note": "",
+   "smiles": "CCC1=NC=C(N=C1C)C",
+   "smiles_candidates": [
+    26334
+   ],
+   "via": "cas"
+  },
+  "140-88-5": {
+   "candidates": [
+    8821
+   ],
+   "cid": 8821,
+   "note": "",
+   "smiles": "CCOC(=O)C=C",
+   "smiles_candidates": [
+    8821
+   ],
+   "via": "cas"
+  },
+  "14309-57-0": {
+   "candidates": [
+    5317045
+   ],
+   "cid": 5317045,
+   "note": "",
+   "smiles": "CCCCCC=CC(=O)C",
+   "smiles_candidates": [
+    26630
+   ],
+   "via": "cas"
+  },
+  "149-30-4": {
+   "candidates": [
+    697993
+   ],
+   "cid": 697993,
+   "note": "",
+   "smiles": "C1=CC=C2C(=C1)NC(=S)S2",
+   "smiles_candidates": [
+    697993
+   ],
+   "via": "cas"
+  },
+  "150-84-5": {
+   "candidates": [
+    9017
+   ],
+   "cid": 9017,
+   "note": "",
+   "smiles": "CC(CCC=C(C)C)CCOC(=O)C",
+   "smiles_candidates": [
+    9017
+   ],
+   "via": "cas"
+  },
+  "15111-56-5": {
+   "candidates": [
+    85803
+   ],
+   "cid": 85803,
+   "note": "",
+   "smiles": "CCOC(=O)C1CC=CCC1",
+   "smiles_candidates": [
+    85803
+   ],
+   "via": "cas"
+  },
+  "15679-19-3": {
+   "candidates": [
+    61809
+   ],
+   "cid": 61809,
+   "note": "",
+   "smiles": "CCOC1=NC=CS1",
+   "smiles_candidates": [
+    61809
+   ],
+   "via": "cas"
+  },
+  "15706-73-7": {
+   "candidates": [
+    61812
+   ],
+   "cid": 61812,
+   "note": "",
+   "smiles": "CCCCOC(=O)C(C)CC",
+   "smiles_candidates": [
+    61812
+   ],
+   "via": "cas"
+  },
+  "15707-23-0": {
+   "candidates": [
+    27457
+   ],
+   "cid": 27457,
+   "note": "",
+   "smiles": "CCC1=NC=CN=C1C",
+   "smiles_candidates": [
+    27457
+   ],
+   "via": "cas"
+  },
+  "1604-28-0": {
+   "candidates": [
+    5370101
+   ],
+   "cid": 5370101,
+   "note": "",
+   "smiles": "CC(=CC=CC(=O)C)C",
+   "smiles_candidates": [
+    27971
+   ],
+   "via": "cas"
+  },
+  "1632-73-1": {
+   "candidates": [
+    15406
+   ],
+   "cid": 15406,
+   "note": "",
+   "smiles": "CC1(C2CCC(C2)(C1O)C)C",
+   "smiles_candidates": [
+    15406
+   ],
+   "via": "cas"
+  },
+  "1634-04-4": {
+   "candidates": [
+    15413
+   ],
+   "cid": 15413,
+   "note": "",
+   "smiles": "CC(C)(C)OC",
+   "smiles_candidates": [
+    15413
+   ],
+   "via": "cas"
+  },
+  "16491-36-4": {
+   "candidates": [
+    5352438
+   ],
+   "cid": 5352438,
+   "note": "",
+   "smiles": "CCCC(=O)OCCC=CCC",
+   "smiles_candidates": [
+    61839
+   ],
+   "via": "cas"
+  },
+  "16493-80-4": {
+   "candidates": [
+    61840
+   ],
+   "cid": 61840,
+   "note": "",
+   "smiles": "CCCCC(CC)CCC(=O)O",
+   "smiles_candidates": [
+    61840
+   ],
+   "via": "cas"
+  },
+  "1653-30-1": {
+   "candidates": [
+    15448
+   ],
+   "cid": 15448,
+   "note": "",
+   "smiles": "CCCCCCCCCC(C)O",
+   "smiles_candidates": [
+    15448
+   ],
+   "via": "cas"
+  },
+  "174913-12-3": {
+   "candidates": [
+    21949840
+   ],
+   "cid": 21949840,
+   "note": "",
+   "smiles": "COC1=CC(=CC(=C1)Br)Cl",
+   "smiles_candidates": [
+    21949840
+   ],
+   "via": "cas"
+  },
+  "18138-04-0": {
+   "candidates": [
+    28905
+   ],
+   "cid": 28905,
+   "note": "",
+   "smiles": "CCC1=NC=C(N=C1CC)C",
+   "smiles_candidates": [
+    28905
+   ],
+   "via": "cas"
+  },
+  "19240-91-6": {
+   "candidates": [
+    12963416
+   ],
+   "cid": 12963416,
+   "note": "",
+   "smiles": "COC1=C(C=C(C=C1Cl)Br)Cl",
+   "smiles_candidates": [
+    12963416
+   ],
+   "via": "cas"
+  },
+  "2035-99-6": {
+   "candidates": [
+    16255
+   ],
+   "cid": 16255,
+   "note": "",
+   "smiles": "CCCCCCCC(=O)OCCC(C)C",
+   "smiles_candidates": [
+    16255
+   ],
+   "via": "cas"
+  },
+  "20662-84-4": {
+   "candidates": [
+    30215
+   ],
+   "cid": 30215,
+   "note": "",
+   "smiles": "CC1=C(OC(=N1)C)C",
+   "smiles_candidates": [
+    30215
+   ],
+   "via": "cas"
+  },
+  "21662-13-5": {
+   "candidates": [
+    6430759
+   ],
+   "cid": 6430759,
+   "note": "",
+   "smiles": "CCCCCC=CCCC=CC=O",
+   "smiles_candidates": [
+    44135834
+   ],
+   "via": "cas"
+  },
+  "2179-57-9": {
+   "candidates": [
+    16590
+   ],
+   "cid": 16590,
+   "note": "",
+   "smiles": "C=CCSSCC=C",
+   "smiles_candidates": [
+    16590
+   ],
+   "via": "cas"
+  },
+  "2179-60-4": {
+   "candidates": [
+    16592
+   ],
+   "cid": 16592,
+   "note": "",
+   "smiles": "CCCSSC",
+   "smiles_candidates": [
+    16592
+   ],
+   "via": "cas"
+  },
+  "21948-70-9": {
+   "candidates": [
+    519907
+   ],
+   "cid": 519907,
+   "note": "",
+   "smiles": "CSC1=NC=CN=C1",
+   "smiles_candidates": [
+    519907
+   ],
+   "via": "cas"
+  },
+  "2216-87-7": {
+   "candidates": [
+    75189
+   ],
+   "cid": 75189,
+   "note": "",
+   "smiles": "CCCCCCCCC(=O)CC",
+   "smiles_candidates": [
+    75189
+   ],
+   "via": "cas"
+  },
+  "2345-26-8": {
+   "candidates": [
+    6086514
+   ],
+   "cid": 6086514,
+   "note": "",
+   "smiles": "CC(C)C(=O)OCC=C(C)CCC=C(C)C",
+   "smiles_candidates": [
+    16864
+   ],
+   "via": "cas"
+  },
+  "23708-56-7": {
+   "candidates": [
+    32045
+   ],
+   "cid": 32045,
+   "note": "",
+   "smiles": "CCCCCC(CCCCC)O",
+   "smiles_candidates": [
+    32045
+   ],
+   "via": "cas"
+  },
+  "2396-80-7": {
+   "candidates": [
+    520082
+   ],
+   "cid": 520082,
+   "note": "",
+   "smiles": "COC(=O)CCCC=C",
+   "smiles_candidates": [
+    520082
+   ],
+   "via": "cas"
+  },
+  "2409-55-4": {
+   "candidates": [
+    17004
+   ],
+   "cid": 17004,
+   "note": "",
+   "smiles": "CC1=CC(=C(C=C1)O)C(C)(C)C",
+   "smiles_candidates": [
+    17004
+   ],
+   "via": "cas"
+  },
+  "24168-70-5": {
+   "candidates": [
+    520098
+   ],
+   "cid": 520098,
+   "note": "",
+   "smiles": "C(C)(CC)C1=NC=CN=C1OC",
+   "smiles_candidates": [
+    520098
+   ],
+   "via": "cas"
+  },
+  "24347-58-8": {
+   "candidates": [
+    225936
+   ],
+   "cid": 225936,
+   "note": "",
+   "smiles": "CC(C(C)O)O",
+   "smiles_candidates": [
+    262
+   ],
+   "via": "cas"
+  },
+  "2437-25-4": {
+   "candidates": [
+    17092
+   ],
+   "cid": 17092,
+   "note": "",
+   "smiles": "CCCCCCCCCCCC#N",
+   "smiles_candidates": [
+    17092
+   ],
+   "via": "cas"
+  },
+  "2445-67-2": {
+   "candidates": [
+    102820
+   ],
+   "cid": 102820,
+   "note": "",
+   "smiles": "CCC(C)C(=O)OCC(C)C",
+   "smiles_candidates": [
+    102820
+   ],
+   "via": "cas"
+  },
+  "2445-76-3": {
+   "candidates": [
+    88454
+   ],
+   "cid": 88454,
+   "note": "",
+   "smiles": "CCCCCCOC(=O)CC",
+   "smiles_candidates": [
+    88454
+   ],
+   "via": "cas"
+  },
+  "24683-00-9": {
+   "candidates": [
+    32594
+   ],
+   "cid": 32594,
+   "note": "",
+   "smiles": "C(C)(C)CC1=NC=CN=C1OC",
+   "smiles_candidates": [
+    32594
+   ],
+   "via": "cas"
+  },
+  "2497-18-9": {
+   "candidates": [
+    2733294
+   ],
+   "cid": 2733294,
+   "note": "",
+   "smiles": "CCCC=CCOC(=O)C",
+   "smiles_candidates": [
+    17243
+   ],
+   "via": "cas"
+  },
+  "2628-17-3": {
+   "candidates": [
+    62453
+   ],
+   "cid": 62453,
+   "note": "",
+   "smiles": "C=CC1=CC=C(C=C1)O",
+   "smiles_candidates": [
+    62453
+   ],
+   "via": "cas"
+  },
+  "272-16-2": {
+   "candidates": [
+    9225
+   ],
+   "cid": 9225,
+   "note": "",
+   "smiles": "C1=CC=C2C(=C1)C=NS2",
+   "smiles_candidates": [
+    9225
+   ],
+   "via": "cas"
+  },
+  "27538-09-6": {
+   "candidates": [
+    93111
+   ],
+   "cid": 93111,
+   "note": "",
+   "smiles": "CCC1=C(C(=O)C(O1)C)O",
+   "smiles_candidates": [
+    93111
+   ],
+   "via": "cas"
+  },
+  "27593-23-3": {
+   "candidates": [
+    33960
+   ],
+   "cid": 33960,
+   "note": "",
+   "smiles": "CCCCCC1=CC=CC(=O)O1",
+   "smiles_candidates": [
+    33960
+   ],
+   "via": "cas"
+  },
+  "27625-35-0": {
+   "candidates": [
+    520326
+   ],
+   "cid": 520326,
+   "note": "",
+   "smiles": "CCC(C)C(=O)OCCC(C)C",
+   "smiles_candidates": [
+    520326
+   ],
+   "via": "cas"
+  },
+  "28588-75-2": {
+   "candidates": [
+    526624
+   ],
+   "cid": 526624,
+   "note": "",
+   "smiles": "CC1=C(C=CO1)SSC2=C(OC=C2)C",
+   "smiles_candidates": [
+    526624
+   ],
+   "via": "cas"
+  },
+  "292-46-6": {
+   "candidates": [
+    67521
+   ],
+   "cid": 67521,
+   "note": "",
+   "smiles": "C1SSCSSS1",
+   "smiles_candidates": [
+    67521
+   ],
+   "via": "cas"
+  },
+  "2949-92-0": {
+   "candidates": [
+    18064
+   ],
+   "cid": 18064,
+   "note": "",
+   "smiles": "CSS(C)(=O)=O",
+   "smiles_candidates": [
+    18064
+   ],
+   "via": "cas"
+  },
+  "3025-30-7": {
+   "candidates": [
+    5281162
+   ],
+   "cid": 5281162,
+   "note": "",
+   "smiles": "CCCCCC=CC=CC(=O)OCC",
+   "smiles_candidates": [
+    81769
+   ],
+   "via": "cas"
+  },
+  "31502-14-4": {
+   "candidates": [
+    5364941
+   ],
+   "cid": 5364941,
+   "note": "",
+   "smiles": "CCCCCCC=CCO",
+   "smiles_candidates": [
+    61896
+   ],
+   "via": "cas"
+  },
+  "3208-16-0": {
+   "candidates": [
+    18554
+   ],
+   "cid": 18554,
+   "note": "",
+   "smiles": "CCC1=CC=CO1",
+   "smiles_candidates": [
+    18554
+   ],
+   "via": "cas"
+  },
+  "3581-91-7": {
+   "candidates": [
+    62510
+   ],
+   "cid": 62510,
+   "note": "",
+   "smiles": "CC1=C(SC=N1)C",
+   "smiles_candidates": [
+    62510
+   ],
+   "via": "cas"
+  },
+  "35854-86-5": {
+   "candidates": [
+    5362792
+   ],
+   "cid": 5362792,
+   "note": "",
+   "smiles": "CCC=CCCCCCO",
+   "smiles_candidates": [
+    61950
+   ],
+   "via": "cas"
+  },
+  "3600-24-6": {
+   "candidates": [
+    77151
+   ],
+   "cid": 77151,
+   "note": "",
+   "smiles": "CCSSSCC",
+   "smiles_candidates": [
+    77151
+   ],
+   "via": "cas"
+  },
+  "3658-77-3": {
+   "candidates": [
+    19309
+   ],
+   "cid": 19309,
+   "note": "",
+   "smiles": "CC1C(=O)C(=C(O1)C)O",
+   "smiles_candidates": [
+    19309
+   ],
+   "via": "cas"
+  },
+  "37493-70-2": {
+   "candidates": [
+    98676
+   ],
+   "cid": 98676,
+   "note": "",
+   "smiles": "CCCCCCC(CCCC)O",
+   "smiles_candidates": [
+    98676
+   ],
+   "via": "cas"
+  },
+  "4209-90-9": {
+   "candidates": [
+    98265
+   ],
+   "cid": 98265,
+   "note": "",
+   "smiles": "CCCC(C(C)(C)C)O",
+   "smiles_candidates": [
+    98265
+   ],
+   "via": "cas"
+  },
+  "4253-89-8": {
+   "candidates": [
+    77932
+   ],
+   "cid": 77932,
+   "note": "",
+   "smiles": "CC(C)SSC(C)C",
+   "smiles_candidates": [
+    77932
+   ],
+   "via": "cas"
+  },
+  "431-03-8": {
+   "candidates": [
+    650
+   ],
+   "cid": 650,
+   "note": "",
+   "smiles": "CC(=O)C(=O)C",
+   "smiles_candidates": [
+    650
+   ],
+   "via": "cas"
+  },
+  "4421-10-7": {
+   "candidates": [
+    78137
+   ],
+   "cid": 78137,
+   "note": "",
+   "smiles": "CC(C)C1(OCCO1)C(C)C",
+   "smiles_candidates": [
+    78137
+   ],
+   "via": "cas"
+  },
+  "4606-07-9": {
+   "candidates": [
+    78351
+   ],
+   "cid": 78351,
+   "note": "",
+   "smiles": "CCOC(=O)C1CC1",
+   "smiles_candidates": [
+    78351
+   ],
+   "via": "cas"
+  },
+  "4674-50-4": {
+   "candidates": [
+    1268142
+   ],
+   "cid": 1268142,
+   "note": "",
+   "smiles": "CC1CC(=O)C=C2C1(CC(CC2)C(=C)C)C",
+   "smiles_candidates": [
+    20797
+   ],
+   "via": "cas"
+  },
+  "502-49-8": {
+   "candidates": [
+    10403
+   ],
+   "cid": 10403,
+   "note": "",
+   "smiles": "C1CCCC(=O)CCC1",
+   "smiles_candidates": [
+    10403
+   ],
+   "via": "cas"
+  },
+  "5271-38-5": {
+   "candidates": [
+    78925
+   ],
+   "cid": 78925,
+   "note": "",
+   "smiles": "CSCCO",
+   "smiles_candidates": [
+    78925
+   ],
+   "via": "cas"
+  },
+  "529-23-7": {
+   "candidates": [
+    68255
+   ],
+   "cid": 68255,
+   "note": "",
+   "smiles": "C1=CC=C(C(=C1)C=O)N",
+   "smiles_candidates": [
+    68255
+   ],
+   "via": "cas"
+  },
+  "536-59-4": {
+   "candidates": [
+    10819
+   ],
+   "cid": 10819,
+   "note": "",
+   "smiles": "CC(=C)C1CCC(=CC1)CO",
+   "smiles_candidates": [
+    10819
+   ],
+   "via": "cas"
+  },
+  "538-93-2": {
+   "candidates": [
+    10870
+   ],
+   "cid": 10870,
+   "note": "",
+   "smiles": "CC(C)CC1=CC=CC=C1",
+   "smiles_candidates": [
+    10870
+   ],
+   "via": "cas"
+  },
+  "5392-40-5": {
+   "candidates": [
+    638011
+   ],
+   "cid": 638011,
+   "note": "",
+   "smiles": "CC(=CCCC(=CC=O)C)C",
+   "smiles_candidates": [
+    8843
+   ],
+   "via": "cas"
+  },
+  "540-18-1": {
+   "candidates": [
+    10890
+   ],
+   "cid": 10890,
+   "note": "",
+   "smiles": "CCCCCOC(=O)CCC",
+   "smiles_candidates": [
+    10890
+   ],
+   "via": "cas"
+  },
+  "541-91-3": {
+   "candidates": [
+    10947
+   ],
+   "cid": 10947,
+   "note": "",
+   "smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+   "smiles_candidates": [
+    10947
+   ],
+   "via": "cas"
+  },
+  "5428-54-6": {
+   "candidates": [
+    93576
+   ],
+   "cid": 93576,
+   "note": "",
+   "smiles": "CC1=C(C=C(C=C1)[N+](=O)[O-])O",
+   "smiles_candidates": [
+    93576
+   ],
+   "via": "cas"
+  },
+  "543-49-7": {
+   "candidates": [
+    10976
+   ],
+   "cid": 10976,
+   "note": "",
+   "smiles": "CCCCCC(C)O",
+   "smiles_candidates": [
+    10976
+   ],
+   "via": "cas"
+  },
+  "5471-51-2": {
+   "candidates": [
+    21648
+   ],
+   "cid": 21648,
+   "note": "",
+   "smiles": "CC(=O)CCC1=CC=C(C=C1)O",
+   "smiles_candidates": [
+    21648
+   ],
+   "via": "cas"
+  },
+  "55026-90-9": {
+   "candidates": [
+    59627679
+   ],
+   "cid": 59627679,
+   "note": "",
+   "smiles": "COC1=CC(=C(C=C1Cl)Br)Cl",
+   "smiles_candidates": [
+    59627679
+   ],
+   "via": "cas"
+  },
+  "551-93-9": {
+   "candidates": [
+    11086
+   ],
+   "cid": 11086,
+   "note": "",
+   "smiles": "CC(=O)C1=CC=CC=C1N",
+   "smiles_candidates": [
+    11086
+   ],
+   "via": "cas"
+  },
+  "557-00-6": {
+   "candidates": [
+    11176
+   ],
+   "cid": 11176,
+   "note": "",
+   "smiles": "CCCOC(=O)CC(C)C",
+   "smiles_candidates": [
+    11176
+   ],
+   "via": "cas"
+  },
+  "565-69-5": {
+   "candidates": [
+    11265
+   ],
+   "cid": 11265,
+   "note": "",
+   "smiles": "CCC(=O)C(C)C",
+   "smiles_candidates": [
+    11265
+   ],
+   "via": "cas"
+  },
+  "5779-94-2": {
+   "candidates": [
+    22015
+   ],
+   "cid": 22015,
+   "note": "",
+   "smiles": "CC1=CC(=C(C=C1)C)C=O",
+   "smiles_candidates": [
+    22015
+   ],
+   "via": "cas"
+  },
+  "585-34-2": {
+   "candidates": [
+    11450
+   ],
+   "cid": 11450,
+   "note": "",
+   "smiles": "CC(C)(C)C1=CC(=CC=C1)O",
+   "smiles_candidates": [
+    11450
+   ],
+   "via": "cas"
+  },
+  "58632-95-4": {
+   "candidates": [
+    93865,
+    5365066,
+    5868400
+   ],
+   "cid": 93865,
+   "note": "CAS ambiguous; confirmed by source SMILES",
+   "smiles": "CC(C)(C)OC(=O)ON=C(C#N)C1=CC=CC=C1",
+   "smiles_candidates": [
+    93865
+   ],
+   "via": "cas+smiles"
+  },
+  "589-82-2": {
+   "candidates": [
+    11520
+   ],
+   "cid": 11520,
+   "note": "",
+   "smiles": "CCCCC(CC)O",
+   "smiles_candidates": [
+    11520
+   ],
+   "via": "cas"
+  },
+  "592-88-1": {
+   "candidates": [
+    11617
+   ],
+   "cid": 11617,
+   "note": "",
+   "smiles": "C=CCSCC=C",
+   "smiles_candidates": [
+    11617
+   ],
+   "via": "cas"
+  },
+  "600-14-6": {
+   "candidates": [
+    11747
+   ],
+   "cid": 11747,
+   "note": "",
+   "smiles": "CCC(=O)C(=O)C",
+   "smiles_candidates": [
+    11747
+   ],
+   "via": "cas"
+  },
+  "6028-61-1": {
+   "candidates": [
+    22383
+   ],
+   "cid": 22383,
+   "note": "",
+   "smiles": "CCCSSSCCC",
+   "smiles_candidates": [
+    22383
+   ],
+   "via": "cas"
+  },
+  "6125-24-2": {
+   "candidates": [
+    80208
+   ],
+   "cid": 80208,
+   "note": "",
+   "smiles": "C1=CC=C(C=C1)CC[N+](=O)[O-]",
+   "smiles_candidates": [
+    80208
+   ],
+   "via": "cas"
+  },
+  "616-39-7": {
+   "candidates": [
+    12022
+   ],
+   "cid": 12022,
+   "note": "",
+   "smiles": "CCN(C)CC",
+   "smiles_candidates": [
+    12022
+   ],
+   "via": "cas"
+  },
+  "617-50-5": {
+   "candidates": [
+    12044
+   ],
+   "cid": 12044,
+   "note": "",
+   "smiles": "CC(C)C(=O)OC(C)C",
+   "smiles_candidates": [
+    12044
+   ],
+   "via": "cas"
+  },
+  "623-42-7": {
+   "candidates": [
+    12180
+   ],
+   "cid": 12180,
+   "note": "",
+   "smiles": "CCCC(=O)OC",
+   "smiles_candidates": [
+    12180
+   ],
+   "via": "cas"
+  },
+  "624-95-3": {
+   "candidates": [
+    12233
+   ],
+   "cid": 12233,
+   "note": "",
+   "smiles": "CC(C)(C)CCO",
+   "smiles_candidates": [
+    12233
+   ],
+   "via": "cas"
+  },
+  "62415-74-1": {
+   "candidates": [
+    11391461
+   ],
+   "cid": 11391461,
+   "note": "",
+   "smiles": "COC1=CC(=C(C=C1)Br)Br",
+   "smiles_candidates": [
+    11391461
+   ],
+   "via": "cas"
+  },
+  "628-73-9": {
+   "candidates": [
+    12352
+   ],
+   "cid": 12352,
+   "note": "",
+   "smiles": "CCCCCC#N",
+   "smiles_candidates": [
+    12352
+   ],
+   "via": "cas"
+  },
+  "628-99-9": {
+   "candidates": [
+    12367
+   ],
+   "cid": 12367,
+   "note": "",
+   "smiles": "CCCCCCCC(C)O",
+   "smiles_candidates": [
+    12367
+   ],
+   "via": "cas"
+  },
+  "629-19-6": {
+   "candidates": [
+    12377
+   ],
+   "cid": 12377,
+   "note": "",
+   "smiles": "CCCSSCCC",
+   "smiles_candidates": [
+    12377
+   ],
+   "via": "cas"
+  },
+  "630-19-3": {
+   "candidates": [
+    12417
+   ],
+   "cid": 12417,
+   "note": "",
+   "smiles": "CC(C)(C)C=O",
+   "smiles_candidates": [
+    12417
+   ],
+   "via": "cas"
+  },
+  "637-92-3": {
+   "candidates": [
+    12512
+   ],
+   "cid": 12512,
+   "note": "",
+   "smiles": "CCOC(C)(C)C",
+   "smiles_candidates": [
+    12512
+   ],
+   "via": "cas"
+  },
+  "638-10-8": {
+   "candidates": [
+    12516
+   ],
+   "cid": 12516,
+   "note": "",
+   "smiles": "CCOC(=O)C=C(C)C",
+   "smiles_candidates": [
+    12516
+   ],
+   "via": "cas"
+  },
+  "638-11-9": {
+   "candidates": [
+    61184
+   ],
+   "cid": 61184,
+   "note": "",
+   "smiles": "CCCC(=O)OC(C)C",
+   "smiles_candidates": [
+    61184
+   ],
+   "via": "cas"
+  },
+  "644-35-9": {
+   "candidates": [
+    12570
+   ],
+   "cid": 12570,
+   "note": "",
+   "smiles": "CCCC1=CC=CC=C1O",
+   "smiles_candidates": [
+    12570
+   ],
+   "via": "cas"
+  },
+  "645-56-7": {
+   "candidates": [
+    12580
+   ],
+   "cid": 12580,
+   "note": "",
+   "smiles": "CCCC1=CC=C(C=C1)O",
+   "smiles_candidates": [
+    12580
+   ],
+   "via": "cas"
+  },
+  "66576-71-4": {
+   "candidates": [
+    522214
+   ],
+   "cid": 522214,
+   "note": "",
+   "smiles": "CCC(C)C(=O)OC(C)C",
+   "smiles_candidates": [
+    522214
+   ],
+   "via": "cas"
+  },
+  "688-84-6": {
+   "candidates": [
+    12713
+   ],
+   "cid": 12713,
+   "note": "",
+   "smiles": "CCCCC(CC)COC(=O)C(=C)C",
+   "smiles_candidates": [
+    12713
+   ],
+   "via": "cas"
+  },
+  "6929-08-4": {
+   "candidates": [
+    98970
+   ],
+   "cid": 98970,
+   "note": "",
+   "smiles": "CCCCCCCCC(CC)O",
+   "smiles_candidates": [
+    98970
+   ],
+   "via": "cas"
+  },
+  "693-95-8": {
+   "candidates": [
+    12748
+   ],
+   "cid": 12748,
+   "note": "",
+   "smiles": "CC1=CSC=N1",
+   "smiles_candidates": [
+    12748
+   ],
+   "via": "cas"
+  },
+  "698-76-0": {
+   "candidates": [
+    12777
+   ],
+   "cid": 12777,
+   "note": "",
+   "smiles": "CCCC1CCCC(=O)O1",
+   "smiles_candidates": [
+    12777
+   ],
+   "via": "cas"
+  },
+  "700-38-9": {
+   "candidates": [
+    12788
+   ],
+   "cid": 12788,
+   "note": "",
+   "smiles": "CC1=CC(=C(C=C1)[N+](=O)[O-])O",
+   "smiles_candidates": [
+    12788
+   ],
+   "via": "cas"
+  },
+  "713-95-1": {
+   "candidates": [
+    12844
+   ],
+   "cid": 12844,
+   "note": "",
+   "smiles": "CCCCCCCC1CCCC(=O)O1",
+   "smiles_candidates": [
+    12844
+   ],
+   "via": "cas"
+  },
+  "7212-44-4": {
+   "candidates": [
+    5284507
+   ],
+   "cid": 5284507,
+   "note": "",
+   "smiles": "CC(=CCCC(=CCCC(C)(C=C)O)C)C",
+   "smiles_candidates": [
+    8888
+   ],
+   "via": "cas"
+  },
+  "75-65-0": {
+   "candidates": [
+    6386
+   ],
+   "cid": 6386,
+   "note": "",
+   "smiles": "CC(C)(C)O",
+   "smiles_candidates": [
+    6386
+   ],
+   "via": "cas"
+  },
+  "756-80-9": {
+   "candidates": [
+    12959
+   ],
+   "cid": 12959,
+   "note": "",
+   "smiles": "COP(=S)(OC)S",
+   "smiles_candidates": [
+    12959
+   ],
+   "via": "cas"
+  },
+  "768-95-6": {
+   "candidates": [
+    64152
+   ],
+   "cid": 64152,
+   "note": "",
+   "smiles": "C1C2CC3CC1CC(C2)(C3)O",
+   "smiles_candidates": [
+    64152
+   ],
+   "via": "cas"
+  },
+  "77-73-6": {
+   "candidates": [
+    6492
+   ],
+   "cid": 6492,
+   "note": "",
+   "smiles": "C1C=CC2C1C3CC2C=C3",
+   "smiles_candidates": [
+    6492
+   ],
+   "via": "cas"
+  },
+  "7764-50-3": {
+   "candidates": [
+    24473
+   ],
+   "cid": 24473,
+   "note": "",
+   "smiles": "CC1CCC(CC1=O)C(=C)C",
+   "smiles_candidates": [
+    24473
+   ],
+   "via": "cas"
+  },
+  "78-59-1": {
+   "candidates": [
+    6544
+   ],
+   "cid": 6544,
+   "note": "",
+   "smiles": "CC1=CC(=O)CC(C1)(C)C",
+   "smiles_candidates": [
+    6544
+   ],
+   "via": "cas"
+  },
+  "80-26-2": {
+   "candidates": [
+    111037
+   ],
+   "cid": 111037,
+   "note": "",
+   "smiles": "CC1=CCC(CC1)C(C)(C)OC(=O)C",
+   "smiles_candidates": [
+    111037
+   ],
+   "via": "cas"
+  },
+  "83-32-9": {
+   "candidates": [
+    6734
+   ],
+   "cid": 6734,
+   "note": "",
+   "smiles": "C1CC2=CC=CC3=C2C1=CC=C3",
+   "smiles_candidates": [
+    6734
+   ],
+   "via": "cas"
+  },
+  "830-13-7": {
+   "candidates": [
+    13246
+   ],
+   "cid": 13246,
+   "note": "",
+   "smiles": "C1CCCCCC(=O)CCCCC1",
+   "smiles_candidates": [
+    13246
+   ],
+   "via": "cas"
+  },
+  "85-01-8": {
+   "candidates": [
+    995
+   ],
+   "cid": 995,
+   "note": "",
+   "smiles": "C1=CC=C2C(=C1)C=CC3=CC=CC=C32",
+   "smiles_candidates": [
+    995
+   ],
+   "via": "cas"
+  },
+  "88-18-6": {
+   "candidates": [
+    6923
+   ],
+   "cid": 6923,
+   "note": "",
+   "smiles": "CC(C)(C)C1=CC=CC=C1O",
+   "smiles_candidates": [
+    6923
+   ],
+   "via": "cas"
+  },
+  "90-02-8": {
+   "candidates": [
+    6998
+   ],
+   "cid": 6998,
+   "note": "",
+   "smiles": "C1=CC=C(C(=C1)C=O)O",
+   "smiles_candidates": [
+    6998
+   ],
+   "via": "cas"
+  },
+  "90-05-1": {
+   "candidates": [
+    460
+   ],
+   "cid": 460,
+   "note": "",
+   "smiles": "COC1=CC=CC=C1O",
+   "smiles_candidates": [
+    460
+   ],
+   "via": "cas"
+  },
+  "91-17-8": {
+   "candidates": [
+    7044
+   ],
+   "cid": 7044,
+   "note": "",
+   "smiles": "C1CCC2CCCCC2C1",
+   "smiles_candidates": [
+    7044
+   ],
+   "via": "cas"
+  },
+  "92-52-4": {
+   "candidates": [
+    7095
+   ],
+   "cid": 7095,
+   "note": "",
+   "smiles": "C1=CC=C(C=C1)C2=CC=CC=C2",
+   "smiles_candidates": [
+    7095
+   ],
+   "via": "cas"
+  },
+  "93-16-3": {
+   "candidates": [
+    7128,
+    637776,
+    1549045
+   ],
+   "cid": 7128,
+   "note": "CAS ambiguous; confirmed by source SMILES",
+   "smiles": "CC=CC1=CC(=C(C=C1)OC)OC",
+   "smiles_candidates": [
+    7128
+   ],
+   "via": "cas+smiles"
+  },
+  "93-89-0": {
+   "candidates": [
+    7165
+   ],
+   "cid": 7165,
+   "note": "",
+   "smiles": "CCOC(=O)C1=CC=CC=C1",
+   "smiles_candidates": [
+    7165
+   ],
+   "via": "cas"
+  },
+  "94-13-3": {
+   "candidates": [
+    7175
+   ],
+   "cid": 7175,
+   "note": "",
+   "smiles": "CCCOC(=O)C1=CC=C(C=C1)O",
+   "smiles_candidates": [
+    7175
+   ],
+   "via": "cas"
+  },
+  "94-46-2": {
+   "candidates": [
+    7193
+   ],
+   "cid": 7193,
+   "note": "",
+   "smiles": "CC(C)CCOC(=O)C1=CC=CC=C1",
+   "smiles_candidates": [
+    7193
+   ],
+   "via": "cas"
+  },
+  "96-17-3": {
+   "candidates": [
+    7284
+   ],
+   "cid": 7284,
+   "note": "",
+   "smiles": "CCC(C)C=O",
+   "smiles_candidates": [
+    7284
+   ],
+   "via": "cas"
+  },
+  "96-22-0": {
+   "candidates": [
+    7288
+   ],
+   "cid": 7288,
+   "note": "",
+   "smiles": "CCC(=O)CC",
+   "smiles_candidates": [
+    7288
+   ],
+   "via": "cas"
+  },
+  "96-33-3": {
+   "candidates": [
+    7294
+   ],
+   "cid": 7294,
+   "note": "",
+   "smiles": "COC(=O)C=C",
+   "smiles_candidates": [
+    7294
+   ],
+   "via": "cas"
+  },
+  "97-54-1": {
+   "candidates": [
+    853433
+   ],
+   "cid": 853433,
+   "note": "",
+   "smiles": "CC=CC1=CC(=C(C=C1)O)OC",
+   "smiles_candidates": [
+    7338
+   ],
+   "via": "cas"
+  },
+  "97-85-8": {
+   "candidates": [
+    7351
+   ],
+   "cid": 7351,
+   "note": "",
+   "smiles": "CC(C)COC(=O)C(C)C",
+   "smiles_candidates": [
+    7351
+   ],
+   "via": "cas"
+  },
+  "97-87-0": {
+   "candidates": [
+    7353
+   ],
+   "cid": 7353,
+   "note": "",
+   "smiles": "CCCCOC(=O)C(C)C",
+   "smiles_candidates": [
+    7353
+   ],
+   "via": "cas"
+  },
+  "97-88-1": {
+   "candidates": [
+    7354
+   ],
+   "cid": 7354,
+   "note": "",
+   "smiles": "CCCCOC(=O)C(=C)C",
+   "smiles_candidates": [
+    7354
+   ],
+   "via": "cas"
+  },
+  "97-95-0": {
+   "candidates": [
+    7358
+   ],
+   "cid": 7358,
+   "note": "",
+   "smiles": "CCC(CC)CO",
+   "smiles_candidates": [
+    7358
+   ],
+   "via": "cas"
+  },
+  "98-03-3": {
+   "candidates": [
+    7364
+   ],
+   "cid": 7364,
+   "note": "",
+   "smiles": "C1=CSC(=C1)C=O",
+   "smiles_candidates": [
+    7364
+   ],
+   "via": "cas"
+  },
+  "98-06-6": {
+   "candidates": [
+    7366
+   ],
+   "cid": 7366,
+   "note": "",
+   "smiles": "CC(C)(C)C1=CC=CC=C1",
+   "smiles_candidates": [
+    7366
+   ],
+   "via": "cas"
+  },
+  "98-82-8": {
+   "candidates": [
+    7406
+   ],
+   "cid": 7406,
+   "note": "",
+   "smiles": "CC(C)C1=CC=CC=C1",
+   "smiles_candidates": [
+    7406
+   ],
+   "via": "cas"
+  },
+  "99-83-2": {
+   "candidates": [
+    7460
+   ],
+   "cid": 7460,
+   "note": "",
+   "smiles": "CC1=CCC(C=C1)C(C)C",
+   "smiles_candidates": [
+    7460
+   ],
+   "via": "cas"
+  },
+  "99-86-5": {
+   "candidates": [
+    7462
+   ],
+   "cid": 7462,
+   "note": "",
+   "smiles": "CC1=CC=C(CC1)C(C)C",
+   "smiles_candidates": [
+    7462
+   ],
+   "via": "cas"
+  },
+  "99-92-3": {
+   "candidates": [
+    7468
+   ],
+   "cid": 7468,
+   "note": "",
+   "smiles": "CC(=O)C1=CC=C(C=C1)N",
+   "smiles_candidates": [
+    7468
+   ],
+   "via": "cas"
+  }
+ },
+ "properties": {
+  "102820": {
+   "CID": 102820,
+   "IUPACName": "2-methylpropyl 2-methylbutanoate",
+   "IsomericSMILES": "CCC(C)C(=O)OCC(C)C",
+   "MolecularWeight": 158.24,
+   "name": "isobutyl 2-methylbutyrate"
+  },
+  "10403": {
+   "CID": 10403,
+   "IUPACName": "cyclooctanone",
+   "IsomericSMILES": "C1CCCC(=O)CCC1",
+   "MolecularWeight": 126.2,
+   "name": "cyclooctanone"
+  },
+  "10819": {
+   "CID": 10819,
+   "IUPACName": "(4-prop-1-en-2-ylcyclohexen-1-yl)methanol",
+   "IsomericSMILES": "CC(=C)C1CCC(=CC1)CO",
+   "MolecularWeight": 152.24,
+   "name": "perillyl alcohol"
+  },
+  "10870": {
+   "CID": 10870,
+   "IUPACName": "2-methylpropylbenzene",
+   "IsomericSMILES": "CC(C)CC1=CC=CC=C1",
+   "MolecularWeight": 134.22,
+   "name": "isobutylbenzene"
+  },
+  "10890": {
+   "CID": 10890,
+   "IUPACName": "pentyl butanoate",
+   "IsomericSMILES": "CCCCCOC(=O)CCC",
+   "MolecularWeight": 158.24,
+   "name": "amyl butyrate"
+  },
+  "10947": {
+   "CID": 10947,
+   "IUPACName": "3-methylcyclopentadecan-1-one",
+   "IsomericSMILES": "CC1CCCCCCCCCCCCC(=O)C1",
+   "MolecularWeight": 238.41,
+   "name": "3-methylcyclopentadecanone"
+  },
+  "10976": {
+   "CID": 10976,
+   "IUPACName": "heptan-2-ol",
+   "IsomericSMILES": "CCCCCC(C)O",
+   "MolecularWeight": 116.2,
+   "name": "2-heptanol"
+  },
+  "11086": {
+   "CID": 11086,
+   "IUPACName": "1-(2-aminophenyl)ethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1N",
+   "MolecularWeight": 135.17,
+   "name": "2'-aminoacetophenone"
+  },
+  "111037": {
+   "CID": 111037,
+   "IUPACName": "2-(4-methylcyclohex-3-en-1-yl)propan-2-yl acetate",
+   "IsomericSMILES": "CC1=CCC(CC1)C(C)(C)OC(=O)C",
+   "MolecularWeight": 196.29,
+   "name": "alpha-terpinyl acetate"
+  },
+  "11176": {
+   "CID": 11176,
+   "IUPACName": "propyl 3-methylbutanoate",
+   "IsomericSMILES": "CCCOC(=O)CC(C)C",
+   "MolecularWeight": 144.21,
+   "name": "propyl isovalerate"
+  },
+  "11265": {
+   "CID": 11265,
+   "IUPACName": "2-methylpentan-3-one",
+   "IsomericSMILES": "CCC(=O)C(C)C",
+   "MolecularWeight": 100.16,
+   "name": "2-methyl-3-pentanone"
+  },
+  "11391461": {
+   "CID": 11391461,
+   "IUPACName": "1,2-dibromo-4-methoxybenzene",
+   "IsomericSMILES": "COC1=CC(=C(C=C1)Br)Br",
+   "MolecularWeight": 265.93,
+   "name": "3,4-dibromoanisole"
+  },
+  "11450": {
+   "CID": 11450,
+   "IUPACName": "3-tert-butylphenol",
+   "IsomericSMILES": "CC(C)(C)C1=CC(=CC=C1)O",
+   "MolecularWeight": 150.22,
+   "name": "3-tert-butylphenol"
+  },
+  "11520": {
+   "CID": 11520,
+   "IUPACName": "heptan-3-ol",
+   "IsomericSMILES": "CCCCC(CC)O",
+   "MolecularWeight": 116.2,
+   "name": "heptan-3-ol"
+  },
+  "11617": {
+   "CID": 11617,
+   "IUPACName": "3-prop-2-enylsulfanylprop-1-ene",
+   "IsomericSMILES": "C=CCSCC=C",
+   "MolecularWeight": 114.21,
+   "name": "diallyl sulfide"
+  },
+  "11747": {
+   "CID": 11747,
+   "IUPACName": "pentane-2,3-dione",
+   "IsomericSMILES": "CCC(=O)C(=O)C",
+   "MolecularWeight": 100.12,
+   "name": "2,3-pentanedione"
+  },
+  "12022": {
+   "CID": 12022,
+   "IUPACName": "N-ethyl-N-methylethanamine",
+   "IsomericSMILES": "CCN(C)CC",
+   "MolecularWeight": 87.17,
+   "name": "n,n-diethylmethylamine"
+  },
+  "12044": {
+   "CID": 12044,
+   "IUPACName": "propan-2-yl 2-methylpropanoate",
+   "IsomericSMILES": "CC(C)C(=O)OC(C)C",
+   "MolecularWeight": 130.19,
+   "name": "isopropyl isobutyrate"
+  },
+  "12180": {
+   "CID": 12180,
+   "IUPACName": "methyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OC",
+   "MolecularWeight": 102.13,
+   "name": "methyl butyrate"
+  },
+  "12233": {
+   "CID": 12233,
+   "IUPACName": "3,3-dimethylbutan-1-ol",
+   "IsomericSMILES": "CC(C)(C)CCO",
+   "MolecularWeight": 102.18,
+   "name": "3,3-dimethyl-1-butanol"
+  },
+  "12352": {
+   "CID": 12352,
+   "IUPACName": "hexanenitrile",
+   "IsomericSMILES": "CCCCCC#N",
+   "MolecularWeight": 97.16,
+   "name": "hexanenitrile"
+  },
+  "12367": {
+   "CID": 12367,
+   "IUPACName": "nonan-2-ol",
+   "IsomericSMILES": "CCCCCCCC(C)O",
+   "MolecularWeight": 144.26,
+   "name": "2-nonanol"
+  },
+  "12377": {
+   "CID": 12377,
+   "IUPACName": "1-(propyldisulfanyl)propane",
+   "IsomericSMILES": "CCCSSCCC",
+   "MolecularWeight": 150.31,
+   "name": "dipropyl disulfide"
+  },
+  "12417": {
+   "CID": 12417,
+   "IUPACName": "2,2-dimethylpropanal",
+   "IsomericSMILES": "CC(C)(C)C=O",
+   "MolecularWeight": 86.13,
+   "name": "trimethylacetaldehyde"
+  },
+  "12512": {
+   "CID": 12512,
+   "IUPACName": "2-ethoxy-2-methylpropane",
+   "IsomericSMILES": "CCOC(C)(C)C",
+   "MolecularWeight": 102.18,
+   "name": "tert-butyl ethyl ether"
+  },
+  "12516": {
+   "CID": 12516,
+   "IUPACName": "ethyl 3-methylbut-2-enoate",
+   "IsomericSMILES": "CCOC(=O)C=C(C)C",
+   "MolecularWeight": 128.17,
+   "name": "ethyl 3,3-dimethylacrylate"
+  },
+  "12570": {
+   "CID": 12570,
+   "IUPACName": "2-propylphenol",
+   "IsomericSMILES": "CCCC1=CC=CC=C1O",
+   "MolecularWeight": 136.19,
+   "name": "2-propylphenol"
+  },
+  "12580": {
+   "CID": 12580,
+   "IUPACName": "4-propylphenol",
+   "IsomericSMILES": "CCCC1=CC=C(C=C1)O",
+   "MolecularWeight": 136.19,
+   "name": "4-propylphenol"
+  },
+  "1268142": {
+   "CID": 1268142,
+   "IUPACName": "(4R,4aS,6R)-4,4a-dimethyl-6-prop-1-en-2-yl-3,4,5,6,7,8-hexahydronaphthalen-2-one",
+   "IsomericSMILES": "C[C@@H]1CC(=O)C=C2[C@]1(C[C@@H](CC2)C(=C)C)C",
+   "MolecularWeight": 218.34,
+   "name": "nootkatone"
+  },
+  "12713": {
+   "CID": 12713,
+   "IUPACName": "2-ethylhexyl 2-methylprop-2-enoate",
+   "IsomericSMILES": "CCCCC(CC)COC(=O)C(=C)C",
+   "MolecularWeight": 198.31,
+   "name": "2-ethylhexyl methacrylate"
+  },
+  "12748": {
+   "CID": 12748,
+   "IUPACName": "4-methyl-1,3-thiazole",
+   "IsomericSMILES": "CC1=CSC=N1",
+   "MolecularWeight": 99.16,
+   "name": "4-methylthiazole"
+  },
+  "12777": {
+   "CID": 12777,
+   "IUPACName": "6-propyloxan-2-one",
+   "IsomericSMILES": "CCCC1CCCC(=O)O1",
+   "MolecularWeight": 142.2,
+   "name": "delta-octanolactone"
+  },
+  "12788": {
+   "CID": 12788,
+   "IUPACName": "5-methyl-2-nitrophenol",
+   "IsomericSMILES": "CC1=CC(=C(C=C1)[N+](=O)[O-])O",
+   "MolecularWeight": 153.14,
+   "name": "5-methyl-2-nitrophenol"
+  },
+  "12844": {
+   "CID": 12844,
+   "IUPACName": "6-heptyloxan-2-one",
+   "IsomericSMILES": "CCCCCCCC1CCCC(=O)O1",
+   "MolecularWeight": 198.31,
+   "name": "delta-dodecalactone"
+  },
+  "12959": {
+   "CID": 12959,
+   "IUPACName": "dimethoxy-sulfanyl-sulfanylidene-λ5-phosphane",
+   "IsomericSMILES": "COP(=S)(OC)S",
+   "MolecularWeight": 158.18,
+   "name": "o,o-dimethyl dithiophosphate"
+  },
+  "12963416": {
+   "CID": 12963416,
+   "IUPACName": "5-bromo-1,3-dichloro-2-methoxybenzene",
+   "IsomericSMILES": "COC1=C(C=C(C=C1Cl)Br)Cl",
+   "MolecularWeight": 255.93,
+   "name": "4-bromo-2,6-dichloroanisole"
+  },
+  "13246": {
+   "CID": 13246,
+   "IUPACName": "cyclododecanone",
+   "IsomericSMILES": "C1CCCCCC(=O)CCCCC1",
+   "MolecularWeight": 182.31,
+   "name": "cyclododecanone"
+  },
+  "14086": {
+   "CID": 14086,
+   "IUPACName": "4-methylsulfanylphenol",
+   "IsomericSMILES": "CSC1=CC=C(C=C1)O",
+   "MolecularWeight": 140.21,
+   "name": "4-(methylthio)phenol"
+  },
+  "14254": {
+   "CID": 14254,
+   "IUPACName": "decan-2-ol",
+   "IsomericSMILES": "CCCCCCCCC(C)O",
+   "MolecularWeight": 158.28,
+   "name": "2-decanol"
+  },
+  "14296": {
+   "CID": 14296,
+   "IUPACName": "2,3,5,6-tetramethylpyrazine",
+   "IsomericSMILES": "CC1=C(N=C(C(=N1)C)C)C",
+   "MolecularWeight": 136.2,
+   "name": "2,3,5,6-tetramethylpyrazine"
+  },
+  "14504": {
+   "CID": 14504,
+   "IUPACName": "1-methylpyrrole-2-carbaldehyde",
+   "IsomericSMILES": "CN1C=CC=C1C=O",
+   "MolecularWeight": 109.13,
+   "name": "1-methyl-1h-pyrrole-2-carbaldehyde"
+  },
+  "15406": {
+   "CID": 15406,
+   "IUPACName": "1,3,3-trimethylbicyclo[2.2.1]heptan-2-ol",
+   "IsomericSMILES": "CC1(C2CCC(C2)(C1O)C)C",
+   "MolecularWeight": 154.25,
+   "name": "fenchol"
+  },
+  "15413": {
+   "CID": 15413,
+   "IUPACName": "2-methoxy-2-methylpropane",
+   "IsomericSMILES": "CC(C)(C)OC",
+   "MolecularWeight": 88.15,
+   "name": "tert-butyl methyl ether"
+  },
+  "15448": {
+   "CID": 15448,
+   "IUPACName": "undecan-2-ol",
+   "IsomericSMILES": "CCCCCCCCCC(C)O",
+   "MolecularWeight": 172.31,
+   "name": "2-undecanol"
+  },
+  "16255": {
+   "CID": 16255,
+   "IUPACName": "3-methylbutyl octanoate",
+   "IsomericSMILES": "CCCCCCCC(=O)OCCC(C)C",
+   "MolecularWeight": 214.35,
+   "name": "isopentyl octanoate"
+  },
+  "16590": {
+   "CID": 16590,
+   "IUPACName": "3-(prop-2-enyldisulfanyl)prop-1-ene",
+   "IsomericSMILES": "C=CCSSCC=C",
+   "MolecularWeight": 146.28,
+   "name": "diallyl disulfide"
+  },
+  "16592": {
+   "CID": 16592,
+   "IUPACName": "1-(methyldisulfanyl)propane",
+   "IsomericSMILES": "CCCSSC",
+   "MolecularWeight": 122.26,
+   "name": "methyl propyl disulfide"
+  },
+  "17004": {
+   "CID": 17004,
+   "IUPACName": "2-tert-butyl-4-methylphenol",
+   "IsomericSMILES": "CC1=CC(=C(C=C1)O)C(C)(C)C",
+   "MolecularWeight": 164.25,
+   "name": "2-tert-butyl-4-methylphenol"
+  },
+  "17092": {
+   "CID": 17092,
+   "IUPACName": "dodecanenitrile",
+   "IsomericSMILES": "CCCCCCCCCCCC#N",
+   "MolecularWeight": 181.32,
+   "name": "dodecanenitrile"
+  },
+  "1742210": {
+   "CID": 1742210,
+   "IUPACName": "(1R,4R,6R,10S)-4,12,12-trimethyl-9-methylidene-5-oxatricyclo[8.2.0.04,6]dodecane",
+   "IsomericSMILES": "C[C@@]12CC[C@@H]3[C@H](CC3(C)C)C(=C)CC[C@H]1O2",
+   "MolecularWeight": 220.36,
+   "name": "caryophyllene oxide"
+  },
+  "18064": {
+   "CID": 18064,
+   "IUPACName": "methylsulfonylsulfanylmethane",
+   "IsomericSMILES": "CSS(=O)(=O)C",
+   "MolecularWeight": 126.2,
+   "name": "s-methyl methanethiosulfonate"
+  },
+  "18554": {
+   "CID": 18554,
+   "IUPACName": "2-ethylfuran",
+   "IsomericSMILES": "CCC1=CC=CO1",
+   "MolecularWeight": 96.13,
+   "name": "2-ethylfuran"
+  },
+  "19309": {
+   "CID": 19309,
+   "IUPACName": "4-hydroxy-2,5-dimethylfuran-3-one",
+   "IsomericSMILES": "CC1C(=O)C(=C(O1)C)O",
+   "MolecularWeight": 128.13,
+   "name": "furaneol"
+  },
+  "20083": {
+   "CID": 20083,
+   "IUPACName": "octan-2-ol",
+   "IsomericSMILES": "CCCCCCC(C)O",
+   "MolecularWeight": 130.23,
+   "name": "octan-2-ol"
+  },
+  "21648": {
+   "CID": 21648,
+   "IUPACName": "4-(4-hydroxyphenyl)butan-2-one",
+   "IsomericSMILES": "CC(=O)CCC1=CC=C(C=C1)O",
+   "MolecularWeight": 164.2,
+   "name": "raspberry ketone"
+  },
+  "21949840": {
+   "CID": 21949840,
+   "IUPACName": "1-bromo-3-chloro-5-methoxybenzene",
+   "IsomericSMILES": "COC1=CC(=CC(=C1)Br)Cl",
+   "MolecularWeight": 221.48,
+   "name": "1-bromo-3-chloro-5-methoxybenzene"
+  },
+  "22015": {
+   "CID": 22015,
+   "IUPACName": "2,5-dimethylbenzaldehyde",
+   "IsomericSMILES": "CC1=CC(=C(C=C1)C)C=O",
+   "MolecularWeight": 134.18,
+   "name": "2,5-dimethylbenzaldehyde"
+  },
+  "22383": {
+   "CID": 22383,
+   "IUPACName": "1-(propyltrisulfanyl)propane",
+   "IsomericSMILES": "CCCSSSCCC",
+   "MolecularWeight": 182.38,
+   "name": "dipropyl trisulfide"
+  },
+  "225936": {
+   "CID": 225936,
+   "IUPACName": "(2R,3R)-butane-2,3-diol",
+   "IsomericSMILES": "C[C@H]([C@@H](C)O)O",
+   "MolecularWeight": 90.12,
+   "name": "(2r,3r)-butane-2,3-diol"
+  },
+  "2345": {
+   "CID": 2345,
+   "IUPACName": "benzyl benzoate",
+   "IsomericSMILES": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+   "MolecularWeight": 212.25,
+   "name": "benzyl benzoate"
+  },
+  "24473": {
+   "CID": 24473,
+   "IUPACName": "2-methyl-5-prop-1-en-2-ylcyclohexan-1-one",
+   "IsomericSMILES": "CC1CCC(CC1=O)C(=C)C",
+   "MolecularWeight": 152.24,
+   "name": "1,6-dihydrocarvone"
+  },
+  "261": {
+   "CID": 261,
+   "IUPACName": "butanal",
+   "IsomericSMILES": "CCCC=O",
+   "MolecularWeight": 72.11,
+   "name": "butyraldehyde"
+  },
+  "26334": {
+   "CID": 26334,
+   "IUPACName": "2-ethyl-3,5-dimethylpyrazine",
+   "IsomericSMILES": "CCC1=NC=C(N=C1C)C",
+   "MolecularWeight": 136.2,
+   "name": "2-ethyl-3,5-dimethylpyrazine"
+  },
+  "2733294": {
+   "CID": 2733294,
+   "IUPACName": "[(E)-hex-2-enyl] acetate",
+   "IsomericSMILES": "CCC/C=C/COC(=O)C",
+   "MolecularWeight": 142.2,
+   "name": "trans-2-hexenyl acetate"
+  },
+  "27457": {
+   "CID": 27457,
+   "IUPACName": "2-ethyl-3-methylpyrazine",
+   "IsomericSMILES": "CCC1=NC=CN=C1C",
+   "MolecularWeight": 122.17,
+   "name": "2-ethyl-3-methylpyrazine"
+  },
+  "28905": {
+   "CID": 28905,
+   "IUPACName": "2,3-diethyl-5-methylpyrazine",
+   "IsomericSMILES": "CCC1=NC=C(N=C1CC)C",
+   "MolecularWeight": 150.22,
+   "name": "2,3-diethyl-5-methylpyrazine"
+  },
+  "30215": {
+   "CID": 30215,
+   "IUPACName": "2,4,5-trimethyl-1,3-oxazole",
+   "IsomericSMILES": "CC1=C(OC(=N1)C)C",
+   "MolecularWeight": 111.14,
+   "name": "2,4,5-trimethyloxazole"
+  },
+  "31231": {
+   "CID": 31231,
+   "IUPACName": "1-(4-methoxyphenyl)propan-2-one",
+   "IsomericSMILES": "CC(=O)CC1=CC=C(C=C1)OC",
+   "MolecularWeight": 164.2,
+   "name": "4-methoxyphenylacetone"
+  },
+  "31246": {
+   "CID": 31246,
+   "IUPACName": "heptan-4-one",
+   "IsomericSMILES": "CCCC(=O)CCC",
+   "MolecularWeight": 114.19,
+   "name": "4-heptanone"
+  },
+  "31261": {
+   "CID": 31261,
+   "IUPACName": "pentane-2,4-dione",
+   "IsomericSMILES": "CC(=O)CC(=O)C",
+   "MolecularWeight": 100.12,
+   "name": "acetylacetone"
+  },
+  "31286": {
+   "CID": 31286,
+   "IUPACName": "octanenitrile",
+   "IsomericSMILES": "CCCCCCCC#N",
+   "MolecularWeight": 125.22,
+   "name": "octanenitrile"
+  },
+  "31405": {
+   "CID": 31405,
+   "IUPACName": "2,6-ditert-butylphenol",
+   "IsomericSMILES": "CC(C)(C)C1=C(C(=CC=C1)C(C)(C)C)O",
+   "MolecularWeight": 206.33,
+   "name": "2,6-di-tert-butylphenol"
+  },
+  "32045": {
+   "CID": 32045,
+   "IUPACName": "undecan-6-ol",
+   "IsomericSMILES": "CCCCCC(CCCCC)O",
+   "MolecularWeight": 172.31,
+   "name": "6-undecanol"
+  },
+  "32594": {
+   "CID": 32594,
+   "IUPACName": "2-methoxy-3-(2-methylpropyl)pyrazine",
+   "IsomericSMILES": "CC(C)CC1=NC=CN=C1OC",
+   "MolecularWeight": 166.22,
+   "name": "2-isobutyl-3-methoxypyrazine"
+  },
+  "326": {
+   "CID": 326,
+   "IUPACName": "4-propan-2-ylbenzaldehyde",
+   "IsomericSMILES": "CC(C)C1=CC=C(C=C1)C=O",
+   "MolecularWeight": 148.2,
+   "name": "cuminaldehyde"
+  },
+  "33960": {
+   "CID": 33960,
+   "IUPACName": "6-pentylpyran-2-one",
+   "IsomericSMILES": "CCCCCC1=CC=CC(=O)O1",
+   "MolecularWeight": 166.22,
+   "name": "6-n-pentyl-2h-pyran-2-one"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "460": {
+   "CID": 460,
+   "IUPACName": "2-methoxyphenol",
+   "IsomericSMILES": "COC1=CC=CC=C1O",
+   "MolecularWeight": 124.14,
+   "name": "guaiacol"
+  },
+  "519907": {
+   "CID": 519907,
+   "IUPACName": "2-methylsulfanylpyrazine",
+   "IsomericSMILES": "CSC1=NC=CN=C1",
+   "MolecularWeight": 126.18,
+   "name": "2-(methylthio)pyrazine"
+  },
+  "520082": {
+   "CID": 520082,
+   "IUPACName": "methyl hex-5-enoate",
+   "IsomericSMILES": "COC(=O)CCCC=C",
+   "MolecularWeight": 128.17,
+   "name": "methyl 5-hexenoate"
+  },
+  "520098": {
+   "CID": 520098,
+   "IUPACName": "2-butan-2-yl-3-methoxypyrazine",
+   "IsomericSMILES": "CCC(C)C1=NC=CN=C1OC",
+   "MolecularWeight": 166.22,
+   "name": "2-sec-butyl-3-methoxypyrazine"
+  },
+  "520326": {
+   "CID": 520326,
+   "IUPACName": "3-methylbutyl 2-methylbutanoate",
+   "IsomericSMILES": "CCC(C)C(=O)OCCC(C)C",
+   "MolecularWeight": 172.27,
+   "name": "3-methylbutyl 2-methylbutanoate"
+  },
+  "522214": {
+   "CID": 522214,
+   "IUPACName": "propan-2-yl 2-methylbutanoate",
+   "IsomericSMILES": "CCC(C)C(=O)OC(C)C",
+   "MolecularWeight": 144.21,
+   "name": "isopropyl 2-methylbutyrate"
+  },
+  "526624": {
+   "CID": 526624,
+   "IUPACName": "2-methyl-3-[(2-methylfuran-3-yl)disulfanyl]furan",
+   "IsomericSMILES": "CC1=C(C=CO1)SSC2=C(OC=C2)C",
+   "MolecularWeight": 226.32,
+   "name": "bis(2-methyl-3-furyl)disulfide"
+  },
+  "5281162": {
+   "CID": 5281162,
+   "IUPACName": "ethyl (2E,4Z)-deca-2,4-dienoate",
+   "IsomericSMILES": "CCCCC/C=C\\C=C\\C(=O)OCC",
+   "MolecularWeight": 196.29,
+   "name": "ethyl (2e,4z)-deca-2,4-dienoate"
+  },
+  "5282109": {
+   "CID": 5282109,
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] formate",
+   "IsomericSMILES": "CC(=CCC/C(=C/COC=O)/C)C",
+   "MolecularWeight": 182.26,
+   "name": "geranyl formate"
+  },
+  "5282110": {
+   "CID": 5282110,
+   "IUPACName": "[(E)-3-phenylprop-2-enyl] acetate",
+   "IsomericSMILES": "CC(=O)OC/C=C/C1=CC=CC=C1",
+   "MolecularWeight": 176.21,
+   "name": "cinnamyl acetate"
+  },
+  "5284507": {
+   "CID": 5284507,
+   "IUPACName": "(6E)-3,7,11-trimethyldodeca-1,6,10-trien-3-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CCC(C)(C=C)O)/C)C",
+   "MolecularWeight": 222.37,
+   "name": "nerolidol"
+  },
+  "5317045": {
+   "CID": 5317045,
+   "IUPACName": "(E)-non-3-en-2-one",
+   "IsomericSMILES": "CCCCC/C=C/C(=O)C",
+   "MolecularWeight": 140.23,
+   "name": "3-nonen-2-one"
+  },
+  "5352438": {
+   "CID": 5352438,
+   "IUPACName": "[(Z)-hex-3-enyl] butanoate",
+   "IsomericSMILES": "CCCC(=O)OCC/C=C\\CC",
+   "MolecularWeight": 170.25,
+   "name": "cis-3-hexenyl butyrate"
+  },
+  "5362792": {
+   "CID": 5362792,
+   "IUPACName": "(Z)-non-6-en-1-ol",
+   "IsomericSMILES": "CC/C=C\\CCCCCO",
+   "MolecularWeight": 142.24,
+   "name": "cis-6-nonen-1-ol"
+  },
+  "5364578": {
+   "CID": 5364578,
+   "IUPACName": "(E)-hept-3-en-2-one",
+   "IsomericSMILES": "CCC/C=C/C(=O)C",
+   "MolecularWeight": 112.17,
+   "name": "3-hepten-2-one"
+  },
+  "5364941": {
+   "CID": 5364941,
+   "IUPACName": "(E)-non-2-en-1-ol",
+   "IsomericSMILES": "CCCCCC/C=C/CO",
+   "MolecularWeight": 142.24,
+   "name": "trans-2-nonen-1-ol"
+  },
+  "5370101": {
+   "CID": 5370101,
+   "IUPACName": "(3E)-6-methylhepta-3,5-dien-2-one",
+   "IsomericSMILES": "CC(=C/C=C/C(=O)C)C",
+   "MolecularWeight": 124.18,
+   "name": "6-methyl-3,5-heptadien-2-one"
+  },
+  "59627679": {
+   "CID": 59627679,
+   "IUPACName": "1-bromo-2,5-dichloro-4-methoxybenzene",
+   "IsomericSMILES": "COC1=CC(=C(C=C1Cl)Br)Cl",
+   "MolecularWeight": 255.93,
+   "name": "1-bromo-2,5-dichloro-4-methoxybenzene"
+  },
+  "6086514": {
+   "CID": 6086514,
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] 2-methylpropanoate",
+   "IsomericSMILES": "CC(C)C(=O)OC/C=C(\\C)/CCC=C(C)C",
+   "MolecularWeight": 224.34,
+   "name": "geranyl isobutyrate"
+  },
+  "60995": {
+   "CID": 60995,
+   "IUPACName": "2,2-dimethoxyethylbenzene",
+   "IsomericSMILES": "COC(CC1=CC=CC=C1)OC",
+   "MolecularWeight": 166.22,
+   "name": "phenylacetaldehyde dimethyl acetal"
+  },
+  "61014": {
+   "CID": 61014,
+   "IUPACName": "1,4-dioxacycloheptadecane-5,17-dione",
+   "IsomericSMILES": "C1CCCCCC(=O)OCCOC(=O)CCCCC1",
+   "MolecularWeight": 270.37,
+   "name": "ethylene brassylate"
+  },
+  "61184": {
+   "CID": 61184,
+   "IUPACName": "propan-2-yl butanoate",
+   "IsomericSMILES": "CCCC(=O)OC(C)C",
+   "MolecularWeight": 130.19,
+   "name": "isopropyl butyrate"
+  },
+  "61634": {
+   "CID": 61634,
+   "IUPACName": "3,5-dimethylcyclopentane-1,2-dione",
+   "IsomericSMILES": "CC1CC(C(=O)C1=O)C",
+   "MolecularWeight": 126.16,
+   "name": "3,5-dimethyl-1,2-cyclopentanedione"
+  },
+  "61641": {
+   "CID": 61641,
+   "IUPACName": "methyl 3-methylsulfanylpropanoate",
+   "IsomericSMILES": "COC(=O)CCSC",
+   "MolecularWeight": 134.2,
+   "name": "methyl 3-(methylthio)propionate"
+  },
+  "61653": {
+   "CID": 61653,
+   "IUPACName": "2,4,5-trimethyl-1,3-thiazole",
+   "IsomericSMILES": "CC1=C(SC(=N1)C)C",
+   "MolecularWeight": 127.21,
+   "name": "2,4,5-trimethylthiazole"
+  },
+  "61809": {
+   "CID": 61809,
+   "IUPACName": "2-ethoxy-1,3-thiazole",
+   "IsomericSMILES": "CCOC1=NC=CS1",
+   "MolecularWeight": 129.18,
+   "name": "2-ethoxythiazole"
+  },
+  "61812": {
+   "CID": 61812,
+   "IUPACName": "butyl 2-methylbutanoate",
+   "IsomericSMILES": "CCCCOC(=O)C(C)CC",
+   "MolecularWeight": 158.24,
+   "name": "butyl 2-methylbutyrate"
+  },
+  "61840": {
+   "CID": 61840,
+   "IUPACName": "4-ethyloctanoic acid",
+   "IsomericSMILES": "CCCCC(CC)CCC(=O)O",
+   "MolecularWeight": 172.27,
+   "name": "4-ethyloctanoic acid"
+  },
+  "62453": {
+   "CID": 62453,
+   "IUPACName": "4-ethenylphenol",
+   "IsomericSMILES": "C=CC1=CC=C(C=C1)O",
+   "MolecularWeight": 120.15,
+   "name": "4-vinylphenol"
+  },
+  "62510": {
+   "CID": 62510,
+   "IUPACName": "4,5-dimethyl-1,3-thiazole",
+   "IsomericSMILES": "CC1=C(SC=N1)C",
+   "MolecularWeight": 113.19,
+   "name": "4,5-dimethylthiazole"
+  },
+  "638011": {
+   "CID": 638011,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "IsomericSMILES": "CC(=CCC/C(=C/C=O)/C)C",
+   "MolecularWeight": 152.24,
+   "name": "citral"
+  },
+  "6386": {
+   "CID": 6386,
+   "IUPACName": "2-methylpropan-2-ol",
+   "IsomericSMILES": "CC(C)(C)O",
+   "MolecularWeight": 74.12,
+   "name": "tert-butanol"
+  },
+  "64152": {
+   "CID": 64152,
+   "IUPACName": "adamantan-1-ol",
+   "IsomericSMILES": "C1C2CC3CC1CC(C2)(C3)O",
+   "MolecularWeight": 152.24,
+   "name": "1-adamantanol"
+  },
+  "6430759": {
+   "CID": 6430759,
+   "IUPACName": "(2E,6Z)-dodeca-2,6-dienal",
+   "IsomericSMILES": "CCCCC/C=C\\CC/C=C/C=O",
+   "MolecularWeight": 180.29,
+   "name": "2-trans-6-cis-dodecadienal"
+  },
+  "6492": {
+   "CID": 6492,
+   "IUPACName": "tricyclo[5.2.1.02,6]deca-3,8-diene",
+   "IsomericSMILES": "C1C=CC2C1C3CC2C=C3",
+   "MolecularWeight": 132.21,
+   "name": "dicyclopentadiene"
+  },
+  "650": {
+   "CID": 650,
+   "IUPACName": "butane-2,3-dione",
+   "IsomericSMILES": "CC(=O)C(=O)C",
+   "MolecularWeight": 86.09,
+   "name": "2,3-butanedione"
+  },
+  "6544": {
+   "CID": 6544,
+   "IUPACName": "3,5,5-trimethylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC(=O)CC(C1)(C)C",
+   "MolecularWeight": 138.21,
+   "name": "isophorone"
+  },
+  "6734": {
+   "CID": 6734,
+   "IUPACName": "1,2-dihydroacenaphthylene",
+   "IsomericSMILES": "C1CC2=CC=CC3=C2C1=CC=C3",
+   "MolecularWeight": 154.21,
+   "name": "acenaphthene"
+  },
+  "67521": {
+   "CID": 67521,
+   "IUPACName": "1,2,3,5,6-pentathiepane",
+   "IsomericSMILES": "C1SSCSSS1",
+   "MolecularWeight": 188.39,
+   "name": "lenthionine"
+  },
+  "68255": {
+   "CID": 68255,
+   "IUPACName": "2-aminobenzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C(=C1)C=O)N",
+   "MolecularWeight": 121.14,
+   "name": "2-aminobenzaldehyde"
+  },
+  "6923": {
+   "CID": 6923,
+   "IUPACName": "2-tert-butylphenol",
+   "IsomericSMILES": "CC(C)(C)C1=CC=CC=C1O",
+   "MolecularWeight": 150.22,
+   "name": "2-tert-butylphenol"
+  },
+  "697993": {
+   "CID": 697993,
+   "IUPACName": "3H-1,3-benzothiazole-2-thione",
+   "IsomericSMILES": "C1=CC=C2C(=C1)NC(=S)S2",
+   "MolecularWeight": 167.26,
+   "name": "2-mercaptobenzothiazole"
+  },
+  "6998": {
+   "CID": 6998,
+   "IUPACName": "2-hydroxybenzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C(=C1)C=O)O",
+   "MolecularWeight": 122.12,
+   "name": "salicylaldehyde"
+  },
+  "7044": {
+   "CID": 7044,
+   "IUPACName": "1,2,3,4,4a,5,6,7,8,8a-decahydronaphthalene",
+   "IsomericSMILES": "C1CCC2CCCCC2C1",
+   "MolecularWeight": 138.25,
+   "name": "decahydronaphthalene"
+  },
+  "7095": {
+   "CID": 7095,
+   "IUPACName": "1,1'-biphenyl",
+   "IsomericSMILES": "C1=CC=C(C=C1)C2=CC=CC=C2",
+   "MolecularWeight": 154.21,
+   "name": "biphenyl"
+  },
+  "7128": {
+   "CID": 7128,
+   "IUPACName": "1,2-dimethoxy-4-prop-1-enylbenzene",
+   "IsomericSMILES": "CC=CC1=CC(=C(C=C1)OC)OC",
+   "MolecularWeight": 178.23,
+   "name": "methyl isoeugenol"
+  },
+  "7165": {
+   "CID": 7165,
+   "IUPACName": "ethyl benzoate",
+   "IsomericSMILES": "CCOC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 150.18,
+   "name": "ethyl benzoate"
+  },
+  "7175": {
+   "CID": 7175,
+   "IUPACName": "propyl 4-hydroxybenzoate",
+   "IsomericSMILES": "CCCOC(=O)C1=CC=C(C=C1)O",
+   "MolecularWeight": 180.2,
+   "name": "propylparaben"
+  },
+  "7193": {
+   "CID": 7193,
+   "IUPACName": "3-methylbutyl benzoate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 192.26,
+   "name": "isoamyl benzoate"
+  },
+  "7284": {
+   "CID": 7284,
+   "IUPACName": "2-methylbutanal",
+   "IsomericSMILES": "CCC(C)C=O",
+   "MolecularWeight": 86.13,
+   "name": "2-methylbutyraldehyde"
+  },
+  "7288": {
+   "CID": 7288,
+   "IUPACName": "pentan-3-one",
+   "IsomericSMILES": "CCC(=O)CC",
+   "MolecularWeight": 86.13,
+   "name": "3-pentanone"
+  },
+  "7294": {
+   "CID": 7294,
+   "IUPACName": "methyl prop-2-enoate",
+   "IsomericSMILES": "COC(=O)C=C",
+   "MolecularWeight": 86.09,
+   "name": "methyl acrylate"
+  },
+  "7351": {
+   "CID": 7351,
+   "IUPACName": "2-methylpropyl 2-methylpropanoate",
+   "IsomericSMILES": "CC(C)COC(=O)C(C)C",
+   "MolecularWeight": 144.21,
+   "name": "isobutyl isobutyrate"
+  },
+  "7353": {
+   "CID": 7353,
+   "IUPACName": "butyl 2-methylpropanoate",
+   "IsomericSMILES": "CCCCOC(=O)C(C)C",
+   "MolecularWeight": 144.21,
+   "name": "butyl isobutyrate"
+  },
+  "7354": {
+   "CID": 7354,
+   "IUPACName": "butyl 2-methylprop-2-enoate",
+   "IsomericSMILES": "CCCCOC(=O)C(=C)C",
+   "MolecularWeight": 142.2,
+   "name": "butyl methacrylate"
+  },
+  "7358": {
+   "CID": 7358,
+   "IUPACName": "2-ethylbutan-1-ol",
+   "IsomericSMILES": "CCC(CC)CO",
+   "MolecularWeight": 102.18,
+   "name": "2-ethyl-1-butanol"
+  },
+  "7364": {
+   "CID": 7364,
+   "IUPACName": "thiophene-2-carbaldehyde",
+   "IsomericSMILES": "C1=CSC(=C1)C=O",
+   "MolecularWeight": 112.15,
+   "name": "thiophene-2-carbaldehyde"
+  },
+  "7366": {
+   "CID": 7366,
+   "IUPACName": "tert-butylbenzene",
+   "IsomericSMILES": "CC(C)(C)C1=CC=CC=C1",
+   "MolecularWeight": 134.22,
+   "name": "tert-butylbenzene"
+  },
+  "7406": {
+   "CID": 7406,
+   "IUPACName": "cumene",
+   "IsomericSMILES": "CC(C)C1=CC=CC=C1",
+   "MolecularWeight": 120.19,
+   "name": "cumene"
+  },
+  "7460": {
+   "CID": 7460,
+   "IUPACName": "2-methyl-5-propan-2-ylcyclohexa-1,3-diene",
+   "IsomericSMILES": "CC1=CCC(C=C1)C(C)C",
+   "MolecularWeight": 136.24,
+   "name": "alpha-phellandrene"
+  },
+  "7462": {
+   "CID": 7462,
+   "IUPACName": "1-methyl-4-propan-2-ylcyclohexa-1,3-diene",
+   "IsomericSMILES": "CC1=CC=C(CC1)C(C)C",
+   "MolecularWeight": 136.24,
+   "name": "alpha-terpinene"
+  },
+  "7468": {
+   "CID": 7468,
+   "IUPACName": "1-(4-aminophenyl)ethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=C(C=C1)N",
+   "MolecularWeight": 135.17,
+   "name": "4'-aminoacetophenone"
+  },
+  "7501": {
+   "CID": 7501,
+   "IUPACName": "styrene",
+   "IsomericSMILES": "C=CC1=CC=CC=C1",
+   "MolecularWeight": 104.15,
+   "name": "styrene"
+  },
+  "75189": {
+   "CID": 75189,
+   "IUPACName": "undecan-3-one",
+   "IsomericSMILES": "CCCCCCCCC(=O)CC",
+   "MolecularWeight": 170.3,
+   "name": "3-undecanone"
+  },
+  "7530": {
+   "CID": 7530,
+   "IUPACName": "1-methoxy-3-methylbenzene",
+   "IsomericSMILES": "CC1=CC(=CC=C1)OC",
+   "MolecularWeight": 122.17,
+   "name": "3-methoxytoluene"
+  },
+  "7590": {
+   "CID": 7590,
+   "IUPACName": "ethyl 2-phenylacetate",
+   "IsomericSMILES": "CCOC(=O)CC1=CC=CC=C1",
+   "MolecularWeight": 164.2,
+   "name": "ethyl phenylacetate"
+  },
+  "7635": {
+   "CID": 7635,
+   "IUPACName": "2-ethylhexyl acetate",
+   "IsomericSMILES": "CCCCC(CC)COC(=O)C",
+   "MolecularWeight": 172.27,
+   "name": "2-ethylhexyl acetate"
+  },
+  "7650": {
+   "CID": 7650,
+   "IUPACName": "benzyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OCC1=CC=CC=C1",
+   "MolecularWeight": 178.23,
+   "name": "benzyl butyrate"
+  },
+  "7710": {
+   "CID": 7710,
+   "IUPACName": "5-pentyloxolan-2-one",
+   "IsomericSMILES": "CCCCCC1CCC(=O)O1",
+   "MolecularWeight": 156.22,
+   "name": "gamma-nonalactone"
+  },
+  "7711": {
+   "CID": 7711,
+   "IUPACName": "2-phenylethyl formate",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCOC=O",
+   "MolecularWeight": 150.18,
+   "name": "2-phenylethyl formate"
+  },
+  "77151": {
+   "CID": 77151,
+   "IUPACName": "(ethyltrisulfanyl)ethane",
+   "IsomericSMILES": "CCSSSCC",
+   "MolecularWeight": 154.32,
+   "name": "diethyl trisulfide"
+  },
+  "7738": {
+   "CID": 7738,
+   "IUPACName": "(4-methoxyphenyl)methanol",
+   "IsomericSMILES": "COC1=CC=C(C=C1)CO",
+   "MolecularWeight": 138.17,
+   "name": "4-methoxybenzyl alcohol"
+  },
+  "7742": {
+   "CID": 7742,
+   "IUPACName": "5-propyloxolan-2-one",
+   "IsomericSMILES": "CCCC1CCC(=O)O1",
+   "MolecularWeight": 128.17,
+   "name": "gamma-heptalactone"
+  },
+  "7745": {
+   "CID": 7745,
+   "IUPACName": "2-methylpentan-1-ol",
+   "IsomericSMILES": "CCCC(C)CO",
+   "MolecularWeight": 102.18,
+   "name": "2-methyl-1-pentanol"
+  },
+  "7755": {
+   "CID": 7755,
+   "IUPACName": "3-methylpentanoic acid",
+   "IsomericSMILES": "CCC(C)CC(=O)O",
+   "MolecularWeight": 116.16,
+   "name": "3-methylvaleric acid"
+  },
+  "7765": {
+   "CID": 7765,
+   "IUPACName": "1,1-diethoxyethane",
+   "IsomericSMILES": "CCOC(C)OCC",
+   "MolecularWeight": 118.18,
+   "name": "acetal"
+  },
+  "77932": {
+   "CID": 77932,
+   "IUPACName": "2-(propan-2-yldisulfanyl)propane",
+   "IsomericSMILES": "CC(C)SSC(C)C",
+   "MolecularWeight": 150.31,
+   "name": "diisopropyl disulfide"
+  },
+  "78137": {
+   "CID": 78137,
+   "IUPACName": "2,2-di(propan-2-yl)-1,3-dioxolane",
+   "IsomericSMILES": "CC(C)C1(OCCO1)C(C)C",
+   "MolecularWeight": 158.24,
+   "name": "2,2-diisopropyl-1,3-dioxolane"
+  },
+  "78351": {
+   "CID": 78351,
+   "IUPACName": "ethyl cyclopropanecarboxylate",
+   "IsomericSMILES": "CCOC(=O)C1CC1",
+   "MolecularWeight": 114.14,
+   "name": "ethyl cyclopropanecarboxylate"
+  },
+  "78925": {
+   "CID": 78925,
+   "IUPACName": "2-methylsulfanylethanol",
+   "IsomericSMILES": "CSCCO",
+   "MolecularWeight": 92.16,
+   "name": "2-(methylthio)ethanol"
+  },
+  "7950": {
+   "CID": 7950,
+   "IUPACName": "1,3,5-trichlorobenzene",
+   "IsomericSMILES": "C1=C(C=C(C=C1Cl)Cl)Cl",
+   "MolecularWeight": 181.45,
+   "name": "1,3,5-trichlorobenzene"
+  },
+  "7983": {
+   "CID": 7983,
+   "IUPACName": "butyl butanoate",
+   "IsomericSMILES": "CCCCOC(=O)CCC",
+   "MolecularWeight": 144.21,
+   "name": "butyl butyrate"
+  },
+  "80208": {
+   "CID": 80208,
+   "IUPACName": "2-nitroethylbenzene",
+   "IsomericSMILES": "C1=CC=C(C=C1)CC[N+](=O)[O-]",
+   "MolecularWeight": 151.16,
+   "name": "(2-nitroethyl)benzene"
+  },
+  "8034": {
+   "CID": 8034,
+   "IUPACName": "5-methylhexan-2-one",
+   "IsomericSMILES": "CC(C)CCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "5-methyl-2-hexanone"
+  },
+  "8050": {
+   "CID": 8050,
+   "IUPACName": "methyl decanoate",
+   "IsomericSMILES": "CCCCCCCCCC(=O)OC",
+   "MolecularWeight": 186.29,
+   "name": "methyl decanoate"
+  },
+  "8061": {
+   "CID": 8061,
+   "IUPACName": "pentanenitrile",
+   "IsomericSMILES": "CCCCC#N",
+   "MolecularWeight": 83.13,
+   "name": "valeronitrile"
+  },
+  "8063": {
+   "CID": 8063,
+   "IUPACName": "pentanal",
+   "IsomericSMILES": "CCCCC=O",
+   "MolecularWeight": 86.13,
+   "name": "valeraldehyde"
+  },
+  "8075": {
+   "CID": 8075,
+   "IUPACName": "2-ethylsulfanylethanol",
+   "IsomericSMILES": "CCSCCO",
+   "MolecularWeight": 106.19,
+   "name": "2-(ethylthio)ethanol"
+  },
+  "8091": {
+   "CID": 8091,
+   "IUPACName": "methyl octanoate",
+   "IsomericSMILES": "CCCCCCCC(=O)OC",
+   "MolecularWeight": 158.24,
+   "name": "methyl octanoate"
+  },
+  "8125": {
+   "CID": 8125,
+   "IUPACName": "oct-1-ene",
+   "IsomericSMILES": "CCCCCCC=C",
+   "MolecularWeight": 112.22,
+   "name": "1-octene"
+  },
+  "8159": {
+   "CID": 8159,
+   "IUPACName": "heptyl acetate",
+   "IsomericSMILES": "CCCCCCCOC(=O)C",
+   "MolecularWeight": 158.24,
+   "name": "heptyl acetate"
+  },
+  "8294": {
+   "CID": 8294,
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-yl acetate",
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)OC(=O)C)C",
+   "MolecularWeight": 196.29,
+   "name": "linalyl acetate"
+  },
+  "8363": {
+   "CID": 8363,
+   "IUPACName": "benzyl 2-hydroxybenzoate",
+   "IsomericSMILES": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O",
+   "MolecularWeight": 228.25,
+   "name": "benzyl salicylate"
+  },
+  "8365": {
+   "CID": 8365,
+   "IUPACName": "ethyl 2-hydroxybenzoate",
+   "IsomericSMILES": "CCOC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 166.18,
+   "name": "ethyl salicylate"
+  },
+  "8428": {
+   "CID": 8428,
+   "IUPACName": "3-(ethylamino)-4-methylphenol",
+   "IsomericSMILES": "CCNC1=C(C=CC(=C1)O)C",
+   "MolecularWeight": 151.21,
+   "name": "3-(ethylamino)-4-methylphenol"
+  },
+  "8454": {
+   "CID": 8454,
+   "IUPACName": "1-methylpyrrolidine",
+   "IsomericSMILES": "CN1CCCC1",
+   "MolecularWeight": 85.15,
+   "name": "1-methylpyrrolidine"
+  },
+  "853433": {
+   "CID": 853433,
+   "IUPACName": "2-methoxy-4-[(E)-prop-1-enyl]phenol",
+   "IsomericSMILES": "C/C=C/C1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 164.2,
+   "name": "isoeugenol"
+  },
+  "85803": {
+   "CID": 85803,
+   "IUPACName": "ethyl cyclohex-3-ene-1-carboxylate",
+   "IsomericSMILES": "CCOC(=O)C1CCC=CC1",
+   "MolecularWeight": 154.21,
+   "name": "ethyl cyclohex-3-ene-1-carboxylate"
+  },
+  "8635": {
+   "CID": 8635,
+   "IUPACName": "methyl 2-aminobenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1N",
+   "MolecularWeight": 151.16,
+   "name": "methyl anthranilate"
+  },
+  "8821": {
+   "CID": 8821,
+   "IUPACName": "ethyl prop-2-enoate",
+   "IsomericSMILES": "CCOC(=O)C=C",
+   "MolecularWeight": 100.12,
+   "name": "ethyl acrylate"
+  },
+  "88454": {
+   "CID": 88454,
+   "IUPACName": "hexyl propanoate",
+   "IsomericSMILES": "CCCCCCOC(=O)CC",
+   "MolecularWeight": 158.24,
+   "name": "hexyl propionate"
+  },
+  "9017": {
+   "CID": 9017,
+   "IUPACName": "3,7-dimethyloct-6-enyl acetate",
+   "IsomericSMILES": "CC(CCC=C(C)C)CCOC(=O)C",
+   "MolecularWeight": 198.31,
+   "name": "citronellyl acetate"
+  },
+  "91496": {
+   "CID": 91496,
+   "IUPACName": "1-methyl-4-prop-1-en-2-yl-7-oxabicyclo[4.1.0]heptane",
+   "IsomericSMILES": "CC(=C)C1CCC2(C(C1)O2)C",
+   "MolecularWeight": 152.24,
+   "name": "limonene oxide"
+  },
+  "9225": {
+   "CID": 9225,
+   "IUPACName": "1,2-benzothiazole",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=NS2",
+   "MolecularWeight": 135.19,
+   "name": "benzisothiazole"
+  },
+  "93111": {
+   "CID": 93111,
+   "IUPACName": "5-ethyl-4-hydroxy-2-methylfuran-3-one",
+   "IsomericSMILES": "CCC1=C(C(=O)C(O1)C)O",
+   "MolecularWeight": 142.15,
+   "name": "5-ethyl-4-hydroxy-2-methyl-3(2h)-furanone"
+  },
+  "93576": {
+   "CID": 93576,
+   "IUPACName": "2-methyl-5-nitrophenol",
+   "IsomericSMILES": "CC1=C(C=C(C=C1)[N+](=O)[O-])O",
+   "MolecularWeight": 153.14,
+   "name": "2-methyl-5-nitrophenol"
+  },
+  "93865": {
+   "CID": 93865,
+   "IUPACName": "tert-butyl [[cyano(phenyl)methylidene]amino] carbonate",
+   "IsomericSMILES": "CC(C)(C)OC(=O)ON=C(C#N)C1=CC=CC=C1",
+   "MolecularWeight": 246.27,
+   "name": "boc-on"
+  },
+  "98265": {
+   "CID": 98265,
+   "IUPACName": "2,2-dimethylhexan-3-ol",
+   "IsomericSMILES": "CCCC(C(C)(C)C)O",
+   "MolecularWeight": 130.23,
+   "name": "2,2-dimethyl-3-hexanol"
+  },
+  "9862": {
+   "CID": 9862,
+   "IUPACName": "6-methylhept-5-en-2-one",
+   "IsomericSMILES": "CC(=CCCC(=O)C)C",
+   "MolecularWeight": 126.2,
+   "name": "6-methyl-5-hepten-2-one"
+  },
+  "98676": {
+   "CID": 98676,
+   "IUPACName": "undecan-5-ol",
+   "IsomericSMILES": "CCCCCCC(CCCC)O",
+   "MolecularWeight": 172.31,
+   "name": "5-undecanol"
+  },
+  "98970": {
+   "CID": 98970,
+   "IUPACName": "undecan-3-ol",
+   "IsomericSMILES": "CCCCCCCCC(CC)O",
+   "MolecularWeight": 172.31,
+   "name": "3-undecanol"
+  },
+  "995": {
+   "CID": 995,
+   "IUPACName": "phenanthrene",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=CC3=CC=CC=C32",
+   "MolecularWeight": 178.23,
+   "name": "phenanthrene"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

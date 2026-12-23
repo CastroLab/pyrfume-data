@@ -1,0 +1,38 @@
+# Manifest for Hou et al., 2026: aqueous odor detection thresholds of 189 odorants measured by a 30-person trained panel (3-AFC, ISO 13301)
+[source]
+doi = "10.1038/s41538-026-01125-7"
+url = "https://github.com/Hvard24/odt-prediction-ml/tree/fd08102c3e398f6587381eef1292179488c5605f"
+title = "Machine learning reveals structural determinants of odor detection thresholds and identifies high-potency food odorants"
+authors = "X Hou, Z Zhou, P Shi, Y Wang, S Liu, Z Ji, D Zhang, J Mao"
+year = 2026
+tags = "human;threshold;academic"
+license = "MIT"
+license_url = "https://raw.githubusercontent.com/Hvard24/odt-prediction-ml/fd08102c3e398f6587381eef1292179488c5605f/LICENSE"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Journal: npj Science of Food (2026), PMCID PMC13558726. The data are the authors' GitHub repository named in the paper's Data availability statement ("Data supporting this study are publicly available at: https://github.com/Hvard24/odt-prediction-ml"), released under the MIT License (LICENSE, "Copyright (c) 2026 Hvard24"), pinned here at commit fd08102c3e398f6587381eef1292179488c5605f. The article itself is CC BY-NC-ND 4.0. That covers the article text and figures, not this repository; no article text or figures are included here.
+Scope: only Table S2 is ingested. It holds aqueous ODTs determined in the authors' laboratory (Methods: 30 trained panelists, age 25 +/- 3, 1:1 gender ratio, ISO 8586:2023 selection, 3-AFC per ISO 13301:2018, threefold geometric dilution series in ultrapure water, 20 mL in 60 mL amber bottles, each level in triplicate, individual BET thresholds, group ODT = geometric mean across panelists, SD of log10 individual thresholds, 95% CI). It covers 177 'External Validation' and 12 'Screening Verification' compounds. Table S1 (1003-compound modelling set) is NOT ingested: Methods say it "used the monograph Odor Thresholds (2011 edition) edited by Van Gemert as the primary data source", a commercial compilation. Tables S3-S5 are model outputs or descriptors.
+Not processed: model predictions in Table S2 (Predicted_pT, Predicted_ODT_mg_L, Absolute_error_pT); they remain in the committed raw file. No per-panelist data were released, so there is no subjects.csv. Measurements are per-stimulus aggregates over 30 panelists.
+Stimulus IDs are the source CAS numbers. 7 stimuli are left unresolved (CID blank) because the source compound name names a different molecule than the CAS number (see stimuli.csv unresolved_reason and main.py NAME_CAS_CONFLICTS).
+Stereo caveats: CIDs follow the CAS number. PubChem maps the generic CAS of citral (5392-40-5) and nerolidol (7212-44-4) to the (E) isomers, and other CAS numbers map to stereo-specific CIDs (e.g. 103-54-8 to (E)-cinnamyl acetate). 93-16-3 is named (E) in the source, but the CAS matched 3 CIDs and the source SMILES confirmed the non-stereo CID 7128. 75-65-0 is named 'Butanol' in the source, and the CAS is tert-butanol.
+Data caveats: for 5 compounds (589-82-2, 21662-13-5, 2179-60-4, 24168-70-5, 24683-00-9) the published 95% CI does not contain the published group ODT. Values are kept as published. purity_pct is parsed from the mixed source strings (fractions such as '0.98', or percents with qualifiers such as '>=98%'); qualifiers are dropped and the original is kept in purity_raw. 3 Table S2 compounds also occur in Table S1 (15111-56-5, 24168-70-5, 24683-00-9), although the paper says validation compounds were not used in training."""
+
+[raw]
+"raw/Table_S2_external_validation.csv" = "Table S2 exactly as downloaded from https://raw.githubusercontent.com/Hvard24/odt-prediction-ml/fd08102c3e398f6587381eef1292179488c5605f/data/Table_S2_external_validation.csv (sha256 11c6a6fc4e8f541085ad1de452378ed96bb4cc569812c4675b79c147f89716e9); laboratory-measured aqueous ODTs plus model predictions"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver; 182 CIDs)"
+"stimuli.csv" = "One row per compound (Stimulus = source CAS): CID (blank for 7 name/CAS conflicts), source name, CAS, source SMILES, solvent (water), concentration_start_mg_L (highest concentration of the series), dilution_fold (3), supplier, purity_pct (stated purity in %, lower bound if qualified), purity_raw, unresolved_reason"
+"behavior_1.csv" = "Group aqueous odor detection thresholds, one row per stimulus (aggregate of 30 panelists): dataset_type (external_validation | screening_verification), threshold_mg_L (geometric mean of individual BETs), threshold_pT (= -log10(threshold_mg_L x 1e-3), i.e. -log10 of g/L, as published), threshold_log10_sd (SD across panelists of log10 individual thresholds), threshold_ci95_lower_mg_L, threshold_ci95_upper_mg_L"
+
+[code]
+"main.py" = "Processing workflow (offline; builds molecules.csv from cids_cache.json)"
+"build_cids_cache.py" = "One-off builder of cids_cache.json using tools/pubchem_bulk.py (CAS, cross-checked against source SMILES)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 189
+n_molecules = 182
+n_rows = 189
+unresolved_stimuli = 7
+notes = "7 stimuli unresolved because the source name and CAS disagree (stimuli.csv unresolved_reason). 5 rows have a published 95% CI that does not contain the published ODT; kept as published. Spot checks, ranges and overlap with existing archives are in qc_report.json."
