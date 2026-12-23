@@ -1,0 +1,415 @@
+{
+ "supp1_reconstruction": {
+  "n_values": 17032,
+  "n_exact": 17032,
+  "na_pattern_mismatches": 0,
+  "definition": "max smSpikes freq over windows centred 0.80-2.15 s (0.55-2.40 s) minus mean of windows centred 0.25, 0.30 s (0-0.55 s)"
+ },
+ "trial_counts_vs_smSpikes_550_1050ms": {
+  "n_cell_odour": 18915,
+  "n_identical": 18914,
+  "mismatches": [
+   {
+    "cell": "nm20130813c0",
+    "odour": "Et3HB",
+    "recount": [
+     3,
+     4,
+     3,
+     5
+    ],
+    "smSpikes": [
+     4,
+     4,
+     3,
+     5
+    ],
+    "spike_times_near_window_edges_ms": [
+     1050.0
+    ]
+   }
+  ]
+ },
+ "counts": {
+  "physiology_1_rows": 17032,
+  "physiology_1_cells": 406,
+  "physiology_1_stimuli": 45,
+  "physiology_2_rows": 0,
+  "physiology_2_cells": 0,
+  "physiology_2_stimuli": 0,
+  "physiology_2_total_spikes_0_550ms": 0,
+  "physiology_2_total_spikes_700_2200ms": 0,
+  "trials_per_cell_presentation": {},
+  "subjects": 406,
+  "subjects_by_cell_class_supp1": {
+   "LHON": 238,
+   "LHLN": 84,
+   "PN": 84
+  },
+  "stimuli": 45,
+  "stimuli_with_cid": 36,
+  "stimuli_by_type": {
+   "molecule": 36,
+   "unresolved": 5,
+   "blank": 4
+  },
+  "molecules": 36,
+  "paper": {
+   "cells_in_physplitdata": 469,
+   "spikes_in_physplitdata": 638602,
+   "core_odour_set": 36,
+   "odours_in_supp1": 45,
+   "max_odours_per_cell": 53,
+   "trials_per_odour": 4
+  },
+  "rows_in_Spikes_rda": 638602,
+  "spike_times_in_Spikes_rda_non_na": 610286
+ },
+ "spot_checks_physiology_1": [
+  {
+   "Stimulus": "PrpnA",
+   "Subject": "nm20130822c1",
+   "table": 23.5,
+   "raw_supp1": 23.5
+  },
+  {
+   "Stimulus": "2PnAc",
+   "Subject": "nm20130927c1",
+   "table": 0.0,
+   "raw_supp1": 0.0
+  },
+  {
+   "Stimulus": "1HxOl",
+   "Subject": "nm20160208c0",
+   "table": 8.25,
+   "raw_supp1": 8.25
+  },
+  {
+   "Stimulus": "PEtAm",
+   "Subject": "nm20130625c2",
+   "table": 1.0,
+   "raw_supp1": 1.0
+  },
+  {
+   "Stimulus": "MetSl",
+   "Subject": "nm20130808c2",
+   "table": 15.0,
+   "raw_supp1": 15.0
+  },
+  {
+   "Stimulus": "EtAmn",
+   "Subject": "nm20130709c0",
+   "table": -14.0,
+   "raw_supp1": -14.0
+  },
+  {
+   "Stimulus": "CiVAc",
+   "Subject": "nm20121128c3",
+   "table": 32.75,
+   "raw_supp1": 32.75
+  },
+  {
+   "Stimulus": "AceAc",
+   "Subject": "nm20130712c1",
+   "table": 0.0,
+   "raw_supp1": 0.0
+  }
+ ],
+ "spot_checks_physiology_2": [],
+ "ranges": {
+  "peak_rate_minus_baseline_Hz": [
+   -14.0,
+   264.5
+  ]
+ },
+ "cid_name_checks": [
+  {
+   "Stimulus": "1HxOl",
+   "source_name": "1-Hexanol",
+   "CAS": "111-27-3",
+   "CID": 8103,
+   "pubchem_name": "1-hexanol",
+   "IUPACName": "hexan-1-ol"
+  },
+  {
+   "Stimulus": "23BTD",
+   "source_name": "2,3-Butanedione",
+   "CAS": "431-03-8",
+   "CID": 650,
+   "pubchem_name": "2,3-butanedione",
+   "IUPACName": "butane-2,3-dione"
+  },
+  {
+   "Stimulus": "2PnAc",
+   "source_name": "2-Phenethyl acetate",
+   "CAS": "103-45-7",
+   "CID": 7654,
+   "pubchem_name": "phenethyl acetate",
+   "IUPACName": "2-phenylethyl acetate"
+  },
+  {
+   "Stimulus": "AcAcd",
+   "source_name": "Acetic acid",
+   "CAS": "64-19-7",
+   "CID": 176,
+   "pubchem_name": "acetic acid",
+   "IUPACName": "acetic acid"
+  },
+  {
+   "Stimulus": "AceAc",
+   "source_name": "Acetoin acetate",
+   "CAS": "4906-24-5",
+   "CID": 521246,
+   "pubchem_name": "acetoin acetate",
+   "IUPACName": "3-oxobutan-2-yl acetate"
+  },
+  {
+   "Stimulus": "Acoin",
+   "source_name": "Acetoin",
+   "CAS": "513-86-0",
+   "CID": 179,
+   "pubchem_name": "acetoin",
+   "IUPACName": "3-hydroxybutan-2-one"
+  },
+  {
+   "Stimulus": "Amnia",
+   "source_name": "Ammonia",
+   "CAS": "7664-41-7",
+   "CID": 222,
+   "pubchem_name": "ammonia",
+   "IUPACName": "azane"
+  },
+  {
+   "Stimulus": "BeZal",
+   "source_name": "Benzaldehyde",
+   "CAS": "100-52-7",
+   "CID": 240,
+   "pubchem_name": "benzaldehyde",
+   "IUPACName": "benzaldehyde"
+  },
+  {
+   "Stimulus": "BtrAc",
+   "source_name": "Butyric acid",
+   "CAS": "107-92-6",
+   "CID": 264,
+   "pubchem_name": "butyric acid",
+   "IUPACName": "butanoic acid"
+  },
+  {
+   "Stimulus": "CO21P",
+   "source_name": "CO2",
+   "CAS": NaN,
+   "CID": 280,
+   "pubchem_name": "carbon dioxide",
+   "IUPACName": "carbon dioxide"
+  },
+  {
+   "Stimulus": "Cdvrn",
+   "source_name": "Cadaverine",
+   "CAS": "462-94-2",
+   "CID": 273,
+   "pubchem_name": "pentane-1,5-diamine",
+   "IUPACName": "pentane-1,5-diamine"
+  },
+  {
+   "Stimulus": "CiVAc",
+   "source_name": "11-cis Vaccenyl Acetate",
+   "CAS": "6186-98-7",
+   "CID": 5363286,
+   "pubchem_name": "cis-vaccenyl acetate",
+   "IUPACName": "[(Z)-octadec-11-enyl] acetate"
+  },
+  {
+   "Stimulus": "E2Hex",
+   "source_name": "trans-2-Hexenal",
+   "CAS": "6728-26-3",
+   "CID": 5281168,
+   "pubchem_name": "trans-2-hexenal",
+   "IUPACName": "(E)-hex-2-enal"
+  },
+  {
+   "Stimulus": "Et3HB",
+   "source_name": "Ethyl 3-hydroxybutyrate",
+   "CAS": "5405-41-4",
+   "CID": 62572,
+   "pubchem_name": "ethyl 3-hydroxybutyrate",
+   "IUPACName": "ethyl 3-hydroxybutanoate"
+  },
+  {
+   "Stimulus": "EtAmn",
+   "source_name": "Ethylamine",
+   "CAS": "75-04-7",
+   "CID": 6341,
+   "pubchem_name": "ethanamine",
+   "IUPACName": "ethanamine"
+  },
+  {
+   "Stimulus": "EtHex",
+   "source_name": "Ethyl hexanoate",
+   "CAS": "123-66-0",
+   "CID": 31265,
+   "pubchem_name": "ethyl hexanoate",
+   "IUPACName": "ethyl hexanoate"
+  },
+  {
+   "Stimulus": "Frnsl",
+   "source_name": "Farnesol",
+   "CAS": "4602-84-0",
+   "CID": 445070,
+   "pubchem_name": "farnesol",
+   "IUPACName": "(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol"
+  },
+  {
+   "Stimulus": "GerAc",
+   "source_name": "Geranyl acetate",
+   "CAS": "105-87-3",
+   "CID": 1549026,
+   "pubchem_name": "geranyl acetate",
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate"
+  },
+  {
+   "Stimulus": "HCL36",
+   "source_name": "HCl",
+   "CAS": "7647-01-0",
+   "CID": 313,
+   "pubchem_name": "hydrochloric acid",
+   "IUPACName": "chlorane"
+  },
+  {
+   "Stimulus": "HexAc",
+   "source_name": "Hexyl acetate",
+   "CAS": "142-92-7",
+   "CID": 8908,
+   "pubchem_name": "hexyl acetate",
+   "IUPACName": "hexyl acetate"
+  },
+  {
+   "Stimulus": "IPenA",
+   "source_name": "Isoamyl acetate",
+   "CAS": "123-92-2",
+   "CID": 31276,
+   "pubchem_name": "isoamyl acetate",
+   "IUPACName": "3-methylbutyl acetate"
+  },
+  {
+   "Stimulus": "Lnlol",
+   "source_name": "Linalool",
+   "CAS": "78-70-6",
+   "CID": 6549,
+   "pubchem_name": "linalool",
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol"
+  },
+  {
+   "Stimulus": "MetSl",
+   "source_name": "Methyl salicylate",
+   "CAS": "119-36-8",
+   "CID": 4133,
+   "pubchem_name": "methyl salicylate",
+   "IUPACName": "methyl 2-hydroxybenzoate"
+  },
+  {
+   "Stimulus": "MtAct",
+   "source_name": "Methyl acetate",
+   "CAS": "79-20-9",
+   "CID": 6584,
+   "pubchem_name": "methyl acetate",
+   "IUPACName": "methyl acetate"
+  },
+  {
+   "Stimulus": "Nonnl",
+   "source_name": "Nonanal",
+   "CAS": "124-19-6",
+   "CID": 31289,
+   "pubchem_name": "nonanal",
+   "IUPACName": "nonanal"
+  },
+  {
+   "Stimulus": "PAcAc",
+   "source_name": "Phenylacetic acid",
+   "CAS": "103-82-2",
+   "CID": 999,
+   "pubchem_name": "phenylacetic acid",
+   "IUPACName": "2-phenylacetic acid"
+  },
+  {
+   "Stimulus": "PAcHd",
+   "source_name": "Phenylacetaldehyde",
+   "CAS": "122-78-1",
+   "CID": 998,
+   "pubchem_name": "phenylacetaldehyde",
+   "IUPACName": "2-phenylacetaldehyde"
+  },
+  {
+   "Stimulus": "PEtAm",
+   "source_name": "Phenethylamine",
+   "CAS": "64-04-0",
+   "CID": 1001,
+   "pubchem_name": "phenethylamine",
+   "IUPACName": "2-phenylethanamine"
+  },
+  {
+   "Stimulus": "PeEtA",
+   "source_name": "Phenethyl alcohol",
+   "CAS": "60-12-8",
+   "CID": 6054,
+   "pubchem_name": "2-phenylethanol",
+   "IUPACName": "2-phenylethanol"
+  },
+  {
+   "Stimulus": "PrpnA",
+   "source_name": "Propionic acid",
+   "CAS": "79-09-4",
+   "CID": 1032,
+   "pubchem_name": "propionic acid",
+   "IUPACName": "propanoic acid"
+  },
+  {
+   "Stimulus": "Prpyl",
+   "source_name": "Propyl acetate",
+   "CAS": "109-60-4",
+   "CID": 7997,
+   "pubchem_name": "propyl acetate",
+   "IUPACName": "propyl acetate"
+  },
+  {
+   "Stimulus": "Ptscn",
+   "source_name": "Putrescine",
+   "CAS": "110-60-1",
+   "CID": 1045,
+   "pubchem_name": "1,4-diaminobutane",
+   "IUPACName": "butane-1,4-diamine"
+  },
+  {
+   "Stimulus": "Pyrdn",
+   "source_name": "Pyridine",
+   "CAS": "110-86-1",
+   "CID": 1049,
+   "pubchem_name": "pyridine",
+   "IUPACName": "pyridine"
+  },
+  {
+   "Stimulus": "Sprdn",
+   "source_name": "Spermidine",
+   "CAS": "124-20-9",
+   "CID": 1102,
+   "pubchem_name": "spermidine",
+   "IUPACName": "N'-(3-aminopropyl)butane-1,4-diamine"
+  },
+  {
+   "Stimulus": "Sprmn",
+   "source_name": "Spermine",
+   "CAS": "71-44-3",
+   "CID": 1103,
+   "pubchem_name": "spermine",
+   "IUPACName": "N,N'-bis(3-aminopropyl)butane-1,4-diamine"
+  },
+  {
+   "Stimulus": "bCitr",
+   "source_name": "β-Citronellol",
+   "CAS": "106-22-9",
+   "CID": 8842,
+   "pubchem_name": "citronellol",
+   "IUPACName": "3,7-dimethyloct-6-en-1-ol"
+  }
+ ]
+}

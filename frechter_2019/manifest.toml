@@ -1,0 +1,61 @@
+# Manifest for Frechter et al., 2019: Drosophila lateral horn neuron and PN whole-cell odour responses
+[source]
+doi = "10.7554/eLife.44590"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550879/"
+title = "Functional and anatomical specificity in a higher olfactory centre"
+authors = "S Frechter, AS Bates, S Tootoonian, MJ Dolan, J Manton, AR Jamasb, J Kohl, D Bock, G Jefferis"
+year = 2019
+tags = "drosophila;electrophysiology;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """\
+Source: eLife article supplementary files (CC-BY-4.0), PMC OA copy at https://pmc-oa-opendata.s3.amazonaws.com/PMC6550879.1/; \
+article licence statement: "This article is distributed under the terms of the Creative Commons Attribution License, which permits \
+unrestricted use and redistribution provided that the original author and source are credited."
+
+physiology_1.csv is the released 406-cell x 45-odour-code summary matrix (supp1) in long form. Value = peak smoothed firing rate \
+minus baseline, Hz: the maximum of a 500 ms sliding-window PSTH (50 ms steps, 4 trials pooled) over windows spanning 0.55-2.40 s \
+after sweep onset minus the mean rate in the two windows spanning 0-0.55 s (valve opens at 0.50 s for 250 ms). This definition is \
+the paper's (Methods: "maximum response in the window 0.55-2.4 s ... baseline spiking rate before odor arrival (calculated for the \
+range 0-0.55 s)") and was verified to reproduce all 17,032 released values exactly from physplitdata::smSpikes (qc_checks.py, \
+qc_report.json; the physplitdata zip is used for this verification only and is not redistributed). Subject metadata from supp1 \
+(cell class, functional cell type) and supp3 (anatomical types of the 141 dye-filled recorded cells). supp3.csv/supp4.zip are \
+swapped relative to the captions in the article XML: supp3.csv is the skeleton metadata, supp4.zip the SWC skeletons (not used). \
+28 of the cells were recorded with an older odour concentration set (PhySplitDB comment "Old Odor Concentration"); the eLife \
+summary includes them and does not mark them.
+
+Per-trial spike data for all 469 recorded cells exist in the R package physplitdata v1.2 (Zenodo 10.5281/zenodo.3235950), but \
+under GPL-3 only; they are not included in this CC-BY part.
+
+Odour identities: the eLife files give only 5-letter codes. Long names come from the authors' code (jefferislab/lhns \
+commit 7638e3d, data-raw/lm/processEPhys.R, odours.long), CAS numbers, solvents and dilution notes from the authors' odour sheet \
+(jefferislab/physplit.analysis commit 498edbc, Shahar_Odors_new.xls); both are GPL-3 repositories and only these factual \
+identifiers are used, written into main.py with comments. Default concentration (paper): 0.2% v/v (2 ul in 1 ml) in mineral oil \
+or water, solids 2 mg/ml, then a 1:8 air dilution (notional 2.5e-4); deviations are quoted verbatim in stimuli.dilution_note. \
+CIDs are from CAS numbers, with the long name as confirming identifier; they agree for every odour except geosmin: CAS \
+16423-19-1 -> CID 15559490 ((+)-geosmin) but name -> CID 29746 ((-)-geosmin), and the CAS is the one usually sold as \
+(+/-)-geosmin, so geosmin (Geosn) is left without a CID (stimuli.cid_note = cas_name_conflict) for reviewer decision. CO2 (code \
+CO21P) has no CAS in the sources and was resolved by the name "carbon dioxide". Unresolved stimuli (no CID): Geosn (above); \
+blanks OilBl, WatBl, ClrBL, ClrB2 (solvent controls); 5OdMx (5-odour blend, composition not released); Vingr (apple cider \
+vinegar); VinGe (vinegar + geosmin blend); FlyFM (not expanded in any source). Putrescine was used as the dihydrochloride salt \
+(spreadsheet note); the CID is the free base given by the CAS number in the sheet.
+"""
+
+[raw]
+"raw/elife-44590-supp1.csv" = "eLife Supplementary file 1 (CC-BY-4.0), downloaded from the PMC OA bucket https://pmc-oa-opendata.s3.amazonaws.com/PMC6550879.1/elife-44590-supp1.csv (md5 aa0c83a88d66395b7520fbdf998dfc53): baseline-subtracted peak spike rate (Hz), 406 cells x 45 odour codes, with group and functional cell type"
+"raw/elife-44590-supp3.csv" = "eLife skeleton metadata (CC-BY-4.0), same bucket (md5 de31c41e3c8e4e5d2a6049626a3cb9df): cell.type, anatomy.group, primary neurite tract per skeleton; DyeFill rows are recorded cells"
+"raw/elife-44590-supp5.csv" = "eLife Supplementary file 5 (CC-BY-4.0), same bucket (md5 f8dee3e0ea64dbc6f23bd55258f6d14b): odour codes and chemical groups (no CAS numbers despite the caption)"
+"raw/physplitdata-v1.2.zip" = { description = "physplitdata R package v1.2 (GPL-3), Zenodo record 3235950 (doi 10.5281/zenodo.3235950); data/Spikes.rda, data/smSpikes.rda, data/PhySplitDB.rda. Not committed (GPL-3); read only by qc_checks.py to verify physiology_1", url = "https://zenodo.org/api/records/3235950/files/jefferislab/physplitdata-v1.2.zip/content", sha256 = "27ad662568702a8c1678656697a838d264e783a42562980271af1b581680540b", size_bytes = 20445499 }
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver; see cids_cache.json)"
+"stimuli.csv" = "Odour codes as used in the recordings -> CID, authors' long name, CAS, solvent, verbatim dilution note, stimulus_type (molecule/blank/unresolved), cid_note, chemical_groups (eLife supp5), in_elife_supp1"
+"subjects.csv" = "One row per recorded cell in supp1 (Subject = physplitdata cell id, e.g. nm20140723c2): species, cell_class (PN/LHLN/LHON) and functional_cell_type (supp1), anatomical_cell_type, anatomy_group, primary_neurite_tract, anatomical_class of dye-filled cells (supp3)"
+"physiology_1.csv" = "Long form, one row per cell x odour tested: Stimulus, Subject, peak_rate_minus_baseline_Hz (see extra for the exact window definition). Trial-averaged (4 trials)"
+
+[code]
+"main.py" = "Processing workflow (pandas only; offline)"
+"extract_physplitdata.py" = "Reader for the physplitdata R objects (rdata==0.11.2 with two documented patches), used by qc_checks.py"
+"qc_checks.py" = "QC: reproduces supp1 from smSpikes, cross-checks per-trial counts, spot checks; writes qc_report.json"
