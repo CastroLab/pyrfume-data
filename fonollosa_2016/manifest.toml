@@ -1,0 +1,39 @@
+# Manifest for Fonollosa et al., 2016: five twin 8-sensor MOX e-nose units, 4 gases x 10 concentrations, 640 recordings (UCI #361)
+[source]
+doi = "10.1016/j.snb.2016.05.089"
+url = "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+title = "Calibration transfer and drift counteraction in chemical sensor arrays using Direct Standardization"
+authors = "J Fonollosa, L Fernandez, A Gutierrez-Galvez, R Huerta, S Marco"
+year = 2016
+tags = "nonbiological;chemosensor;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data release: J Fonollosa (2016) Twin gas sensor arrays [Dataset], UCI Machine Learning Repository #361, doi 10.24432/C5MW3K, donated 2016-05-18. Paper: Sensors and Actuators B: Chemical (2016), doi 10.1016/j.snb.2016.05.089; protocol details from the accepted manuscript (University of Barcelona repository, hdl 2445/115587).
+LICENSE: the UCI page states 'This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.' The donor's description on the same page also says 'The data set can be used exclusively for research purposes. Commercial purposes are fully excluded.' This contradicts CC BY 4.0; recorded here for the maintainer (same situation as vergara_2012). The accepted manuscript itself is CC BY-NC-ND and is NOT redistributed here.
+DESIGN: 5 replicate ('twin') units (boards B1-B5), each with 8 Figaro MOX sensors (channels 0-3 heater 5.65 V, 4-7 heater 5.00 V; models TGS2611, TGS2612, TGS2610, TGS2602 at each voltage). Each unit-day presents 40 conditions (ethanol, ethylene 12.5-125 ppm; CO, methane 25-250 ppm; 10 levels each) in random order. Unit 1 days 4,10,15,21; unit 2 days 1,7,11,16; unit 3 days 2,8,14,17; unit 4 days 3,9; unit 5 days 18,22 -> 16 unit-days x 40 = 640 recordings. Each recording is 600 s at 100 Hz: 50 s air baseline, 100 s gas exposure, 450 s clean-air purge (paper Sec. 2.3). Total flow 400 ml/min of dry air via mass flow controllers; gas cylinders 1000 ppm (CO, methane), 500 ppm (ethylene, ethanol) (paper Sec. 2.2). The file repetition index R1..R4 almost certainly corresponds to the unit's 1st..4th test day, but neither source states that mapping, so no day is assigned per trial (subjects.csv carries the board's test days).
+SUBJECTS: one subject per physical sensor, Subject = B<board>_CH<channel> (40). Stimuli: gas x concentration (40), Stimulus = source file code G<gas>_F<level x 10>.
+UNITS: UCI 'Variable Information' gives time in s and sensor resistance in kOhm (the paper text speaks of 'conductivity'; the values decrease on exposure to these reducing gases, consistent with resistance). Values are released with 2 decimals.
+COMMITTED vs REMOTE: the raw zip (204,012,393 B; 640 text files, 2.77 GB unpacked, 384 M sensor samples) stays at UCI (url+sha256 in [raw]); main.py downloads and verifies it if absent. Committed: (a) physiology_1.csv, per-recording x sensor features; (b) physiology_2.csv, a 1 Hz downsampled time series of every recording and channel (the paper itself downsampled to 0.5 Hz for modelling); (c) trials.csv with per-recording acquisition diagnostics. Nothing is truncated: every recording and channel is represented in both tables.
+FEATURE DEFINITIONS (physiology_1.csv; windows half-open on the source time stamp t, in s): R0_baseline_kOhm = mean R over 0 <= t < 50; Rss_exposure_kOhm = mean R over 140 <= t < 150 (last 10 s of the exposure); Rmin_exposure_kOhm = minimum R over 50 <= t < 150 (exact source value); Rend_kOhm = mean R over 590 <= t < 600; Rss_over_R0 = Rss/R0; Rmin_over_R0 = Rmin/R0. Means are computed exactly from the 2-decimal source values and rounded half-to-even to 4 decimals (kOhm) and ratios to 6 decimals. physiology_2.csv: R_kOhm_ch<N> = mean of all samples with time_s <= t < time_s+1 (time_s = 0..599), exact, rounded half-to-even to 3 decimals; n_samples = samples in the bin; the <= 1 sample per file stamped t = 600.00 is not binned. Column R_kOhm_ch<N> of a row belongs to Subject B<board>_CH<N> where board is the Trial's board (documented wide form, natively wide in the source).
+ACQUISITION QUIRKS (kept, not corrected; counted in trials.csv): only 139 of 640 files hold exactly 60,000 samples; the rest hold 19,289-60,001 (dropped samples, counted as n_steps_gt_0p01s; 19 files < 55,000, worst B5_GMe_F050_R1 with 19,289), and 466 files contain repeated or decreasing time stamps (n_nonincreasing_timestamps). Samples are binned by their time stamp regardless of order. Every 1 s bin contains at least 1 sample (3,047 of 384,000 bins have < 50; max 101 because of duplicated stamps); per-window sample counts are in trials.csv so users can filter.
+PAPER EXCLUSION: paper Sec. 4.3 discarded the methane recordings of unit 5 ('acquisition issues resulted in corrupted signals'). They are kept and flagged paper_excluded_corrupted=True (20 recordings) in trials.csv and physiology_1.csv; they are not visibly abnormal at 1 Hz, so users should decide.
+RELEVANCE: analytes are ethanol, ethylene (volatile organics) and carbon monoxide, methane (odourless gases).
+OVERLAPS: none known; no other UCI or pyrfume candidate re-releases these recordings."""
+
+[raw]
+"uci361_twin_gas_sensor_arrays.zip" = { description = "Exact UCI #361 zip (renamed only): data1/B<board>_G<gas>_F<level>_R<rep>.txt, 640 whitespace-separated text files, columns time_s and resistance (kOhm) of channels 0-7 at 100 Hz", url = "https://archive.ics.uci.edu/static/public/361/twin+gas+sensor+arrays.zip", sha256 = "e8801de3a98d3db2b48fccf0be4d681879a1441f5732ac6fbee1c48a05b49167", size_bytes = 204012393 }
+
+[processed]
+"molecules.csv" = "The 4 analytes (PubChem, offline bulk resolver)"
+"stimuli.csv" = "40 stimuli: Stimulus (source code G<gas>_F<code>), CID, name, concentration_ppmv, level 1-10, diluent, cylinder_concentration_ppmv, source codes"
+"subjects.csv" = "40 sensors: Subject B<board>_CH<channel>, board, channel, Figaro model, technology, heater_voltage_V, board_test_days"
+"trials.csv" = "640 recordings: Trial (source file stem), Stimulus, board, repetition, source_file, sample counts per window, timestamp diagnostics, paper_excluded_corrupted"
+"physiology_1.csv" = "Long form, one row per recording x sensor (5,120): Stimulus, Subject, Trial, board, channel, repetition, R0_baseline_kOhm, Rss_exposure_kOhm, Rmin_exposure_kOhm, Rend_kOhm, Rss_over_R0, Rmin_over_R0, paper_excluded_corrupted (definitions in extra)"
+"physiology_2.csv" = "1 Hz downsampled resistance time series, documented wide form, one row per recording x second (384,000): Stimulus, Trial, time_s, n_samples, R_kOhm_ch0..R_kOhm_ch7 (definitions in extra)"
+
+[code]
+"main.py" = "Processing workflow: raw zip -> all processed tables (exact integer arithmetic, offline)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "QC: counts vs UCI/paper and random values re-derived from raw; writes qc_report.json"

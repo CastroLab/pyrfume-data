@@ -1,0 +1,5 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+281,28.01,[C-]#[O+],carbon monoxide,carbon monoxide
+297,16.04,C,methane,methane
+702,46.07,CCO,ethanol,ethanol
+6325,28.05,C=C,ethene,ethylene
