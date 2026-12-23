@@ -1,0 +1,45 @@
+# Manifest for Menini et al., 2024: Odeuropa multilingual benchmark of olfactory information in historical texts (7 languages, 1620-1925)
+[source]
+doi = "10.5281/zenodo.10599951"
+url = "https://zenodo.org/records/10599951"
+title = "Odeuropa multilingual benchmark with olfactory information"
+authors = "S Menini, S Tonelli, T Paccosi, P Lisena, M van Erp, I Leemans, R Troncy, I Novalija"
+year = 2024
+tags = "human;odorCharacter;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/10599951"
+license_class = "open"
+accessed = 2026-12-23
+extra = """TEXT-ANNOTATION DATASET, NO PHYSICAL ODOR STIMULUS (accepted under the round-2 permissive scope rule). The 'stimuli' are the 12 span types of the Odeuropa FrameNet-like olfactory annotation scheme (Tonelli & Menini 2021, 'FrameNet-like Annotation of Olfactory Information in Texts', LaTeCH-CLfL 2021): Smell_Word (the lexical unit that evokes the smell frame) and the frame elements Smell_Source, Odour_Carrier, Quality, Perceiver, Evoked_Odorant, Effect, Circumstances, Location, Time, Creator, plus 'Unlabeled' (span with no label value, '*' in the source). stimuli.csv has stimulus_type = 'annotated text span type'. The measurements are the annotated spans (behavior_1.csv) and the links between them (behavior_2.csv); the 'perceivers' are the people described in historical texts, not experimental subjects, so there is no subjects.csv. \
+Registry lead was 'tonelli_2021' (the annotation-guidelines paper). The data release is the Zenodo record above (first creator Menini, published 2024-01-31; identical files on github.com/Odeuropa/benchmarks_and_corpora, LICENSE.md CC-BY-4.0), so the archive is named menini_2024. \
+Raw files: the 7 language zips (each holds webanno.zip = WebAnno TSV 3.3 annotations and source.zip = the full historical texts) are remote [raw] entries on Zenodo, not committed, because they mostly contain full texts; main.py downloads them to ~/.cache/pyrfume-data/menini_2024 (or $PYRFUME_RAW_CACHE) and checks sha256. Only the annotated span strings are written to the processed tables. 'Documents in Benchmark.xlsx' (document metadata: genre, year, place, author, title, source link) is committed unchanged; it is not joined automatically because its identifiers do not map 1:1 to the passage files (e.g. NL has 69 documents split into 5,356 passage files). \
+Documents: 8,046 annotation files (texts or 'potentially smelly passages'), 2,568 with at least one span; files without any span layer (mostly NL and Latin passages) are kept in documents.csv with n_spans = 0. One SL file, 'jsi_annotator1.xmi', is an exact annotator copy of 'Si-Hous-1844-NUKP14041-11.txt' (same 31 spans) and is dropped in main.py. The emotion layer present in 13 files (webanno.custom.Emotions) is not exported. \
+Counts: 33,032 spans and 25,188 relations. They do not reproduce the README table except for Latin smell words (1,199 = 1,199); e.g. README DE smell words 2,659 vs 1,454 spans in the released files. The released files are byte-identical on GitHub and Zenodo, so the README table presumably counts a different annotation state; see qc_report.json. Every span text was checked against the plain text at its character offsets (33,032 / 33,032 match)."""
+
+[raw]
+"Documents in Benchmark.xlsx" = "Document metadata per language sheet (Genre, Document Identifier, Year, Place, Author, Title, links), unchanged from Zenodo record 10599951"
+"DE.zip" = { description = "German: DE/webanno.zip (WebAnno TSV 3.3 annotations) + DE/source.zip (texts)", url = "https://zenodo.org/api/records/10599951/files/DE.zip/content", sha256 = "87b1c1a70fb724c8875d20d71a36c8018de261120b1ae9343a79b1b510a24e3e", size_bytes = 5413529 }
+"EN.zip" = { description = "English: EN/webanno.zip + EN/source.zip", url = "https://zenodo.org/api/records/10599951/files/EN.zip/content", sha256 = "697fcf33bac9ffcd7e3c4b988dc828219d1ba39e403404f54d1d6b34355843b6", size_bytes = 1999466 }
+"FR.zip" = { description = "French: FR/webanno.zip + FR/source.zip", url = "https://zenodo.org/api/records/10599951/files/FR.zip/content", sha256 = "18f19db541776762e02635a83769fee36ef0a3caae01d07178c1d0155504d90f", size_bytes = 809999 }
+"IT.zip" = { description = "Italian: IT/webanno.zip + IT/source.zip", url = "https://zenodo.org/api/records/10599951/files/IT.zip/content", sha256 = "7e7f0cb818a23bcbb6714bf0142a3d36860b71cebf5cb3fd567b4f4c71f0b3ee", size_bytes = 5051316 }
+"Latin.zip" = { description = "Latin: Latin/webanno.zip + Latin/source.zip", url = "https://zenodo.org/api/records/10599951/files/Latin.zip/content", sha256 = "b197b931a954224d779d3f8f5a186e648ac550666f2387b084f5522e4554eaf0", size_bytes = 11348086 }
+"NL.zip" = { description = "Dutch: NL/webanno.zip + NL/source.zip", url = "https://zenodo.org/api/records/10599951/files/NL.zip/content", sha256 = "2e3f2be56453a9806e03fb364af0bfc3423a11f2c5a1b46c900b67f75cd3b1c7", size_bytes = 28541064 }
+"SL.zip" = { description = "Slovenian: SL/webanno.zip + SL/source.zip", url = "https://zenodo.org/api/records/10599951/files/SL.zip/content", sha256 = "65fe2c82b432e504e796f599cf388aab7d5aa223ee9ac373ccf0fbc860519a9c", size_bytes = 6227057 }
+
+[processed]
+"stimuli.csv" = "12 annotation span types: Stimulus (label as in the source, e.g. Smell_Source), name, annotation_level (smell word | frame element | unlabeled span), stimulus_type ('annotated text span type'), description (paraphrase of the guideline definition), n_spans"
+"documents.csv" = "8,046 annotated files: document (<lang>-<nnnn>, sorted by file name within language), language (ISO 639-1: de en fr it la nl sl), source_zip, source_file (file name in webanno.zip, UTF-8/NFC), n_spans"
+"behavior_1.csv" = "One row per annotated span (33,032): Stimulus (span type), span_id (<document>-<nnnn>, ordered by offset), document, language, char_begin, char_end (character offsets in the source text, end exclusive), text (span surface text rebuilt from its tokens), linked_smell_words (';'-separated span_ids of Smell_Word spans this span is related to; blank for smell words and unlinked spans)"
+"behavior_2.csv" = "One row per relation between two spans (25,188): StimulusA / StimulusB (span types of governor / dependent), governor_span, dependent_span (span_ids in behavior_1.csv), relation_label (lowercase: relation | anaphoric | same_span; blank when the source label is '*', i.e. the default frame-element link), raw_relation_label"
+
+[code]
+"main.py" = "Processing workflow: downloads/verifies the Zenodo zips, parses WebAnno TSV 3.3 span and relation layers (offline, no PubChem)"
+"qc.py" = "QC checks incl. offset check of every span against source.zip texts; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 12
+n_molecules = 0
+n_rows = 58220
+unresolved_stimuli = 0
+notes = "No molecular stimuli: stimuli are annotation span types of a text corpus. n_rows = spans (33,032) + relations (25,188)."

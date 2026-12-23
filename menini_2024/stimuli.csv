@@ -1,0 +1,13 @@
+Stimulus,name,annotation_level,stimulus_type,description,n_spans
+Smell_Word,smell word,smell word,annotated text span type,"Lexical unit evoking the olfactory frame (e.g. smell, odour, stink, fragrant)",9265
+Smell_Source,smell source,frame element,annotated text span type,"Person, object or place that emits the smell",8642
+Odour_Carrier,odour carrier,frame element,annotated text span type,"Medium or carrier through which the smell is conveyed (e.g. air, smoke, breath)",1632
+Quality,quality,frame element,annotated text span type,"Quality or character attributed to the smell (e.g. sweet, offensive)",5757
+Perceiver,perceiver,frame element,annotated text span type,Who perceives the smell,1726
+Evoked_Odorant,evoked odorant,frame element,annotated text span type,Object or smell evoked or compared to (e.g. 'smells like roses'),1000
+Effect,effect,frame element,annotated text span type,Effect of the smell on the perceiver or on the world,1251
+Circumstances,circumstances,frame element,annotated text span type,Circumstances in which the smell is perceived,1522
+Location,location,frame element,annotated text span type,Place where the smell event occurs,1449
+Time,time,frame element,annotated text span type,Time of the smell event,708
+Creator,creator,frame element,annotated text span type,Person or agent that creates the smell (e.g. a perfumer),38
+Unlabeled,unlabeled,unlabeled span,annotated text span type,Span created in the custom.Span layer with no label value ('*' in the source),42

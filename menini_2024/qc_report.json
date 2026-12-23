@@ -1,0 +1,91 @@
+{
+ "all_pass": true,
+ "archive": "menini_2024",
+ "checks": [
+  {
+   "check": "span ids unique",
+   "detail": "33032 spans",
+   "pass": true
+  },
+  {
+   "check": "relation endpoints exist",
+   "detail": "25188 relations",
+   "pass": true
+  },
+  {
+   "check": "relation labels consistent with span labels",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "stimuli n_spans equals span counts",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "documents n_spans equals span counts",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "offsets valid",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "no empty span text",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "span text equals source text at offsets (>= 99%)",
+   "detail": "33032/33032 match (1.0000); 0 spans in documents without a plain-text file; mismatches e.g. []",
+   "pass": true
+  }
+ ],
+ "observations": [
+  {
+   "archive": {
+    "de": 1454,
+    "en": 1435,
+    "fr": 629,
+    "it": 1179,
+    "la": 1199,
+    "nl": 1694,
+    "sl": 1675
+   },
+   "note": "Latin matches exactly; other languages have fewer spans in the released WebAnno files than the README table (the README table likely counts an earlier or larger annotation state). Files are byte-identical on GitHub and Zenodo.",
+   "observation": "README 'Smell words' vs archive Smell_Word spans per language",
+   "readme": {
+    "de": 2659,
+    "en": 1530,
+    "fr": 845,
+    "it": 1254,
+    "la": 1199,
+    "nl": 1788,
+    "sl": 1973
+   }
+  },
+  {
+   "archive": {
+    "de": 4012,
+    "en": 3884,
+    "fr": 1722,
+    "it": 2440,
+    "la": 2805,
+    "nl": 4793,
+    "sl": 4069
+   },
+   "observation": "README 'Total FEs' vs archive frame-element spans per language",
+   "readme": {
+    "de": 5885,
+    "en": 4023,
+    "fr": 1876,
+    "it": 2664,
+    "la": 2278,
+    "nl": 4962,
+    "sl": 4445
+   }
+  }
+ ]
+}
