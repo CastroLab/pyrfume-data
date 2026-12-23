@@ -1,0 +1,62 @@
+Stimulus,CID,source_cid,name,odor_sets,concentration_ppm_vapor,solvent
+180,180,180,propan-2-one,tiled,100,dipropylene glycol
+261,261,261,butanal,tiled,100,dipropylene glycol
+264,264,264,butanoic acid,tiled,100,dipropylene glycol
+379,379,379,octanoic acid,tiled,100,dipropylene glycol
+454,454,454,octanal,tiled,100,dipropylene glycol
+527,527,527,propanal,tiled,100,dipropylene glycol
+798,798,798,indole,global,100,dipropylene glycol
+1032,1032,1032,propanoic acid,tiled,100,dipropylene glycol
+1045,1045,1045,putrescine,global,100,dipropylene glycol
+1127,1127,1127,tetrahydrothiophene,global,100,dipropylene glycol
+2346,2346,2346,benzyl-isothiocyanate,global,100,dipropylene glycol
+6115,6115,6115,aniline,global,100,dipropylene glycol
+6569,6569,6569,butan-2-one,tiled,100,dipropylene glycol
+7662,7662,7662,3-phenyl-propyl-isobutyrate,clustered;global,100,dipropylene glycol
+7895,7895,7895,pentan-2-one,tiled,100,dipropylene glycol
+7976,7976,7976,2-methylpyrazine,global,100,dipropylene glycol
+7991,7991,7991,pentanoic acid,tiled,100,dipropylene glycol
+7997,7997,7997,propyl acetate,tiled,100,dipropylene glycol
+8051,8051,8051,heptan-2-one,tiled,100,dipropylene glycol
+8063,8063,8063,pentanal,tiled,100,dipropylene glycol
+8093,8093,8093,octan-2-one,tiled,100,dipropylene glycol
+8094,8094,8094,heptanoic acid,tiled,100,dipropylene glycol
+8118,8118,8118,dipropyl-sulfide,clustered,100,dipropylene glycol
+8130,8130,8130,heptanal,tiled,100,dipropylene glycol
+8186,8186,8186,undecanal,clustered;global,100,dipropylene glycol
+8187,8187,8187,undecylenic-aldehyde,clustered,100,dipropylene glycol
+8405,8405,8405,isoquinoline,global,100,dipropylene glycol
+8697,8697,8697,2-ethyl-hexanoic-acid,clustered,100,dipropylene glycol
+8792,8792,8792,phenethyl-iso-valerate,clustered,100,dipropylene glycol
+8815,8815,8815,4-Allylanisole,global,100,dipropylene glycol
+8857,8857,8857,ethyl acetate,tiled,100,dipropylene glycol
+8892,8892,8892,hexanoic acid,tiled,100,dipropylene glycol
+8908,8908,8908,hexyl acetate,tiled,100,dipropylene glycol
+11002,11002,11002,butyl-sulfide,clustered,100,dipropylene glycol
+11583,11583,11583,hexan-2-one,tiled,100,dipropylene glycol
+11902,11902,11902,methyl-2-furoate,clustered;global,100,dipropylene glycol
+12097,12097,12097,5-methyl-furfural,clustered,100,dipropylene glycol
+12348,12348,12348,pentyl acetate,tiled,100,dipropylene glycol
+12813,12813,12813,gamma-decalactone,global,100,dipropylene glycol
+13233,13233,13233,trithioacetone,global,100,dipropylene glycol
+14475,14475,14475,2-methyl-heptanoic-acid,clustered,100,dipropylene glycol
+14514,14514,14514,2-acetyl-5-methyl-furan,clustered,100,dipropylene glycol
+14525,14525,14525,fenchone,clustered,100,dipropylene glycol
+17356,17356,17356,dicyclohexyl-disulfide,global,100,dipropylene glycol
+26808,26808,26808,"2,3,5-trimethylpyrazine",global,100,dipropylene glycol
+31272,31272,31272,butyl acetate,tiled,100,dipropylene glycol
+62089,62089,62089,4-methyl-octanoic-acid,clustered,100,dipropylene glycol
+62842,,62842,linalool,global,100,dipropylene glycol
+69201,69201,69201,ethyl-3-furoate,clustered,100,dipropylene glycol
+98781,,98781,allyl-sulfide,clustered,100,dipropylene glycol
+106441,106441,106441,2-methoxy-6-isopropylpyrazine,global,100,dipropylene glycol
+109332,109332,109332,isothiocineole,global,100,dipropylene glycol
+159055,159055,159055,R-camphor,clustered;global,100,dipropylene glycol
+228987,228987,228987,lillial,global,100,dipropylene glycol
+444294,444294,444294,S-camphor,clustered,100,dipropylene glycol
+519793,519793,519793,4-methyl-thio-butanol,clustered;global,100,dipropylene glycol
+576240,576240,576240,2-phenyl-propyl-isobutyrate,clustered,100,dipropylene glycol
+5283356,5283356,5283356,trans-2-undecenal,clustered,100,dipropylene glycol
+6008212,6008212,6008212,1-ethylhexyl-tiglate,global,100,dipropylene glycol
+6436710,6436710,6436710,cis-8-undecenal,clustered,100,dipropylene glycol
+6999957,6999957,6999957,R-citronellic-acid,clustered,100,dipropylene glycol

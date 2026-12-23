@@ -1,0 +1,41 @@
+# Manifest for Pashkovski et al., 2020: two-photon imaging of mouse piriform cortex (L2/L3) neurons and olfactory-bulb axon boutons, 3 odor sets x 22 odorants
+[source]
+doi = "10.1038/s41586-020-2451-1"
+url = "https://zenodo.org/records/7754362"
+title = "Structure and flexibility in cortical representations of odour space"
+authors = "SL Pashkovski, G Iurilli, D Brann, D Chicharro, K Drummey, KM Franks, S Panzeri, SR Datta"
+year = 2020
+tags = "mouse;imaging;piriform;olfactoryBulb;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/api/records/7754362"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: Zenodo 10.5281/zenodo.7754362 (Pashkovski SL, Datta SR, 2023; license cc-by-4.0). Odor table: data/odor_sets_with_cids.csv from github.com/dattalab/cortical-representations-odour-space (MIT; see LICENSE).
+Stimuli: 61 unique odorants (3 odor sets x 22 = 66 slots; 5 molecules are shared by the global and clustered sets: R-camphor, undecanal, 3-phenylpropyl isobutyrate, methyl 2-furoate, 4-(methylthio)butanol). Stimulus = the authors' PubChem CID (kept as source_cid). 59 resolve. 2 are UNRESOLVED because the source CID and the source name are different PubChem compounds and no third identifier is given: source CID 62842 is 3,7-dimethyloct-6-en-1-yn-3-ol (dehydrolinalool) but the name is "linalool" (PubChem 6549); source CID 98781 is allyl propyl sulfide but the name is "allyl-sulfide" (= diallyl sulfide, PubChem 11617). Their responses are kept under Stimulus 62842 / 98781 with CID blank. Odors were diluted in dipropylene glycol by vapour pressure to a nominal 100 ppm at the exit port (paper Methods); concentration_ppm_vapor is that nominal value.
+Subjects: one row per ROI (PCx L2/L3 soma or OB mitral/tufted-cell axon bouton imaged in PCx L1a) from the authors' pseudopopulations: auROC-responsive ROIs pooled across mice (global, clustered, tiled: 3 mice each; boutons: 6 mice; TeLC: Emx1-IRES-Cre mice expressing tetanus toxin light chain in PCx). Mouse identity per ROI is not in the release. Subject IDs are <dataset>_<h5 row index>; ROIs in different datasets are distinct recordings.
+Measurements: physiology_1.csv, long form, one row per ROI x odor: response_zscore_dF_F0 = mean over the n_trials (subjects.csv) presentations of the released per-trial value (h5 axis 0). The released values are odor-evoked responses described in the paper as z-scored dF/F0; they are NOT additionally z-scored across odors per ROI (the paper does that step inside its analyses). The exact baseline/window of the normalization is not documented in the data release. Per-trial values remain in the committed raw pseudopopulations.h5 (shape trials x ROIs x odors).
+Odor axis order: the h5 odor axis follows the row order of odor_sets_with_cids.csv within each odor set, as assumed by the authors' notebook (no odor labels are stored in the h5); supported by within-functional-group correlation structure in the tiled set (qc_report.json).
+Excluded: h5 key 'Model' (72914 simulated random-network PCx units, not a measurement). Not in the release: passive odor-exposure experiment, chemical_descriptors.h5 (77 MB Dragon descriptors, not needed; available on the same Zenodo record)."""
+
+[raw]
+"pseudopopulations.h5" = "Zenodo 10.5281/zenodo.7754362 file pseudopopulations.h5 as downloaded (md5 ca40666269773b75150dbc66263ea832, sha256 2bbfc79030099178cbc9d9b13bb4ecd8adf8ad2276ac5be9f512b1339b115a08); group 'pseudopopulations' with 10 arrays (trials x ROIs x 22 odors)"
+"odor_sets_with_cids.csv" = "Odor set membership, PubChem CID and name for the 66 odor slots, as downloaded from https://raw.githubusercontent.com/dattalab/cortical-representations-odour-space/main/data/odor_sets_with_cids.csv (MIT)"
+
+[processed]
+"molecules.csv" = "59 resolved odorant molecules (PubChem, offline bulk resolver)"
+"stimuli.csv" = "Stimulus (= source CID), CID (resolved; blank for 2 conflicting stimuli), source_cid, name as in source, odor_sets (';'-joined), concentration_ppm_vapor (nominal, at exit port), solvent"
+"subjects.csv" = "One row per ROI: dataset (h5 key), odor_set, region, layer, roi_type, manipulation (none|TeLC), species, n_trials averaged, h5_index (row in the h5 ROI axis)"
+"physiology_1.csv" = "Trial-averaged responses, long form: Stimulus, Subject, response_zscore_dF_F0"
+
+[code]
+"main.py" = "Processing workflow (offline; needs h5py, numpy, pandas)"
+"build_cids_cache.py" = "Builds cids_cache.json from the source CIDs with tools/pubchem_bulk.py, with a name cross-check"
+"qc.py" = "Writes qc_report.json: counts vs paper, raw spot checks, CID checks, odor-axis order check"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 61
+n_molecules = 59
+n_rows = 170962
+unresolved_stimuli = 2
+notes = "2 stimuli unresolved (source CID vs source name conflict: 62842 'linalool', 98781 'allyl-sulfide'); 7771 ROIs; h5 'Model' (simulation) excluded"
