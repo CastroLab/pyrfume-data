@@ -1,0 +1,402 @@
+{
+ "archive": "woggon_2024",
+ "n_checks": 19,
+ "n_pass": 19,
+ "checks": [
+  {
+   "check": "n_stimuli_60_30f_30m",
+   "pass": true,
+   "detail": {
+    "female": 30,
+    "male": 30
+   }
+  },
+  {
+   "check": "n_raters_40",
+   "pass": true,
+   "detail": {
+    "female": 24,
+    "male": 16
+   }
+  },
+  {
+   "check": "behavior_rows_1200",
+   "pass": true,
+   "detail": "60 donors x 10 raters x 2 runs = 40 raters x 15 glasses x 2 runs"
+  },
+  {
+   "check": "each_donor_10_raters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "each_rater_15_donors_2_runs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "rater_glass_unique",
+   "pass": true,
+   "detail": "each rater x glass is one donor"
+  },
+  {
+   "check": "missing_kept_blank",
+   "pass": true,
+   "detail": "3 blank rating(s) in complete_data.csv"
+  },
+  {
+   "check": "range_0_100",
+   "pass": true,
+   "detail": "min 0.0, max 100.0"
+  },
+  {
+   "check": "link_methods",
+   "pass": true,
+   "detail": {
+    "exact": 592,
+    "one_value_differs": 7,
+    "elimination": 1
+   }
+  },
+  {
+   "check": "rater_sex_matches_ICC_Sex_file",
+   "pass": true,
+   "detail": "number of ratings per donor x rater sex equal in all 360 donor x sex x scale cells"
+  },
+  {
+   "check": "ICC_Sex_file_value_agreement",
+   "pass": true,
+   "detail": {
+    "n_values_compared": 3600,
+    "n_differ": 24,
+    "differences": [
+     {
+      "donor": "vp04",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 9,
+      "ICC_Sex_file": 21.0,
+      "archived": 81.0
+     },
+     {
+      "donor": "vp05",
+      "rater_sex": "female",
+      "scale": "pleasantness_0_100",
+      "position": 2,
+      "ICC_Sex_file": 68.0,
+      "archived": 69.0
+     },
+     {
+      "donor": "vp08",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 9,
+      "ICC_Sex_file": 60.0,
+      "archived": 61.0
+     },
+     {
+      "donor": "vp09",
+      "rater_sex": "male",
+      "scale": "pleasantness_0_100",
+      "position": 4,
+      "ICC_Sex_file": 14.0,
+      "archived": 20.0
+     },
+     {
+      "donor": "vp09",
+      "rater_sex": "male",
+      "scale": "stress_0_100",
+      "position": 3,
+      "ICC_Sex_file": 26.0,
+      "archived": 58.0
+     },
+     {
+      "donor": "vp09",
+      "rater_sex": "male",
+      "scale": "stress_0_100",
+      "position": 4,
+      "ICC_Sex_file": 37.0,
+      "archived": 35.0
+     },
+     {
+      "donor": "vp18",
+      "rater_sex": "female",
+      "scale": "pleasantness_0_100",
+      "position": 10,
+      "ICC_Sex_file": 61.0,
+      "archived": 62.0
+     },
+     {
+      "donor": "vp20",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 3,
+      "ICC_Sex_file": 59.0,
+      "archived": 71.0
+     },
+     {
+      "donor": "vp20",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 4,
+      "ICC_Sex_file": 51.0,
+      "archived": 55.0
+     },
+     {
+      "donor": "vp20",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 6,
+      "ICC_Sex_file": 79.0,
+      "archived": 96.0
+     },
+     {
+      "donor": "vp22",
+      "rater_sex": "male",
+      "scale": "pleasantness_0_100",
+      "position": 5,
+      "ICC_Sex_file": 63.0,
+      "archived": 62.0
+     },
+     {
+      "donor": "vp23",
+      "rater_sex": "male",
+      "scale": "intensity_0_100",
+      "position": 9,
+      "ICC_Sex_file": 83.0,
+      "archived": 84.0
+     },
+     {
+      "donor": "vp24",
+      "rater_sex": "female",
+      "scale": "intensity_0_100",
+      "position": 3,
+      "ICC_Sex_file": 83.0,
+      "archived": 84.0
+     },
+     {
+      "donor": "vp29",
+      "rater_sex": "female",
+      "scale": "intensity_0_100",
+      "position": 8,
+      "ICC_Sex_file": 5.0,
+      "archived": 95.0
+     },
+     {
+      "donor": "vp31",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 3,
+      "ICC_Sex_file": 2.0,
+      "archived": 8.0
+     },
+     {
+      "donor": "vp43",
+      "rater_sex": "male",
+      "scale": "stress_0_100",
+      "position": 1,
+      "ICC_Sex_file": 75.0,
+      "archived": 76.0
+     },
+     {
+      "donor": "vp45",
+      "rater_sex": "male",
+      "scale": "pleasantness_0_100",
+      "position": 8,
+      "ICC_Sex_file": 54.0,
+      "archived": 64.0
+     },
+     {
+      "donor": "vp47",
+      "rater_sex": "female",
+      "scale": "stress_0_100",
+      "position": 5,
+      "ICC_Sex_file": 95.0,
+      "archived": 96.0
+     },
+     {
+      "donor": "vp50",
+      "rater_sex": "male",
+      "scale": "stress_0_100",
+      "position": 5,
+      "ICC_Sex_file": 0.0,
+      "archived": 9.0
+     },
+     {
+      "donor": "vp50",
+      "rater_sex": "male",
+      "scale": "stress_0_100",
+      "position": 6,
+      "ICC_Sex_file": 9.0,
+      "archived": 0.0
+     },
+     {
+      "donor": "vp54",
+      "rater_sex": "male",
+      "scale": "intensity_0_100",
+      "position": 2,
+      "ICC_Sex_file": 35.0,
+      "archived": 80.0
+     },
+     {
+      "donor": "vp54",
+      "rater_sex": "male",
+      "scale": "pleasantness_0_100",
+      "position": 2,
+      "ICC_Sex_file": 41.0,
+      "archived": 12.0
+     },
+     {
+      "donor": "vp54",
+      "rater_sex": "male",
+      "scale": "stress_0_100",
+      "position": 2,
+      "ICC_Sex_file": 51.0,
+      "archived": 88.0
+     },
+     {
+      "donor": "vp55",
+      "rater_sex": "male",
+      "scale": "pleasantness_0_100",
+      "position": 6,
+      "ICC_Sex_file": 40.0,
+      "archived": 50.0
+     }
+    ]
+   }
+  },
+  {
+   "check": "retest_file_agreement",
+   "pass": true,
+   "detail": {
+    "n_values_compared": 3600,
+    "n_differ": 10,
+    "differences": [
+     {
+      "rater": 10,
+      "glass": 13,
+      "scale": "stress_0_100",
+      "run": 2,
+      "retest_file": 79.0,
+      "complete_data (archived)": 96.0
+     },
+     {
+      "rater": 13,
+      "glass": 14,
+      "scale": "pleasantness_0_100",
+      "run": 2,
+      "retest_file": 61.0,
+      "complete_data (archived)": 62.0
+     },
+     {
+      "rater": 20,
+      "glass": 6,
+      "scale": "intensity_0_100",
+      "run": 2,
+      "retest_file": 35.0,
+      "complete_data (archived)": 80.0
+     },
+     {
+      "rater": 20,
+      "glass": 6,
+      "scale": "pleasantness_0_100",
+      "run": 2,
+      "retest_file": 41.0,
+      "complete_data (archived)": 12.0
+     },
+     {
+      "rater": 20,
+      "glass": 6,
+      "scale": "stress_0_100",
+      "run": 2,
+      "retest_file": 51.0,
+      "complete_data (archived)": 88.0
+     },
+     {
+      "rater": 22,
+      "glass": 10,
+      "scale": "pleasantness_0_100",
+      "run": 1,
+      "retest_file": 63.0,
+      "complete_data (archived)": 62.0
+     },
+     {
+      "rater": 36,
+      "glass": 7,
+      "scale": "stress_0_100",
+      "run": 1,
+      "retest_file": 60.0,
+      "complete_data (archived)": 61.0
+     },
+     {
+      "rater": 36,
+      "glass": 10,
+      "scale": "stress_0_100",
+      "run": 1,
+      "retest_file": 21.0,
+      "complete_data (archived)": 81.0
+     },
+     {
+      "rater": 39,
+      "glass": 4,
+      "scale": "pleasantness_0_100",
+      "run": 2,
+      "retest_file": 40.0,
+      "complete_data (archived)": 50.0
+     },
+     {
+      "rater": 40,
+      "glass": 1,
+      "scale": "pleasantness_0_100",
+      "run": 2,
+      "retest_file": 54.0,
+      "complete_data (archived)": 64.0
+     }
+    ]
+   }
+  },
+  {
+   "check": "flags_retest_rows_8",
+   "pass": true,
+   "detail": {
+    "": 1179,
+    "data_ICC_Sex": 13,
+    "data_retestreliability;data_ICC_Sex": 8
+   }
+  },
+  {
+   "check": "elimination_link_corroborated",
+   "pass": true,
+   "detail": "vp54 / rater 20 glass 6: run-1 values identical in all three files; run-2 values differ in complete_data.csv only (data_ICC_Sex.csv agrees with data_retestreliability.csv: 35/41/51)"
+  },
+  {
+   "check": "spot_check_behavior_10",
+   "pass": true,
+   "detail": "rows [19, 49, 90, 210, 322, 367, 609, 759, 975, 1013]"
+  },
+  {
+   "check": "spot_check_physiology_10",
+   "pass": true,
+   "detail": "rows [4, 50, 413, 589, 829, 1001, 1146, 1217, 1282, 1393]"
+  },
+  {
+   "check": "spot_check_stimuli_5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "physiology_rows",
+   "pass": true,
+   "detail": "1499 donor measurements"
+  },
+  {
+   "check": "retest_r_descriptive",
+   "pass": true,
+   "detail": {
+    "intensity_0_100": 0.5505,
+    "pleasantness_0_100": 0.5963,
+    "stress_0_100": 0.5841
+   }
+  }
+ ]
+}
