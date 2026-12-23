@@ -1,0 +1,10 @@
+Stimulus,age_group,age_min_years,age_max_years,sex,pct_functional_anosmia,pct_hyposmia,pct_normosmia,pct_supersmellers,raw_age_group
+TDI,A,5,10,all,0.0,90.7,9.3,0.0,5–10
+TDI,B,11,20,all,0.0,19.5,77.1,3.4,11–20
+TDI,C,21,30,all,0.0,9.6,79.4,11.0,21–30
+TDI,D,31,40,all,0.0,10.7,83.5,5.9,31–40
+TDI,E,41,50,all,0.3,20.7,75.2,3.8,41–50
+TDI,F,51,60,all,0.5,28.8,68.1,2.9,51–60
+TDI,G,61,70,all,0.4,38.5,59.4,1.6,61–70
+TDI,H,71,80,all,3.5,60.0,36.5,0.0,71–80
+TDI,I,81,,all,22.2,61.1,16.7,0.0,Over 81
