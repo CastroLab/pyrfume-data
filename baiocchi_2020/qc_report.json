@@ -1,0 +1,136 @@
+{
+ "archive": "baiocchi_2020",
+ "generated": "2026-12-23",
+ "validator": "python tools/validate_archive.py baiocchi_2020 -> [PASS] 0 errors, 0 warnings",
+ "determinism": "main.py run twice from clean (processed CSVs deleted in between): sha256 of all 4 CSVs identical",
+ "counts": {
+  "stimuli": {
+   "paper": 1,
+   "archive": 1,
+   "evidence": "Figure 3A legend: 'Results of chemotaxis assays evaluating responses to prenol by wild isolates'; Methods: prenol 20 mM"
+  },
+  "subjects": {
+   "paper": 66,
+   "archive": 66,
+   "evidence": "Results: 'We evaluated 66 natural isolates'"
+  },
+  "observations": {
+   "paper": 66,
+   "archive": 66,
+   "evidence": "one mean QCI per strain in S25 'Key and Reference' (B3:C68); per-replicate data not released"
+  },
+  "molecules": {
+   "archive": 1,
+   "unresolved_stimuli": 0
+  }
+ },
+ "spot_checks_behavior": [
+  {
+   "Subject": "JT11398",
+   "raw_cell": "S25 'Key and Reference'!C26",
+   "raw_value": 0.712,
+   "archive_value": 0.712,
+   "match": true
+  },
+  {
+   "Subject": "NIC277",
+   "raw_cell": "S25 'Key and Reference'!C63",
+   "raw_value": 0.905,
+   "archive_value": 0.905,
+   "match": true
+  },
+  {
+   "Subject": "NIC261",
+   "raw_cell": "S25 'Key and Reference'!C60",
+   "raw_value": 0.771,
+   "archive_value": 0.771,
+   "match": true
+  },
+  {
+   "Subject": "JU1581",
+   "raw_cell": "S25 'Key and Reference'!C34",
+   "raw_value": 0.755,
+   "archive_value": 0.755,
+   "match": true
+  },
+  {
+   "Subject": "JU1088",
+   "raw_cell": "S25 'Key and Reference'!C27",
+   "raw_value": 0.765,
+   "archive_value": 0.765,
+   "match": true
+  },
+  {
+   "Subject": "WN2002",
+   "raw_cell": "S25 'Key and Reference'!C68",
+   "raw_value": 0.842,
+   "archive_value": 0.842,
+   "match": true
+  }
+ ],
+ "paper_statements": [
+  {
+   "paper": "'11 of the 66 strains exhibiting significantly less attraction compared to the top scoring strain (J1242)' (Figure 3A legend)",
+   "archive": "highest QCI: [['JU1242', 0.943]]",
+   "match": true
+  },
+  {
+   "paper": "Figure 4: 'five wild isolates that exhibited the most significant reduction in attraction to prenol' including LKC34, JU775 and JU258",
+   "archive": "five lowest QCI: [['JU258', 0.159], ['JU775', 0.312], ['ECA191', 0.36], ['LKC34', 0.36], ['CB4856', 0.511]]",
+   "match": true
+  }
+ ],
+ "internal_consistency": "main.py asserts that the strain list in S25 'Key and Reference'!H2 equals column B, and that all 6909 (strain, avg CI) pairs in the 8 per-gene REF/ALT sheets of S25 equal the Key value",
+ "cid_checks": [
+  {
+   "identifier": "CAS 556-82-1 (paper Methods)",
+   "cid": 11173,
+   "candidates_cas": [
+    11173
+   ],
+   "candidates_name_prenol": [
+    11173
+   ],
+   "candidates_name_3-methyl-2-buten-1-ol": [
+    11173
+   ],
+   "IsomericSMILES": "CC(=CCO)C",
+   "IUPACName": "3-methylbut-2-en-1-ol",
+   "paper_name": "Prenol (3-methyl-2-buten-1-ol)",
+   "match": true
+  }
+ ],
+ "value_ranges": {
+  "column": "qci_mean_neg1_pos1",
+  "min": 0.159,
+  "max": 0.943,
+  "mean": 0.7831,
+  "stated_scale": "-1..1 (chemotaxis index)",
+  "within_scale": true,
+  "missing": 0
+ },
+ "subjects_metadata": {
+  "cendr_panel_counts": {
+   "mapping_set_1": 33,
+   "divergent_set": 12,
+   "alternative_strains": 8
+  },
+  "blank_panel": [
+   "CX11271",
+   "CX11276",
+   "DL226",
+   "ECA723",
+   "ED3052",
+   "JU1088",
+   "JU1409",
+   "JU1440",
+   "JU774",
+   "JU830",
+   "NIC261",
+   "QX1794",
+   "WN2002"
+  ],
+  "note": "blank = strain tested (S25) but not listed in Table S21; S21 'My23' normalised to MY23 in code"
+ },
+ "not_ingested": "mutant, ablation, rescue and IAA comparisons and dose-response data exist only as figure images (S1, S4, S9-S14, S20, S22-S24, Figures 1-6); out of scope"
+}
