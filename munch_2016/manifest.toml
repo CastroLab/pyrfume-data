@@ -1,0 +1,55 @@
+# Manifest for Muench & Galizia, 2016: DoOR 2.0, Database of Odorant Responses of Drosophila melanogaster
+# (per-study original responses of 78 responding units to 691 odorants, plus the DoOR consensus matrix)
+[source]
+doi = "10.1038/srep21841"
+url = "https://zenodo.org/records/375618"
+title = "DoOR 2.0 - Comprehensive Mapping of Drosophila melanogaster Odorant Responses"
+authors = "D Münch, CG Galizia"
+year = 2016
+tags = "drosophila;insect;receptorResponse;electrophysiology;imaging;antennalLobe;database"
+license = "CC-BY-SA-4.0"
+license_url = "https://github.com/ropensci/DoOR.data/blob/v2.0.1/DESCRIPTION"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: the DoOR.data R package v2.0.1 (D Münch, CG Galizia, S Ma, M Strauch, A Nissler), Zenodo \
+doi 10.5281/zenodo.375618 (2017-03-07), the release accompanying the DoOR 2.0 paper. Its DESCRIPTION states \
+"License: CC BY-SA 4.0" (also on the current ropensci/DoOR.data master); the Zenodo record itself shows the GitHub \
+default "other-open". ShareAlike: derivatives of these tables must be shared under CC-BY-SA-4.0. The paper is CC-BY-4.0. \
+DoOR is a curated compilation of 42 datasets from 29 publications (Hallem & Carlson 2006, Hallem et al. 2004, \
+de Bruyne et al. 1999/2001/2010, Kreher et al. 2005/2008, Marshall et al. 2010, Silbering et al. 2011, Dweck et al. \
+2013/2015, Pelz et al. 2005/2006, ...); those studies enter pyrfume through this archive (see studies.csv for \
+citations and DOIs). Values in physiology_1.csv are as stored in DoOR: per study in its own unit, as labelled by DoOR's data_type (spikes = \
+spikes/s change, mean deltaF/F, normalized mean deltaF/F, EC50); four data_type labels look inconsistent and are \
+flagged in studies.csv data_type_note, not changed, some digitised by DoOR from figures (DoOR 1.0) and many updated with \
+authors' original data (DoOR 2.0). Stimuli are keyed by DoOR's InChIKey, its primary odorant key. Two pseudo-stimuli \
+carry measurements and have no CID: SFR (spontaneous firing rate, no odour) and solvent (solvent control). \
+CIDs: resolved from DoOR's InChIKey with the PubChem bulk files, cross-checked against DoOR's CAS, name and CID \
+(policy in build_cids_cache.py; per-odorant notes in cids_cache.json). DoOR's own CID column (door_cid) is kept but \
+not trusted alone: v2.0.1 has CIDs that disagree with its InChIKey (e.g. 3-carene), later fixed upstream. \
+The upstream master branch after v2.0.1 drops two all-empty odorant rows and edits a few Or82a/Or83c values; this \
+archive follows the citable v2.0.1 release. door_dataset_info names the two Muench 2016 GC datasets "Muench.2015.*" \
+while the data tables use "Muench.2016.*"; harmonised to the latter in main.py."""
+
+[raw]
+"DoOR.data-v2.0.1.zip" = "DoOR.data R package v2.0.1 exactly as downloaded from https://zenodo.org/records/375618/files/Dahaniel/DoOR.data-v2.0.1.zip (sha256 e815a6c99f51024ed85a7feba603e74c5409a36d2a3e2ba1cd19b264eb6126d2, 2583219 bytes). Tables are ';'-separated text in data/: one file per responding unit (odorant x study), odor.csv, door_response_matrix*.csv, door_dataset_info.csv, door_mappings.csv, door_excluded_data.csv, door_response_range.csv"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "Stimulus = DoOR InChIKey (plus pseudo-stimuli SFR and solvent). CID (blank if unresolved), name, CAS, door_class, door_cid (DoOR's own CID, unverified), SMILES_source (DoOR's SMILES), is_odorant"
+"subjects.csv" = "The 78 DoOR responding units (receptors, OSNs or summed sensillum recordings). unit_type receptor|neuron, gene_symbol (';'-joined for heteromers), variant (glomerulus for Ir64a.DC4/DP1m), species, sensillum, osn, glomerulus, door_glomerulus_code, co_receptor, expressed_receptors, sensillum_type, adult, larva, door_comment; from door_mappings.csv"
+"studies.csv" = "The 42 DoOR datasets: study (DoOR dataset id), citation, technique, data_type (= response_unit in physiology_1), SFR_reported, SFR_subtracted, control, solvents, concentration, comment, link, DOI, door_range_min/max/n_odors, data_type_note (archive flag where DoOR's data_type looks inconsistent: Nissler 2007 EC50/nmr swapped, Silbering 2011 AL imaging labelled spikes; values unchanged); from door_dataset_info.csv and door_response_range.csv"
+"physiology_1.csv" = "Original per-study responses, long form: Stimulus, Subject (responding unit), study (studies.csv), response (value as stored in DoOR, unit varies by study), response_unit (studies.data_type: spikes | mean deltaF/F | normalized mean deltaF/F | EC50), excluded_from_consensus (True if DoOR excluded this study for this unit, door_excluded_data.csv). Stimulus SFR rows are the spontaneous firing rate reported by the study"
+"physiology_2.csv" = "DoOR 2.0 consensus response matrix, long form: Stimulus, Subject, response_door_consensus_global_0_1 (door_response_matrix: all studies of a unit merged by DoOR's create_door_database, then globally normalised across responding units, 0-1), response_door_consensus_unit_0_1 (door_response_matrix_non_normalized: merged, scaled 0-1 per responding unit only). The SFR stimulus row is part of the matrix and is NOT subtracted from the odorant rows: value minus the unit's SFR value gives the responses quoted in the paper (Table 1; DoOR reset_sfr). Model-derived, not a direct measurement"
+
+[code]
+"main.py" = "Processing workflow (raw zip -> processed tables; offline)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py; documents the CID resolution policy"
+"qc.py" = "QC checks against the raw zip and the paper (counts, Table 1, spot checks); writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 693
+n_molecules = 684
+n_rows = 18718
+unresolved_stimuli = 8
+notes = "693 stimuli = 691 DoOR odorants + SFR + solvent pseudo-stimuli (no CID). 685 odorants resolved to 684 CIDs (two DoOR beta-citronellol entries both map to CID 8842 via CAS+name). 6 odorants unresolved (InChIKey/CAS conflicts, see cids_cache.json notes). n_rows = physiology_1 (11337) + physiology_2 (7381). Matches the paper: 693 odorants, 78 responding units, 7381 consensus data points, 11-497 odorants per unit."
