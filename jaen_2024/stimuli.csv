@@ -1,0 +1,10 @@
+Stimulus,name,card_number,correct_response,response_options_observed,format
+lemon,Lemon,1,lemon,cinnamon;coffee;lemon;popcorn,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+play_doh,Play Doh,2,play doh,chocolate;cinnamon;coffee;flower;play doh,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+bubble_gum,Bubble Gum,3,bubble gum,bubble gum;chocolate;coffee;popcorn,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+chocolate,Chocolate,4,chocolate,bubble gum;chocolate;flower;lemon,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+popcorn,Popcorn,5,popcorn,chocolate;flower;play doh;popcorn,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+coffee,Coffee,6,coffee,coffee;lemon;natural gas;popcorn,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+smoke,Smoke,7,smoke,chocolate;flower;play doh;smoke,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+natural_gas,Natural Gas,8,natural gas,bubble gum;coffee;lemon;natural gas,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
+flower,Flower,9,flower,cinnamon;flower;popcorn;smoke,"microencapsulated scratch-and-sniff card (NIH Toolbox Odor Identification Test, adult version)"
