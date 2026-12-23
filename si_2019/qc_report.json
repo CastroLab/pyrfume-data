@@ -1,0 +1,447 @@
+{
+ "archive": "si_2019",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "odorants",
+   "archive": 34,
+   "expected": 34,
+   "pass": true,
+   "note": "paper: 'a panel of 34 odorants'"
+  },
+  {
+   "check": "ORNs (subjects)",
+   "archive": 21,
+   "expected": 21,
+   "pass": true,
+   "note": "paper: 'all 21 ORNs'"
+  },
+  {
+   "check": "odorant x dilution pairs, 1e-8..1e-4",
+   "archive": 170,
+   "expected": 170,
+   "pass": true,
+   "note": "paper: 'PCA across 170 odorant-concentration pairs'"
+  },
+  {
+   "check": "extra low-dilution stimuli (1e-11..1e-9)",
+   "archive": 6,
+   "expected": 6,
+   "pass": true,
+   "note": "2-heptanone and methyl salicylate only"
+  },
+  {
+   "check": "recordings (odorant x Exp_ID)",
+   "archive": 238,
+   "expected": 238,
+   "pass": true,
+   "note": "paper Data S1 legend: 'collected from 238 recordings'"
+  },
+  {
+   "check": "min recordings per odorant x dilution x ORN",
+   "archive": 5,
+   "expected": 5,
+   "pass": true,
+   "note": "paper: 'n >= 5 for each odorant type and concentration'"
+  },
+  {
+   "check": "physiology_1 rows = non-NaN cells of Data S1",
+   "archive": 23110,
+   "expected": 23110,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fitted EC50 pairs",
+   "archive": 259,
+   "expected": 259,
+   "pass": true,
+   "note": "paper Methods: 'a total of 259 odorant-ORN pairs in which some odorant response was observed'"
+  },
+  {
+   "check": "physiology_3 rows (34 x 21)",
+   "archive": 714,
+   "expected": 714,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "molecules",
+   "archive": 34,
+   "expected": 34,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "unresolved stimuli",
+   "archive": 0,
+   "expected": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "dF/F range plausible (-1 < x < 30)",
+   "archive": [
+    -0.6038,
+    15.8604
+   ],
+   "expected": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "log10 EC50 range within fitted/tested span (-12..0)",
+   "archive": [
+    -9.045278426,
+    -1.374171987
+   ],
+   "expected": null,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_2 means vs ORN_Dose_Response_Fig2A.xlsx: max |diff|",
+   "archive": 4.884981308350689e-15,
+   "expected": 0.0,
+   "pass": true,
+   "note": "3564 odorant x dilution x ORN means compared"
+  },
+  {
+   "check": "1-pentanol 1e-7: strongest ORN",
+   "archive": "Or35a",
+   "expected": "Or35a",
+   "pass": true,
+   "note": "paper Results text"
+  },
+  {
+   "check": "1-pentanol: most sensitive ORN by EC50",
+   "archive": "Or35a",
+   "expected": "Or35a",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "8 random physiology_1 rows == data_s1.csv",
+   "archive": 8,
+   "expected": 8,
+   "pass": true,
+   "note": "[{\"Stimulus\": \"O16_-7\", \"odor\": \"4-hexen-3-one\", \"Subject\": \"Or85c\", \"exp_id\": \"501\", \"archive\": -0.1101, \"raw\": -0.1101, \"pass\": true}, {\"Stimulus\": \"O18_-5\", \"odor\": \"acetal\", \"Subject\": \"Or85c\", \"exp_id\": \"601\", \"archive\": 0.0, \"raw\": 0.0, \"pass\": true}, {\"Stimulus\": \"O33_-8\", \"odor\": \"menthol\", \"Subject\": \"Or13a\", \"exp_id\": \"20180428_9\", \"archive\": 0.0, \"raw\": 0.0, \"pass\": true}, {\"Stimulus\": \"O11_-7\", \"odor\": \"geranyl acetate\", \"Subject\": \"Or63a\", \"exp_id\": \"601\", \"archive\": 0.0, \"raw\": 0.0, \"pass\": true}, {\"Stimulus\": \"O14_-6\", \"odor\": \"4-methyl-5-vinylthiazole\", \"Subject\": \"Or33b-47a\", \"exp_id\": \"401_2\", \"archive\": 0.0, \"raw\": 0.0, \"pass\": true}, {\"Stimulus\": \"O12_-8\", \"odor\": \"2-methoxyphenyl acetate\", \"Subject\": \"Or59a\", \"exp_id\": \"201_2\", \"archive\": 0.0, \"raw\": 0.0, \"pass\": true}, {\"Stimulus\": \"O06_-4\", \"odor\": \"methyl phenyl sulfide\", \"Subject\": \"Or42a\", \"exp_id\": \"101\", \"archive\": 0.0, \"raw\": 0.0, \"pass\": true}, {\"Stimulus\": \"O12_-4\", \"odor\": \"2-methoxyphenyl acetate\", \"Subject\": \"Or24a\", \"exp_id\": \"301\", \"archive\": 0.321, \"raw\": 0.321, \"pass\": true}]"
+  },
+  {
+   "check": "6 random physiology_3 rows == log_10_EC50.csv",
+   "archive": 6,
+   "expected": 6,
+   "pass": true,
+   "note": "[{\"odor\": \"ethyl butyrate\", \"Subject\": \"Or33b-47a\", \"archive\": -4.334919505, \"raw\": -4.334919505, \"pass\": true}, {\"odor\": \"butyl acetate\", \"Subject\": \"Or35a\", \"archive\": -3.483242509, \"raw\": -3.483242509, \"pass\": true}, {\"odor\": \"2-nonanone\", \"Subject\": \"Or13a\", \"archive\": -4.955467348, \"raw\": -4.955467348, \"pass\": true}, {\"odor\": \"ethyl butyrate\", \"Subject\": \"Or22c\", \"archive\": -4.87277023, \"raw\": -4.87277023, \"pass\": true}, {\"odor\": \"2-heptanone\", \"Subject\": \"Or85c\", \"archive\": -9.045278426, \"raw\": -9.045278426, \"pass\": true}, {\"odor\": \"4-phenyl-2-butanol\", \"Subject\": \"Or30a\", \"archive\": -2.368715498, \"raw\": -2.368715498, \"pass\": true}]"
+  }
+ ],
+ "cid_review": [
+  {
+   "odorant": "1-pentanol",
+   "paper_name": "1-pentanol",
+   "CAS": "71-41-0",
+   "CID": 6276,
+   "pubchem_name": "1-pentanol",
+   "IUPACName": "pentan-1-ol",
+   "SMILES": "CCCCCO"
+  },
+  {
+   "odorant": "3-pentanol",
+   "paper_name": "3-Pentanol",
+   "CAS": "584-02-1",
+   "CID": 11428,
+   "pubchem_name": "3-pentanol",
+   "IUPACName": "pentan-3-ol",
+   "SMILES": "CCC(CC)O"
+  },
+  {
+   "odorant": "6-methyl-5-hepten-2-ol",
+   "paper_name": "6-methyl-5-hepten-2-ol",
+   "CAS": "1569-60-4",
+   "CID": 20745,
+   "pubchem_name": "6-methyl-5-hepten-2-ol",
+   "IUPACName": "6-methylhept-5-en-2-ol",
+   "SMILES": "CC(CCC=C(C)C)O"
+  },
+  {
+   "odorant": "3-octanol",
+   "paper_name": "3-octanol",
+   "CAS": "589-98-0",
+   "CID": 11527,
+   "pubchem_name": "3-octanol",
+   "IUPACName": "octan-3-ol",
+   "SMILES": "CCCCCC(CC)O"
+  },
+  {
+   "odorant": "trans-3-hexen-1-ol",
+   "paper_name": "Trans-3-Hexen-1-ol",
+   "CAS": "928-97-2",
+   "CID": 5284503,
+   "pubchem_name": "trans-3-hexen-1-ol",
+   "IUPACName": "(E)-hex-3-en-1-ol",
+   "SMILES": "CC/C=C/CCO"
+  },
+  {
+   "odorant": "methyl phenyl sulfide",
+   "paper_name": "Methyl phenyl sulfide (Thioanisole)",
+   "CAS": "100-68-5",
+   "CID": 7520,
+   "pubchem_name": "thioanisole",
+   "IUPACName": "methylsulfanylbenzene",
+   "SMILES": "CSC1=CC=CC=C1"
+  },
+  {
+   "odorant": "anisole",
+   "paper_name": "Anisole",
+   "CAS": "100-66-3",
+   "CID": 7519,
+   "pubchem_name": "anisole",
+   "IUPACName": "anisole",
+   "SMILES": "COC1=CC=CC=C1"
+  },
+  {
+   "odorant": "2-acetylpyridine",
+   "paper_name": "2-acetylpyridine",
+   "CAS": "1122-62-9",
+   "CID": 14286,
+   "pubchem_name": "2-acetylpyridine",
+   "IUPACName": "1-pyridin-2-ylethanone",
+   "SMILES": "CC(=O)C1=CC=CC=N1"
+  },
+  {
+   "odorant": "2,5-dimethylpyrazine",
+   "paper_name": "2,5-dimethylpyrazine",
+   "CAS": "123-32-0",
+   "CID": 31252,
+   "pubchem_name": "2,5-dimethylpyrazine",
+   "IUPACName": "2,5-dimethylpyrazine",
+   "SMILES": "CC1=CN=C(C=N1)C"
+  },
+  {
+   "odorant": "pentyl acetate",
+   "paper_name": "Pentyl acetate",
+   "CAS": "628-63-7",
+   "CID": 12348,
+   "pubchem_name": "amyl acetate",
+   "IUPACName": "pentyl acetate",
+   "SMILES": "CCCCCOC(=O)C"
+  },
+  {
+   "odorant": "geranyl acetate",
+   "paper_name": "Geranyl acetate",
+   "CAS": "105-87-3",
+   "CID": 1549026,
+   "pubchem_name": "geranyl acetate",
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "SMILES": "CC(=CCC/C(=C/COC(=O)C)/C)C"
+  },
+  {
+   "odorant": "2-methoxyphenyl acetate",
+   "paper_name": "2-Methoxyphenyl acetate",
+   "CAS": "613-70-7",
+   "CID": 61155,
+   "pubchem_name": "2-methoxyphenyl acetate",
+   "IUPACName": "(2-methoxyphenyl) acetate",
+   "SMILES": "CC(=O)OC1=CC=CC=C1OC"
+  },
+  {
+   "odorant": "trans,trans-2,4-nonadienal",
+   "paper_name": "Trans, trans-2,4-Nonadienal",
+   "CAS": "5910-87-2",
+   "CID": 5283339,
+   "pubchem_name": "trans,trans-2,4-nonadienal",
+   "IUPACName": "(2E,4E)-nona-2,4-dienal",
+   "SMILES": "CCCC/C=C/C=C/C=O"
+  },
+  {
+   "odorant": "4-methyl-5-vinylthiazole",
+   "paper_name": "4-Methyl-5-vinylthiazole",
+   "CAS": "1759-28-0",
+   "CID": 15654,
+   "pubchem_name": "4-methyl-5-vinylthiazole",
+   "IUPACName": "5-ethenyl-4-methyl-1,3-thiazole",
+   "SMILES": "CC1=C(SC=N1)C=C"
+  },
+  {
+   "odorant": "4,5-dimethylthiazole",
+   "paper_name": "4,5-Dimethylthiazole",
+   "CAS": "3581-91-7",
+   "CID": 62510,
+   "pubchem_name": "4,5-dimethylthiazole",
+   "IUPACName": "4,5-dimethyl-1,3-thiazole",
+   "SMILES": "CC1=C(SC=N1)C"
+  },
+  {
+   "odorant": "4-hexen-3-one",
+   "paper_name": "4-Hexen-3-one",
+   "CAS": "2497-21-4",
+   "CID": 5365811,
+   "pubchem_name": "4-hexen-3-one",
+   "IUPACName": "(E)-hex-4-en-3-one",
+   "SMILES": "CCC(=O)/C=C/C"
+  },
+  {
+   "odorant": "2-nonanone",
+   "paper_name": "2-Nonanone",
+   "CAS": "821-55-6",
+   "CID": 13187,
+   "pubchem_name": "2-nonanone",
+   "IUPACName": "nonan-2-one",
+   "SMILES": "CCCCCCCC(=O)C"
+  },
+  {
+   "odorant": "acetal",
+   "paper_name": "Acetal",
+   "CAS": "105-57-7",
+   "CID": 7765,
+   "pubchem_name": "acetal",
+   "IUPACName": "1,1-diethoxyethane",
+   "SMILES": "CCOC(C)OCC"
+  },
+  {
+   "odorant": "2-phenyl ethanol",
+   "paper_name": "2-phenylethanol",
+   "CAS": "60-12-8",
+   "CID": 6054,
+   "pubchem_name": "2-phenylethanol",
+   "IUPACName": "2-phenylethanol",
+   "SMILES": "C1=CC=C(C=C1)CCO"
+  },
+  {
+   "odorant": "butyl acetate",
+   "paper_name": "Butyl acetate",
+   "CAS": "123-86-4",
+   "CID": 31272,
+   "pubchem_name": "butyl acetate",
+   "IUPACName": "butyl acetate",
+   "SMILES": "CCCCOC(=O)C"
+  },
+  {
+   "odorant": "ethyl acetate",
+   "paper_name": "Ethyl acetate",
+   "CAS": "141-78-6",
+   "CID": 8857,
+   "pubchem_name": "ethyl acetate",
+   "IUPACName": "ethyl acetate",
+   "SMILES": "CCOC(=O)C"
+  },
+  {
+   "odorant": "benzaldehyde",
+   "paper_name": "Benzaldehyde",
+   "CAS": "100-52-7",
+   "CID": 240,
+   "pubchem_name": "benzaldehyde",
+   "IUPACName": "benzaldehyde",
+   "SMILES": "C1=CC=C(C=C1)C=O"
+  },
+  {
+   "odorant": "2-heptanone",
+   "paper_name": "2-heptanone",
+   "CAS": "110-43-0",
+   "CID": 8051,
+   "pubchem_name": "2-heptanone",
+   "IUPACName": "heptan-2-one",
+   "SMILES": "CCCCCC(=O)C"
+  },
+  {
+   "odorant": "methyl salicylate",
+   "paper_name": "Methyl salicylate",
+   "CAS": "119-36-8",
+   "CID": 4133,
+   "pubchem_name": "methyl salicylate",
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "SMILES": "COC(=O)C1=CC=CC=C1O"
+  },
+  {
+   "odorant": "ethyl butyrate",
+   "paper_name": "Ethyl butyrate",
+   "CAS": "105-54-4",
+   "CID": 7762,
+   "pubchem_name": "ethyl butyrate",
+   "IUPACName": "ethyl butanoate",
+   "SMILES": "CCCC(=O)OCC"
+  },
+  {
+   "odorant": "isoamyl acetate",
+   "paper_name": "Isoamyl acetate",
+   "CAS": "123-92-2",
+   "CID": 31276,
+   "pubchem_name": "isoamyl acetate",
+   "IUPACName": "3-methylbutyl acetate",
+   "SMILES": "CC(C)CCOC(=O)C"
+  },
+  {
+   "odorant": "4-methylcyclohexanol",
+   "paper_name": "4-methylcyclohexanol",
+   "CAS": "5899-91-3",
+   "CID": 11524,
+   "pubchem_name": "4-methylcyclohexanol",
+   "IUPACName": "4-methylcyclohexan-1-ol",
+   "SMILES": "CC1CCC(CC1)O"
+  },
+  {
+   "odorant": "hexyl acetate",
+   "paper_name": "Hexyl acetate",
+   "CAS": "142-92-7",
+   "CID": 8908,
+   "pubchem_name": "hexyl acetate",
+   "IUPACName": "hexyl acetate",
+   "SMILES": "CCCCCCOC(=O)C"
+  },
+  {
+   "odorant": "linalool",
+   "paper_name": "Linalool",
+   "CAS": "78-70-6",
+   "CID": 6549,
+   "pubchem_name": "linalool",
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol",
+   "SMILES": "CC(=CCCC(C)(C=C)O)C"
+  },
+  {
+   "odorant": "benzyl acetate",
+   "paper_name": "Benzyl acetate",
+   "CAS": "140-11-4",
+   "CID": 8785,
+   "pubchem_name": "benzyl acetate",
+   "IUPACName": "benzyl acetate",
+   "SMILES": "CC(=O)OCC1=CC=CC=C1"
+  },
+  {
+   "odorant": "4-phenyl-2-butanol",
+   "paper_name": "4-phenyl-2-butanol",
+   "CAS": "2344-70-9",
+   "CID": 61302,
+   "pubchem_name": "4-phenyl-2-butanol",
+   "IUPACName": "4-phenylbutan-2-ol",
+   "SMILES": "CC(CCC1=CC=CC=C1)O"
+  },
+  {
+   "odorant": "myrtenal",
+   "paper_name": "(1R)-(-)-myrtenal",
+   "CAS": "18484-69-6",
+   "CID": 1201529,
+   "pubchem_name": "pin-2-ene-1-carbaldehyde",
+   "IUPACName": "(1R,5S)-6,6-dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde",
+   "SMILES": "CC1([C@H]2CC=C([C@@H]1C2)C=O)C"
+  },
+  {
+   "odorant": "menthol",
+   "paper_name": "Menthol",
+   "CAS": "89-78-1",
+   "CID": 1254,
+   "pubchem_name": "menthol",
+   "IUPACName": "5-methyl-2-propan-2-ylcyclohexan-1-ol",
+   "SMILES": "CC1CCC(C(C1)O)C(C)C"
+  },
+  {
+   "odorant": "nonane",
+   "paper_name": "Nonane",
+   "CAS": "111-84-2",
+   "CID": 8141,
+   "pubchem_name": "nonane",
+   "IUPACName": "nonane",
+   "SMILES": "CCCCCCCCC"
+  }
+ ],
+ "cid_review_note": "All 34 reviewed by name/structure. CAS lookups single-hit except menthol (89-78-1: 8 CIDs; name 'menthol' selects 1254, stereo-unspecified, consistent with the racemic CAS). 4-methylcyclohexanol: printed CAS 5899-91-3 invalid, resolved by name (CID 11524, cis/trans unspecified as in source). (1R)-(-)-myrtenal: printed CAS 18484-69-6 invalid; corrected CAS 18486-69-6 -> CID 1201529 ((1R,5S)), confirmed by synonym '(-)-myrtenal'. Linalool 6549 and menthol 1254 are stereo-unspecified because the source CAS numbers are."
+}
