@@ -113,6 +113,15 @@ use `mouse` / `rat` (both MAY be combined with `rodent`).
 - CIDs MUST come from PubChem lookups of identifiers given in the source (CAS, name, SMILES,
   InChIKey), with the lookup frozen in `cids_cache.json`. Prefer CAS or SMILES over names.
   Stereo-specific stimuli MUST map to the stereo-specific CID when the source specifies it.
+- Lookups MAY use the PubChem REST API (`pyrfume.from_cids` and friends) or the offline resolver
+  `tools/pubchem_bulk.py`, which reads PubChem's FTP bulk files and gives the same columns. When the
+  bulk resolver is used, `cids_cache.json` MUST record `"resolver": "pubchem_bulk"` and the bulk-file
+  download date, and `main.py` builds `molecules.csv` from the cache alone (no network).
+- `cids_cache.json` layout: `{"resolver": ..., "pubchem_snapshot": "YYYY-MM-DD", "lookups":
+  {"<identifier as given in source>": {"cid": int|null, "via": "cas|name|smiles|inchikey|source_cid",
+  "candidates": [...]}}, "properties": {"<cid>": {CID, MolecularWeight, IsomericSMILES, IUPACName, name}}}`.
+  Ambiguous lookups (more than one candidate) are resolved only by a second identifier from the
+  source (e.g. CAS confirms name), never by choosing one; otherwise `cid` is null.
 - **Never invent, guess or hand-pick a CID.** If a lookup is ambiguous or fails, the stimulus is
   unresolved (§6).
 
