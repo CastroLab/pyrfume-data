@@ -1,0 +1,37 @@
+Mixture,CID,concentration_ppm,solvent,name,level,flow_sccm,source_concentration_ppm
+Et_H_CO_H,6325,96,air,ethylene,high,20,2500
+Et_H_CO_H,281,460,air,carbon monoxide,high,200,4000
+Et_H_CO_L,6325,96,air,ethylene,high,20,2500
+Et_H_CO_L,281,270,air,carbon monoxide,low,80,4000
+Et_H_CO_M,6325,96,air,ethylene,high,20,2500
+Et_H_CO_M,281,397,air,carbon monoxide,medium,140,4000
+Et_H_Me_H,6325,96,air,ethylene,high,20,2500
+Et_H_Me_H,297,131,air,methane,high,300,1000
+Et_H_Me_L,6325,96,air,ethylene,high,20,2500
+Et_H_Me_L,297,51,air,methane,low,100,1000
+Et_H_Me_M,6325,96,air,ethylene,high,20,2500
+Et_H_Me_M,297,115,air,methane,medium,200,1000
+Et_L_CO_H,6325,31,air,ethylene,low,8,2500
+Et_L_CO_H,281,460,air,carbon monoxide,high,200,4000
+Et_L_CO_L,6325,31,air,ethylene,low,8,2500
+Et_L_CO_L,281,270,air,carbon monoxide,low,80,4000
+Et_L_CO_M,6325,31,air,ethylene,low,8,2500
+Et_L_CO_M,281,397,air,carbon monoxide,medium,140,4000
+Et_L_Me_H,6325,31,air,ethylene,low,8,2500
+Et_L_Me_H,297,131,air,methane,high,300,1000
+Et_L_Me_L,6325,31,air,ethylene,low,8,2500
+Et_L_Me_L,297,51,air,methane,low,100,1000
+Et_L_Me_M,6325,31,air,ethylene,low,8,2500
+Et_L_Me_M,297,115,air,methane,medium,200,1000
+Et_M_CO_H,6325,46,air,ethylene,medium,14,2500
+Et_M_CO_H,281,460,air,carbon monoxide,high,200,4000
+Et_M_CO_L,6325,46,air,ethylene,medium,14,2500
+Et_M_CO_L,281,270,air,carbon monoxide,low,80,4000
+Et_M_CO_M,6325,46,air,ethylene,medium,14,2500
+Et_M_CO_M,281,397,air,carbon monoxide,medium,140,4000
+Et_M_Me_H,6325,46,air,ethylene,medium,14,2500
+Et_M_Me_H,297,131,air,methane,high,300,1000
+Et_M_Me_L,6325,46,air,ethylene,medium,14,2500
+Et_M_Me_L,297,51,air,methane,low,100,1000
+Et_M_Me_M,6325,46,air,ethylene,medium,14,2500
+Et_M_Me_M,297,115,air,methane,medium,200,1000

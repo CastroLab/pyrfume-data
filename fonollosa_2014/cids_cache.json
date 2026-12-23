@@ -1,0 +1,90 @@
+{
+ "bulk_dir_files": [
+  "CID-IUPAC.gz",
+  "CID-InChI-Key.gz",
+  "CID-Mass.gz",
+  "CID-SMILES.gz",
+  "CID-Synonym-filtered.gz"
+ ],
+ "lookups": {
+  "Carbon Monoxide": {
+   "candidates": [
+    281
+   ],
+   "cid": 281,
+   "crosscheck": {
+    "agree": true,
+    "cas": "630-08-0",
+    "cas_candidates": [
+     281
+    ],
+    "smiles": "[C-]#[O+]",
+    "smiles_candidates": [
+     281
+    ]
+   },
+   "via": "name"
+  },
+  "Ethylene": {
+   "candidates": [
+    6325
+   ],
+   "cid": 6325,
+   "crosscheck": {
+    "agree": true,
+    "cas": "74-85-1",
+    "cas_candidates": [
+     6325
+    ],
+    "smiles": "C=C",
+    "smiles_candidates": [
+     6325
+    ]
+   },
+   "via": "name"
+  },
+  "Methane": {
+   "candidates": [
+    297
+   ],
+   "cid": 297,
+   "crosscheck": {
+    "agree": true,
+    "cas": "74-82-8",
+    "cas_candidates": [
+     297
+    ],
+    "smiles": "C",
+    "smiles_candidates": [
+     297
+    ]
+   },
+   "via": "name"
+  }
+ },
+ "properties": {
+  "281": {
+   "CID": 281,
+   "IUPACName": "carbon monoxide",
+   "IsomericSMILES": "[C-]#[O+]",
+   "MolecularWeight": 28.01,
+   "name": "carbon monoxide"
+  },
+  "297": {
+   "CID": 297,
+   "IUPACName": "methane",
+   "IsomericSMILES": "C",
+   "MolecularWeight": 16.04,
+   "name": "methane"
+  },
+  "6325": {
+   "CID": 6325,
+   "IUPACName": "ethene",
+   "IsomericSMILES": "C=C",
+   "MolecularWeight": 28.05,
+   "name": "ethylene"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
