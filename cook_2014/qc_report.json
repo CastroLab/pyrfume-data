@@ -1,0 +1,236 @@
+{
+ "archive": "cook_2014",
+ "date": "2026-12-23",
+ "counts": {
+  "stimuli": 1,
+  "subjects_archive": 182,
+  "subjects_paper": 182,
+  "rows": 182,
+  "sex_archive": {
+   "Female": 128,
+   "Male": 54
+  },
+  "sex_paper": {
+   "Female": 128,
+   "Male": 54
+  },
+  "by_ancestry_sex_archive": {
+   "East Asian|Female": 45,
+   "East Asian|Male": 15,
+   "European|Female": 37,
+   "European|Male": 18,
+   "Other (ineligible admixed)|Female": 5,
+   "Other (ineligible admixed)|Male": 4,
+   "South Asian|Female": 41,
+   "South Asian|Male": 17
+  },
+  "by_ancestry_paper_table1": {
+   "East Asian": "60 (15 M, 45 F)",
+   "European": "55 (18 M, 37 F)",
+   "South Asian": "58 (17 M, 41 F)",
+   "Other": "9 (4 M, 5 F)"
+  }
+ },
+ "value_checks": {
+  "threshold_mean_sd_archive": [
+   22.5,
+   13.7
+  ],
+  "threshold_mean_sd_paper": [
+   22.5,
+   13.7
+  ],
+  "by_ancestry_archive": {
+   "East Asian": {
+    "count": 60,
+    "mean": 24.4,
+    "std": 16.2
+   },
+   "European": {
+    "count": 55,
+    "mean": 20.9,
+    "std": 13.0
+   },
+   "Other (ineligible admixed)": {
+    "count": 9,
+    "mean": 22.3,
+    "std": 11.3
+   },
+   "South Asian": {
+    "count": 58,
+    "mean": 22.1,
+    "std": 11.8
+   }
+  },
+  "by_ancestry_paper": {
+   "European": [
+    20.9,
+    13.0
+   ],
+   "East Asian": [
+    24.4,
+    16.2
+   ],
+   "South Asian": [
+    22.1,
+    11.8
+   ]
+  },
+  "threshold_range_ppb": [
+   5.556,
+   70.588
+  ],
+  "stated_test_range_ppb": [
+   5.5,
+   100
+  ],
+  "age_mean_sd_archive": [
+   20.4,
+   2.5
+  ],
+  "age_mean_sd_paper": [
+   20.4,
+   2.5
+  ],
+  "age_range": [
+   18,
+   32
+  ],
+  "age_range_paper": [
+   18,
+   32
+  ]
+ },
+ "spot_checks": [
+  {
+   "table": "behavior_1.csv",
+   "Subject": "2853",
+   "archive": 64.86486486486487,
+   "xlsx": 64.86486486486487,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "Subject": "2925",
+   "archive": 42.40282685512367,
+   "xlsx": 42.40282685512367,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "Subject": "2877",
+   "archive": 13.879250520471894,
+   "xlsx": 13.879250520471894,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "Subject": "2820",
+   "archive": 11.109053878911313,
+   "xlsx": 11.109053878911313,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "Subject": "2858",
+   "archive": 7.142006903940007,
+   "xlsx": 7.142006903940007,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "Subject": "2824",
+   "archive": 15.6128024980484,
+   "xlsx": 15.6128024980484,
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "2884",
+   "archive": [
+    18,
+    "Female",
+    "European"
+   ],
+   "xlsx": [
+    18,
+    "Female",
+    "European"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "2886",
+   "archive": [
+    22,
+    "Male",
+    "European"
+   ],
+   "xlsx": [
+    22,
+    "Male",
+    "European"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "2953",
+   "archive": [
+    19,
+    "Female",
+    "East Asian"
+   ],
+   "xlsx": [
+    19,
+    "Female",
+    "East Asian"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "2901",
+   "archive": [
+    18,
+    "Female",
+    "South Asian"
+   ],
+   "xlsx": [
+    18,
+    "Female",
+    "South Asian"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "2771",
+   "archive": [
+    19,
+    "Female",
+    "European"
+   ],
+   "xlsx": [
+    19,
+    "Female",
+    "European"
+   ],
+   "match": true
+  }
+ ],
+ "all_spot_checks_match": true,
+ "cid_checks": [
+  {
+   "source": "n-butanol",
+   "cid": 263,
+   "pubchem_name": "1-butanol",
+   "iupac": "butan-1-ol",
+   "smiles": "CCCCO",
+   "ok": true
+  }
+ ],
+ "unresolved": [],
+ "excluded": "SNP genotype sheet (6 SNPs x 169 IDs) and genotype-frequency sheet not exported"
+}
