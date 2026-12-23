@@ -71721,7 +71721,7 @@
    "IUPACName": "(1S,2R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
    "IsomericSMILES": "C[C@]12CC[C@@H](C1(C)C)C[C@H]2O",
    "MolecularWeight": 154.25,
-   "name": "refchem:1092819"
+   "name": "npc189036"
   },
   "100495": {
    "CID": 100495,
@@ -71812,7 +71812,7 @@
    "IUPACName": "(2R,5S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene",
    "IsomericSMILES": "C[C@@H]1CC[C@@H]2C13CC=C(C(C3)C2(C)C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1093192"
+   "name": "npc47608"
   },
   "100990": {
    "CID": 100990,
@@ -72078,7 +72078,7 @@
    "IUPACName": "(1S,7S)-3,3,7-trimethyl-8-methylidenetricyclo[5.4.0.02,9]undecane",
    "IsomericSMILES": "C[C@]12CCCC(C3[C@@H]1CCC3C2=C)(C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1093009"
+   "name": "npc279404"
   },
   "10149036": {
    "CID": 10149036,
@@ -72204,7 +72204,7 @@
    "IUPACName": "1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",
    "IsomericSMILES": "CC1CCC2C1C3C(C3(C)C)CCC2(C)O",
    "MolecularWeight": 222.37,
-   "name": "refchem:1092935"
+   "name": "npc239037"
   },
   "101750": {
    "CID": 101750,
@@ -73002,7 +73002,7 @@
    "IUPACName": "3-methylpent-3-enyl 2-hydroxybenzoate",
    "IsomericSMILES": "CC=C(C)CCOC(=O)C1=CC=CC=C1O",
    "MolecularWeight": 220.27,
-   "name": "refchem:326880"
+   "name": "benzoic acid, 2-hydroxy-, 3-methyl-3-pentenyl ester"
   },
   "103401": {
    "CID": 103401,
@@ -73044,7 +73044,7 @@
    "IUPACName": "2-oct-2-enylcyclopentan-1-one",
    "IsomericSMILES": "CCCCCC=CCC1CCCC1=O",
    "MolecularWeight": 194.32,
-   "name": "refchem:250998"
+   "name": "2-(2-octen-1-yl)cyclopentanone"
   },
   "103487": {
    "CID": 103487,
@@ -73247,7 +73247,7 @@
    "IUPACName": "3,7-dimethylocta-1,5,7-trien-3-ol",
    "IsomericSMILES": "CC(=C)C=CCC(C)(C=C)O",
    "MolecularWeight": 152.24,
-   "name": "refchem:196835"
+   "name": "1,5,7-octatrien-3-ol, 3,7-dimethyl-"
   },
   "103858": {
    "CID": 103858,
@@ -73562,7 +73562,7 @@
    "IUPACName": "(1R,2S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
    "IsomericSMILES": "C[C@@]12CC[C@H](C1(C)C)C[C@@H]2O",
    "MolecularWeight": 154.25,
-   "name": "refchem:1049440"
+   "name": "(1r,2s,4s)-1,7,7-trimethylbicyclo(2.2.1)heptan-2-ol"
   },
   "105050": {
    "CID": 105050,
@@ -73814,7 +73814,7 @@
    "IUPACName": "6-methyl-2-(4-methylcyclohex-3-en-1-yl)hept-5-en-2-ol",
    "IsomericSMILES": "CC1=CCC(CC1)C(C)(CCC=C(C)C)O",
    "MolecularWeight": 222.37,
-   "name": "refchem:555014"
+   "name": "alpha,4-dimethyl-alpha-(4-methyl-3-penten-1-yl)-3-cyclohexene-1-methanol"
   },
   "10589": {
    "CID": 10589,
@@ -75844,7 +75844,7 @@
    "IUPACName": "2,2-bis(hydroxymethyl)propane-1,3-diol;decanoic acid;octanoic acid",
    "IsomericSMILES": "CCCCCCCCCC(=O)O.CCCCCCCC(=O)O.C(C(CO)(CO)CO)O",
    "MolecularWeight": 452.63,
-   "name": "refchem:131218"
+   "name": "2,2-bis(hydroxymethyl)propane-1,3-diol;decanoic acid;octanoic acid"
   },
   "11027": {
    "CID": 11027,
@@ -75935,7 +75935,7 @@
    "IUPACName": "methyl 2-(hex-2-enylideneamino)benzoate",
    "IsomericSMILES": "CCCC=CC=NC1=CC=CC=C1C(=O)OC",
    "MolecularWeight": 231.29,
-   "name": "refchem:199773"
+   "name": "benzoic acid, 2-(2-hexenylideneamino)-, methyl ester"
   },
   "110529": {
    "CID": 110529,
@@ -76859,7 +76859,7 @@
    "IUPACName": "3-phenylprop-2-enyl pentanoate",
    "IsomericSMILES": "CCCCC(=O)OCC=CC1=CC=CC=C1",
    "MolecularWeight": 218.3,
-   "name": "refchem:95337"
+   "name": "3-phenylprop-2-enyl pentanoate"
   },
   "112162": {
    "CID": 112162,
@@ -77986,7 +77986,7 @@
    "IUPACName": "hexa-1,3-diene",
    "IsomericSMILES": "CCC=CC=C",
    "MolecularWeight": 82.15,
-   "name": "refchem:786068"
+   "name": "hexadiene"
   },
   "11604": {
    "CID": 11604,
@@ -78056,7 +78056,7 @@
    "IUPACName": "2-methoxy-4-[4-[(5-methyl-2-propan-2-ylcyclohexyl)oxymethyl]-1,3-dioxolan-2-yl]phenol",
    "IsomericSMILES": "CC1CCC(C(C1)OCC2COC(O2)C3=CC(=C(C=C3)O)OC)C(C)C",
    "MolecularWeight": 364.48,
-   "name": "refchem:516233"
+   "name": "4-(menthoxymethyl)-2-(3'-methoxy-4'-hydroxyphenyl)-1,3-dioxolane"
   },
   "11635": {
    "CID": 11635,
@@ -78098,7 +78098,7 @@
    "IUPACName": "tetradec-2-enal",
    "IsomericSMILES": "CCCCCCCCCCCC=CC=O",
    "MolecularWeight": 210.36,
-   "name": "refchem:1064825"
+   "name": "2-tetradecenal"
   },
   "11664966": {
    "CID": 11664966,
@@ -78252,7 +78252,7 @@
    "IUPACName": "(5S)-2,6,6,10-tetramethyl-1-oxaspiro[4.5]deca-2,9-dien-8-one",
    "IsomericSMILES": "CC1=CC[C@@]2(O1)C(=CC(=O)CC2(C)C)C",
    "MolecularWeight": 206.28,
-   "name": "refchem:547194"
+   "name": "8,9-dehydrotheaspirone"
   },
   "11746218": {
    "CID": 11746218,
@@ -78399,7 +78399,7 @@
    "IUPACName": "non-5-en-2-one",
    "IsomericSMILES": "CCCC=CCCC(=O)C",
    "MolecularWeight": 140.23,
-   "name": "refchem:103287"
+   "name": "5-nonen-2-one"
   },
   "11805563": {
    "CID": 11805563,
@@ -78623,7 +78623,7 @@
    "IUPACName": "hepta-2,4-dien-1-ol",
    "IsomericSMILES": "CCC=CC=CCO",
    "MolecularWeight": 112.17,
-   "name": "refchem:783577"
+   "name": "hepta-2,4-dien-1-ol"
   },
   "118521": {
    "CID": 118521,
@@ -78805,7 +78805,7 @@
    "IUPACName": "2-butyl-6-methoxyphenol",
    "IsomericSMILES": "CCCCC1=C(C(=CC=C1)OC)O",
    "MolecularWeight": 180.25,
-   "name": "refchem:369020"
+   "name": "2-tert-butyl-4-methoxyphenol;3-tert-butyl-4-methoxyphenol"
   },
   "11959971": {
    "CID": 11959971,
@@ -78826,7 +78826,7 @@
    "IUPACName": "(E)-5-(2,2-dimethylcyclopropyl)-3-methylpent-2-enal",
    "IsomericSMILES": "C/C(=C\\C=O)/CCC1CC1(C)C",
    "MolecularWeight": 166.26,
-   "name": "refchem:1116593"
+   "name": "(2e)-5-(2,2-dimethylcyclopropyl)-3-methylpent-2-enal"
   },
   "119634": {
    "CID": 119634,
@@ -79708,7 +79708,7 @@
    "IUPACName": "pent-3-en-2-one",
    "IsomericSMILES": "CC=CC(=O)C",
    "MolecularWeight": 84.12,
-   "name": "refchem:859645"
+   "name": "pentenone"
   },
   "122484": {
    "CID": 122484,
@@ -80009,7 +80009,7 @@
    "IUPACName": "(3R,4R)-4-ethenyl-4-methyl-1-propan-2-yl-3-prop-1-en-2-ylcyclohexene",
    "IsomericSMILES": "CC(C)C1=C[C@@H]([C@@](CC1)(C)C=C)C(=C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:131677"
+   "name": "elemene"
   },
   "12309452": {
    "CID": 12309452,
@@ -80065,7 +80065,7 @@
    "IUPACName": "(2S,6R,7R)-1,7-dimethyl-7-(4-methylpent-3-enyl)tricyclo[2.2.1.02,6]heptane",
    "IsomericSMILES": "CC(=CCC[C@@]1(C2C[C@H]3C1([C@H]3C2)C)C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1093236"
+   "name": "npc63450"
   },
   "12315259": {
    "CID": 12315259,
@@ -80492,7 +80492,7 @@
    "IUPACName": "3-methyl-1-phenylbutan-1-ol",
    "IsomericSMILES": "CC(C)CC(C1=CC=CC=C1)O",
    "MolecularWeight": 164.25,
-   "name": "refchem:1076419"
+   "name": "alpha-(2-methylpropyl)benzenemethanol"
   },
   "12497": {
    "CID": 12497,
@@ -83880,7 +83880,7 @@
    "IUPACName": "7-methyl-4-methylidene-1-propan-2-yl-2,3,4a,5,6,8a-hexahydro-1H-naphthalene",
    "IsomericSMILES": "CC1=CC2C(CC1)C(=C)CCC2C(C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1074489"
+   "name": "7-methyl-4-methylidene-1-(propan-2-yl)-1,2,3,4,4a,5,6,8a-octahydronaphthalene"
   },
   "15101542": {
    "CID": 15101542,
@@ -84636,7 +84636,7 @@
    "IUPACName": "(1R,3aR,4R,7R)-1,4-dimethyl-7-prop-1-en-2-yl-1,2,3,3a,4,5,6,7-octahydroazulene",
    "IsomericSMILES": "C[C@@H]1CC[C@H](C=C2[C@@H]1CC[C@H]2C)C(=C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:639587"
+   "name": "1,4-dimethyl-7-prop-1-en-2-yl-1,2,3,3a,4,5,6,7-octahydroazulene"
   },
   "155626": {
    "CID": 155626,
@@ -84755,7 +84755,7 @@
    "IUPACName": "propan-2-yl 3-methylbut-2-enoate",
    "IsomericSMILES": "CC(C)OC(=O)C=C(C)C",
    "MolecularWeight": 142.2,
-   "name": "refchem:1092785"
+   "name": "npc17697"
   },
   "15619": {
    "CID": 15619,
@@ -85042,7 +85042,7 @@
    "IUPACName": "4-phenylbut-3-en-2-one",
    "IsomericSMILES": "CC(=O)C=CC1=CC=CC=C1",
    "MolecularWeight": 146.19,
-   "name": "refchem:1071402"
+   "name": "3-buten-2-one, 4-phenyl-"
   },
   "15928905": {
    "CID": 15928905,
@@ -85245,7 +85245,7 @@
    "IUPACName": "[2,3-dihydroxy-5-[[3,4,5,6-tetrakis[[3,4-dihydroxy-5-(3,4,5-trihydroxybenzoyl)oxybenzoyl]oxy]oxan-2-yl]methoxycarbonyl]phenyl] 3,4,5-trihydroxybenzoate",
    "IsomericSMILES": "C1=C(C=C(C(=C1O)O)O)C(=O)OC2=CC(=CC(=C2O)O)C(=O)OCC3C(C(C(C(O3)OC(=O)C4=CC(=C(C(=C4)OC(=O)C5=CC(=C(C(=C5)O)O)O)O)O)OC(=O)C6=CC(=C(C(=C6)OC(=O)C7=CC(=C(C(=C7)O)O)O)O)O)OC(=O)C8=CC(=C(C(=C8)OC(=O)C9=CC(=C(C(=C9)O)O)O)O)O)OC(=O)C1=CC(=C(C(=C1)OC(=O)C1=CC(=C(C(=C1)O)O)O)O)O",
    "MolecularWeight": 1701.21,
-   "name": "refchem:1099393"
+   "name": "tannic acid (jp17/usp)"
   },
   "161437": {
    "CID": 161437,
@@ -85371,7 +85371,7 @@
    "IUPACName": "2,4,6-trimethylcyclohex-3-ene-1-carbaldehyde;3,5,6-trimethylcyclohex-3-ene-1-carbaldehyde",
    "IsomericSMILES": "CC1CC(=CC(C1C=O)C)C.CC1C=C(CC(C1C)C=O)C",
    "MolecularWeight": 304.47,
-   "name": "refchem:149237"
+   "name": "2,4,6-trimethylcyclohex-3-ene-1-carbaldehyde"
   },
   "16204529": {
    "CID": 16204529,
@@ -85791,7 +85791,7 @@
    "IUPACName": "1-(3,3-dimethyl-2-bicyclo[2.2.1]heptanyl)ethanone",
    "IsomericSMILES": "CC(=O)C1C2CCC(C2)C1(C)C",
    "MolecularWeight": 166.26,
-   "name": "refchem:592457"
+   "name": "1-(3,3-dimethylbicyclo(2.2.1)hept-2-yl)ethane-1-one"
   },
   "162533": {
    "CID": 162533,
@@ -85889,7 +85889,7 @@
    "IUPACName": "prop-2-yn-1-ol;1-(2,6,6-trimethylcyclohex-2-en-1-yl)pentan-3-one",
    "IsomericSMILES": "CCC(=O)CCC1C(=CCCC1(C)C)C.C#CCO",
    "MolecularWeight": 264.41,
-   "name": "refchem:95269"
+   "name": "bkhcaesjensnle-uhfffaoysa-n"
   },
   "163261": {
    "CID": 163261,
@@ -85917,7 +85917,7 @@
    "IUPACName": "7-hydroxy-3,7-dimethyloctanal;1H-indole",
    "IsomericSMILES": "CC(CCCC(C)(C)O)CC=O.C1=CC=C2C(=C1)C=CN2",
    "MolecularWeight": 289.42,
-   "name": "refchem:167776"
+   "name": "7-hydroxy-3,7-dimethyloctanal;1h-indole"
   },
   "16330": {
    "CID": 16330,
@@ -86813,7 +86813,7 @@
    "IUPACName": "4-(2-hydroxypropan-2-yl)-1-methylcyclohexan-1-ol;hydrate",
    "IsomericSMILES": "CC1(CCC(CC1)C(C)(C)O)O.O",
    "MolecularWeight": 190.28,
-   "name": "refchem:1069832"
+   "name": "4-(2-hydroxypropan-2-yl)-1-methylcyclohexan-1-ol--water (1/1)"
   },
   "1714417": {
    "CID": 1714417,
@@ -88143,7 +88143,7 @@
    "IUPACName": "cis-(2R,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
    "IsomericSMILES": "C[C@@H]1CC[C@@H](C(C1)O)C(C)C",
    "MolecularWeight": 156.27,
-   "name": "refchem:1092767"
+   "name": "npc168552"
   },
   "19244": {
    "CID": 19244,
@@ -88262,7 +88262,7 @@
    "IUPACName": "6,6,9a-trimethyl-1,2,3a,4,5,5a,7,8,9,9b-decahydrobenzo[e][1]benzofuran",
    "IsomericSMILES": "CC1(CCCC2(C1CCC3C2CCO3)C)C",
    "MolecularWeight": 222.37,
-   "name": "refchem:556924"
+   "name": "ambrox"
   },
   "19693163": {
    "CID": 19693163,
@@ -88339,7 +88339,7 @@
    "IUPACName": "1,3-dimethyl-8-propan-2-yltricyclo[4.4.0.02,7]dec-3-ene",
    "IsomericSMILES": "CC1=CCC2C3C1C2(CCC3C(C)C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1052882"
+   "name": "1,3-dimethyl-8-(1-methylethyl)tricyclo(4.4.0.02,7)dec-3-ene"
   },
   "19737259": {
    "CID": 19737259,
@@ -89998,7 +89998,7 @@
    "IUPACName": "2-benzoylbutanoic acid",
    "IsomericSMILES": "CCC(C(=O)C1=CC=CC=C1)C(=O)O",
    "MolecularWeight": 192.21,
-   "name": "refchem:318396"
+   "name": "alpha-ethyl-beta-oxobenzenepropanoic acid"
   },
   "21660211": {
    "CID": 21660211,
@@ -90166,7 +90166,7 @@
    "IUPACName": "3,5,6,6-tetramethyl-4-methylideneheptan-2-ol",
    "IsomericSMILES": "CC(C(C)O)C(=C)C(C)C(C)(C)C",
    "MolecularWeight": 184.32,
-   "name": "refchem:486467"
+   "name": "3,5,6,6-tetramethyl-4-methyleneheptan-2-ol"
   },
   "21910464": {
    "CID": 21910464,
@@ -90516,7 +90516,7 @@
    "IUPACName": "octadecanoic acid;propane-1,2-diol",
    "IsomericSMILES": "CCCCCCCCCCCCCCCCCC(=O)O.CC(CO)O",
    "MolecularWeight": 360.58,
-   "name": "refchem:1180373"
+   "name": "propylene glycol stearate"
   },
   "221069": {
    "CID": 221069,
@@ -92798,7 +92798,7 @@
    "IUPACName": "2-tert-butyl-4-methoxyphenol;3-tert-butyl-4-methoxyphenol",
    "IsomericSMILES": "CC(C)(C)C1=C(C=CC(=C1)O)OC.CC(C)(C)C1=C(C=CC(=C1)OC)O",
    "MolecularWeight": 360.49,
-   "name": "refchem:1093197"
+   "name": "npc482626"
   },
   "24672": {
    "CID": 24672,
@@ -92882,7 +92882,7 @@
    "IUPACName": "2,3,4,5,6-pentahydroxyhexanal",
    "IsomericSMILES": "C(C(C(C(C(C=O)O)O)O)O)O",
    "MolecularWeight": 180.16,
-   "name": "refchem:675366"
+   "name": "g09597lj"
   },
   "24750": {
    "CID": 24750,
@@ -92917,7 +92917,7 @@
    "IUPACName": "[(1S,2S,4R)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] acetate",
    "IsomericSMILES": "CC(=O)O[C@H]1C[C@H]2CC[C@]1(C2(C)C)C",
    "MolecularWeight": 196.29,
-   "name": "refchem:1092796"
+   "name": "npc180398"
   },
   "24758": {
    "CID": 24758,
@@ -92931,7 +92931,7 @@
    "IUPACName": "8-methoxy-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undecane",
    "IsomericSMILES": "CC1CCC2C13CCC(C(C3)C2(C)C)(C)OC",
    "MolecularWeight": 236.4,
-   "name": "refchem:1081351"
+   "name": "cerapp_20390"
   },
   "24762": {
    "CID": 24762,
@@ -93078,7 +93078,7 @@
    "IUPACName": "4-[6-[(3,5-dihydroxy-4-methoxyoxan-2-yl)oxymethyl]-3,5-dihydroxy-4-methoxyoxan-2-yl]oxy-2-(hydroxymethyl)-6-methyloxane-3,5-diol",
    "IsomericSMILES": "CC1C(C(C(C(O1)CO)O)OC2C(C(C(C(O2)COC3C(C(C(CO3)O)OC)O)O)OC)O)O",
    "MolecularWeight": 500.49,
-   "name": "refchem:1068373"
+   "name": "3-o-methylpentopyranosyl-(1->6)-3-o-methylhexopyranosyl-(1->4)-2,6-anhydro-1-deoxyheptitol"
   },
   "248488": {
    "CID": 248488,
@@ -93806,7 +93806,7 @@
    "IUPACName": "4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
    "IsomericSMILES": "CC1=C(C(CCC1)(C)C)C=CC(=O)C",
    "MolecularWeight": 192.3,
-   "name": "refchem:1069765"
+   "name": "3-buten-2-one, 4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-"
   },
   "26987": {
    "CID": 26987,
@@ -94044,7 +94044,7 @@
    "IUPACName": "(2S)-4,6,6-trimethylbicyclo[3.1.1]hept-3-en-2-ol",
    "IsomericSMILES": "CC1=C[C@@H](C2CC1C2(C)C)O",
    "MolecularWeight": 152.24,
-   "name": "refchem:1092844"
+   "name": "npc197942"
   },
   "2734646": {
    "CID": 2734646,
@@ -94205,7 +94205,7 @@
    "IUPACName": "(5-methyl-2-propan-2-ylcyclohexyl) 2-methylbutanoate",
    "IsomericSMILES": "CCC(C)C(=O)OC1CC(CCC1C(C)C)C",
    "MolecularWeight": 240.39,
-   "name": "refchem:901596"
+   "name": "(1 alpha,2 beta,5 alpha)-3-methylbutanoic acid, 5-methyl-2-(1-methylethyl)cyclohexyl ester"
   },
   "2788": {
    "CID": 2788,
@@ -94247,7 +94247,7 @@
    "IUPACName": "6-methylhepta-3,5-dien-2-one",
    "IsomericSMILES": "CC(=CC=CC(=O)C)C",
    "MolecularWeight": 124.18,
-   "name": "refchem:543988"
+   "name": "6-methylhepta-3,5-dien-2-one"
   },
   "280": {
    "CID": 280,
@@ -94590,7 +94590,7 @@
    "IUPACName": "2-(hydroxymethyl)-6-[4,5,6-trihydroxy-2-(hydroxymethyl)oxan-3-yl]oxyoxane-3,4,5-triol",
    "IsomericSMILES": "C(C1C(C(C(C(O1)OC2C(OC(C(C2O)O)O)CO)O)O)O)O",
    "MolecularWeight": 342.3,
-   "name": "refchem:945113"
+   "name": "g06348jd"
   },
   "2943": {
    "CID": 2943,
@@ -95598,7 +95598,7 @@
    "IUPACName": "3-phenylprop-2-en-1-ol",
    "IsomericSMILES": "C1=CC=C(C=C1)C=CCO",
    "MolecularWeight": 134.18,
-   "name": "refchem:1068494"
+   "name": "3-phenylprop-2-en-1-ol"
   },
   "3080": {
    "CID": 3080,
@@ -95640,7 +95640,7 @@
    "IUPACName": "2-phenylpent-2-enal",
    "IsomericSMILES": "CCC=C(C=O)C1=CC=CC=C1",
    "MolecularWeight": 160.22,
-   "name": "refchem:265381"
+   "name": "2-phenylpent-2-enal"
   },
   "3084116": {
    "CID": 3084116,
@@ -96403,7 +96403,7 @@
    "IUPACName": "1-methyl-5-methylidene-8-propan-2-yltricyclo[5.3.0.02,6]decane",
    "IsomericSMILES": "CC(C)C1CCC2(C1C3C2CCC3=C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1068874"
+   "name": "3a-methyl-6-methylidene-1-(propan-2-yl)decahydrocyclobuta(1,2-a:3,4-a')dicyclopentene"
   },
   "324305": {
    "CID": 324305,
@@ -97761,7 +97761,7 @@
    "IUPACName": "nona-1,3-diene",
    "IsomericSMILES": "CCCCCC=CC=C",
    "MolecularWeight": 124.23,
-   "name": "refchem:1092919"
+   "name": "npc232882"
   },
   "4201": {
    "CID": 4201,
@@ -97971,14 +97971,14 @@
    "IUPACName": "(2S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
    "IsomericSMILES": "CC1(C2CCC1([C@H](C2)O)C)C",
    "MolecularWeight": 154.25,
-   "name": "refchem:1093065"
+   "name": "npc308218"
   },
   "439569": {
    "CID": 439569,
    "IUPACName": "(2R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
    "IsomericSMILES": "CC1(C2CCC1([C@@H](C2)O)C)C",
    "MolecularWeight": 154.25,
-   "name": "refchem:1092841"
+   "name": "npc196490"
   },
   "439570": {
    "CID": 439570,
@@ -98097,7 +98097,7 @@
    "IUPACName": "(R)-[(2S,4R,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methanol",
    "IsomericSMILES": "COC1=CC2=C(C=CN=C2C=C1)[C@H]([C@@H]3C[C@H]4CCN3C[C@@H]4C=C)O",
    "MolecularWeight": 324.42,
-   "name": "refchem:1069682"
+   "name": "(r)-((2s,4r,5r)-5-ethenyl-1-azabicyclo(2.2.2)octan-2-yl)-(6-methoxyquinolin-4-yl)methanol"
   },
   "4411": {
    "CID": 4411,
@@ -98342,14 +98342,14 @@
    "IUPACName": "(1S,2R,5S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene",
    "IsomericSMILES": "C[C@@H]1CC[C@@H]2[C@]13CC=C(C(C3)C2(C)C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1049503"
+   "name": "(1s,2r,5s)-2,6,6,8-tetramethyltricyclo(5.3.1.01,5)undec-8-ene"
   },
   "442355": {
    "CID": 442355,
    "IUPACName": "(1R)-1,3-dimethyl-8-propan-2-yltricyclo[4.4.0.02,7]dec-3-ene",
    "IsomericSMILES": "CC1=CCC2C3C1[C@@]2(CCC3C(C)C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1093061"
+   "name": "npc307011"
   },
   "442359": {
    "CID": 442359,
@@ -98377,7 +98377,7 @@
    "IUPACName": "(6S,8S)-2,2,6,8-tetramethyltricyclo[5.3.1.03,8]undecan-3-ol",
    "IsomericSMILES": "C[C@H]1CCC2([C@@]3(C1CC(C2(C)C)CC3)C)O",
    "MolecularWeight": 222.37,
-   "name": "refchem:1157390"
+   "name": "patchoulol"
   },
   "442393": {
    "CID": 442393,
@@ -99049,7 +99049,7 @@
    "IUPACName": "(2R,4S,5S)-2-[(2S,4R,5R)-3,4-dihydroxy-2,5-bis(hydroxymethyl)oxolan-2-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol",
    "IsomericSMILES": "C([C@@H]1[C@@H](C([C@](O1)(CO)O[C@@H]2C([C@H]([C@@H](C(O2)CO)O)O)O)O)O)O",
    "MolecularWeight": 342.3,
-   "name": "refchem:758769"
+   "name": "g80014nw"
   },
   "4682590": {
    "CID": 4682590,
@@ -99987,7 +99987,7 @@
    "IUPACName": "5-butan-2-yl-2,3-dimethylpyrazine",
    "IsomericSMILES": "CCC(C)C1=CN=C(C(=N1)C)C",
    "MolecularWeight": 164.25,
-   "name": "refchem:537802"
+   "name": "5-sec-butyl-2,3-dimethylpyrazine, 98%"
   },
   "520568": {
    "CID": 520568,
@@ -100148,7 +100148,7 @@
    "IUPACName": "8a-methyl-4-methylidene-6-propan-2-ylidene-2,3,4a,5,7,8-hexahydro-1H-naphthalene",
    "IsomericSMILES": "CC(=C1CCC2(CCCC(=C)C2C1)C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1093115"
+   "name": "npc322415"
   },
   "521348": {
    "CID": 521348,
@@ -100484,14 +100484,14 @@
    "IUPACName": "heptadec-7-ene",
    "IsomericSMILES": "CCCCCCCCCC=CCCCCCC",
    "MolecularWeight": 238.46,
-   "name": "refchem:1138512"
+   "name": "7-heptadecene"
   },
   "5251": {
    "CID": 5251,
    "IUPACName": "hexa-2,4-dienoic acid",
    "IsomericSMILES": "CC=CC=CC(=O)O",
    "MolecularWeight": 112.13,
-   "name": "refchem:1059823"
+   "name": "2,4-hexadienoic acid"
   },
   "525329": {
    "CID": 525329,
@@ -100897,7 +100897,7 @@
    "IUPACName": "propyl 4-methylpentanoate",
    "IsomericSMILES": "CCCOC(=O)CCC(C)C",
    "MolecularWeight": 158.24,
-   "name": "refchem:1094524"
+   "name": "pentanoic acid, 4-methyl-, propyl ester"
   },
   "5280341": {
    "CID": 5280341,
@@ -101828,7 +101828,7 @@
    "IUPACName": "5-(3,3-dimethyloxiran-2-yl)-3-methylpent-1-en-3-ol",
    "IsomericSMILES": "CC1(C(O1)CCC(C)(C=C)O)C",
    "MolecularWeight": 170.25,
-   "name": "refchem:1092641"
+   "name": "npc115469"
   },
   "529344": {
    "CID": 529344,
@@ -102535,7 +102535,7 @@
    "IUPACName": "3-(furan-2-yl)prop-2-en-1-ol",
    "IsomericSMILES": "C1=COC(=C1)C=CCO",
    "MolecularWeight": 124.14,
-   "name": "refchem:275535"
+   "name": "3-(furan-2-yl)prop-2-en-1-ol"
   },
   "53397162": {
    "CID": 53397162,
@@ -103109,7 +103109,7 @@
    "IUPACName": "[(E)-hex-2-enyl] benzoate",
    "IsomericSMILES": "CCC/C=C/COC(=O)C1=CC=CC=C1",
    "MolecularWeight": 204.27,
-   "name": "refchem:1092854"
+   "name": "npc201877"
   },
   "5352459": {
    "CID": 5352459,
@@ -103144,7 +103144,7 @@
    "IUPACName": "(4E,7E)-1,5,9,9-tetramethyl-12-oxabicyclo[9.1.0]dodeca-4,7-diene",
    "IsomericSMILES": "C/C/1=C\\CCC2(C(O2)CC(/C=C/C1)(C)C)C",
    "MolecularWeight": 220.36,
-   "name": "refchem:1092801"
+   "name": "npc1838"
   },
   "5352481": {
    "CID": 5352481,
@@ -104537,7 +104537,7 @@
    "IUPACName": "[(E)-non-1-enyl]cyclohexane",
    "IsomericSMILES": "CCCCCCC/C=C/C1CCCCC1",
    "MolecularWeight": 208.39,
-   "name": "refchem:1093026"
+   "name": "npc287882"
   },
   "5364578": {
    "CID": 5364578,
@@ -104831,7 +104831,7 @@
    "IUPACName": "(2E)-1-ethenoxy-3,7-dimethylocta-2,6-diene",
    "IsomericSMILES": "CC(=CCC/C(=C/COC=C)/C)C",
    "MolecularWeight": 180.29,
-   "name": "refchem:1092683"
+   "name": "npc133097"
   },
   "5365847": {
    "CID": 5365847,
@@ -105111,7 +105111,7 @@
    "IUPACName": "(3E,5E)-octa-1,3,5-triene",
    "IsomericSMILES": "CC/C=C/C=C/C=C",
    "MolecularWeight": 108.18,
-   "name": "refchem:1092836"
+   "name": "npc195813"
   },
   "5367475": {
    "CID": 5367475,
@@ -105825,7 +105825,7 @@
    "IUPACName": "3-hydroperoxy-3-methyl-6-prop-1-en-2-ylcyclohexene",
    "IsomericSMILES": "CC(=C)C1CCC(C=C1)(C)OO",
    "MolecularWeight": 168.24,
-   "name": "refchem:1087026"
+   "name": "hydroperoxide, 1-methyl-4-(1-methylethenyl)-2-cyclohexen-1-yl"
   },
   "538506": {
    "CID": 538506,
@@ -106462,7 +106462,7 @@
    "IUPACName": "methane",
    "IsomericSMILES": "[C]",
    "MolecularWeight": 12.01,
-   "name": "refchem:66979"
+   "name": "05105_fluka"
   },
   "5462328": {
    "CID": 5462328,
@@ -106917,7 +106917,7 @@
    "IUPACName": "2-(4-ethenyl-4-methyl-3-prop-1-en-2-ylcyclohexyl)propan-2-ol",
    "IsomericSMILES": "CC(=C)C1CC(CCC1(C)C=C)C(C)(C)O",
    "MolecularWeight": 222.37,
-   "name": "refchem:1061232"
+   "name": "2-(4-ethenyl-4-methyl-3-(prop-1-en-2-yl)cyclohexyl)propan-2-ol"
   },
   "548002": {
    "CID": 548002,
@@ -107246,7 +107246,7 @@
    "IUPACName": "2-methyl-6-(4-methylcyclohexa-1,3-dien-1-yl)hept-2-en-4-one",
    "IsomericSMILES": "CC1=CC=C(CC1)C(C)CC(=O)C=C(C)C",
    "MolecularWeight": 218.34,
-   "name": "refchem:1092753"
+   "name": "npc160122"
   },
   "558662": {
    "CID": 558662,
@@ -107281,7 +107281,7 @@
    "IUPACName": "hept-3-enal",
    "IsomericSMILES": "CCCC=CCC=O",
    "MolecularWeight": 112.17,
-   "name": "refchem:1086402"
+   "name": "hept-3-enal"
   },
   "560255": {
    "CID": 560255,
@@ -108604,7 +108604,7 @@
    "IUPACName": "4-amino-1-[3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidin-2-one",
    "IsomericSMILES": "C1=CN(C(=O)N=C1N)C2C(C(C(O2)CO)O)O",
    "MolecularWeight": 243.22,
-   "name": "refchem:1070227"
+   "name": "4-amino-1-pentofuranosyl-2(1h)-pyrimidinone"
   },
   "5960065": {
    "CID": 5960065,
@@ -108870,7 +108870,7 @@
    "IUPACName": "(Z)-2-methylbut-2-enal",
    "IsomericSMILES": "C/C=C(/C)\\C=O",
    "MolecularWeight": 84.12,
-   "name": "refchem:1092995"
+   "name": "npc269442"
   },
   "6040503": {
    "CID": 6040503,
@@ -109066,7 +109066,7 @@
    "IUPACName": "1-(4-methoxyphenyl)pent-1-en-3-one",
    "IsomericSMILES": "CCC(=O)C=CC1=CC=C(C=C1)OC",
    "MolecularWeight": 190.24,
-   "name": "refchem:1054420"
+   "name": "1-(4-methoxyphenyl)-1-pentene-3-one"
   },
   "61010": {
    "CID": 61010,
@@ -109220,14 +109220,14 @@
    "IUPACName": "(1R,2R,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
    "IsomericSMILES": "C[C@@]12CC[C@H](C1(C)C)C[C@H]2O",
    "MolecularWeight": 154.25,
-   "name": "refchem:1092736"
+   "name": "npc152989"
   },
   "61061": {
    "CID": 61061,
    "IUPACName": "[(1R,2R,4S)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] acetate",
    "IsomericSMILES": "CC(=O)O[C@@H]1C[C@@H]2CC[C@@]1(C2(C)C)C",
    "MolecularWeight": 196.29,
-   "name": "refchem:1093221"
+   "name": "npc55740"
   },
   "61071": {
    "CID": 61071,
@@ -111131,7 +111131,7 @@
    "IUPACName": "2-[[(2R,6R)-3,4,5-tris(2-hydroxyethoxy)-6-methoxyoxan-2-yl]methoxy]ethanol",
    "IsomericSMILES": "CO[C@H]1C(C(C([C@H](O1)COCCO)OCCO)OCCO)OCCO",
    "MolecularWeight": 370.39,
-   "name": "refchem:865578"
+   "name": "methyl gluceth"
   },
   "6230": {
    "CID": 6230,
@@ -111621,7 +111621,7 @@
    "IUPACName": "1-octadecoxypropan-2-ol",
    "IsomericSMILES": "CCCCCCCCCCCCCCCCCCOCC(C)O",
    "MolecularWeight": 328.58,
-   "name": "refchem:1054729"
+   "name": "1-(octadecyloxy)propan-2-ol"
   },
   "6281": {
    "CID": 6281,
@@ -112727,7 +112727,7 @@
    "IUPACName": "(1S)-1,6-dimethyl-4-propan-2-yl-1,2,3,4,4a,7-hexahydronaphthalene",
    "IsomericSMILES": "C[C@H]1CCC(C2C1=CCC(=C2)C)C(C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1092629"
+   "name": "npc109838"
   },
   "6427105": {
    "CID": 6427105,
@@ -113021,7 +113021,7 @@
    "IUPACName": "(1S,5S)-2,6-dimethyl-6-(4-methylpent-3-enyl)bicyclo[3.1.1]hept-2-ene",
    "IsomericSMILES": "CC1=CC[C@H]2C[C@@H]1C2(C)CCC=C(C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1092833"
+   "name": "npc195717"
   },
   "6428990": {
    "CID": 6428990,
@@ -113091,7 +113091,7 @@
    "IUPACName": "(6,6-dimethyl-2-bicyclo[3.1.1]hept-2-enyl)methyl formate",
    "IsomericSMILES": "CC1(C2CC=C(C1C2)COC=O)C",
    "MolecularWeight": 180.25,
-   "name": "refchem:1079795"
+   "name": "bicyclo(3.1.1)hept-2-ene-2-methanol, 6,6-dimethyl-, 2-formate"
   },
   "6429214": {
    "CID": 6429214,
@@ -113518,7 +113518,7 @@
    "IUPACName": "(1S,4S)-1,6-dimethyl-4-propan-2-yl-3,4,4a,7,8,8a-hexahydro-2H-naphthalen-1-ol",
    "IsomericSMILES": "CC1=CC2[C@@H](CC[C@](C2CC1)(C)O)C(C)C",
    "MolecularWeight": 222.37,
-   "name": "refchem:1092680"
+   "name": "npc131769"
   },
   "6432254": {
    "CID": 6432254,
@@ -113588,7 +113588,7 @@
    "IUPACName": "(4R,7S)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",
    "IsomericSMILES": "C[C@H]1CCC2C1C3C(C3(C)C)CC[C@@]2(C)O",
    "MolecularWeight": 222.37,
-   "name": "refchem:1092658"
+   "name": "npc123229"
   },
   "6432650": {
    "CID": 6432650,
@@ -113602,7 +113602,7 @@
    "IUPACName": "(1R,4R)-1-methyl-4-prop-1-en-2-yl-7-oxabicyclo[4.1.0]heptane",
    "IsomericSMILES": "CC(=C)[C@@H]1CC[C@@]2(C(C1)O2)C",
    "MolecularWeight": 152.24,
-   "name": "refchem:1093005"
+   "name": "npc275706"
   },
   "6432696": {
    "CID": 6432696,
@@ -113616,7 +113616,7 @@
    "IUPACName": "(4aS,7R,7aR)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
    "IsomericSMILES": "C[C@]1(CC[C@H]2[C@@H]1C3C(C3(C)C)CCC2=C)O",
    "MolecularWeight": 220.36,
-   "name": "refchem:1092709"
+   "name": "npc143639"
   },
   "6432746": {
    "CID": 6432746,
@@ -114246,7 +114246,7 @@
    "IUPACName": "(2Z,4Z)-undeca-2,4-dien-1-ol",
    "IsomericSMILES": "CCCCCC/C=C\\C=C/CO",
    "MolecularWeight": 168.28,
-   "name": "refchem:443993"
+   "name": "2,4-undecadien-1-ol"
   },
   "6436881": {
    "CID": 6436881,
@@ -115632,7 +115632,7 @@
    "IUPACName": "(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
    "IsomericSMILES": "C[C@@]12CC[C@@H](C1(C)C)CC2O",
    "MolecularWeight": 154.25,
-   "name": "refchem:1093020"
+   "name": "npc284731"
   },
   "657201": {
    "CID": 657201,
@@ -117165,7 +117165,7 @@
    "IUPACName": "(2R,3R,4S,5R)-2-(hydroxymethyl)-6-[(2R,3S,4R,5R)-4,5,6-trihydroxy-2-(hydroxymethyl)oxan-3-yl]oxyoxane-3,4,5-triol",
    "IsomericSMILES": "C([C@@H]1[C@@H]([C@@H]([C@H](C(O1)O[C@@H]2[C@H](OC([C@@H]([C@H]2O)O)O)CO)O)O)O)O",
    "MolecularWeight": 342.3,
-   "name": "refchem:608206"
+   "name": "g79249ld"
   },
   "69302": {
    "CID": 69302,
@@ -118656,7 +118656,7 @@
    "IUPACName": "(2S,3R,4S,5S,6R)-6-[[(3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxymethyl]oxane-2,3,4,5-tetrol",
    "IsomericSMILES": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)OC[C@@H]2[C@H]([C@@H]([C@H]([C@H](O2)O)O)O)O)O)O)O)O",
    "MolecularWeight": 342.3,
-   "name": "glytoucan:g99152lo"
+   "name": "g99152lo"
   },
   "71308275": {
    "CID": 71308275,
@@ -118810,7 +118810,7 @@
    "IUPACName": "(2-methoxy-4-prop-1-enylphenyl) acetate",
    "IsomericSMILES": "CC=CC1=CC(=C(C=C1)OC(=O)C)OC",
    "MolecularWeight": 206.24,
-   "name": "refchem:1087544"
+   "name": "isoeugenol, acetate"
   },
   "71391764": {
    "CID": 71391764,
@@ -120532,7 +120532,7 @@
    "IUPACName": "ethyl 3-(4-methoxyphenyl)prop-2-enoate",
    "IsomericSMILES": "CCOC(=O)C=CC1=CC=C(C=C1)OC",
    "MolecularWeight": 206.24,
-   "name": "refchem:921275"
+   "name": "ethyl 4-methoxycinnamate"
   },
   "7476": {
    "CID": 7476,
@@ -125740,7 +125740,7 @@
    "IUPACName": "4,10-dimethyl-7-propan-2-yltricyclo[4.4.0.01,5]dec-3-ene",
    "IsomericSMILES": "CC1CCC(C2C13C2C(=CC3)C)C(C)C",
    "MolecularWeight": 204.36,
-   "name": "refchem:1066150"
+   "name": "3,7-dimethyl-4-(propan-2-yl)-3a,3b,4,5,6,7-hexahydro-1h-cyclopenta(1,3)cyclopropa(1,2)benzene"
   },
   "86636": {
    "CID": 86636,
@@ -125901,7 +125901,7 @@
    "IUPACName": "1,1,4a-trimethyl-7-propan-2-yl-2,3,4,9,10,10a-hexahydrophenanthrene",
    "IsomericSMILES": "CC(C)C1=CC2=C(C=C1)C3(CCCC(C3CC2)(C)C)C",
    "MolecularWeight": 270.46,
-   "name": "refchem:1083056"
+   "name": "dehydroabietane"
   },
   "86882": {
    "CID": 86882,
@@ -126489,7 +126489,7 @@
    "IUPACName": "3,7-dimethylocta-2,6-dienal",
    "IsomericSMILES": "CC(=CCCC(=CC=O)C)C",
    "MolecularWeight": 152.24,
-   "name": "refchem:1066155"
+   "name": "3,7-dimethylocta-2,6-dienal"
   },
   "8844": {
    "CID": 8844,
@@ -126720,7 +126720,7 @@
    "IUPACName": "hexa-2,4-dienal",
    "IsomericSMILES": "CC=CC=CC=O",
    "MolecularWeight": 96.13,
-   "name": "refchem:785769"
+   "name": "hexa-2,4-dienal"
   },
   "8905": {
    "CID": 8905,
@@ -127210,7 +127210,7 @@
    "IUPACName": "cis-(3R,5R)-3-ethoxy-1,1,5-trimethylcyclohexane",
    "IsomericSMILES": "CCO[C@@H]1C[C@@H](CC(C1)(C)C)C",
    "MolecularWeight": 170.3,
-   "name": "refchem:580455"
+   "name": "cyclohexane, 3-ethoxy-1,1,5-trimethyl-, cis-"
   },
   "90592": {
    "CID": 90592,
@@ -127336,7 +127336,7 @@
    "IUPACName": "4-(2,2,6-trimethyl-7-oxabicyclo[4.1.0]heptan-1-yl)but-3-en-2-one",
    "IsomericSMILES": "CC(=O)C=CC12C(CCCC1(O2)C)(C)C",
    "MolecularWeight": 208.3,
-   "name": "refchem:93280"
+   "name": "5,6-epoxy-beta-ionone"
   },
   "90927": {
    "CID": 90927,
@@ -127637,14 +127637,14 @@
    "IUPACName": "3,7-dimethyloct-6-enal;1H-indole",
    "IsomericSMILES": "CC(CCC=C(C)C)CC=O.C1=CC=C2C(=C1)C=CN2",
    "MolecularWeight": 271.4,
-   "name": "refchem:105192"
+   "name": "reactive orange 68"
   },
   "91692850": {
    "CID": 91692850,
    "IUPACName": "(2R,3R,4S,5S,6R)-2-[3,4-dihydroxy-2,5-bis(hydroxymethyl)oxolan-2-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol",
    "IsomericSMILES": "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)OC2(C(C(C(O2)CO)O)O)CO)O)O)O)O",
    "MolecularWeight": 342.3,
-   "name": "refchem:698705"
+   "name": "g29155xh"
   },
   "91696": {
    "CID": 91696,
@@ -128267,7 +128267,7 @@
    "IUPACName": "octadecanoic acid;propane-1,2,3-triol",
    "IsomericSMILES": "CCCCCCCCCCCCCCCCCC(=O)O.C(C(CO)O)O",
    "MolecularWeight": 376.58,
-   "name": "refchem:1085937"
+   "name": "glyceryl stearate"
   },
   "93073": {
    "CID": 93073,
@@ -128638,7 +128638,7 @@
    "IUPACName": "(1aR,4S,4aS,7R,7aS)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",
    "IsomericSMILES": "C[C@@H]1CC[C@H]2[C@@H]1C3[C@H](C3(C)C)CC[C@]2(C)O",
    "MolecularWeight": 222.37,
-   "name": "refchem:1093137"
+   "name": "npc325044"
   },
   "94175": {
    "CID": 94175,
@@ -130234,7 +130234,7 @@
    "IUPACName": "3,7-dimethylocta-2,6-dienoic acid",
    "IsomericSMILES": "CC(=CCCC(=CC(=O)O)C)C",
    "MolecularWeight": 168.24,
-   "name": "refchem:1066156"
+   "name": "3,7-dimethylocta-2,6-dienoic acid"
   },
   "9989226": {
    "CID": 9989226,
