@@ -9,7 +9,8 @@ year = 2000
 tags = "human;intensity;academic"
 license = "CC-BY-4.0"
 license_url = "https://creativecommons.org/licenses/by/4.0/"
-license_class = "open"
+license_class = "open"            # open | oa_supplement | nc | link_only (STANDARDS §12)
+terms = ""                        # exact quoted terms of use; required for nc and link_only
 accessed = 2026-12-23
 extra = "Caveats, deviations from the paper, unresolved stimuli"
 
