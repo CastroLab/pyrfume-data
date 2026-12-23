@@ -1,0 +1,17 @@
+Stimulus,name,raw_name,stimulus_type,repeated_item
+1,banana,Banana,essential oil,False
+2,lemon,Lemon,essential oil,False
+3,garlic,Garlic,essential oil,False
+4,cinnamon,Cinnamon,essential oil,False
+5,eucalyptus,Eucalyptus,essential oil,False
+6,orange,Orange,essential oil,False
+7,coffee,Coffee,essential oil,False
+8,peppermint,Peppermint,essential oil,True
+9,rose,Rose,essential oil,False
+10,cloves,Cloves,essential oil,False
+11,peppermint,Peppermint,essential oil,True
+12,smoke,Smoke,essential oil,False
+13,wood,Wood,essential oil,False
+14,pineapple,Pineapple,essential oil,False
+15,lavender,Lavender,essential oil,False
+16,leather,Leather,essential oil,False
