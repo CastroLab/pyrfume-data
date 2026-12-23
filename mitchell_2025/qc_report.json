@@ -1,0 +1,72 @@
+{
+ "all_checks_pass": true,
+ "archive": "mitchell_2025",
+ "checks": [
+  {
+   "check": "upsit_40_items",
+   "detail": "40 items; set equals the 40 UPSIT answer labels (3 printed with combined labels: ['licorice/anise', 'menthol/eucalyptus', 'sandalwood/incense'])",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "n_rows",
+   "detail": "behavior_1 80 rows (40 x 2 groups), behavior_2 40 rows",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "groups",
+   "detail": "each item has exactly one row per group",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "ranges",
+   "detail": "proportion 0.22-0.73, SD 0.41-0.5, p in [0,1]",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "adjusted_ge_raw",
+   "detail": "BH-adjusted p >= raw p for every item",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "sorted_by_p",
+   "detail": "rows are in ascending p order as printed",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "significant_items_match_text",
+   "detail": "p<0.05 items ['chocolate', 'cinnamon', 'dill pickle', 'grape candy', 'licorice/anise', 'pine', 'soap']; article text: 'correct identification rates for pine, cinnamon, soap, dill pickle, grape candy, chocolate and licorice/anise were significantly different'",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "adjusted_significant_match_text",
+   "detail": "adjusted p<0.05 items ['cinnamon', 'pine']; article text: 'when adjusting for multiple comparisons, only pine and cinnamon'",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "spot_check_supp_table1",
+   "detail": "6 cells compared with an independent text extraction (poppler pdftotext)",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "sd_consistent_with_binary_scores",
+   "detail": "SD of a 0/1 score is fixed by its mean; inconsistent rows: ['Pine/pd_hyposmia: mean 0.54 sd 0.47 (binomial ~0.500)', 'Soap/pd_hyposmia: mean 0.62 sd 0.47 (binomial ~0.487)', 'Rubber Tire/pd_hyposmia: mean 0.5 sd 0.49 (binomial ~0.501)']",
+   "kind": "observation",
+   "pass": false
+  },
+  {
+   "check": "p_reproducible_from_means",
+   "detail": "chi-squared p recomputed from the rounded means (+/-0.005, with/without Yates); outside range: ['Pine: printed p 0.0, reproducible range 0.0050-0.0223', 'Soap: printed p 0.0055, reproducible range 0.0315-0.1067', 'Rubber Tire: printed p 0.1893, reproducible range 0.6846-1.0000', 'Lemon: printed p 0.5847, reproducible range 0.7232-1.0000']",
+   "kind": "observation",
+   "pass": false
+  }
+ ]
+}

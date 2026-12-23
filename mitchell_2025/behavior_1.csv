@@ -1,0 +1,81 @@
+Stimulus,group,n_subjects,proportion_correct_0_1,proportion_correct_sd
+Pine,pd_hyposmia,194,0.54,0.47
+Pine,non_pd_hyposmia,194,0.67,0.47
+Cinnamon,pd_hyposmia,194,0.48,0.5
+Cinnamon,non_pd_hyposmia,194,0.29,0.45
+Soap,pd_hyposmia,194,0.62,0.47
+Soap,non_pd_hyposmia,194,0.71,0.45
+Dill Pickle,pd_hyposmia,194,0.37,0.48
+Dill Pickle,non_pd_hyposmia,194,0.49,0.5
+Grape Candy,pd_hyposmia,194,0.47,0.5
+Grape Candy,non_pd_hyposmia,194,0.59,0.49
+Chocolate,pd_hyposmia,194,0.6,0.49
+Chocolate,non_pd_hyposmia,194,0.71,0.45
+Licorice/Anise,pd_hyposmia,194,0.22,0.41
+Licorice/Anise,non_pd_hyposmia,194,0.31,0.46
+Cedar,pd_hyposmia,194,0.48,0.5
+Cedar,non_pd_hyposmia,194,0.58,0.49
+Motor Oil,pd_hyposmia,194,0.46,0.5
+Motor Oil,non_pd_hyposmia,194,0.56,0.5
+Peach,pd_hyposmia,194,0.6,0.49
+Peach,non_pd_hyposmia,194,0.52,0.5
+Rubber Tire,pd_hyposmia,194,0.5,0.49
+Rubber Tire,non_pd_hyposmia,194,0.49,0.5
+Watermelon,pd_hyposmia,194,0.36,0.48
+Watermelon,non_pd_hyposmia,194,0.29,0.46
+Menthol/Eucalyptus,pd_hyposmia,194,0.55,0.5
+Menthol/Eucalyptus,non_pd_hyposmia,194,0.48,0.5
+Peanut,pd_hyposmia,194,0.48,0.5
+Peanut,non_pd_hyposmia,194,0.55,0.5
+Cotton Candy,pd_hyposmia,194,0.58,0.49
+Cotton Candy,non_pd_hyposmia,194,0.64,0.48
+Smoke,pd_hyposmia,194,0.47,0.5
+Smoke,non_pd_hyposmia,194,0.53,0.5
+Baby Powder,pd_hyposmia,194,0.41,0.49
+Baby Powder,non_pd_hyposmia,194,0.47,0.5
+Onion,pd_hyposmia,194,0.62,0.49
+Onion,non_pd_hyposmia,194,0.57,0.5
+Pizza,pd_hyposmia,194,0.24,0.43
+Pizza,non_pd_hyposmia,194,0.28,0.45
+Rose,pd_hyposmia,194,0.4,0.49
+Rose,non_pd_hyposmia,194,0.45,0.5
+Leather,pd_hyposmia,194,0.4,0.49
+Leather,non_pd_hyposmia,194,0.45,0.5
+Sandalwood/Incense,pd_hyposmia,194,0.69,0.47
+Sandalwood/Incense,non_pd_hyposmia,194,0.73,0.44
+Pineapple,pd_hyposmia,194,0.35,0.48
+Pineapple,non_pd_hyposmia,194,0.3,0.46
+Strawberry,pd_hyposmia,194,0.37,0.48
+Strawberry,non_pd_hyposmia,194,0.42,0.49
+Wintergreen Gum,pd_hyposmia,194,0.42,0.49
+Wintergreen Gum,non_pd_hyposmia,194,0.46,0.5
+Flower,pd_hyposmia,194,0.57,0.5
+Flower,non_pd_hyposmia,194,0.53,0.5
+Raspberry,pd_hyposmia,194,0.45,0.5
+Raspberry,non_pd_hyposmia,194,0.49,0.5
+Coconut,pd_hyposmia,194,0.32,0.47
+Coconut,non_pd_hyposmia,194,0.28,0.45
+Clove,pd_hyposmia,194,0.49,0.5
+Clove,non_pd_hyposmia,194,0.45,0.5
+Lemon,pd_hyposmia,194,0.25,0.43
+Lemon,non_pd_hyposmia,194,0.24,0.43
+Apple,pd_hyposmia,194,0.3,0.46
+Apple,non_pd_hyposmia,194,0.28,0.45
+Bubble Gum,pd_hyposmia,194,0.46,0.5
+Bubble Gum,non_pd_hyposmia,194,0.44,0.5
+Grass,pd_hyposmia,194,0.39,0.49
+Grass,non_pd_hyposmia,194,0.41,0.49
+Natural Gas,pd_hyposmia,194,0.38,0.49
+Natural Gas,non_pd_hyposmia,194,0.37,0.48
+Cherry,pd_hyposmia,194,0.39,0.49
+Cherry,non_pd_hyposmia,194,0.4,0.49
+Gasoline,pd_hyposmia,194,0.42,0.5
+Gasoline,non_pd_hyposmia,194,0.41,0.49
+Orange,pd_hyposmia,194,0.37,0.48
+Orange,non_pd_hyposmia,194,0.37,0.48
+Garlic,pd_hyposmia,194,0.56,0.5
+Garlic,non_pd_hyposmia,194,0.56,0.5
+Banana,pd_hyposmia,194,0.29,0.46
+Banana,non_pd_hyposmia,194,0.3,0.46
+Mint,pd_hyposmia,194,0.43,0.5
+Mint,non_pd_hyposmia,194,0.43,0.5
