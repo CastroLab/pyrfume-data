@@ -1,0 +1,39 @@
+# Manifest for Osmo Labs, 2026: The Osmo Scent Taxonomy v1.2, an odour descriptor vocabulary (families, subfamilies, descriptors, textures, sensations) with named example smells
+[source]
+url = "https://github.com/osmoai/taxonomy"
+title = "The Osmo Scent Taxonomy"
+authors = "Osmo Labs, PBC"
+year = 2026
+tags = "human;odorCharacter;industry"
+license = "ODbL-1.0"
+license_url = "https://raw.githubusercontent.com/osmoai/taxonomy/main/LICENSE.md"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Descriptor-vocabulary archive (Round-2 permissive scope): there is NO physical odour stimulus, no panel, no subject and no molecule. stimuli.csv lists (a) the 254 vocabulary terms, stimulus_type grand_family (11), subfamily (63), descriptor (138), texture (27), sensation (15), from taxonomy.json (identical to the xlsx 'Flat Lists' sheet, asserted in main.py), and (b) 382 named 'object smells' from the xlsx 'Examples' sheet (stimulus_type object_smell; e.g. 'Horsey', 'Garlic, Onion', 'Rubber (Burnt)'), each a word/phrase, not a presented odour. Multi-object cells ('Tonalid, Galaxolide', 'Cherry Blossom, Apple Blossom, ...') are kept as one stimulus, as written by Osmo; 'Tonalid, Galaxolide' (row 11) and 'Tonalid/Galaxolide' (row 279) are different spellings kept as separate stimuli. Several object smells are single molecules or trade-name materials (Tonalid, Galaxolide, Ambroxan, Norlimbanol, tert-butyl mercaptan, ...), but the source gives no identifier, so no CID was assigned (no name lookups: the stimuli are words) and there is no molecules.csv.
+behavior_1.csv is Osmo's expert annotation of each example (one row per term per example row): role = the xlsx column (grand_family, subfamily_mandatory, subfamily_optional, descriptors), position within a comma-separated cell, term (a vocabulary Stimulus ID), term_type, and bracketed (True when Osmo wrote the term in [square brackets]; all bracketed terms are textures or sensations; the source does not define the brackets). Terms in the subfamily/descriptor columns are not restricted to that level (e.g. a grand family name may appear as an optional subfamily); term_type gives the actual vocabulary level. Some objects have several example rows (13 objects; e.g. 'Cashmeran Wool' twice with different profiles, 'Horsey' and 'Leather' twice with identical profiles); example_row (1-based xlsx row) keeps them apart.
+3 Examples rows (xlsx rows 294, 299, 305: Sweet/Balsamic profiles with an empty 'Object Smells' cell) have no stimulus and are dropped. Whitespace is trimmed (source has trailing spaces, e.g. 'Medicinal ', 'Praline '). behavior_2.csv is the subfamily -> grand-family hierarchy (taxonomy.json SUB_TO_GRAND, identical to the xlsx 'Mapping' sheet). Grand-family colours (GRAND_FAMILY_COLORS) are in stimuli.csv.
+Version: README citation 'version 1.2', year 2026 (xlsx created 2026-08-11); repository snapshot = codeload main zip, top commit d5c91ba2d1a3f5128d96fe8ae53504903b070860, files dated 2026-10-28. The registry candidate was named osmo_2025; renamed osmo_2026 after the cited year (STANDARDS 1). 'osmo' is a corporate author, not a surname; the lead may prefer a database-style name.
+License: ODbL-1.0 (share-alike). LICENSE (= LICENSE.md as downloaded) states: 'Share-Alike: If you publicly redistribute the database, or an adaptation of it, you must also distribute it under the ODbL v1.0.' and 'Keep Open: If you use the database to create a derivative database and share it, you must also make that derivative database available under the ODbL.' Attribution: reference 'The Osmo Scent Taxonomy' and link https://github.com/osmoai/taxonomy. Trademark note: '"Osmo" and "Osmo Scent Taxonomy" are trademarks of Osmo, Inc. Use of these names must follow Osmo's trademark policy.' The processed tables of this archive are an adaptation and are therefore also ODbL-1.0. The PNG posters (families.png, descriptors.png) are not committed (images only, same content as taxonomy.pdf)."""
+
+[raw]
+"taxonomy.json" = "github.com/osmoai/taxonomy data/taxonomy.json as downloaded: GRAND_FAMILIES, SUBFAMILIES, DESCRIPTORS, TEXTURES, SENSATIONS, GRAND_FAMILY_COLORS, SUB_TO_GRAND"
+"taxonomy.xlsx" = "data/taxonomy.xlsx as downloaded: sheets 'Flat Lists', 'Mapping' (subfamily -> grand family) and 'Examples' (398 non-empty rows: grand family, mandatory/optional subfamily, descriptors, object smells)"
+"taxonomy.pdf" = "data/taxonomy.pdf as downloaded: one-page poster of the taxonomy (reference only, not read by main.py)"
+"osmo_README.md" = "Repository README.md as downloaded (renamed): description, term counts, citation (v1.2, 2026)"
+
+[processed]
+"stimuli.csv" = "636 rows: Stimulus (gf_/sf_/de_/tx_/se_/obj_ + slug), name (as in source, whitespace-trimmed), stimulus_type (grand_family|subfamily|descriptor|texture|sensation|object_smell), grand_family (for grand families and subfamilies), grand_family_color_hex, source_list (json list or 'Examples'), source_order (position in list, or first xlsx row for object smells)"
+"behavior_1.csv" = "1841 rows, long form, Osmo's taxonomy annotation of each example object smell: Stimulus (object smell), example_row (xlsx row), role, position, term (vocabulary Stimulus ID), term_name, term_type, bracketed (True/False), raw_term"
+"behavior_2.csv" = "63 rows: Stimulus (subfamily), parent (grand-family Stimulus ID), parent_name, relation = subfamily_of"
+
+[code]
+"main.py" = "Processing workflow (offline, deterministic)"
+"qc.py" = "QC: counts vs README, spot checks of example rows and hierarchy against the raw files; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 636
+n_molecules = 0
+n_rows = 2540
+unresolved_stimuli = 0
+notes = "No molecular stimuli by nature (vocabulary terms and named object smells); stimuli.csv has no CID column."

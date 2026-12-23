@@ -1,0 +1,248 @@
+{
+ "archive": "osmo_2026",
+ "checks": [
+  {
+   "check": "n_grand_family (README)",
+   "expected": 11,
+   "observed": 11,
+   "pass": true
+  },
+  {
+   "check": "n_subfamily (README)",
+   "expected": 63,
+   "observed": 63,
+   "pass": true
+  },
+  {
+   "check": "n_descriptor (README)",
+   "expected": 138,
+   "observed": 138,
+   "pass": true
+  },
+  {
+   "check": "n_texture (README)",
+   "expected": 27,
+   "observed": 27,
+   "pass": true
+  },
+  {
+   "check": "n_sensation (README)",
+   "expected": 15,
+   "observed": 15,
+   "pass": true
+  },
+  {
+   "check": "example rows non-empty",
+   "expected": 398,
+   "observed": 398,
+   "pass": true
+  },
+  {
+   "check": "example rows with an object smell (3 rows have none and are dropped)",
+   "expected": 395,
+   "observed": 395,
+   "pass": true
+  },
+  {
+   "check": "hierarchy rows = SUB_TO_GRAND",
+   "expected": 63,
+   "observed": 63,
+   "pass": true
+  },
+  {
+   "check": "every subfamily has a grand-family parent",
+   "expected": true,
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "all behavior_1 terms are vocabulary stimuli",
+   "expected": true,
+   "observed": true,
+   "pass": true
+  }
+ ],
+ "spot_checks": [
+  {
+   "xlsx_row": 346,
+   "raw": [
+    "Woody",
+    "Earthy",
+    "Marine",
+    "Mushroomy, Mossy",
+    "Bark Moss"
+   ],
+   "archive_object": "Bark Moss",
+   "archive_terms": [
+    "Woody",
+    "Earthy",
+    "Marine",
+    "Mushroomy",
+    "Mossy"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 283,
+   "raw": [
+    "Sweet/Balsamic",
+    "Balsamic",
+    "Woody",
+    "Peppery, Citrus",
+    "Elemi"
+   ],
+   "archive_object": "Elemi",
+   "archive_terms": [
+    "Sweet/Balsamic",
+    "Balsamic",
+    "Woody",
+    "Peppery",
+    "Citrus"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 261,
+   "raw": [
+    "Soulful",
+    "Roasted",
+    "Greasy",
+    "Pyrazinic, Slimy",
+    "Meat (Roasted)"
+   ],
+   "archive_object": "Meat (Roasted)",
+   "archive_terms": [
+    "Soulful",
+    "Roasted",
+    "Greasy",
+    "Pyrazinic",
+    "Slimy"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 345,
+   "raw": [
+    "Woody",
+    "Earthy",
+    "Yeasty/Fermented",
+    "Musty, Mushroomy",
+    "Mildew, Mold"
+   ],
+   "archive_object": "Mildew, Mold",
+   "archive_terms": [
+    "Woody",
+    "Earthy",
+    "Yeasty/Fermented",
+    "Musty",
+    "Mushroomy"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 37,
+   "raw": [
+    "Floral",
+    "Chemical/Solventy",
+    null,
+    "Inky",
+    "Ink"
+   ],
+   "archive_object": "Ink",
+   "archive_terms": [
+    "Floral",
+    "Chemical/Solventy",
+    "Inky"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 286,
+   "raw": [
+    "Sweet/Balsamic",
+    "Balsamic",
+    "Liquor-like",
+    "Vanillic, Cinnamic",
+    "Balsam (Peru)"
+   ],
+   "archive_object": "Balsam (Peru)",
+   "archive_terms": [
+    "Sweet/Balsamic",
+    "Balsamic",
+    "Liquor-like",
+    "Vanillic",
+    "Cinnamic"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 379,
+   "raw": [
+    "Woody",
+    "Smoldering",
+    "Metallic",
+    "Pyrazinic, Smoky",
+    "Ash"
+   ],
+   "archive_object": "Ash",
+   "archive_terms": [
+    "Woody",
+    "Smoldering",
+    "Metallic",
+    "Pyrazinic",
+    "Smoky"
+   ],
+   "pass": true
+  },
+  {
+   "xlsx_row": 54,
+   "raw": [
+    "Floral",
+    "White Floral",
+    "Spicy",
+    "Rubbery/Olivy, Green",
+    "Casablanca Lily"
+   ],
+   "archive_object": "Casablanca Lily",
+   "archive_terms": [
+    "Floral",
+    "White Floral",
+    "Spicy",
+    "Rubbery/Olivy",
+    "Green"
+   ],
+   "pass": true
+  },
+  {
+   "subfamily": "Berries",
+   "json_parent": "Fruity",
+   "archive_parent": "Fruity",
+   "pass": true
+  },
+  {
+   "subfamily": "Cassis",
+   "json_parent": "Fruity",
+   "archive_parent": "Fruity",
+   "pass": true
+  },
+  {
+   "subfamily": "Cherry/Almondy",
+   "json_parent": "Fruity",
+   "archive_parent": "Fruity",
+   "pass": true
+  },
+  {
+   "subfamily": "Yeasty/Fermented",
+   "json_parent": "Fruity",
+   "archive_parent": "Fruity",
+   "pass": true
+  },
+  {
+   "subfamily": "Metallic",
+   "json_parent": "Mineral",
+   "archive_parent": "Mineral",
+   "pass": true
+  }
+ ],
+ "all_pass": true
+}
