@@ -1,0 +1,38 @@
+# Manifest for Wnuk et al., 2020: Chao-Jaccard similarity between 22 Thai smell terms (input to the paper's cluster analysis)
+[source]
+doi = "10.5281/zenodo.23689203"
+url = "https://zenodo.org/records/23689203"
+title = "Smell terms are not rara: A semantic investigation of odor vocabulary in Thai"
+authors = "E Wnuk, R Laophairoj, A Majid"
+year = 2020
+tags = "human;similarity;academic"
+license = "CC-BY-NC-4.0"
+license_url = "https://zenodo.org/records/23689203"
+license_class = "nc"
+terms = "Zenodo record 23689203 license: 'Creative Commons Attribution Non Commercial 4.0 International' (metadata.license.id = 'cc-by-nc-4.0'; legal code https://creativecommons.org/licenses/by-nc/4.0/legalcode). README_similarity_matrix.txt: 'If using this matrix, please cite the original publication: Wnuk, E., Laophairoj, R., & Majid, A. (2020). Smell terms are not rara: A semantic investigation of odor vocabulary in Thai. Linguistics, 58(4), 937-966.'"
+accessed = 2026-12-23
+extra = """NON-COMMERCIAL license (CC-BY-NC-4.0): needs maintainer approval.
+Paper: Wnuk E, Laophairoj R, Majid A (2020) Linguistics 58(4):937-966 (De Gruyter). The paper DOI could not be confirmed from this environment (Crossref and the publisher page are not reachable), so `doi` is the data record's Zenodo DOI. Zenodo record 23689203: created 2026-10-30, publication_date 2020-02-19, resource type 'other', single version, journal fields Linguistics 58(4) 937-966.
+Content (README_similarity_matrix.txt): 'the similarity matrix used as input to the hierarchical cluster analysis in Section 6 of Wnuk, Laophairoj & Majid (2020). The matrix contains similarity values of the Chao Jaccard index for all pairs of investigated smell terms.' How the index was computed (which elicitation data, which co-occurrence unit) is described only in the paper, which we could not access; it is not restated here.
+No physical odour stimulus: each 'stimulus' is a Thai smell term (stimulus_type 'odor term'); measurement = similarity between two terms. Terms are the file's simplified romanisations (tone marks removed; 'eu'/'euu' for the high back unrounded vowel, per README); spelling_readme gives the four tone-marked forms the README lists. No English glosses are in the release, so none are added.
+behavior_1.csv holds the 231 unordered pairs (upper triangle in matrix order); the diagonal (1.0 by definition) is omitted. The matrix is reconstructed exactly from the long table in qc.py. No molecules."""
+
+[raw]
+"chao_jaccard.csv" = "Zenodo file as downloaded: 22 x 22 symmetric Chao-Jaccard similarity matrix, first row/column = term labels in the same order"
+"README_similarity_matrix.txt" = "Zenodo file as downloaded: description, spelling notes and citation request"
+
+[processed]
+"stimuli.csv" = "22 Thai smell terms: Stimulus (term as in the matrix), name, stimulus_type, language, spelling_readme (tone-marked form where the README gives one), matrix_order"
+"behavior_1.csv" = "231 rows, one per unordered term pair: StimulusA, StimulusB, chao_jaccard_similarity_0_1"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts, symmetry, range, exact matrix reconstruction, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 22
+n_molecules = 0
+n_rows = 231
+unresolved_stimuli = 22
+notes = "Stimuli are odour words, not molecules (no CID column). qc.py 8/8 checks pass; the source matrix is reconstructed exactly."
