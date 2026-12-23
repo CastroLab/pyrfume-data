@@ -151,7 +151,7 @@ def cids_to_properties(cids) -> dict[int, dict]:
 
 _REGISTRY_ID = re.compile(
     r"^(\d{2,7}-\d{2}-\d|\d{3}-\d{3}-\d|EINECS|EC |UNII|DTXSID|DTXCID|CHEBI:|CHEMBL|SCHEMBL|NSC|"
-    r"MFCD|AKOS|ZINC|BRN |HSDB|FEMA|CCRIS|AI3-|WLN|InChI|NCGC|BDBM|Q\d+$)", re.IGNORECASE)
+    r"MFCD|AKOS|ZINC|BRN |HSDB|FEMA|CCRIS|AI3-|WLN|InChI|NCGC|BDBM|Q\d+$|[A-Za-z]+:\S+$)", re.IGNORECASE)
 
 
 def _norm_name(s: str) -> str:
