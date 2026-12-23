@@ -1028,14 +1028,14 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 10015,198.35,CCCCCCC(=O)CCCCCC,tridecan-7-one,7-tridecanone
 10024,104.15,CCOCOCC,ethoxymethoxyethane,diethoxymethane
 10045,102.18,CC(C(C)(C)C)O,"3,3-dimethylbutan-2-ol","3,3-dimethyl-2-butanol"
-10049,154.25,C[C@]12CC[C@@H](C1(C)C)C[C@H]2O,"(1S,2R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",npc189036
+10049,154.25,C[C@]12CC[C@@H](C1(C)C)C[C@H]2O,"(1S,2R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",dl-isoborneol
 10050,152.24,C[C@]12CCC(C1(C)C)CC2=O,"(1S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one","camphor, (1s)-"
-10099,204.36,C[C@@H]1CC[C@@H]2C13CC=C(C(C3)C2(C)C)C,"(2R,5S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene",npc47608
+10099,204.36,C[C@@H]1CC[C@@H]2C13CC=C(C(C3)C2(C)C)C,"(2R,5S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene","(2r,5s)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene"
 10102,204.36,C[C@@]12CCC[C@]3(C1)C=CC([C@@H]3CC2)(C)C,"(1S,5S,8S)-4,4,8-trimethyltricyclo[6.3.1.01,5]dodec-2-ene",clovene
 10106,154.25,CC(C)C12CCC(O1)(CC2)C,1-methyl-4-propan-2-yl-7-oxabicyclo[2.2.1]heptane,"1,4-cineole"
 10123,204.36,CC1=CCCC2(C1CC(CC2)C(=C)C)C,"5,8a-dimethyl-3-prop-1-en-2-yl-2,3,4,4a,7,8-hexahydro-1H-naphthalene","2-isopropenyl-4a,8-dimethyl-1,2,3,4,4a,5,6,8a-octahydronaphthalene"
 10129,138.25,CC1CCC2CC1C2(C)C,"2,6,6-trimethylbicyclo[3.1.1]heptane",pinane
-10137,204.36,C[C@]12CCCC(C3[C@@H]1CCC3C2=C)(C)C,"(1S,7S)-3,3,7-trimethyl-8-methylidenetricyclo[5.4.0.02,9]undecane",npc279404
+10137,204.36,C[C@]12CCCC(C3[C@@H]1CCC3C2=C)(C)C,"(1S,7S)-3,3,7-trimethyl-8-methylidenetricyclo[5.4.0.02,9]undecane",pdsnlyselaiebu-pqnsmmmdsa-n
 10178,287.14,CN(C1=C(C=C(C=C1[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-],"N-methyl-N-(2,4,6-trinitrophenyl)nitramide",nitramine
 10204,288.43,C[C@]12CC[C@H]3[C@H]([C@@H]1CC[C@H]2O)CCC4=CC(=O)CC[C@]34C,"(8R,9S,10R,13S,14S,17R)-17-hydroxy-10,13-dimethyl-1,2,6,7,8,9,11,12,14,15,16,17-dodecahydrocyclopenta[a]phenanthren-3-one",epitestosterone
 10223,204.36,CC1=CC2C(CCC(=C2CC1)C)C(C)C,"4,7-dimethyl-1-propan-2-yl-1,2,3,5,6,8a-hexahydronaphthalene","naphthalene, 1,2,3,5,6,8a-hexahydro-4,7-dimethyl-1-(1-methylethyl)-, (1s-cis)-"
@@ -1533,7 +1533,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 15606,172.27,CCCCCCCCC(=O)OC,methyl nonanoate,methyl nonanoate
 15607,200.32,CCCCCCCCCCC(=O)OC,methyl undecanoate,methyl undecanoate
 15608,228.38,CCCCCCCCCCCCC(=O)OC,methyl tridecanoate,methyl tridecanoate
-15613,142.2,CC(C)OC(=O)C=C(C)C,propan-2-yl 3-methylbut-2-enoate,npc17697
+15613,142.2,CC(C)OC(=O)C=C(C)C,propan-2-yl 3-methylbut-2-enoate,isopropyl 3-methyl-2-butenoate
 15619,118.18,CC(C)C(OC)OC,"1,1-dimethoxy-2-methylpropane","1,1-dimethoxy-2-methylpropane"
 15629,214.65,CN(C(=O)NC1=CC=C(C=C1)Cl)OC,3-(4-chlorophenyl)-1-methoxy-1-methylurea,monolinuron
 15643,200.18,CNP(=O)(NC)OC1=CC=CC=C1,N-[methylamino(phenoxy)phosphoryl]methanamine,diamidafos
@@ -1669,7 +1669,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 19188,152.15,C1=CC=C(C=C1)OCC(=O)O,2-phenoxyacetic acid,phenoxyacetic acid
 19223,186.29,CC(CCCC(C)(C)OC)CC=O,"7-methoxy-3,7-dimethyloctanal","7-methoxy-3,7-dimethyloctanal"
 19233,164.16,C[C@@H]([C@@H]([C@H]([C@H](C=O)O)O)O)O,"(2R,3R,4S,5S)-2,3,4,5-tetrahydroxyhexanal","(2r,3r,4s,5s)-2,3,4,5-tetrahydroxyhexanal"
-19243,156.27,C[C@@H]1CC[C@@H](C(C1)O)C(C)C,"cis-(2R,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",npc168552
+19243,156.27,C[C@@H]1CC[C@@H](C(C1)O)C(C)C,"cis-(2R,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",neomenthol
 19244,156.27,C[C@@H]1CC[C@@H]([C@@H](C1)O)C(C)C,"(1R,2R,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",(+)-neoisomenthol
 19284,362.51,CCCCCCCOC(=O)C1=CC=CC=C1C(=O)OCCCCCCC,"diheptyl benzene-1,2-dicarboxylate",diheptyl phthalate
 19309,128.13,CC1C(=O)C(=C(O1)C)O,"4-hydroxy-2,5-dimethylfuran-3-one",furaneol
@@ -1841,7 +1841,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 24602,18.02,[2H]O[2H],deuterated water,deuterium oxide
 24624,176.26,CCOCCC(OCC)OCC,"1,1,3-triethoxypropane","1,1,3-triethoxypropane"
 24632,254.1,[O-]P(=O)([O-])OP(=O)([O-])[O-].[Ca+2].[Ca+2],dicalcium;phosphonato phosphate,calcium pyrophosphate
-24667,360.49,CC(C)(C)C1=C(C=CC(=C1)O)OC.CC(C)(C)C1=C(C=CC(=C1)OC)O,2-tert-butyl-4-methoxyphenol;3-tert-butyl-4-methoxyphenol,npc482626
+24667,360.49,CC(C)(C)C1=C(C=CC(=C1)O)OC.CC(C)(C)C1=C(C=CC(=C1)OC)O,2-tert-butyl-4-methoxyphenol;3-tert-butyl-4-methoxyphenol,butylhydroxyanisole crs
 24672,433.42,C1=CC=C2C(=C1)C(=O)C(C2=O)C3=NC4=C(C=C(C=C4C=C3)S(=O)(=O)O)S(=O)(=O)O,"2-(1,3-dioxoinden-2-yl)quinoline-6,8-disulfonic acid","2-(1,3-dioxo-2,3-dihydro-1h-inden-2-yl)quinoline-6,8-disulfonic acid"
 24680,192.3,CC1=CCCC(C1C=CC(=O)C)(C)C,"4-(2,6,6-trimethylcyclohex-2-en-1-yl)but-3-en-2-one",irisone
 24685,179.22,CC(C)OC(=O)NC1=CC=CC=C1,propan-2-yl N-phenylcarbamate,propham
@@ -2104,7 +2104,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 41570,212.31,CC1=CC(=C(O1)C)SC(=O)CC(C)C,"S-(2,5-dimethylfuran-3-yl) 3-methylbutanethioate","2,5-dimethyl-3-thioisovalerylfuran"
 41690,180.29,C1CCC(CC1)C2CCC(=O)CC2,4-cyclohexylcyclohexan-1-one,4-cyclohexylcyclohexanone
 41923,266.47,CCCCCCCCCCCCCCCC=CC=O,octadec-2-enal,(e)-2-octadecenal
-41971,124.23,CCCCCC=CC=C,"nona-1,3-diene",npc232882
+41971,124.23,CCCCCC=CC=C,"nona-1,3-diene",nonadiene
 42011,140.23,CCC=CCC=CCCO,"nona-3,6-dien-1-ol","3,6-nonadien-1-ol"
 42296,192.3,CC=CC(=O)C1C(C=CCC1(C)C)C,"1-(2,6,6-trimethylcyclohex-3-en-1-yl)but-2-en-1-one","1-(2,6,6-trimethylcyclohex-3-en-1-yl)but-2-en-1-one"
 42538,128.22,CCCCC=CC(C)O,oct-3-en-2-ol,oct-3-en-2-ol
@@ -2177,8 +2177,8 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 61052,192.26,CCC(=O)OCCCC1=CC=CC=C1,3-phenylpropyl propanoate,3-phenylpropyl propionate
 61054,166.18,COC1=CC=C(C=C1)COC=O,(4-methoxyphenyl)methyl formate,4-methoxybenzyl formate
 61057,184.32,CC(C)CC(C)CC(=O)CC(C)C,"2,6,8-trimethylnonan-4-one","2,6,8-trimethyl-4-nonanone"
-61060,154.25,C[C@@]12CC[C@H](C1(C)C)C[C@H]2O,"(1R,2R,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",npc152989
-61061,196.29,CC(=O)O[C@@H]1C[C@@H]2CC[C@@]1(C2(C)C)C,"[(1R,2R,4S)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] acetate",npc55740
+61060,154.25,C[C@@]12CC[C@H](C1(C)C)C[C@H]2O,"(1R,2R,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",dl-isoborneol
+61061,196.29,CC(=O)O[C@@H]1C[C@@H]2CC[C@@]1(C2(C)C)C,"[(1R,2R,4S)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] acetate",isobomyl acetate
 61071,206.33,CCC(=O)C=CC1C(=CCCC1(C)C)C,"1-(2,6,6-trimethylcyclohex-2-en-1-yl)pent-1-en-3-one","1-(2,6,6-trimethyl-2-cyclohexen-1-yl)pent-1-en-3-one"
 61072,206.33,CCC(=O)C=CC1=C(CCCC1(C)C)C,"1-(2,6,6-trimethylcyclohexen-1-yl)pent-1-en-3-one","1-(2,6,6-trimethyl-1-cyclohexen-1-yl)pent-1-en-3-one"
 61073,206.33,CC1=CCCC(C1C=C(C)C(=O)C)(C)C,"3-methyl-4-(2,6,6-trimethylcyclohex-2-en-1-yl)but-3-en-2-one","3-methyl-4-(2,6,6-trimethylcyclohex-2-en-1-yl)but-3-en-2-one"
@@ -3318,7 +3318,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 94143,152.24,CC1=CCCC(C1C=O)(C)C,"2,6,6-trimethylcyclohex-2-ene-1-carbaldehyde",alpha-cyclocitral
 94164,204.36,CC(=CCCC1(C2CC3C1(C3C2)C)C)C,"1,7-dimethyl-7-(4-methylpent-3-enyl)tricyclo[2.2.1.02,6]heptane",santalene
 94173,152.24,CC1([C@H]2C[C@@H]1C(=C)C(C2)O)C,"(1S,5S)-6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptan-3-ol",ns00123095
-94174,222.37,C[C@@H]1CC[C@H]2[C@@H]1C3[C@H](C3(C)C)CC[C@]2(C)O,"(1aR,4S,4aS,7R,7aS)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",npc325044
+94174,222.37,C[C@@H]1CC[C@H]2[C@@H]1C3[C@H](C3(C)C)CC[C@]2(C)O,"(1aR,4S,4aS,7R,7aS)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",viridiflorol (incomplete stereochemistry)
 94175,324.42,COC1=CC2=C(C=CN=C2C=C1)[C@H]([C@H]3C[C@@H]4CCN3C[C@@H]4C=C)O,"(R)-[(2R,4S,5R)-5-ethenyl-1-azabicyclo[2.2.2]octan-2-yl]-(6-methoxyquinolin-4-yl)methanol",epiquinidine
 94178,198.26,C1=CC=C(C=C1)CC(C2=CC=CC=C2)O,"1,2-diphenylethanol","1,2-diphenylethanol"
 94182,118.13,CC(COC(=O)C)O,2-hydroxypropyl acetate,2-hydroxypropyl acetate
@@ -3532,7 +3532,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 101679,222.37,CC1=CCC2(CC[C@@H](C2(CC1)O)C(C)C)C,"(3R)-6,8a-dimethyl-3-propan-2-yl-1,2,3,4,5,8-hexahydroazulen-3a-ol","(3r)-6,8a-dimethyl-3-propan-2-yl-1,2,3,4,5,8-hexahydroazulen-3a-ol"
 101680,154.25,CC1(C2CCC(C2)C1(C)O)C,"2,3,3-trimethylbicyclo[2.2.1]heptan-2-ol",camphene hydrate
 101696,194.32,CC1=CCCC(C1C=CC(C)O)(C)C,"4-(2,6,6-trimethylcyclohex-2-en-1-yl)but-3-en-2-ol","4-(2,6,6-trimethylcyclohex-2-en-1-yl)but-3-en-2-ol"
-101716,222.37,CC1CCC2C1C3C(C3(C)C)CCC2(C)O,"1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",npc239037
+101716,222.37,CC1CCC2C1C3C(C3(C)C)CCC2(C)O,"1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol","1,1,4,7-tetramethyldecahydro-1h-cyclopropa[e]azulen-4-ol"
 101750,272.48,CC(=CCCC1=CCC(CC1)C(=C)CCC=C(C)C)C,"4-(6-methylhepta-1,5-dien-2-yl)-1-(4-methylpent-3-enyl)cyclohexene",alpha-camphorene
 101759,168.24,CCCCCC=CC=CC(=O)O,"deca-2,4-dienoic acid","deca-2,4-dienoic acid"
 101921,142.24,C[C@@H]1C[C@@H](CC(C1)(C)C)O,"cis-(1S,5S)-3,3,5-trimethylcyclohexan-1-ol","cis-3,3,5-trimethylcyclohexanol"
@@ -4463,7 +4463,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 246089,200.32,CCCCCCCC1(OCC(O1)C)C,"2-heptyl-2,4-dimethyl-1,3-dioxolane","2-heptyl-2,4-dimethyl-1,3-dioxolane"
 246728,128.22,CCCCCC(=O)CC,octan-3-one,3-octanone
 246929,220.27,CCOC(=O)C(CC1=CC=CC=C1)C(=O)C,ethyl 2-benzyl-3-oxobutanoate,ethyl 2-benzylacetoacetate
-247573,196.29,CC(=O)O[C@H]1C[C@H]2CC[C@]1(C2(C)C)C,"[(1S,2S,4R)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] acetate",npc180398
+247573,196.29,CC(=O)O[C@H]1C[C@H]2CC[C@]1(C2(C)C)C,"[(1S,2S,4R)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] acetate","isoborneol, acetate"
 247704,183.21,CNC[C@H](C1=CC(=C(C=C1)O)O)O,"4-[(1S)-1-hydroxy-2-(methylamino)ethyl]benzene-1,2-diol",(s)-adrenaline
 248474,150.18,CC1=CC=C(C=C1)CC(=O)O,2-(4-methylphenyl)acetic acid,p-tolylacetic acid
 248488,192.39,C(CCCCS)CCCCS,"nonane-1,9-dithiol","1,9-nonanedithiol"
@@ -4577,8 +4577,8 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 439250,136.24,CC1=CC[C@H](CC1)C(=C)C,(4S)-1-methyl-4-prop-1-en-2-ylcyclohexene,(-)-limonene
 439263,156.27,C[C@@H]1CC[C@H]([C@H](C1)O)C(C)C,"(1S,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",(+)-neomenthol
 439368,130.14,CC1(COC(=O)[C@@H]1O)C,"(3R)-3-hydroxy-4,4-dimethyloxolan-2-one",d-(-)-pantolactone
-439568,154.25,CC1(C2CCC1([C@H](C2)O)C)C,"(2S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",npc308218
-439569,154.25,CC1(C2CCC1([C@@H](C2)O)C)C,"(2R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",npc196490
+439568,154.25,CC1(C2CCC1([C@H](C2)O)C)C,"(2S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",dl-isoborneol
+439569,154.25,CC1(C2CCC1([C@@H](C2)O)C)C,"(2R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",(+/-)-isoborneol
 439570,150.22,CC1=CC[C@H](CC1=O)C(=C)C,(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,(-)-carvone
 439655,150.09,[C@H]([C@@H](C(=O)O)O)(C(=O)O)O,"(2S,3S)-2,3-dihydroxybutanedioic acid",d-tartaric acid
 439711,154.25,C[C@]12CC[C@H](C1)C([C@H]2O)(C)C,"(1S,2S,4R)-1,3,3-trimethylbicyclo[2.2.1]heptan-2-ol",(-)-endo-fenchol
@@ -4608,7 +4608,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 442343,222.37,CC1=CC[C@H](CC1)[C@](C)(CCC=C(C)C)O,(2S)-6-methyl-2-[(1S)-4-methylcyclohex-3-en-1-yl]hept-5-en-2-ol,levomenol
 442347,222.37,CC1=CC[C@]2(CC[C@@H]([C@]2(CC1)O)C(C)C)C,"(3R,3aS,8aR)-6,8a-dimethyl-3-propan-2-yl-1,2,3,4,5,8-hexahydroazulen-3a-ol",carotol
 442348,204.36,C[C@@H]1CC[C@@H]2[C@]13CC=C(C(C3)C2(C)C)C,"(1S,2R,5S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene","(1s,2r,5s)-2,6,6,8-tetramethyltricyclo(5.3.1.01,5)undec-8-ene"
-442355,204.36,CC1=CCC2C3C1[C@@]2(CCC3C(C)C)C,"(1R)-1,3-dimethyl-8-propan-2-yltricyclo[4.4.0.02,7]dec-3-ene",npc307011
+442355,204.36,CC1=CCC2C3C1[C@@]2(CCC3C(C)C)C,"(1R)-1,3-dimethyl-8-propan-2-yltricyclo[4.4.0.02,7]dec-3-ene",g77877
 442359,204.36,C[C@@H]1CC[C@H]([C@H]2[C@]13[C@@H]2C(=CC3)C)C(C)C,"(1R,5S,6R,7S,10R)-4,10-dimethyl-7-propan-2-yltricyclo[4.4.0.01,5]dec-3-ene",alpha-cubebene
 442362,222.37,C[C@H]1CCC[C@]2([C@@]13C[C@@]3(CC2)C(C)(C)O)C,"2-[(1aR,3aR,7S,7aR)-3a,7-dimethyl-2,3,4,5,6,7-hexahydro-1H-cyclopropa[i]inden-1a-yl]propan-2-ol",cycloeudesmol
 442368,204.36,CC(=CCCC(=CCC=C(C)C=C)C)C,"3,7,11-trimethyldodeca-1,3,6,10-tetraene","3,7,11-trimethyl-1,3,6,10-dodecatetraene"
@@ -4756,7 +4756,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 521320,158.24,CCCCCC(C)C(=O)OC,methyl 2-methylheptanoate,methyl 2-methylheptanoate
 521321,158.24,CC(C)COC(=O)C(C)(C)C,"2-methylpropyl 2,2-dimethylpropanoate","pivalic acid, 2-methylpropyl ester"
 521326,242.4,CCCCCCCCOC(=O)CCCCCC,octyl heptanoate,octyl heptanoate
-521334,204.36,CC(=C1CCC2(CCCC(=C)C2C1)C)C,"8a-methyl-4-methylidene-6-propan-2-ylidene-2,3,4a,5,7,8-hexahydro-1H-naphthalene",npc322415
+521334,204.36,CC(=C1CCC2(CCCC(=C)C2C1)C)C,"8a-methyl-4-methylidene-6-propan-2-ylidene-2,3,4a,5,7,8-hexahydro-1H-naphthalene",gamma-selinene
 521348,134.24,CCCC(CCO)S,3-sulfanylhexan-1-ol,3-mercapto-1-hexanol
 521380,204.36,CC1=CCC2C(C1)C(CC=C2C)C(C)C,"4,7-dimethyl-1-propan-2-yl-1,2,4a,5,8,8a-hexahydronaphthalene","1-isopropyl-4,7-dimethyl-1,2,4a,5,8,8a-hexahydronaphthalene"
 521384,127.21,CCC1=C(SC=N1)C,"4-ethyl-5-methyl-1,3-thiazole",4-ethyl-5-methylthiazole
@@ -4873,7 +4873,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 529253,158.2,CCCC(=O)OC(C)C(=O)C,3-oxobutan-2-yl butanoate,1-methyl-2-oxopropyl butyrate
 529296,230.3,CCCCCC(CC(=O)OCC)OC(=O)C,ethyl 3-acetyloxyoctanoate,ethyl 3-(acetyloxy)octanoate
 529300,216.28,CCCCCC(CC(=O)OC)OC(=O)C,methyl 3-acetyloxyoctanoate,methyl 3-acetoxyoctanoate
-529304,170.25,CC1(C(O1)CCC(C)(C=C)O)C,"5-(3,3-dimethyloxiran-2-yl)-3-methylpent-1-en-3-ol",npc115469
+529304,170.25,CC1(C(O1)CCC(C)(C=C)O)C,"5-(3,3-dimethyloxiran-2-yl)-3-methylpent-1-en-3-ol",cis-linaloloxide
 529344,161.2,CC(=C)C1=CC(=NC=C1)C(=O)C,1-(4-prop-1-en-2-yl-2-pyridinyl)ethanone,2-acetyl-4-isopropenylpyridine
 529345,163.22,CC(C)C1=CC(=NC=C1)C(=O)C,1-(4-propan-2-yl-2-pyridinyl)ethanone,2-acetyl-4-isopropylpyridine
 529346,147.22,CCC1=NC=CC(=C1)C(=C)C,2-ethyl-4-prop-1-en-2-ylpyridine,2-ethyl-4-prop-1-en-2-ylpyridine
@@ -4965,7 +4965,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 557223,210.27,CCCCCCC(=O)OCC1=CC=CO1,furan-2-ylmethyl heptanoate,"heptanoic acid, 2-furanylmethyl ester"
 557564,152.24,CC1CCC2C(C1=O)C2(C)C,"3,7,7-trimethylbicyclo[4.1.0]heptan-2-one",carone
 557914,126.2,CC(=O)C1(CCCC1)C,1-(1-methylcyclopentyl)ethanone,"ethanone, 1-(1-methylcyclopentyl)-"
-558173,218.34,CC1=CC=C(CC1)C(C)CC(=O)C=C(C)C,"2-methyl-6-(4-methylcyclohexa-1,3-dien-1-yl)hept-2-en-4-one",npc160122
+558173,218.34,CC1=CC=C(CC1)C(C)CC(=O)C=C(C)C,"2-methyl-6-(4-methylcyclohexa-1,3-dien-1-yl)hept-2-en-4-one",tumerone
 558662,196.33,CCCCCCCCC1CCCC1=O,2-octylcyclopentan-1-one,2-octylcyclopentanone
 560109,186.29,CCCCCCCC1OCC(O1)C,"2-heptyl-4-methyl-1,3-dioxolane","2-heptyl-4-methyl-1,3-dioxolane"
 560158,200.32,CC(C)CCCC(C)CCC(=O)OC,"methyl 4,8-dimethylnonanoate","methyl 4,8-dimethylnonanoate"
@@ -5127,7 +5127,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 644160,150.13,C([C@H]([C@@H]([C@H](C=O)O)O)O)O,"(2R,3S,4R)-2,3,4,5-tetrahydroxypentanal",aldehydo-d-xylose
 644216,116.16,CC[C@@H](C)C(=O)OC,methyl (2R)-2-methylbutanoate,methyl (r)-2-methylbutanoate
 656467,146.19,CCOC(=O)C(C)C(C)O,ethyl 3-hydroxy-2-methylbutanoate,ethyl 3-hydroxy-2-methylbutyrate
-657014,154.25,C[C@@]12CC[C@@H](C1(C)C)CC2O,"(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",npc284731
+657014,154.25,C[C@@]12CC[C@@H](C1(C)C)CC2O,"(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",endo-2-bornanol
 657201,362.35,CCCC(CCC)C(=O)OC1C[C@H]2CC[C@@H](C1)[N+]2(C)C.[Br-],"[(1S,5R)-8,8-dimethyl-8-azoniabicyclo[3.2.1]octan-3-yl] 2-propylpentanoate bromide",anisotropine methylbromide
 657202,282.45,CCCC(CCC)C(=O)OC1C[C@H]2CC[C@@H](C1)[N+]2(C)C,"[(1R,5S)-8,8-dimethyl-8-azoniabicyclo[3.2.1]octan-3-yl] 2-propylpentanoate",octatropine
 657297,380.4,C[N+]1([C@@H]2CC(C[C@H]1[C@H]3[C@@H]2O3)OC(=O)[C@H](CO)C4=CC=CC=C4)C.[N+](=O)([O-])[O-],"[(1R,2R,4S,5S)-9,9-dimethyl-3-oxa-9-azoniatricyclo[3.3.1.02,4]nonan-7-yl] (2S)-3-hydroxy-2-phenylpropanoate nitrate",methscopolamine nitrate
@@ -5252,7 +5252,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 2724898,128.22,CCCCC[C@@H](C=C)O,(3S)-oct-1-en-3-ol,(s)-1-octen-3-ol
 2733294,142.2,CCC/C=C/COC(=O)C,[(E)-hex-2-enyl] acetate,trans-2-hexenyl acetate
 2733977,218.32,CCCC(CCOC(=O)C)SC(=O)C,3-acetylsulfanylhexyl acetate,3-(acetylmercapto)hexyl acetate
-2734021,152.24,CC1=C[C@@H](C2CC1C2(C)C)O,"(2S)-4,6,6-trimethylbicyclo[3.1.1]hept-3-en-2-ol",npc197942
+2734021,152.24,CC1=C[C@@H](C2CC1C2(C)C)O,"(2S)-4,6,6-trimethylbicyclo[3.1.1]hept-3-en-2-ol",(-)-(z)-verbenol
 2734646,146.19,CC1=C(OC2=CC=CC=C12)C,"2,3-dimethyl-1-benzofuran","2,3-dimethylbenzofuran"
 2734864,136.19,CC[C@@H](C1=CC=CC=C1)O,(1S)-1-phenylpropan-1-ol,(s)-(-)-1-phenyl-1-propanol
 2735139,846.92,CC(C)C(=O)OC[C@@]1([C@H]([C@@H]([C@H](O1)COC(=O)C)OC(=O)C(C)C)OC(=O)C(C)C)O[C@@H]2[C@@H]([C@H]([C@@H]([C@H](O2)COC(=O)C)OC(=O)C(C)C)OC(=O)C(C)C)OC(=O)C(C)C,"[(2S,3S,4R,5R)-5-(acetyloxymethyl)-2-[(2R,3R,4S,5R,6R)-6-(acetyloxymethyl)-3,4,5-tris(2-methylpropanoyloxy)oxan-2-yl]oxy-3,4-bis(2-methylpropanoyloxy)oxolan-2-yl]methyl 2-methylpropanoate",sucrose diacetate hexaisobutyrate
@@ -5664,12 +5664,12 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 5352438,170.25,CCCC(=O)OCC/C=C\CC,[(Z)-hex-3-enyl] butanoate,cis-3-hexenyl butyrate
 5352449,248.41,CC(=C)/C=C/CCC/C(=C/CCC(C)(C=C)O)/C,"(6E,11E)-3,7,13-trimethyltetradeca-1,6,11,13-tetraen-3-ol",fokienol
 5352450,156.22,CCCCOC(=O)/C(=C/C)/C,butyl (E)-2-methylbut-2-enoate,butyl (2e)-2-methylbut-2-enoate
-5352456,204.27,CCC/C=C/COC(=O)C1=CC=CC=C1,[(E)-hex-2-enyl] benzoate,npc201877
+5352456,204.27,CCC/C=C/COC(=O)C1=CC=CC=C1,[(E)-hex-2-enyl] benzoate,e-2-hexenyl benzoate
 5352459,184.28,CCC/C=C/COC(=O)C(C)CC,[(E)-hex-2-enyl] 2-methylbutanoate,trans-2-hexenyl 2-methylbutyrate
 5352460,184.28,CCC/C=C/COC(=O)CC(C)C,[(E)-hex-2-enyl] 3-methylbutanoate,trans-2-hexenyl isovalerate
 5352461,170.25,CCC/C=C/COC(=O)CCC,[(E)-hex-2-enyl] butanoate,trans-2-hexenyl butyrate
 5352463,156.22,CCC/C=C/COC(=O)CC,[(E)-hex-2-enyl] propanoate,trans-2-hexenyl propionate
-5352470,220.36,C/C/1=C\CCC2(C(O2)CC(/C=C/C1)(C)C)C,"(4E,7E)-1,5,9,9-tetramethyl-12-oxabicyclo[9.1.0]dodeca-4,7-diene",npc1838
+5352470,220.36,C/C/1=C\CCC2(C(O2)CC(/C=C/C1)(C)C)C,"(4E,7E)-1,5,9,9-tetramethyl-12-oxabicyclo[9.1.0]dodeca-4,7-diene",humulene epoxide
 5352481,208.3,CC(=O)/C=C/C12C(CCCC1(O2)C)(C)C,"(E)-4-(2,2,6-trimethyl-7-oxabicyclo[4.1.0]heptan-1-yl)but-3-en-2-one",beta-ionone epoxide
 5352491,154.21,CCCCC1C(O1)/C=C/C=O,(E)-3-(3-butyloxiran-2-yl)prop-2-enal,"trans-4,5-epoxy-(e)-nonenal"
 5352539,170.25,CC/C=C\CCOC(=O)C(C)C,[(Z)-hex-3-enyl] 2-methylpropanoate,cis-3-hexenyl isobutyrate
@@ -5866,7 +5866,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 5364519,128.22,CCCC/C=C\CCO,(Z)-oct-3-en-1-ol,cis-3-octen-1-ol
 5364526,166.26,CC/C(=C/CC/C(=C/C=O)/C)/C,"(2E,6E)-3,7-dimethylnona-2,6-dienal",ethyl citral
 5364532,156.22,CCCCC/C=C/C(=O)OC,methyl (E)-oct-2-enoate,methyl oct-2-enoate
-5364533,208.39,CCCCCCC/C=C/C1CCCCC1,[(E)-non-1-enyl]cyclohexane,npc287882
+5364533,208.39,CCCCCCC/C=C/C1CCCCC1,[(E)-non-1-enyl]cyclohexane,1-cyclohexylnonene
 5364578,112.17,CCC/C=C/C(=O)C,(E)-hept-3-en-2-one,3-hepten-2-one
 5364579,98.14,C/C=C(\C)/C(=O)C,(E)-3-methylpent-3-en-2-one,(e)-3-methyl-3-penten-2-one
 5364586,140.23,CCCC/C=C/C=C/CO,"(2E,4E)-nona-2,4-dien-1-ol","(2e,4e)-nona-2,4-dien-1-ol"
@@ -5904,7 +5904,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 5365818,168.28,CC(/C=C(\C)/CCC=C(C)C)O,"(3E)-4,8-dimethylnona-3,7-dien-2-ol","4,8-dimethyl-3,7-nonadien-2-ol"
 5365819,210.32,CC(/C=C(\C)/CCC=C(C)C)OC(=O)C,"[(3E)-4,8-dimethylnona-3,7-dien-2-yl] acetate","4,8-dimethyl-3,7-nonadien-2-yl acetate"
 5365824,128.17,CCCOC(=O)/C=C/C,propyl (E)-but-2-enoate,propyl crotonate
-5365842,180.29,CC(=CCC/C(=C/COC=C)/C)C,"(2E)-1-ethenoxy-3,7-dimethylocta-2,6-diene",npc133097
+5365842,180.29,CC(=CCC/C(=C/COC=C)/C)C,"(2E)-1-ethenoxy-3,7-dimethylocta-2,6-diene",geranyl vinyl ether
 5365847,182.31,CCOC/C=C(\C)/CCC=C(C)C,"(2E)-1-ethoxy-3,7-dimethylocta-2,6-diene","2,6-octadiene, 1-ethoxy-3,7-dimethyl-, (2e)-"
 5365849,168.28,CC(=CCC/C(=C/COC)/C)C,"(2E)-1-methoxy-3,7-dimethylocta-2,6-diene","2,6-octadiene, 1-methoxy-3,7-dimethyl-, (2e)-"
 5365850,238.37,CCCCC(=O)OC/C=C(\C)/CCC=C(C)C,"[(2E)-3,7-dimethylocta-2,6-dienyl] pentanoate",geranyl valerate
@@ -5942,7 +5942,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 5367391,112.17,CC/C=C/C=C/CO,"(2E,4E)-hepta-2,4-dien-1-ol","2,4-heptadien-1-ol"
 5367412,150.26,CCCCC/C=C/C=C/C=C,"(3E,5E)-undeca-1,3,5-triene","(3e,5e)-1,3,5-undecatriene"
 5367460,306.49,CC/C=C\C/C=C\C/C=C\CCCCCCCC(=O)OCC,"ethyl (9Z,12Z,15Z)-octadeca-9,12,15-trienoate",ethyl linolenate
-5367474,108.18,CC/C=C/C=C/C=C,"(3E,5E)-octa-1,3,5-triene",npc195813
+5367474,108.18,CC/C=C/C=C/C=C,"(3E,5E)-octa-1,3,5-triene","1,3,5-octatriene"
 5367475,108.18,CC/C=C\C=C\C=C,"(3E,5Z)-octa-1,3,5-triene",fucoserratene
 5367530,180.29,CCCCCCC/C=C/C=C/C=O,"(2E,4E)-dodeca-2,4-dienal","(e,e)-2,4-dodecadienal"
 5367531,166.26,CCCCCC/C=C/C=C/C=O,"(2E,4E)-undeca-2,4-dienal","2,4-undecadienal"
@@ -6108,7 +6108,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6017272,190.24,CC1COC(O1)/C=C/C2=CC=CC=C2,"4-methyl-2-[(E)-2-phenylethenyl]-1,3-dioxolane",cinnamaldehyde propylene glycol acetal
 6019677,168.24,CC/C=C\CCC1CCC(=O)O1,5-[(Z)-hex-3-enyl]oxolan-2-one,"7-decen-4-olide, (z)-"
 6021887,220.27,CC/C=C/CCOC(=O)C1=CC=CC=C1O,[(E)-hex-3-enyl] 2-hydroxybenzoate,3-hexenyl salicylate
-6028462,84.12,C/C=C(/C)\C=O,(Z)-2-methylbut-2-enal,npc269442
+6028462,84.12,C/C=C(/C)\C=O,(Z)-2-methylbut-2-enal,(z)-2-methylbut-2-enal
 6040503,190.2,CC(=O)/C=C/C1=CC2=C(C=C1)OCO2,"(E)-4-(1,3-benzodioxol-5-yl)but-3-en-2-one",piperonylidene acetone
 6047581,198.31,CCCCCCC/C=C\C(=O)OCC,ethyl (Z)-dec-2-enoate,ethyl (z)-dec-2-enoate
 6076971,204.31,CCCCC/C(=C/C1=CC=CC=C1)/CO,(2Z)-2-benzylideneheptan-1-ol,2-benzylideneheptanol
@@ -6176,7 +6176,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6427076,166.22,CC1C2CCC(=CC2OC1=O)C,"3,6-dimethyl-3a,4,5,7a-tetrahydro-3H-1-benzofuran-2-one","2(3h)-benzofuranone, 3a,4,5,7a-tetrahydro-3,6-dimethyl-"
 6427080,126.2,CCCCC/C=C\C=O,(Z)-oct-2-enal,"2-octenal, (2z)-"
 6427087,152.24,CCCCC/C=C\C=C\C=O,"(2E,4Z)-deca-2,4-dienal","(2e,4z)-decadienal"
-6427091,204.36,C[C@H]1CCC(C2C1=CCC(=C2)C)C(C)C,"(1S)-1,6-dimethyl-4-propan-2-yl-1,2,3,4,4a,7-hexahydronaphthalene",npc109838
+6427091,204.36,C[C@H]1CCC(C2C1=CCC(=C2)C)C(C)C,"(1S)-1,6-dimethyl-4-propan-2-yl-1,2,3,4,4a,7-hexahydronaphthalene","cadine-1,4-diene"
 6427105,152.24,C[C@@H]1[C@@H]2C[C@@H](C2(C)C)CC1=O,"(1S,2R,5R)-2,6,6-trimethylbicyclo[3.1.1]heptan-3-one",pinocamphone
 6427108,154.25,CC1([C@@H](C2(CCC1C2)C)O)C,"(2R)-1,3,3-trimethylbicyclo[2.2.1]heptan-2-ol",.alpha.-fenchol
 6427119,170.25,CCC(C)COC(=O)/C(=C\C)/C,2-methylbutyl (Z)-2-methylbut-2-enoate,2-methylbutyl angelate
@@ -6213,7 +6213,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6428959,170.25,CCCCCCC(=O)CCC=O,4-oxodecanal,4-oxodecanal
 6428969,248.32,C/C=C/C1=CC(=C(C=C1)OC(=O)CC(C)C)OC,[2-methoxy-4-[(E)-prop-1-enyl]phenyl] 3-methylbutanoate,35e7jvg2g5
 6428985,206.28,CC1C(=O)CC2(O1)C(=CC=CC2(C)C)C,"2,6,6,10-tetramethyl-1-oxaspiro[4.5]deca-7,9-dien-3-one",xgvyeiayiqawhe-uhfffaoysa-n
-6428986,204.36,CC1=CC[C@H]2C[C@@H]1C2(C)CCC=C(C)C,"(1S,5S)-2,6-dimethyl-6-(4-methylpent-3-enyl)bicyclo[3.1.1]hept-2-ene",npc195717
+6428986,204.36,CC1=CC[C@H]2C[C@@H]1C2(C)CCC=C(C)C,"(1S,5S)-2,6-dimethyl-6-(4-methylpent-3-enyl)bicyclo[3.1.1]hept-2-ene",cis-.alpha.-bergamotene
 6428990,143.21,CCC(=O)C1=NCCS1,"1-(4,5-dihydro-1,3-thiazol-2-yl)propan-1-one",2-propionyl-2-thiazoline
 6428995,132.16,C1=CC=C(C=C1)/C=C\C=O,(Z)-3-phenylprop-2-enal,cis-cinnamaldehyde
 6429016,111.14,CC(=O)C1=CCCN1,"1-(2,3-dihydro-1H-pyrrol-5-yl)ethanone",2-acetylpyrroline
@@ -6279,7 +6279,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6432005,222.37,CC1=C2C[C@@H](CC[C@]2(CCC1)C)C(C)(C)O,"2-[(2R,4aR)-4a,8-dimethyl-2,3,4,5,6,7-hexahydro-1H-naphthalen-2-yl]propan-2-ol",gamma-eudesmol
 6432008,224.3,CC/C=C/C[C@@H]1[C@H](CCC1=O)CC(=O)OC,"methyl 2-[(1R,2R)-3-oxo-2-[(E)-pent-2-enyl]cyclopentyl]acetate",gewdntwnsazudx-xkfhpxptsa-n
 6432154,154.25,C[C@H]1CCO[C@H](C1)C=C(C)C,"(2R,4S)-4-methyl-2-(2-methylprop-1-enyl)oxane",(+)-cis-rose oxide
-6432221,222.37,CC1=CC2[C@@H](CC[C@](C2CC1)(C)O)C(C)C,"(1S,4S)-1,6-dimethyl-4-propan-2-yl-3,4,4a,7,8,8a-hexahydro-2H-naphthalen-1-ol",npc131769
+6432221,222.37,CC1=CC2[C@@H](CC[C@](C2CC1)(C)O)C(C)C,"(1S,4S)-1,6-dimethyl-4-propan-2-yl-3,4,4a,7,8,8a-hexahydro-2H-naphthalen-1-ol",.delta.-cadinol
 6432254,170.25,C[C@]1(CC[C@H](O1)C(C)(C)O)C=C,"2-[(2S,5S)-5-ethenyl-5-methyloxolan-2-yl]propan-2-ol","2-furanmethanol, 5-ethenyltetrahydro-.alpha.,.alpha.,5-trimethyl-, trans-"
 6432308,204.36,CC1=C[C@H]2[C@@H](CC1)C(=C)CC[C@@H]2C(C)C,"(1R,4aR,8aS)-7-methyl-4-methylidene-1-propan-2-yl-2,3,4a,5,6,8a-hexahydro-1H-naphthalene",.gamma.-muurolene
 6432312,204.36,CC(=C1CC[C@@]([C@@H](C1)C(=C)C)(C)C=C)C,"cis-(1S,2S)-1-ethenyl-1-methyl-4-propan-2-ylidene-2-prop-1-en-2-ylcyclohexane",(+)-gamma-elemene
@@ -6289,11 +6289,11 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6432473,156.27,C[C@H]1CC[C@@H](C[C@@H]1O)C(C)C,"(1S,2S,5S)-2-methyl-5-propan-2-ylcyclohexan-1-ol","cyclohexanol, 2-methyl-5-(1-methylethyl)-, (1.alpha.,2.beta.,5.alpha.)-"
 6432474,154.25,C[C@H]1CC[C@@H](CC1=O)C(C)C,"trans-(2S,5S)-2-methyl-5-propan-2-ylcyclohexan-1-one",l-carvomenthone
 6432475,152.24,CC1=CC[C@@H](CC1=O)C(C)C,(5S)-2-methyl-5-propan-2-ylcyclohex-2-en-1-one,carvotanacetone
-6432543,222.37,C[C@H]1CCC2C1C3C(C3(C)C)CC[C@@]2(C)O,"(4R,7S)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol",npc123229
+6432543,222.37,C[C@H]1CCC2C1C3C(C3(C)C)CC[C@@]2(C)O,"(4R,7S)-1,1,4,7-tetramethyl-2,3,4a,5,6,7,7a,7b-octahydro-1aH-cyclopropa[e]azulen-4-ol","1h-cycloprop[e]azulen-4-ol, decahydro-1,1,4,7-tetramethyl-, [1ar-(1a.alpha.,4.beta.,4a.beta.,7.alpha.,7a.beta.,7b.alpha.)]-"
 6432650,298.43,CC12CCC3C(C1CC[C@@]2(C#C)O)CCC4=C3CCC(=O)C4,"(17S)-17-ethynyl-17-hydroxy-13-methyl-1,2,4,6,7,8,9,11,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-3-one",norethinynodrel
-6432653,152.24,CC(=C)[C@@H]1CC[C@@]2(C(C1)O2)C,"(1R,4R)-1-methyl-4-prop-1-en-2-yl-7-oxabicyclo[4.1.0]heptane",npc275706
+6432653,152.24,CC(=C)[C@@H]1CC[C@@]2(C(C1)O2)C,"(1R,4R)-1-methyl-4-prop-1-en-2-yl-7-oxabicyclo[4.1.0]heptane","(+)-cis-limonene 1,2-epoxide"
 6432696,182.26,CC1(C2CCC1([C@@H](C2)OC=O)C)C,"[(2R)-1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl] formate","borneol, formate"
-6432706,220.36,C[C@]1(CC[C@H]2[C@@H]1C3C(C3(C)C)CCC2=C)O,"(4aS,7R,7aR)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",npc143639
+6432706,220.36,C[C@]1(CC[C@H]2[C@@H]1C3C(C3(C)C)CCC2=C)O,"(4aS,7R,7aR)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol","1h-cycloprop[e]azulen-7-ol, decahydro-1,1,7-trimethyl-4-methylene-, [1as-(1a.alpha.,4a.alpha.,7.beta.)]"
 6432746,270.37,CC[C@H](C1=CC=C(C=C1)O)C(CC)C2=CC=C(C=C2)O,4-[(4S)-4-(4-hydroxyphenyl)hexan-3-yl]phenol,hexron
 6432852,154.25,CCC/C=C\CCCCC=O,(Z)-dec-6-enal,(z)-6-decenal
 6432858,236.4,C1CCCCC(=O)CCCCC/C=C\CCC1,(7Z)-cyclohexadec-7-en-1-one,(7z)-cyclohexadec-7-en-1-one
@@ -6916,7 +6916,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 12313057,150.22,CC1([C@@H]2CC1CC=C2C=O)C,"(1S)-6,6-dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde","(1s)-6,6-dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde"
 12313993,204.36,C[C@H]1CCC2=C1C[C@H]3CC[C@@]2(C3(C)C)C,"(1R,5S,8R)-1,5,11,11-tetramethyltricyclo[6.2.1.02,6]undec-2(6)-ene","[1s-(1alpha,4alpha,7alpha)]-1,2,3,4,5,6,7,8-octahydro-1,4,9,9-tetramethyl-4,7-methanoazulene"
 12314318,152.24,CC1(C2C[C@H](C(=C)C1C2)O)C,"(3R)-6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptan-3-ol","(1s,3r,5s)-2(10)-pinen-3-ol"
-12315252,204.36,CC(=CCC[C@@]1(C2C[C@H]3C1([C@H]3C2)C)C)C,"(2S,6R,7R)-1,7-dimethyl-7-(4-methylpent-3-enyl)tricyclo[2.2.1.02,6]heptane",npc63450
+12315252,204.36,CC(=CCC[C@@]1(C2C[C@H]3C1([C@H]3C2)C)C)C,"(2S,6R,7R)-1,7-dimethyl-7-(4-methylpent-3-enyl)tricyclo[2.2.1.02,6]heptane",(+)-alpha-santalene
 12315259,220.36,C/C(=C\CC[C@]1([C@H]2CC[C@H](C2)C1=C)C)/CO,"(E)-2-methyl-5-[(1S,2S,4R)-2-methyl-3-methylidene-2-bicyclo[2.2.1]heptanyl]pent-2-en-1-ol","rel-(2e)-2-methyl-5-[(1r,2r,4s)-2-methyl-3-methylenebicyclo[2.2.1]hept-2-yl]-2-penten-1-ol"
 12315454,212.29,CCCCC(C1=CCCCC1C(=O)O)O,2-(1-hydroxypentyl)cyclohex-2-ene-1-carboxylic acid,2-(1-hydroxypentyl)cyclohex-2-ene-1-carboxylic acid
 12315492,204.36,C[C@@H](CCC=C(C)C)[C@H]1CCC(=C)C=C1,(3R)-3-[(2S)-6-methylhept-5-en-2-yl]-6-methylidenecyclohexene,beta-sesquiphellandrene
