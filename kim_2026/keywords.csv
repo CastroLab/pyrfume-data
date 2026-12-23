@@ -1,0 +1,1601 @@
+﻿perfume_id,dimension,slot,keyword_ko,role
+1,Persona,1,춤을 추는 인간,random_distractor
+1,Persona,2,마초적인 남성,input
+1,Persona,3,부드러운 성격의 여성,far_distractor
+1,Persona,4,로봇,random_distractor
+1,Material,1,차가운 금속과 오래된 먼지의 질감,random_distractor
+1,Material,2,위스키와 시거랫,input
+1,Material,3,종합 영양제,far_distractor
+1,Material,4,말린 녹찻잎,random_distractor
+1,Temporal,1,늦은 밤,input
+1,Temporal,2,이른 아침,far_distractor
+1,Temporal,3,첫서리 내린 황혼,random_distractor
+1,Temporal,4,폭우가 쏟아지는 밤,random_distractor
+1,Place,1,강릉 경포 해변,random_distractor
+1,Place,2,재즈 바,input
+1,Place,3,무인 출력실,random_distractor
+1,Place,4,산 능선,far_distractor
+2,Persona,1,어린 아이,input
+2,Persona,2,로봇,random_distractor
+2,Persona,3,화목한 가족,random_distractor
+2,Persona,4,노인,far_distractor
+2,Material,1,오래된 책,random_distractor
+2,Material,2,파우더,input
+2,Material,3,기름,random_distractor
+2,Material,4,곰팡이,far_distractor
+2,Temporal,1,여름,far_distractor
+2,Temporal,2,비가 막 그친 직후,random_distractor
+2,Temporal,3,시간대와 무관한,random_distractor
+2,Temporal,4,겨울철,input
+2,Place,1,오래된 도서관,random_distractor
+2,Place,2,고즈넉한 아파트,input
+2,Place,3,백화점,far_distractor
+2,Place,4,펜트하우스,random_distractor
+3,Persona,1,식물학자,random_distractor
+3,Persona,2,젊은 부부,input
+3,Persona,3,직장인,random_distractor
+3,Persona,4,독거 노인,far_distractor
+3,Material,1,동남아시아,input
+3,Material,2,얇은 종이,random_distractor
+3,Material,3,서양,far_distractor
+3,Material,4,행성과 우주,random_distractor
+3,Temporal,1,폭염인 어느날의 낮,far_distractor
+3,Temporal,2,한겨울의 오한 돋는 아침,random_distractor
+3,Temporal,3,첫서리 내린 황혼,random_distractor
+3,Temporal,4,장마철,input
+3,Place,1,강릉 경포 해변,random_distractor
+3,Place,2,베트남 해변가,input
+3,Place,3,흡연장,far_distractor
+3,Place,4,풀이 우거진 숲,random_distractor
+4,Persona,1,내성적인 사람,input
+4,Persona,2,올림픽 선수,random_distractor
+4,Persona,3,차분한 연구원,random_distractor
+4,Persona,4,인맥넓은 인플루언서,far_distractor
+4,Material,1,"설탕, 과일 시럽, 비닐 포장지",random_distractor
+4,Material,2,차가운 금속,far_distractor
+4,Material,3,따뜻한 천 소재,input
+4,Material,4,오크통 이끼와 발효된 포도 껍질,random_distractor
+4,Temporal,1,출발과 도착이 겹치는 과도기적 시간,far_distractor
+4,Temporal,2,한겨울의 오한 돋는 아침,random_distractor
+4,Temporal,3,차가운 새벽 공기 속에서,input
+4,Temporal,4,장마철,random_distractor
+4,Place,1,지하철 내부,input
+4,Place,2,출근시간 사람이 많이 몰린 버스정류장,random_distractor
+4,Place,3,흡연장,random_distractor
+4,Place,4,풀이 우거진 숲,far_distractor
+5,Persona,1,예술적인 성향의 인물,input
+5,Persona,2,한 해를 시작하는 사람,random_distractor
+5,Persona,3,실험실 연구원,far_distractor
+5,Persona,4,식물학자,random_distractor
+5,Material,1,화산석,random_distractor
+5,Material,2,고무,random_distractor
+5,Material,3,수지감 있는 표면,input
+5,Material,4,콘크리트와 금속 표면,far_distractor
+5,Temporal,1,차가운 새벽 공기 속에서,far_distractor
+5,Temporal,2,비가 막 그친 직후,random_distractor
+5,Temporal,3,시간대와 무관한,random_distractor
+5,Temporal,4,한낮의 더운 공기 속에서,input
+5,Place,1,꽃밭,random_distractor
+5,Place,2,야시장,input
+5,Place,3,백화점,random_distractor
+5,Place,4,산 능선,far_distractor
+6,Persona,1,충동적으로 결단하는 인물,random_distractor
+6,Persona,2,누구에게나 무난한 사람,input
+6,Persona,3,주저 없이 앞으로 나아가는 사람,random_distractor
+6,Persona,4,자기만의 철칙과 선이 있는사람,far_distractor
+6,Material,1,화산석,random_distractor
+6,Material,2,생크림 케이크,input
+6,Material,3,벽돌,far_distractor
+6,Material,4,고급 술과 음식,random_distractor
+6,Temporal,1,새해 첫날 이른 아침,random_distractor
+6,Temporal,2,수업 시간,random_distractor
+6,Temporal,3,크리스마스,input
+6,Temporal,4,초파일,far_distractor
+6,Place,1,침묵이 머무는 공간,random_distractor
+6,Place,2,해변,random_distractor
+6,Place,3,어디에나 어울리는 공간,input
+6,Place,4,낯선 곳,far_distractor
+7,Persona,1,직업이 없는 인간,far_distractor
+7,Persona,2,올림픽 선수,random_distractor
+7,Persona,3,직장인,input
+7,Persona,4,타코 가게 앞 손님,random_distractor
+7,Material,1,지친 하루,input
+7,Material,2,차갑게 젖은 매끈한 돌 표면,random_distractor
+7,Material,3,수많은 꽃,random_distractor
+7,Material,4,활기찬 어느 날,far_distractor
+7,Temporal,1,출근시간,far_distractor
+7,Temporal,2,수업 시간,random_distractor
+7,Temporal,3,퇴근 시간,input
+7,Temporal,4,장마철,random_distractor
+7,Place,1,지하철 내부,input
+7,Place,2,버스정류장,random_distractor
+7,Place,3,번화가,random_distractor
+7,Place,4,풀이 우거진 숲,far_distractor
+8,Persona,1,화목한 가족,input
+8,Persona,2,야구선수,random_distractor
+8,Persona,3,불우한 이웃,far_distractor
+8,Persona,4,야간 배송 기사,random_distractor
+8,Material,1,오래된 책,random_distractor
+8,Material,2,베이커리,input
+8,Material,3,과제,random_distractor
+8,Material,4,한정식,far_distractor
+8,Temporal,1,어버이날,random_distractor
+8,Temporal,2,크리스마스,input
+8,Temporal,3,폭우가 쏟아지는 밤,random_distractor
+8,Temporal,4,초파일,far_distractor
+8,Place,1,텃밭 가장자리,far_distractor
+8,Place,2,백화점,input
+8,Place,3,시장터,random_distractor
+8,Place,4,무인 출력실,random_distractor
+9,Persona,1,연예인,far_distractor
+9,Persona,2,개성과 중독성을 지닌 존재,random_distractor
+9,Persona,3,할 일이 많은 학생,random_distractor
+9,Persona,4,익명성을 유지한 채 이동하는 개인,input
+9,Material,1,콘크리트와 금속 표면,input
+9,Material,2,매끈하고 집요한 밀도의 표면,random_distractor
+9,Material,3,잘린 토마토 줄기,far_distractor
+9,Material,4,히노끼,random_distractor
+9,Temporal,1,세탁이 끝난 직후,random_distractor
+9,Temporal,2,수업 시간,random_distractor
+9,Temporal,3,정적인 새벽,far_distractor
+9,Temporal,4,출발과 도착이 겹치는 과도기적 시간,input
+9,Place,1,침묵이 머무는 공간,far_distractor
+9,Place,2,선착장,random_distractor
+9,Place,3,로스앤젤레스 공항,input
+9,Place,4,서울 도심 고가도로 아래,random_distractor
+10,Persona,1,지금의 감각을 즐기는 사람,random_distractor
+10,Persona,2,누구에게나 무난한 사람,random_distractor
+10,Persona,3,차분한 연구원,input
+10,Persona,4,불안한 대학생,far_distractor
+10,Material,1,막 내린 커피,random_distractor
+10,Material,2,최신형 자동차,far_distractor
+10,Material,3,오래된 책,input
+10,Material,4,참치 맛이 나는 죽 질감의 간식,random_distractor
+10,Temporal,1,밤,far_distractor
+10,Temporal,2,수업 시간,random_distractor
+10,Temporal,3,시간대와 무관한,random_distractor
+10,Temporal,4,이른 아침,input
+10,Place,1,오래된 도서관,input
+10,Place,2,어디에나 어울리는 공간,random_distractor
+10,Place,3,신축 아파트,far_distractor
+10,Place,4,공원 산책로,random_distractor
+11,Persona,1,내성적인 사람,random_distractor
+11,Persona,2,개성과 중독성을 지닌 존재,input
+11,Persona,3,매력없는 인물,far_distractor
+11,Persona,4,캔디샵을 찾은 아이,random_distractor
+11,Material,1,재질감이 느껴지지 않는 물질,far_distractor
+11,Material,2,매끈하고 집요한 밀도의 표면,input
+11,Material,3,달궈진 돌바닥과 자극적인 표면의 질감,random_distractor
+11,Material,4,현무암,random_distractor
+11,Temporal,1,세탁이 끝난 직후,random_distractor
+11,Temporal,2,집중하여 업무 처리 중일때,far_distractor
+11,Temporal,3,의식이 감각에 잠식되는 순간,input
+11,Temporal,4,열과 빛이 균형을 이루는 시간대,random_distractor
+11,Place,1,눅눅한 지하,random_distractor
+11,Place,2,카페 구석,random_distractor
+11,Place,3,직접적으로 마주하고 있는 공간,far_distractor
+11,Place,4,감각의 내부공간,input
+12,Persona,1,초췌한 사람,input
+12,Persona,2,포메라니안(강아지),random_distractor
+12,Persona,3,어린 아이,random_distractor
+12,Persona,4,생기 있는 하루를 맞이 하는 사람,far_distractor
+12,Material,1,오래된 책,random_distractor
+12,Material,2,곰팡이 찌든 내,input
+12,Material,3,파우더,random_distractor
+12,Material,4,알코올 소독제 냄새,far_distractor
+12,Temporal,1,밤,input
+12,Temporal,2,어린이날,random_distractor
+12,Temporal,3,퇴근 시간,random_distractor
+12,Temporal,4,초여름의 낮,far_distractor
+12,Place,1,산 능선,random_distractor
+12,Place,2,눅눅한 지하,input
+12,Place,3,건조한 모래바람이 부는 운동장,far_distractor
+12,Place,4,파티장,random_distractor
+13,Persona,1,경건함과 절제된 숭고함을 지닌 존재,input
+13,Persona,2,장난기와 여유가 넘치는 존재,far_distractor
+13,Persona,3,우주 비행사,random_distractor
+13,Persona,4,반항적인 청소년,random_distractor
+13,Material,1,갓 수확한 꽃잎의 생생한 질감,far_distractor
+13,Material,2,수지감 짙은 연기와 매트한 미네랄 질감,input
+13,Material,3,말린 볏짚과 오래된 종이에 스민 공기의 질감,random_distractor
+13,Material,4,"휘발유 증기, 습기를 머금은 공기, 젖은 아스팔트, 희미한 매연 입자",random_distractor
+13,Temporal,1,세탁이 끝난 직후,random_distractor
+13,Temporal,2,"밤을 새운 이후, 수면 부족과 집중이 뒤섞였을 때",random_distractor
+13,Temporal,3,햇빛이 생기있게 머물며 할일을 바삐 처리하는 순간,far_distractor
+13,Temporal,4,시간감각이 희미해지는 고요한 순간,input
+13,Place,1,침묵이 머무는 공간,input
+13,Place,2,카페 구석,random_distractor
+13,Place,3,열린 광장,random_distractor
+13,Place,4,전장터,far_distractor
+14,Persona,1,차분한 성인,far_distractor
+14,Persona,2,야간 배송 기사,random_distractor
+14,Persona,3,겉모습과 실제 상태의 불일치를 숨기지 못하는 존재,random_distractor
+14,Persona,4,어린 아이,input
+14,Material,1,수 많은 꽃,input
+14,Material,2,자동차 엔진,far_distractor
+14,Material,3,"화산석, 눌린 풀잎, 젖은 나무 표면의 질감",random_distractor
+14,Material,4,"휘발유 증기, 습기를 머금은 공기, 젖은 아스팔트, 희미한 매연 입자",random_distractor
+14,Temporal,1,열과 빛이 균형을 이루는 시간대,random_distractor
+14,Temporal,2,크리스마스,random_distractor
+14,Temporal,3,여름 따사로운 햇빛,input
+14,Temporal,4,겨울의 해가 뜨기 직전의 새벽,far_distractor
+14,Place,1,침묵이 머무는 공간,random_distractor
+14,Place,2,전장터,far_distractor
+14,Place,3,학교,random_distractor
+14,Place,4,꽃밭,input
+15,Persona,1,충동적으로 결단하는 인물,far_distractor
+15,Persona,2,긴장한 우주 비행사,random_distractor
+15,Persona,3,회색 머리 양조사,random_distractor
+15,Persona,4,담담한 기록자,input
+15,Material,1,따듯한 천 소재,random_distractor
+15,Material,2,얇은 종이,input
+15,Material,3,위스키와 시거랫,random_distractor
+15,Material,4,달궈진 돌바닥과 자극적인 표면의 질감,far_distractor
+15,Temporal,1,햇빛드는 오전,input
+15,Temporal,2,시간대와 무관한,random_distractor
+15,Temporal,3,자정 무렵,far_distractor
+15,Temporal,4,폭우가 쏟아지는 밤,random_distractor
+15,Place,1,야시장,far_distractor
+15,Place,2,카페구석,input
+15,Place,3,PC방,random_distractor
+15,Place,4,사우나,random_distractor
+16,Persona,1,춤을 추는 인간,far_distractor
+16,Persona,2,자동차 정비사,random_distractor
+16,Persona,3,감정을 표정으로 드러내지 않는 사람,random_distractor
+16,Persona,4,로봇,input
+16,Material,1,차가운 금속과 오래된 먼지의 질감,input
+16,Material,2,생동감 넘치는 촉촉한 흙내음과 부드러운 양털,far_distractor
+16,Material,3,"바람에 식은 유리, 희미한 오존감",random_distractor
+16,Material,4,체온과 향신료가 뒤섞인 공기와 거친 바닥의 질감,random_distractor
+16,Temporal,1,서리가 드는 깊은 밤,far_distractor
+16,Temporal,2,시간대와 무관한,random_distractor
+16,Temporal,3,한낮의 더운 공기,input
+16,Temporal,4,폭우가 쏟아지는 밤,random_distractor
+16,Place,1,강릉 경포 해변,far_distractor
+16,Place,2,벼룩시장,random_distractor
+16,Place,3,버려진 공장,input
+16,Place,4,텃밭 가장자리,random_distractor
+17,Persona,1,차분하며 섬세한 감각을 지닌 인물,far_distractor
+17,Persona,2,자연을 가까이 두는 인물,random_distractor
+17,Persona,3,새벽에 차를 세운 운전자,random_distractor
+17,Persona,4,충동적으로 결단하는 인물,input
+17,Material,1,뜨겁게 번지는 색채와 모래의 마찰감,input
+17,Material,2,과제,random_distractor
+17,Material,3,차가운 인상의 무채색 돌의 질감,far_distractor
+17,Material,4,"설탕, 과일 시럽, 비닐 포장지",random_distractor
+17,Temporal,1,하루가 끝나기 직전의 애매한 시간,random_distractor
+17,Temporal,2,붕괴가 이미 시작된 이후의 상태,random_distractor
+17,Temporal,3,해가 저무는 감정 고조의 순간,input
+17,Temporal,4,햇빛이 생기있게 머무는 시간,far_distractor
+17,Place,1,해변,input
+17,Place,2,산 능선,random_distractor
+17,Place,3,일본 교토 전통 주택 내부,random_distractor
+17,Place,4,눈썰매장,far_distractor
+18,Persona,1,차분하며 섬세한 감각을 지닌 사람,far_distractor
+18,Persona,2,반항적인 청소년,random_distractor
+18,Persona,3,지금의 감각을 즐기는 사람,input
+18,Persona,4,간식을 응시중인 빨간 목도리를 한 고양이,random_distractor
+18,Material,1,솔잎 향,random_distractor
+18,Material,2,에너지 드링크와 크루아상 부스러기,random_distractor
+18,Material,3,"잘익은 과일의 즙, 맑은 단맛",input
+18,Material,4,질긴 고무,far_distractor
+18,Temporal,1,햇빛이 생기있게 머무는 시간,input
+18,Temporal,2,의식이 감각에 잠식되는 순간,random_distractor
+18,Temporal,3,전투 후,random_distractor
+18,Temporal,4,밤이 깊어지는 순간,far_distractor
+18,Place,1,밀폐된 개인적 거리,far_distractor
+18,Place,2,제주도 돌담길,random_distractor
+18,Place,3,작은 타코 가게,random_distractor
+18,Place,4,밝게 열린 공간,input
+19,Persona,1,한해를 시작하는 사람,random_distractor
+19,Persona,2,누구에게나 무난한 사람,input
+19,Persona,3,어디에도 어울리지 못하는 인간,far_distractor
+19,Persona,4,긴장한 어린 아이,random_distractor
+19,Material,1,재질감이 느껴지지 않는,input
+19,Material,2,솔잎 향,random_distractor
+19,Material,3,오래된 책,random_distractor
+19,Material,4,재질의 촉감이 육안으로 확인되는 물체,far_distractor
+19,Temporal,1,새해 첫날 이른 아침,random_distractor
+19,Temporal,2,일이 바쁜 특정한 시간대,far_distractor
+19,Temporal,3,화성의 낮,random_distractor
+19,Temporal,4,시간대와 무관한,input
+19,Place,1,산 능선,random_distractor
+19,Place,2,빽빽한 나무로 우거진 산,far_distractor
+19,Place,3,꽃 시장,random_distractor
+19,Place,4,제주도 애월의 바다,input
+20,Persona,1,자연을 가까이 두는 인물,random_distractor
+20,Persona,2,긴장한 우주비행사,far_distractor
+20,Persona,3,누구에게나 무난한 사람,input
+20,Persona,4,고위 간부들 파티,random_distractor
+20,Material,1,"화약, 금속, 흙과 연기",random_distractor
+20,Material,2,껍질이 터질 때 퍼지는 가벼운 기름기,random_distractor
+20,Material,3,재질감이 느껴지지 않는,input
+20,Material,4,맞물린 가죽의 단단하고 압축된 질감,far_distractor
+20,Temporal,1,뜨거운 햇빛이 가득한 낮,random_distractor
+20,Temporal,2,폭우가 쏟아지는 밤,random_distractor
+20,Temporal,3,출발과 도착이 겹치는 과도기적 시간,far_distractor
+20,Temporal,4,시간대와 무관한,input
+20,Place,1,오래된 도서관,random_distractor
+20,Place,2,강릉 경포 해변,input
+20,Place,3,사람이 빠져나간 실내 공간,random_distractor
+20,Place,4,사막,far_distractor
+21,Persona,1,한해를 시작하는 사람,input
+21,Persona,2,축구선수,random_distractor
+21,Persona,3,간식을 응시중인 빨간 목도리를 한 고양이,random_distractor
+21,Persona,4,연말파티하며 한 해 마무리를 장식하는 사람,far_distractor
+21,Material,1,"기름, 철",far_distractor
+21,Material,2,솔잎 향,input
+21,Material,3,그을린 표면에서 올라오는 연기,random_distractor
+21,Material,4,잘린 토마토 줄기,random_distractor
+21,Temporal,1,한 해의 마지막 날,far_distractor
+21,Temporal,2,수업 시간,random_distractor
+21,Temporal,3,비가 막 그친 직후,random_distractor
+21,Temporal,4,새해 첫날 이른 아침,input
+21,Place,1,산 능선,input
+21,Place,2,벼룩시장,random_distractor
+21,Place,3,호텔 복도,random_distractor
+21,Place,4,바닷가,far_distractor
+22,Persona,1,할 일이 많은 학생,random_distractor
+22,Persona,2,자동차 정비사,input
+22,Persona,3,내면에 긴장을 품은 인물,random_distractor
+22,Persona,4,사무직을 다니고 있는 인간,far_distractor
+22,Material,1,"기름, 철",input
+22,Material,2,고급 술과 음식,random_distractor
+22,Material,3,갓 수확한 꽃잎의 생생한 질감,far_distractor
+22,Material,4,물과 나무,random_distractor
+22,Temporal,1,전투 후,random_distractor
+22,Temporal,2,화성의 낮,random_distractor
+22,Temporal,3,시간대와 무관한,input
+22,Temporal,4,특정한 작업이 이루어 지는 시간대,far_distractor
+22,Place,1,학교,random_distractor
+22,Place,2,대학병원,random_distractor
+22,Place,3,자동차 정비 및 공업소,input
+22,Place,4,일본의 신사,far_distractor
+23,Persona,1,차가운 빛이 피부 위에서 점차 열을 띠는 상태,input
+23,Persona,2,조용히 밤을 관통하는 존재,far_distractor
+23,Persona,3,40대 중반 남성,random_distractor
+23,Persona,4,레이저로 피부를 지지고 있는 인간,random_distractor
+23,Material,1,맞물린 가죽의 단단하고 압축된 질감,input
+23,Material,2,부드러운 털의 소재,far_distractor
+23,Material,3,부드럽게 퍼지는 파우더리 플로럴,random_distractor
+23,Material,4,참치 맛이 나는 죽 질감의 간식,random_distractor
+23,Temporal,1,해질 무렵,random_distractor
+23,Temporal,2,타협 없이 자신의 존재를 전면으로 밀어붙이는 태도,input
+23,Temporal,3,나른한 오후,far_distractor
+23,Temporal,4,열과 빛이 균형을 이루는 시간대,random_distractor
+23,Place,1,올림픽공원,random_distractor
+23,Place,2,밀폐된 개인적 거리,input
+23,Place,3,행성이 떠 다니는 우주,far_distractor
+23,Place,4,사막,random_distractor
+24,Persona,1,지금을 선택하는 사람,random_distractor
+24,Persona,2,장난기와 여유가 공존하는 존재,far_distractor
+24,Persona,3,주저없이 앞으로 나아가는 사람,input
+24,Persona,4,낯선 길을 경계하는 강아지,random_distractor
+24,Material,1,생크림 케이크,random_distractor
+24,Material,2,팽팽한 공기,input
+24,Material,3,화약,random_distractor
+24,Material,4,느슨한 긴장감,far_distractor
+24,Temporal,1,밤이 깊어 고요해진 시간,far_distractor
+24,Temporal,2,빛이 강해지는 시간대,input
+24,Temporal,3,첫서리 내린 황혼,random_distractor
+24,Temporal,4,해가 쨍쨍한 날,random_distractor
+24,Place,1,오래된 도서관,random_distractor
+24,Place,2,폐쇄된 공간,far_distractor
+24,Place,3,백화점,random_distractor
+24,Place,4,열린 광장,input
+25,Persona,1,밴드 공연,random_distractor
+25,Persona,2,화목한 가족,random_distractor
+25,Persona,3,긴장한 우주비행사,input
+25,Persona,4,베테랑 자동차 정비사,far_distractor
+25,Material,1,곰팡이 찌든 내,far_distractor
+25,Material,2,개척된 땅,random_distractor
+25,Material,3,블랙홀,random_distractor
+25,Material,4,"행성, 우주물질",input
+25,Temporal,1,비오는날,random_distractor
+25,Temporal,2,첫눈 내리는 아침,far_distractor
+25,Temporal,3,시간의 개념이 존재하지 않는,input
+25,Temporal,4,해가 높이 떠있는 한낮,random_distractor
+25,Place,1,인도 델리의 붐비는 거리,far_distractor
+25,Place,2,PC방,random_distractor
+25,Place,3,벼룩시장,random_distractor
+25,Place,4,행성이 떠 다니는 우주,input
+26,Persona,1,할 일 없는 직장인,far_distractor
+26,Persona,2,할 일이 많은 학생,input
+26,Persona,3,회색 머리 양조사,random_distractor
+26,Persona,4,길거리에서 춤을 추는 인간,random_distractor
+26,Material,1,붉은 카펫,far_distractor
+26,Material,2,과제,input
+26,Material,3,중간고사,random_distractor
+26,Material,4,새벽,random_distractor
+26,Temporal,1,전투 후,random_distractor
+26,Temporal,2,여가 시간,far_distractor
+26,Temporal,3,바람이 잦은 오전,random_distractor
+26,Temporal,4,수업 시간,input
+26,Place,1,고속터미널,random_distractor
+26,Place,2,사우나,random_distractor
+26,Place,3,학교,input
+26,Place,4,회사,far_distractor
+27,Persona,1,고위 간부들 파티,input
+27,Persona,2,튜브,random_distractor
+27,Persona,3,야간 배송 기사,far_distractor
+27,Persona,4,불안한 대학생,random_distractor
+27,Material,1,불량식품,far_distractor
+27,Material,2,그을린 표면에서 올라오는 연기,random_distractor
+27,Material,3,고급 술과 음식,input
+27,Material,4,"고무, 땀, 음식",random_distractor
+27,Temporal,1,한낮,far_distractor
+27,Temporal,2,수업시간,random_distractor
+27,Temporal,3,저녁,input
+27,Temporal,4,첫서리 내린 황혼,random_distractor
+27,Place,1,파티,input
+27,Place,2,와이너리 지하 창고,random_distractor
+27,Place,3,고요한 밝은 실내,random_distractor
+27,Place,4,일본의 신사,far_distractor
+28,Persona,1,간식을 응시중인 빨간 목도리를 한 고양이,input
+28,Persona,2,젊은 군인,random_distractor
+28,Persona,3,타코 가게 앞 손님,random_distractor
+28,Persona,4,강아지,far_distractor
+28,Material,1,"화약, 금속, 흙과 연기",far_distractor
+28,Material,2,참치 맛이 나는 죽 질감의 간식,input
+28,Material,3,"고기, 밀가루 반죽, 고수, 양파, 라임",random_distractor
+28,Material,4,고급 술과 음식,random_distractor
+28,Temporal,1,저녁,random_distractor
+28,Temporal,2,새벽,far_distractor
+28,Temporal,3,햇빛이 창가에 드는 오후,input
+28,Temporal,4,전투 후,random_distractor
+28,Place,1,따뜻한 실내의 창문 앞,input
+28,Place,2,노천 공간,random_distractor
+28,Place,3,전쟁터,random_distractor
+28,Place,4,냉탕,far_distractor
+29,Persona,1,한해를 시작하는 사람,random_distractor
+29,Persona,2,초췌한 사람,far_distractor
+29,Persona,3,축구선수,random_distractor
+29,Persona,4,지금을 선택하는 사람,input
+29,Material,1,"잘린 토마토 줄기, 허브 잎의 초록 향",input
+29,Material,2,달궈진 돌바닥과 자극적인 표면의 질감,far_distractor
+29,Material,3,"습기를 머금은 천, 미지근한 공기",random_distractor
+29,Material,4,한낮의 더운 공기,random_distractor
+29,Temporal,1,크리스마스,random_distractor
+29,Temporal,2,해가 높이 떠있는 한낮,input
+29,Temporal,3,밤이 깊어지는 순간,far_distractor
+29,Temporal,4,폭우 직후,random_distractor
+29,Place,1,과일 창고,random_distractor
+29,Place,2,햇볓이 직접 닿는 열린 공간,input
+29,Place,3,고가도로 아래,random_distractor
+29,Place,4,눅눅한 지하,far_distractor
+30,Persona,1,자연을 가까이 두는 인물,input
+30,Persona,2,와인바 손님,random_distractor
+30,Persona,3,정리된 인상을 남기는 인물,random_distractor
+30,Persona,4,기계가 가득한 공장에서 일하는 인간,far_distractor
+30,Material,1,미세한 파우더의 깨끗한 결,random_distractor
+30,Material,2,손으로 만진 식물 줄기의 생풋한 질감,input
+30,Material,3,"바람에 식은 고철, 희미한 오존감",far_distractor
+30,Material,4,과하지 않은 바닐라와 마른 나무,random_distractor
+30,Temporal,1,긴장이 풀린 직후,random_distractor
+30,Temporal,2,밤이 깊어지기 직전,random_distractor
+30,Temporal,3,여름 따사로운 햇빛,far_distractor
+30,Temporal,4,비가 막 그친 직후,input
+30,Place,1,텃밭 가장자리,input
+30,Place,2,밝은 실내,random_distractor
+30,Place,3,대형 물류센터 하역장,random_distractor
+30,Place,4,로스엔젤레스 공항,far_distractor
+31,Persona,1,내면에 긴장을 품은 인물,random_distractor
+31,Persona,2,연설을 앞둔 연설가,random_distractor
+31,Persona,3,차분하지만 밝은 인상을 지닌 사람,input
+31,Persona,4,정신없이 길거리를 걷는 이상한 사람,far_distractor
+31,Material,1,담배 연기,random_distractor
+31,Material,2,부드럽게 퍼지는 파우더리 플로럴,input
+31,Material,3,하수구,far_distractor
+31,Material,4,보리차,random_distractor
+31,Temporal,1,해가 저무는 감정 고조의 순간,random_distractor
+31,Temporal,2,열과 빛이 균형을 이루는 시간대,input
+31,Temporal,3,한 겨울의 눈보라 치는 시간대,far_distractor
+31,Temporal,4,수업 시간,random_distractor
+31,Place,1,조계사,random_distractor
+31,Place,2,어디에나 어울리는 공간,input
+31,Place,3,전주 외곽 마을,random_distractor
+31,Place,4,낯선 땅,far_distractor
+32,Persona,1,아직 깨어나지 않은 존재,random_distractor
+32,Persona,2,장난기와 여유가 공존하는 존재,input
+32,Persona,3,조용히 밤을 관통하는 존재,random_distractor
+32,Persona,4,내성적인 사람,far_distractor
+32,Material,1,차갑게 젖은 매끈한 돌 표면,input
+32,Material,2,"습기를 머금은 천, 미지근한 공기",random_distractor
+32,Material,3,생크림 케이크,random_distractor
+32,Material,4,"달콤하고 농밀한 꽃의 향, 피부 가까이까지 밀착되는 질감",far_distractor
+32,Temporal,1,해가 뜨기 직전,random_distractor
+32,Temporal,2,폭우 직후,random_distractor
+32,Temporal,3,이른 아침,input
+32,Temporal,4,붕괴가 이미 시작된 이후의 상태,far_distractor
+32,Place,1,햇빛이 드는 실내와 실외의 경계,input
+32,Place,2,불은 켜져 있지만 이용자는 없는 공용 공간,random_distractor
+32,Place,3,색과 향이 모두 과장된 정원,random_distractor
+32,Place,4,불이 꺼진 실내,far_distractor
+33,Persona,1,둔한 태도의 인간,far_distractor
+33,Persona,2,섬세한 감각을 지닌 인물,input
+33,Persona,3,이른 아침 산책자,random_distractor
+33,Persona,4,새벽에 차를 세운 운전자,random_distractor
+33,Material,1,"기름, 철",far_distractor
+33,Material,2,막 내린 커피에서 올라오는 쌉쌀한 김,random_distractor
+33,Material,3,갓 수확한 꽃잎의 생생한 질감,input
+33,Material,4,연한 잎에서 올라오는 부드러운 초록,random_distractor
+33,Temporal,1,이른 아침,far_distractor
+33,Temporal,2,외부 자극이 신체 감각으로 전이된 이후의 지속 상태,random_distractor
+33,Temporal,3,이슬 맺힌 새벽,random_distractor
+33,Temporal,4,해질 무렵,input
+33,Place,1,지하철 내부,random_distractor
+33,Place,2,보리 농장,random_distractor
+33,Place,3,작은 꽃 시장,input
+33,Place,4,화성 표면,far_distractor
+34,Persona,1,동화 같은 상상을 즐기는 인물,random_distractor
+34,Persona,2,밝은 기운을 자연스럽게 지닌 사람,input
+34,Persona,3,자신을 드러내지 않는 존재,random_distractor
+34,Persona,4,감정을 표정으로 드러내지 않는 사람,far_distractor
+34,Material,1,콘크리트와 금속 표면,far_distractor
+34,Material,2,잘 익은 과일의 즙이 희미하게 번진 듯한 질감,input
+34,Material,3,"바닷바람, 젖은 피부, 소금기, 나무 그늘, 선크림",random_distractor
+34,Material,4,젖은 흙과 두툼한 잎맥이 머금은 촉촉한 식물성 표면의 질감,random_distractor
+34,Temporal,1,햇빛이 공기에 머무는 시간,input
+34,Temporal,2,폭우가 쏟아지는 밤,far_distractor
+34,Temporal,3,빛이 빠르게 반응하는 순간,random_distractor
+34,Temporal,4,밤이 깊어 고요해진 시간,random_distractor
+34,Place,1,넓게 열린 야외 공간,input
+34,Place,2,밀폐된 온실 안,far_distractor
+34,Place,3,제주도 돌담길,random_distractor
+34,Place,4,오래된 도서관,random_distractor
+35,Persona,1,직장인,far_distractor
+35,Persona,2,축구선수,input
+35,Persona,3,경기를 앞둔 아마추어 선수,random_distractor
+35,Persona,4,할 일이 많은 학생,random_distractor
+35,Material,1,"잔디, 땀, 고무",input
+35,Material,2,"모래, 파우더, 금속",random_distractor
+35,Material,3,"타오른 장작, 식은 재, 건조한 공기",far_distractor
+35,Material,4,"행성, 우주 물질",random_distractor
+35,Temporal,1,저녁시간,input
+35,Temporal,2,바람이 잦은 오전,random_distractor
+35,Temporal,3,폭우가 쏟아지는 밤,random_distractor
+35,Temporal,4,이른 아침,far_distractor
+35,Place,1,로스앤젤레스 공항,random_distractor
+35,Place,2,일본 교토 전통 주택 내부,random_distractor
+35,Place,3,전주 외곽 마을,far_distractor
+35,Place,4,축구 경기장,input
+36,Persona,1,직장인,random_distractor
+36,Persona,2,40대 중반 남성,input
+36,Persona,3,식물학자,random_distractor
+36,Persona,4,학교를 다니는 학생,far_distractor
+36,Material,1,목적 없이 이동 중인 인물,random_distractor
+36,Material,2,달콤하고 농밀한 꽃의 향,far_distractor
+36,Material,3,"돌, 히노끼, 물",input
+36,Material,4,"금속, 화학물질",random_distractor
+36,Temporal,1,첫눈 내리는 아침,far_distractor
+36,Temporal,2,장마철,random_distractor
+36,Temporal,3,시간대와 무관한,input
+36,Temporal,4,이슬 맺힌 새벽,random_distractor
+36,Place,1,열린 광장,random_distractor
+36,Place,2,전쟁터,random_distractor
+36,Place,3,사우나,input
+36,Place,4,북극,far_distractor
+37,Persona,1,노인,far_distractor
+37,Persona,2,주저없이 앞으로 나아가는 사람,random_distractor
+37,Persona,3,젊은 남성,input
+37,Persona,4,내면에 긴장을 품은 인물,random_distractor
+37,Material,1,"카펫, 미세한 세정제 잔향",random_distractor
+37,Material,2,"붉은 먼지, 마른토양",far_distractor
+37,Material,3,"다육식물, 흙, 공기, 햇빛",input
+37,Material,4,"화약, 차갑게 식은 금속",random_distractor
+37,Temporal,1,혹한기,random_distractor
+37,Temporal,2,빛이 강해지는 시간대,random_distractor
+37,Temporal,3,주말 오후 따사로운 낮,input
+37,Temporal,4,평일 퇴근 후의 저녁시간,far_distractor
+37,Place,1,강변 산책로,random_distractor
+37,Place,2,벼룩시장,input
+37,Place,3,호텔 복도,random_distractor
+37,Place,4,고요한 독서실,far_distractor
+38,Persona,1,젋은 군인,input
+38,Persona,2,시간을 소중히 여기는 인물,random_distractor
+38,Persona,3,반복 작업을 수행하는 익명의 손,random_distractor
+38,Persona,4,자유로운 인간,far_distractor
+38,Material,1,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,far_distractor
+38,Material,2,"카펫, 미세한 세정제 잔향, 공조된 공기",random_distractor
+38,Material,3,에너지드링크와 크루아상 부스러기,random_distractor
+38,Material,4,"화약, 금속, 흙과 연기",input
+38,Temporal,1,전투 후,input
+38,Temporal,2,밤이 깊어지는 순간,random_distractor
+38,Temporal,3,해질 무렵,random_distractor
+38,Temporal,4,여유롭고 잔잔한 한낮,far_distractor
+38,Place,1,야시장,random_distractor
+38,Place,2,전장터,input
+38,Place,3,도서관,far_distractor
+38,Place,4,호텔 복도,random_distractor
+39,Persona,1,자전거를 멈추고 강변 산책로에 들어서는 사람,input
+39,Persona,2,실험실 연구원,far_distractor
+39,Persona,3,경쾌하게 움직이는 사람,random_distractor
+39,Persona,4,캔디샵을 찾은 아이,random_distractor
+39,Material,1,"따뜻한 흙, 바람에 마른 풀잎, 물가의 가벼운 습기, 햇빛에 데워진 공기",input
+39,Material,2,먼지,random_distractor
+39,Material,3,손때가 거의 없는 차가운 표면과 얇은 공기,random_distractor
+39,Material,4,"알코올 소독제, 멸균된 공기, 금속 표면",far_distractor
+39,Temporal,1,긴장이 풀린 직후,random_distractor
+39,Temporal,2,화성의 밤,far_distractor
+39,Temporal,3,초여름 낮,input
+39,Temporal,4,첫눈 내리는 아침,random_distractor
+39,Place,1,버려진 공장,random_distractor
+39,Place,2,작은 캔디샵,random_distractor
+39,Place,3,강변 산책로,input
+39,Place,4,무균 실험실,far_distractor
+40,Persona,1,도시의 리듬에 익숙한 인물,far_distractor
+40,Persona,2,자연을 가까이 두는 인물,random_distractor
+40,Persona,3,무직의 백수,random_distractor
+40,Persona,4,우주비행사,input
+40,Material,1,"타오른 장작, 건조한 공기",random_distractor
+40,Material,2,달콤하고 농밀한 꽃의 향,far_distractor
+40,Material,3,"붉은 먼지, 마른 토양, 차갑게 식은 금속, 태양에 데워진 암석, 건조한 공기",input
+40,Material,4,"화약, 타오른 장작, 습도높은 공기, 댐",random_distractor
+40,Temporal,1,화성의 낮,input
+40,Temporal,2,첫서리 내린 황혼,far_distractor
+40,Temporal,3,밤이 깊어지는 순간,random_distractor
+40,Temporal,4,늦은 밤,random_distractor
+40,Place,1,전주 외곽 마을,random_distractor
+40,Place,2,일본의 신사,random_distractor
+40,Place,3,지구의 오존층,far_distractor
+40,Place,4,화성 표면,input
+41,Persona,1,반항적인 청소년,random_distractor
+41,Persona,2,간식을 응시중인 빨간 목도리를 한 고양이,random_distractor
+41,Persona,3,집중력 있는 인물,far_distractor
+41,Persona,4,감각을 조절하지 않는 태도,input
+41,Material,1,"달콤하고 농밀한 꽃의 향, 피부 가까이까지 밀착되는 질감",input
+41,Material,2,"카펫, 미세한 세정제 잔향, 공조된 공기",random_distractor
+41,Material,3,"고요한 공기, 목재 구조에서 스며 나오는 기운",far_distractor
+41,Material,4,초콜릿과 구운 반죽 표면의 달콤하고 바삭한 질감,random_distractor
+41,Temporal,1,"강한 빛 아래, 오후",input
+41,Temporal,2,밤이 깊어 고요해진 시간,far_distractor
+41,Temporal,3,첫서리 내린 황혼,random_distractor
+41,Temporal,4,아침이 완전히 되기 전,random_distractor
+41,Place,1,색과 향이 모두 과장된 정원,input
+41,Place,2,지하철 내부,far_distractor
+41,Place,3,베트남 해변가,random_distractor
+41,Place,4,노천 공간,random_distractor
+42,Persona,1,어느 무리에도 어울리지 못하는 늑대,far_distractor
+42,Persona,2,차분하지만 밝은 인상을 지닌사람,random_distractor
+42,Persona,3,감정을 표정으로 드러내지 않는 사람,random_distractor
+42,Persona,4,누구에게나 무난한 사람,input
+42,Material,1,손에 묻을 정도로 잘 익은 열대 과일의 과육,random_distractor
+42,Material,2,달콤하고 농밀한 꽃의 향,random_distractor
+42,Material,3,"카펫, 미세한 세정제 잔향, 공조된 공기",input
+42,Material,4,껍질이 터질 때 퍼지는 가벼운 기름기,far_distractor
+42,Temporal,1,새벽,input
+42,Temporal,2,바람이 잦은 오전,random_distractor
+42,Temporal,3,폭우 직후,random_distractor
+42,Temporal,4,미세먼지 많은 아침,far_distractor
+42,Place,1,서울역,random_distractor
+42,Place,2,호텔 복도,input
+42,Place,3,눈썰매장,far_distractor
+42,Place,4,올림픽 경기장,random_distractor
+43,Persona,1,자전거를 멈추고 강변 산책로에 들어서는 사람,random_distractor
+43,Persona,2,마초적인 남성,random_distractor
+43,Persona,3,조용히 밤을 관통하는 존재,far_distractor
+43,Persona,4,즉각적인 쾌감에 반응하는 태도,input
+43,Material,1,차갑게 젖은 매끈한 돌 표면,random_distractor
+43,Material,2,자동차 엔진,random_distractor
+43,Material,3,거품이 사라진 뒤의 깨끗함,far_distractor
+43,Material,4,"손에 묻을 정도로 잘 익은 열대 과일의 과육, 진득한 과즙이 터지는 질감",input
+43,Temporal,1,퇴근 시간,far_distractor
+43,Temporal,2,의식이 감각에 잠식되는 순간,random_distractor
+43,Temporal,3,해가 저무는 감정 고조의 순간,random_distractor
+43,Temporal,4,"한낮, 열기가 가득 찬 상태",input
+43,Place,1,백화점,far_distractor
+43,Place,2,노천 공간,input
+43,Place,3,고즈넉한 아파트,random_distractor
+43,Place,4,축구 경기장,random_distractor
+44,Persona,1,내면에 긴장을 품은 인물,random_distractor
+44,Persona,2,누구에게나 무난한 사람,input
+44,Persona,3,어딜가나 혼자인 인물,far_distractor
+44,Persona,4,장난기와 여유가 공존하는 존재,random_distractor
+44,Material,1,"고요한 공기, 목재 구조에서 스며 나오는 기운",input
+44,Material,2,손으로 만진 식물 줄기의 생풋한 질감,far_distractor
+44,Material,3,"컨테이너 속 기운, 공사장의 먼지",random_distractor
+44,Material,4,오크통 이끼와 발효된 포도 껍질,random_distractor
+44,Temporal,1,비가 막 그친 직후,random_distractor
+44,Temporal,2,해가 뜨는 순간,random_distractor
+44,Temporal,3,시간대와 무관한,input
+44,Temporal,4,열과 빛이 균형을 이루는 시간대,far_distractor
+44,Place,1,노천 공간,random_distractor
+44,Place,2,대구의 오래된 시장 골목,far_distractor
+44,Place,3,식물이 있는 비닐하우스,random_distractor
+44,Place,4,일본의 신사,input
+45,Persona,1,에너지가 소진된 인간,random_distractor
+45,Persona,2,섬세한 감각을 지닌 인물,far_distractor
+45,Persona,3,시간을 소중히 여기는 인물,random_distractor
+45,Persona,4,누구에게나 무난한 사람,input
+45,Material,1,"고기, 밀가루 반죽, 고수, 양파",random_distractor
+45,Material,2,"막 피어난 꽃잎, 영양분과 수분을 머금은 토양",far_distractor
+45,Material,3,물기 없이 말린 꽃잎과 줄기,random_distractor
+45,Material,4,"타오른 장작, 식은 재, 건조한 공기",input
+45,Temporal,1,밤이 깊어지는 순간,random_distractor
+45,Temporal,2,비가 올것처럼 흐린날,random_distractor
+45,Temporal,3,새벽,input
+45,Temporal,4,새해 첫날 아침,far_distractor
+45,Place,1,갠지스 강,far_distractor
+45,Place,2,사막,input
+45,Place,3,군부대,random_distractor
+45,Place,4,섬마을,random_distractor
+46,Persona,1,내면에 긴장을 품은 인물,input
+46,Persona,2,편안한 인상을 주는 남성,far_distractor
+46,Persona,3,회색 머리 양조사,random_distractor
+46,Persona,4,감정을 표정으로 드러내지 않는 사람,random_distractor
+46,Material,1,미세한 파우더의 깨끗한 결,far_distractor
+46,Material,2,그을린 표면에서 올라오는 연기,input
+46,Material,3,말린 볏짚과 오래된 종이에 스민 공기의 질감,random_distractor
+46,Material,4,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+46,Temporal,1,열과 빛이 균형을 이루는 시간대,random_distractor
+46,Temporal,2,한낮의 느린 오후,random_distractor
+46,Temporal,3,밤이 깊어지는 순간,input
+46,Temporal,4,해가 높이 떠있는 한낮,far_distractor
+46,Place,1,넓게 열린 야외 공간,far_distractor
+46,Place,2,침묵이 머무는 공간,random_distractor
+46,Place,3,야시장,random_distractor
+46,Place,4,빛이 적은 밀폐된 공간,input
+47,Persona,1,경쾌하게 움직이는 사람,input
+47,Persona,2,무거운 발걸음으로 멈춰 서 있는 사람,far_distractor
+47,Persona,3,직선적인 에너지를 지닌 인물,random_distractor
+47,Persona,4,자연의 속도를 존중하는 인물,random_distractor
+47,Material,1,미세한 파우더의 깨끗한 결,random_distractor
+47,Material,2,완전히 건조해 아무 흔적도 남지 않는 표면,far_distractor
+47,Material,3,오크통 이끼와 발효된 포도 껍질,random_distractor
+47,Material,4,껍질이 터질 때 퍼지는 가벼운 기름기,input
+47,Temporal,1,한낮,random_distractor
+47,Temporal,2,빛이 빠르게 반응하는 순간,input
+47,Temporal,3,시간이 멈춘 듯 고요한 새벽,far_distractor
+47,Temporal,4,바람이 잦은 오전,random_distractor
+47,Place,1,개방된 도시 공간,input
+47,Place,2,빛이 거의 들지 않는 밀폐된 공간,far_distractor
+47,Place,3,제주도 돌담길,random_distractor
+47,Place,4,동네 놀이터,random_distractor
+48,Persona,1,자연의 고요 속에 머무는 인물,far_distractor
+48,Persona,2,계산적이고 냉정한 판단자,random_distractor
+48,Persona,3,장난기 많은 소년,random_distractor
+48,Persona,4,도시의 리듬에 익숙한 인물,input
+48,Material,1,습기를 머금은 거친 자연 표면,far_distractor
+48,Material,2,비에 씻긴 금속 난간과 인공적으로 정돈된 표면의 질감,input
+48,Material,3,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+48,Material,4,"화산석, 눌린 풀잎, 젖은 나무 표면의 질감",random_distractor
+48,Temporal,1,여름 방학 오후,random_distractor
+48,Temporal,2,새해 첫날 이른 아침,random_distractor
+48,Temporal,3,해가 높이 떠있는 한낮,far_distractor
+48,Temporal,4,늦은 밤,input
+48,Place,1,넓게 열린 해변가,far_distractor
+48,Place,2,와이너리 지하 저장고,random_distractor
+48,Place,3,서울 도심 고가도로 아래,input
+48,Place,4,호텔 로비,random_distractor
+49,Persona,1,시간의 층위를 소중히 여기는 인물,input
+49,Persona,2,현재의 순간만을 좇는 인물,far_distractor
+49,Persona,3,회색 머리 양조사,random_distractor
+49,Persona,4,감성에 쉽게 젖는 사람,random_distractor
+49,Material,1,달궈진 돌바닥과 자극적인 표면의 질감,random_distractor
+49,Material,2,미세한 파우더의 깨끗한 결,random_distractor
+49,Material,3,막 생산된 듯 매끈하고 새것 같은 표면,far_distractor
+49,Material,4,말린 볏짚과 오래된 종이에 스민 공기의 질감,input
+49,Temporal,1,해질 무렵,input
+49,Temporal,2,새벽 3시,far_distractor
+49,Temporal,3,해가 높이 떠있는 한낮,random_distractor
+49,Temporal,4,바람이 잦은 오전,random_distractor
+49,Place,1,공원 산책로,random_distractor
+49,Place,2,전주 외곽 마을,input
+49,Place,3,초고층 빌딩 사무실,far_distractor
+49,Place,4,대구 오래된 시장 골목,random_distractor
+50,Persona,1,부드러운 여운을 남기는 인물,far_distractor
+50,Persona,2,직선적인 에너지를 지닌 인물,input
+50,Persona,3,감성에 쉽게 젖는 사람,random_distractor
+50,Persona,4,절제된 품위를 가진 인물,random_distractor
+50,Material,1,달궈진 돌바닥과 자극적인 표면의 질감,input
+50,Material,2,말린 나무결의 거친 촉감,random_distractor
+50,Material,3,부드러운 천의 잔잔한 결,random_distractor
+50,Material,4,차가운 물기에 젖은 매끄러운 표면,far_distractor
+50,Temporal,1,한낮,input
+50,Temporal,2,밤이 깊어지는 순간,far_distractor
+50,Temporal,3,새해 첫날 이른 아침,random_distractor
+50,Temporal,4,장마철 오후,random_distractor
+50,Place,1,해변 산책로,random_distractor
+50,Place,2,조용한 도서관,random_distractor
+50,Place,3,현대적인 호텔 로비,far_distractor
+50,Place,4,대구 오래된 시장 골목,input
+51,Persona,1,자연의 속도를 존중하는 인물,input
+51,Persona,2,즉각적인 쾌감에 반응하는 태도,far_distractor
+51,Persona,3,야간 배송 기사,random_distractor
+51,Persona,4,시골에서 잠시 머무는 방문객,random_distractor
+51,Material,1,미세한 파우더의 깨끗한 결,far_distractor
+51,Material,2,"화산석, 눌린 풀잎, 젖은 나무 표면의 질감",input
+51,Material,3,두껍고 수분을 머금은 꽃잎 표면의 육질적인 질감,random_distractor
+51,Material,4,"습기를 머금은 천, 미지근한 공기",random_distractor
+51,Temporal,1,장마철 오후,far_distractor
+51,Temporal,2,비가 막 그친 직후,random_distractor
+51,Temporal,3,바람이 잦은 오전,input
+51,Temporal,4,첫눈 내리는 아침,random_distractor
+51,Place,1,제주도 돌담길,input
+51,Place,2,버려진 공장,random_distractor
+51,Place,3,고가도로 아래,random_distractor
+51,Place,4,빛이 적은 밀폐된 공간,far_distractor
+52,Persona,1,조용히 밤을 관통하는 존재,input
+52,Persona,2,와인바 손님,random_distractor
+52,Persona,3,직선적인 에너지를 지닌 인물,random_distractor
+52,Persona,4,낮의 소란 속에서 중심을 잡는 존재,far_distractor
+52,Material,1,차가운 빛이 닿은 매끈한 표면,input
+52,Material,2,뜨겁고 거칠게 마찰된 표면,far_distractor
+52,Material,3,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+52,Material,4,오크통 이끼와 발효된 포도 껍질,random_distractor
+52,Temporal,1,여름 방학 오후,random_distractor
+52,Temporal,2,바람이 잦은 오전,random_distractor
+52,Temporal,3,해가 높이 떠있는 한낮,far_distractor
+52,Temporal,4,밤이 깊어 고요해진 시간,input
+52,Place,1,제주도 돌담길,random_distractor
+52,Place,2,조명이 어두운 와인 바,random_distractor
+52,Place,3,창가 근처,input
+52,Place,4,사람들로 가득 찬 광장 한가운데,far_distractor
+53,Persona,1,직선적인 에너지를 지닌 인물,random_distractor
+53,Persona,2,자연의 속도를 존중하는 인물,random_distractor
+53,Persona,3,회색 머리 양조사,input
+53,Persona,4,이른 아침 산책자,far_distractor
+53,Material,1,미세한 파우더의 깨끗한 결,far_distractor
+53,Material,2,오크통 이끼와 발효된 포도 껍질,input
+53,Material,3,연한 잎에서 올라오는 부드러운 초록,random_distractor
+53,Material,4,"붉은 결이 비치는 니스 처리된 목재의 광택, 장미빛을 띠는 마른 나무의 단향, 피부 가까이에서만 감지되는 따뜻한 체취의 흔적",random_distractor
+53,Temporal,1,바람이 잦은 오전,random_distractor
+53,Temporal,2,새벽 3시,random_distractor
+53,Temporal,3,해가 높이 떠있는 한낮,far_distractor
+53,Temporal,4,첫서리 내린 황혼,input
+53,Place,1,논 옆 작은 평상,random_distractor
+53,Place,2,와이너리 지하 저장고,input
+53,Place,3,넓게 열린 야외 공간,far_distractor
+53,Place,4,무인 출력실,random_distractor
+54,Persona,1,튜브,input
+54,Persona,2,감성에 쉽게 젖는 사람,random_distractor
+54,Persona,3,절제된 품위를 가진 인물,far_distractor
+54,Persona,4,휴양지 여행자,random_distractor
+54,Material,1,미세한 파우더의 깨끗한 결,far_distractor
+54,Material,2,"고무, 땀, 음식",input
+54,Material,3,"보리, 곡물, 보리차",random_distractor
+54,Material,4,젖은 흙과 두툼한 잎맥이 머금은 촉촉한 식물성 표면의 질감,random_distractor
+54,Temporal,1,한낮,input
+54,Temporal,2,장마철 오후,random_distractor
+54,Temporal,3,새해 첫날 이른 아침,random_distractor
+54,Temporal,4,밤이 깊어지는 순간,far_distractor
+54,Place,1,전장터,random_distractor
+54,Place,2,사막,far_distractor
+54,Place,3,눈썰매장,input
+54,Place,4,빛이 적은 밀폐된 공간,random_distractor
+55,Persona,1,타코 가게 앞 손님,input
+55,Persona,2,고급 레스토랑에서 조용히 식사하는 인물,far_distractor
+55,Persona,3,장난기 많은 소년,random_distractor
+55,Persona,4,계산적이고 냉정한 판단자,random_distractor
+55,Material,1,오크통 이끼와 발효된 포도 껍질,random_distractor
+55,Material,2,미세한 파우더의 깨끗한 결,random_distractor
+55,Material,3,아무 향도 남지 않는 건조한 공기,far_distractor
+55,Material,4,"고기, 밀가루 반죽, 고수, 양파, 라임",input
+55,Temporal,1,해가 완전히 기울기 전의 저녁,random_distractor
+55,Temporal,2,한낮의 가장 밝은 시간,far_distractor
+55,Temporal,3,새벽,input
+55,Temporal,4,바람이 잦은 오전,random_distractor
+55,Place,1,제주도 돌담길,random_distractor
+55,Place,2,대구 오래된 시장 골목,random_distractor
+55,Place,3,조용한 다실,far_distractor
+55,Place,4,작은 타코 가게,input
+56,Persona,1,결과를 말없이 받아들이는 태도,input
+56,Persona,2,직선적인 에너지를 지닌 인물,random_distractor
+56,Persona,3,즉각적인 쾌감에 반응하는 태도,far_distractor
+56,Persona,4,동화 같은 상상을 즐기는 인물,random_distractor
+56,Material,1,"잘익은 과일의 즙, 맑은 단맛",far_distractor
+56,Material,2,체온과 향신료가 뒤섞인 공기와 거친 바닥의 질감,random_distractor
+56,Material,3,"형태는 유지되었으나 내부가 부패한 물성, 공기 중으로 새어 나오는 부패의 기미",random_distractor
+56,Material,4,"쓴 기운이 남은 단 음식의 잔향, 축축하지 않은 동물적인 온기, 어두운 나무 표면",input
+56,Temporal,1,해가 높이 떠있는 한낮,far_distractor
+56,Temporal,2,하루가 넘어가기 직전,input
+56,Temporal,3,바람이 잦은 오전,random_distractor
+56,Temporal,4,새벽 3시,random_distractor
+56,Place,1,건물 출입구 앞,input
+56,Place,2,제주도 돌담길,random_distractor
+56,Place,3,야시장,random_distractor
+56,Place,4,양떼목장,far_distractor
+57,Persona,1,자연의 속도를 존중하는 인물,random_distractor
+57,Persona,2,직선적인 에너지를 지닌 인물,random_distractor
+57,Persona,3,충동적으로 반응하는 인물,far_distractor
+57,Persona,4,조심스럽게 감각을 쓰는 존재,input
+57,Material,1,연한 잎에서 올라오는 부드러운 초록,input
+57,Material,2,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+57,Material,3,"차가운 금속 표면, 유리, 서늘한 공기",random_distractor
+57,Material,4,거칠고 마른 표면의 냄새,far_distractor
+57,Temporal,1,여름 방학 오후,random_distractor
+57,Temporal,2,자정 무렵,random_distractor
+57,Temporal,3,아침이 완전히 열리기 전,input
+57,Temporal,4,해가 완전히 지기 직전의 정적,far_distractor
+57,Place,1,식물이 있는 실내,input
+57,Place,2,대형 물류센터 하역장,far_distractor
+57,Place,3,야시장,random_distractor
+57,Place,4,양떼목장,random_distractor
+58,Persona,1,계산적이고 냉정한 판단자,far_distractor
+58,Persona,2,장난기 많은 소년,random_distractor
+58,Persona,3,와인바 손님,random_distractor
+58,Persona,4,하루를 마무리하지 못한 사람,input
+58,Material,1,"잘 익은 붉은 과일의 껍질에서 터지는 단내, 눌렸을 때 묻어나는 과즙의 감각, 종이에 스며든 희미한 단 향",input
+58,Material,2,"차가운 금속 표면, 유리, 서늘한 공기",far_distractor
+58,Material,3,"돌, 히노끼, 물",random_distractor
+58,Material,4,"달콤하고 농밀한 꽃의 향, 피부 가까이까지 밀착되는 질감",random_distractor
+58,Temporal,1,해가 높이 떠있는 한낮,far_distractor
+58,Temporal,2,여름 방학 오후,random_distractor
+58,Temporal,3,밤이 깊어지기 직전,input
+58,Temporal,4,폭우 직후,random_distractor
+58,Place,1,보리 농장,random_distractor
+58,Place,2,과일 창고,random_distractor
+58,Place,3,넓게 열린 야외 공간,far_distractor
+58,Place,4,불이 낮게 유지된 실내,input
+59,Persona,1,감정을 표정으로 드러내지 않는 사람,input
+59,Persona,2,이른 아침 산책자,random_distractor
+59,Persona,3,즉각적인 쾌감에 반응하는 태도,random_distractor
+59,Persona,4,반항적인 청소년,far_distractor
+59,Material,1,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+59,Material,2,"물기 없이 말린 꽃잎과 줄기, 꽃가루가 아닌 공기 속에 남은 향의 층, 가볍게 식은 실내 공기",input
+59,Material,3,"설탕가루, 과일 젤리, 비누 거품",far_distractor
+59,Material,4,"잘린 토마토 줄기, 허브 잎의 초록 향",random_distractor
+59,Temporal,1,해가 높이 떠있는 한낮,far_distractor
+59,Temporal,2,새해 첫날 이른 아침,random_distractor
+59,Temporal,3,시간이 느리게 흐르는 밤,input
+59,Temporal,4,크리스마스,random_distractor
+59,Place,1,눅눅한 지하,random_distractor
+59,Place,2,공원 산책로,random_distractor
+59,Place,3,대구 오래된 시장 골목,far_distractor
+59,Place,4,사람이 빠져나간 실내 공간,input
+60,Persona,1,모든 생각을 직설적으로 표현하는 인물,far_distractor
+60,Persona,2,감정을 표정으로 드러내지 않는 사람,random_distractor
+60,Persona,3,회색 머리 양조사,random_distractor
+60,Persona,4,결론을 드러내지 않는 존재,input
+60,Material,1,"붉은 결이 비치는 니스 처리된 목재의 광택, 장미빛을 띠는 마른 나무의 단향, 피부 가까이에서만 감지되는 따뜻한 체취의 흔적",input
+60,Material,2,막 터져 나오듯 강하게 퍼지는 향,random_distractor
+60,Material,3,미세한 파우더의 깨끗한 결,random_distractor
+60,Material,4,차갑고 금속적인 표면의 무향 상태,far_distractor
+60,Temporal,1,소음이 꺼진 밤,input
+60,Temporal,2,뜨거운 햇빛이 가득한 낮,far_distractor
+60,Temporal,3,바람이 잦은 오전,random_distractor
+60,Temporal,4,해 질 무렵,random_distractor
+60,Place,1,공원 산책로,random_distractor
+60,Place,2,조명이 어두운 와인 바,random_distractor
+60,Place,3,사람들로 북적이는 시장 한가운데,far_distractor
+60,Place,4,불이 거의 꺼진 공용 공간의 가장자리,input
+61,Persona,1,와인바 손님,input
+61,Persona,2,장난기 많은 소년,random_distractor
+61,Persona,3,계산적이고 냉정한 판단자,far_distractor
+61,Persona,4,자연의 속도를 존중하는 인물,random_distractor
+61,Material,1,얇은종이,random_distractor
+61,Material,2,"잘 익은 과일의 즙, 맑은 단맛",far_distractor
+61,Material,3,"가죽 의자에서 배어 나온 오래된 가죽 냄새, 잔에 남은 레드 와인의 산미와 떫은향",input
+61,Material,4,"기름, 철",random_distractor
+61,Temporal,1,늦은 밤,input
+61,Temporal,2,수업 시간,random_distractor
+61,Temporal,3,여름 방학 오후,random_distractor
+61,Temporal,4,해가 높이 떠있는 한낮,far_distractor
+61,Place,1,조명이 어두운 와인 바,input
+61,Place,2,동네 놀이터,far_distractor
+61,Place,3,넓게 열린 야외 공간,random_distractor
+61,Place,4,학교,random_distractor
+62,Persona,1,누구에게나 무난한 사람,input
+62,Persona,2,경쾌하게 움직이는 사람,random_distractor
+62,Persona,3,극단적인 개성을 드러내는 인물,far_distractor
+62,Persona,4,감정을 과장해 표현하는 인물,random_distractor
+62,Material,1,오크통 이끼와 발효된 포도 껍질,random_distractor
+62,Material,2,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+62,Material,3,"보리, 곡물, 보리차",input
+62,Material,4,강하게 자극적인 향신료 혼합물,far_distractor
+62,Temporal,1,새벽 직전의 정적,far_distractor
+62,Temporal,2,자정 무렵,random_distractor
+62,Temporal,3,바람이 잦은 오전,random_distractor
+62,Temporal,4,뜨거운 햇빛이 가득한 낮,input
+62,Place,1,실내 라이브 공연장,random_distractor
+62,Place,2,동네 놀이터,random_distractor
+62,Place,3,오래된 도서관 구석,far_distractor
+62,Place,4,보리 농장,input
+63,Persona,1,감각을 세밀하게 관찰하는 인물,random_distractor
+63,Persona,2,정리된 인상을 남기는 인물,input
+63,Persona,3,정돈되지 않은 인상을 주는 인물,far_distractor
+63,Persona,4,장난기 많은 소년,random_distractor
+63,Material,1,"화산석, 눌린 풀잎, 젖은 나무 표면의 질감",random_distractor
+63,Material,2,미세한 파우더의 깨끗한 결,input
+63,Material,3,뜨겁게 달궈진 거친 돌 표면,far_distractor
+63,Material,4,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+63,Temporal,1,긴장이 풀린 직후,input
+63,Temporal,2,여름 방학 오후,random_distractor
+63,Temporal,3,해가 막 떠오르기 전의 시간,random_distractor
+63,Temporal,4,발표 직전,far_distractor
+63,Place,1,대구 오래된 시장 골목,random_distractor
+63,Place,2,공원 산책로,random_distractor
+63,Place,3,고가도로 아래,far_distractor
+63,Place,4,밝은 실내,input
+64,Persona,1,젋은 군인,random_distractor
+64,Persona,2,깨끗한 인상을 중요하게 여기는 인물,input
+64,Persona,3,즉각적인 쾌감에 반응하는 태도,random_distractor
+64,Persona,4,거칠고 자유로운 분위기를 선호하는 인물,far_distractor
+64,Material,1,새로 깎인 밝고 가벼운 나무 표면,far_distractor
+64,Material,2,갓 마른 직물 표면의 매끈하고 균일한 질감,input
+64,Material,3,"바람에 식은 유리, 희미한 오존감",random_distractor
+64,Material,4,동물성 기름이 밴 나무 표면과 생화의 대비되는 질감,random_distractor
+64,Temporal,1,해질 무렵의 긴 그림자,far_distractor
+64,Temporal,2,새벽,random_distractor
+64,Temporal,3,세탁이 끝난 직후,input
+64,Temporal,4,폭우 직후,random_distractor
+64,Place,1,대형 물류센터 하역장,random_distractor
+64,Place,2,오래된 집 내부 공간,random_distractor
+64,Place,3,실내 공간,input
+64,Place,4,현대적인 유리 빌딩 내부,far_distractor
+65,Persona,1,도시의 리듬에 익숙한 인물,random_distractor
+65,Persona,2,타코 가게 앞 손님,random_distractor
+65,Persona,3,자연의 속도를 존중하는 인물,far_distractor
+65,Persona,4,상쾌함보다 생동감을 선호하는 인물,input
+65,Material,1,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,input
+65,Material,2,미세한 파우더의 깨끗한 결,random_distractor
+65,Material,3,"차가운 금속 표면, 유리, 서늘한 공기",far_distractor
+65,Material,4,동물성 기름이 밴 나무 표면과 생화의 대비되는 질감,random_distractor
+65,Temporal,1,늦은 밤,far_distractor
+65,Temporal,2,새벽,random_distractor
+65,Temporal,3,아침 햇살이 막 들어오기 시작한 때,input
+65,Temporal,4,비가 올것처럼 흐린날,random_distractor
+65,Place,1,빛이 적은 밀폐된 공간,random_distractor
+65,Place,2,과일 창고,input
+65,Place,3,일본 교토 전통 주택 내부,random_distractor
+65,Place,4,작은 캔디샵,far_distractor
+66,Persona,1,화려함보다 밀도를 중시하는 인물,input
+66,Persona,2,거칠음과 섬세함을 동시에 받아들이는 인물,random_distractor
+66,Persona,3,모든 감정을 얼굴에 드러내는 인물,random_distractor
+66,Persona,4,가볍고 즉각적인 인상을 선호하는 인물,far_distractor
+66,Material,1,동물성 기름이 밴 나무 표면과 생화의 대비되는 질감,random_distractor
+66,Material,2,미세한 파우더의 깨끗한 결,random_distractor
+66,Material,3,두껍고 수분을 머금은 꽃잎 표면의 육질적인 질감,input
+66,Material,4,"미세한 종이 먼지, 마찰로 따뜻해진 플라스틱",far_distractor
+66,Temporal,1,해질 무렵,input
+66,Temporal,2,새벽,random_distractor
+66,Temporal,3,폭우가 쏟아지는 밤,random_distractor
+66,Temporal,4,뜨거운 햇빛이 가득한 낮,far_distractor
+66,Place,1,햇빛이 가득 들어오는 야외 공간,far_distractor
+66,Place,2,밀폐된 온실 안,input
+66,Place,3,양떼목장,random_distractor
+66,Place,4,보리 농장,random_distractor
+67,Persona,1,젋은 군인,random_distractor
+67,Persona,2,거칠음과 섬세함을 동시에 받아들이는 인물,input
+67,Persona,3,즉각적인 쾌감에 반응하는 태도,far_distractor
+67,Persona,4,회색 머리 양조사,random_distractor
+67,Material,1,동물성 기름이 밴 나무 표면과 생화의 대비되는 질감,input
+67,Material,2,미세한 파우더의 깨끗한 결,far_distractor
+67,Material,3,"바람에 식은 유리, 희미한 오존감",random_distractor
+67,Material,4,"설탕, 과일 시럽, 비닐 포장지",random_distractor
+67,Temporal,1,늦은 밤,input
+67,Temporal,2,새벽,random_distractor
+67,Temporal,3,폭우가 쏟아지는 밤,random_distractor
+67,Temporal,4,해가 높이 떠있는 한낮,far_distractor
+67,Place,1,오래된 목조건물 안,input
+67,Place,2,호텔 로비,far_distractor
+67,Place,3,양떼목장,random_distractor
+67,Place,4,넓게 열린 야외 공간,random_distractor
+68,Persona,1,도시의 리듬에 익숙한 인물,random_distractor
+68,Persona,2,타코 가게 앞 손님,random_distractor
+68,Persona,3,조용히 성장하는 생명력을 소중히 여기는 인물,input
+68,Persona,4,빠른 결과만을 추구하는 인물,far_distractor
+68,Material,1,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+68,Material,2,젖은 흙과 두툼한 잎맥이 머금은 촉촉한 식물성 표면의 질감,input
+68,Material,3,"차가운 금속 표면, 유리, 서늘한 공기",random_distractor
+68,Material,4,완전히 건조해 갈라진 무기질 표면,far_distractor
+68,Temporal,1,오랜 가뭄이 이어진 한낮,far_distractor
+68,Temporal,2,새벽,random_distractor
+68,Temporal,3,아침 햇살이 막 들어오기 시작한 때,random_distractor
+68,Temporal,4,비가 막 그친 직후,input
+68,Place,1,콘크리트로 둘러싸인 건조한 실내 공간,far_distractor
+68,Place,2,과일 창고,random_distractor
+68,Place,3,일본 교토 전통 주택 내부,random_distractor
+68,Place,4,초록 온실 한가운데,input
+69,Persona,1,젋은 군인,random_distractor
+69,Persona,2,반복 작업을 수행하는 익명의 손,input
+69,Persona,3,즉흥적으로 움직이는 공연자,far_distractor
+69,Persona,4,회색 머리 양조사,random_distractor
+69,Material,1,촉촉한 자연 식물성 표면,far_distractor
+69,Material,2,"미세한 종이 먼지, 마찰로 따뜻해진 플라스틱",input
+69,Material,3,"바람에 식은 유리, 희미한 오존감",random_distractor
+69,Material,4,"설탕, 과일 시럽, 비닐 포장지",random_distractor
+69,Temporal,1,늦은 밤,random_distractor
+69,Temporal,2,하루가 끝나기 직전의 애매한 시간,input
+69,Temporal,3,폭우가 쏟아지는 밤,random_distractor
+69,Temporal,4,공연이 절정에 달한 밤,far_distractor
+69,Place,1,오래된 목조건물 안,random_distractor
+69,Place,2,무인 출력실,input
+69,Place,3,양떼목장,random_distractor
+69,Place,4,관객으로 가득 찬 공연장 중앙,far_distractor
+70,Persona,1,아직 깨어나지 않은 존재,input
+70,Persona,2,와인바 손님,random_distractor
+70,Persona,3,직선적인 에너지를 지닌 인물,far_distractor
+70,Persona,4,휴양지 여행자,random_distractor
+70,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+70,Material,2,오크통 이끼와 발효된 포도 껍질,random_distractor
+70,Material,3,달궈진 돌바닥과 자극적인 표면의 질감,far_distractor
+70,Material,4,"습기를 머금은 천, 미지근한 공기",input
+70,Temporal,1,해가 높이 떠있는 한낮,far_distractor
+70,Temporal,2,해가 뜨기 직전,input
+70,Temporal,3,자정 무렵,random_distractor
+70,Temporal,4,비오는날,random_distractor
+70,Place,1,제주도 돌담길,random_distractor
+70,Place,2,24시간 편의점,random_distractor
+70,Place,3,동네 놀이터,far_distractor
+70,Place,4,불이 꺼진 실내,input
+71,Persona,1,아직 깨어나지 않은 존재,random_distractor
+71,Persona,2,목적 없이 이동 중인 객체,input
+71,Persona,3,직선적인 에너지를 지닌 인물,random_distractor
+71,Persona,4,분명한 목적을 가지고 서 있는 인물,far_distractor
+71,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+71,Material,2,오크통 이끼와 발효된 포도 껍질,random_distractor
+71,Material,3,"바람에 식은 유리, 희미한 오존감",input
+71,Material,4,따뜻하게 가열된 밀폐된 공기,far_distractor
+71,Temporal,1,맑고 건조한 정오,far_distractor
+71,Temporal,2,해가 뜨기 직전,random_distractor
+71,Temporal,3,폭우 직후,input
+71,Temporal,4,비오는날,random_distractor
+71,Place,1,제주도 돌담길,random_distractor
+71,Place,2,24시간 편의점,random_distractor
+71,Place,3,고가도로 아래,input
+71,Place,4,온실 내부 중앙,far_distractor
+72,Persona,1,장난기 많은 소년,random_distractor
+72,Persona,2,형태를 유지하려는 상태,input
+72,Persona,3,계산적이고 냉정한 판단자,random_distractor
+72,Persona,4,무너질 듯 말 듯 버티는 사람,far_distractor
+72,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",input
+72,Material,2,미세한 파우더의 깨끗한 결,far_distractor
+72,Material,3,"화산석, 눌린 풀잎, 젖은 나무 표면의 질감",random_distractor
+72,Material,4,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+72,Temporal,1,시간이 느리게 흐르는 밤,far_distractor
+72,Temporal,2,바람이 잦은 오전,random_distractor
+72,Temporal,3,해 질 무렵,random_distractor
+72,Temporal,4,햇빛이 급격히 강해지는 순간,input
+72,Place,1,사람이 빠져나간 실내 공간,random_distractor
+72,Place,2,인도 델리의 붐비는 거리,random_distractor
+72,Place,3,그늘과 직사광선의 경계,input
+72,Place,4,무균 실험실,far_distractor
+73,Persona,1,주변에 맞춰 존재감을 낮추는 인물,input
+73,Persona,2,야간 배송 기사,random_distractor
+73,Persona,3,무대 중앙에서 주목받는 인물,far_distractor
+73,Persona,4,이른 아침 산책자,random_distractor
+73,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",far_distractor
+73,Material,2,손때가 거의 없는 차가운 표면과 얇은 공기,input
+73,Material,3,"화산석, 눌린 풀잎, 젖은 나무 표면의 질감",random_distractor
+73,Material,4,두껍고 수분을 머금은 꽃잎 표면의 육질적인 질감,random_distractor
+73,Temporal,1,시간이 느리게 흐르는 밤,random_distractor
+73,Temporal,2,바람이 잦은 오전,random_distractor
+73,Temporal,3,하루가 막 바뀐 초반의 시간대,input
+73,Temporal,4,뜨거운 햇빛이 가득한 낮,far_distractor
+73,Place,1,불은 켜져 있지만 이용자는 없는 공용 공간,input
+73,Place,2,인도 델리의 붐비는 거리,far_distractor
+73,Place,3,그늘과 직사광선의 경계,random_distractor
+73,Place,4,실내 라이브 공연장,random_distractor
+74,Persona,1,밴드 공연,input
+74,Persona,2,형태를 유지하려는 상태,random_distractor
+74,Persona,3,계산적이고 냉정한 판단자,random_distractor
+74,Persona,4,완전히 정적에 잠긴 공간,far_distractor
+74,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+74,Material,2,"기타 줄의 금속, 앰프의 열기, 땀, 연기 머신",input
+74,Material,3,갓 마른 직물 표면의 매끈하고 균일한 질감,far_distractor
+74,Material,4,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+74,Temporal,1,앙코르 직전의 밤,input
+74,Temporal,2,바람이 잦은 오전,random_distractor
+74,Temporal,3,뜨거운 햇빛이 가득한 낮,far_distractor
+74,Temporal,4,자정 무렵,random_distractor
+74,Place,1,사람이 빠져나간 실내 공간,far_distractor
+74,Place,2,실내 라이브 공연장,input
+74,Place,3,그늘과 직사광선의 경계,random_distractor
+74,Place,4,보리 농장,random_distractor
+75,Persona,1,밴드 공연,random_distractor
+75,Persona,2,한가롭게 휴식을 즐기는 인물,far_distractor
+75,Persona,3,계산적이고 냉정한 판단자,random_distractor
+75,Persona,4,야간 배송 기사,input
+75,Material,1,"골판지 상자, 테이프 접착제, 디젤 연료, 차가운 공기",input
+75,Material,2,초콜릿과 구운 반죽 표면의 달콤하고 바삭한 질감,far_distractor
+75,Material,3,갓 마른 직물 표면의 매끈하고 균일한 질감,random_distractor
+75,Material,4,감귤 껍질과 짓이긴 베리 과육의 끈적한 질감,random_distractor
+75,Temporal,1,앙코르 직전의 밤,random_distractor
+75,Temporal,2,바람이 잦은 오전,random_distractor
+75,Temporal,3,한낮의 느린 오후,far_distractor
+75,Temporal,4,자정 무렵,input
+75,Place,1,사람이 빠져나간 실내 공간,random_distractor
+75,Place,2,대형 물류센터 하역장,input
+75,Place,3,그늘과 직사광선의 경계,random_distractor
+75,Place,4,바닷가 정자 같은 쉼터,far_distractor
+76,Persona,1,주변에 맞춰 존재감을 낮추는 인물,random_distractor
+76,Persona,2,이른 아침 산책자,input
+76,Persona,3,무대 중앙에서 주목받는 인물,random_distractor
+76,Persona,4,밤늦게까지 소란을 즐기는 인물,far_distractor
+76,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+76,Material,2,"젖은 흙, 풀잎, 나무껍질, 이슬 맺힌 공기",input
+76,Material,3,"미세한 종이 먼지, 마찰로 따뜻해진 플라스틱",far_distractor
+76,Material,4,두껍고 수분을 머금은 꽃잎 표면의 육질적인 질감,random_distractor
+76,Temporal,1,시간이 느리게 흐르는 밤,random_distractor
+76,Temporal,2,바람이 잦은 오전,random_distractor
+76,Temporal,3,자정 무렵,far_distractor
+76,Temporal,4,해 뜨기 직전 새벽,input
+76,Place,1,공원 산책로,input
+76,Place,2,인도 델리의 붐비는 거리,far_distractor
+76,Place,3,그늘과 직사광선의 경계,random_distractor
+76,Place,4,실내 라이브 공연장,random_distractor
+77,Persona,1,장난기 많은 소년,random_distractor
+77,Persona,2,휴양지 여행자,input
+77,Persona,3,계산적이고 냉정한 판단자,far_distractor
+77,Persona,4,야간 배송 기사,random_distractor
+77,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+77,Material,2,미세한 파우더의 깨끗한 결,random_distractor
+77,Material,3,"바닷바람, 젖은 피부, 소금기, 나무 그늘, 선크림",input
+77,Material,4,"골판지 상자, 테이프 접착제, 디젤 연료, 차가운 공기",far_distractor
+77,Temporal,1,시간이 느리게 흐르는 밤,random_distractor
+77,Temporal,2,한낮의 느린 오후,input
+77,Temporal,3,해 질 무렵,random_distractor
+77,Temporal,4,자정 무렵,far_distractor
+77,Place,1,사람이 빠져나간 실내 공간,random_distractor
+77,Place,2,인도 델리의 붐비는 거리,random_distractor
+77,Place,3,바닷가 정자 같은 쉼터,input
+77,Place,4,대형 물류센터 하역장,far_distractor
+78,Persona,1,시골에서 잠시 머무는 방문객,input
+78,Persona,2,와인바 손님,random_distractor
+78,Persona,3,도시의 분주함 속에 있는 인물,far_distractor
+78,Persona,4,휴양지 여행자,random_distractor
+78,Material,1,"끈적임이 남은 표면, 빠르게 증발하는 수분",random_distractor
+78,Material,2,"장작 연기, 흙먼지, 마른 풀, 따뜻한 공기",input
+78,Material,3,달궈진 돌바닥과 자극적인 표면의 질감,random_distractor
+78,Material,4,갓 마른 직물 표면의 매끈하고 균일한 질감,far_distractor
+78,Temporal,1,해가 높이 떠있는 한낮,random_distractor
+78,Temporal,2,해가 뜨기 직전,far_distractor
+78,Temporal,3,해 질 무렵,input
+78,Temporal,4,비오는날,random_distractor
+78,Place,1,제주도 돌담길,random_distractor
+78,Place,2,24시간 편의점,far_distractor
+78,Place,3,논 옆 작은 평상,input
+78,Place,4,실내 라이브 공연장,random_distractor
+79,Persona,1,아직 깨어나지 않은 존재,random_distractor
+79,Persona,2,목적 없이 이동 중인 객체,random_distractor
+79,Persona,3,동화 같은 상상을 즐기는 인물,input
+79,Persona,4,현실만을 중시하는 인물,far_distractor
+79,Material,1,"골판지 상자, 테이프 접착제, 디젤 연료, 차가운 공기",random_distractor
+79,Material,2,초콜릿과 구운 반죽 표면의 달콤하고 바삭한 질감,input
+79,Material,3,"바람에 식은 유리, 희미한 오존감",random_distractor
+79,Material,4,따뜻하게 가열된 밀폐된 공기,far_distractor
+79,Temporal,1,늦은 오후,input
+79,Temporal,2,해가 뜨기 직전,far_distractor
+79,Temporal,3,폭우 직후,random_distractor
+79,Temporal,4,자정 무렵,random_distractor
+79,Place,1,제주도 돌담길,random_distractor
+79,Place,2,24시간 편의점,random_distractor
+79,Place,3,과자로 만들어진 작은 집 안,input
+79,Place,4,대형 물류센터 하역장,far_distractor
+80,Persona,1,차분한 시작을 중시하는 인물,input
+80,Persona,2,말괄량이 청소년,far_distractor
+80,Persona,3,냉소적인 사람,random_distractor
+80,Persona,4,아름다움을 추구하는 인물,random_distractor
+80,Material,1,산뜻한 숲,random_distractor
+80,Material,2,차가운 금속,far_distractor
+80,Material,3,곱게 간 식물성 분말과 따뜻한 그릇 표면의 정제된 질감,input
+80,Material,4,나무로 된 사우나,random_distractor
+80,Temporal,1,비가 온 직후,random_distractor
+80,Temporal,2,급박한 상황,random_distractor
+80,Temporal,3,새벽녘,far_distractor
+80,Temporal,4,이른 오전,input
+80,Place,1,북적이는 지하철,far_distractor
+80,Place,2,조용한 다실,input
+80,Place,3,나무 그늘 아래,random_distractor
+80,Place,4,대형 마트,random_distractor
+81,Persona,1,자기 관리에 철저한 사람,random_distractor
+81,Persona,2,절제된 일상과 질서를 소중히 여기는 인물,input
+81,Persona,3,여유로운 삶을 추구하는 인물,far_distractor
+81,Persona,4,사랑에 빠진 사람,random_distractor
+81,Material,1,"알콜, 술",far_distractor
+81,Material,2,젖은 나무 바닥과 곱게 정돈된 생활 표면의 정제된 질감,input
+81,Material,3,팔레트에 짜여진 물감,random_distractor
+81,Material,4,플라스틱 장난감,random_distractor
+81,Temporal,1,햇빛이 쨍쨍한 여름,random_distractor
+81,Temporal,2,따사로운 오전,random_distractor
+81,Temporal,3,노을 지는 저녁,far_distractor
+81,Temporal,4,이른 아침,input
+81,Place,1,일본 교토 전통 주택 내부,input
+81,Place,2,독서실,random_distractor
+81,Place,3,푸른 바다와 모래사장,far_distractor
+81,Place,4,고양이 카페,random_distractor
+82,Persona,1,강렬한 자극을 일상의 일부로 받아들이는 인물,input
+82,Persona,2,냉철한 분석가,random_distractor
+82,Persona,3,타인의 시선과 평가를 무엇보다 중요하게 여기는 조심스러운 인물,far_distractor
+82,Persona,4,여행을 즐기는 인물,random_distractor
+82,Material,1,정비복에 스며든 기름 향,random_distractor
+82,Material,2,갈라진 콘크리트,random_distractor
+82,Material,3,축축한 이끼와 흙냄새,far_distractor
+82,Material,4,체온과 향신료가 뒤섞인 공기와 거친 바닥의 질감,input
+82,Temporal,1,"새벽녘, 빛이 막 퍼지기 직전의 고요한 순간",random_distractor
+82,Temporal,2,한낮,input
+82,Temporal,3,비가 막 그친 직후,random_distractor
+82,Temporal,4,네온사인이 번쩍이는 늦은 밤,far_distractor
+82,Place,1,인도 델리의 붐비는 거리,input
+82,Place,2,남극 대륙의 연구 기지 주변,far_distractor
+82,Place,3,데이터 센터,random_distractor
+82,Place,4,전통 사찰,random_distractor
+83,Persona,1,사소한 불완전함을 인식한 뒤 계속 의식하게 되는 태도,input
+83,Persona,2,섬세한 배우,random_distractor
+83,Persona,3,거친 운동선수,far_distractor
+83,Persona,4,수단과 방법을 가리지 않는 승부사,random_distractor
+83,Material,1,가볍지만 계속 신경 쓰이는 잔향,input
+83,Material,2,꽃으로 가득한 들판,far_distractor
+83,Material,3,시원한 바다,random_distractor
+83,Material,4,갓 구워낸 빵에서 나오는 고소한 온기,random_distractor
+83,Temporal,1,깊은 잠에 빠진 한밤 중,random_distractor
+83,Temporal,2,서둘러 출근 준비하는 아침,far_distractor
+83,Temporal,3,"문을 나선 직후, 인식이 뒤늦게 전환되는 순간",input
+83,Temporal,4,비가 내려 서늘한 아침 새벽,random_distractor
+83,Place,1,습기 가득한 열대 우림의 빽빽한 나무 사이,random_distractor
+83,Place,2,차가운 금속으로 둘러싸인 첨단 연구실 내부,far_distractor
+83,Place,3,"문 밖의 공기, 막 실내를 벗어난 경계 공간",input
+83,Place,4,인파로 북적이는 대도시 한복판의 지하철 승강장,random_distractor
+84,Persona,1,포커페이스를 유지하는 게이머,far_distractor
+84,Persona,2,타인에게 따듯한 사람,random_distractor
+84,Persona,3,겉모습과 실제 상태의 불일치를 숨기지 못하는 존재,input
+84,Persona,4,"개성이 넘치며, 자신을 뽐내려는 인물",random_distractor
+84,Material,1,"형태는 유지되었으나 내부가 부패한 물성, 공기 중으로 새어 나오는 부패의 기미",input
+84,Material,2,신선한 과일,far_distractor
+84,Material,3,목욕탕 내부에 찌든 곰팡이,random_distractor
+84,Material,4,굴뚝에서 피워내는 연기,random_distractor
+84,Temporal,1,작업에 몰두한 순간,random_distractor
+84,Temporal,2,운동을 마친 후 상쾌함,random_distractor
+84,Temporal,3,사랑하는 사람을 마주친 순간,far_distractor
+84,Temporal,4,붕괴가 이미 시작된 이후의 상태,input
+84,Place,1,텅 빈 우주,far_distractor
+84,Place,2,뜨거운 태양 아래 사막,random_distractor
+84,Place,3,어디에나 어울리는 공간,input
+84,Place,4,대형 강의장,random_distractor
+85,Persona,1,여유롭게 산책하는 사람,random_distractor
+85,Persona,2,한계를 인식하면서도 멈추지 않고 밀어붙이는 태도,input
+85,Persona,3,목적없는 무기력함,far_distractor
+85,Persona,4,목표의식이 뚜렷한 야망가,random_distractor
+85,Material,1,"날카롭게 인식되는 공기, 절단감이 느껴지는 차가운 기류",input
+85,Material,2,포근한 이불,random_distractor
+85,Material,3,끈적이는 여름 습기,far_distractor
+85,Material,4,매끄러운 유리,random_distractor
+85,Temporal,1,막 깨어나 찌뿌둥한 아침,random_distractor
+85,Temporal,2,여행 출발 전 두근거림,far_distractor
+85,Temporal,3,속도와 피로가 누적되며 긴장이 임계점에 근접한 순간,input
+85,Temporal,4,시험 직전 긴장되는 순간,random_distractor
+85,Place,1,열정으로 가득 찬 작업장,far_distractor
+85,Place,2,평온한 박물관,random_distractor
+85,Place,3,어디에나 어울리는 공간,input
+85,Place,4,시원한 바람이 부는 들판,random_distractor
+86,Persona,1,외부의 흔적을 쉽게 떼어내지 못하는 상태,input
+86,Persona,2,스스로 빛을 내는 존재,far_distractor
+86,Persona,3,우유부단하며 미련한 사람,random_distractor
+86,Persona,4,불안에 휩싸여 무너지는 존재,random_distractor
+86,Material,1,피부에 밀착되어 제거되지 않는 얇은 막 같은 잔향,input
+86,Material,2,살균된 의료 기계,random_distractor
+86,Material,3,단단하고 차가운 대리석,far_distractor
+86,Material,4,비가 온 후 웅덩이에 고인 더러운 물,random_distractor
+86,Temporal,1,외부 자극이 신체 감각으로 전이된 이후의 지속 상태,input
+86,Temporal,2,목표를 이룬 후 성취감을 느끼는 순간,far_distractor
+86,Temporal,3,별이 반짝이는 밤,random_distractor
+86,Temporal,4,봄의 따사로운 햇빛,random_distractor
+86,Place,1,거울로 가득찬 미로,far_distractor
+86,Place,2,중력이 없는 우주,random_distractor
+86,Place,3,어디에나 어울리는 공간,input
+86,Place,4,일본의 신사,random_distractor
+87,Persona,1,피로를 감수하면서도 몰입을 선택하는 태도,input
+87,Persona,2,자연을 가까이하는 인물,random_distractor
+87,Persona,3,감정이 없는 로봇,far_distractor
+87,Persona,4,어린 아이,random_distractor
+87,Material,1,방금 세탁하여 산뜻한 향을 내는 세탁물,random_distractor
+87,Material,2,얼음처럼 차가운 스테인리스,far_distractor
+87,Material,3,이슬 맺힌 나뭇잎,random_distractor
+87,Material,4,"컴퓨터, 따뜻해진 쇠들과 전자기기 열, 오래 앉아 생긴 체온",input
+87,Temporal,1,기약 없는 기다림,random_distractor
+87,Temporal,2,"밤을 새운 이후, 수면 부족과 집중이 뒤섞인 상태",input
+87,Temporal,3,이른 새벽,random_distractor
+87,Temporal,4,규칙적인 일상의 정오,far_distractor
+87,Place,1,PC방,input
+87,Place,2,바람 부는 탁 트인 산 정상,far_distractor
+87,Place,3,조용한 성당,random_distractor
+87,Place,4,뜨거운 여름 햇살 아래 놀이터,random_distractor
+88,Persona,1,열정이 가득한 교육자,random_distractor
+88,Persona,2,이른 아침 산책하는 사람,random_distractor
+88,Persona,3,어디서든 눈에 띄는 화려한 주인공,far_distractor
+88,Persona,4,누구에게나 무난한 사람,input
+88,Material,1,양,input
+88,Material,2,부드러운 실크 섬유,random_distractor
+88,Material,3,이슬 맺힌 나뭇잎,random_distractor
+88,Material,4,미세 먼지,far_distractor
+88,Temporal,1,비가 올 것 처럼 흐린 날,input
+88,Temporal,2,긴장한 상태,random_distractor
+88,Temporal,3,맑은 공기인 날,far_distractor
+88,Temporal,4,네온사인,random_distractor
+88,Place,1,고요한 도서관,random_distractor
+88,Place,2,공연장,random_distractor
+88,Place,3,술집 거리,far_distractor
+88,Place,4,양떼목장,input
+89,Persona,1,집중력 있는 인물,input
+89,Persona,2,넋이 나간 채 멍한 사람,far_distractor
+89,Persona,3,날카롭고 예민한 직장 상사,random_distractor
+89,Persona,4,누구에게나 무난한 사람,random_distractor
+89,Material,1,코를 마비시키는 강한 화학 약품,far_distractor
+89,Material,2,강한 화장품 향,random_distractor
+89,Material,3,막 내린 커피에서 올라오는 쌉쌀한 김,input
+89,Material,4,미세 먼지,random_distractor
+89,Temporal,1,폭풍우가 몰아치는 한밤중,far_distractor
+89,Temporal,2,긴장한 상태,random_distractor
+89,Temporal,3,오전 늦은 시간,input
+89,Temporal,4,시간과 무관한,random_distractor
+89,Place,1,건조한 사막,random_distractor
+89,Place,2,악취가 진동하는 만원 버스 안,far_distractor
+89,Place,3,바닥에 진흙이 가득한 공사장,random_distractor
+89,Place,4,카페,input
+90,Persona,1,실험실 연구원,input
+90,Persona,2,흥분해서 소리 지르는 관중,far_distractor
+90,Persona,3,낮잠에 취해 나른한 노인,random_distractor
+90,Persona,4,장난기 가득한 어린아이,random_distractor
+90,Material,1,"알코올 소독제, 멸균된 공기, 금속 표면",input
+90,Material,2,매연 가득한 도로의 공기,far_distractor
+90,Material,3,이끼 낀 미끄러운 바위,random_distractor
+90,Material,4,지저분한 걸레,random_distractor
+90,Temporal,1,노을 지는 나른한 늦오후,far_distractor
+90,Temporal,2,한여름의 푹푹 찌는 한낮,random_distractor
+90,Temporal,3,이른 오전,input
+90,Temporal,4,모두가 취해 있는 금요일 밤,random_distractor
+90,Place,1,먼지 쌓인 낡은 고물상,far_distractor
+90,Place,2,북적이는 재래시장,random_distractor
+90,Place,3,동물원의 사자 우리,random_distractor
+90,Place,4,무균 실험실,input
+91,Persona,1,여행 가이드,random_distractor
+91,Persona,2,업무에 찌든 무표정한 직장인,far_distractor
+91,Persona,3,식단 관리 중인 엄격한 운동선수,random_distractor
+91,Persona,4,캔디샵을 찾은 아이,input
+91,Material,1,"설탕, 과일 시럽, 비닐 포장지",input
+91,Material,2,거칠고 메마른 자갈과 모래,random_distractor
+91,Material,3,두껍고 무거운 녹슨 철판,far_distractor
+91,Material,4,플라스틱 장난감,random_distractor
+91,Temporal,1,해가 뜨기 전 쌀쌀한 온도,random_distractor
+91,Temporal,2,시간대와 무관한,input
+91,Temporal,3,찬 바람이 부는 겨울,random_distractor
+91,Temporal,4,반복되는 공장의 교대 근무 시간,far_distractor
+91,Place,1,취조실,random_distractor
+91,Place,2,작은 캔디샵,input
+91,Place,3,고속도로 휴게소,random_distractor
+91,Place,4,먼지가 가득한 작업장,far_distractor
+92,Persona,1,낮잠에서 막 깨어난 활기찬 아이,far_distractor
+92,Persona,2,정오의 광장에서 춤추는 거리 공연자,random_distractor
+92,Persona,3,새벽에 차를 세운 운전자,input
+92,Persona,4,젊은 신혼 부부,random_distractor
+92,Material,1,"휘발유 증기, 습기를 머금은 공기, 젖은 아스팔트, 희미한 매연 입자",input
+92,Material,2,숲속의 상쾌한 피톤치드,random_distractor
+92,Material,3,바짝 말라 바스락 거리는 나뭇잎,far_distractor
+92,Material,4,강렬한 태양에 달궈진 마른 모래,random_distractor
+92,Temporal,1,해 뜨기 전 새벽,input
+92,Temporal,2,해가 머리 위에 떠 있는 뜨거운 오후,random_distractor
+92,Temporal,3,노을이 붉게 타오르는 퇴근 시간,far_distractor
+92,Temporal,4,화려한 불꽃놀이가 터지는 축제의 밤,random_distractor
+92,Place,1,책 냄새 가득한 따뜻한 도서관,random_distractor
+92,Place,2,락스 향이 나는 워터파크,random_distractor
+92,Place,3,꽃들이 만개한 화창한 식물원,far_distractor
+92,Place,4,도심 외곽 주유소,input
+93,Persona,1,불안한 대학생,input
+93,Persona,2,성공적인 은퇴를 마친 노신사,far_distractor
+93,Persona,3,승리에 도취한 운동선수,random_distractor
+93,Persona,4,깊은 잠에 빠진 평온한 아기,random_distractor
+93,Material,1,부드럽고 두툼한 스테이크,far_distractor
+93,Material,2,정갈하게 차려진 따뜻한 집밥,random_distractor
+93,Material,3,에너지드링크와 크루아상 부스러기,input
+93,Material,4,카펫,random_distractor
+93,Temporal,1,산들바람이 부는 기분 좋은 초저녁,random_distractor
+93,Temporal,2,고요한 자연의 밤,random_distractor
+93,Temporal,3,폭우가 쏟아지는 밤,input
+93,Temporal,4,눈부신 햇살이 쏟아지는 일요일 정오,far_distractor
+93,Place,1,은은한 촛불이 켜진 고급 레스토랑,random_distractor
+93,Place,2,24시간 편의점,input
+93,Place,3,웅장한 파이프 오르간이 있는 대성당,far_distractor
+93,Place,4,아무도 없는 깊은 숲속 오두막,random_distractor
+94,Persona,1,예의 바른 모범생,far_distractor
+94,Persona,2,절도 있게 움직이는 의장대,random_distractor
+94,Persona,3,차분하지만 밝은 인상을 지닌 사람,random_distractor
+94,Persona,4,반항적인 청소년,input
+94,Material,1,스프레이 페인트와 낙서,input
+94,Material,2,매끄러운 원목의 질감,far_distractor
+94,Material,3,거칠고 단단한 돌,random_distractor
+94,Material,4,푹신한 소파,random_distractor
+94,Temporal,1,첫눈 내리는 아침,input
+94,Temporal,2,땀이 줄줄 흐르는 무더운 늦오후,far_distractor
+94,Temporal,3,시험 직전 긴장한 순간,random_distractor
+94,Temporal,4,여름 따사로운 햇빛,random_distractor
+94,Place,1,아이들의 웃음소리가 가득한 유치원,random_distractor
+94,Place,2,버려진 공장,input
+94,Place,3,화려한 꽃들이 만개한 온실,random_distractor
+94,Place,4,먼지 하나 없이 깔끔한 국립미술관,far_distractor
+95,Persona,1,누구에게나 무난한 사람,input
+95,Persona,2,자기 주관이 뚜렷하고 까칠한 완벽주의자,far_distractor
+95,Persona,3,폐쇄적인 태도의 인물,random_distractor
+95,Persona,4,화려한 스타,random_distractor
+95,Material,1,부드러운 강아지 털,far_distractor
+95,Material,2,티 없이 맑은 물방울,random_distractor
+95,Material,3,자동차 엔진,input
+95,Material,4,고운 모래 가루,random_distractor
+95,Temporal,1,시간대와 무관한,input
+95,Temporal,2,행복한 생일,far_distractor
+95,Temporal,3,모든 생명이 숨을 죽인 정적의 자정,random_distractor
+95,Temporal,4,고요한 아침,random_distractor
+95,Place,1,정숙한 도서관,random_distractor
+95,Place,2,고요한 설산,random_distractor
+95,Place,3,자동차 공업소,input
+95,Place,4,오두막,far_distractor
+96,Persona,1,누구에게나 무난한 사람,random_distractor
+96,Persona,2,중장비 기사,far_distractor
+96,Persona,3,식물학자,input
+96,Persona,4,유행에 민감한 인플루언서,random_distractor
+96,Material,1,타이어 고무,random_distractor
+96,Material,2,바짝 마른 시멘트 가루,far_distractor
+96,Material,3,젖은 이끼와 백단향,input
+96,Material,4,부드러운 원목,random_distractor
+96,Temporal,1,이슬 맺힌 새벽,input
+96,Temporal,2,건조한 정오,far_distractor
+96,Temporal,3,앙코르 직전의 밤,random_distractor
+96,Temporal,4,노을진 저녁,random_distractor
+96,Place,1,온실,input
+96,Place,2,차가운 타일로 된 지하 주차장,random_distractor
+96,Place,3,폐차장,far_distractor
+96,Place,4,첨단 반도체 공장의 클린룸,random_distractor
+97,Persona,1,카리스마를 가진 리더,far_distractor
+97,Persona,2,고독한 연구원,random_distractor
+97,Persona,3,이해할 수 없는 괴짜,random_distractor
+97,Persona,4,누구에게나 무난한 사람,input
+97,Material,1,눅눅하게 젖은 가죽 장화,far_distractor
+97,Material,2,말린 녹찻잎,input
+97,Material,3,인공 화장품,random_distractor
+97,Material,4,끈적거리는 검은 타르,random_distractor
+97,Temporal,1,안개가 자욱해 한 치 앞도 안 보이는 새벽,random_distractor
+97,Temporal,2,해가 쨍쨍한 날,input
+97,Temporal,3,천둥번개가 휘몰아치는 밤,far_distractor
+97,Temporal,4,맑고 평온한 아침,random_distractor
+97,Place,1,어디에나 어울리는 공간,input
+97,Place,2,유명 가수의 콘서트장,random_distractor
+97,Place,3,습기가 가득한 동굴,far_distractor
+97,Place,4,축구 경기장,random_distractor
+98,Persona,1,누구에게나 무난한 사람,input
+98,Persona,2,예민한 예술가,far_distractor
+98,Persona,3,화려한 락스타,random_distractor
+98,Persona,4,독서하는 사람,random_distractor
+98,Material,1,거품이 사라진 뒤의 깨끗함,input
+98,Material,2,기름때가 엉겨 붙은 프라이팬,far_distractor
+98,Material,3,진득하게 녹아내린 카라멜 시럽,random_distractor
+98,Material,4,가죽 자켓,random_distractor
+98,Temporal,1,시간대와 무관한,input
+98,Temporal,2,새해 첫날,random_distractor
+98,Temporal,3,햇빛이 생기있게 머무는 시간,random_distractor
+98,Temporal,4,전투 직후,far_distractor
+98,Place,1,비밀 회담이 열리는 지하 벙커,far_distractor
+98,Place,2,화려한 조명이 쏟아지는 서커스 무대,random_distractor
+98,Place,3,어디에나 어울리는 공간,input
+98,Place,4,거친 파도가 치는 절벽 끝 등대,random_distractor
+99,Persona,1,누구에게나 무난한 사람,input
+99,Persona,2,문제를 일으키는 악동,far_distractor
+99,Persona,3,가치관이 뚜렷한 인물,random_distractor
+99,Persona,4,와인바에 방문한 손님,random_distractor
+99,Material,1,먼지,input
+99,Material,2,와인,random_distractor
+99,Material,3,탄력있는 탱글탱글한 젤리,far_distractor
+99,Material,4,펄펄 끓는 용암,random_distractor
+99,Temporal,1,화려한 불꽃이 터지는 순간,far_distractor
+99,Temporal,2,비 오는 날,input
+99,Temporal,3,크리스마스,random_distractor
+99,Temporal,4,첫 눈이 내리는 순간,random_distractor
+99,Place,1,어디에나 어울리는 공간,input
+99,Place,2,우주 한복판의 고립된 우주선,far_distractor
+99,Place,3,워터파크,random_distractor
+99,Place,4,보일러 기계 관리실,random_distractor
+100,Persona,1,논리적인 비즈니스맨,random_distractor
+100,Persona,2,스산한 분위기를 띄는 광대,far_distractor
+100,Persona,3,밝은 미소를 지닌 여성,random_distractor
+100,Persona,4,편안한 인상을 주는 남성,input
+100,Material,1,과하지 않은 바닐라와 마른 나무,input
+100,Material,2,녹슨 쇠 사슬,far_distractor
+100,Material,3,젖은 모래,random_distractor
+100,Material,4,소독제,random_distractor
+100,Temporal,1,밤으로 넘어가는 순간,input
+100,Temporal,2,아지랑이가 피어 오르는 뜨거운 정오,far_distractor
+100,Temporal,3,분주한 출근 시간,random_distractor
+100,Temporal,4,수업 시간,random_distractor
+100,Place,1,학교,random_distractor
+100,Place,2,조명이 낮은 실내,input
+100,Place,3,뙤양볕 아래 광장,far_distractor
+100,Place,4,네온사인이 번쩍이는 유흥지,random_distractor
