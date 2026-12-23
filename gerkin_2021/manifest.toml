@@ -1,0 +1,45 @@
+# Manifest for Gerkin et al., 2021: GCCR002 survey of self-rated smell, taste, chemesthesis and nasal blockage in 15,747 people with recent respiratory illness (COVID-19 status)
+[source]
+doi = "10.1093/chemse/bjaa081"
+url = "https://github.com/GCCR/GCCR002"
+title = "Recent smell loss is the best predictor of COVID-19 among individuals with recent respiratory symptoms"
+authors = "RC Gerkin, K Ohla, MG Veldhuizen, PV Joseph, CE Kelly, AJ Bakke, KE Steele, MC Farruggia, R Pellegrino, MY Pepino, ... T Hummel, JE Hayes, DR Reed, MY Niv, SD Munger, V Parma, GCCR Group Author"
+year = 2021
+tags = "human;behavior;academic"
+license = "MIT"
+license_url = "https://github.com/GCCR/GCCR002/blob/d717674e3b86c3c7c314af05ea44497abc88a622/LICENSE"
+license_class = "open"
+accessed = 2026-12-23
+extra = """NO PHYSICAL ODOR STIMULUS. Self-report survey of the Global Consortium for Chemosensory Research (GCCR), all respondents reporting a recent respiratory illness (completion days 97-185 of 2020). Ingested under the round-2 permissive scope rule: a 'stimulus' is a rated survey item, e.g. smell_during_illness (stimuli.csv stimulus_type). No molecules, no CIDs, no molecules.csv.
+LICENSE CAVEAT (needs lead review): the only licence in the repository is the root LICENSE file, MIT, 'Copyright (c) 2020 Richard C Gerkin', which grants rights to 'this software and associated documentation files (the "Software")'. The data files (data/processed/*) sit in the same repository and no separate data licence is stated; MIT is accepted here as the data licence under the permissive rule (STANDARDS §12 lists MIT for code-hosted data). The MIT text, with its copyright notice, is reproduced in LICENSE as MIT requires. The wave-1 cut of the same survey is released CC0 in GCCR001 (archive parma_2020).
+Year: the article is Chem Senses 46 (2021) bjaa081 (issue date 2021-01-01; online December 2020).
+Raw files (GitHub GCCR/GCCR002 data/processed/, commit d717674e3b86c3c7c314af05ea44497abc88a622, commit id from the codeload zip comment): data-clean.csv (15,747 x 73; the analysis table of the paper), targets.json (respondent sets: COVID status and other classes) and country-of-residence.csv (cleaned country names). They are referenced remotely (url + sha256), NOT committed, because they carry the source's non-random respondent IDs (UniqueID such as 'English_1776' = survey-language form + response number). GitHub is not one of the durable hosts listed in STANDARDS §3; the URLs are pinned to a commit hash. X-raw.csv / X-normalized.csv (one-hot and normalised model matrices derived from the same data) are not used.
+PRIVACY: UniqueID, id and Test_Name (timestamped survey-form names) dropped; Subject = new sequential ID 1..15747 in source row order. Survey language is taken from the alphabetic part of UniqueID. Age (day resolution in the source) floored to whole years (age_years). country_of_residence (from country-of-residence.csv, lowercase as released, some in non-Latin script) and survey_language are blanked for categories given by fewer than 10 respondents (508 and 27 blanks).
+Columns not re-released: the 8 derived change/recovery scores (Smell_change_illness = Smell_during_illness - Smell_before_illness, *_recovery_illness = after - during); recompute them from behavior_1.csv.
+Scales: VAS 0-100 (rating_0_100); higher = better ability, except blocked_nose_* (higher = more blocked). Check-all-that-apply change items: ticked True/False.
+Codes (subjects.csv): gender F/M/2.0/3.0 -> female/male/other/prefer not to say (codes as GCCR001). covid_status from targets.json: 'lab-covid' = C19+ (lab test positive, n=4148), 'non-covid' = C19- (lab test negative, 546), 'clinical-covid' = C19+ (clinical assessment, 4125), 'unknown-covid' = unknown (not tested, 6928); mutually exclusive and exhaustive. diagnosis_bacterial / diagnosis_viral / diagnosis_other, resp_recovery, full_resp_recovery, recovery_data are membership in the targets.json sets of the same names (semantics defined in the GCCR002 pre-analysis; not documented further in the repository). gccr_survey_version = source column GCCR (1-3; one blank). onset_day_of_year_2020 / completion_day_of_year_2020 are day-of-year integers (1 = 2020-01-01) as released; days_since_onset = completion - onset (some negative values in source, kept). recovery_code (Recovery_y/n 0-3) and referred_to_survey_code (1-4): undocumented integer codes, kept. combustible_cigarette_use / e_cigarette_use: the source imputed missing answers as 0.5 (gccr002.fill_impute); 0.5 is restored to blank. Remaining columns are the source's 0/1 tick boxes as True/False.
+Paper reconciliation: abstract C19+ n=4148, C19- n=546 (both match); smell change during - before illness C19+ -82.5 +/- 27.2, C19- -59.8 +/- 37.7 (reproduced in qc_report.json).
+Overlap: includes (with different IDs) the GCCR001 respondents of parma_2020 who reported a respiratory illness; per main.ipynb, responses completed after 2020-04-18 (day 109) were not in Parma et al. 2020."""
+
+[raw]
+"data-clean.csv" = { description = "GCCR002 analysis table, 15,747 respondents x 73 columns (data/processed/, commit d717674). Not committed (non-random respondent IDs)", url = "https://raw.githubusercontent.com/GCCR/GCCR002/d717674e3b86c3c7c314af05ea44497abc88a622/data/processed/data-clean.csv", sha256 = "c31933b68b7d61fdab4f5bd0992f47a9bded3bb495800dd4e3a6d5fd637f5412", size_bytes = 6236586 }
+"targets.json" = { description = "Respondent sets by UniqueID: lab-covid, non-covid, clinical-covid, unknown-covid, bacterial, viral, other, bac_vir_other, resp-recovery, full-resp-recovery, male, female, recovery-data. Not committed (IDs)", url = "https://raw.githubusercontent.com/GCCR/GCCR002/d717674e3b86c3c7c314af05ea44497abc88a622/data/processed/targets.json", sha256 = "4a877d5df864fb653062ede1167159960d213f04d809ef393f1abca31a26ab8f", size_bytes = 1145447 }
+"country-of-residence.csv" = { description = "Cleaned country of residence by UniqueID (17,397 rows). Not committed (IDs)", url = "https://raw.githubusercontent.com/GCCR/GCCR002/d717674e3b86c3c7c314af05ea44497abc88a622/data/processed/country-of-residence.csv", sha256 = "9b4f1424bc0e57a7b48d754e59dffb976cc0a7c03beec7ede9f3504b14047389", size_bytes = 342225 }
+
+[processed]
+"stimuli.csv" = "21 rated survey items (no physical stimulus): Stimulus, stimulus_type, modality (smell, taste, chemesthesis, nasal blockage), timepoint, response_scale, source_column"
+"subjects.csv" = "15,747 respondents: Subject (new sequential ID), survey_language, gccr_survey_version, gender, age_years, country_of_residence, covid_status, targets.json set flags, onset/completion day of year 2020, days_since_onset, recovery_code, referred_to_survey_code, smoking/vaping, and True/False tick boxes for symptoms and prior conditions"
+"behavior_1.csv" = "Self-rated ability, long form: Stimulus, Subject, rating_0_100 (VAS). 12 items (smell, taste, chemesthesis, blocked nose x before, during, after illness)"
+"behavior_2.csv" = "Self-reported qualitative changes, long form: Stimulus, Subject, ticked (True/False). 4 smell-change and 5 basic-taste-change items"
+
+[code]
+"main.py" = "Processing workflow: downloads and verifies the remote raw files, drops IDs, writes processed tables"
+"qc.py" = "QC: counts, ranges, paper reconciliation, raw spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 21
+n_molecules = 0
+n_rows = 318206
+unresolved_stimuli = 0
+notes = "No molecular stimuli by nature (survey items); stimuli.csv has no CID column."

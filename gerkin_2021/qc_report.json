@@ -1,0 +1,102 @@
+{
+ "archive": "gerkin_2021",
+ "n_checks": 19,
+ "n_pass": 19,
+ "checks": [
+  {
+   "check": "raw_shape",
+   "pass": true,
+   "detail": "(15747, 73)"
+  },
+  {
+   "check": "n_stimuli_21",
+   "pass": true,
+   "detail": "21"
+  },
+  {
+   "check": "n_subjects_15747",
+   "pass": true,
+   "detail": "15747"
+  },
+  {
+   "check": "behavior_1_rows_equal_nonmissing_raw",
+   "pass": true,
+   "detail": "176493 vs 176493"
+  },
+  {
+   "check": "behavior_2_rows_equal_nonmissing_raw",
+   "pass": true,
+   "detail": "141713 vs 141713"
+  },
+  {
+   "check": "range_rating_0_100",
+   "pass": true,
+   "detail": "min 0.0 max 100.0"
+  },
+  {
+   "check": "ticked_boolean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no_duplicate_stimulus_subject",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy_no_uniqueid_values",
+   "pass": true,
+   "detail": "0 cells equal a source UniqueID"
+  },
+  {
+   "check": "privacy_no_id_columns",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy_k_min_10",
+   "pass": true,
+   "detail": "{'country_of_residence': 10, 'survey_language': 11}"
+  },
+  {
+   "check": "age_whole_years",
+   "pass": true,
+   "detail": "range 19-90"
+  },
+  {
+   "check": "paper_n_c19pos_4148",
+   "pass": true,
+   "detail": "{'unknown (not tested)': 6928, 'C19+ (lab test positive)': 4148, 'C19+ (clinical assessment)': 4125, 'C19- (lab test negative)': 546}"
+  },
+  {
+   "check": "paper_n_c19neg_546",
+   "pass": true,
+   "detail": "{'unknown (not tested)': 6928, 'C19+ (lab test positive)': 4148, 'C19+ (clinical assessment)': 4125, 'C19- (lab test negative)': 546}"
+  },
+  {
+   "check": "paper_smell_change_C19+",
+   "pass": true,
+   "detail": "archive -82.4 +/- 27.2, paper -82.5 +/- 27.2"
+  },
+  {
+   "check": "paper_smell_change_C19-",
+   "pass": true,
+   "detail": "archive -59.8 +/- 37.7, paper -59.8 +/- 37.7"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "taste_during_illness/3971: archive 6.6 raw 6.6; chemesthesis_after_illness/3596: archive 95.2 raw 95.2; chemesthesis_after_illness/5567: archive 62.5 raw 62.5; smell_during_illness/10121: archive 0.9 raw 0.9; taste_during_illness/8884: archive 0.5 raw 0.5"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "taste_change_savory_umami/3520: archive True raw True; taste_change_sour/7151: archive False raw False; taste_change_sweet/1390: archive True raw True; taste_change_salty/8789: archive False raw False; taste_change_savory_umami/2468: archive True raw True"
+  },
+  {
+   "check": "spot_subjects",
+   "pass": true,
+   "detail": "13149: age 50/50.32 onset 78/78 fever True/1.0; 9660: age 30/30.35 onset 92/92 fever False/0.0; 6149: age 65/65.37 onset 112/112 fever False/0.0; 4036: age 59/59.38 onset 101/101 fever False/0.0; 1688: age 28/28.50 onset 170/170 fever True/1.0"
+  }
+ ]
+}

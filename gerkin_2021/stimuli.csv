@@ -1,0 +1,22 @@
+Stimulus,stimulus_type,modality,timepoint,response_scale,source_column
+smell_before_illness,survey question (self-rated ability),smell,before illness,visual analog scale 0-100,Smell_before_illness
+smell_during_illness,survey question (self-rated ability),smell,during illness,visual analog scale 0-100,Smell_during_illness
+smell_after_illness,survey question (self-rated ability),smell,after illness,visual analog scale 0-100,Smell_after_illness
+taste_before_illness,survey question (self-rated ability),taste,before illness,visual analog scale 0-100,Taste_before_illness
+taste_during_illness,survey question (self-rated ability),taste,during illness,visual analog scale 0-100,Taste_during_illness
+taste_after_illness,survey question (self-rated ability),taste,after illness,visual analog scale 0-100,Taste_after_illness
+chemesthesis_before_illness,survey question (self-rated ability),chemesthesis,before illness,visual analog scale 0-100,Chemesthesis_before_illness
+chemesthesis_during_illness,survey question (self-rated ability),chemesthesis,during illness,visual analog scale 0-100,Chemesthesis_during_illness
+chemesthesis_after_illness,survey question (self-rated ability),chemesthesis,after illness,visual analog scale 0-100,Chemesthesis_after_illness
+blocked_nose_before_illness,survey question (self-rated ability),nasal blockage,before illness,visual analog scale 0-100,Blocked_nose_before_illness
+blocked_nose_during_illness,survey question (self-rated ability),nasal blockage,during illness,visual analog scale 0-100,Blocked_nose_during_illness
+blocked_nose_after_illness,survey question (self-rated ability),nasal blockage,after illness,visual analog scale 0-100,Blocked_nose_after_illness
+smell_change_loss,survey question (check-all-that-apply change),smell,during illness,ticked / not ticked,Changes_in_smell_i_cannot_smell_at_all_/_smells_smell_less_strong_than_they_did_before
+smell_change_quality_parosmia,survey question (check-all-that-apply change),smell,during illness,ticked / not ticked,Changes_in_smell_smells_smell_different_than_they_did_before_(the_quality_of_smell_has_changed)
+smell_change_phantom_phantosmia,survey question (check-all-that-apply change),smell,during illness,ticked / not ticked,Changes_in_smell_i_can_smell_things_that_aren't_there_(for_example_i_smell_burning_when_nothing_is_on_fire)
+smell_change_fluctuates,survey question (check-all-that-apply change),smell,during illness,ticked / not ticked,Changes_in_smell_sense_of_smell_fluctuates_(comes_and_goes)
+taste_change_sweet,survey question (check-all-that-apply change),taste,during illness,ticked / not ticked,Changes_in_basic_tastes_sweet
+taste_change_salty,survey question (check-all-that-apply change),taste,during illness,ticked / not ticked,Changes_in_basic_tastes_salty
+taste_change_sour,survey question (check-all-that-apply change),taste,during illness,ticked / not ticked,Changes_in_basic_tastes_sour
+taste_change_bitter,survey question (check-all-that-apply change),taste,during illness,ticked / not ticked,Changes_in_basic_tastes_bitter
+taste_change_savory_umami,survey question (check-all-that-apply change),taste,during illness,ticked / not ticked,Changes_in_basic_tastes_savory/umami
