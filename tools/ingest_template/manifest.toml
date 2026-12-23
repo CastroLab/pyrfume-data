@@ -1,0 +1,27 @@
+# Manifest for Surname et al., YEAR: one-line description of the dataset
+# Copy this directory to <surname_year>/ and fill every field. See STANDARDS.md §3.
+[source]
+doi = "10.xxxx/xxxxx"
+url = "https://zenodo.org/records/000000"
+title = "Exact title of the paper or data release"
+authors = "AB Surname, CD Other"
+year = 2000
+tags = "human;intensity;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "open"
+accessed = 2026-12-23
+extra = "Caveats, deviations from the paper, unresolved stimuli"
+
+[raw]
+"raw_table.csv" = "Exact file as downloaded from <where>"
+# "big_file.nwb" = { description = "Raw recordings", url = "https://...", sha256 = "<64 hex>", size_bytes = 0 }
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem)"
+"stimuli.csv" = "Maps stimulus to CID, concentration and solvent"
+"subjects.csv" = "Subject metadata as released by the source"
+"behavior_1.csv" = "Describe table: index columns, value columns with units"
+
+[code]
+"main.py" = "Processing workflow"
