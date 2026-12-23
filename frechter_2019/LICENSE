@@ -1,17 +1,26 @@
-frechter_2019: data licence CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+frechter_2019 combines material under two licences.
 
-Files: raw/elife-44590-supp1.csv, raw/elife-44590-supp3.csv, raw/elife-44590-supp5.csv and the tables
-derived from them (physiology_1.csv, subjects.csv, stimuli.csv chemical_groups).
-Source: Frechter S, Bates AS, Tootoonian S, Dolan MJ, Manton J, Jamasb AR, Kohl J, Bock D,
-Jefferis GSXE (2019) Functional and anatomical specificity in a higher olfactory centre.
-eLife 8:e44590. https://doi.org/10.7554/eLife.44590
-Licence statement in the article: "This article is distributed under the terms of the Creative
-Commons Attribution License, which permits unrestricted use and redistribution provided that the
-original author and source are credited."
+1. CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/)
+   Files: raw/elife-44590-supp1.csv, raw/elife-44590-supp2.csv, raw/elife-44590-supp3.csv,
+   raw/elife-44590-supp5.csv and the tables derived only from them (physiology_1.csv, the supp1/supp3
+   columns of subjects.csv, the chemical_groups column of stimuli.csv).
+   Source: Frechter S, Bates AS, Tootoonian S, Dolan MJ, Manton J, Jamasb AR, Kohl J, Bock D,
+   Jefferis GSXE (2019) Functional and anatomical specificity in a higher olfactory centre.
+   eLife 8:e44590. https://doi.org/10.7554/eLife.44590
+   Licence statement in the article: "This article is distributed under the terms of the Creative
+   Commons Attribution License, which permits unrestricted use and redistribution provided that the
+   original author and source are credited."
+
+2. GPL-3.0 (R package licence "GPL-3"; full text in raw/LICENSE-GPL-3.0.md)
+   Files: raw/physplitdata_trial_counts.csv, raw/physplitdata_cells.csv, physiology_2.csv, the
+   PhySplitDB/driver-line columns of subjects.csv (physplitdb_group .. in_elife_supp1).
+   Source: Frechter S, Jefferis GSXE (2019) physplitdata v1.2 (R package).
+   https://doi.org/10.5281/zenodo.3235950 ; https://github.com/jefferislab/physplitdata
+   Copyright the physplitdata authors. Distributed under the GNU General Public License version 3.
 
 Odour names, CAS numbers, solvents and dilution notes in main.py / stimuli.csv are factual
 identifiers taken from the authors' GPL-3 repositories jefferislab/lhns and
-jefferislab/physplit.analysis (see manifest.toml). No GPL-3 data files are included.
+jefferislab/physplit.analysis (see manifest.toml).
 
 The processing code in this directory (main.py, extract_physplitdata.py, qc_checks.py) is under the
 pyrfume-data repository licence.

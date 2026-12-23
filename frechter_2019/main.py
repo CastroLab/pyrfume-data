@@ -42,7 +42,7 @@ CSV_KW = dict(lineterminator="\n", encoding="utf-8")
 # Per-trial spike counts from the physplitdata R package (GPL-3, Zenodo 10.5281/zenodo.3235950),
 # extracted by extract_physplitdata.py. Kept switchable so the archive can be reduced to its
 # CC-BY-only part (physiology_1.csv) if the maintainers do not accept GPL-3 data.
-GPL_TRIALS = False
+GPL_TRIALS = True
 
 # code -> (name, CAS, solvent, dilution_note, kind)
 #   name: authors' long name (lhns processEPhys.R `odours.long`, same order as the codes).

@@ -34,26 +34,31 @@
   "physiology_1_rows": 17032,
   "physiology_1_cells": 406,
   "physiology_1_stimuli": 45,
-  "physiology_2_rows": 0,
-  "physiology_2_cells": 0,
-  "physiology_2_stimuli": 0,
-  "physiology_2_total_spikes_0_550ms": 0,
-  "physiology_2_total_spikes_700_2200ms": 0,
-  "trials_per_cell_presentation": {},
-  "subjects": 406,
+  "physiology_2_rows": 86877,
+  "physiology_2_cells": 469,
+  "physiology_2_stimuli": 59,
+  "physiology_2_total_spikes_0_550ms": 63387,
+  "physiology_2_total_spikes_700_2200ms": 430332,
+  "trials_per_cell_presentation": {
+   "1": 8,
+   "3": 15,
+   "4": 21656,
+   "5": 40
+  },
+  "subjects": 469,
   "subjects_by_cell_class_supp1": {
    "LHON": 238,
    "LHLN": 84,
    "PN": 84
   },
-  "stimuli": 45,
-  "stimuli_with_cid": 36,
+  "stimuli": 59,
+  "stimuli_with_cid": 47,
   "stimuli_by_type": {
-   "molecule": 36,
-   "unresolved": 5,
-   "blank": 4
+   "molecule": 47,
+   "unresolved": 6,
+   "blank": 6
   },
-  "molecules": 36,
+  "molecules": 43,
   "paper": {
    "cells_in_physplitdata": 469,
    "spikes_in_physplitdata": 638602,
@@ -115,12 +120,153 @@
    "raw_supp1": 0.0
   }
  ],
- "spot_checks_physiology_2": [],
+ "spot_checks_physiology_2": [
+  {
+   "Stimulus": "Nonnl",
+   "Subject": "nm20140211c0",
+   "presentation": 6,
+   "trial": 2,
+   "table": [
+    0,
+    0
+   ],
+   "recount": [
+    0,
+    0
+   ],
+   "odour_in_oddconf": "Nonnl"
+  },
+  {
+   "Stimulus": "Nonnl",
+   "Subject": "nm20131022c0",
+   "presentation": 6,
+   "trial": 2,
+   "table": [
+    1,
+    4
+   ],
+   "recount": [
+    1,
+    4
+   ],
+   "odour_in_oddconf": "Nonnl"
+  },
+  {
+   "Stimulus": "BeZal",
+   "Subject": "nm20130206c1",
+   "presentation": 17,
+   "trial": 1,
+   "table": [
+    1,
+    6
+   ],
+   "recount": [
+    1,
+    6
+   ],
+   "odour_in_oddconf": "BeZal"
+  },
+  {
+   "Stimulus": "Nonnl",
+   "Subject": "nm20160121c1",
+   "presentation": 6,
+   "trial": 1,
+   "table": [
+    0,
+    0
+   ],
+   "recount": [
+    0,
+    0
+   ],
+   "odour_in_oddconf": "Nonnl"
+  },
+  {
+   "Stimulus": "IPenA",
+   "Subject": "nm20131004c0",
+   "presentation": 4,
+   "trial": 4,
+   "table": [
+    0,
+    32
+   ],
+   "recount": [
+    0,
+    32
+   ],
+   "odour_in_oddconf": "IPenA"
+  },
+  {
+   "Stimulus": "OilBl",
+   "Subject": "nm20140328c1",
+   "presentation": 8,
+   "trial": 1,
+   "table": [
+    0,
+    0
+   ],
+   "recount": [
+    0,
+    0
+   ],
+   "odour_in_oddconf": "OilBl"
+  },
+  {
+   "Stimulus": "EtAmn",
+   "Subject": "nm20140612c0",
+   "presentation": 43,
+   "trial": 1,
+   "table": [
+    0,
+    3
+   ],
+   "recount": [
+    0,
+    3
+   ],
+   "odour_in_oddconf": "EtAmn"
+  },
+  {
+   "Stimulus": "OilBl",
+   "Subject": "nm20141203c1",
+   "presentation": 8,
+   "trial": 3,
+   "table": [
+    0,
+    0
+   ],
+   "recount": [
+    0,
+    0
+   ],
+   "odour_in_oddconf": "OilBl"
+  }
+ ],
  "ranges": {
   "peak_rate_minus_baseline_Hz": [
    -14.0,
    264.5
-  ]
+  ],
+  "spike_count_0_550ms": [
+   0,
+   63
+  ],
+  "spike_count_700_2200ms": [
+   0,
+   310
+  ],
+  "valve_dur_ms": [
+   250.0,
+   500.0,
+   750.0,
+   6000.0
+  ],
+  "cells_by_valve_dur_ms": {
+   "250.0": 433,
+   "500.0": 33,
+   "750.0": 1,
+   "6000.0": 4
+  }
  },
  "cid_name_checks": [
   {
@@ -140,12 +286,28 @@
    "IUPACName": "butane-2,3-dione"
   },
   {
+   "Stimulus": "2Btnn",
+   "source_name": "2-butanone 10^6",
+   "CAS": "78-93-3",
+   "CID": 6569,
+   "pubchem_name": "2-butanone",
+   "IUPACName": "butan-2-one"
+  },
+  {
    "Stimulus": "2PnAc",
    "source_name": "2-Phenethyl acetate",
    "CAS": "103-45-7",
    "CID": 7654,
    "pubchem_name": "phenethyl acetate",
    "IUPACName": "2-phenylethyl acetate"
+  },
+  {
+   "Stimulus": "4EGeQ",
+   "source_name": "4-Ethylguaiacol",
+   "CAS": "2785-89-9",
+   "CID": 62465,
+   "pubchem_name": "4-ethyl-2-methoxyphenol",
+   "IUPACName": "4-ethyl-2-methoxyphenol"
   },
   {
    "Stimulus": "AcAcd",
@@ -228,12 +390,28 @@
    "IUPACName": "(E)-hex-2-enal"
   },
   {
+   "Stimulus": "E2hex",
+   "source_name": "Trans-2-hexenal 10^7",
+   "CAS": "6728-26-3",
+   "CID": 5281168,
+   "pubchem_name": "trans-2-hexenal",
+   "IUPACName": "(E)-hex-2-enal"
+  },
+  {
    "Stimulus": "Et3HB",
    "source_name": "Ethyl 3-hydroxybutyrate",
    "CAS": "5405-41-4",
    "CID": 62572,
    "pubchem_name": "ethyl 3-hydroxybutyrate",
    "IUPACName": "ethyl 3-hydroxybutanoate"
+  },
+  {
+   "Stimulus": "EtAct",
+   "source_name": "Ethyl acetate 10^8",
+   "CAS": "141-78-6",
+   "CID": 8857,
+   "pubchem_name": "ethyl acetate",
+   "IUPACName": "ethyl acetate"
   },
   {
    "Stimulus": "EtAmn",
@@ -276,6 +454,14 @@
    "IUPACName": "chlorane"
   },
   {
+   "Stimulus": "HeXAC",
+   "source_name": "Hexyl acetate",
+   "CAS": "142-92-7",
+   "CID": 8908,
+   "pubchem_name": "hexyl acetate",
+   "IUPACName": "hexyl acetate"
+  },
+  {
    "Stimulus": "HexAc",
    "source_name": "Hexyl acetate",
    "CAS": "142-92-7",
@@ -300,6 +486,14 @@
    "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol"
   },
   {
+   "Stimulus": "MetSL",
+   "source_name": "Methyl salicylate 10^6",
+   "CAS": "119-36-8",
+   "CID": 4133,
+   "pubchem_name": "methyl salicylate",
+   "IUPACName": "methyl 2-hydroxybenzoate"
+  },
+  {
    "Stimulus": "MetSl",
    "source_name": "Methyl salicylate",
    "CAS": "119-36-8",
@@ -314,6 +508,38 @@
    "CID": 6584,
    "pubchem_name": "methyl acetate",
    "IUPACName": "methyl acetate"
+  },
+  {
+   "Stimulus": "MtLrt",
+   "source_name": "Methyl laurate",
+   "CAS": "111-82-0",
+   "CID": 8139,
+   "pubchem_name": "methyl laurate",
+   "IUPACName": "methyl dodecanoate"
+  },
+  {
+   "Stimulus": "MtMst",
+   "source_name": "Methyl myristate",
+   "CAS": "124-10-7",
+   "CID": 31284,
+   "pubchem_name": "methyl tetradecanoate",
+   "IUPACName": "methyl tetradecanoate"
+  },
+  {
+   "Stimulus": "MtPlt",
+   "source_name": "Methyl palmitate",
+   "CAS": "112-39-0",
+   "CID": 8181,
+   "pubchem_name": "methyl palmitate",
+   "IUPACName": "methyl hexadecanoate"
+  },
+  {
+   "Stimulus": "NoNNl",
+   "source_name": "Nonanal2",
+   "CAS": "124-19-6",
+   "CID": 31289,
+   "pubchem_name": "nonanal",
+   "IUPACName": "nonanal"
   },
   {
    "Stimulus": "Nonnl",
@@ -402,6 +628,14 @@
    "CID": 1103,
    "pubchem_name": "spermine",
    "IUPACName": "N,N'-bis(3-aminopropyl)butane-1,4-diamine"
+  },
+  {
+   "Stimulus": "Vlncn",
+   "source_name": "Valencene",
+   "CAS": "4630-07-3",
+   "CID": 9855795,
+   "pubchem_name": "valencene",
+   "IUPACName": "(3R,4aS,5R)-4a,5-dimethyl-3-prop-1-en-2-yl-2,3,4,5,6,7-hexahydro-1H-naphthalene"
   },
   {
    "Stimulus": "bCitr",

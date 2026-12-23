@@ -20,18 +20,25 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6054,122.17,C1=CC=C(C=C1)CCO,2-phenylethanol,2-phenylethanol
 6341,45.09,CCN,ethanamine,ethanamine
 6549,154.25,CC(=CCCC(C)(C=C)O)C,"3,7-dimethylocta-1,6-dien-3-ol",linalool
+6569,72.11,CCC(=O)C,butan-2-one,2-butanone
 6584,74.08,CC(=O)OC,methyl acetate,methyl acetate
 7654,164.2,CC(=O)OCCC1=CC=CC=C1,2-phenylethyl acetate,phenethyl acetate
 7997,102.13,CCCOC(=O)C,propyl acetate,propyl acetate
 8103,102.18,CCCCCCO,hexan-1-ol,1-hexanol
+8139,214.35,CCCCCCCCCCCC(=O)OC,methyl dodecanoate,methyl laurate
+8181,270.46,CCCCCCCCCCCCCCCC(=O)OC,methyl hexadecanoate,methyl palmitate
 8842,156.27,CC(CCC=C(C)C)CCO,"3,7-dimethyloct-6-en-1-ol",citronellol
+8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
 8908,144.21,CCCCCCOC(=O)C,hexyl acetate,hexyl acetate
 31265,144.21,CCCCCC(=O)OCC,ethyl hexanoate,ethyl hexanoate
 31276,130.19,CC(C)CCOC(=O)C,3-methylbutyl acetate,isoamyl acetate
+31284,242.4,CCCCCCCCCCCCCC(=O)OC,methyl tetradecanoate,methyl tetradecanoate
 31289,142.24,CCCCCCCCC=O,nonanal,nonanal
+62465,152.19,CCC1=CC(=C(C=C1)O)OC,4-ethyl-2-methoxyphenol,4-ethyl-2-methoxyphenol
 62572,132.16,CCOC(=O)CC(C)O,ethyl 3-hydroxybutanoate,ethyl 3-hydroxybutyrate
 445070,222.37,CC(=CCC/C(=C/CC/C(=C/CO)/C)/C)C,"(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol",farnesol
 521246,130.14,CC(C(=O)C)OC(=O)C,3-oxobutan-2-yl acetate,acetoin acetate
 1549026,196.29,CC(=CCC/C(=C/COC(=O)C)/C)C,"[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",geranyl acetate
 5281168,98.14,CCC/C=C/C=O,(E)-hex-2-enal,trans-2-hexenal
 5363286,310.52,CCCCCC/C=C\CCCCCCCCCCOC(=O)C,[(Z)-octadec-11-enyl] acetate,cis-vaccenyl acetate
+9855795,204.36,C[C@@H]1CCC=C2[C@]1(C[C@@H](CC2)C(=C)C)C,"(3R,4aS,5R)-4a,5-dimethyl-3-prop-1-en-2-yl-2,3,4,5,6,7-hexahydro-1H-naphthalene",valencene

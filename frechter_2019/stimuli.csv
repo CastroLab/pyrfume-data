@@ -1,7 +1,9 @@
 Stimulus,CID,name,CAS,solvent,dilution_note,stimulus_type,cid_note,chemical_groups,in_elife_supp1
 1HxOl,8103,1-Hexanol,111-27-3,mineral oil,,molecule,,alcohol;alkane,True
 23BTD,650,"2,3-Butanedione",431-03-8,water,,molecule,,ketone;alkane,True
+2Btnn,6569,2-butanone 10^6,78-93-3,mineral oil,2-butanone 10-6; (20microL-->1ml)*3; 8*10-6,molecule,,,False
 2PnAc,7654,2-Phenethyl acetate,103-45-7,mineral oil,(2)-Phenethyl acetate 11% 1.1 microL/5ML,molecule,,ester;phenyl;aromatic,True
+4EGeQ,62465,4-Ethylguaiacol,2785-89-9,mineral oil,,molecule,,,False
 5OdMx,,5 odor mix,,mineral oil,5 Odor Blend (with acetoin?),unresolved,,,True
 AcAcd,176,Acetic acid,64-19-7,water,,molecule,,carboxyl;alkane,True
 AceAc,521246,Acetoin acetate,4906-24-5,mineral oil,,molecule,,ester;ketone;alkane,True
@@ -12,10 +14,13 @@ BtrAc,264,Butyric acid,107-92-6,water,,molecule,,carboxyl;alkane,True
 CO21P,280,CO2,,,,molecule,resolved by name,,True
 Cdvrn,273,Cadaverine,462-94-2,water,,molecule,,amine;alkane,True
 CiVAc,5363286,11-cis Vaccenyl Acetate,6186-98-7,,B -pure; #CiVAc 10%,molecule,,ester;alkene,True
+ClrB1,,Blank3,,,,blank,,,False
 ClrB2,,Blank2,,,,blank,,,True
 ClrBL,,Blank1,,,,blank,,,True
 E2Hex,5281168,trans-2-Hexenal,6728-26-3,mineral oil,,molecule,,aldehyde;alkene,True
+E2hex,5281168,Trans-2-hexenal 10^7,6728-26-3,mineral oil,Trans-2-hexenal 10-7; (20microL-->1ml)*3 -->100microL-->1ml; 8*10-7,molecule,,,False
 Et3HB,62572,Ethyl 3-hydroxybutyrate,5405-41-4,mineral oil,,molecule,,alcohol;ester;alkane,True
+EtAct,8857,Ethyl acetate 10^8,141-78-6,mineral oil,Ethyl acetate 10-8; (20microL-->1ml)*3 -->10microL-->1ml; 8*10-8,molecule,,,False
 EtAmn,6341,Ethylamine,75-04-7,water,,molecule,,amine;alkane,True
 EtHex,31265,Ethyl hexanoate,123-66-0,mineral oil,ethyl hexanoate (2%) 0.2 microL/5ML,molecule,,ester;alkane,True
 FlyFM,,FlyFM,,,,unresolved,,,True
@@ -23,12 +28,20 @@ Frnsl,445070,Farnesol,4602-84-0,mineral oil,,molecule,,alcohol;terpene/terpenoid
 Geosn,,Geosmin,16423-19-1,water,#Geosn 0.2%,unresolved,cas_name_conflict,alcohol;alkane,True
 GerAc,1549026,Geranyl acetate,105-87-3,mineral oil,,molecule,,terpene/terpenoid;ester;alkene,True
 HCL36,313,HCl,7647-01-0,water,HCL 3.6%  10microL/1ML,molecule,,min_acid,True
+HeXAC,8908,Hexyl acetate,142-92-7,mineral oil,#HexAc Sput2,molecule,,,False
 HexAc,8908,Hexyl acetate,142-92-7,mineral oil,hexyl acetate (4%) 0.4microL/5ML,molecule,,ester;alkane,True
 IPenA,31276,Isoamyl acetate,123-92-2,mineral oil,,molecule,,ester;alkane,True
 Lnlol,6549,Linalool,78-70-6,water,,molecule,,alcohol;terpene/terpenoid;alkene,True
+MetSL,4133,Methyl salicylate 10^6,119-36-8,mineral oil,Methyl salicylate 10-6; (20microL-->1ml)*3; 8*10-6,molecule,,,False
 MetSl,4133,Methyl salicylate,119-36-8,mineral oil,,molecule,,alcohol;ester;phenyl;aromatic,True
 MtAct,6584,Methyl acetate,79-20-9,water,,molecule,,ester;alkane,True
+MtAmn,,MtAmn,,,,unresolved,,,False
+MtLrt,8139,Methyl laurate,111-82-0,mineral oil,,molecule,,,False
+MtMst,31284,Methyl myristate,124-10-7,mineral oil,,molecule,,,False
+MtPlt,8181,Methyl palmitate,112-39-0,mineral oil,,molecule,,,False
+NoNNl,31289,Nonanal2,124-19-6,mineral oil,#Nonnl Sput1,molecule,,,False
 Nonnl,31289,Nonanal,124-19-6,mineral oil,,molecule,,aldehyde;alkane,True
+OilBL,,Mineral Oil,,mineral oil,,blank,,,False
 OilBl,,Mineral Oil,,mineral oil,,blank,,,True
 PAcAc,999,Phenylacetic acid,103-82-2,water,,molecule,,carboxyl;phenyl;aromatic,True
 PAcHd,998,Phenylacetaldehyde,122-78-1,water,,molecule,,aldehyde;phenyl;aromatic,True
@@ -42,5 +55,6 @@ Sprdn,1102,Spermidine,124-20-9,water,,molecule,,amine;alkane,True
 Sprmn,1103,Spermine,71-44-3,water,,molecule,,amine;alkane,True
 VinGe,,Vinegar and Geosmin mix,,water,"#ViGeO 1%,  0.2%",unresolved,,,True
 Vingr,,Vinegar,,water,Vineger - apple cider  10microL/1ML; #Vingr 1%,unresolved,,,True
+Vlncn,9855795,Valencene,4630-07-3,mineral oil,,molecule,,,False
 WatBl,,Water Blank,,water,,blank,,,True
 bCitr,8842,β-Citronellol,106-22-9,mineral oil,,molecule,,alcohol;terpene/terpenoid;alkene,True

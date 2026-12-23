@@ -9,10 +9,10 @@ Checks
    cell x odour, max(freq) over the smoothed-PSTH windows centred at 0.80-2.15 s minus the mean of
    the windows centred at 0.25 and 0.30 s (500 ms windows, 50 ms steps), and the missing pattern
    matches (an odour is missing in supp1 iff the cell has no PSTH for it).
-2. Per-trial counts in physiology_2.csv agree with smSpikes: for each cell x odour with a single
-   presentation, the 500 ms window counts of smSpikes (per trial) centred at 0.80 s equal spike
-   counts recomputed from Spikes in [550, 1050) ms -- a consistency check between the two
-   physplitdata objects and of the trial ordering used here.
+2. Per-trial spike counts recomputed from Spikes (the source of physiology_2.csv, when present)
+   agree with smSpikes: for each cell x odour with a single presentation, the per-trial counts of
+   the smSpikes 500 ms window centred at 0.80 s equal counts from Spikes in [550, 1050) ms -- a
+   consistency check between the two physplitdata objects and of the trial ordering used here.
 3. Counts, spot checks (random rows vs raw), value ranges, CID names.
 """
 import argparse
