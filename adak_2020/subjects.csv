@@ -1,0 +1,6 @@
+Subject,model,technology,coating,mip_ratio,np_ratio,n_channels
+QCM3,QCM3,QCM,MIP/NP,1.0,1.0,2
+QCM6,QCM6,QCM,MIP/NP,1.0,0.0,2
+QCM7,QCM7,QCM,MIP/NP,1.0,0.5,2
+QCM10,QCM10,QCM,MIP/NP,1.0,2.0,2
+QCM12,QCM12,QCM,MIP/NP,0.0,1.0,2
