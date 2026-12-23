@@ -1,0 +1,36 @@
+# Manifest for Brandão et al., 2025: item-level Sniffin' Sticks 16-item identification (Brazilian Portuguese version) in 144 healthcare professionals
+[source]
+doi = "10.7717/peerj.19733"
+url = "https://zenodo.org/records/15384922"
+title = "Sniffin' sticks smell identification test: exploring measurement properties in an adult Brazilian healthcare professionals sample"
+authors = "PRP Brandão, DA Pereira, DDC Bispo, F von Glehn, L Silveira-Moriyama, SS Titze-de-Almeida, M Nakanishi, FS de Araújo, ER Arganaraz, AP Ribeiro, AL dos Santos, R Titze-de-Almeida"
+year = 2025
+tags = "human;identification;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/15384922"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data file from Zenodo 15384922 (license field cc-by-4.0; description: "This dataset is shared under the Creative Commons Attribution 4.0 International (CC BY 4.0) license."). Article PeerJ 13:e19733 (PMC12577572), CC-BY-4.0; its JATS XML (Europe PMC) is committed as raw because Table 1 (answer options of each item, Portuguese and English) and Table 3 (per-item counts, used in QC) come from it. \
+Participants: 144 SARS-CoV-2-negative healthcare professionals (18-62 years, 71% women per the paper); the data file releases no demographics, so subjects.csv has IDs only. \
+The data file has 15 items: 'orange' (item 1) is missing because all 144 participants identified it (Table 3: '144 (100%)'; Table 4 note: 'the item "orange" could not be included in this analysis due to the lack of variability'). main.py reconstructs its 144 responses as correct, flagged reconstructed = True; drop those rows to get the file as released. Item names: the file's 'cloves' and 'liquorice' are Table 1's 'clove' and 'licorice'. Stimuli are Sniffin' Sticks pens (no CIDs). All 16 per-item counts equal Table 3."""
+
+[raw]
+"peerj-104137-raw_data_sniffing_data.csv" = "Item responses (0/1), ';'-separated, first column unnamed participant number 1-144; exact file from Zenodo 15384922"
+"PMC12577572.xml" = "Article JATS XML from Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12577572/fullTextXML), unchanged; Table 1 parsed for item options"
+
+[processed]
+"stimuli.csv" = "16 items: Stimulus (English target, Table 1), name, item_number (display order), target_pt, options_en, options_pt (4 answer options; target among them), stimulus_type"
+"subjects.csv" = "144 participants: Subject (source number), group"
+"behavior_1.csv" = "Item responses, long form (2,304): Stimulus, Subject, correct (True/False), reconstructed (True only for the 144 'orange' rows)"
+
+[code]
+"main.py" = "Processing workflow (offline, no PubChem)"
+"qc.py" = "Per-item counts vs Table 3 and spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 16
+n_molecules = 0
+n_rows = 2304
+unresolved_stimuli = 16
+notes = "Sniffin' Sticks pens have no CIDs; 144 'orange' rows reconstructed from Table 3 (100% correct)."
