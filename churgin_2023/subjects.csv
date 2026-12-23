@@ -1,0 +1,188 @@
+Subject,cell_type,neurons_imaged,genotype,behavior_assay,imaging_date_yymmdd,n_recordings,n_left_lobe_recordings,n_right_lobe_recordings,species,sex,age_days_post_eclosion,region
+ORN_190205_fly03,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190205,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190205_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190205,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190206_fly01,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190206_fly03,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190206_fly08,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190207_fly01,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190207,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190207_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190207,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190207_fly07,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190207,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190209_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190209,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190209_fly09,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190209,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190209_fly10,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190209,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190211_fly01,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190211,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190211_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190211,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190211_fly08,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190211,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190211_fly09,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190211,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190211_fly12,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190211,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190216_fly01,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190216,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190216_fly04,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190216,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190218_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190218,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190319_fly01,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190319,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190319_fly09,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190319,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190319_fly14,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190319,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190319_fly15,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190319,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190319_fly19,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190319,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190319_fly25,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190319,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190320_fly08,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190320,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190320_fly09,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190320,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190320_fly13,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190320,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190320_fly14,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190320,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190320_fly15,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190320,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190403_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190403,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190403_fly10,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190403,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190403_fly11,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190403,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190403_fly18,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190403,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_190403_fly20,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190403,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191206_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191206,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191206_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191206_fly07,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191209_fly02,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191209,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191209_fly04,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191209,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191209_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191209,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191209_fly07,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191209,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191209_fly08,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191209,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191209_fly11,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191209,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211a_fly02,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211a,1,1,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211a_fly03,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211a,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211a_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211a,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211a_fly07,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211a,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211b_fly02,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211b,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211b_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211b,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191211b_fly08,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191211b,1,1,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly03,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly06,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly14,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly16,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly18,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191212_fly20,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191212,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191216_fly04,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191216,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191216_fly07,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191216,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191216_fly08,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191216,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191216_fly10,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191216,1,1,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191217_fly05,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191217,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191217_fly12,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191217,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+ORN_191217_fly15,ORN,olfactory receptor neuron axons,Orco-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191217,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180831_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180831,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180906_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180906,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180906_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180906,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180911_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180911,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180914_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180914,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180914_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180914,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180918_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180918,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180918_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180918,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180920_fly08,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180920,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180925_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180925,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_180925_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,180925,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181002_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181002,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181002_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181002,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181002_fly07,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181002,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181002_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181002,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181003_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181003,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181010_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181010,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181010_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181010,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181010_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181010,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181010_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181010,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181012_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181012,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181012_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181012,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181012_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181012,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181023_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181023,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181108_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181108,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181108_fly08,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181108,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181108_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181108,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181108_fly11,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181108,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181113_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181113,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181113_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181113,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181115_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181115,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181115_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181115,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181115_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181115,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181115_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181115,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181129_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181129,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181129_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181129,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181129_fly07,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181129,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181204_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181204_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181204_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181205_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181205,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181205_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181205,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181205_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181205,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181206_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181206_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181206,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181206_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181206_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181206,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181215_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181215,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181215_fly07,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181215,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181215_fly08,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181215,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181215_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181215,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181215_fly11,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181215,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181217_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181217,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181217_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181217,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181217_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181217,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_181217_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,181217,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190206_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190206,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190206_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190206,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190206_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190206,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190218_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190218,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190218_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190218,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190218_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190218,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190218_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190218,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190219_fly35,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190219,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190219_fly54,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190219,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190305_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190305,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190305_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190305,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190305_fly07,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190305,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_190305_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-MCH,190305,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191108_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191108,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191108_fly07,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191108,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191108_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191108,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191108_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191108,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191108_fly20,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191108,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191112_fly03,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191112,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191112_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191112,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191112_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191112,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191112_fly18,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191112,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191114_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191114,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191114_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191114,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191114_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191114,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191114_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191114,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191114_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191114,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191114_fly07,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191114,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191115_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191115,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191115_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191115,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191115_fly15,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191115,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191120_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191120,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191120_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191120,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191120_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191120,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191120_fly13,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191120,3,1,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191120_fly18,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191120,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191120_fly20,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191120,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly11,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191121_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191121,2,1,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191125_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191125,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191125_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191125,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191125_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191125,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191125_fly13,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191125,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191125_fly15,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191125,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly09,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly10,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,2,0,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly14,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191202_fly17,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191202,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191204_fly02,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191204_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191204,3,2,1,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191204_fly05,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191204_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191204_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191204,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191204_fly14,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191204,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191205_fly01,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191205,2,2,0,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191205_fly04,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191205,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191205_fly06,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191205,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
+PN_191205_fly12,PN,projection neuron dendrites,GH146-GAL4 > UAS-GCaMP6m (isokh11 background),OCT-AIR,191205,4,2,2,Drosophila melanogaster,female,7-15,antennal lobe
