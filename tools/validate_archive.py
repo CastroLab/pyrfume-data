@@ -36,7 +36,7 @@ try:
 except ImportError:
     Chem = None
 
-VALIDATOR_VERSION = "1.0"
+VALIDATOR_VERSION = "1.1"
 csv.field_size_limit(sys.maxsize)
 
 TAGS = {
@@ -56,7 +56,9 @@ TAGS = {
 }
 ALL_TAGS = set().union(*TAGS.values())
 REQUIRED_SOURCE = ["title", "authors", "year", "tags", "license", "license_url", "license_class", "accessed"]
-LICENSE_CLASSES = {"open", "oa_supplement"}
+LICENSE_CLASSES = {"open", "oa_supplement", "nc", "link_only"}
+# Files a link_only archive may commit (everything else must stay at the source).
+LINK_ONLY_ALLOWED = re.compile(r"^(manifest\.toml|README\.md|LICENSE|cids_cache\.json|[A-Za-z0-9_]+\.py)$")
 MOLECULE_COLS = ["CID", "MolecularWeight", "IsomericSMILES", "IUPACName", "name"]
 UNLISTED_OK = {"manifest.toml", "LICENSE", "README.md", "cids_cache.json", "qc_report.json", ".gitattributes"}
 NAME_RE = re.compile(r"^[a-z]+_(19|20)\d{2}[a-z]?$")
@@ -165,6 +167,8 @@ def check_manifest(adir: Path, rep: Report, strict: bool):
         rep.err("manifest_year", f"year must be an integer, got {src['year']!r}")
     if "license_class" in src and src["license_class"] not in LICENSE_CLASSES:
         rep.err("license_class", f"license_class must be one of {sorted(LICENSE_CLASSES)}, got {src['license_class']!r}")
+    if src.get("license_class") in ("nc", "link_only") and not str(src.get("terms", "")).strip():
+        rep.err("license_terms", f"license_class {src.get('license_class')!r} requires [source] terms (exact quoted terms of use)")
     if "license_url" in src and not str(src["license_url"]).startswith("http"):
         rep.err("license_url", "license_url must be an http(s) URL")
     if "accessed" in src:
@@ -328,7 +332,10 @@ def check_tables(adir: Path, rep: Report, mol_cids, strict: bool, processed=None
             if len(badint):
                 rep.err("stimuli_cid_int", f"{len(badint)} non-integer CIDs in stimuli.csv, e.g. {badint.head(3).tolist()}")
             cids = set(c[c.map(is_int_str)].map(to_int))
-            rep.counts["unresolved_stimuli"] = int(st["CID"].isna().sum())
+            unres = st["CID"].isna()
+            if "Mixture" in st.columns:  # mixtures have no CID by convention
+                unres &= st["Mixture"].isna()
+            rep.counts["unresolved_stimuli"] = int(unres.sum())
             if mol_cids is not None:
                 missing = cids - mol_cids
                 if missing:
@@ -402,12 +409,38 @@ def check_tables(adir: Path, rep: Report, mol_cids, strict: bool, processed=None
     return mol_cids
 
 
+def check_link_only(adir: Path, man: dict, rep: Report):
+    """STANDARDS §12.2: link-only archives commit metadata and code only."""
+    for f in sorted(adir.iterdir()):
+        if f.is_file() and not LINK_ONLY_ALLOWED.match(f.name):
+            rep.err("link_only_file", f"link_only archive must not commit data file {f.name}")
+        if f.is_dir():
+            rep.err("link_only_file", f"link_only archive must not contain directory {f.name}/")
+    raw = man.get("raw") or {}
+    if not raw:
+        rep.err("link_only_raw", "link_only archive needs [raw] entries with url, sha256, size_bytes")
+    for name, ent in raw.items():
+        if not isinstance(ent, dict) or not ent.get("url"):
+            rep.err("link_only_raw", f"[raw] {name!r} must be an inline table with url (and sha256, size_bytes)")
+        elif not re.fullmatch(r"[0-9a-f]{64}", str(ent.get("sha256", ""))):
+            rep.warn("link_only_sha", f"[raw] {name!r} has no sha256 (allowed only if the source is gated; say so in extra)")
+    if not (adir / "main.py").exists():
+        rep.err("link_only_main", "link_only archive needs main.py that builds the standard tables locally")
+    if not str((man.get("source") or {}).get("terms", "")).strip():
+        rep.err("link_only_terms", "link_only archive needs [source] terms = exact quoted terms of use")
+
+
 def validate(adir: Path, strict: bool = True) -> Report:
     rep = Report(adir.name)
     if not (NAME_RE.match(adir.name) or DB_NAME_RE.match(adir.name)):
         rep.err("archive_name", "archive name must match surname_year[a-z] (or a lowercase database name)")
     man = check_manifest(adir, rep, strict)
     check_sizes(adir, rep)
+    if man and (man.get("source") or {}).get("license_class") == "link_only":
+        check_link_only(adir, man, rep)
+        rep.counts["link_only"] = 1
+        rep.counts["_mol_cids"] = set()
+        return rep
     mol = check_molecules(adir, rep)
     processed = set((man or {}).get("processed", {}) or {}) if man else None
     check_tables(adir, rep, mol, strict, processed)
