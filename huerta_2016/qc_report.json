@@ -1,0 +1,230 @@
+{
+ "archive": "huerta_2016",
+ "n_checks": 20,
+ "n_pass": 17,
+ "expected_failures": [
+  "class counts (paper, arXiv 1608.01719 Sec. 6: 36 wine, 34 banana, 30 baseline)",
+  "inductions present in time series",
+  "time-series rows (UCI page: 919438 instances)"
+ ],
+ "checks": [
+  {
+   "check": "metadata inductions (UCI page: 100)",
+   "expected": 100,
+   "observed": 100,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "class counts (UCI page: 36 wine, 33 banana, 31 background)",
+   "expected": {
+    "wine": 36,
+    "banana": 33,
+    "background": 31
+   },
+   "observed": {
+    "banana": 33,
+    "wine": 36,
+    "background": 31
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "class counts (paper, arXiv 1608.01719 Sec. 6: 36 wine, 34 banana, 30 baseline)",
+   "expected": {
+    "wine": 36,
+    "banana": 34,
+    "background": 30
+   },
+   "observed": {
+    "banana": 33,
+    "wine": 36,
+    "background": 31
+   },
+   "pass": false,
+   "note": "EXPECTED FAIL: paper text and the released metadata/UCI page disagree by one banana/background induction; the archive follows the released metadata file"
+  },
+  {
+   "check": "inductions present in time series",
+   "expected": 100,
+   "observed": 99,
+   "pass": false,
+   "note": "EXPECTED FAIL: induction 95 (background, 2015-09-11) is listed in the metadata but has no rows in HT_Sensor_dataset.dat; kept in inductions.csv with in_timeseries=False"
+  },
+  {
+   "check": "time-series rows (UCI page: 919438 instances)",
+   "expected": 919438,
+   "observed": 928991,
+   "pass": false,
+   "note": "EXPECTED FAIL: the released file has 928991 data rows; the UCI instance count is not reproducible from the file. All rows are kept"
+  },
+  {
+   "check": "time-series columns",
+   "expected": [
+    "id",
+    "time",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "Temp.",
+    "Humidity"
+   ],
+   "observed": [
+    "id",
+    "time",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R7",
+    "R8",
+    "Temp.",
+    "Humidity"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stimulus duration range (UCI: 7 min to 2 h)",
+   "expected": "7-120 min",
+   "observed": "7.2-138.6 min",
+   "pass": true,
+   "note": "longest is 2.31 h (138.6 min); UCI rounds to '2h'"
+  },
+  {
+   "check": "mean stimulus duration (UCI: 42 min)",
+   "expected": 42,
+   "observed": 45.1,
+   "pass": true,
+   "note": "released dt values average 45.1 min over all 100 inductions"
+  },
+  {
+   "check": "sampling interval (UCI: 1 sample per second)",
+   "expected": 1.0,
+   "observed": 1.0008,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "inductions.csv equals metadata (all 100 rows)",
+   "expected": "all match",
+   "observed": "all match",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sensor models vs UCI Attribute Information",
+   "expected": {
+    "R1": "TGS2611",
+    "R2": "TGS2612",
+    "R3": "TGS2610",
+    "R4": "TGS2600",
+    "R5": "TGS2602",
+    "R6": "TGS2602",
+    "R7": "TGS2620",
+    "R8": "TGS2620"
+   },
+   "observed": {
+    "R1": "TGS2611",
+    "R2": "TGS2612",
+    "R3": "TGS2610",
+    "R4": "TGS2600",
+    "R5": "TGS2602",
+    "R6": "TGS2602",
+    "R7": "TGS2620",
+    "R8": "TGS2620"
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "subjects (8 MOX + T + RH)",
+   "expected": 10,
+   "observed": 10,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stimuli",
+   "expected": [
+    "background",
+    "banana",
+    "wine"
+   ],
+   "observed": [
+    "background",
+    "banana",
+    "wine"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_2 sample total = raw rows",
+   "expected": 928991,
+   "observed": 928991,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_2: 10 random bins recomputed from raw (10 channels each)",
+   "expected": 0,
+   "observed": 0,
+   "pass": true,
+   "note": "bins: 72@-2770s, 71@1230s, 84@1150s, 50@-700s, 34@910s, 69@1680s, 90@3670s, 49@-350s, 84@-1960s, 71@-2540s"
+  },
+  {
+   "check": "physiology_1 rows = 99 inductions x 8 MOX",
+   "expected": 792,
+   "observed": 792,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_1: 8 random (induction, sensor) rows recomputed from raw",
+   "expected": 0,
+   "observed": 0,
+   "pass": true,
+   "note": "rows: 87/R4, 81/R3, 94/R2, 99/R3, 39/R8, 45/R5, 33/R3, 57/R3"
+  },
+  {
+   "check": "first raw line spot check (id 0, t=-0.999750 h, R1=12.862100, Humidity=59.052800)",
+   "expected": [
+    "0",
+    "-0.999750",
+    "12.862100",
+    "59.052800"
+   ],
+   "observed": [
+    "0",
+    "-0.999750",
+    "12.862100",
+    "59.052800"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "value ranges: R > 0 kOhm, indoor temperature, RH in 0-100 %",
+   "expected": "R>0; 15<T<40 C; 0<RH<100",
+   "observed": "Rmin=1.22037; T=24.4344-30.3254; RH=44.6604-77.6805",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "duplicate (id, time) pairs in raw",
+   "expected": "documented",
+   "observed": 513,
+   "pass": true,
+   "note": "rows share a printed timestamp but have different values (6-decimal hour rounding); kept"
+  }
+ ]
+}

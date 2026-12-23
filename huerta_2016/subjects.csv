@@ -1,0 +1,11 @@
+Subject,source_column,manufacturer,model,technology,quantity,unit
+R1,R1,Figaro,TGS2611,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R2,R2,Figaro,TGS2612,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R3,R3,Figaro,TGS2610,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R4,R4,Figaro,TGS2600,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R5,R5,Figaro,TGS2602,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R6,R6,Figaro,TGS2602,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R7,R7,Figaro,TGS2620,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+R8,R8,Figaro,TGS2620,metal oxide (MOX) chemiresistor,sensor resistance,kOhm
+Temp,Temp.,Sensirion,SHT75,digital temperature and humidity sensor,temperature,degC
+Humidity,Humidity,Sensirion,SHT75,digital temperature and humidity sensor,relative humidity,pct_RH
