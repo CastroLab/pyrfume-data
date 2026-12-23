@@ -8,7 +8,8 @@ year = 2025
 tags = "human;identification;naturalProducts;academic"
 license = "CC-BY-NC-4.0"
 license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365445/"
-license_class = "oa_supplement"
+license_class = "nc"
+terms = "This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License"
 accessed = 2026-12-23
 extra = """NON-COMMERCIAL LICENSE: the article (and so its Table 3) is CC-BY-NC-4.0 ("This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License"); inclusion needs maintainer approval (STANDARDS §12). license_class is oa_supplement because the data is a table of the OA article itself; there is no data deposit. \
 Content: Table 3 only (per-item choice frequencies, %). Participant-level data are not public ("Data will be made available through the Alzheimer's Drug Discovery Initiative (ADDI) Workbench"). \
