@@ -1,0 +1,55 @@
+# Manifest for Vergara et al., 2012: 16-sensor MOX electronic nose, 6 gases x 233 concentrations, 13,910 measurements over 36 months (UCI #270 drift dataset with concentrations)
+[source]
+doi = "10.1016/j.snb.2012.01.074"
+url = "https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations"
+title = "Chemical gas sensor drift compensation using classifier ensembles"
+authors = "A Vergara, S Vembu, T Ayhan, MA Ryan, ML Homer, R Huerta"
+year = 2012
+journal = "Sensors and Actuators B: Chemical 166-167:320-329"
+tags = "nonbiological;chemosensor;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/270/gas+sensor+array+drift+dataset+at+different+concentrations"
+license_class = "nc"
+terms = "UCI: \"This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.\" Donor description on the same page: \"The dataset can be used exclusively for research purposes. Commercial purposes are fully excluded.\" Classed nc (more restrictive statement wins, STANDARDS 12.1)."
+accessed = 2026-12-23
+data_doi = "10.24432/C5MK6M"
+related = "UCI #224 Gas Sensor Array Drift Dataset (doi 10.24432/C5RP6W, same measurements without concentrations); IR Rodriguez-Lujan, J Fonollosa, A Vergara, M Homer, R Huerta (2014) On the calibration of sensor arrays for pattern recognition using the minimal number of experiments, Chemometrics and Intelligent Laboratory Systems 130:123-134, doi 10.1016/j.chemolab.2013.10.012 (UCI #270 introductory paper; citation required by UCI); J Fonollosa, I Rodriguez-Lujan, R Huerta (2015) Chemical gas sensor array dataset, Data in Brief 3:85-89, doi 10.1016/j.dib.2015.01.003 (CC BY; sensor order, protocol)"
+extra = """
+LICENSE. Both UCI landing pages (#224, #270) state: "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. This allows for the sharing and adaptation of the datasets for any purpose, provided that the appropriate credit is given." (links to https://creativecommons.org/licenses/by/4.0/legalcode). The donor's description on both pages ALSO says: "The dataset can be used exclusively for research purposes. Commercial purposes are fully excluded." These conflict; the repository license (CC BY 4.0) is recorded here, and the research-only sentence is flagged for maintainer decision. UCI #270 also says: "Citation of both Vergara et al. 'Chemical gas sensor drift compensation using classifier ensembles' and Rodriguez-Lujan et al. 'On the calibration of sensor arrays for pattern recognition using the minimal number of experiments' is required".
+
+WHY #270. UCI #270 is a strict superset of #224: all 13,910 lines have identical class codes and identical 128 feature strings (verified line by line), and #270 adds the concentration (ppmv) of every measurement. The archive is built from #270; #224 is listed as a remote raw file for provenance only (not used by main.py).
+
+DESIGN. Subjects = the 16 metal-oxide sensors (subjects.csv; sensor j = channel CH(j-1)); models per Fonollosa et al. 2015: CH0-CH15 = TGS2602, TGS2602, TGS2600, TGS2600, TGS2610, TGS2610, TGS2620, TGS2620, then the same 8 again (four of each model). Stimuli = gas x concentration_ppmv (233 distinct pairs present in the data); 'solvent' = carrier gas, synthetic dry air (10% R.H.) per Fonollosa 2015. physiology_1.csv is documented wide form: one row per measurement x sensor (13,910 x 16 = 222,560 rows) with the 8 per-sensor features as columns; 'measurement' (1..13910) is the global line number across batch1..batch10, 'batch'/'batch_line' locate the raw line. Long form over features would be 1.78 M rows with no gain.
+
+FEATURES (units not stated by the source; values exactly as released). UCI order per sensor: DR, |DR|, EMAi0.001, EMAi0.01, EMAi0.1, EMAd0.001, EMAd0.01, EMAd0.1 -> columns delta_R, delta_R_norm, ema_rise_alpha_0p001, ema_rise_alpha_0p01, ema_rise_alpha_0p1, ema_decay_alpha_0p001, ema_decay_alpha_0p01, ema_decay_alpha_0p1. delta_R: steady-state feature, maximal resistance change with respect to the baseline. delta_R_norm: normalized DR (UCI #224: "the ratio of the maximal resistance and the baseline values"; UCI #270: "DR divided by the acquired value when the chemical vapor is present in the test chamber"; the two wordings differ). ema_*: maximum (rising) / minimum (decaying) of the exponential moving average y[k] = (1-alpha) y[k-1] + alpha (R[k]-R[k-1]), y[0]=0, alpha in {0.001, 0.01, 0.1} (Muezzinoglu et al. 2009). The three ema_rise columns have a minimum of exactly 0.0001 in the source (apparent floor). Protocol (Fonollosa 2015): 60 ml chamber, 200 ml/min total flow, 100 Hz sampling, heater 5 V, 50 s baseline in dry air, 100 s gas exposure, 200 s recovery.
+
+CLASS CODES and a SOURCE INCONSISTENCY (reviewer please note). Both UCI pages give the code legend "1: Ethanol; 2: Ethylene; 3: Ammonia; 4: Acetaldehyde; 5: Acetone; 6: Toluene"; this archive uses that legend. The per-batch count table on the UCI #270 page and in Fonollosa 2015 Table 2 is headed "Ethanol, Ethylene, Ammonia, Acetaldehyde, Acetone, Toluene", but its numbers match the files only if its columns are read as Ammonia, Acetaldehyde, Acetone, Ethylene, Ethanol, Toluene (the order in which UCI #224 lists the gases). The legend is supported independently by the concentrations: 238 measurements fall outside the published per-gas ppmv ranges under the legend vs 793 under the table-header reading (qc_report.json). So the printed table headers, not the file codes, appear to be permuted.
+
+BATCHES and CONFOUNDS. 10 batches over 36 months (batches.csv: months and per-gas counts). Gas identity and concentration are strongly confounded with batch/time: e.g. toluene has 0 measurements in batches 3-5 and 5 in batch 2, batch 10 (month 36) is balanced 600 per gas, batch composition varies widely. Batches are groupings of months made by the authors for classifier training, not recording sessions; within-batch recording order/timestamps are not released. Sensor drift over time is the dataset's stated purpose; any gas classification or concentration regression across batches must account for this. Dennler et al. (arXiv 2108.08793, 2022, 'Drift in a popular metal oxide sensor dataset reveals limitations for gas classification benchmarks') demonstrated temporally clustered gas recording and baseline-drift confounds, but for a DIFFERENT Vergara dataset (2013 wind-tunnel open-sampling array, UCI #251), not this one; it is cited only as a related caution. The recording start is given as January 2007 on UCI #224 and January 2008 on UCI #270 (both say 36 months, ending February 2011).
+
+DATA NOTES. UCI #224: "Batch10.dat was updated on 10/14/2013 to correct some corrupted values in the last 120 lines of the file." Those 120 measurements (batch 10, lines 3481-3600) carry fewer decimals and integer-formatted concentrations; flagged uci_2013_corrected=True. Fonollosa 2015: "a few measurements, mainly in batch 7, appear at lower concentration levels than detailed in Table 2" (experimental error, kept); observed ppmv per gas: ethanol 2.5-600, ethylene 2.5-300, ammonia 2.5-1000, acetaldehyde 2.5-300, acetone 10-1000, toluene 1-230 (published: 10-600, 10-300, 50-1000, 5-500, 12-1000, 10-100). No values were changed. No missing values. All 6 gases resolved to PubChem by name (unambiguous); curator CAS numbers (not in the source) used only as a cross-check, all agree.
+"""
+
+[raw]
+"uci270_gas_sensor_array_drift_at_different_concentrations.zip" = "Exact zip from UCI #270 (https://archive.ics.uci.edu/static/public/270/gas+sensor+array+drift+dataset+at+different+concentrations.zip; renamed only): batch1.dat..batch10.dat, libsvm-like '<class>;<ppmv> 1:v ... 128:v'. sha256 98fe3a30981a222dd4518fbcc3dddd45d5c0ce9b03ef6dc6fe5cf7a04cfbff5e"
+"uci224_gas_sensor_array_drift_dataset.zip" = { description = "UCI #224 original release (no concentrations; features identical to #270, verified). Provenance only, not used by main.py", url = "https://archive.ics.uci.edu/static/public/224/gas+sensor+array+drift+dataset.zip", sha256 = "91e8f466f202e7a093d657673ce47311c3e90416f7df3057966058961c351fe4", size_bytes = 9989262 }
+
+[processed]
+"molecules.csv" = "The 6 analytes (PubChem, offline bulk resolver)"
+"stimuli.csv" = "233 stimuli = gas x concentration: Stimulus, CID, name, concentration_ppmv, solvent (carrier gas), uci_class_code"
+"subjects.csv" = "16 MOX sensors: Subject (1-16 = feature block), channel (CH0-CH15), sensor_model (TGS), sensor_type"
+"batches.csv" = "10 batches: months of the 36-month campaign and number of measurements per gas"
+"physiology_1.csv" = "Documented wide form, one row per measurement x sensor: Stimulus, Subject, measurement, batch, batch_line, uci_2013_corrected, then 8 features (delta_R, delta_R_norm, ema_rise_alpha_{0p001,0p01,0p1}, ema_decay_alpha_{0p001,0p01,0p1}); units as released (not stated by source)"
+
+[code]
+"main.py" = "Processing workflow (raw zip -> processed tables), offline"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py"
+"qc.py" = "QC against raw and published counts; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 233
+n_molecules = 6
+n_rows = 222560
+unresolved_stimuli = 0
+notes = "13,910 measurements x 16 sensors; class-code legend vs Table 2 header inconsistency documented in extra"
