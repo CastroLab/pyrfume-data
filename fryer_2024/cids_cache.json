@@ -1,0 +1,1836 @@
+{
+ "lookups": {
+  "100-09-4": {
+   "candidates": [
+    7478
+   ],
+   "cid": 7478,
+   "name_candidates": [
+    7478
+   ],
+   "names": [
+    "p-Anisic acid"
+   ],
+   "via": "cas"
+  },
+  "100-66-3": {
+   "candidates": [
+    7519
+   ],
+   "cid": 7519,
+   "name_candidates": [
+    7519
+   ],
+   "names": [
+    "Anisole"
+   ],
+   "via": "cas"
+  },
+  "102518-79-6": {
+   "candidates": [
+    854026
+   ],
+   "cid": 854026,
+   "name_candidates": [
+    854026
+   ],
+   "names": [
+    "(-)-Huperzine A"
+   ],
+   "via": "cas"
+  },
+  "104-54-1": {
+   "candidates": [
+    5315892
+   ],
+   "cid": 5315892,
+   "name_candidates": [
+    5315892
+   ],
+   "names": [
+    "Cinnamyl Alcohol"
+   ],
+   "via": "cas"
+  },
+  "104-87-0": {
+   "candidates": [
+    7725
+   ],
+   "cid": 7725,
+   "name_candidates": [
+    7725
+   ],
+   "names": [
+    "p-Tolualdehyde"
+   ],
+   "via": "cas"
+  },
+  "105-87-3": {
+   "candidates": [
+    1549026
+   ],
+   "cid": 1549026,
+   "name_candidates": [
+    1549026
+   ],
+   "names": [
+    "Geranyl Acetate"
+   ],
+   "via": "cas"
+  },
+  "106-22-9": {
+   "candidates": [
+    8842
+   ],
+   "cid": 8842,
+   "name_candidates": [
+    8842
+   ],
+   "names": [
+    "Citronellol",
+    "β-Citronellol"
+   ],
+   "via": "cas"
+  },
+  "107-35-7": {
+   "candidates": [
+    1123
+   ],
+   "cid": 1123,
+   "name_candidates": [
+    1123
+   ],
+   "names": [
+    "Taurine"
+   ],
+   "via": "cas"
+  },
+  "110-02-1": {
+   "candidates": [
+    8030
+   ],
+   "cid": 8030,
+   "name_candidates": [
+    8030
+   ],
+   "names": [
+    "Thiophene"
+   ],
+   "via": "cas"
+  },
+  "111-87-5": {
+   "candidates": [
+    957
+   ],
+   "cid": 957,
+   "name_candidates": [
+    957
+   ],
+   "names": [
+    "1-octanol"
+   ],
+   "via": "cas"
+  },
+  "112-14-1": {
+   "candidates": [
+    8164
+   ],
+   "cid": 8164,
+   "name_candidates": [],
+   "names": [
+    "Octyle acetate"
+   ],
+   "via": "cas"
+  },
+  "112-39-0": {
+   "candidates": [
+    8181
+   ],
+   "cid": 8181,
+   "name_candidates": [
+    8181
+   ],
+   "names": [
+    "Methyl palmitate"
+   ],
+   "via": "cas"
+  },
+  "116-26-7": {
+   "candidates": [
+    61041
+   ],
+   "cid": 61041,
+   "name_candidates": [
+    61041
+   ],
+   "names": [
+    "Safranal"
+   ],
+   "via": "cas"
+  },
+  "1180-71-8": {
+   "candidates": [
+    179651
+   ],
+   "cid": 179651,
+   "name_candidates": [
+    179651
+   ],
+   "names": [
+    "Limonin"
+   ],
+   "via": "cas"
+  },
+  "119-65-3": {
+   "candidates": [
+    8405
+   ],
+   "cid": 8405,
+   "name_candidates": [
+    8405
+   ],
+   "names": [
+    "Isoquinoline"
+   ],
+   "via": "cas"
+  },
+  "120-57-0": {
+   "candidates": [
+    8438
+   ],
+   "cid": null,
+   "name_candidates": [
+    10322
+   ],
+   "name_check": "conflict",
+   "names": [
+    "Piperonyl Alcohol"
+   ],
+   "via": "cas"
+  },
+  "123-11-5": {
+   "candidates": [
+    31244
+   ],
+   "cid": 31244,
+   "name_candidates": [
+    31244
+   ],
+   "names": [
+    "p-anisaldehyde"
+   ],
+   "via": "cas"
+  },
+  "123-35-3": {
+   "candidates": [
+    31253
+   ],
+   "cid": 31253,
+   "name_candidates": [
+    31253
+   ],
+   "names": [
+    "Myrcene"
+   ],
+   "via": "cas"
+  },
+  "123-51-3": {
+   "candidates": [
+    31260
+   ],
+   "cid": 31260,
+   "name_candidates": [
+    31260
+   ],
+   "names": [
+    "Isoamyl alcohol"
+   ],
+   "via": "cas"
+  },
+  "124-20-9": {
+   "candidates": [
+    1102
+   ],
+   "cid": 1102,
+   "name_candidates": [
+    1102
+   ],
+   "names": [
+    "Spermidine"
+   ],
+   "via": "cas"
+  },
+  "126-17-0": {
+   "candidates": [
+    442985
+   ],
+   "cid": 442985,
+   "name_candidates": [
+    442985
+   ],
+   "names": [
+    "Solasodine"
+   ],
+   "via": "cas"
+  },
+  "137-32-6": {
+   "candidates": [
+    8723
+   ],
+   "cid": 8723,
+   "name_candidates": [
+    8723
+   ],
+   "names": [
+    "2-Methyl-1-butanol"
+   ],
+   "via": "cas"
+  },
+  "14371-10-9": {
+   "candidates": [
+    637511
+   ],
+   "cid": 637511,
+   "name_candidates": [
+    637511
+   ],
+   "names": [
+    "trans-Cinnamaldehyde"
+   ],
+   "via": "cas"
+  },
+  "1490-04-6": {
+   "candidates": [
+    1254
+   ],
+   "cid": 1254,
+   "name_candidates": [
+    1254
+   ],
+   "names": [
+    "Menthol"
+   ],
+   "via": "cas"
+  },
+  "150-86-7": {
+   "candidates": [
+    5280435
+   ],
+   "cid": 5280435,
+   "name_candidates": [
+    5280435
+   ],
+   "names": [
+    "Phytol"
+   ],
+   "via": "cas"
+  },
+  "16409-43-1": {
+   "candidates": [
+    27866
+   ],
+   "cid": null,
+   "name_candidates": [
+    440473
+   ],
+   "name_check": "conflict",
+   "names": [
+    "L-Mimosine"
+   ],
+   "via": "cas"
+  },
+  "168316-95-8": {
+   "candidates": [
+    17754356
+   ],
+   "cid": 17754356,
+   "name_candidates": [
+    17754356
+   ],
+   "names": [
+    "Spinosad"
+   ],
+   "via": "cas"
+  },
+  "18524-94-2": {
+   "candidates": [
+    87691
+   ],
+   "cid": 87691,
+   "name_candidates": [
+    87691
+   ],
+   "names": [
+    "Loganin"
+   ],
+   "via": "cas"
+  },
+  "18836-52-7": {
+   "candidates": [
+    5318516
+   ],
+   "cid": 5318516,
+   "name_candidates": [
+    5318516
+   ],
+   "names": [
+    "Pellitorine"
+   ],
+   "via": "cas"
+  },
+  "19431-84-6": {
+   "candidates": [
+    167812
+   ],
+   "cid": 167812,
+   "name_candidates": [
+    167812
+   ],
+   "names": [
+    "Curcumenol"
+   ],
+   "via": "cas"
+  },
+  "20283-92-5": {
+   "candidates": [
+    5281792
+   ],
+   "cid": 5281792,
+   "name_candidates": [
+    5281792
+   ],
+   "names": [
+    "Rosmarinic acid"
+   ],
+   "via": "cas"
+  },
+  "2068-78-2": {
+   "candidates": [
+    249332
+   ],
+   "cid": 249332,
+   "name_candidates": [
+    249332,
+    5388992,
+    71296920
+   ],
+   "names": [
+    "Vincristine (sulfate)"
+   ],
+   "via": "cas"
+  },
+  "2244-16-8": {
+   "candidates": [
+    16724
+   ],
+   "cid": 16724,
+   "name_candidates": [
+    16724
+   ],
+   "names": [
+    "(+)-Carvone"
+   ],
+   "via": "cas"
+  },
+  "23180-57-6": {
+   "candidates": [
+    442534
+   ],
+   "cid": 442534,
+   "name_candidates": [
+    442534
+   ],
+   "names": [
+    "Paeoniflorin"
+   ],
+   "via": "cas"
+  },
+  "23800-56-8": {
+   "candidates": [
+    54695756
+   ],
+   "cid": 54695756,
+   "name_candidates": [
+    54695756
+   ],
+   "names": [
+    "Pogostone"
+   ],
+   "via": "cas"
+  },
+  "24393-56-4": {
+   "candidates": [
+    5281783
+   ],
+   "cid": 5281783,
+   "name_candidates": [
+    5281783
+   ],
+   "names": [
+    "Ethyl p-methoxycinnamate"
+   ],
+   "via": "cas"
+  },
+  "24697-74-3": {
+   "candidates": [
+    161464
+   ],
+   "cid": 161464,
+   "name_candidates": [
+    161464
+   ],
+   "names": [
+    "Leonurine"
+   ],
+   "via": "cas"
+  },
+  "2482-00-0": {
+   "candidates": [
+    2794990
+   ],
+   "cid": 2794990,
+   "name_candidates": [
+    199
+   ],
+   "name_check": "same_parent_structure",
+   "names": [
+    "Agmatine"
+   ],
+   "via": "cas"
+  },
+  "3387-41-5": {
+   "candidates": [
+    18818
+   ],
+   "cid": 18818,
+   "name_candidates": [
+    18818
+   ],
+   "names": [
+    "Sabinene"
+   ],
+   "via": "cas"
+  },
+  "357-70-0": {
+   "candidates": [
+    9651
+   ],
+   "cid": 9651,
+   "name_candidates": [
+    9651
+   ],
+   "names": [
+    "Galanthamine"
+   ],
+   "via": "cas"
+  },
+  "3650-09-7": {
+   "candidates": [
+    65126
+   ],
+   "cid": 65126,
+   "name_candidates": [
+    65126
+   ],
+   "names": [
+    "Carnosic acid"
+   ],
+   "via": "cas"
+  },
+  "372-75-8": {
+   "candidates": [
+    9750
+   ],
+   "cid": 9750,
+   "name_candidates": [
+    9750
+   ],
+   "names": [
+    "L-Citrulline"
+   ],
+   "via": "cas"
+  },
+  "37839-63-7": {
+   "candidates": [
+    91104,
+    5373727,
+    6436582,
+    74764030,
+    91723653,
+    92003564,
+    177784584
+   ],
+   "cid": null,
+   "name_candidates": [
+    5317570
+   ],
+   "names": [
+    "Germacrene D"
+   ],
+   "via": "cas"
+  },
+  "4180-23-8": {
+   "candidates": [
+    637563
+   ],
+   "cid": 637563,
+   "name_candidates": [
+    637563
+   ],
+   "names": [
+    "Trans-Anethole"
+   ],
+   "via": "cas"
+  },
+  "431-03-8": {
+   "candidates": [
+    650
+   ],
+   "cid": 650,
+   "name_candidates": [
+    650
+   ],
+   "names": [
+    "Diacetyl"
+   ],
+   "via": "cas"
+  },
+  "4373-41-5": {
+   "candidates": [
+    73659
+   ],
+   "cid": 73659,
+   "name_candidates": [
+    73659
+   ],
+   "names": [
+    "Maslinic acid"
+   ],
+   "via": "cas"
+  },
+  "462-94-2": {
+   "candidates": [
+    273
+   ],
+   "cid": 273,
+   "name_candidates": [
+    273
+   ],
+   "names": [
+    "Cadaverine"
+   ],
+   "via": "cas"
+  },
+  "464-45-9": {
+   "candidates": [
+    1201518
+   ],
+   "cid": 1201518,
+   "name_candidates": [
+    1201518
+   ],
+   "names": [
+    "(-)-Borneol"
+   ],
+   "via": "cas"
+  },
+  "4674-50-4": {
+   "candidates": [
+    1268142
+   ],
+   "cid": 1268142,
+   "name_candidates": [
+    1268142
+   ],
+   "names": [
+    "Nootkatone"
+   ],
+   "via": "cas"
+  },
+  "469-61-4": {
+   "candidates": [
+    6431015
+   ],
+   "cid": 6431015,
+   "name_candidates": [
+    6431015
+   ],
+   "names": [
+    "(-)-Cedrene"
+   ],
+   "via": "cas"
+  },
+  "469-83-0": {
+   "candidates": [
+    108052
+   ],
+   "cid": 108052,
+   "name_candidates": [
+    108052
+   ],
+   "names": [
+    "Cafestol"
+   ],
+   "via": "cas"
+  },
+  "470-82-6": {
+   "candidates": [
+    2758
+   ],
+   "cid": 2758,
+   "name_candidates": [
+    2758
+   ],
+   "names": [
+    "Eucalyptol"
+   ],
+   "via": "cas"
+  },
+  "474-58-8": {
+   "candidates": [
+    5742590
+   ],
+   "cid": 5742590,
+   "name_candidates": [
+    5742590
+   ],
+   "names": [
+    "Daucosterol",
+    "Sitogluside"
+   ],
+   "via": "cas"
+  },
+  "476-66-4": {
+   "candidates": [
+    5281855
+   ],
+   "cid": 5281855,
+   "name_candidates": [
+    5281855
+   ],
+   "names": [
+    "Ellagic acid"
+   ],
+   "via": "cas"
+  },
+  "483-04-5": {
+   "candidates": [
+    441975
+   ],
+   "cid": 441975,
+   "name_candidates": [
+    441975
+   ],
+   "names": [
+    "Ajmalicine"
+   ],
+   "via": "cas"
+  },
+  "484-20-8": {
+   "candidates": [
+    2355
+   ],
+   "cid": 2355,
+   "name_candidates": [
+    2355
+   ],
+   "names": [
+    "Bergapten"
+   ],
+   "via": "cas"
+  },
+  "489-84-9": {
+   "candidates": [
+    3515
+   ],
+   "cid": 3515,
+   "name_candidates": [
+    3515
+   ],
+   "names": [
+    "Guaiazulene"
+   ],
+   "via": "cas"
+  },
+  "490-79-9": {
+   "candidates": [
+    3469
+   ],
+   "cid": 3469,
+   "name_candidates": [
+    3469
+   ],
+   "names": [
+    "2,5-Dihydroxybenzoic acid"
+   ],
+   "via": "cas"
+  },
+  "491-09-8": {
+   "candidates": [
+    381152
+   ],
+   "cid": 381152,
+   "name_candidates": [
+    381152
+   ],
+   "names": [
+    "Piperitenone"
+   ],
+   "via": "cas"
+  },
+  "496-16-2": {
+   "candidates": [
+    10329
+   ],
+   "cid": 10329,
+   "name_candidates": [
+    10329
+   ],
+   "names": [
+    "2,3-Dihydrobenzofuran",
+    "Coumaran"
+   ],
+   "via": "cas"
+  },
+  "499-75-2": {
+   "candidates": [
+    10364
+   ],
+   "cid": 10364,
+   "name_candidates": [
+    10364
+   ],
+   "names": [
+    "Carvacrol"
+   ],
+   "via": "cas"
+  },
+  "508-02-1": {
+   "candidates": [
+    10494
+   ],
+   "cid": 10494,
+   "name_candidates": [
+    10494
+   ],
+   "names": [
+    "Oleanolic Acid"
+   ],
+   "via": "cas"
+  },
+  "520-18-3": {
+   "candidates": [
+    5280863
+   ],
+   "cid": 5280863,
+   "name_candidates": [
+    5280863
+   ],
+   "names": [
+    "Kaempferol"
+   ],
+   "via": "cas"
+  },
+  "520-36-5": {
+   "candidates": [
+    5280443
+   ],
+   "cid": 5280443,
+   "name_candidates": [
+    5280443
+   ],
+   "names": [
+    "Apigenin"
+   ],
+   "via": "cas"
+  },
+  "522-17-8": {
+   "candidates": [
+    107935
+   ],
+   "cid": 107935,
+   "name_candidates": [
+    107935
+   ],
+   "names": [
+    "Deguelin"
+   ],
+   "via": "cas"
+  },
+  "532-11-6": {
+   "candidates": [
+    2194
+   ],
+   "cid": 2194,
+   "name_candidates": [
+    2194
+   ],
+   "names": [
+    "Anethole trithione"
+   ],
+   "via": "cas"
+  },
+  "536-74-3": {
+   "candidates": [
+    10821
+   ],
+   "cid": 10821,
+   "name_candidates": [
+    10821
+   ],
+   "names": [
+    "Phenylacetylene"
+   ],
+   "via": "cas"
+  },
+  "5451-09-2": {
+   "candidates": [
+    123608
+   ],
+   "cid": 123608,
+   "name_candidates": [
+    123608
+   ],
+   "names": [
+    "5-Aminolevulinic acid (hydrochloride)"
+   ],
+   "via": "cas"
+  },
+  "55396-45-7": {
+   "candidates": [
+    9856730
+   ],
+   "cid": 9856730,
+   "name_candidates": [
+    9856730
+   ],
+   "names": [
+    "2-Nonylquinolin-4(1H)-one"
+   ],
+   "via": "cas"
+  },
+  "5784-74-7": {
+   "candidates": [
+    10302
+   ],
+   "cid": 10302,
+   "name_candidates": [
+    164752
+   ],
+   "name_check": "same_parent_structure",
+   "names": [
+    "Salsolidine"
+   ],
+   "via": "cas"
+  },
+  "58-08-2": {
+   "candidates": [
+    2519
+   ],
+   "cid": 2519,
+   "name_candidates": [
+    2519
+   ],
+   "names": [
+    "Caffeine"
+   ],
+   "via": "cas"
+  },
+  "5957-80-2": {
+   "candidates": [
+    442009
+   ],
+   "cid": 442009,
+   "name_candidates": [
+    442009
+   ],
+   "names": [
+    "Carnosol"
+   ],
+   "via": "cas"
+  },
+  "6080-33-7": {
+   "candidates": [
+    5464452
+   ],
+   "cid": 5464452,
+   "name_candidates": [
+    5464452
+   ],
+   "names": [
+    "Sinomenine hydrochloride"
+   ],
+   "via": "cas"
+  },
+  "628-97-7": {
+   "candidates": [
+    12366
+   ],
+   "cid": 12366,
+   "name_candidates": [
+    12366
+   ],
+   "names": [
+    "Ethyl palmitate"
+   ],
+   "via": "cas"
+  },
+  "646-23-1": {
+   "candidates": [
+    206035
+   ],
+   "cid": 206035,
+   "name_candidates": [
+    206035
+   ],
+   "names": [
+    "Alyssin"
+   ],
+   "via": "cas"
+  },
+  "67-68-5": {
+   "candidates": [
+    679
+   ],
+   "cid": 679,
+   "name_candidates": [
+    679
+   ],
+   "names": [
+    "DMSO"
+   ],
+   "via": "cas"
+  },
+  "68370-47-8": {
+   "candidates": [
+    442279
+   ],
+   "cid": 442279,
+   "name_candidates": [
+    442279
+   ],
+   "names": [
+    "Micheliolide"
+   ],
+   "via": "cas"
+  },
+  "689295-71-4": {
+   "candidates": [
+    644177
+   ],
+   "cid": 644177,
+   "name_candidates": [
+    644177
+   ],
+   "names": [
+    "Salvinorin A Propionate"
+   ],
+   "via": "cas"
+  },
+  "69-72-7": {
+   "candidates": [
+    338
+   ],
+   "cid": 338,
+   "name_candidates": [
+    338
+   ],
+   "names": [
+    "Salicylic acid"
+   ],
+   "via": "cas"
+  },
+  "70-26-8": {
+   "candidates": [
+    6262
+   ],
+   "cid": 6262,
+   "name_candidates": [
+    6262
+   ],
+   "names": [
+    "L-Ornithine"
+   ],
+   "via": "cas"
+  },
+  "7212-44-4": {
+   "candidates": [
+    5284507
+   ],
+   "cid": 5284507,
+   "name_candidates": [
+    5284507
+   ],
+   "names": [
+    "Nerolidol"
+   ],
+   "via": "cas"
+  },
+  "76-22-2": {
+   "candidates": [
+    2537
+   ],
+   "cid": 2537,
+   "name_candidates": [
+    2537
+   ],
+   "names": [
+    "Camphor"
+   ],
+   "via": "cas"
+  },
+  "77-52-1": {
+   "candidates": [
+    64945
+   ],
+   "cid": 64945,
+   "name_candidates": [
+    64945
+   ],
+   "names": [
+    "Ursolic acid"
+   ],
+   "via": "cas"
+  },
+  "821-55-6": {
+   "candidates": [
+    13187
+   ],
+   "cid": 13187,
+   "name_candidates": [
+    13187
+   ],
+   "names": [
+    "2-nonanone"
+   ],
+   "via": "cas"
+  },
+  "83-34-1": {
+   "candidates": [
+    6736
+   ],
+   "cid": 6736,
+   "name_candidates": [
+    6736
+   ],
+   "names": [
+    "Skatole"
+   ],
+   "via": "cas"
+  },
+  "83-79-4": {
+   "candidates": [
+    6758
+   ],
+   "cid": 6758,
+   "name_candidates": [
+    6758
+   ],
+   "names": [
+    "Rotenone"
+   ],
+   "via": "cas"
+  },
+  "84-79-7": {
+   "candidates": [
+    3884
+   ],
+   "cid": 3884,
+   "name_candidates": [
+    3884
+   ],
+   "names": [
+    "Lapachol"
+   ],
+   "via": "cas"
+  },
+  "87-44-5": {
+   "candidates": [
+    5281515
+   ],
+   "cid": 5281515,
+   "name_candidates": [],
+   "names": [
+    "Beta caryophyllene"
+   ],
+   "via": "cas"
+  },
+  "94-62-2": {
+   "candidates": [
+    638024
+   ],
+   "cid": 638024,
+   "name_candidates": [
+    638024
+   ],
+   "names": [
+    "Piperine"
+   ],
+   "via": "cas"
+  },
+  "98-01-1": {
+   "candidates": [
+    7362
+   ],
+   "cid": 7362,
+   "name_candidates": [
+    7362
+   ],
+   "names": [
+    "Furfural"
+   ],
+   "via": "cas"
+  },
+  "98-86-2": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "name_candidates": [
+    7410
+   ],
+   "names": [
+    "Acetophenone"
+   ],
+   "via": "cas"
+  },
+  "99-83-2": {
+   "candidates": [
+    7460
+   ],
+   "cid": 7460,
+   "name_candidates": [],
+   "names": [
+    "α-Phellandrene"
+   ],
+   "via": "cas"
+  }
+ },
+ "properties": {
+  "10302": {
+   "CID": 10302,
+   "IUPACName": "6,7-dimethoxy-1-methyl-1,2,3,4-tetrahydroisoquinoline",
+   "IsomericSMILES": "CC1C2=CC(=C(C=C2CCN1)OC)OC",
+   "MolecularWeight": 207.27,
+   "name": "6,7-dimethoxy-1-methyl-1,2,3,4-tetrahydroisoquinoline"
+  },
+  "10329": {
+   "CID": 10329,
+   "IUPACName": "2,3-dihydro-1-benzofuran",
+   "IsomericSMILES": "C1COC2=CC=CC=C21",
+   "MolecularWeight": 120.15,
+   "name": "2,3-dihydrobenzofuran"
+  },
+  "10364": {
+   "CID": 10364,
+   "IUPACName": "2-methyl-5-propan-2-ylphenol",
+   "IsomericSMILES": "CC1=C(C=C(C=C1)C(C)C)O",
+   "MolecularWeight": 150.22,
+   "name": "carvacrol"
+  },
+  "10494": {
+   "CID": 10494,
+   "IUPACName": "(4aS,6aR,6aS,6bR,8aR,10S,12aR,14bS)-10-hydroxy-2,2,6a,6b,9,9,12a-heptamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "IsomericSMILES": "C[C@]12CC[C@@H](C([C@@H]1CC[C@@]3([C@@H]2CC=C4[C@]3(CC[C@@]5([C@H]4CC(CC5)(C)C)C(=O)O)C)C)(C)C)O",
+   "MolecularWeight": 456.71,
+   "name": "oleanolic acid"
+  },
+  "107935": {
+   "CID": 107935,
+   "IUPACName": "(1S,14S)-17,18-dimethoxy-7,7-dimethyl-2,8,21-trioxapentacyclo[12.8.0.03,12.04,9.015,20]docosa-3(12),4(9),5,10,15,17,19-heptaen-13-one",
+   "IsomericSMILES": "CC1(C=CC2=C(O1)C=CC3=C2O[C@@H]4COC5=CC(=C(C=C5[C@@H]4C3=O)OC)OC)C",
+   "MolecularWeight": 394.42,
+   "name": "deguelin"
+  },
+  "108052": {
+   "CID": 108052,
+   "IUPACName": "(1S,4S,12S,13R,16R,17R)-17-(hydroxymethyl)-12-methyl-8-oxapentacyclo[14.2.1.01,13.04,12.05,9]nonadeca-5(9),6-dien-17-ol",
+   "IsomericSMILES": "C[C@@]12CCC3=C([C@H]1CC[C@]45[C@H]2CC[C@H](C4)[C@](C5)(CO)O)C=CO3",
+   "MolecularWeight": 316.44,
+   "name": "cafestol"
+  },
+  "10821": {
+   "CID": 10821,
+   "IUPACName": "ethynylbenzene",
+   "IsomericSMILES": "C#CC1=CC=CC=C1",
+   "MolecularWeight": 102.14,
+   "name": "ethynylbenzene"
+  },
+  "1102": {
+   "CID": 1102,
+   "IUPACName": "N'-(3-aminopropyl)butane-1,4-diamine",
+   "IsomericSMILES": "C(CCNCCCN)CN",
+   "MolecularWeight": 145.25,
+   "name": "spermidine"
+  },
+  "1123": {
+   "CID": 1123,
+   "IUPACName": "2-aminoethanesulfonic acid",
+   "IsomericSMILES": "C(CS(=O)(=O)O)N",
+   "MolecularWeight": 125.15,
+   "name": "taurine"
+  },
+  "1201518": {
+   "CID": 1201518,
+   "IUPACName": "(1S,2R,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
+   "IsomericSMILES": "C[C@]12CC[C@H](C1(C)C)C[C@H]2O",
+   "MolecularWeight": 154.25,
+   "name": "(-)-borneol"
+  },
+  "123608": {
+   "CID": 123608,
+   "IUPACName": "5-amino-4-oxopentanoic acid;hydrochloride",
+   "IsomericSMILES": "C(CC(=O)O)C(=O)CN.Cl",
+   "MolecularWeight": 167.59,
+   "name": "5-aminolevulinic acid hydrochloride"
+  },
+  "12366": {
+   "CID": 12366,
+   "IUPACName": "ethyl hexadecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCCCCCC(=O)OCC",
+   "MolecularWeight": 284.48,
+   "name": "ethyl palmitate"
+  },
+  "1254": {
+   "CID": 1254,
+   "IUPACName": "5-methyl-2-propan-2-ylcyclohexan-1-ol",
+   "IsomericSMILES": "CC1CCC(C(C1)O)C(C)C",
+   "MolecularWeight": 156.27,
+   "name": "menthol"
+  },
+  "1268142": {
+   "CID": 1268142,
+   "IUPACName": "(4R,4aS,6R)-4,4a-dimethyl-6-prop-1-en-2-yl-3,4,5,6,7,8-hexahydronaphthalen-2-one",
+   "IsomericSMILES": "C[C@@H]1CC(=O)C=C2[C@]1(C[C@@H](CC2)C(=C)C)C",
+   "MolecularWeight": 218.34,
+   "name": "nootkatone"
+  },
+  "13187": {
+   "CID": 13187,
+   "IUPACName": "nonan-2-one",
+   "IsomericSMILES": "CCCCCCCC(=O)C",
+   "MolecularWeight": 142.24,
+   "name": "2-nonanone"
+  },
+  "1549026": {
+   "CID": 1549026,
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "IsomericSMILES": "CC(=CCC/C(=C/COC(=O)C)/C)C",
+   "MolecularWeight": 196.29,
+   "name": "geranyl acetate"
+  },
+  "161464": {
+   "CID": 161464,
+   "IUPACName": "4-(diaminomethylideneamino)butyl 4-hydroxy-3,5-dimethoxybenzoate",
+   "IsomericSMILES": "COC1=CC(=CC(=C1O)OC)C(=O)OCCCCN=C(N)N",
+   "MolecularWeight": 311.34,
+   "name": "leonurine"
+  },
+  "16724": {
+   "CID": 16724,
+   "IUPACName": "(5S)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "d-carvone"
+  },
+  "167812": {
+   "CID": 167812,
+   "IUPACName": "(1S,2S,5S,8R)-2,6-dimethyl-9-propan-2-ylidene-11-oxatricyclo[6.2.1.01,5]undec-6-en-8-ol",
+   "IsomericSMILES": "C[C@H]1CC[C@@H]2[C@]13CC(=C(C)C)[C@](O3)(C=C2C)O",
+   "MolecularWeight": 234.34,
+   "name": "curcumenol"
+  },
+  "17754356": {
+   "CID": 17754356,
+   "IUPACName": "(1S,2S,5R,7S,9S,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-4,14-dimethyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione;(1S,2R,5S,7R,9R,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-14-methyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione",
+   "IsomericSMILES": "CC[C@H]1CCC[C@@H]([C@H](C(=O)C2=C[C@H]3[C@@H]4C[C@@H](C[C@H]4C=C[C@H]3[C@@H]2CC(=O)O1)O[C@H]5[C@@H]([C@@H]([C@H]([C@@H](O5)C)OC)OC)OC)C)O[C@H]6CC[C@@H]([C@H](O6)C)N(C)C.CC[C@H]1CCC[C@@H]([C@H](C(=O)C2=C[C@H]3[C@@H]4C[C@@H](C[C@H]4C(=C[C@H]3[C@@H]2CC(=O)O1)C)O[C@H]5[C@@H]([C@@H]([C@H]([C@@H](O5)C)OC)OC)OC)C)O[C@H]6CC[C@@H]([C@H](O6)C)N(C)C",
+   "MolecularWeight": 1477.96,
+   "name": "natroba"
+  },
+  "179651": {
+   "CID": 179651,
+   "IUPACName": "(1R,2R,7S,10R,13R,14R,16S,19S,20S)-19-(furan-3-yl)-9,9,13,20-tetramethyl-4,8,15,18-tetraoxahexacyclo[11.9.0.02,7.02,10.014,16.014,20]docosane-5,12,17-trione",
+   "IsomericSMILES": "C[C@@]12CC[C@H]3[C@]([C@@]14[C@H](O4)C(=O)O[C@H]2C5=COC=C5)(C(=O)C[C@@H]6[C@@]37COC(=O)C[C@@H]7OC6(C)C)C",
+   "MolecularWeight": 470.52,
+   "name": "limonin"
+  },
+  "18818": {
+   "CID": 18818,
+   "IUPACName": "4-methylidene-1-propan-2-ylbicyclo[3.1.0]hexane",
+   "IsomericSMILES": "CC(C)C12CCC(=C)C1C2",
+   "MolecularWeight": 136.24,
+   "name": "sabinene"
+  },
+  "206035": {
+   "CID": 206035,
+   "IUPACName": "1-isothiocyanato-5-methylsulfinylpentane",
+   "IsomericSMILES": "CS(=O)CCCCCN=C=S",
+   "MolecularWeight": 191.32,
+   "name": "alyssin"
+  },
+  "2194": {
+   "CID": 2194,
+   "IUPACName": "5-(4-methoxyphenyl)dithiole-3-thione",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C2=CC(=S)SS2",
+   "MolecularWeight": 240.37,
+   "name": "anethole trithione"
+  },
+  "2355": {
+   "CID": 2355,
+   "IUPACName": "4-methoxyfuro[3,2-g]chromen-7-one",
+   "IsomericSMILES": "COC1=C2C=CC(=O)OC2=CC3=C1C=CO3",
+   "MolecularWeight": 216.19,
+   "name": "bergapten"
+  },
+  "249332": {
+   "CID": 249332,
+   "IUPACName": "methyl (1R,9R,10S,11R,12R,19R)-11-acetyloxy-12-ethyl-4-[(13S,15S,17S)-17-ethyl-17-hydroxy-13-methoxycarbonyl-1,11-diazatetracyclo[13.3.1.04,12.05,10]nonadeca-4(12),5,7,9-tetraen-13-yl]-8-formyl-10-hydroxy-5-methoxy-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraene-10-carboxylate;sulfuric acid",
+   "IsomericSMILES": "CC[C@@]1(C[C@@H]2C[C@@](C3=C(CCN(C2)C1)C4=CC=CC=C4N3)(C5=C(C=C6C(=C5)[C@]78CCN9[C@H]7[C@@](C=CC9)([C@H]([C@@]([C@@H]8N6C=O)(C(=O)OC)O)OC(=O)C)CC)OC)C(=O)OC)O.OS(=O)(=O)O",
+   "MolecularWeight": 923.05,
+   "name": "vincristine sulfate"
+  },
+  "2519": {
+   "CID": 2519,
+   "IUPACName": "1,3,7-trimethylpurine-2,6-dione",
+   "IsomericSMILES": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+   "MolecularWeight": 194.19,
+   "name": "caffeine"
+  },
+  "2537": {
+   "CID": 2537,
+   "IUPACName": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+   "IsomericSMILES": "CC1(C2CCC1(C(=O)C2)C)C",
+   "MolecularWeight": 152.24,
+   "name": "camphor"
+  },
+  "273": {
+   "CID": 273,
+   "IUPACName": "pentane-1,5-diamine",
+   "IsomericSMILES": "C(CCN)CCN",
+   "MolecularWeight": 102.18,
+   "name": "pentane-1,5-diamine"
+  },
+  "2758": {
+   "CID": 2758,
+   "IUPACName": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
+   "IsomericSMILES": "CC1(C2CCC(O1)(CC2)C)C",
+   "MolecularWeight": 154.25,
+   "name": "eucalyptol"
+  },
+  "2794990": {
+   "CID": 2794990,
+   "IUPACName": "2-(4-aminobutyl)guanidine;sulfuric acid",
+   "IsomericSMILES": "C(CCN=C(N)N)CN.OS(=O)(=O)O",
+   "MolecularWeight": 228.27,
+   "name": "agmatine sulfate"
+  },
+  "31244": {
+   "CID": 31244,
+   "IUPACName": "4-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C=O",
+   "MolecularWeight": 136.15,
+   "name": "4-methoxybenzaldehyde"
+  },
+  "31253": {
+   "CID": 31253,
+   "IUPACName": "7-methyl-3-methylideneocta-1,6-diene",
+   "IsomericSMILES": "CC(=CCCC(=C)C=C)C",
+   "MolecularWeight": 136.24,
+   "name": "myrcene"
+  },
+  "31260": {
+   "CID": 31260,
+   "IUPACName": "3-methylbutan-1-ol",
+   "IsomericSMILES": "CC(C)CCO",
+   "MolecularWeight": 88.15,
+   "name": "isoamyl alcohol"
+  },
+  "338": {
+   "CID": 338,
+   "IUPACName": "2-hydroxybenzoic acid",
+   "IsomericSMILES": "C1=CC=C(C(=C1)C(=O)O)O",
+   "MolecularWeight": 138.12,
+   "name": "salicylic acid"
+  },
+  "3469": {
+   "CID": 3469,
+   "IUPACName": "2,5-dihydroxybenzoic acid",
+   "IsomericSMILES": "C1=CC(=C(C=C1O)C(=O)O)O",
+   "MolecularWeight": 154.12,
+   "name": "2,5-dihydroxybenzoic acid"
+  },
+  "3515": {
+   "CID": 3515,
+   "IUPACName": "1,4-dimethyl-7-propan-2-ylazulene",
+   "IsomericSMILES": "CC1=C2C=CC(=C2C=C(C=C1)C(C)C)C",
+   "MolecularWeight": 198.31,
+   "name": "guaiazulene"
+  },
+  "381152": {
+   "CID": 381152,
+   "IUPACName": "3-methyl-6-propan-2-ylidenecyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC(=O)C(=C(C)C)CC1",
+   "MolecularWeight": 150.22,
+   "name": "piperitenone"
+  },
+  "3884": {
+   "CID": 3884,
+   "IUPACName": "4-hydroxy-3-(3-methylbut-2-enyl)naphthalene-1,2-dione",
+   "IsomericSMILES": "CC(=CCC1=C(C2=CC=CC=C2C(=O)C1=O)O)C",
+   "MolecularWeight": 242.27,
+   "name": "refchem:1092886"
+  },
+  "441975": {
+   "CID": 441975,
+   "IUPACName": "methyl (1S,15R,16S,20S)-16-methyl-17-oxa-3,13-diazapentacyclo[11.8.0.02,10.04,9.015,20]henicosa-2(10),4,6,8,18-pentaene-19-carboxylate",
+   "IsomericSMILES": "C[C@H]1[C@H]2CN3CCC4=C([C@@H]3C[C@@H]2C(=CO1)C(=O)OC)NC5=CC=CC=C45",
+   "MolecularWeight": 352.43,
+   "name": "ajmalicine"
+  },
+  "442009": {
+   "CID": 442009,
+   "IUPACName": "(1R,8S,10S)-3,4-dihydroxy-11,11-dimethyl-5-propan-2-yl-16-oxatetracyclo[6.6.2.01,10.02,7]hexadeca-2,4,6-trien-15-one",
+   "IsomericSMILES": "CC(C)C1=C(C(=C2C(=C1)[C@@H]3C[C@@H]4[C@@]2(CCCC4(C)C)C(=O)O3)O)O",
+   "MolecularWeight": 330.42,
+   "name": "carnosol"
+  },
+  "442279": {
+   "CID": 442279,
+   "IUPACName": "(3aS,9R,9aS,9bS)-9-hydroxy-6,9-dimethyl-3-methylidene-4,5,7,8,9a,9b-hexahydro-3aH-azuleno[4,5-b]furan-2-one",
+   "IsomericSMILES": "CC1=C2CC[C@@]([C@@H]2[C@@H]3[C@@H](CC1)C(=C)C(=O)O3)(C)O",
+   "MolecularWeight": 248.32,
+   "name": "micheliolide"
+  },
+  "442534": {
+   "CID": 442534,
+   "IUPACName": "[(1R,2S,3R,5R,6R,8S)-6-hydroxy-8-methyl-3-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-9,10-dioxatetracyclo[4.3.1.02,5.03,8]decan-2-yl]methyl benzoate",
+   "IsomericSMILES": "C[C@]12C[C@@]3([C@@H]4C[C@]1([C@@]4([C@H](O2)O3)COC(=O)C5=CC=CC=C5)O[C@H]6[C@@H]([C@H]([C@@H]([C@H](O6)CO)O)O)O)O",
+   "MolecularWeight": 480.47,
+   "name": "paeoniflorin"
+  },
+  "442985": {
+   "CID": 442985,
+   "IUPACName": "(1S,2S,4S,5'R,6R,7S,8R,9S,12S,13R,16S)-5',7,9,13-tetramethylspiro[5-oxapentacyclo[10.8.0.02,9.04,8.013,18]icos-18-ene-6,2'-piperidine]-16-ol",
+   "IsomericSMILES": "C[C@@H]1CC[C@@]2([C@H]([C@H]3[C@@H](O2)C[C@@H]4[C@@]3(CC[C@H]5[C@H]4CC=C6[C@@]5(CC[C@@H](C6)O)C)C)C)NC1",
+   "MolecularWeight": 413.65,
+   "name": "solasodine"
+  },
+  "5280435": {
+   "CID": 5280435,
+   "IUPACName": "(E,7R,11R)-3,7,11,15-tetramethylhexadec-2-en-1-ol",
+   "IsomericSMILES": "C[C@@H](CCC[C@@H](C)CCC/C(=C/CO)/C)CCCC(C)C",
+   "MolecularWeight": 296.54,
+   "name": "phytol"
+  },
+  "5280443": {
+   "CID": 5280443,
+   "IUPACName": "5,7-dihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+   "IsomericSMILES": "C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O",
+   "MolecularWeight": 270.24,
+   "name": "apigenin"
+  },
+  "5280863": {
+   "CID": 5280863,
+   "IUPACName": "3,5,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one",
+   "IsomericSMILES": "C1=CC(=CC=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O",
+   "MolecularWeight": 286.24,
+   "name": "kaempferol"
+  },
+  "5281515": {
+   "CID": 5281515,
+   "IUPACName": "(1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene",
+   "IsomericSMILES": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+   "MolecularWeight": 204.36,
+   "name": "beta-caryophyllene"
+  },
+  "5281783": {
+   "CID": 5281783,
+   "IUPACName": "ethyl (E)-3-(4-methoxyphenyl)prop-2-enoate",
+   "IsomericSMILES": "CCOC(=O)/C=C/C1=CC=C(C=C1)OC",
+   "MolecularWeight": 206.24,
+   "name": "ethyl methoxycinnamate"
+  },
+  "5281792": {
+   "CID": 5281792,
+   "IUPACName": "(2R)-3-(3,4-dihydroxyphenyl)-2-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxypropanoic acid",
+   "IsomericSMILES": "C1=CC(=C(C=C1C[C@H](C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O",
+   "MolecularWeight": 360.32,
+   "name": "rosmarinic acid"
+  },
+  "5281855": {
+   "CID": 5281855,
+   "IUPACName": "6,7,13,14-tetrahydroxy-2,9-dioxatetracyclo[6.6.2.04,16.011,15]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione",
+   "IsomericSMILES": "C1=C2C3=C(C(=C1O)O)OC(=O)C4=CC(=C(C(=C43)OC2=O)O)O",
+   "MolecularWeight": 302.19,
+   "name": "ellagic acid"
+  },
+  "5284507": {
+   "CID": 5284507,
+   "IUPACName": "(6E)-3,7,11-trimethyldodeca-1,6,10-trien-3-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CCC(C)(C=C)O)/C)C",
+   "MolecularWeight": 222.37,
+   "name": "nerolidol"
+  },
+  "5315892": {
+   "CID": 5315892,
+   "IUPACName": "(E)-3-phenylprop-2-en-1-ol",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/CO",
+   "MolecularWeight": 134.18,
+   "name": "cinnamyl alcohol"
+  },
+  "5318516": {
+   "CID": 5318516,
+   "IUPACName": "(2E,4E)-N-(2-methylpropyl)deca-2,4-dienamide",
+   "IsomericSMILES": "CCCCC/C=C/C=C/C(=O)NCC(C)C",
+   "MolecularWeight": 223.36,
+   "name": "pellitorine"
+  },
+  "5464452": {
+   "CID": 5464452,
+   "IUPACName": "(1R,9S,10S)-3-hydroxy-4,12-dimethoxy-17-methyl-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5,11-tetraen-13-one;hydrochloride",
+   "IsomericSMILES": "CN1CC[C@@]23CC(=O)C(=C[C@@H]2[C@@H]1CC4=C3C(=C(C=C4)OC)O)OC.Cl",
+   "MolecularWeight": 365.86,
+   "name": "sinomenine hydrochloride"
+  },
+  "54695756": {
+   "CID": 54695756,
+   "IUPACName": "4-hydroxy-6-methyl-3-(4-methylpentanoyl)pyran-2-one",
+   "IsomericSMILES": "CC1=CC(=C(C(=O)O1)C(=O)CCC(C)C)O",
+   "MolecularWeight": 224.26,
+   "name": "pogostone"
+  },
+  "5742590": {
+   "CID": 5742590,
+   "IUPACName": "(2R,3R,4S,5S,6R)-2-[[(3S,8S,9S,10R,13R,14S,17R)-17-[(2R,5R)-5-ethyl-6-methylheptan-2-yl]-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-yl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol",
+   "IsomericSMILES": "CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O)C)C)C(C)C",
+   "MolecularWeight": 576.86,
+   "name": "daucosterol"
+  },
+  "61041": {
+   "CID": 61041,
+   "IUPACName": "2,6,6-trimethylcyclohexa-1,3-diene-1-carbaldehyde",
+   "IsomericSMILES": "CC1=C(C(CC=C1)(C)C)C=O",
+   "MolecularWeight": 150.22,
+   "name": "safranal"
+  },
+  "6262": {
+   "CID": 6262,
+   "IUPACName": "(2S)-2,5-diaminopentanoic acid",
+   "IsomericSMILES": "C(C[C@@H](C(=O)O)N)CN",
+   "MolecularWeight": 132.16,
+   "name": "l-ornithine"
+  },
+  "637511": {
+   "CID": 637511,
+   "IUPACName": "(E)-3-phenylprop-2-enal",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/C=O",
+   "MolecularWeight": 132.16,
+   "name": "cinnamaldehyde"
+  },
+  "637563": {
+   "CID": 637563,
+   "IUPACName": "1-methoxy-4-[(E)-prop-1-enyl]benzene",
+   "IsomericSMILES": "C/C=C/C1=CC=C(C=C1)OC",
+   "MolecularWeight": 148.2,
+   "name": "anethole"
+  },
+  "638024": {
+   "CID": 638024,
+   "IUPACName": "(2E,4E)-5-(1,3-benzodioxol-5-yl)-1-piperidin-1-ylpenta-2,4-dien-1-one",
+   "IsomericSMILES": "C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3",
+   "MolecularWeight": 285.34,
+   "name": "piperine"
+  },
+  "6431015": {
+   "CID": 6431015,
+   "IUPACName": "(1S,2R,5S,7S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene",
+   "IsomericSMILES": "C[C@@H]1CC[C@@H]2[C@]13CC=C([C@H](C3)C2(C)C)C",
+   "MolecularWeight": 204.36,
+   "name": "alpha-cedrene"
+  },
+  "644177": {
+   "CID": 644177,
+   "IUPACName": "methyl (2S,4aR,6aR,7R,9S,10aS,10bR)-2-(furan-3-yl)-6a,10b-dimethyl-4,10-dioxo-9-propanoyloxy-2,4a,5,6,7,8,9,10a-octahydro-1H-benzo[f]isochromene-7-carboxylate",
+   "IsomericSMILES": "CCC(=O)O[C@H]1C[C@H]([C@@]2(CC[C@H]3C(=O)O[C@@H](C[C@@]3([C@H]2C1=O)C)C4=COC=C4)C)C(=O)OC",
+   "MolecularWeight": 446.5,
+   "name": "salvinorin a propionate"
+  },
+  "64945": {
+   "CID": 64945,
+   "IUPACName": "(1S,2R,4aS,6aR,6aS,6bR,8aR,10S,12aR,14bS)-10-hydroxy-1,2,6a,6b,9,9,12a-heptamethyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a-carboxylic acid",
+   "IsomericSMILES": "C[C@@H]1CC[C@@]2(CC[C@@]3(C(=CC[C@H]4[C@]3(CC[C@@H]5[C@@]4(CC[C@@H](C5(C)C)O)C)C)[C@@H]2[C@H]1C)C)C(=O)O",
+   "MolecularWeight": 456.71,
+   "name": "ursolic acid"
+  },
+  "650": {
+   "CID": 650,
+   "IUPACName": "butane-2,3-dione",
+   "IsomericSMILES": "CC(=O)C(=O)C",
+   "MolecularWeight": 86.09,
+   "name": "2,3-butanedione"
+  },
+  "65126": {
+   "CID": 65126,
+   "IUPACName": "(4aR,10aS)-5,6-dihydroxy-1,1-dimethyl-7-propan-2-yl-2,3,4,9,10,10a-hexahydrophenanthrene-4a-carboxylic acid",
+   "IsomericSMILES": "CC(C)C1=C(C(=C2C(=C1)CC[C@@H]3[C@@]2(CCCC3(C)C)C(=O)O)O)O",
+   "MolecularWeight": 332.44,
+   "name": "carnosic acid"
+  },
+  "6736": {
+   "CID": 6736,
+   "IUPACName": "3-methyl-1H-indole",
+   "IsomericSMILES": "CC1=CNC2=CC=CC=C12",
+   "MolecularWeight": 131.18,
+   "name": "3-methylindole"
+  },
+  "6758": {
+   "CID": 6758,
+   "IUPACName": "(1S,6R,13S)-16,17-dimethoxy-6-prop-1-en-2-yl-2,7,20-trioxapentacyclo[11.8.0.03,11.04,8.014,19]henicosa-3(11),4(8),9,14,16,18-hexaen-12-one",
+   "IsomericSMILES": "CC(=C)[C@H]1CC2=C(O1)C=CC3=C2O[C@@H]4COC5=CC(=C(C=C5[C@@H]4C3=O)OC)OC",
+   "MolecularWeight": 394.42,
+   "name": "rotenone"
+  },
+  "679": {
+   "CID": 679,
+   "IUPACName": "methylsulfinylmethane",
+   "IsomericSMILES": "CS(=O)C",
+   "MolecularWeight": 78.14,
+   "name": "dimethyl sulfoxide"
+  },
+  "7362": {
+   "CID": 7362,
+   "IUPACName": "furan-2-carbaldehyde",
+   "IsomericSMILES": "C1=COC(=C1)C=O",
+   "MolecularWeight": 96.08,
+   "name": "furfural"
+  },
+  "73659": {
+   "CID": 73659,
+   "IUPACName": "(4aS,6aR,6aS,6bR,8aR,10R,11R,12aR,14bS)-10,11-dihydroxy-2,2,6a,6b,9,9,12a-heptamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "IsomericSMILES": "C[C@@]12CC[C@@H]3[C@@]([C@H]1CC=C4[C@]2(CC[C@@]5([C@H]4CC(CC5)(C)C)C(=O)O)C)(C[C@H]([C@@H](C3(C)C)O)O)C",
+   "MolecularWeight": 472.71,
+   "name": "maslinic acid"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7460": {
+   "CID": 7460,
+   "IUPACName": "2-methyl-5-propan-2-ylcyclohexa-1,3-diene",
+   "IsomericSMILES": "CC1=CCC(C=C1)C(C)C",
+   "MolecularWeight": 136.24,
+   "name": "alpha-phellandrene"
+  },
+  "7478": {
+   "CID": 7478,
+   "IUPACName": "4-methoxybenzoic acid",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C(=O)O",
+   "MolecularWeight": 152.15,
+   "name": "4-methoxybenzoic acid"
+  },
+  "7519": {
+   "CID": 7519,
+   "IUPACName": "anisole",
+   "IsomericSMILES": "COC1=CC=CC=C1",
+   "MolecularWeight": 108.14,
+   "name": "anisole"
+  },
+  "7725": {
+   "CID": 7725,
+   "IUPACName": "4-methylbenzaldehyde",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C=O",
+   "MolecularWeight": 120.15,
+   "name": "p-tolualdehyde"
+  },
+  "8030": {
+   "CID": 8030,
+   "IUPACName": "thiophene",
+   "IsomericSMILES": "C1=CSC=C1",
+   "MolecularWeight": 84.14,
+   "name": "thiophene"
+  },
+  "8164": {
+   "CID": 8164,
+   "IUPACName": "octyl acetate",
+   "IsomericSMILES": "CCCCCCCCOC(=O)C",
+   "MolecularWeight": 172.27,
+   "name": "octyl acetate"
+  },
+  "8181": {
+   "CID": 8181,
+   "IUPACName": "methyl hexadecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCCCCCC(=O)OC",
+   "MolecularWeight": 270.46,
+   "name": "methyl palmitate"
+  },
+  "8405": {
+   "CID": 8405,
+   "IUPACName": "isoquinoline",
+   "IsomericSMILES": "C1=CC=C2C=NC=CC2=C1",
+   "MolecularWeight": 129.16,
+   "name": "isoquinoline"
+  },
+  "854026": {
+   "CID": 854026,
+   "IUPACName": "(1R,9R,13E)-1-amino-13-ethylidene-11-methyl-6-azatricyclo[7.3.1.02,7]trideca-2(7),3,10-trien-5-one",
+   "IsomericSMILES": "C/C=C/1\\[C@@H]2CC3=C([C@]1(CC(=C2)C)N)C=CC(=O)N3",
+   "MolecularWeight": 242.32,
+   "name": "huperzine a"
+  },
+  "8723": {
+   "CID": 8723,
+   "IUPACName": "2-methylbutan-1-ol",
+   "IsomericSMILES": "CCC(C)CO",
+   "MolecularWeight": 88.15,
+   "name": "2-methyl-1-butanol"
+  },
+  "87691": {
+   "CID": 87691,
+   "IUPACName": "methyl (1S,4aS,6S,7R,7aS)-6-hydroxy-7-methyl-1-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-1,4a,5,6,7,7a-hexahydrocyclopenta[c]pyran-4-carboxylate",
+   "IsomericSMILES": "C[C@H]1[C@H](C[C@H]2[C@@H]1[C@@H](OC=C2C(=O)OC)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O",
+   "MolecularWeight": 390.38,
+   "name": "loganin"
+  },
+  "8842": {
+   "CID": 8842,
+   "IUPACName": "3,7-dimethyloct-6-en-1-ol",
+   "IsomericSMILES": "CC(CCC=C(C)C)CCO",
+   "MolecularWeight": 156.27,
+   "name": "citronellol"
+  },
+  "957": {
+   "CID": 957,
+   "IUPACName": "octan-1-ol",
+   "IsomericSMILES": "CCCCCCCCO",
+   "MolecularWeight": 130.23,
+   "name": "1-octanol"
+  },
+  "9651": {
+   "CID": 9651,
+   "IUPACName": "(1S,12S,14R)-9-methoxy-4-methyl-11-oxa-4-azatetracyclo[8.6.1.01,12.06,17]heptadeca-6(17),7,9,15-tetraen-14-ol",
+   "IsomericSMILES": "CN1CC[C@@]23C=C[C@@H](C[C@@H]2OC4=C(C=CC(=C34)C1)OC)O",
+   "MolecularWeight": 287.36,
+   "name": "galanthamine"
+  },
+  "9750": {
+   "CID": 9750,
+   "IUPACName": "(2S)-2-amino-5-(carbamoylamino)pentanoic acid",
+   "IsomericSMILES": "C(C[C@@H](C(=O)O)N)CNC(=O)N",
+   "MolecularWeight": 175.19,
+   "name": "l-citrulline"
+  },
+  "9856730": {
+   "CID": 9856730,
+   "IUPACName": "2-nonyl-1H-quinolin-4-one",
+   "IsomericSMILES": "CCCCCCCCCC1=CC(=O)C2=CC=CC=C2N1",
+   "MolecularWeight": 271.4,
+   "name": "2-nonyl-1h-quinolin-4-one"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
