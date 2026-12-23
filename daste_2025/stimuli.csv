@@ -1,0 +1,17 @@
+Stimulus,CID,name,stim_type,concentration_pct_v_v,solvent,provider,source_names,source_iupac,source_smiles,source_pubchem_cid
+1,11747,"2,3-pentanedione",odor,0.001,mineral oil,Sigma,"2,3-Pentanedione","pentane-2,3-dione",CCC(=O)C(=O)C,11747
+2,32594,2-isobutyl-3-methoxypyrazine,odor,0.01,mineral oil,Sigma,2-Isobutyl-3-methoxypyrazine|2-isobutyl-3-methoxypyrazine,2-methoxy-3-(2-methylpropyl)pyrazine,CC(C)CC1=NC=CN=C1OC,32594
+3,7410,acetophenone,odor,0.001,mineral oil,Sigma,Acetophenone,1-phenylethanone,CC(=O)C1=CC=CC=C1,7410
+4,7410,acetophenone,odor,0.01,mineral oil,Sigma,Acetophenone|acetophenone,1-phenylethanone,CC(=O)C1=CC=CC=C1,7410
+5,7410,acetophenone,odor,0.1,mineral oil,Sigma,Acetophenone,1-phenylethanone,CC(=O)C1=CC=CC=C1,7410
+6,8060,amylamine,odor,0.01,mineral oil,Sigma,Amylamine|Amylamine (Pentylamine)|amylamine (pentylamine),pentan-1-amine,CCCCCN,8060
+7,638014,beta-ionone,odor,0.1,mineral oil,Sigma,β-Ionone,"(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",CC1=C(C(CCC1)(C)C)C=CC(=O)C,638014
+8,31272,butyl acetate,odor,0.001,mineral oil,Sigma,Butyl Acetate,butyl acetate,CCCCOC(=O)C,31272
+9,31272,butyl acetate,odor,0.01,mineral oil,Sigma,Butyl Acetate|butyl acetate,butyl acetate,CCCCOC(=O)C,31272
+10,31272,butyl acetate,odor,0.1,mineral oil,Sigma,Butyl Acetate,butyl acetate,CCCCOC(=O)C,31272
+11,31265,ethyl hexanoate,odor,0.001,mineral oil,Sigma,Ethyl Hexanoate,ethyl hexanoate,CCCCCC(=O)OCC,31265
+12,31265,ethyl hexanoate,odor,0.01,mineral oil,Sigma,Ethyl Hexanoate|Ethyl hexanoate,ethyl hexanoate,CCCCCC(=O)OCC,31265
+13,31265,ethyl hexanoate,odor,0.1,mineral oil,Sigma,Ethyl Hexanoate,ethyl hexanoate,CCCCCC(=O)OCC,31265
+14,7991,valeric acid,odor,0.001,mineral oil,Sigma,Valeric Acid,pentanoic acid,CCCCC(=O)O,7991
+15,,air,control,,,,Air,,,
+16,,mineral oil,control,,,,Mineral Oil,,,
