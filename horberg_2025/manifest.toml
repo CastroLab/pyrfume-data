@@ -1,0 +1,37 @@
+# Manifest for Hörberg et al., 2025: top-20 free-naming misnamings per odor, Sniffin' TOM, SNAC-K older adults (n=2,479)
+[source]
+doi = "10.1093/chemse/bjaf049"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603616/"
+title = "Free odor identification engages domain-general cognitive abilities in old adults"
+authors = "T Hörberg, JK Olofsson, R Raj, EJ Laukka, M Larsson"
+year = 2025
+tags = "human;identification;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603616/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Content: Supplementary Table 1 ('The 20 most frequent misnamings of each odor') of the CC-BY-4.0 article, i.e. the most frequent incorrect free-naming responses and their counts for each of the 16 Sniffin' TOM odors, from 2,479 older adults (58-102 y) of the SNAC-K cohort, Stockholm. Plus article Table 1 (target and the three cued-identification distractor labels per odor) as stimulus metadata. \
+Participant-level SNAC-K data are NOT public ('available from the Swedish National Study on Aging and Care in Kungsholmen database committee upon reasonable request') and are not included. \
+Labels are the authors' English translations ('All labels are translated from their Swedish originals'), kept exactly as printed, including Swedish loan words (curator's glosses, not from the source: 'fermented baltic herring' = surströmming, 'vademecum' = a Swedish oral-care brand, 'farin' = brown sugar; spelling 'moth repellant' as printed). Counts are numbers of misnaming responses; omissions and correct answers are not in this table. Ties are kept in printed order. \
+The petrol pen is called 'gasoline' in Supplementary Table 1 and 'Petrol' in Table 1; Stimulus IDs follow Table 1 (lowercase), raw names from both tables are kept. Stimuli are Sniffin' Sticks pens (no CIDs; 16 unresolved). \
+The supplement PDF was obtained from the Europe PMC supplementaryFiles zip for PMC12603616 (the transfer was cut off after the PDF entry; the PDF was recovered from its complete deflate stream and its CRC-32 672732450 and size 2,192,673 bytes match the zip data descriptor)."""
+
+[raw]
+"bjaf049_supplementary_data.pdf" = "Supplementary data PDF of the article, unchanged (sha256 f61ba4ed1c24efdaf9bb23c7d14c261888072854cbf1d2c06f1637e907d6e8e2); Supplementary Table 1 on pages 1-3"
+"PMC12603616.xml" = "JATS full text of the article from Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12603616/fullTextXML), unchanged; Table 1 (id bjaf049-T1) gives targets and distractors"
+
+[processed]
+"stimuli.csv" = "16 odors: Stimulus (Table 1 target, lowercase), name, raw_name_table1, raw_name_supp_table1, stimulus_type, cued_distractor_1..3 (cued-identification alternatives, lowercase)"
+"behavior_1.csv" = "Long form (320 rows): Stimulus, rank (1-20, printed order), misnaming (English label as printed), n_responses (count of free-naming responses with that label)"
+
+[code]
+"main.py" = "Processing workflow: parses Supplementary Table 1 from PDF word coordinates (pdfplumber) and Table 1 from the XML; offline, no PubChem"
+"qc.py" = "QC checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 16
+n_molecules = 0
+n_rows = 320
+unresolved_stimuli = 16
+notes = "All 16 stimuli are Sniffin' Sticks odor pens without a CID"
