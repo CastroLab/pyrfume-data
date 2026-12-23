@@ -1,0 +1,431 @@
+{
+ "archive": "kehl_2024",
+ "checks": [
+  {
+   "check": "n_stimuli (15 odours + 1 control)",
+   "expected": 16,
+   "observed": 16,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "odor_names.mat names (concatenated) == stimuli.name in order (liquorice/licorice spelling)",
+   "expected": "orangeneutralcinnamonpeppermintbananalemonlicoriceturpentinegarliccoffeeappleclovepineappleroseanisefish",
+   "observed": "orangeneutralcinnamonpeppermintbananalemonlicoriceturpentinegarliccoffeeappleclovepineappleroseanisefish",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_participants",
+   "expected": 17,
+   "observed": 17,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_sessions in behavior",
+   "expected": 27,
+   "observed": 27,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_units",
+   "expected": 2416,
+   "observed": 2416,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_units amygdala",
+   "expected": 622,
+   "observed": 622,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_units entorhinal cortex",
+   "expected": 464,
+   "observed": 464,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_units hippocampus",
+   "expected": 634,
+   "observed": 634,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_units parahippocampal cortex",
+   "expected": 419,
+   "observed": 419,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_units piriform cortex",
+   "expected": 277,
+   "observed": 277,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology rows = 2416 units x 128 trials",
+   "expected": 309248,
+   "observed": 309248,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "behavior rows = 27 x 16 - 1 (session 1 had no control)",
+   "expected": 431,
+   "observed": 431,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "liked_pct_0_100 mean +- sem (paper 64.8 +- 2.0)",
+   "expected": [
+    64.8,
+    2.0
+   ],
+   "observed": [
+    64.8,
+    2.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "correct_identification_pct_0_100 mean +- sem (paper 74.1 +- 1.5)",
+   "expected": [
+    74.1,
+    1.5
+   ],
+   "observed": [
+    74.1,
+    1.5
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "liked_pct_0_100 in 0..100 and multiple of 25",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "correct_identification_pct_0_100 in 0..100 and multiple of 25",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "every cycle of every unit holds stimuli 1..16 once",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "distinct trial orders (paper: 27 sessions)",
+   "expected": 27,
+   "observed": 27,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sessions per participant sum",
+   "expected": 27,
+   "observed": 27,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "spike counts non-negative integers",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "firing_rate_Hz == spike_count_0_2s / 2",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "spot checks (16 random rows vs raw)",
+   "expected": 16,
+   "observed": 16,
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "spot_checks": [
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 14,
+    "Subject": "P09",
+    "session": 11,
+    "liked_pct_0_100": 100.0,
+    "correct_identification_pct_0_100": 100.0
+   },
+   "raw": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 2,
+    "Subject": "P06",
+    "session": 7,
+    "liked_pct_0_100": 25.0,
+    "correct_identification_pct_0_100": 50.0
+   },
+   "raw": [
+    25.0,
+    50.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 1,
+    "Subject": "P07",
+    "session": 8,
+    "liked_pct_0_100": 0.0,
+    "correct_identification_pct_0_100": 100.0
+   },
+   "raw": [
+    0.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 9,
+    "Subject": "P03",
+    "session": 3,
+    "liked_pct_0_100": 50.0,
+    "correct_identification_pct_0_100": 100.0
+   },
+   "raw": [
+    50.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 5,
+    "Subject": "P16",
+    "session": 25,
+    "liked_pct_0_100": 100.0,
+    "correct_identification_pct_0_100": 100.0
+   },
+   "raw": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 5,
+    "Subject": "P07",
+    "session": 9,
+    "liked_pct_0_100": 100.0,
+    "correct_identification_pct_0_100": 75.0
+   },
+   "raw": [
+    100.0,
+    75.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 1,
+    "Subject": "P13",
+    "session": 18,
+    "liked_pct_0_100": 100.0,
+    "correct_identification_pct_0_100": 100.0
+   },
+   "raw": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "row": {
+    "Stimulus": 11,
+    "Subject": "P02",
+    "session": 2,
+    "liked_pct_0_100": 100.0,
+    "correct_identification_pct_0_100": 100.0
+   },
+   "raw": [
+    100.0,
+    100.0
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 14,
+    "Subject": "Hp_0267",
+    "trial": 96,
+    "presentation_cycle": 6,
+    "task_phase": "identification",
+    "spike_count_0_2s": 0,
+    "firing_rate_Hz": 0.0
+   },
+   "raw": {
+    "binned_value": 0.0,
+    "odorID": 14
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 8,
+    "Subject": "Hp_0442",
+    "trial": 69,
+    "presentation_cycle": 5,
+    "task_phase": "identification",
+    "spike_count_0_2s": 0,
+    "firing_rate_Hz": 0.0
+   },
+   "raw": {
+    "binned_value": 0.0,
+    "odorID": 8
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 8,
+    "Subject": "PHC_0263",
+    "trial": 15,
+    "presentation_cycle": 1,
+    "task_phase": "rating",
+    "spike_count_0_2s": 0,
+    "firing_rate_Hz": 0.0
+   },
+   "raw": {
+    "binned_value": 0.0,
+    "odorID": 8
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 16,
+    "Subject": "Hp_0535",
+    "trial": 108,
+    "presentation_cycle": 7,
+    "task_phase": "identification",
+    "spike_count_0_2s": 2,
+    "firing_rate_Hz": 1.0
+   },
+   "raw": {
+    "binned_value": 0.001,
+    "odorID": 16
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 13,
+    "Subject": "PC_0252",
+    "trial": 13,
+    "presentation_cycle": 1,
+    "task_phase": "rating",
+    "spike_count_0_2s": 14,
+    "firing_rate_Hz": 7.0
+   },
+   "raw": {
+    "binned_value": 0.007,
+    "odorID": 13
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 5,
+    "Subject": "EC_0049",
+    "trial": 9,
+    "presentation_cycle": 1,
+    "task_phase": "rating",
+    "spike_count_0_2s": 5,
+    "firing_rate_Hz": 2.5
+   },
+   "raw": {
+    "binned_value": 0.0025,
+    "odorID": 5
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 5,
+    "Subject": "Hp_0228",
+    "trial": 49,
+    "presentation_cycle": 4,
+    "task_phase": "rating",
+    "spike_count_0_2s": 8,
+    "firing_rate_Hz": 4.0
+   },
+   "raw": {
+    "binned_value": 0.004,
+    "odorID": 5
+   },
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 1,
+    "Subject": "PC_0043",
+    "trial": 55,
+    "presentation_cycle": 4,
+    "task_phase": "rating",
+    "spike_count_0_2s": 1,
+    "firing_rate_Hz": 0.5
+   },
+   "raw": {
+    "binned_value": 0.0005,
+    "odorID": 1
+   },
+   "pass": true
+  }
+ ],
+ "n_pass": 22,
+ "n_checks": 22
+}

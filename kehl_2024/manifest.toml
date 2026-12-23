@@ -1,0 +1,48 @@
+# Manifest for Kehl et al., 2024: like/dislike and identification of 16 Sniffin' Sticks pens, with trial-level single-unit spike counts from human piriform cortex and MTL
+[source]
+doi = "10.1038/s41586-024-08016-5"
+url = "https://github.com/marcelkehl/HumanOdorRepresentations"
+title = "Single-neuron representations of odours in the human brain"
+authors = "MS Kehl, S Mackay, K Ohla, M Schneider, V Borger, R Surges, M Spehr, F Mormann"
+year = 2024
+tags = "human;pleasantness;identification;electrophysiology;piriform;naturalProducts;academic"
+license = "MIT"
+license_url = "https://raw.githubusercontent.com/marcelkehl/HumanOdorRepresentations/main/LICENSE"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data are the figure-source files of the authors' GitHub repository (commit 50ff090700577950d47e0fafd61a75f448764bd8, downloaded as a codeload zip on 2026-12-23). The repository README says it "contains codes and data associated with the paper" and "This project is licensed under the terms of the MIT License"; the LICENSE file is MIT (Copyright (c) 2024 Marcel S. Kehl). The paper (Nature 2024, CC BY 4.0) points to this repository in its Data availability statement.
+Participants: 17 patients with epilepsy implanted with depth electrodes (27 recording sessions). Stimuli: 15 Sniffin' Sticks Identification-16 pens (Burghart) plus a blank odourless pen replacing the leather pen (control in 26 of 27 sessions; session 1 had no control). Each stimulus was presented 8 times in 8 pseudorandom cycles. Cycles 1-4: like/dislike rating. Cycles 5-8: four-alternative identification (paper Fig. 1e legend).
+behavior_1.csv: per session x stimulus, the percentage of the 4 rating presentations rated 'liked' and the percentage of the 4 identification presentations identified correctly (values in steps of 25). The source releases only these per-session percentages, not trial-level responses. Subject = participant, mapped from participant_id.mat, which has one entry per session. ASSUMPTION: its 27 entries are in the same session order as the rows of Fig-1-f-behavior.mat. The source code does not use participant_id.mat, so this order is not documented. The session-1 control cell (no control presented) is dropped.
+physiology_1.csv: trial-level spike counts of all 2,416 recorded units (paper: 622 amygdala, 464 EC, 634 hippocampus, 419 PHC, 277 PC) in the [0, 2 s] window after odour onset. The source file is the Neural Decoding Toolbox input; its binned_data value is the mean of a 1-ms raster over 2000 ms, so spike_count = value x 2000 (integral, checked), and firing_rate_Hz = count / 2. 'trial' is the position in the source's 128-trial vector. Each consecutive block of 16 holds every stimulus exactly once, which matches the 8 presentation cycles, so trial order is taken as presentation order. task_phase is derived from the cycle number following the Fig. 1e legend. Subject = unit (region abbreviation + index within the source file). The source does not give each unit's participant or session. trial_sequence_id groups units that share an identical trial order. There are 27 distinct orders, which matches the 27 sessions, but they are not linked to the session numbers in behavior_1.csv.
+Not ingested: Fig-4-e 'valence' values (reference valence ratings from a previous publication, ref. 39 of the paper, not this study's data; the file is used only for the stimulus names); figure-specific derived files (decoding results, PSTHs, single-example rasters, respiration traces). These stay in the GitHub repository, which is not a durable archive, so they are not listed as remote files.
+No stimulus maps to a PubChem CID: the pens are named by odour only (16 unresolved stimuli, by design), so stimuli.csv has no CID column and there is no molecules.csv. Stimulus names come from Fig-4-e odor_info.names. odor_names.mat spells stimulus 7 'licorice' where Fig-4-e has 'Liquorice'; this archive keeps 'liquorice'."""
+
+[raw]
+"Fig-1-f-behavior.mat" = "Repository Data/Fig-1-f-behavior.mat: stim_liked_percent, stim_correct_percent (27 sessions x 16 stimuli)"
+"Fig-2-b-binned-PC.mat" = "Repository Data/: binned [0,2 s] spiking, 277 piriform-cortex units x 128 trials, with odorID labels"
+"Fig-2-b-binned-Am.mat" = "Repository Data/: binned [0,2 s] spiking, 622 amygdala units x 128 trials, with odorID labels"
+"Fig-2-b-binned-EC.mat" = "Repository Data/: binned [0,2 s] spiking, 464 entorhinal-cortex units x 128 trials, with odorID labels"
+"Fig-2-b-binned-Hp.mat" = "Repository Data/: binned [0,2 s] spiking, 634 hippocampus units x 128 trials, with odorID labels"
+"Fig-2-b-binned-PHC.mat" = "Repository Data/: binned [0,2 s] spiking, 419 parahippocampal-cortex units x 128 trials, with odorID labels"
+"Fig-4-e-amygdala-corr-valence.mat" = "Repository Data/: odor_info.names gives the 16 stimulus names in column order (also amygdala mean z-scored responses and reference valence, not ingested)"
+"odor_names.mat" = "Repository Data/odor_names.mat: the same 16 names as a MATLAB string object (cross-check in qc.py)"
+"participant_id.mat" = "Repository Data/participant_id.mat (MATLAB v7.3): participant number for each of the 27 sessions"
+"source_README.md" = "Repository README.md (states that the repository contains codes and data under the MIT License)"
+
+[processed]
+"stimuli.csv" = "16 stimuli: Stimulus = source odor index 1-16 (column order / odorID); name, source_name, product, odorless_control; no CID column (pens named by odour only)"
+"subjects.csv" = "Subject: 17 participants (P01-P17, subject_type=participant) and 2,416 units (subject_type=unit) with region, region_abbr, source_region_idx, source_unit_index, trial_sequence_id"
+"behavior_1.csv" = "Long form, one row per stimulus x session (431 rows): Stimulus, Subject (participant), session, liked_pct_0_100, correct_identification_pct_0_100"
+"physiology_1.csv" = "Long form, one row per unit x trial (309,248 rows): Stimulus, Subject (unit), trial (1-128), presentation_cycle (1-8), task_phase (rating|identification), spike_count_0_2s, firing_rate_Hz"
+
+[code]
+"main.py" = "Processing workflow (raw .mat -> processed CSVs; needs scipy and h5py)"
+"qc.py" = "QC checks against the paper and the raw files; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 16
+n_molecules = 0
+n_rows = 312128
+unresolved_stimuli = 16
+notes = "All 16 stimuli are Sniffin' Sticks pens or a blank pen, named by odour only; no CIDs by design"
