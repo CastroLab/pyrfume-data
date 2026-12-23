@@ -1,0 +1,15 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+240,106.12,C1=CC=C(C=C1)C=O,benzaldehyde,benzaldehyde
+3314,164.2,COC1=C(C=CC(=C1)CC=C)O,2-methoxy-4-prop-2-enylphenol,eugenol
+4133,152.15,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,methyl salicylate
+6054,122.17,C1=CC=C(C=C1)CCO,2-phenylethanol,2-phenylethanol
+6184,100.16,CCCCCC=O,hexanal,hexanal
+7410,120.15,CC(=O)C1=CC=CC=C1,1-phenylethanone,acetophenone
+7762,116.16,CCCC(=O)OCC,ethyl butanoate,ethyl butyrate
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8103,102.18,CCCCCCO,hexan-1-ol,1-hexanol
+8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
+16724,150.22,CC1=CC[C@@H](CC1=O)C(=C)C,(5S)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,d-carvone
+64805,192.21,CC(CC1=CC2=C(C=C1)OCO2)C=O,"3-(1,3-benzodioxol-5-yl)-2-methylpropanal",helional
+439570,150.22,CC1=CC[C@H](CC1=O)C(=C)C,(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,(-)-carvone
+638011,152.24,CC(=CCC/C(=C/C=O)/C)C,"(2E)-3,7-dimethylocta-2,6-dienal",citral
