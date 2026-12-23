@@ -1,0 +1,38 @@
+# Manifest for Gilbert & DiVerdi, 2018: consumer CATA odor descriptors (48) and potency/interest/price ratings for 13 retail Cannabis flower samples, 61 subjects
+[source]
+doi = "10.1371/journal.pone.0192247"
+url = "https://doi.org/10.6084/m9.figshare.5855946"
+title = "Consumer perceptions of strain differences in Cannabis aroma"
+authors = "AN Gilbert, JA DiVerdi"
+year = 2018
+tags = "human;odorCharacter;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC5798829/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """S1 Table of the PLoS ONE article (CC-BY-4.0: "This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited."), downloaded from the PLOS figshare collection (ndownloader file 10395804). \
+Stimuli: 13 retail dried-flower samples of 11 strains (G13 and Durban Poison bought twice, labelled -1/-2), identified by the paper's 3-digit sample codes; natural products, no CIDs (THC/terpene chemistry is not in S1 Table). The paper's 'Durban Poison vendor 1/2' are the coding key's 'Durban Poison - 1/- 2'. \
+behavior_1.csv is the wide CATA block of 'sample ratings' melted to long form (48 descriptors x 793 evaluations); descriptor names are lowercased, with the original in raw_descriptor. 'POTENCY' and 'INTEREST' were rated on 11-point scales (0 = not potent / not interested at all, 10 = extremely), 'PRICE' on 11 values from 2 to 22 USD per gram in 2-dollar steps (paper Methods). \
+Subjects: the source's sequence number (1-61) is the Subject ID; the source's random 6-digit subject ID number stays only in the raw file. Age (years), sex and whether the subject had bought / used cannabis are as released by the source. \
+Paper reconciliation in qc_report.json: all counts match; one small difference: 72 evaluations with >= 10 descriptors vs '71' in the text."""
+
+[raw]
+"S1 Table.xlsx" = "S1 Table of the article, exact file from PLOS/figshare (sheets: coding key, sample ratings, subject demographics)"
+
+[processed]
+"stimuli.csv" = "13 samples: Stimulus (3-digit sample code), sample_label (as in the coding key), strain, stimulus_type"
+"subjects.csv" = "61 subjects: Subject (sequence number), age_years, sex, has_bought_cannabis, has_used_cannabis"
+"behavior_1.csv" = "CATA odor descriptors, long form (38,064 rows): Stimulus, Subject, descriptor (48, lowercase), present (True/False), raw_descriptor"
+"behavior_2.csv" = "Per evaluation (793): Stimulus, Subject, potency_0_10, interest_0_10, expected_price_usd_per_g (2-22)"
+
+[code]
+"main.py" = "Processing workflow (offline, no PubChem)"
+"qc.py" = "Paper reconciliation and spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 13
+n_molecules = 0
+n_rows = 38857
+unresolved_stimuli = 13
+notes = "Stimuli are Cannabis flower samples (natural products) without CIDs."
