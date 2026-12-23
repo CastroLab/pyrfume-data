@@ -1,0 +1,169 @@
+Stimulus,CID,Mixture,name,concentration_ethylene_ppm,concentration_co_ppm,concentration_methane_ppm,solvent,n_steps,total_duration_s,series
+air,,,air (no analyte),0.0,0.0,0.0,air,191,26248.74,ethylene_co;ethylene_methane
+ethylene_6.67ppm,6325,,ethylene,6.67,0.0,0.0,air,32,3953.0,ethylene_co;ethylene_methane
+ethylene_8.33ppm,6325,,ethylene,8.33,0.0,0.0,air,37,3942.0,ethylene_co;ethylene_methane
+ethylene_10ppm,6325,,ethylene,10.0,0.0,0.0,air,54,6011.01,ethylene_co;ethylene_methane
+ethylene_11.67ppm,6325,,ethylene,11.67,0.0,0.0,air,14,1576.0,ethylene_co;ethylene_methane
+ethylene_13.33ppm,6325,,ethylene,13.33,0.0,0.0,air,7,585.0,ethylene_co;ethylene_methane
+ethylene_15ppm,6325,,ethylene,15.0,0.0,0.0,air,8,871.0,ethylene_co;ethylene_methane
+ethylene_16.67ppm,6325,,ethylene,16.67,0.0,0.0,air,30,3052.0,ethylene_co;ethylene_methane
+ethylene_18.33ppm,6325,,ethylene,18.33,0.0,0.0,air,14,1250.0,ethylene_co;ethylene_methane
+ethylene_20ppm,6325,,ethylene,20.0,0.0,0.0,air,4,323.0,ethylene_co;ethylene_methane
+methane_66.67ppm,297,,methane,0.0,0.0,66.67,air,2,607.0,ethylene_methane
+methane_66.67ppm+ethylene_8.33ppm,,methane_66.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,66.67,air,3,321.0,ethylene_methane
+methane_70ppm,297,,methane,0.0,0.0,70.0,air,1,104.0,ethylene_methane
+methane_73.33ppm,297,,methane,0.0,0.0,73.33,air,5,1009.0,ethylene_methane
+methane_73.33ppm+ethylene_6.67ppm,,methane_73.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,73.33,air,2,231.0,ethylene_methane
+methane_73.33ppm+ethylene_8.33ppm,,methane_73.33ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,73.33,air,2,319.99,ethylene_methane
+methane_73.33ppm+ethylene_10ppm,,methane_73.33ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,73.33,air,3,361.0,ethylene_methane
+methane_73.33ppm+ethylene_11.67ppm,,methane_73.33ppm+ethylene_11.67ppm,ethylene + methane,11.67,0.0,73.33,air,1,84.0,ethylene_methane
+methane_76.67ppm,297,,methane,0.0,0.0,76.67,air,1,17.0,ethylene_methane
+methane_76.67ppm+ethylene_6.67ppm,,methane_76.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,76.67,air,1,79.0,ethylene_methane
+methane_80ppm+ethylene_8.33ppm,,methane_80ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,80.0,air,1,10.0,ethylene_methane
+methane_80ppm+ethylene_10ppm,,methane_80ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,80.0,air,1,83.0,ethylene_methane
+methane_83.33ppm,297,,methane,0.0,0.0,83.33,air,4,1059.0,ethylene_methane
+methane_83.33ppm+ethylene_6.67ppm,,methane_83.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,83.33,air,2,225.0,ethylene_methane
+methane_83.33ppm+ethylene_8.33ppm,,methane_83.33ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,83.33,air,3,307.0,ethylene_methane
+methane_83.33ppm+ethylene_10ppm,,methane_83.33ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,83.33,air,3,470.0,ethylene_methane
+methane_86.67ppm+ethylene_6.67ppm,,methane_86.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,86.67,air,1,84.0,ethylene_methane
+methane_86.67ppm+ethylene_8.33ppm,,methane_86.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,86.67,air,2,120.01,ethylene_methane
+methane_86.67ppm+ethylene_10ppm,,methane_86.67ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,86.67,air,1,101.0,ethylene_methane
+methane_90ppm,297,,methane,0.0,0.0,90.0,air,1,118.0,ethylene_methane
+methane_90ppm+ethylene_10ppm,,methane_90ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,90.0,air,1,80.0,ethylene_methane
+methane_93.33ppm,297,,methane,0.0,0.0,93.33,air,1,112.0,ethylene_methane
+methane_93.33ppm+ethylene_8.33ppm,,methane_93.33ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,93.33,air,1,108.0,ethylene_methane
+methane_96.67ppm+ethylene_6.67ppm,,methane_96.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,96.67,air,1,110.0,ethylene_methane
+methane_100ppm,297,,methane,0.0,0.0,100.0,air,6,1035.0,ethylene_methane
+methane_100ppm+ethylene_6.67ppm,,methane_100ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,100.0,air,3,321.0,ethylene_methane
+methane_100ppm+ethylene_8.33ppm,,methane_100ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,100.0,air,2,294.0,ethylene_methane
+methane_100ppm+ethylene_10ppm,,methane_100ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,100.0,air,5,574.0,ethylene_methane
+methane_100ppm+ethylene_11.67ppm,,methane_100ppm+ethylene_11.67ppm,ethylene + methane,11.67,0.0,100.0,air,1,111.0,ethylene_methane
+methane_103.33ppm,297,,methane,0.0,0.0,103.33,air,1,104.0,ethylene_methane
+methane_103.33ppm+ethylene_10ppm,,methane_103.33ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,103.33,air,1,85.0,ethylene_methane
+methane_106.67ppm,297,,methane,0.0,0.0,106.67,air,2,456.0,ethylene_methane
+methane_106.67ppm+ethylene_6.67ppm,,methane_106.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,106.67,air,1,94.0,ethylene_methane
+methane_106.67ppm+ethylene_8.33ppm,,methane_106.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,106.67,air,1,106.0,ethylene_methane
+methane_106.67ppm+ethylene_10ppm,,methane_106.67ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,106.67,air,1,13.0,ethylene_methane
+methane_106.67ppm+ethylene_11.67ppm,,methane_106.67ppm+ethylene_11.67ppm,ethylene + methane,11.67,0.0,106.67,air,2,300.0,ethylene_methane
+methane_110ppm+ethylene_10ppm,,methane_110ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,110.0,air,1,87.0,ethylene_methane
+methane_113.33ppm,297,,methane,0.0,0.0,113.33,air,1,98.0,ethylene_methane
+methane_113.33ppm+ethylene_6.67ppm,,methane_113.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,113.33,air,1,117.0,ethylene_methane
+methane_113.33ppm+ethylene_8.33ppm,,methane_113.33ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,113.33,air,1,106.0,ethylene_methane
+methane_116.67ppm+ethylene_6.67ppm,,methane_116.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,116.67,air,1,62.0,ethylene_methane
+methane_116.67ppm+ethylene_8.33ppm,,methane_116.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,116.67,air,1,96.0,ethylene_methane
+methane_116.67ppm+ethylene_18.33ppm,,methane_116.67ppm+ethylene_18.33ppm,ethylene + methane,18.33,0.0,116.67,air,1,50.0,ethylene_methane
+methane_120ppm,297,,methane,0.0,0.0,120.0,air,1,41.0,ethylene_methane
+methane_120ppm+ethylene_6.67ppm,,methane_120ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,120.0,air,1,50.0,ethylene_methane
+methane_120ppm+ethylene_8.33ppm,,methane_120ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,120.0,air,1,99.0,ethylene_methane
+methane_123.33ppm,297,,methane,0.0,0.0,123.33,air,1,4.0,ethylene_methane
+methane_123.33ppm+ethylene_6.67ppm,,methane_123.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,123.33,air,1,86.0,ethylene_methane
+methane_123.33ppm+ethylene_10ppm,,methane_123.33ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,123.33,air,1,5.0,ethylene_methane
+methane_123.33ppm+ethylene_18.33ppm,,methane_123.33ppm+ethylene_18.33ppm,ethylene + methane,18.33,0.0,123.33,air,1,90.0,ethylene_methane
+methane_130ppm+ethylene_6.67ppm,,methane_130ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,130.0,air,1,102.0,ethylene_methane
+methane_133.33ppm,297,,methane,0.0,0.0,133.33,air,10,997.0,ethylene_methane
+methane_133.33ppm+ethylene_6.67ppm,,methane_133.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,133.33,air,1,114.0,ethylene_methane
+methane_136.67ppm,297,,methane,0.0,0.0,136.67,air,2,535.0,ethylene_methane
+methane_136.67ppm+ethylene_6.67ppm,,methane_136.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,136.67,air,2,174.0,ethylene_methane
+methane_136.67ppm+ethylene_8.33ppm,,methane_136.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,136.67,air,2,189.0,ethylene_methane
+methane_136.67ppm+ethylene_10ppm,,methane_136.67ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,136.67,air,2,180.0,ethylene_methane
+methane_143.33ppm,297,,methane,0.0,0.0,143.33,air,1,110.0,ethylene_methane
+methane_143.33ppm+ethylene_6.67ppm,,methane_143.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,143.33,air,1,96.0,ethylene_methane
+methane_143.33ppm+ethylene_10ppm,,methane_143.33ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,143.33,air,1,89.0,ethylene_methane
+methane_146.67ppm+ethylene_8.33ppm,,methane_146.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,146.67,air,1,85.0,ethylene_methane
+methane_150ppm+ethylene_6.67ppm,,methane_150ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,150.0,air,3,294.0,ethylene_methane
+methane_150ppm+ethylene_8.33ppm,,methane_150ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,150.0,air,1,104.0,ethylene_methane
+methane_153.33ppm+ethylene_6.67ppm,,methane_153.33ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,153.33,air,2,204.0,ethylene_methane
+methane_156.67ppm+ethylene_8.33ppm,,methane_156.67ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,156.67,air,1,91.0,ethylene_methane
+methane_160ppm+ethylene_6.67ppm,,methane_160ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,160.0,air,1,107.0,ethylene_methane
+methane_163.33ppm+ethylene_8.33ppm,,methane_163.33ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,163.33,air,1,103.0,ethylene_methane
+methane_163.33ppm+ethylene_10ppm,,methane_163.33ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,163.33,air,1,95.0,ethylene_methane
+methane_166.67ppm+ethylene_6.67ppm,,methane_166.67ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,166.67,air,1,100.99,ethylene_methane
+methane_166.67ppm+ethylene_10ppm,,methane_166.67ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,166.67,air,1,92.0,ethylene_methane
+methane_170ppm,297,,methane,0.0,0.0,170.0,air,1,2.0,ethylene_methane
+methane_170ppm+ethylene_6.67ppm,,methane_170ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,170.0,air,1,111.0,ethylene_methane
+methane_170ppm+ethylene_8.33ppm,,methane_170ppm+ethylene_8.33ppm,ethylene + methane,8.33,0.0,170.0,air,2,167.0,ethylene_methane
+methane_176.67ppm,297,,methane,0.0,0.0,176.67,air,1,97.0,ethylene_methane
+methane_180ppm,297,,methane,0.0,0.0,180.0,air,1,72.0,ethylene_methane
+methane_180ppm+ethylene_6.67ppm,,methane_180ppm+ethylene_6.67ppm,ethylene + methane,6.67,0.0,180.0,air,1,47.0,ethylene_methane
+methane_183.33ppm,297,,methane,0.0,0.0,183.33,air,8,800.0,ethylene_methane
+methane_206.67ppm,297,,methane,0.0,0.0,206.67,air,1,92.0,ethylene_methane
+methane_206.67ppm+ethylene_11.67ppm,,methane_206.67ppm+ethylene_11.67ppm,ethylene + methane,11.67,0.0,206.67,air,1,25.0,ethylene_methane
+methane_216.67ppm,297,,methane,0.0,0.0,216.67,air,1,120.0,ethylene_methane
+methane_220ppm,297,,methane,0.0,0.0,220.0,air,1,42.0,ethylene_methane
+methane_220ppm+ethylene_10ppm,,methane_220ppm+ethylene_10ppm,ethylene + methane,10.0,0.0,220.0,air,1,76.0,ethylene_methane
+methane_233.33ppm,297,,methane,0.0,0.0,233.33,air,9,904.0,ethylene_methane
+methane_240ppm,297,,methane,0.0,0.0,240.0,air,1,119.0,ethylene_methane
+methane_243.33ppm,297,,methane,0.0,0.0,243.33,air,1,100.0,ethylene_methane
+methane_250ppm,297,,methane,0.0,0.0,250.0,air,1,115.0,ethylene_methane
+methane_260ppm,297,,methane,0.0,0.0,260.0,air,1,106.0,ethylene_methane
+methane_273.33ppm,297,,methane,0.0,0.0,273.33,air,1,102.0,ethylene_methane
+methane_276.67ppm,297,,methane,0.0,0.0,276.67,air,1,86.0,ethylene_methane
+methane_280ppm,297,,methane,0.0,0.0,280.0,air,1,92.0,ethylene_methane
+methane_283.33ppm,297,,methane,0.0,0.0,283.33,air,1,99.0,ethylene_methane
+methane_286.67ppm,297,,methane,0.0,0.0,286.67,air,2,227.0,ethylene_methane
+methane_290ppm,297,,methane,0.0,0.0,290.0,air,1,104.0,ethylene_methane
+methane_293.33ppm,297,,methane,0.0,0.0,293.33,air,1,114.0,ethylene_methane
+methane_296.67ppm,297,,methane,0.0,0.0,296.67,air,2,213.0,ethylene_methane
+co_200ppm,281,,carbon monoxide,0.0,200.0,0.0,air,9,860.0,ethylene_co
+co_200ppm+ethylene_10ppm,,co_200ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,200.0,0.0,air,2,144.0,ethylene_co
+co_200ppm+ethylene_11.67ppm,,co_200ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,200.0,0.0,air,1,81.0,ethylene_co
+co_213.33ppm,281,,carbon monoxide,0.0,213.33,0.0,air,2,287.0,ethylene_co
+co_213.33ppm+ethylene_8.33ppm,,co_213.33ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,213.33,0.0,air,2,192.0,ethylene_co
+co_213.33ppm+ethylene_10ppm,,co_213.33ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,213.33,0.0,air,1,91.0,ethylene_co
+co_213.33ppm+ethylene_11.67ppm,,co_213.33ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,213.33,0.0,air,2,165.0,ethylene_co
+co_213.33ppm+ethylene_13.33ppm,,co_213.33ppm+ethylene_13.33ppm,ethylene + carbon monoxide,13.33,213.33,0.0,air,1,58.0,ethylene_co
+co_213.33ppm+ethylene_20ppm,,co_213.33ppm+ethylene_20ppm,ethylene + carbon monoxide,20.0,213.33,0.0,air,1,50.0,ethylene_co
+co_226.67ppm+ethylene_8.33ppm,,co_226.67ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,226.67,0.0,air,2,231.0,ethylene_co
+co_226.67ppm+ethylene_10ppm,,co_226.67ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,226.67,0.0,air,2,171.0,ethylene_co
+co_240ppm,281,,carbon monoxide,0.0,240.0,0.0,air,7,1136.99,ethylene_co
+co_240ppm+ethylene_6.67ppm,,co_240ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,240.0,0.0,air,3,234.0,ethylene_co
+co_240ppm+ethylene_8.33ppm,,co_240ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,240.0,0.0,air,4,201.01,ethylene_co
+co_240ppm+ethylene_10ppm,,co_240ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,240.0,0.0,air,2,290.0,ethylene_co
+co_240ppm+ethylene_11.67ppm,,co_240ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,240.0,0.0,air,5,518.0,ethylene_co
+co_253.33ppm,281,,carbon monoxide,0.0,253.33,0.0,air,3,430.0,ethylene_co
+co_253.33ppm+ethylene_6.67ppm,,co_253.33ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,253.33,0.0,air,1,37.0,ethylene_co
+co_253.33ppm+ethylene_8.33ppm,,co_253.33ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,253.33,0.0,air,2,415.0,ethylene_co
+co_253.33ppm+ethylene_10ppm,,co_253.33ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,253.33,0.0,air,2,212.0,ethylene_co
+co_253.33ppm+ethylene_11.67ppm,,co_253.33ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,253.33,0.0,air,1,119.0,ethylene_co
+co_266.67ppm,281,,carbon monoxide,0.0,266.67,0.0,air,3,308.0,ethylene_co
+co_266.67ppm+ethylene_6.67ppm,,co_266.67ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,266.67,0.0,air,2,217.0,ethylene_co
+co_266.67ppm+ethylene_8.33ppm,,co_266.67ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,266.67,0.0,air,5,414.0,ethylene_co
+co_266.67ppm+ethylene_10ppm,,co_266.67ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,266.67,0.0,air,2,293.0,ethylene_co
+co_266.67ppm+ethylene_11.67ppm,,co_266.67ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,266.67,0.0,air,3,268.0,ethylene_co
+co_266.67ppm+ethylene_18.33ppm,,co_266.67ppm+ethylene_18.33ppm,ethylene + carbon monoxide,18.33,266.67,0.0,air,1,78.0,ethylene_co
+co_280ppm,281,,carbon monoxide,0.0,280.0,0.0,air,6,603.0,ethylene_co
+co_280ppm+ethylene_6.67ppm,,co_280ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,280.0,0.0,air,1,113.0,ethylene_co
+co_280ppm+ethylene_10ppm,,co_280ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,280.0,0.0,air,1,113.0,ethylene_co
+co_280ppm+ethylene_11.67ppm,,co_280ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,280.0,0.0,air,1,89.0,ethylene_co
+co_293.33ppm+ethylene_8.33ppm,,co_293.33ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,293.33,0.0,air,3,305.0,ethylene_co
+co_293.33ppm+ethylene_10ppm,,co_293.33ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,293.33,0.0,air,2,197.01,ethylene_co
+co_293.33ppm+ethylene_11.67ppm,,co_293.33ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,293.33,0.0,air,4,406.0,ethylene_co
+co_306.67ppm,281,,carbon monoxide,0.0,306.67,0.0,air,6,726.0,ethylene_co
+co_306.67ppm+ethylene_6.67ppm,,co_306.67ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,306.67,0.0,air,5,485.0,ethylene_co
+co_306.67ppm+ethylene_8.33ppm,,co_306.67ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,306.67,0.0,air,3,177.0,ethylene_co
+co_306.67ppm+ethylene_10ppm,,co_306.67ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,306.67,0.0,air,4,438.0,ethylene_co
+co_306.67ppm+ethylene_11.67ppm,,co_306.67ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,306.67,0.0,air,5,475.0,ethylene_co
+co_306.67ppm+ethylene_16.67ppm,,co_306.67ppm+ethylene_16.67ppm,ethylene + carbon monoxide,16.67,306.67,0.0,air,1,99.0,ethylene_co
+co_320ppm,281,,carbon monoxide,0.0,320.0,0.0,air,3,297.0,ethylene_co
+co_320ppm+ethylene_6.67ppm,,co_320ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,320.0,0.0,air,1,7.0,ethylene_co
+co_320ppm+ethylene_8.33ppm,,co_320ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,320.0,0.0,air,2,292.0,ethylene_co
+co_320ppm+ethylene_10ppm,,co_320ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,320.0,0.0,air,2,264.0,ethylene_co
+co_320ppm+ethylene_11.67ppm,,co_320ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,320.0,0.0,air,1,86.0,ethylene_co
+co_333.33ppm,281,,carbon monoxide,0.0,333.33,0.0,air,9,820.0,ethylene_co
+co_333.33ppm+ethylene_6.67ppm,,co_333.33ppm+ethylene_6.67ppm,ethylene + carbon monoxide,6.67,333.33,0.0,air,1,93.0,ethylene_co
+co_333.33ppm+ethylene_10ppm,,co_333.33ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,333.33,0.0,air,1,188.99,ethylene_co
+co_333.33ppm+ethylene_11.67ppm,,co_333.33ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,333.33,0.0,air,3,270.0,ethylene_co
+co_346.67ppm,281,,carbon monoxide,0.0,346.67,0.0,air,3,334.0,ethylene_co
+co_346.67ppm+ethylene_8.33ppm,,co_346.67ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,346.67,0.0,air,4,381.0,ethylene_co
+co_346.67ppm+ethylene_10ppm,,co_346.67ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,346.67,0.0,air,4,358.0,ethylene_co
+co_360ppm+ethylene_8.33ppm,,co_360ppm+ethylene_8.33ppm,ethylene + carbon monoxide,8.33,360.0,0.0,air,1,108.0,ethylene_co
+co_360ppm+ethylene_10ppm,,co_360ppm+ethylene_10ppm,ethylene + carbon monoxide,10.0,360.0,0.0,air,1,101.0,ethylene_co
+co_360ppm+ethylene_11.67ppm,,co_360ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,360.0,0.0,air,1,92.0,ethylene_co
+co_386.67ppm,281,,carbon monoxide,0.0,386.67,0.0,air,1,95.0,ethylene_co
+co_400ppm,281,,carbon monoxide,0.0,400.0,0.0,air,1,118.0,ethylene_co
+co_453.33ppm,281,,carbon monoxide,0.0,453.33,0.0,air,1,101.0,ethylene_co
+co_466.67ppm,281,,carbon monoxide,0.0,466.67,0.0,air,2,201.0,ethylene_co
+co_506.67ppm,281,,carbon monoxide,0.0,506.67,0.0,air,2,228.0,ethylene_co
+co_520ppm,281,,carbon monoxide,0.0,520.0,0.0,air,3,340.0,ethylene_co
+co_520ppm+ethylene_11.67ppm,,co_520ppm+ethylene_11.67ppm,ethylene + carbon monoxide,11.67,520.0,0.0,air,1,49.0,ethylene_co
+co_533.33ppm,281,,carbon monoxide,0.0,533.33,0.0,air,10,1017.0,ethylene_co

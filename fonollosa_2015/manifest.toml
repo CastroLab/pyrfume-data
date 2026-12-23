@@ -1,0 +1,59 @@
+# Manifest for Fonollosa et al., 2015: 16 MOX gas sensors recorded continuously (~12 h x 2) under randomly varying ethylene+CO and ethylene+methane mixtures (UCI #322)
+[source]
+doi = "10.1016/j.snb.2015.03.028"
+url = "https://archive.ics.uci.edu/dataset/322/gas+sensor+array+under+dynamic+gas+mixtures"
+title = "Reservoir computing compensates slow response of chemosensor arrays exposed to fast varying gas concentrations in continuous monitoring"
+authors = "J Fonollosa, S Sheik, R Huerta, S Marco"
+year = 2015
+tags = "nonbiological;chemosensor;mixtures;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/322/gas+sensor+array+under+dynamic+gas+mixtures"
+license_class = "open"
+accessed = 2026-12-23
+extra = """
+Paper: Sensors and Actuators B: Chemical 215:618-629 (2015). Data release: J Fonollosa (2015), Gas sensor array under dynamic gas mixtures [Dataset], UCI Machine Learning Repository, doi 10.24432/C5WP4C (donated 2015-03-19).
+
+LICENSE: the UCI page states "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license." The donor's description on the same page also says "The data set can be used exclusively for research purposes. Commercial purposes are fully excluded." This contradicts CC BY 4.0; the archive records the repository licence (CC-BY-4.0) and flags the sentence for maintainer decision (same situation as vergara_2012).
+
+DESIGN (UCI page): 16 Figaro MOX sensors (TGS2600, TGS2602, TGS2610, TGS2620, 4 of each), heater at 5 V, 60 ml chamber, 300 ml/min constant flow, sampled at 100 Hz. Two continuous recordings (series) of ~12 h each: ethylene + CO in air, and ethylene + methane in air. Set points change at random times (80-120 s) to random levels; predefined pure-gas patterns at the beginning, end and about every 10,000 s. Set point columns in the files are the concentration SET POINTS (ppm), not measured concentrations.
+
+WHAT IS COMMITTED vs REMOTE: the UCI zip (369,001,314 B; two text files of 642,945,087 B and 638,311,247 B, 8,386,765 samples x 19 columns in total) is remote ([raw], url + sha256 + size); main.py downloads it if absent and verifies its sha256, then reads both text files from the zip. Committed are derived tables, all computed deterministically from the full-rate data with no sample dropped: steps.csv (every set point step), physiology_1.csv (per step x sensor features) and physiology_2.csv (complete 1 Hz bin-mean series of all 16 sensors over both recordings). The 100 Hz series itself is not committed (would be ~1.3 GB as CSV); use the remote raw file for full-rate work.
+
+DEFINITIONS. Series = one text file. Step = maximal run of consecutive samples with identical set points of both gases, numbered from 0 per series. Stimulus = one (ethylene, CO, methane) set point combination, pooled over both series (so 'air' and ethylene-only stimuli occur in both). Sensor values are the released values S_i, unchanged and unitless as released; UCI: "Sensors' readings can be converted to KOhms by 40.000/S_i" (the factor's decimal separator is ambiguous: 40 or 40,000; no conversion is applied). All values in the files have two decimals, so main.py computes sums in integer hundredths and every mean is exact up to one final division.
+
+DATA CAVEATS (from the data, not stated by the source): (1) the first ~2 s of both recordings show a start-up transient (channels CH0-CH7 near or below zero, CH8-CH15 in the ethylene_co file starting at up to 55,140 and decaying within seconds); kept as released. (2) Channel CH1 (TGS2602) in the ethylene_co series is near or below zero for long stretches (834,334 of 4,208,261 samples <= 0, median ~38), i.e. this unit appears faulty or disconnected in that run; it behaves normally in ethylene_methane. Kept as released. (3) Timestamps have 0.01 s resolution; because the true sampling rate is not exactly 100 Hz, about 2.5-2.9 % of consecutive samples share a timestamp and as many are 0.02 s apart; there are a few gaps of up to 0.38 s, some clustered (e.g. around t = 14,024-14,029 s in ethylene_co). Hence 1 s bins hold 99-101 samples (83,790 of 83,879 bins) and fewer around those gaps and in the final partial bin of each series (n_samples column). (4) UCI's '# Instances 4178504' equals the ethylene_methane file only; ethylene_CO.txt has 4,208,261 samples. (5) Observed CO set points reach 533.33 ppm (UCI gives a 0-600 ppm range) and methane 296.67 ppm (0-300); ethylene 6.67-20 ppm.
+
+STIMULI: 168 set point combinations: air (no analyte), 9 ethylene-only, 17 CO-only, 36 methane-only, 46 CO+ethylene and 59 methane+ethylene mixtures (105 mixtures) (mixtures.csv, long form, carrier 'air'). CO and methane never co-occur. The 'air' stimulus has no CID (it is the zero set point of both gases, carrier gas only). CIDs from the analyte names given by the source (ethylene, carbon monoxide, methane), resolved with tools/pubchem_bulk.py; no unresolved analytes.
+
+PAPER QC: the article is paywalled and could not be accessed; all counts were reconciled against the UCI #322 description and the file headers (qc_report.json).
+
+RELEVANCE: analytes are ethylene (faint sweetish odour), CO and methane (odourless). Included as e-nose chemosensor data with mixtures; low direct olfactory relevance.
+
+OVERLAPS: none in recordings. Related but distinct UCI releases from the same lab: #309 (fonollosa_2014, ethylene+CO / ethylene+methane in a wind tunnel, different array) and #361 (fonollosa_2016, twin arrays). Same sensor models as vergara_2012 (UCI #224/#270), different experiment. Ignore GitHub mirrors of this dataset (e.g. Nitinguptadu/Gas-sensor-array-under-dynamic-gas-mixtures).
+"""
+
+[raw]
+"uci322_gas_sensor_array_under_dynamic_gas_mixtures.zip" = { description = "Exact UCI #322 zip (ethylene_CO.txt, ethylene_methane.txt; whitespace-separated, 1 header line, 19 columns: time s, CO or methane set point ppm, ethylene set point ppm, 16 sensor values). Text file sha256: ethylene_CO.txt eb979ebf40f22bb7206b4fdd335fad6da51ad0289d2a37fdb1fff2f6e425487e, ethylene_methane.txt a00f383f2734850cf61370dc687cb09e9b400648549567a2f6a43e5c6a99aaf2", url = "https://archive.ics.uci.edu/static/public/322/gas+sensor+array+under+dynamic+gas+mixtures.zip", sha256 = "8b6323b801363e11343ba1a5a7718e76666b715e753b3a40dbdfd1838d953fe7", size_bytes = 369001314 }
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem via tools/pubchem_bulk.py): ethylene, carbon monoxide, methane"
+"stimuli.csv" = "One row per set point combination. Stimulus ID encodes it (e.g. 'co_200ppm+ethylene_10ppm', 'methane_66.67ppm', 'air'). CID for single gases, Mixture for two-gas stimuli, blank for air. concentration_ethylene_ppm / concentration_co_ppm / concentration_methane_ppm = set points (ppm in air), solvent = carrier (air), n_steps = number of steps with this stimulus over both series, total_duration_s = their summed duration, series = series in which it occurs"
+"mixtures.csv" = "Two-gas stimuli, long form: Mixture (= Stimulus ID), CID, concentration_ppm (set point in air), solvent (air), name"
+"subjects.csv" = "The 16 sensors: Subject CH0-CH15 (file column order), file_column (1-based column in the text files), model (UCI sensor order), manufacturer, technology, heater_voltage_V"
+"series.csv" = "The two continuous recordings: file, second gas, n_samples, first/last timestamp s, n_steps, n_bins_1hz, max set points, number of zero and maximum sample intervals, sha256 of the text file"
+"steps.csv" = "Every set point step (725), first column Stimulus: series, step (0-based within series), t_start_s (first sample), t_end_s (first sample of the next step; last sample for the final step), duration_s = t_end_s - t_start_s, n_samples, ethylene/co/methane set points ppm"
+"physiology_1.csv" = "Per step x sensor features, long form (Stimulus, Subject, series, step; 725 steps x 16 = 11,600 rows). All values in released sensor units S_i. value_first_1s_mean = mean over samples with t < t_start + 1 s (reflects the state at the set point change, a baseline for this step); value_last_1s_mean = mean over samples with t > t_last - 1 s, t_last = last sample of the step (closest to steady state that the step reached); value_mean / value_min / value_max over all samples of the step; value_last_minus_first = value_last_1s_mean - value_first_1s_mean; n_samples_first_1s / n_samples_last_1s = samples in those windows. For steps shorter than 2 s the two windows overlap"
+"physiology_2.csv" = "Deterministic 1 Hz downsampling of both full recordings (83,879 rows), documented wide form (source is natively wide): one row per series x 1 s bin; columns Stimulus (set point of the first sample in the bin), series, t_bin_start_s (bin k holds samples with k <= t < k+1 s), n_samples (samples in the bin; 100 for 99.7 % of bins, fewer around source timing gaps and in the final partial bin), step (step of the first sample), setpoint_change_in_bin (True if the bin contains a set point change; 707 bins), CH0-CH15 = mean of the released sensor values S_i in the bin (columns = subjects.csv Subject IDs)"
+
+[code]
+"main.py" = "Processing workflow: verifies/downloads the UCI zip, writes all [processed] files"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "QC against the UCI description and independent re-computation from the raw text; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 168
+n_molecules = 3
+n_rows = 96603
+unresolved_stimuli = 106
+notes = "Validator counts every stimulus with blank CID as unresolved: these are the 105 two-gas mixtures (resolved via mixtures.csv, all components have CIDs) and 'air' (no analyte). No analyte is unresolved. qc.py: 20/20 checks pass (qc_report.json)."

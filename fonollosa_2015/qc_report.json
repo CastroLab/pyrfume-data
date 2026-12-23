@@ -1,0 +1,539 @@
+{
+ "archive": "fonollosa_2015",
+ "source": "https://archive.ics.uci.edu/dataset/322/gas+sensor+array+under+dynamic+gas+mixtures",
+ "paper_note": "Fonollosa et al. 2015 (Sens. Actuators B 215:618-629) is paywalled and could not be accessed; counts are reconciled against the UCI #322 description and file headers.",
+ "n_pass": 20,
+ "n_checks": 20,
+ "checks": [
+  {
+   "check": "instances (UCI '# Instances')",
+   "source": 4178504,
+   "archive": 4178504,
+   "pass": true,
+   "note": "UCI's instance count equals the ethylene_methane file; ethylene_CO.txt has 4208261 samples (not stated by UCI)"
+  },
+  {
+   "check": "files",
+   "source": "2 (ethylene_CO.txt, ethylene_methane.txt)",
+   "archive": [
+    "ethylene_CO.txt",
+    "ethylene_methane.txt"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sensors (UCI: 16 sensors, 4 units each of TGS2600/2602/2610/2620)",
+   "source": 16,
+   "archive": 16,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sensor order (UCI page)",
+   "source": "TGS2602; TGS2602; TGS2600; TGS2600; TGS2610; TGS2610; TGS2620; TGS2620; TGS2602; TGS2602; TGS2600; TGS2600; TGS2610; TGS2610; TGS2620; TGS2620",
+   "archive": "TGS2602; TGS2602; TGS2600; TGS2600; TGS2610; TGS2610; TGS2620; TGS2620; TGS2602; TGS2602; TGS2600; TGS2600; TGS2610; TGS2610; TGS2620; TGS2620",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "duration per series (UCI: 'about 12 hours')",
+   "source": "about 12 h",
+   "archive": {
+    "ethylene_co": 11.69,
+    "ethylene_methane": 11.61
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "set point ranges (UCI: ethylene 0-20, CO 0-600, methane 0-300 ppm)",
+   "source": {
+    "ethylene": "0-20",
+    "co": "0-600",
+    "methane": "0-300"
+   },
+   "archive": {
+    "ethylene": "0-20.0",
+    "co": "0-533.33",
+    "methane": "0-296.67"
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "step duration (UCI: transitions at random times in 80-120 s)",
+   "source": "80-120 s",
+   "archive": {
+    "median": {
+     "ethylene_co": 100.0,
+     "ethylene_methane": 100.0
+    },
+    "share_80_120": 0.742
+   },
+   "pass": true,
+   "note": "steps are runs of constant set points of BOTH gases; each gas changes independently, so shorter steps occur when the two gases change at different times"
+  },
+  {
+   "check": "predefined pure-gas pattern at the start (UCI)",
+   "source": "pure gases only",
+   "archive": "first 28 steps: single gas or air, same timing in both series",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "all transition types present (UCI)",
+   "source": 12,
+   "archive": 12,
+   "pass": true,
+   "note": [
+    "ethylene_down_other_fixed",
+    "ethylene_down_other_zero",
+    "ethylene_to_zero_other_fixed",
+    "ethylene_to_zero_other_zero",
+    "ethylene_up_other_fixed",
+    "ethylene_up_other_zero",
+    "other_down_other_fixed",
+    "other_down_other_zero",
+    "other_to_zero_other_fixed",
+    "other_to_zero_other_zero",
+    "other_up_other_fixed",
+    "other_up_other_zero"
+   ]
+  },
+  {
+   "check": "physiology_1 rows = steps x 16 sensors",
+   "source": 11600,
+   "archive": 11600,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_2 rows = number of 1 s bins",
+   "source": 83879,
+   "archive": 83879,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sum of step samples = file samples",
+   "source": {
+    "ethylene_co": 4208261,
+    "ethylene_methane": 4178504
+   },
+   "archive": {
+    "ethylene_co": 4208261,
+    "ethylene_methane": 4178504
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sum of 1 s bin samples = file samples",
+   "source": {
+    "ethylene_co": 4208261,
+    "ethylene_methane": 4178504
+   },
+   "archive": {
+    "ethylene_co": 4208261,
+    "ethylene_methane": 4178504
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "every mixture has 2 components (ethylene + CO or methane)",
+   "source": 2,
+   "archive": [
+    2
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "mixture component concentrations = stimulus set points",
+   "source": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "no stimulus combines CO and methane",
+   "source": 0,
+   "archive": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "CIDs and SMILES (ethylene 6325 C=C, carbon monoxide 281 [C-]#[O+], methane 297 C)",
+   "source": {
+    "6325": "C=C",
+    "281": "[C-]#[O+]",
+    "297": "C"
+   },
+   "archive": {
+    "281": "[C-]#[O+]",
+    "297": "C",
+    "6325": "C=C"
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "no missing or non-finite values in steps/measurement tables",
+   "source": 0,
+   "archive": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "spot checks: 10 physiology_1 cells + 10 physiology_2 rows recomputed from raw text",
+   "source": 20,
+   "archive": 20,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "documented anomaly: CH1 in ethylene_co mostly near zero",
+   "source": "not stated by source",
+   "archive": {
+    "share_bins_mean_le_0": 0.226,
+    "median": 38.27975
+   },
+   "pass": true,
+   "note": "kept as released; flagged in manifest extra"
+  }
+ ],
+ "spot_checks": [
+  {
+   "table": "physiology_1",
+   "series": "ethylene_co",
+   "step": 118,
+   "Subject": "CH10",
+   "Stimulus": "co_306.67ppm",
+   "raw": {
+    "value_mean": 5074.710818,
+    "value_min": 4603.19,
+    "value_max": 6535.69,
+    "value_first_1s_mean": 6489.9156,
+    "value_last_1s_mean": 4638.6642
+   },
+   "archive": {
+    "value_mean": 5074.710818,
+    "value_min": 4603.19,
+    "value_max": 6535.69,
+    "value_first_1s_mean": 6489.9156,
+    "value_last_1s_mean": 4638.6642
+   },
+   "max_abs_diff": 9.094947017729282e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_co",
+   "step": 5,
+   "Subject": "CH8",
+   "Stimulus": "air",
+   "raw": {
+    "value_mean": 217.481282,
+    "value_min": 182.81,
+    "value_max": 250.76,
+    "value_first_1s_mean": 227.1258,
+    "value_last_1s_mean": 204.9705
+   },
+   "archive": {
+    "value_mean": 217.481282,
+    "value_min": 182.81,
+    "value_max": 250.76,
+    "value_first_1s_mean": 227.1258,
+    "value_last_1s_mean": 204.9705
+   },
+   "max_abs_diff": 2.842170943040401e-14,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_co",
+   "step": 143,
+   "Subject": "CH8",
+   "Stimulus": "air",
+   "raw": {
+    "value_mean": 952.16821,
+    "value_min": 848.8,
+    "value_max": 1051.35,
+    "value_first_1s_mean": 1009.6882,
+    "value_last_1s_mean": 871.0329
+   },
+   "archive": {
+    "value_mean": 952.16821,
+    "value_min": 848.8,
+    "value_max": 1051.35,
+    "value_first_1s_mean": 1009.6882,
+    "value_last_1s_mean": 871.0329
+   },
+   "max_abs_diff": 1.1368683772161603e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_co",
+   "step": 79,
+   "Subject": "CH13",
+   "Stimulus": "co_306.67ppm+ethylene_8.33ppm",
+   "raw": {
+    "value_mean": 1087.423725,
+    "value_min": 1067.08,
+    "value_max": 1112.72,
+    "value_first_1s_mean": 1085.8679,
+    "value_last_1s_mean": 1087.6003
+   },
+   "archive": {
+    "value_mean": 1087.423725,
+    "value_min": 1067.08,
+    "value_max": 1112.72,
+    "value_first_1s_mean": 1085.8679,
+    "value_last_1s_mean": 1087.6003
+   },
+   "max_abs_diff": 2.2737367544323206e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_co",
+   "step": 241,
+   "Subject": "CH12",
+   "Stimulus": "air",
+   "raw": {
+    "value_mean": 778.305212,
+    "value_min": 678.53,
+    "value_max": 908.51,
+    "value_first_1s_mean": 880.1391,
+    "value_last_1s_mean": 706.1762
+   },
+   "archive": {
+    "value_mean": 778.305212,
+    "value_min": 678.53,
+    "value_max": 908.51,
+    "value_first_1s_mean": 880.1391,
+    "value_last_1s_mean": 706.1762
+   },
+   "max_abs_diff": 2.2737367544323206e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_co",
+   "t_bin_start_s": 32367,
+   "Stimulus": "ethylene_15ppm",
+   "raw_CH0": 1498.5836,
+   "archive_CH0": 1498.5836,
+   "max_abs_diff": 3.637978807091713e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_co",
+   "t_bin_start_s": 22690,
+   "Stimulus": "co_240ppm",
+   "raw_CH0": 2768.2075,
+   "archive_CH0": 2768.2075,
+   "max_abs_diff": 3.183231456205249e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_co",
+   "t_bin_start_s": 5869,
+   "Stimulus": "air",
+   "raw_CH0": 1337.8346,
+   "archive_CH0": 1337.8346,
+   "max_abs_diff": 1.8189894035458565e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_co",
+   "t_bin_start_s": 7023,
+   "Stimulus": "co_266.67ppm",
+   "raw_CH0": 3083.9934,
+   "archive_CH0": 3083.9934,
+   "max_abs_diff": 1.8189894035458565e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_co",
+   "t_bin_start_s": 18913,
+   "Stimulus": "air",
+   "raw_CH0": 1387.8475,
+   "archive_CH0": 1387.8475,
+   "max_abs_diff": 1.8189894035458565e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_methane",
+   "step": 298,
+   "Subject": "CH8",
+   "Stimulus": "air",
+   "raw": {
+    "value_mean": 3577.372021,
+    "value_min": 3375.42,
+    "value_max": 3998.31,
+    "value_first_1s_mean": 3962.3878,
+    "value_last_1s_mean": 3406.6369
+   },
+   "archive": {
+    "value_mean": 3577.372021,
+    "value_min": 3375.42,
+    "value_max": 3998.31,
+    "value_first_1s_mean": 3962.3878,
+    "value_last_1s_mean": 3406.6369
+   },
+   "max_abs_diff": 4.547473508864641e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_methane",
+   "step": 23,
+   "Subject": "CH15",
+   "Stimulus": "air",
+   "raw": {
+    "value_mean": 1177.909856,
+    "value_min": 818.62,
+    "value_max": 1748.73,
+    "value_first_1s_mean": 1724.6263,
+    "value_last_1s_mean": 842.8628
+   },
+   "archive": {
+    "value_mean": 1177.909856,
+    "value_min": 818.62,
+    "value_max": 1748.73,
+    "value_first_1s_mean": 1724.6263,
+    "value_last_1s_mean": 842.8628
+   },
+   "max_abs_diff": 2.2737367544323206e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_methane",
+   "step": 26,
+   "Subject": "CH13",
+   "Stimulus": "methane_183.33ppm",
+   "raw": {
+    "value_mean": 2645.904015,
+    "value_min": 660.93,
+    "value_max": 3231.97,
+    "value_first_1s_mean": 709.642871,
+    "value_last_1s_mean": 3196.563
+   },
+   "archive": {
+    "value_mean": 2645.904015,
+    "value_min": 660.93,
+    "value_max": 3231.97,
+    "value_first_1s_mean": 709.642871,
+    "value_last_1s_mean": 3196.563
+   },
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_methane",
+   "step": 141,
+   "Subject": "CH2",
+   "Stimulus": "methane_286.67ppm",
+   "raw": {
+    "value_mean": 3319.461957,
+    "value_min": 975.15,
+    "value_max": 4182.17,
+    "value_first_1s_mean": 1031.4497,
+    "value_last_1s_mean": 4142.6137
+   },
+   "archive": {
+    "value_mean": 3319.461957,
+    "value_min": 975.15,
+    "value_max": 4182.17,
+    "value_first_1s_mean": 1031.4497,
+    "value_last_1s_mean": 4142.6137
+   },
+   "max_abs_diff": 9.094947017729282e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "series": "ethylene_methane",
+   "step": 105,
+   "Subject": "CH4",
+   "Stimulus": "ethylene_11.67ppm",
+   "raw": {
+    "value_mean": 1081.290106,
+    "value_min": 1033.69,
+    "value_max": 1166.04,
+    "value_first_1s_mean": 1140.3282,
+    "value_last_1s_mean": 1056.331
+   },
+   "archive": {
+    "value_mean": 1081.290106,
+    "value_min": 1033.69,
+    "value_max": 1166.04,
+    "value_first_1s_mean": 1140.3282,
+    "value_last_1s_mean": 1056.331
+   },
+   "max_abs_diff": 2.2737367544323206e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_methane",
+   "t_bin_start_s": 36842,
+   "Stimulus": "ethylene_10ppm",
+   "raw_CH0": 3001.0896,
+   "archive_CH0": 3001.0896,
+   "max_abs_diff": 1.8189894035458565e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_methane",
+   "t_bin_start_s": 33698,
+   "Stimulus": "ethylene_13.33ppm",
+   "raw_CH0": 3024.8722,
+   "archive_CH0": 3024.8722,
+   "max_abs_diff": 9.094947017729282e-13,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_methane",
+   "t_bin_start_s": 32317,
+   "Stimulus": "methane_73.33ppm",
+   "raw_CH0": 2378.616,
+   "archive_CH0": 2378.616,
+   "max_abs_diff": 1.3642420526593924e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_methane",
+   "t_bin_start_s": 7161,
+   "Stimulus": "methane_113.33ppm+ethylene_8.33ppm",
+   "raw_CH0": 2622.1575,
+   "archive_CH0": 2622.1575,
+   "max_abs_diff": 1.3642420526593924e-12,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "series": "ethylene_methane",
+   "t_bin_start_s": 23667,
+   "Stimulus": "methane_283.33ppm",
+   "raw_CH0": 2424.0568,
+   "archive_CH0": 2424.0568,
+   "max_abs_diff": 2.7284841053187847e-12,
+   "pass": true
+  }
+ ]
+}
