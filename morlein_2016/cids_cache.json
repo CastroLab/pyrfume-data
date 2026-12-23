@@ -1,0 +1,36 @@
+{
+ "lookups": {
+  "androstenone": {
+   "candidates": [
+    6852393
+   ],
+   "cid": 6852393,
+   "via": "name"
+  },
+  "skatole": {
+   "candidates": [
+    6736
+   ],
+   "cid": 6736,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "6736": {
+   "CID": 6736,
+   "IUPACName": "3-methyl-1H-indole",
+   "IsomericSMILES": "CC1=CNC2=CC=CC=C12",
+   "MolecularWeight": 131.18,
+   "name": "3-methylindole"
+  },
+  "6852393": {
+   "CID": 6852393,
+   "IUPACName": "(5S,8R,9S,10S,13R,14S)-10,13-dimethyl-1,2,4,5,6,7,8,9,11,12,14,15-dodecahydrocyclopenta[a]phenanthren-3-one",
+   "IsomericSMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC=C2)CC[C@@H]4[C@@]3(CCC(=O)C4)C",
+   "MolecularWeight": 272.43,
+   "name": "androstenone"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
