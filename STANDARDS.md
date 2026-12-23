@@ -1,4 +1,4 @@
-# Pyrfume-Data Archive Standards (v1.0)
+# Pyrfume-Data Archive Standards (v1.1)
 
 This document is the binding specification for every new or revised archive in pyrfume-data.
 Words in **MUST / SHOULD / MAY** have their RFC 2119 meanings. `tools/validate_archive.py`
@@ -52,7 +52,7 @@ year = 2020                                  # integer  [V required]
 tags = "human;intensity;pleasantness;academic"  # ';'-separated, controlled vocabulary  [V]
 license = "CC-BY-4.0"                        # SPDX id when one exists, else exact short text  [V required]
 license_url = "https://creativecommons.org/licenses/by/4.0/"  # where the license was verified  [V required]
-license_class = "open"                       # open | oa_supplement  [V required]
+license_class = "open"                       # open | oa_supplement | nc | link_only  [V required]
 accessed = 2026-12-23                        # ISO date the raw data were downloaded  [V required]
 extra = "Free text: caveats, deviations from the paper, unresolved stimuli"
 
@@ -199,16 +199,38 @@ never add or infer identifying information.
 
 ## 12. Licensing
 
-- `license_class = "open"`: an explicit open license on the data (CC0, CC-BY, CC-BY-SA, ODC-BY,
-  ODbL, PDDL, MIT/BSD/Apache for code-hosted data, US-government public domain).
+Policy (maintainer decision, 2026-12-23): be permissive. Include any data we are allowed to
+redistribute, with its terms recorded exactly; link to the rest.
+
+### 12.1 Redistributable data (committed to the repo)
+- `license_class = "open"`: an explicit license that allows redistribution and modification, including
+  ShareAlike (CC0, CC-BY, CC-BY-SA, ODC-BY, ODbL, PDDL, MIT/BSD/Apache/GPL for code-hosted data,
+  US-government public domain). ShareAlike/GPL archives say so in `extra`.
 - `license_class = "oa_supplement"`: supplementary data of an article published under CC-BY (or
   more permissive); `license_url` points at the article's license statement.
-- Non-commercial (CC-BY-NC) data MAY be included only with `license = "CC-BY-NC-4.0"` stated
-  and lead approval in the PR; it is flagged in the README inventory.
-- Anything else (all rights reserved, "for research use", unclear, scraped proprietary sites,
-  data available on request) MUST NOT be committed. Record it in the ledger as `rejected` with the
-  reason.
-- Attribution: `LICENSE` or manifest `license` + `license_url`, and `[source]` citation, always.
+- `license_class = "nc"`: non-commercial licenses (CC-BY-NC, CC-BY-NC-SA) or a source stating
+  "research use only" alongside an otherwise permissive license. Committed like open data; the exact
+  terms are quoted in `[source] terms` and the README inventory flags them.
+- Where two statements conflict (e.g. a CC-BY page that also says "research only"), use the more
+  restrictive class and quote both in `terms`.
+
+### 12.2 Link-only archives (`license_class = "link_only"`)
+For data with no license, "all rights reserved", "available on request", no-derivatives (ND), or terms
+that forbid redistribution, but with a real olfaction link and a public or gated download:
+- Commit ONLY: `manifest.toml`, `main.py` (+ helper `*.py`), optional `README.md`, `LICENSE` (the
+  source's terms, if any), `cids_cache.json`. No raw or processed data files. [V]
+- `[source] terms` = the exact quoted terms of use, with `license_url` pointing at them. [V]
+- `[raw]` entries are inline tables with `url`, `sha256`, `size_bytes` (sha256 may be omitted only for
+  gated sources; say so in `extra`). [V]
+- `main.py` downloads from the source (or, for login/agreement-gated sources, expects files the user
+  obtained themselves at a documented path; never work around a gate) and builds the standard
+  tables locally, following §§4-10 exactly as if they were committed.
+- Link-only archives are counted separately from committed data in progress reports.
+
+### 12.3 Not acceptable
+- Data obtained by bypassing a login, paywall, or agreement; personal data whose release terms do not
+  cover redistribution. Record these in the ledger as `rejected` with the reason.
+- Attribution always: `LICENSE` or manifest `license` + `license_url` (+ `terms`), and the `[source]` citation.
 
 ## 13. Quality control
 
@@ -228,8 +250,10 @@ Before opening a PR, the author MUST:
 - PR title: `Add <archive>: <short description>` (or `Update <archive>: …`).
 - Body follows `.github/pull_request_template.md`, including validator `--counts` output and the
   QC checklist from §13.
-- The PR also adds/updates the archive's row in `registry/datasets.csv` and a line in
-  `CHANGELOG.md`.
+- Dataset PRs MUST NOT edit `registry/datasets.csv` or `CHANGELOG.md` (that caused merge conflicts
+  across parallel PRs). The lead maintains both in batched `infra/ledger-*` PRs from each dataset
+  PR's body and counts.
+- Dataset PRs are based on `main` (after the standards PR merged).
 - No unrelated changes. Do not regenerate README inventory in dataset PRs (done in batch).
 
 ## 15. Recordkeeping
