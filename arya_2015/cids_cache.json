@@ -1,0 +1,375 @@
+{
+ "crosscheck_cas_not_from_source": {
+  "1-hexanol": {
+   "cas": "111-27-3",
+   "cids": [
+    8103
+   ]
+  },
+  "2-heptanone": {
+   "cas": "110-43-0",
+   "cids": [
+    8051
+   ]
+  },
+  "2-phenyl ethyl alcohol": {
+   "cas": "60-12-8",
+   "cids": [
+    6054
+   ]
+  },
+  "acetophenone": {
+   "cas": "98-86-2",
+   "cids": [
+    7410
+   ]
+  },
+  "benzaldehyde": {
+   "cas": "100-52-7",
+   "cids": [
+    240
+   ]
+  },
+  "citral": {
+   "cas": "5392-40-5",
+   "cids": [
+    638011
+   ]
+  },
+  "d-carvone": {
+   "cas": "2244-16-8",
+   "cids": [
+    16724
+   ]
+  },
+  "ethyl acetate": {
+   "cas": "141-78-6",
+   "cids": [
+    8857
+   ]
+  },
+  "ethyl butyrate": {
+   "cas": "105-54-4",
+   "cids": [
+    7762
+   ]
+  },
+  "eugenol": {
+   "cas": "97-53-0",
+   "cids": [
+    3314
+   ]
+  },
+  "helional": {
+   "cas": "1205-17-0",
+   "cids": [
+    64805
+   ]
+  },
+  "hexanal": {
+   "cas": "66-25-1",
+   "cids": [
+    6184
+   ]
+  },
+  "l-carvone": {
+   "cas": "6485-40-1",
+   "cids": [
+    439570
+   ]
+  },
+  "methyl salicylate": {
+   "cas": "119-36-8",
+   "cids": [
+    4133
+   ]
+  }
+ },
+ "lookups": {
+  "1-Hexanol": {
+   "candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "queries": {
+    "1-Hexanol": [
+     8103
+    ]
+   },
+   "stimulus": "1-hexanol",
+   "via": "name"
+  },
+  "2-Heptanone": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "queries": {
+    "2-Heptanone": [
+     8051
+    ]
+   },
+   "stimulus": "2-heptanone",
+   "via": "name"
+  },
+  "2-Phenyl ethyl alcohol": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "queries": {
+    "2-Phenyl ethyl alcohol": [],
+    "2-Phenylethyl alcohol": [
+     6054
+    ]
+   },
+   "stimulus": "2-phenyl ethyl alcohol",
+   "via": "name"
+  },
+  "Acetophenone": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "queries": {
+    "Acetophenone": [
+     7410
+    ]
+   },
+   "stimulus": "acetophenone",
+   "via": "name"
+  },
+  "Benzaldehyde": {
+   "candidates": [
+    240
+   ],
+   "cid": 240,
+   "queries": {
+    "Benzaldehyde": [
+     240
+    ]
+   },
+   "stimulus": "benzaldehyde",
+   "via": "name"
+  },
+  "Citral": {
+   "candidates": [
+    638011
+   ],
+   "cid": 638011,
+   "queries": {
+    "Citral": [
+     638011
+    ]
+   },
+   "stimulus": "citral",
+   "via": "name"
+  },
+  "Ethyl acetate": {
+   "candidates": [
+    8857
+   ],
+   "cid": 8857,
+   "queries": {
+    "Ethyl acetate": [
+     8857
+    ]
+   },
+   "stimulus": "ethyl acetate",
+   "via": "name"
+  },
+  "Ethyl butyrate": {
+   "candidates": [
+    7762
+   ],
+   "cid": 7762,
+   "queries": {
+    "Ethyl butyrate": [
+     7762
+    ]
+   },
+   "stimulus": "ethyl butyrate",
+   "via": "name"
+  },
+  "Eugenol": {
+   "candidates": [
+    3314
+   ],
+   "cid": 3314,
+   "queries": {
+    "Eugenol": [
+     3314
+    ]
+   },
+   "stimulus": "eugenol",
+   "via": "name"
+  },
+  "Helional": {
+   "candidates": [
+    64805
+   ],
+   "cid": 64805,
+   "queries": {
+    "Helional": [
+     64805
+    ]
+   },
+   "stimulus": "helional",
+   "via": "name"
+  },
+  "Hexanal": {
+   "candidates": [
+    6184
+   ],
+   "cid": 6184,
+   "queries": {
+    "Hexanal": [
+     6184
+    ]
+   },
+   "stimulus": "hexanal",
+   "via": "name"
+  },
+  "Methyl salicylate": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "queries": {
+    "Methyl salicylate": [
+     4133
+    ]
+   },
+   "stimulus": "methyl salicylate",
+   "via": "name"
+  },
+  "d-Carvone": {
+   "candidates": [
+    16724
+   ],
+   "cid": 16724,
+   "queries": {
+    "d-Carvone": [
+     16724
+    ]
+   },
+   "stimulus": "d-carvone",
+   "via": "name"
+  },
+  "l-Carvone": {
+   "candidates": [
+    439570
+   ],
+   "cid": 439570,
+   "queries": {
+    "l-Carvone": [
+     439570
+    ]
+   },
+   "stimulus": "l-carvone",
+   "via": "name"
+  }
+ },
+ "properties": {
+  "16724": {
+   "CID": 16724,
+   "IUPACName": "(5S)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "d-carvone"
+  },
+  "240": {
+   "CID": 240,
+   "IUPACName": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O",
+   "MolecularWeight": 106.12,
+   "name": "benzaldehyde"
+  },
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "439570": {
+   "CID": 439570,
+   "IUPACName": "(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "(-)-carvone"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "6184": {
+   "CID": 6184,
+   "IUPACName": "hexanal",
+   "IsomericSMILES": "CCCCCC=O",
+   "MolecularWeight": 100.16,
+   "name": "hexanal"
+  },
+  "638011": {
+   "CID": 638011,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "IsomericSMILES": "CC(=CCC/C(=C/C=O)/C)C",
+   "MolecularWeight": 152.24,
+   "name": "citral"
+  },
+  "64805": {
+   "CID": 64805,
+   "IUPACName": "3-(1,3-benzodioxol-5-yl)-2-methylpropanal",
+   "IsomericSMILES": "CC(CC1=CC2=C(C=C1)OCO2)C=O",
+   "MolecularWeight": 192.21,
+   "name": "helional"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7762": {
+   "CID": 7762,
+   "IUPACName": "ethyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OCC",
+   "MolecularWeight": 116.16,
+   "name": "ethyl butyrate"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "8103": {
+   "CID": 8103,
+   "IUPACName": "hexan-1-ol",
+   "IsomericSMILES": "CCCCCCO",
+   "MolecularWeight": 102.18,
+   "name": "1-hexanol"
+  },
+  "8857": {
+   "CID": 8857,
+   "IUPACName": "ethyl acetate",
+   "IsomericSMILES": "CCOC(=O)C",
+   "MolecularWeight": 88.11,
+   "name": "ethyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

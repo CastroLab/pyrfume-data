@@ -1,0 +1,15 @@
+Stimulus,CID,name,concentration_pct_v_v,raw_name_table_s1,source_class
+1,6184,hexanal,0.3,Hexanal,aldehyde
+2,638011,citral,3.5,CitDGRP*,aldehyde
+3,8051,2-heptanone,3.5,2-Heptanone*,ketone
+4,6054,2-phenyl ethyl alcohol,3.5,2-Phenyl ethyl alcohol,aromatics
+5,4133,methyl salicylate,3.5,Methyl salicylate*,aromatics
+6,240,benzaldehyde,3.5,Benzaldehyde,aromatics
+7,7410,acetophenone,3.5,Acetophenone,aromatics
+8,3314,eugenol,3.5,Eugenol*,aromatics
+9,64805,helional,3.5,Helional,aromatics
+10,439570,l-carvone,3.5,l-Carvone,carvones
+11,16724,d-carvone,3.5,d-Carvone,carvones
+12,8103,1-hexanol,3.5,1-Hexanol,alcohol
+13,8857,ethyl acetate,3.5,Ethyl acetate,esters
+14,7762,ethyl butyrate,3.5,Ethyl butyrate*,esters

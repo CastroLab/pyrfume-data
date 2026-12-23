@@ -1,0 +1,36 @@
+# Manifest for Arya et al., 2015: Drosophila olfactory behavior (dipstick assay) of 186 DGRP lines to 14 odorants, plus mutant/RNAi validation genotypes
+[source]
+doi = "10.1093/chemse/bjv001"
+url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC4398050.1/PMC4398050.1.xml"
+title = "The genetic basis for variation in olfactory behavior in Drosophila melanogaster"
+authors = "GH Arya, MM Magwire, W Huang, YL Serrano-Negron, TFC Mackay, RRH Anholt"
+year = 2015
+tags = "drosophila;insect;behavior;academic"
+license = "CC-BY-NC-4.0"
+license_url = "https://creativecommons.org/licenses/by-nc/4.0/"
+license_class = "nc"
+terms = "This is an Open Access article distributed under the terms of the Creative Commons Attribution Non-Commercial License (http://creativecommons.org/licenses/by-nc/4.0/), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited. For commercial re-use, please contact journals.permissions@oup.com"
+accessed = 2026-12-23
+extra = """Chemical Senses 40(4):233-243 (PMC4398050). LICENSE IS NON-COMMERCIAL: the article and its supplementary data are distributed under CC BY-NC 4.0 (JATS <permissions> of PMC4398050.1.xml: "This is an Open Access article distributed under the terms of the Creative Commons Attribution Non-Commercial License (http://creativecommons.org/licenses/by-nc/4.0/), which permits non-commercial re-use, distribution, and reproduction in any medium, provided the original work is properly cited. For commercial re-use, please contact journals.permissions@oup.com"); inclusion needs maintainer approval (STANDARDS §12). license_class is oa_supplement because the data are the article's OA supplement (the validator has no NC class).
+Assay: "dipstick" assay (Anholt et al. 1996); 5 food-deprived flies of one sex per vial, number of flies in a compartment 3 cm from the bottom counted at 5-s intervals, the average of 10 counts is the response score of a trial (scale 0-5 flies; >2.5 = avoidance, <2.5 = attraction). Line means = average of 10 trials per genotype and sex. Odorant on a cotton swab at 0.3% (v/v) hexanal, 3.5% (v/v) all others; the solvent is not stated in the paper, so stimuli.csv has no solvent column. Hexanal from MP Biomedicals, citral from Acros, others Sigma-Aldrich.
+behavior_1 (Table S1): 186 DGRP lines x 14 odorants x 2 sexes = 5208 rows. Two values are missing in the source ('.'): DGRP_319 acetophenone male and female; kept as rows with a blank score. Acetophenone scores were reported previously (Wang et al. 2010). block_adjusted = True for the odorants marked '*' in the Table S1 header (legend: "Mean responses are adjusted for block effect": citral, 2-heptanone, methyl salicylate, eugenol, ethyl butyrate). The Table S1 header 'CitDGRP*' is read as citral (Methods, Fig. 1 legend, Table S6).
+behavior_2 (Table S6): mean and SE of the response score for Mi{ET1} insertion mutants and co-isogenic control (panel A, 8 odorants), UAS-RNAi crossed to repo-GAL4 / elav-GAL4 and controls (panel B, 6 odorants), UAS-RNAi crossed to c739-GAL4 / OK107-GAL4 and controls (panel C, 7 odorants): 500 rows. The paper states 10 replicates per sex and odorant; the per-cell n is not given in S6 and is not recorded. Subject IDs are the S6 genotype strings verbatim; subjects.csv parses gene / allele / driver with four corrections in main.py (cdGAPr->CdGAPr, RhoGAP68E->RhoGAP68F, elavGAL4->elav-GAL4, c769-GAL4->c739-GAL4), each cited to the Methods.
+All 14 odorants resolved by name with the offline PubChem bulk resolver. 'Citral' is an exact synonym of a single PubChem record, CID 638011 ((E)-isomer, geranial); commercial citral is usually a geranial/neral mixture and the paper does not specify the isomer, so this CID should be read as 'citral' as named by the source. l-Carvone and d-carvone map to the stereo-specific CIDs 439570 ((R)-(-)) and 16724 ((S)-(+)). '2-Phenyl ethyl alcohol' (source spelling) is not a PubChem synonym; the unspaced spelling '2-phenylethyl alcohol' gives CID 6054. Tables S2-S5, S7, S8 (variance components, GWAS, GO, ANOVA statistics) are not measurement tables and are not ingested."""
+
+[raw]
+"PMC4398050.1.xml" = "JATS full text of the article from PMC Open Access S3 (https://pmc-oa-opendata.s3.amazonaws.com/PMC4398050.1/PMC4398050.1.xml); license, Methods (concentrations, stocks)"
+"supp_bjv001_Supplementary_Data.docx" = "Supplementary data legends (Tables S1-S8, Figure S1), from https://pmc-oa-opendata.s3.amazonaws.com/PMC4398050.1/"
+"supp_bjv001_Table_S1._Mean_response_scores_of_186_DGRP_lines_to_14_odorants_TFCM_Edits.xlsx" = "Supplementary Table S1: line-mean response scores of 186 DGRP lines to 14 odorants by sex, from https://pmc-oa-opendata.s3.amazonaws.com/PMC4398050.1/"
+"supp_bjv001_Table_S6._Effects_of_disruption_of_genetic_network_components_on_olfactory_discrimination_TFCM_edits_10_23_14.xlsx" = "Supplementary Table S6: mean and SE of response scores of Mi{ET1} mutants and GAL4/UAS-RNAi genotypes by odorant and sex, from https://pmc-oa-opendata.s3.amazonaws.com/PMC4398050.1/"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "14 odorants: Stimulus (1-14, Table S1 column order), CID, name, concentration_pct_v_v, raw_name_table_s1, source_class (chemical class header of Table S1)"
+"subjects.csv" = "222 genotypes: 186 DGRP inbred lines (Table S1) and 36 Table S6 genotypes; subject_type, source_table, species, gene, allele (Mi{ET1} MB id or VDRC RNAi line), gal4_driver, notes"
+"behavior_1.csv" = "Table S1, long form: Stimulus, Subject (DGRP line), sex, response_score_0_5 (line mean of the dipstick response score, 0-5 flies; >2.5 avoidance), block_adjusted"
+"behavior_2.csv" = "Table S6, long form: Stimulus, Subject (genotype), sex, response_score_0_5_mean, response_score_0_5_se"
+
+[code]
+"main.py" = "Processing workflow (offline; reads cids_cache.json)"
+"build_cids_cache.py" = "One-off builder of cids_cache.json with tools/pubchem_bulk.py"
+"qc.py" = "QC checks (STANDARDS §13) against the raw tables and the paper; writes qc_report.json"
