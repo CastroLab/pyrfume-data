@@ -1,0 +1,601 @@
+{
+ "archive": "chembl",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "release",
+   "pass": true,
+   "value": "ChEMBL_37",
+   "release_date": "2026-05-01"
+  },
+  {
+   "check": "activity_rows_equal_api_total_count",
+   "pass": true,
+   "api_total": 11872,
+   "archive_rows": 11872,
+   "per_target": {
+    "CHEMBL1926495": 20,
+    "CHEMBL2176792": 2,
+    "CHEMBL2176813": 211,
+    "CHEMBL2366416": 4,
+    "CHEMBL2366417": 4,
+    "CHEMBL2366418": 8,
+    "CHEMBL3714046": 3,
+    "CHEMBL3721312": 56,
+    "CHEMBL3784908": 41,
+    "CHEMBL3833": 4491,
+    "CHEMBL4523454": 144,
+    "CHEMBL4523902": 2,
+    "CHEMBL4523910": 2,
+    "CHEMBL4523911": 2,
+    "CHEMBL4523927": 2,
+    "CHEMBL4908": 4978,
+    "CHEMBL5857": 1900,
+    "CHEMBL6067080": 2
+   }
+  },
+  {
+   "check": "taar1_split",
+   "pass": true,
+   "physiology_1_rows": 483,
+   "physiology_2_rows": 11389
+  },
+  {
+   "check": "stimuli_equal_parent_molecules",
+   "pass": true,
+   "n_stimuli": 2934
+  },
+  {
+   "check": "physiology_1_rows_vs_raw",
+   "pass": true,
+   "sample": [
+    {
+     "activity_id": 19491285,
+     "ok": true,
+     "archive": {
+      "standard_type": "Activity",
+      "standard_relation": "",
+      "standard_value": "",
+      "standard_units": "",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL4482558",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1882218"
+     },
+     "raw": {
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4482558",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1882218"
+     }
+    },
+    {
+     "activity_id": 17643716,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "1.7",
+      "standard_units": "nM",
+      "pchembl_value": "8.77",
+      "assay_chembl_id": "CHEMBL3705399",
+      "document_chembl_id": "CHEMBL3639217",
+      "molecule_chembl_id": "CHEMBL3641753"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "1.7",
+      "standard_units": "nM",
+      "pchembl_value": "8.77",
+      "assay_chembl_id": "CHEMBL3705399",
+      "document_chembl_id": "CHEMBL3639217",
+      "molecule_chembl_id": "CHEMBL3641753"
+     }
+    },
+    {
+     "activity_id": 17643694,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "398.1",
+      "standard_units": "nM",
+      "pchembl_value": "6.40",
+      "assay_chembl_id": "CHEMBL3705399",
+      "document_chembl_id": "CHEMBL3639217",
+      "molecule_chembl_id": "CHEMBL3641731"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "398.1",
+      "standard_units": "nM",
+      "pchembl_value": "6.40",
+      "assay_chembl_id": "CHEMBL3705399",
+      "document_chembl_id": "CHEMBL3639217",
+      "molecule_chembl_id": "CHEMBL3641731"
+     }
+    },
+    {
+     "activity_id": 19491284,
+     "ok": true,
+     "archive": {
+      "standard_type": "Activity",
+      "standard_relation": "",
+      "standard_value": "",
+      "standard_units": "",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL4482557",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1882218"
+     },
+     "raw": {
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4482557",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1882218"
+     }
+    },
+    {
+     "activity_id": 16376017,
+     "ok": true,
+     "archive": {
+      "standard_type": "Inhibition",
+      "standard_relation": ">=",
+      "standard_value": "50.0",
+      "standard_units": "%",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL3734176",
+      "document_chembl_id": "CHEMBL3727343",
+      "molecule_chembl_id": "CHEMBL3727737"
+     },
+     "raw": {
+      "standard_type": "Inhibition",
+      "standard_relation": ">=",
+      "standard_value": "50.0",
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3734176",
+      "document_chembl_id": "CHEMBL3727343",
+      "molecule_chembl_id": "CHEMBL3727737"
+     }
+    },
+    {
+     "activity_id": 17643719,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "96.3",
+      "standard_units": "nM",
+      "pchembl_value": "7.02",
+      "assay_chembl_id": "CHEMBL3705399",
+      "document_chembl_id": "CHEMBL3639217",
+      "molecule_chembl_id": "CHEMBL3641756"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "96.3",
+      "standard_units": "nM",
+      "pchembl_value": "7.02",
+      "assay_chembl_id": "CHEMBL3705399",
+      "document_chembl_id": "CHEMBL3639217",
+      "molecule_chembl_id": "CHEMBL3641756"
+     }
+    },
+    {
+     "activity_id": 19491318,
+     "ok": true,
+     "archive": {
+      "standard_type": "Activity",
+      "standard_relation": "",
+      "standard_value": "",
+      "standard_units": "",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL4482591",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1882218"
+     },
+     "raw": {
+      "standard_type": "Activity",
+      "standard_relation": null,
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4482591",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1882218"
+     }
+    },
+    {
+     "activity_id": 19491347,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ratio",
+      "standard_relation": "=",
+      "standard_value": "0.57",
+      "standard_units": "",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL4482522",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1328799"
+     },
+     "raw": {
+      "standard_type": "Ratio",
+      "standard_relation": "=",
+      "standard_value": "0.57",
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL4482522",
+      "document_chembl_id": "CHEMBL4482311",
+      "molecule_chembl_id": "CHEMBL1328799"
+     }
+    }
+   ]
+  },
+  {
+   "check": "physiology_2_rows_vs_raw",
+   "pass": true,
+   "sample": [
+    {
+     "activity_id": 16286609,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "2.0",
+      "standard_units": "nM",
+      "pchembl_value": "8.70",
+      "assay_chembl_id": "CHEMBL3707886",
+      "document_chembl_id": "CHEMBL3638700",
+      "molecule_chembl_id": "CHEMBL3684888"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "2.0",
+      "standard_units": "nM",
+      "pchembl_value": "8.70",
+      "assay_chembl_id": "CHEMBL3707886",
+      "document_chembl_id": "CHEMBL3638700",
+      "molecule_chembl_id": "CHEMBL3684888"
+     }
+    },
+    {
+     "activity_id": 16273509,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "6.1",
+      "standard_units": "nM",
+      "pchembl_value": "8.21",
+      "assay_chembl_id": "CHEMBL3705634",
+      "document_chembl_id": "CHEMBL3638700",
+      "molecule_chembl_id": "CHEMBL3684892"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "6.1",
+      "standard_units": "nM",
+      "pchembl_value": "8.21",
+      "assay_chembl_id": "CHEMBL3705634",
+      "document_chembl_id": "CHEMBL3638700",
+      "molecule_chembl_id": "CHEMBL3684892"
+     }
+    },
+    {
+     "activity_id": 16523097,
+     "ok": true,
+     "archive": {
+      "standard_type": "Emax",
+      "standard_relation": "=",
+      "standard_value": "100.0",
+      "standard_units": "%",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL3783757",
+      "document_chembl_id": "CHEMBL3779872",
+      "molecule_chembl_id": "CHEMBL3680142"
+     },
+     "raw": {
+      "standard_type": "Emax",
+      "standard_relation": "=",
+      "standard_value": "100.0",
+      "standard_units": "%",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL3783757",
+      "document_chembl_id": "CHEMBL3779872",
+      "molecule_chembl_id": "CHEMBL3680142"
+     }
+    },
+    {
+     "activity_id": 17681633,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "367.2",
+      "standard_units": "nM",
+      "pchembl_value": "6.43",
+      "assay_chembl_id": "CHEMBL3705495",
+      "document_chembl_id": "CHEMBL3638970",
+      "molecule_chembl_id": "CHEMBL3672985"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "367.2",
+      "standard_units": "nM",
+      "pchembl_value": "6.43",
+      "assay_chembl_id": "CHEMBL3705495",
+      "document_chembl_id": "CHEMBL3638970",
+      "molecule_chembl_id": "CHEMBL3672985"
+     }
+    },
+    {
+     "activity_id": 27826184,
+     "ok": true,
+     "archive": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "235.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.63",
+      "assay_chembl_id": "CHEMBL5734660",
+      "document_chembl_id": "CHEMBL5727437",
+      "molecule_chembl_id": "CHEMBL3933475"
+     },
+     "raw": {
+      "standard_type": "Ki",
+      "standard_relation": "=",
+      "standard_value": "235.0",
+      "standard_units": "nM",
+      "pchembl_value": "6.63",
+      "assay_chembl_id": "CHEMBL5734660",
+      "document_chembl_id": "CHEMBL5727437",
+      "molecule_chembl_id": "CHEMBL3933475"
+     }
+    },
+    {
+     "activity_id": 29042776,
+     "ok": true,
+     "archive": {
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": "",
+      "standard_units": "s-1",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL5739500",
+      "document_chembl_id": "CHEMBL5729795",
+      "molecule_chembl_id": "CHEMBL3933475"
+     },
+     "raw": {
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5739500",
+      "document_chembl_id": "CHEMBL5729795",
+      "molecule_chembl_id": "CHEMBL3933475"
+     }
+    },
+    {
+     "activity_id": 26920149,
+     "ok": true,
+     "archive": {
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": "",
+      "standard_units": "",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL5731299",
+      "document_chembl_id": "CHEMBL5725683",
+      "molecule_chembl_id": "CHEMBL5924620"
+     },
+     "raw": {
+      "standard_type": "kon",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": null,
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5731299",
+      "document_chembl_id": "CHEMBL5725683",
+      "molecule_chembl_id": "CHEMBL5924620"
+     }
+    },
+    {
+     "activity_id": 27825532,
+     "ok": true,
+     "archive": {
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": "",
+      "standard_units": "s-1",
+      "pchembl_value": "",
+      "assay_chembl_id": "CHEMBL5734661",
+      "document_chembl_id": "CHEMBL5727437",
+      "molecule_chembl_id": "CHEMBL3910611"
+     },
+     "raw": {
+      "standard_type": "k_off",
+      "standard_relation": "=",
+      "standard_value": null,
+      "standard_units": "s-1",
+      "pchembl_value": null,
+      "assay_chembl_id": "CHEMBL5734661",
+      "document_chembl_id": "CHEMBL5727437",
+      "molecule_chembl_id": "CHEMBL3910611"
+     }
+    }
+   ]
+  },
+  {
+   "check": "all_cids_inchikey_match",
+   "pass": true,
+   "n_checked": 2882,
+   "n_mismatch": 0,
+   "mismatches": [],
+   "spot_names": [
+    {
+     "Stimulus": "CHEMBL3641747",
+     "chembl_name": "",
+     "CID": "68325534",
+     "pubchem_name": "jfcgyxakvcwcko-cybmujfwsa-n"
+    },
+    {
+     "Stimulus": "CHEMBL3645395",
+     "chembl_name": "",
+     "CID": "24947333",
+     "pubchem_name": "us8586617, 78"
+    },
+    {
+     "Stimulus": "CHEMBL6197975",
+     "chembl_name": "",
+     "CID": "122566233",
+     "pubchem_name": "n-[(2s)-2-pyrrolidinylmethyl]-1h-benzimidazole-5-sulfonamide hydrochloride"
+    },
+    {
+     "Stimulus": "CHEMBL1423790",
+     "chembl_name": "",
+     "CID": "2305793",
+     "pubchem_name": "3-amino-1-(2-phenylethyl)thiourea"
+    },
+    {
+     "Stimulus": "CHEMBL3892560",
+     "chembl_name": "",
+     "CID": "53250590",
+     "pubchem_name": "us9452980, 302"
+    },
+    {
+     "Stimulus": "CHEMBL5992393",
+     "chembl_name": "",
+     "CID": "118484391",
+     "pubchem_name": "us9840501, example 6"
+    },
+    {
+     "Stimulus": "CHEMBL5920121",
+     "chembl_name": "",
+     "CID": "118694672",
+     "pubchem_name": "us9957261, example 43"
+    },
+    {
+     "Stimulus": "CHEMBL3656483",
+     "chembl_name": "",
+     "CID": "56958617",
+     "pubchem_name": "kixoqiisejxzrj-inizcteosa-n"
+    },
+    {
+     "Stimulus": "CHEMBL5839194",
+     "chembl_name": "",
+     "CID": "118694776",
+     "pubchem_name": "us9957261, example 91"
+    },
+    {
+     "Stimulus": "CHEMBL3727737",
+     "chembl_name": "",
+     "CID": "118292",
+     "pubchem_name": "kephalis"
+    },
+    {
+     "Stimulus": "CHEMBL5811355",
+     "chembl_name": "",
+     "CID": "118485018",
+     "pubchem_name": "us9840501, example 56"
+    },
+    {
+     "Stimulus": "CHEMBL3684917",
+     "chembl_name": "",
+     "CID": "59323818",
+     "pubchem_name": "xktgbhsdzhvhsh-uhfffaoysa-n"
+    }
+   ],
+   "note": "InChIKey recomputed with RDKit from PubChem IsomericSMILES; any mismatch would be a toolkit difference (the lookup itself is an exact InChIKey match)"
+  },
+  {
+   "check": "unresolved_listed",
+   "pass": true,
+   "n_unresolved": 52,
+   "reasons": {
+    "ambiguous": 18,
+    "no PubChem match": 32,
+    "no structure": 2
+   }
+  },
+  {
+   "check": "pchembl_range",
+   "pass": true,
+   "min": 4.0,
+   "max": 10.46,
+   "n": 5855
+  },
+  {
+   "check": "nM_values_nonnegative",
+   "pass": true,
+   "n": 6170,
+   "min": 0.00044,
+   "max": 12909000.0
+  },
+  {
+   "check": "percent_values_range",
+   "pass": true,
+   "n": 488,
+   "min": -12.0,
+   "max": 183.33,
+   "note": "ChEMBL % values can exceed 100 (Emax relative to a reference agonist) or be negative"
+  },
+  {
+   "check": "no_value_rows",
+   "pass": true,
+   "n": 4806,
+   "note": "rows with neither value nor text (kon/k_off patent placeholders in TAAR1 patents) kept as released"
+  },
+  {
+   "check": "subjects_all_used",
+   "pass": true,
+   "n_subjects": 35
+  },
+  {
+   "check": "documents",
+   "pass": true,
+   "n_documents": 54,
+   "n_documents_olfactory_targets": 11,
+   "n_with_doi": 29,
+   "doc_types": {
+    "PUBLICATION": 27,
+    "PATENT": 24,
+    "DATASET": 3
+   }
+  },
+  {
+   "check": "overlap",
+   "pass": true,
+   "m2or": {
+    "file": "M2OR_20230428.csv",
+    "documents_shared_by_doi": 0,
+    "m2or_rows_from_shared_documents": 0,
+    "m2or_rows_for_OR51E2_OR5K1_OR10J3": 127,
+    "m2or_rows_taar_any": 0,
+    "or_receptor_molecule_pairs_archive": 82,
+    "or_receptor_molecule_pairs_also_in_m2or": 25
+   },
+   "iobpdb": {
+    "file": "OBP_info.csv",
+    "documents_shared_by_doi": 0,
+    "shared": [],
+    "iobpdb_acyrthosiphon_pisum_proteins": 0
+   }
+  }
+ ]
+}
