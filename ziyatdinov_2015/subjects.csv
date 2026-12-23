@@ -1,0 +1,17 @@
+Subject,manufacturer,technology,model_inferred,board_channel,type_code,voltage_V,load_resistor_unit_unstated,conditioning_class
+1,Figaro,MOX,TGS2610,5,10,5.0,21,10_5
+2,Figaro,MOX,TGS2610,2,10,5.0,21,10_5
+3,Figaro,MOX,TGS2602,1,2,5.0,21,2_5
+4,Figaro,MOX,TGS2600,10,0,5.0,21,0_5
+5,Figaro,MOX,TGS2610,4,10,5.0,21,10_5
+6,Figaro,MOX,TGS2611,14,11,5.0,21,11_5
+7,Figaro,MOX,TGS2610,15,10,5.0,21,10_5
+8,Figaro,MOX,TGS2620,12,20,5.0,21,20_5
+9,Figaro,MOX,TGS2610,11,10,3.3,82,10_3.3
+10,Figaro,MOX,TGS2620,13,20,3.3,82,20_3.3
+11,Figaro,MOX,TGS2602,3,2,3.3,82,2_3.3
+12,Figaro,MOX,TGS2611,8,11,3.3,82,11_3.3
+13,Figaro,MOX,TGS2610,0,10,3.3,82,10_3.3
+14,Figaro,MOX,TGS2610,6,10,3.3,82,10_3.3
+15,Figaro,MOX,TGS2610,9,10,3.3,82,10_3.3
+16,Figaro,MOX,TGS2600,7,0,3.3,82,0_3.3

@@ -1,0 +1,66 @@
+{
+ "lookups": {
+  "acetone": {
+   "candidates": [
+    180
+   ],
+   "cid": 180,
+   "crosscheck": {
+    "cas": {
+     "candidates": [
+      180
+     ],
+     "query": "67-64-1"
+    },
+    "smiles": {
+     "candidates": [
+      180
+     ],
+     "inchikey": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+     "query": "CC(C)=O"
+    }
+   },
+   "via": "name"
+  },
+  "ethanol": {
+   "candidates": [
+    702
+   ],
+   "cid": 702,
+   "crosscheck": {
+    "cas": {
+     "candidates": [
+      702
+     ],
+     "query": "64-17-5"
+    },
+    "smiles": {
+     "candidates": [
+      702
+     ],
+     "inchikey": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+     "query": "CCO"
+    }
+   },
+   "via": "name"
+  }
+ },
+ "properties": {
+  "180": {
+   "CID": 180,
+   "IUPACName": "propan-2-one",
+   "IsomericSMILES": "CC(=O)C",
+   "MolecularWeight": 58.08,
+   "name": "acetone"
+  },
+  "702": {
+   "CID": 702,
+   "IUPACName": "ethanol",
+   "IsomericSMILES": "CCO",
+   "MolecularWeight": 46.07,
+   "name": "ethanol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

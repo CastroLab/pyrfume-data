@@ -1,0 +1,13 @@
+Stimulus,CID,Mixture,name,concentration_pct_v_v,solvent,volume_uL,acetone_pct_v_v,ethanol_pct_v_v,gas_class,is_blank,source_plot_color
+ace-0.1,180,,acetone,0.1,water,10,0.1,0.0,acetone,False,FCAE91
+ace-0.1-eth-0.1,,ace-0.1-eth-0.1,acetone + ethanol,,water,10,0.1,0.1,mixture,False,FFFF99
+ace-0.1-eth-0.3,,ace-0.1-eth-0.3,acetone + ethanol,,water,10,0.1,0.3,mixture,False,B2DF8A
+ace-0.1-eth-1,,ace-0.1-eth-1,acetone + ethanol,,water,10,0.1,1.0,mixture,False,33A02C
+ace-0.3,180,,acetone,0.3,water,10,0.3,0.0,acetone,False,FB6A4A
+ace-0.3-eth-0.1,,ace-0.3-eth-0.1,acetone + ethanol,,water,10,0.3,0.1,mixture,False,E6AB02
+ace-1,180,,acetone,1.0,water,10,1.0,0.0,acetone,False,CB181D
+ace-1-eth-0.1,,ace-1-eth-0.1,acetone + ethanol,,water,10,1.0,0.1,mixture,False,A6761D
+air,,,"air (water blank, no analyte)",,water,10,0.0,0.0,air,True,252525
+eth-0.1,702,,ethanol,0.1,water,10,0.0,0.1,ethanol,False,BDD7E7
+eth-0.3,702,,ethanol,0.3,water,10,0.0,0.3,ethanol,False,6BAED6
+eth-1,702,,ethanol,1.0,water,10,0.0,1.0,ethanol,False,2171B5
