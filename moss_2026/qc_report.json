@@ -1,0 +1,415 @@
+{
+ "archive": "moss_2026",
+ "date": "2026-12-23",
+ "validator": "0 errors, 0 warnings",
+ "determinism": {
+  "main_py_two_clean_runs_identical": true,
+  "sha256": [
+   "c5803c64fdd35b9ef561d7ac7d771b88744e3e577d33976e4966f9b050616241  molecules.csv",
+   "29d7ac5f33654d220abe18c9dc40d38877a1e3be64b8a18941d22e00a9064c15  stimuli.csv",
+   "d49eed8636696b23c4ecda28b63f303109f79a75158ee55a009860f7c36c5564  subjects.csv",
+   "c6e62073f5668ae7a86cb3118a052582595a9da818d6bcf55860751135ae7aab  physiology_1.csv",
+   "52b7186ef1d622f1eec0daf81962fb6e705a7867e8cf32cc626deb3944b1cc13  physiology_2.csv",
+   "8b3257243090f344b6799b9797f0772c3a70fab550c8aecc027e6b2e6c557b40  physiology_3.csv"
+  ],
+  "extract_py_rerun_sub-134_ses-22_identical": true
+ },
+ "counts": {
+  "stimuli": 12,
+  "molecules": 11,
+  "unresolved_stimuli": [
+   "mineral oil (solvent control, mixture)"
+  ],
+  "sessions": 12,
+  "animals": 8,
+  "glomerular_rois": 3373,
+  "rois_per_session": {
+   "sub-124_ses-3": 559,
+   "sub-125_ses-1": 325,
+   "sub-126_ses-1": 323,
+   "sub-134_ses-22": 73,
+   "sub-134_ses-6": 306,
+   "sub-141_ses-1": 210,
+   "sub-141_ses-5": 153,
+   "sub-141_ses-8": 198,
+   "sub-148_ses-2": 286,
+   "sub-148_ses-3": 318,
+   "sub-149_ses-1": 219,
+   "sub-1716_ses-1": 403
+  },
+  "presentations_per_session": {
+   "124_3": 240,
+   "125_1": 480,
+   "126_1": 480,
+   "134_22": 100,
+   "134_6": 240,
+   "141_1": 100,
+   "141_5": 100,
+   "141_8": 100,
+   "148_2": 100,
+   "148_3": 100,
+   "149_1": 100,
+   "1716_1": 480
+  },
+  "rows": {
+   "physiology_1.csv": 145700,
+   "physiology_2.csv": 712080,
+   "physiology_3.csv": 37562,
+   "subjects.csv": 3373
+  },
+  "dropped": "sub-124 ses-3 trial 240 (starts at 4960.3 s, after last frame 4952.4 s): 559 ROI-rows",
+  "paper_reconciliation": "ROI counts equal Moss 2026 Table 1 for m1s1=73, m2s1=210, m2s2=153, m2s3=198, m3s1=286, m4s1=219, m4s2(318, lab: mouse 148), m7s1=323, m8s1=306. Block sessions: 4 odors x 10 solitary + 3 pairs x 10 = 100 presentations as in Methods. Random: 480 presentations in 3 sessions (Methods: 480 trials); sub-124 ses-3 and sub-134 ses-6 have 241/240 (shorter sessions, as released). Table 1 sessions m5, m6, m9 (3 sessions), m10 are not on DANDI; DANDI has sub-124 ses-3, sub-125 ses-1, sub-1716 ses-1 not matched to Table 1 by ROI count."
+ },
+ "spotcheck_vs_raw_nwb": {
+  "method": "re-streamed fluorescence of one FOV from the DANDI S3 NWB and recomputed baseline/on/off for random rows of the committed per-trial tables; odorant label of the NWB trial row compared to Stimulus",
+  "physiology_1.csv": {
+   "session": "sub-141_ses-8 FOV2",
+   "n": 6,
+   "ok": true,
+   "rows": [
+    {
+     "table": "physiology_1.csv",
+     "Subject": "141_8_FOV2_018",
+     "trial": 14,
+     "Stimulus": "methyl salicylate",
+     "baseline_csv": 527.6354,
+     "baseline_nwb": 527.6353882629,
+     "on_csv": 125.277954,
+     "on_nwb": 125.2779559003,
+     "off_csv": 189.71179,
+     "off_nwb": 189.7117939738
+    },
+    {
+     "table": "physiology_1.csv",
+     "Subject": "141_8_FOV2_014",
+     "trial": 32,
+     "Stimulus": "acetophenone",
+     "baseline_csv": 1101.5134,
+     "baseline_nwb": 1101.513457063,
+     "on_csv": -136.94965,
+     "on_nwb": -136.9496839322,
+     "off_csv": 33.9032,
+     "off_nwb": 33.9031102564
+    },
+    {
+     "table": "physiology_1.csv",
+     "Subject": "141_8_FOV2_081",
+     "trial": 6,
+     "Stimulus": "methyl salicylate",
+     "baseline_csv": 546.2642,
+     "baseline_nwb": 546.2642267401,
+     "on_csv": 11.515381,
+     "on_nwb": 11.515391352,
+     "off_csv": 9.573425,
+     "off_nwb": 9.573422915
+    },
+    {
+     "table": "physiology_1.csv",
+     "Subject": "141_8_FOV2_030",
+     "trial": 88,
+     "Stimulus": "acetophenone",
+     "baseline_csv": 844.7529,
+     "baseline_nwb": 844.7529217609,
+     "on_csv": 226.68872,
+     "on_nwb": 226.6887787099,
+     "off_csv": null,
+     "off_nwb": null
+    },
+    {
+     "table": "physiology_1.csv",
+     "Subject": "141_8_FOV2_024",
+     "trial": 120,
+     "Stimulus": "allyl sulfide",
+     "baseline_csv": 657.021,
+     "baseline_nwb": 657.0209663587,
+     "on_csv": 93.823,
+     "on_nwb": 93.8230058719,
+     "off_csv": null,
+     "off_nwb": null
+    },
+    {
+     "table": "physiology_1.csv",
+     "Subject": "141_8_FOV2_003",
+     "trial": 186,
+     "Stimulus": "methyl salicylate",
+     "baseline_csv": 664.5997,
+     "baseline_nwb": 664.5996922084,
+     "on_csv": -35.898865,
+     "on_nwb": -35.8988912394,
+     "off_csv": 22.976807,
+     "off_nwb": 22.9767777084
+    }
+   ]
+  },
+  "physiology_2.csv": {
+   "session": "sub-125_ses-1 FOV1",
+   "n": 6,
+   "ok": true,
+   "rows": [
+    {
+     "table": "physiology_2.csv",
+     "Subject": "125_1_FOV1_040",
+     "trial": 250,
+     "Stimulus": "eugenol",
+     "baseline_csv": 65.30504,
+     "baseline_nwb": 65.3050374858,
+     "on_csv": 19.914307,
+     "on_nwb": 19.9143050639,
+     "off_csv": -0.26576996,
+     "off_nwb": -0.265769399
+    },
+    {
+     "table": "physiology_2.csv",
+     "Subject": "125_1_FOV1_006",
+     "trial": 443,
+     "Stimulus": "anisole",
+     "baseline_csv": 37.17931,
+     "baseline_nwb": 37.1793115234,
+     "on_csv": 4.0724792,
+     "on_nwb": 4.0724774424,
+     "off_csv": 0.47237778,
+     "off_nwb": 0.4723763784
+    },
+    {
+     "table": "physiology_2.csv",
+     "Subject": "125_1_FOV1_074",
+     "trial": 140,
+     "Stimulus": "anisole",
+     "baseline_csv": 92.13866,
+     "baseline_nwb": 92.13865448,
+     "on_csv": 2.3400803,
+     "on_nwb": 2.3400834147,
+     "off_csv": -9.264404,
+     "off_nwb": -9.2644043477
+    },
+    {
+     "table": "physiology_2.csv",
+     "Subject": "125_1_FOV1_088",
+     "trial": 323,
+     "Stimulus": "eugenol",
+     "baseline_csv": 40.479618,
+     "baseline_nwb": 40.4796178945,
+     "on_csv": 1.9409103,
+     "on_nwb": 1.9409103902,
+     "off_csv": 3.9243736,
+     "off_nwb": 3.9243734283
+    },
+    {
+     "table": "physiology_2.csv",
+     "Subject": "125_1_FOV1_020",
+     "trial": 384,
+     "Stimulus": "mineral oil",
+     "baseline_csv": 63.313995,
+     "baseline_nwb": 63.3139968872,
+     "on_csv": 8.005646,
+     "on_nwb": 8.0056420803,
+     "off_csv": 5.621063,
+     "off_nwb": 5.621062266
+    },
+    {
+     "table": "physiology_2.csv",
+     "Subject": "125_1_FOV1_093",
+     "trial": 305,
+     "Stimulus": "trans-cinnamaldehyde",
+     "baseline_csv": 120.15724,
+     "baseline_nwb": 120.1572399902,
+     "on_csv": -4.01915,
+     "on_nwb": -4.0191460419,
+     "off_csv": 1.2269821,
+     "off_nwb": 1.2269859823
+    }
+   ]
+  },
+  "physiology_3.csv": {
+   "n": 8,
+   "ok": true,
+   "rows": [
+    {
+     "Stimulus": "methyl salicylate",
+     "Subject": "149_1_FOV1_017",
+     "condition": "pair_second",
+     "n": 10,
+     "n_re": 10,
+     "on": 4.370269775390625,
+     "on_re": 4.370269619999999,
+     "off": 41.38619384765625,
+     "off_re": 41.386193549999994
+    },
+    {
+     "Stimulus": "1,4-cineole",
+     "Subject": "125_1_FOV2_011",
+     "condition": "random",
+     "n": 21,
+     "n_re": 21,
+     "on": 7.008375258672805,
+     "on_re": 7.008375028571429,
+     "off": 9.817555745442707,
+     "off_re": 9.817555658571429
+    },
+    {
+     "Stimulus": "allyl sulfide",
+     "Subject": "148_3_FOV1_079",
+     "condition": "solitary",
+     "n": 10,
+     "n_re": 10,
+     "on": 33.6367431640625,
+     "on_re": 33.63674355,
+     "off": 49.077447509765626,
+     "off_re": 49.077447230000004
+    },
+    {
+     "Stimulus": "allyl sulfide",
+     "Subject": "141_8_FOV2_012",
+     "condition": "solitary",
+     "n": 10,
+     "n_re": 10,
+     "on": 78.46779174804688,
+     "on_re": 78.46779115999999,
+     "off": 159.47742309570313,
+     "off_re": 159.477422
+    },
+    {
+     "Stimulus": "trans-cinnamaldehyde",
+     "Subject": "134_6_FOV2_055",
+     "condition": "random",
+     "n": 19,
+     "n_re": 19,
+     "on": 0.0120745207134046,
+     "on_re": 0.012074500210526263,
+     "off": 0.974827013517681,
+     "off_re": 0.9748270031578947
+    },
+    {
+     "Stimulus": "anisole",
+     "Subject": "134_6_FOV2_145",
+     "condition": "random",
+     "n": 16,
+     "n_re": 16,
+     "on": 5.481992721557617,
+     "on_re": 5.48199272125,
+     "off": 0.6443595886230469,
+     "off_re": 0.644359585625
+    },
+    {
+     "Stimulus": "1,4-cineole",
+     "Subject": "1716_1_FOV1_094",
+     "condition": "random",
+     "n": 21,
+     "n_re": 21,
+     "on": -2.278269994826544,
+     "on_re": -2.278269995714285,
+     "off": 0.1907784598214285,
+     "off_re": 0.19077846666666667
+    },
+    {
+     "Stimulus": "anisole",
+     "Subject": "124_3_FOV3_012",
+     "condition": "random",
+     "n": 16,
+     "n_re": 16,
+     "on": 2.200369924306869,
+     "on_re": 2.20036995125,
+     "off": 0.8901899456977844,
+     "off_re": 0.890189925
+    }
+   ]
+  }
+ },
+ "alignment_check": "Population PSTH of |F-F0| around first-of-bout onsets rises in the first 0.5 s after onset and not before (sub-141_ses-8 FOV2: 66 -> 129 au; sub-125_ses-1 FOV1: 9.1 -> 14.1 au, back to ~9.7 by 2.5 s after the 1 s odor).",
+ "cid_checks": {
+  "n": 11,
+  "method": "name -> PubChem bulk synonym (unique match for all 11); CID equals the PubChem link written by the data provider into the NWB HERD; IUPAC/SMILES inspected against the odorant name",
+  "results": {
+   "1,4-cineole": 10106,
+   "2-ethylphenol": 6997,
+   "2-methylpyrazine": 7976,
+   "acetophenone": 7410,
+   "allyl sulfide": 11617,
+   "anisaldehyde": 31244,
+   "anisole": 7519,
+   "eugenol": 3314,
+   "isoeugenol": 853433,
+   "methyl salicylate": 4133,
+   "trans-cinnamaldehyde": 637511
+  },
+  "all_ok": true
+ },
+ "value_ranges": {
+  "physiology_1.csv": {
+   "baseline_F_au": [
+    64.12236,
+    168.5264654,
+    493.3275,
+    1355.3982920000033,
+    2243.04
+   ],
+   "on_dF_au": [
+    -552.4336,
+    -123.84410439999999,
+    4.97547915,
+    423.39442730000127,
+    1431.3761
+   ],
+   "off_dF_au": [
+    -636.9145,
+    -89.5234802,
+    12.4593355,
+    393.4195856000001,
+    941.9809
+   ],
+   "baseline_nonpositive_frac": 0.0
+  },
+  "physiology_2.csv": {
+   "baseline_F_au": [
+    -7.930657,
+    5.0939747849999995,
+    65.92192,
+    195.58529619999982,
+    403.0637
+   ],
+   "on_dF_au": [
+    -108.87018,
+    -17.39615517,
+    0.179430965,
+    41.69156832999997,
+    391.1049
+   ],
+   "off_dF_au": [
+    -99.66324,
+    -14.28905005,
+    0.08822632,
+    21.750124559999957,
+    280.54974
+   ],
+   "baseline_nonpositive_frac": 0.0028002471632400856
+  },
+  "note": "[min, p1, median, p99, max]; lab-pipeline fluorescence units. Baselines in random sessions are offset-subtracted (median 66 au; non-positive in 1.1% of ROI-trials of sub-124 ses-3, 0.28% of sub-126, 0.02% of sub-125), so dF/F ratios are not formed.",
+  "baseline_nonpositive_frac_by_session": {
+   "124_3": 0.01136,
+   "125_1": 0.00023,
+   "126_1": 0.0028,
+   "134_22": 0.0,
+   "134_6": 0.0,
+   "141_1": 0.0,
+   "141_5": 0.0,
+   "141_8": 0.0,
+   "148_2": 0.0,
+   "148_3": 0.0,
+   "149_1": 0.0,
+   "1716_1": 0.0
+  }
+ },
+ "missing_values": {
+  "p1_off_blank": 43710,
+  "p1_pair_first_rows": 43710,
+  "p2_off_blank": 0,
+  "p1_on_blank": 0,
+  "p2_on_blank": 0,
+  "baseline_blank": 0
+ },
+ "open_issues": [
+  "Odorant label conflict (1,4-cineole/cineole, 2-ethylphenol/2-ethylpyrazine, anisaldehyde/isoamyl acetate) between NWB+Pirhayati 2024 and Moss 2026 Methods; CIDs follow NWB labels.",
+  "Uses DANDI draft assets (2026-12-01 re-conversion); asset ids/sha256 from DANDI metadata, NWB never downloaded.",
+  "OdorConfig concentration values (unitless) in random sessions disagree with the 10% v/v in both papers' Methods."
+ ]
+}
