@@ -1,0 +1,71 @@
+{
+ "all_pass": true,
+ "archive": "li_2024",
+ "checks": [
+  {
+   "check": "n_subjects",
+   "detail": "650 (Ottawa 194 + PROBE 209 + DeNoPa 247)",
+   "pass": true
+  },
+  {
+   "check": "n_behavior_1_rows",
+   "detail": "26568 vs expected 26568",
+   "pass": true
+  },
+  {
+   "check": "paper_counts",
+   "detail": "{\"PD\": 297, \"HC\": 281, \"MSA\": 36, \"PSP\": 32, \"DLB\": 4}",
+   "pass": true
+  },
+  {
+   "check": "n_stimuli",
+   "detail": "60",
+   "pass": true
+  },
+  {
+   "check": "item_sum_equals_total_Ottawa",
+   "detail": "194 visits compared",
+   "pass": true
+  },
+  {
+   "check": "item_sum_equals_total_PROBE",
+   "detail": "209 visits compared",
+   "pass": true
+  },
+  {
+   "check": "item_sum_equals_total_DeNoPa",
+   "detail": "653 visits compared",
+   "pass": true
+  },
+  {
+   "check": "spot_check_behavior_1",
+   "detail": "[{\"row\": {\"Stimulus\": \"UPSIT_06\", \"Subject\": \"Ottawa_44\", \"visit\": \"baseline\", \"correct\": true, \"selected_option\": 2.0}, \"raw_B\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"UPSIT_36\", \"Subject\": \"PROBE_18\", \"visit\": \"baseline\", \"correct\": false, \"selected_option\": NaN}, \"raw_B\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": \"UPSIT_09\", \"Subject\": \"Ottawa_257\", \"visit\": \"baseline\", \"correct\": true, \"selected_option\": 3.0}, \"raw_B\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"SST_ID_03\", \"Subject\": \"DeNoPa_105\", \"visit\": \"followup_72_months\", \"correct\": true, \"selected_option\": NaN}, \"raw_B\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"SST_ID_13\", \"Subject\": \"DeNoPa_98\", \"visit\": \"baseline\", \"correct\": true, \"selected_option\": NaN}, \"raw_B\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"UPSIT_16\", \"Subject\": \"PROBE_159\", \"visit\": \"baseline\", \"correct\": true, \"selected_option\": NaN}, \"raw_B\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"UPSIT_14\", \"Subject\": \"PROBE_136\", \"visit\": \"baseline\", \"correct\": false, \"selected_option\": NaN}, \"raw_B\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": \"UPSIT_07\", \"Subject\": \"PROBE_99\", \"visit\": \"baseline\", \"correct\": false, \"selected_option\": NaN}, \"raw_B\": 0, \"ok\": true}]",
+   "pass": true
+  },
+  {
+   "check": "spot_check_behavior_2",
+   "detail": "[{\"row\": {\"Stimulus\": \"SST_ID_total\", \"Subject\": \"DeNoPa_236\", \"visit\": \"followup_48_months\", \"age_group_years\": \"50-60\", \"score\": 4.0, \"percentile\": 4.0, \"olfaction_category\": \"reduced\", \"n_missing_items\": 0.0}, \"raw\": 4.0, \"ok\": true}, {\"row\": {\"Stimulus\": \"SST_TH\", \"Subject\": \"DeNoPa_160\", \"visit\": \"baseline\", \"age_group_years\": \"70-80\", \"score\": 0.0, \"percentile\": NaN, \"olfaction_category\": NaN, \"n_missing_items\": NaN}, \"raw\": 0.0, \"ok\": true}, {\"row\": {\"Stimulus\": \"SST_ID_total\", \"Subject\": \"DeNoPa_39\", \"visit\": \"followup_72_months\", \"age_group_years\": \"70-80\", \"score\": 10.0, \"percentile\": 38.0, \"olfaction_category\": \"normal\", \"n_missing_items\": 0.0}, \"raw\": 10.0, \"ok\": true}, {\"row\": {\"Stimulus\": \"UPSIT_total\", \"Subject\": \"Ottawa_138\", \"visit\": \"baseline\", \"age_group_years\": \"60-70\", \"score\": 36.0, \"percentile\": 68.0, \"olfaction_category\": \"normal\", \"n_missing_items\": NaN}, \"raw\": 36.0, \"ok\": true}, {\"row\": {\"Stimulus\": \"SST_ID_total\", \"Subject\": \"DeNoPa_173\", \"visit\": \"baseline\", \"age_group_years\": \"70-80\", \"score\": 8.0, \"percentile\": 18.0, \"olfaction_category\": \"normal\", \"n_missing_items\": 0.0}, \"raw\": 8.0, \"ok\": true}, {\"row\": {\"Stimulus\": \"SST_TH\", \"Subject\": \"DeNoPa_219\", \"visit\": \"baseline\", \"age_group_years\": \"70-80\", \"score\": 3.0, \"percentile\": NaN, \"olfaction_category\": NaN, \"n_missing_items\": NaN}, \"raw\": 3.0, \"ok\": true}]",
+   "pass": true
+  },
+  {
+   "check": "ranges",
+   "detail": "scores within test ranges",
+   "pass": true
+  }
+ ],
+ "observations": {
+  "denopa_selected_option_0": 1,
+  "group_counts": {
+   "DeNoPa|HC": 109,
+   "DeNoPa|MSA/PSP": 9,
+   "DeNoPa|PD/DLB": 129,
+   "Ottawa|HC": 118,
+   "Ottawa|MSA/PSP": 6,
+   "Ottawa|PD/DLB": 70,
+   "PROBE|HC": 54,
+   "PROBE|MSA/PSP": 53,
+   "PROBE|PD/DLB": 102
+  },
+  "ottawa_selected_option_5": 83
+ }
+}
