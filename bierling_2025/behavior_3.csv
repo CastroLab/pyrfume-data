@@ -1,0 +1,967 @@
+Stimulus,Subject,pilot_group,intensive_1_100
+1Hexa,pilot051,5,20
+1Hexa,pilot052,5,50
+1Hexa,pilot053,5,75
+1Hexa,pilot054,5,50
+1Hexa,pilot055,5,25
+1Hexa,pilot056,5,35
+1Hexa,pilot057,5,30
+1Hexa,pilot058,5,60
+1Hexa,pilot059,5,50
+1Hexa,pilot060,5,25
+1Octa_1-10_0.5ml,pilot051,5,30
+1Octa_1-10_0.5ml,pilot052,5,20
+1Octa_1-10_0.5ml,pilot053,5,30
+1Octa_1-10_0.5ml,pilot054,5,20
+1Octa_1-10_0.5ml,pilot055,5,25
+1Octa_1-10_0.5ml,pilot056,5,50
+1Octa_1-10_0.5ml,pilot057,5,50
+1Octa_1-10_0.5ml,pilot058,5,40
+1Octa_1-10_0.5ml,pilot059,5,30
+1Octa_1-10_0.5ml,pilot060,5,30
+1Unde,pilot091,9 & 10,30
+1Unde,pilot092,9 & 10,15
+1Unde,pilot093,9 & 10,18
+1Unde,pilot094,9 & 10,20
+1Unde,pilot095,9 & 10,20
+1Unde,pilot096,9 & 10,10
+1Unde,pilot097,9 & 10,20
+1Unde,pilot098,9 & 10,10
+1Unde,pilot099,9 & 10,10
+1Unde,pilot100,9 & 10,10
+2Nona,pilot018,2,100
+2Nona,pilot019,2,70
+2Nona,pilot020,2,70
+2Nona,pilot021,2,90
+2Nona,pilot022,2,100
+2Nona,pilot023,2,22
+2Nona,pilot024,2,27
+2Nona,pilot025,2,90
+2Nona,pilot026,2,35
+2Nona,pilot027,2,37
+2Penta_1-100_0.5ml,pilot051,5,20
+2Penta_1-100_0.5ml,pilot052,5,30
+2Penta_1-100_0.5ml,pilot053,5,20
+2Penta_1-100_0.5ml,pilot054,5,5
+2Penta_1-100_0.5ml,pilot055,5,0
+2Penta_1-100_0.5ml,pilot056,5,15
+2Penta_1-100_0.5ml,pilot057,5,0
+2Penta_1-100_0.5ml,pilot058,5,10
+2Penta_1-100_0.5ml,pilot059,5,20
+2Penta_1-100_0.5ml,pilot060,5,18
+2Propa,pilot081,8,60
+2Propa,pilot082,8,30
+2Propa,pilot083,8,50
+2Propa,pilot084,8,20
+2Propa,pilot085,8,30
+2Propa,pilot086,8,25
+2Propa,pilot087,8,90
+2Propa,pilot088,8,40
+2Propa,pilot089,8,50
+2Propa,pilot090,8,30
+3Hexa_1-100_0.5ml,pilot040,4,80
+3Hexa_1-100_0.5ml,pilot041,4,80
+3Hexa_1-100_0.5ml,pilot042,4,10
+3Hexa_1-100_0.5ml,pilot043,4,70
+3Hexa_1-100_0.5ml,pilot044,4,15
+3Hexa_1-100_0.5ml,pilot045,4,15
+3Hexa_1-100_0.5ml,pilot046,4,10
+3Hexa_1-100_0.5ml,pilot047,4,0
+3Hexa_1-100_0.5ml,pilot048,4,10
+3Hexa_1-100_0.5ml,pilot049,4,5
+3Hexa_1-100_0.5ml,pilot050,4,30
+3Hexphen_1-10_0.5ml,pilot061,6,45
+3Hexphen_1-10_0.5ml,pilot062,6,45
+3Hexphen_1-10_0.5ml,pilot063,6,10
+3Hexphen_1-10_0.5ml,pilot064,6,2
+3Hexphen_1-10_0.5ml,pilot065,6,10
+3Hexphen_1-10_0.5ml,pilot066,6,25
+3Hexphen_1-10_0.5ml,pilot067,6,70
+3Hexphen_1-10_0.5ml,pilot068,6,25
+3Hexphen_1-10_0.5ml,pilot069,6,40
+3Hexphen_1-10_0.5ml,pilot070,6,20
+4Carvo,pilot081,8,60
+4Carvo,pilot082,8,60
+4Carvo,pilot083,8,60
+4Carvo,pilot084,8,50
+4Carvo,pilot085,8,100
+4Carvo,pilot086,8,80
+4Carvo,pilot087,8,40
+4Carvo,pilot088,8,90
+4Carvo,pilot089,8,50
+4Carvo,pilot090,8,45
+Acepyr,pilot071,7,95
+Acepyr,pilot072,7,40
+Acepyr,pilot073,7,90
+Acepyr,pilot074,7,100
+Acepyr,pilot075,7,60
+Acepyr,pilot076,7,50
+Acepyr,pilot077,7,100
+Acepyr,pilot078,7,40
+Acepyr,pilot079,7,65
+Acepyr,pilot080,7,85
+Aceto,pilot040,3,50
+Aceto,pilot041,3,90
+Aceto,pilot042,3,70
+Aceto,pilot043,3,90
+Aceto,pilot044,3,40
+Aceto,pilot045,3,80
+Aceto,pilot046,3,55
+Aceto,pilot047,3,30
+Aceto,pilot048,3,10
+Aceto,pilot049,3,25
+Aceto,pilot050,3,90
+Allycap_1-10_0.5ml,pilot061,6,12
+Allycap_1-10_0.5ml,pilot062,6,50
+Allycap_1-10_0.5ml,pilot063,6,15
+Allycap_1-10_0.5ml,pilot064,6,40
+Allycap_1-10_0.5ml,pilot065,6,20
+Allycap_1-10_0.5ml,pilot066,6,70
+Allycap_1-10_0.5ml,pilot067,6,80
+Allycap_1-10_0.5ml,pilot068,6,45
+Allycap_1-10_0.5ml,pilot069,6,20
+Allycap_1-10_0.5ml,pilot070,6,40
+Amino,pilot051,5,40
+Amino,pilot052,5,40
+Amino,pilot053,5,65
+Amino,pilot054,5,60
+Amino,pilot055,5,50
+Amino,pilot056,5,65
+Amino,pilot057,5,70
+Amino,pilot058,5,100
+Amino,pilot059,5,80
+Amino,pilot060,5,40
+Amybut,pilot061,6,75
+Amybut,pilot062,6,55
+Amybut,pilot063,6,50
+Amybut,pilot064,6,60
+Amybut,pilot065,6,60
+Amybut,pilot066,6,50
+Amybut,pilot067,6,85
+Amybut,pilot068,6,70
+Amybut,pilot069,6,35
+Amybut,pilot070,6,30
+Anisa,pilot001,1,60
+Anisa,pilot002,1,75
+Anisa,pilot003,1,60
+Anisa,pilot004,1,20
+Anisa,pilot005,1,30
+Anisa,pilot006,1,40
+Anisa,pilot007,1,60
+Anisa,pilot008,1,30
+Anisa,pilot009,1,35
+Anisa,pilot010,1,70
+Anisa,pilot014,1,60
+Anisa,pilot015,1,30
+Anisa,pilot016,1,35
+Anisa,pilot017,1,70
+Anisol_1-10_0.5ml,pilot091,9 & 10,50
+Anisol_1-10_0.5ml,pilot092,9 & 10,85
+Anisol_1-10_0.5ml,pilot093,9 & 10,83
+Anisol_1-10_0.5ml,pilot094,9 & 10,60
+Anisol_1-10_0.5ml,pilot095,9 & 10,100
+Anisol_1-10_0.5ml,pilot096,9 & 10,55
+Anisol_1-10_0.5ml,pilot097,9 & 10,80
+Anisol_1-10_0.5ml,pilot098,9 & 10,60
+Anisol_1-10_0.5ml,pilot099,9 & 10,90
+Anisol_1-10_0.5ml,pilot100,9 & 10,70
+Benzal,pilot001,1,30
+Benzal,pilot002,1,40
+Benzal,pilot003,1,65
+Benzal,pilot004,1,70
+Benzal,pilot005,1,40
+Benzal,pilot006,1,40
+Benzal,pilot007,1,70
+Benzal,pilot008,1,60
+Benzal,pilot009,1,60
+Benzal,pilot010,1,80
+Benzal,pilot014,1,70
+Benzal,pilot015,1,60
+Benzal,pilot016,1,60
+Benzal,pilot017,1,80
+Benzprop_1-10_0.5ml,pilot040,4,20
+Benzprop_1-10_0.5ml,pilot041,4,40
+Benzprop_1-10_0.5ml,pilot042,4,50
+Benzprop_1-10_0.5ml,pilot043,4,30
+Benzprop_1-10_0.5ml,pilot044,4,60
+Benzprop_1-10_0.5ml,pilot045,4,30
+Benzprop_1-10_0.5ml,pilot046,4,30
+Benzprop_1-10_0.5ml,pilot047,4,10
+Benzprop_1-10_0.5ml,pilot048,4,40
+Benzprop_1-10_0.5ml,pilot049,4,50
+Benzprop_1-10_0.5ml,pilot050,4,50
+Benzyl,pilot001,1,50
+Benzyl,pilot002,1,35
+Benzyl,pilot003,1,70
+Benzyl,pilot004,1,20
+Benzyl,pilot005,1,40
+Benzyl,pilot006,1,30
+Benzyl,pilot007,1,40
+Benzyl,pilot008,1,40
+Benzyl,pilot009,1,80
+Benzyl,pilot010,1,50
+Benzyl,pilot011,1,60
+Benzyl,pilot012,1,70
+Benzyl,pilot013,1,40
+Benzyl,pilot014,1,40
+Benzyl,pilot015,1,40
+Benzyl,pilot016,1,50
+Benzyl,pilot017,1,70
+Benzyl,pilot018,1,50
+Benzyl,pilot018,2,90
+Benzyl,pilot019,2,40
+Benzyl,pilot020,2,65
+Benzyl,pilot021,2,92
+Benzyl,pilot022,2,50
+Benzyl,pilot023,2,13
+Benzyl,pilot024,2,60
+Benzyl,pilot025,2,50
+Benzyl,pilot026,2,67
+Benzyl,pilot027,2,65
+Benzyl,pilot028,3,30
+Benzyl,pilot029,3,20
+Benzyl,pilot030,3,60
+Benzyl,pilot031,3,50
+Benzyl,pilot032,3,30
+Benzyl,pilot033,3,50
+Benzyl,pilot034,3,20
+Benzyl,pilot035,3,50
+Benzyl,pilot036,3,40
+Benzyl,pilot037,3,10
+Benzyl,pilot038,3,70
+Benzyl,pilot039,3,40
+Benzyl,pilot040,4,70
+Benzyl,pilot041,4,100
+Benzyl,pilot042,4,50
+Benzyl,pilot043,4,90
+Benzyl,pilot044,4,40
+Benzyl,pilot045,4,80
+Benzyl,pilot046,4,10
+Benzyl,pilot047,4,40
+Benzyl,pilot048,4,30
+Benzyl,pilot049,4,20
+Benzyl,pilot050,4,50
+Benzyl,pilot051,5,30
+Benzyl,pilot052,5,30
+Benzyl,pilot053,5,35
+Benzyl,pilot054,5,55
+Benzyl,pilot055,5,15
+Benzyl,pilot056,5,20
+Benzyl,pilot057,5,15
+Benzyl,pilot058,5,40
+Benzyl,pilot059,5,20
+Benzyl,pilot060,5,25
+Benzyl,pilot061,6,30
+Benzyl,pilot062,6,70
+Benzyl,pilot063,6,30
+Benzyl,pilot064,6,10
+Benzyl,pilot065,6,40
+Benzyl,pilot066,6,50
+Benzyl,pilot067,6,90
+Benzyl,pilot068,6,100
+Benzyl,pilot069,6,15
+Benzyl,pilot070,6,20
+Benzyl,pilot071,7,60
+Benzyl,pilot072,7,10
+Benzyl,pilot073,7,65
+Benzyl,pilot074,7,60
+Benzyl,pilot075,7,40
+Benzyl,pilot076,7,20
+Benzyl,pilot077,7,70
+Benzyl,pilot078,7,40
+Benzyl,pilot079,7,42
+Benzyl,pilot080,7,55
+Benzyl,pilot081,8,65
+Benzyl,pilot082,8,60
+Benzyl,pilot083,8,80
+Benzyl,pilot084,8,40
+Benzyl,pilot085,8,25
+Benzyl,pilot086,8,75
+Benzyl,pilot087,8,80
+Benzyl,pilot088,8,80
+Benzyl,pilot089,8,60
+Benzyl,pilot090,8,50
+Benzyl,pilot091,9 & 10,30
+Benzyl,pilot092,9 & 10,30
+Benzyl,pilot093,9 & 10,25
+Benzyl,pilot094,9 & 10,60
+Benzyl,pilot095,9 & 10,30
+Benzyl,pilot096,9 & 10,30
+Benzyl,pilot097,9 & 10,80
+Benzyl,pilot098,9 & 10,40
+Benzyl,pilot099,9 & 10,10
+Benzyl,pilot100,9 & 10,60
+Butald,pilot071,7,90
+Butald,pilot072,7,60
+Butald,pilot073,7,65
+Butald,pilot074,7,25
+Butald,pilot075,7,50
+Butald,pilot076,7,20
+Butald,pilot077,7,85
+Butald,pilot078,7,70
+Butald,pilot079,7,53
+Butald,pilot080,7,40
+Capron_1-100_0.5ml,pilot091,9 & 10,40
+Capron_1-100_0.5ml,pilot092,9 & 10,65
+Capron_1-100_0.5ml,pilot093,9 & 10,15
+Capron_1-100_0.5ml,pilot094,9 & 10,40
+Capron_1-100_0.5ml,pilot095,9 & 10,40
+Capron_1-100_0.5ml,pilot096,9 & 10,35
+Capron_1-100_0.5ml,pilot097,9 & 10,10
+Capron_1-100_0.5ml,pilot098,9 & 10,40
+Capron_1-100_0.5ml,pilot099,9 & 10,20
+Capron_1-100_0.5ml,pilot100,9 & 10,20
+Carvon,pilot001,1,45
+Carvon,pilot002,1,40
+Carvon,pilot003,1,70
+Carvon,pilot004,1,30
+Carvon,pilot005,1,50
+Carvon,pilot006,1,30
+Carvon,pilot007,1,70
+Carvon,pilot008,1,50
+Carvon,pilot009,1,60
+Carvon,pilot010,1,30
+Carvon,pilot014,1,70
+Carvon,pilot015,1,50
+Carvon,pilot016,1,60
+Carvon,pilot017,1,30
+Citral,pilot051,5,30
+Citral,pilot052,5,60
+Citral,pilot053,5,70
+Citral,pilot054,5,70
+Citral,pilot055,5,60
+Citral,pilot056,5,75
+Citral,pilot057,5,75
+Citral,pilot058,5,80
+Citral,pilot059,5,80
+Citral,pilot060,5,40
+Citro,pilot028,3,80
+Citro,pilot029,3,70
+Citro,pilot030,3,30
+Citro,pilot031,3,30
+Citro,pilot032,3,40
+Citro,pilot033,3,100
+Citro,pilot034,3,70
+Citro,pilot035,3,50
+Citro,pilot036,3,90
+Citro,pilot037,3,80
+Citro,pilot038,3,45
+Citro,pilot039,3,60
+Cumin,pilot051,5,60
+Cumin,pilot052,5,60
+Cumin,pilot053,5,75
+Cumin,pilot054,5,80
+Cumin,pilot055,5,30
+Cumin,pilot056,5,70
+Cumin,pilot057,5,90
+Cumin,pilot058,5,90
+Cumin,pilot059,5,80
+Cumin,pilot060,5,40
+Decalact_undiluted_0.5ml,pilot018,2,20
+Decalact_undiluted_0.5ml,pilot019,2,20
+Decalact_undiluted_0.5ml,pilot020,2,10
+Decalact_undiluted_0.5ml,pilot021,2,10
+Decalact_undiluted_0.5ml,pilot022,2,20
+Decalact_undiluted_0.5ml,pilot023,2,3
+Decalact_undiluted_0.5ml,pilot024,2,7
+Decalact_undiluted_0.5ml,pilot025,2,5
+Decalact_undiluted_0.5ml,pilot026,2,8
+Decalact_undiluted_0.5ml,pilot027,2,7
+Decan,pilot014,1,60
+Decan,pilot015,1,40
+Decan,pilot016,1,40
+Decan,pilot017,1,50
+Decan,pilot018,1,40
+Decan,pilot018,2,45
+Decan,pilot019,2,35
+Decan,pilot020,2,30
+Decan,pilot021,2,28
+Decan,pilot022,2,40
+Decan,pilot023,2,13
+Decan,pilot024,2,25
+Decan,pilot025,2,25
+Decan,pilot026,2,27
+Decan,pilot027,2,33
+Decan,pilot028,3,20
+Decan,pilot029,3,10
+Decan,pilot030,3,40
+Decan,pilot031,3,30
+Decan,pilot032,3,10
+Decan,pilot033,3,70
+Decan,pilot034,3,40
+Decan,pilot035,3,55
+Decan,pilot036,3,40
+Decan,pilot037,3,50
+Decan,pilot038,3,15
+Decan,pilot039,3,15
+Decan,pilot040,4,20
+Decan,pilot041,4,70
+Decan,pilot042,4,20
+Decan,pilot043,4,70
+Decan,pilot044,4,65
+Decan,pilot045,4,20
+Decan,pilot046,4,25
+Decan,pilot047,4,20
+Decan,pilot048,4,40
+Decan,pilot049,4,15
+Decan,pilot050,4,60
+Decan,pilot051,5,60
+Decan,pilot052,5,25
+Decan,pilot053,5,60
+Decan,pilot054,5,55
+Decan,pilot055,5,40
+Decan,pilot056,5,50
+Decan,pilot057,5,65
+Decan,pilot058,5,70
+Decan,pilot059,5,50
+Decan,pilot060,5,30
+Decan,pilot061,6,80
+Decan,pilot062,6,45
+Decan,pilot063,6,40
+Decan,pilot064,6,60
+Decan,pilot065,6,50
+Decan,pilot066,6,50
+Decan,pilot067,6,30
+Decan,pilot068,6,20
+Decan,pilot069,6,65
+Decan,pilot070,6,50
+Decan,pilot071,7,40
+Decan,pilot072,7,70
+Decan,pilot073,7,80
+Decan,pilot074,7,90
+Decan,pilot075,7,70
+Decan,pilot076,7,10
+Decan,pilot077,7,95
+Decan,pilot078,7,60
+Decan,pilot079,7,48
+Decan,pilot080,7,65
+Decan,pilot081,8,60
+Decan,pilot082,8,40
+Decan,pilot083,8,40
+Decan,pilot084,8,40
+Decan,pilot085,8,30
+Decan,pilot086,8,35
+Decan,pilot087,8,50
+Decan,pilot088,8,80
+Decan,pilot089,8,70
+Decan,pilot090,8,70
+Decan,pilot091,9 & 10,40
+Decan,pilot092,9 & 10,40
+Decan,pilot093,9 & 10,55
+Decan,pilot094,9 & 10,55
+Decan,pilot095,9 & 10,20
+Decan,pilot096,9 & 10,45
+Decan,pilot097,9 & 10,60
+Decan,pilot098,9 & 10,70
+Decan,pilot099,9 & 10,30
+Decan,pilot100,9 & 10,20
+Decan_1-100_0.5ml,pilot001,1,20
+Decan_1-100_0.5ml,pilot002,1,65
+Decan_1-100_0.5ml,pilot003,1,60
+Decan_1-100_0.5ml,pilot004,1,15
+Decan_1-100_0.5ml,pilot005,1,30
+Decan_1-100_0.5ml,pilot006,1,30
+Decan_1-100_0.5ml,pilot007,1,20
+Decan_1-100_0.5ml,pilot008,1,15
+Decan_1-100_0.5ml,pilot009,1,50
+Decan_1-100_0.5ml,pilot010,1,60
+Decan_1-100_0.5ml,pilot011,1,40
+Decan_1-100_0.5ml,pilot012,1,40
+Decan_1-100_0.5ml,pilot013,1,40
+Decen,pilot071,7,70
+Decen,pilot072,7,80
+Decen,pilot073,7,75
+Decen,pilot074,7,40
+Decen,pilot075,7,30
+Decen,pilot076,7,90
+Decen,pilot077,7,100
+Decen,pilot078,7,50
+Decen,pilot079,7,35
+Decen,pilot080,7,40
+Dibenzy_1-1_0.5ml,pilot081,8,35
+Dibenzy_1-1_0.5ml,pilot082,8,10
+Dibenzy_1-1_0.5ml,pilot083,8,30
+Dibenzy_1-1_0.5ml,pilot084,8,0
+Dibenzy_1-1_0.5ml,pilot085,8,10
+Dibenzy_1-1_0.5ml,pilot086,8,10
+Dibenzy_1-1_0.5ml,pilot087,8,20
+Dibenzy_1-1_0.5ml,pilot088,8,10
+Dibenzy_1-1_0.5ml,pilot089,8,30
+Dibenzy_1-1_0.5ml,pilot090,8,20
+Dihydro,pilot018,2,80
+Dihydro,pilot019,2,45
+Dihydro,pilot020,2,50
+Dihydro,pilot021,2,50
+Dihydro,pilot022,2,80
+Dihydro,pilot023,2,75
+Dihydro,pilot024,2,90
+Dihydro,pilot025,2,65
+Dihydro,pilot026,2,41
+Dihydro,pilot027,2,38
+Dimethoxy,pilot028,3,40
+Dimethoxy,pilot029,3,10
+Dimethoxy,pilot030,3,40
+Dimethoxy,pilot031,3,40
+Dimethoxy,pilot032,3,70
+Dimethoxy,pilot033,3,70
+Dimethoxy,pilot034,3,87
+Dimethoxy,pilot035,3,65
+Dimethoxy,pilot036,3,30
+Dimethoxy,pilot037,3,70
+Dimethoxy,pilot038,3,55
+Dimethoxy,pilot039,3,60
+Diphenpro,pilot081,8,50
+Diphenpro,pilot082,8,50
+Diphenpro,pilot083,8,40
+Diphenpro,pilot084,8,40
+Diphenpro,pilot085,8,70
+Diphenpro,pilot086,8,30
+Diphenpro,pilot087,8,30
+Diphenpro,pilot088,8,60
+Diphenpro,pilot089,8,45
+Diphenpro,pilot090,8,50
+E2Hex,pilot091,9 & 10,70
+E2Hex,pilot092,9 & 10,85
+E2Hex,pilot093,9 & 10,80
+E2Hex,pilot094,9 & 10,60
+E2Hex,pilot095,9 & 10,50
+E2Hex,pilot096,9 & 10,75
+E2Hex,pilot097,9 & 10,50
+E2Hex,pilot098,9 & 10,40
+E2Hex,pilot099,9 & 10,70
+E2Hex,pilot100,9 & 10,80
+Ethoxy,pilot028,3,80
+Ethoxy,pilot029,3,60
+Ethoxy,pilot030,3,60
+Ethoxy,pilot031,3,45
+Ethoxy,pilot032,3,60
+Ethoxy,pilot033,3,80
+Ethoxy,pilot034,3,60
+Ethoxy,pilot035,3,65
+Ethoxy,pilot036,3,60
+Ethoxy,pilot037,3,90
+Ethoxy,pilot038,3,45
+Ethoxy,pilot039,3,45
+Ethprop,pilot040,4,50
+Ethprop,pilot041,4,100
+Ethprop,pilot042,4,80
+Ethprop,pilot043,4,90
+Ethprop,pilot044,4,70
+Ethprop,pilot045,4,90
+Ethprop,pilot046,4,50
+Ethprop,pilot047,4,40
+Ethprop,pilot048,4,30
+Ethprop,pilot049,4,70
+Ethprop,pilot050,4,60
+Ethsorb_1-10_0.5ml,pilot071,7,25
+Ethsorb_1-10_0.5ml,pilot072,7,5
+Ethsorb_1-10_0.5ml,pilot073,7,80
+Ethsorb_1-10_0.5ml,pilot074,7,30
+Ethsorb_1-10_0.5ml,pilot075,7,30
+Ethsorb_1-10_0.5ml,pilot076,7,5
+Ethsorb_1-10_0.5ml,pilot077,7,85
+Ethsorb_1-10_0.5ml,pilot078,7,30
+Ethsorb_1-10_0.5ml,pilot079,7,25
+Ethsorb_1-10_0.5ml,pilot080,7,25
+Ethval,pilot051,5,40
+Ethval,pilot052,5,50
+Ethval,pilot053,5,70
+Ethval,pilot054,5,80
+Ethval,pilot055,5,30
+Ethval,pilot056,5,45
+Ethval,pilot057,5,80
+Ethval,pilot058,5,50
+Ethval,pilot059,5,60
+Ethval,pilot060,5,45
+Ethylfuroat,pilot028,4,2
+Ethylfuroat,pilot029,4,5
+Ethylfuroat,pilot030,4,40
+Ethylfuroat,pilot031,4,50
+Ethylfuroat,pilot032,4,5
+Ethylfuroat,pilot033,4,80
+Ethylfuroat,pilot034,4,70
+Ethylfuroat,pilot035,4,95
+Ethylfuroat,pilot036,4,80
+Ethylfuroat,pilot037,4,40
+Ethylfuroat,pilot038,4,25
+Ethylfuroat,pilot039,4,28
+Euca,pilot001,1,15
+Euca,pilot002,1,55
+Euca,pilot003,1,60
+Euca,pilot004,1,50
+Euca,pilot005,1,70
+Euca,pilot006,1,40
+Euca,pilot007,1,40
+Euca,pilot008,1,60
+Euca,pilot009,1,40
+Euca,pilot010,1,20
+Euca,pilot014,1,40
+Euca,pilot015,1,60
+Euca,pilot016,1,40
+Euca,pilot017,1,20
+Euge,pilot028,3,50
+Euge,pilot029,3,40
+Euge,pilot030,3,70
+Euge,pilot031,3,25
+Euge,pilot032,3,40
+Euge,pilot033,3,90
+Euge,pilot034,3,92
+Euge,pilot035,3,66
+Euge,pilot036,3,60
+Euge,pilot037,3,20
+Euge,pilot038,3,70
+Euge,pilot039,3,60
+Fench_1-1_0.5ml,pilot081,8,25
+Fench_1-1_0.5ml,pilot082,8,15
+Fench_1-1_0.5ml,pilot083,8,10
+Fench_1-1_0.5ml,pilot084,8,20
+Fench_1-1_0.5ml,pilot085,8,10
+Fench_1-1_0.5ml,pilot086,8,15
+Fench_1-1_0.5ml,pilot087,8,60
+Fench_1-1_0.5ml,pilot088,8,5
+Fench_1-1_0.5ml,pilot089,8,30
+Fench_1-1_0.5ml,pilot090,8,35
+GUA,pilot018,2,75
+GUA,pilot019,2,25
+GUA,pilot020,2,45
+GUA,pilot021,2,55
+GUA,pilot022,2,80
+GUA,pilot023,2,63
+GUA,pilot024,2,87
+GUA,pilot025,2,40
+GUA,pilot026,2,45
+GUA,pilot027,2,40
+Gera,pilot091,9 & 10,50
+Gera,pilot092,9 & 10,25
+Gera,pilot093,9 & 10,21
+Gera,pilot094,9 & 10,50
+Gera,pilot095,9 & 10,20
+Gera,pilot096,9 & 10,15
+Gera,pilot097,9 & 10,50
+Gera,pilot098,9 & 10,60
+Gera,pilot099,9 & 10,50
+Gera,pilot100,9 & 10,40
+Guaphen_1-10_0.5ml,pilot061,6,30
+Guaphen_1-10_0.5ml,pilot062,6,40
+Guaphen_1-10_0.5ml,pilot063,6,25
+Guaphen_1-10_0.5ml,pilot064,6,2
+Guaphen_1-10_0.5ml,pilot065,6,10
+Guaphen_1-10_0.5ml,pilot066,6,30
+Guaphen_1-10_0.5ml,pilot067,6,60
+Guaphen_1-10_0.5ml,pilot068,6,50
+Guaphen_1-10_0.5ml,pilot069,6,70
+Guaphen_1-10_0.5ml,pilot070,6,30
+Heptanal,pilot040,4,70
+Heptanal,pilot041,4,70
+Heptanal,pilot042,4,85
+Heptanal,pilot043,4,70
+Heptanal,pilot044,4,75
+Heptanal,pilot045,4,55
+Heptanal,pilot046,4,40
+Heptanal,pilot047,4,10
+Heptanal,pilot048,4,0
+Heptanal,pilot049,4,10
+Heptanal,pilot050,4,80
+Heptanol_1-100_0.5ml,pilot018,2,50
+Heptanol_1-100_0.5ml,pilot019,2,35
+Heptanol_1-100_0.5ml,pilot020,2,45
+Heptanol_1-100_0.5ml,pilot021,2,45
+Heptanol_1-100_0.5ml,pilot022,2,50
+Heptanol_1-100_0.5ml,pilot023,2,9
+Heptanol_1-100_0.5ml,pilot024,2,30
+Heptanol_1-100_0.5ml,pilot025,2,20
+Heptanol_1-100_0.5ml,pilot026,2,20
+Heptanol_1-100_0.5ml,pilot027,2,23
+Hexameth_1-1_0.5ml,pilot061,6,15
+Hexameth_1-1_0.5ml,pilot062,6,50
+Hexameth_1-1_0.5ml,pilot063,6,25
+Hexameth_1-1_0.5ml,pilot064,6,5
+Hexameth_1-1_0.5ml,pilot065,6,30
+Hexameth_1-1_0.5ml,pilot066,6,35
+Hexameth_1-1_0.5ml,pilot067,6,80
+Hexameth_1-1_0.5ml,pilot068,6,70
+Hexameth_1-1_0.5ml,pilot069,6,70
+Hexameth_1-1_0.5ml,pilot070,6,30
+Hydrohex,pilot071,7,60
+Hydrohex,pilot072,7,5
+Hydrohex,pilot073,7,95
+Hydrohex,pilot074,7,15
+Hydrohex,pilot075,7,20
+Hydrohex,pilot076,7,10
+Hydrohex,pilot077,7,60
+Hydrohex,pilot078,7,70
+Hydrohex,pilot079,7,40
+Hydrohex,pilot080,7,45
+Isobut_1-10_0.5ml,pilot091,9 & 10,60
+Isobut_1-10_0.5ml,pilot092,9 & 10,80
+Isobut_1-10_0.5ml,pilot093,9 & 10,86
+Isobut_1-10_0.5ml,pilot094,9 & 10,60
+Isobut_1-10_0.5ml,pilot095,9 & 10,60
+Isobut_1-10_0.5ml,pilot096,9 & 10,40
+Isobut_1-10_0.5ml,pilot097,9 & 10,60
+Isobut_1-10_0.5ml,pilot098,9 & 10,30
+Isobut_1-10_0.5ml,pilot099,9 & 10,10
+Isobut_1-10_0.5ml,pilot100,9 & 10,40
+Isocinna,pilot001,1,0
+Isocinna,pilot002,1,35
+Isocinna,pilot003,1,50
+Isocinna,pilot004,1,60
+Isocinna,pilot005,1,20
+Isocinna,pilot006,1,30
+Isocinna,pilot007,1,40
+Isocinna,pilot008,1,40
+Isocinna,pilot009,1,15
+Isocinna,pilot010,1,60
+Isocinna,pilot014,1,40
+Isocinna,pilot015,1,40
+Isocinna,pilot016,1,15
+Isocinna,pilot017,1,60
+Isoeuge_1-10_0.5ml,pilot028,3,0
+Isoeuge_1-10_0.5ml,pilot029,3,0
+Isoeuge_1-10_0.5ml,pilot030,3,30
+Isoeuge_1-10_0.5ml,pilot031,3,20
+Isoeuge_1-10_0.5ml,pilot032,3,5
+Isoeuge_1-10_0.5ml,pilot033,3,0
+Isoeuge_1-10_0.5ml,pilot034,3,10
+Isoeuge_1-10_0.5ml,pilot035,3,15
+Isoeuge_1-10_0.5ml,pilot036,3,10
+Isoeuge_1-10_0.5ml,pilot037,3,1
+Isoeuge_1-10_0.5ml,pilot038,3,5
+Isoeuge_1-10_0.5ml,pilot039,3,10
+Isometh_1-100_0.5ml,pilot028,3,5
+Isometh_1-100_0.5ml,pilot029,3,5
+Isometh_1-100_0.5ml,pilot030,3,50
+Isometh_1-100_0.5ml,pilot031,3,25
+Isometh_1-100_0.5ml,pilot032,3,50
+Isometh_1-100_0.5ml,pilot033,3,50
+Isometh_1-100_0.5ml,pilot034,3,75
+Isometh_1-100_0.5ml,pilot035,3,10
+Isometh_1-100_0.5ml,pilot036,3,20
+Isometh_1-100_0.5ml,pilot037,3,15
+Isometh_1-100_0.5ml,pilot038,3,25
+Isometh_1-100_0.5ml,pilot039,3,50
+Jasmon,pilot061,6,75
+Jasmon,pilot062,6,60
+Jasmon,pilot063,6,20
+Jasmon,pilot064,6,40
+Jasmon,pilot065,6,60
+Jasmon,pilot066,6,40
+Jasmon,pilot067,6,75
+Jasmon,pilot068,6,30
+Jasmon,pilot069,6,20
+Jasmon,pilot070,6,10
+Maltol,pilot018,2,20
+Maltol,pilot019,2,40
+Maltol,pilot020,2,40
+Maltol,pilot021,2,30
+Maltol,pilot022,2,20
+Maltol,pilot023,2,24
+Maltol,pilot024,2,73
+Maltol,pilot025,2,30
+Maltol,pilot026,2,30
+Maltol,pilot027,2,33
+Menthiso,pilot081,8,50
+Menthiso,pilot082,8,70
+Menthiso,pilot083,8,70
+Menthiso,pilot084,8,40
+Menthiso,pilot085,8,60
+Menthiso,pilot086,8,10
+Menthiso,pilot087,8,70
+Menthiso,pilot088,8,50
+Menthiso,pilot089,8,60
+Menthiso,pilot090,8,55
+Methamin,pilot040,4,50
+Methamin,pilot041,4,90
+Methamin,pilot042,4,65
+Methamin,pilot043,4,80
+Methamin,pilot044,4,70
+Methamin,pilot045,4,70
+Methamin,pilot046,4,30
+Methamin,pilot047,4,0
+Methamin,pilot048,4,60
+Methamin,pilot049,4,90
+Methamin,pilot050,4,70
+Methyl,pilot018,2,80
+Methyl,pilot019,2,60
+Methyl,pilot020,2,40
+Methyl,pilot021,2,70
+Methyl,pilot022,2,80
+Methyl,pilot023,2,62
+Methyl,pilot024,2,85
+Methyl,pilot025,2,85
+Methyl,pilot026,2,43
+Methyl,pilot027,2,40
+Nonyla,pilot071,7,40
+Nonyla,pilot072,7,5
+Nonyla,pilot073,7,60
+Nonyla,pilot074,7,80
+Nonyla,pilot075,7,50
+Nonyla,pilot076,7,30
+Nonyla,pilot077,7,80
+Nonyla,pilot078,7,10
+Nonyla,pilot079,7,30
+Nonyla,pilot080,7,55
+Octenol,pilot001,1,25
+Octenol,pilot002,1,45
+Octenol,pilot003,1,55
+Octenol,pilot004,1,55
+Octenol,pilot005,1,40
+Octenol,pilot006,1,50
+Octenol,pilot007,1,60
+Octenol,pilot008,1,50
+Octenol,pilot009,1,40
+Octenol,pilot010,1,70
+Octenol,pilot014,1,60
+Octenol,pilot015,1,50
+Octenol,pilot016,1,40
+Octenol,pilot017,1,70
+OmePenta,pilot081,8,55
+OmePenta,pilot082,8,40
+OmePenta,pilot083,8,20
+OmePenta,pilot084,8,10
+OmePenta,pilot085,8,80
+OmePenta,pilot086,8,20
+OmePenta,pilot087,8,10
+OmePenta,pilot088,8,20
+OmePenta,pilot089,8,40
+OmePenta,pilot090,8,45
+PEA_1-100,pilot091,9 & 10,40
+PEA_1-100,pilot092,9 & 10,10
+PEA_1-100,pilot093,9 & 10,75
+PEA_1-100,pilot094,9 & 10,70
+PEA_1-100,pilot095,9 & 10,30
+PEA_1-100,pilot096,9 & 10,20
+PEA_1-100,pilot097,9 & 10,45
+PEA_1-100,pilot098,9 & 10,20
+PEA_1-100,pilot099,9 & 10,60
+PEA_1-100,pilot100,9 & 10,50
+Phenbenz_1-1_0.5ml,pilot071,7,20
+Phenbenz_1-1_0.5ml,pilot072,7,0
+Phenbenz_1-1_0.5ml,pilot073,7,0
+Phenbenz_1-1_0.5ml,pilot074,7,10
+Phenbenz_1-1_0.5ml,pilot075,7,20
+Phenbenz_1-1_0.5ml,pilot076,7,25
+Phenbenz_1-1_0.5ml,pilot077,7,70
+Phenbenz_1-1_0.5ml,pilot078,7,30
+Phenbenz_1-1_0.5ml,pilot079,7,35
+Phenbenz_1-1_0.5ml,pilot080,7,15
+Phenethyl_1-10_0.5ml,pilot018,2,20
+Phenethyl_1-10_0.5ml,pilot019,2,15
+Phenethyl_1-10_0.5ml,pilot020,2,20
+Phenethyl_1-10_0.5ml,pilot021,2,15
+Phenethyl_1-10_0.5ml,pilot022,2,20
+Phenethyl_1-10_0.5ml,pilot023,2,21
+Phenethyl_1-10_0.5ml,pilot024,2,12
+Phenethyl_1-10_0.5ml,pilot025,2,15
+Phenethyl_1-10_0.5ml,pilot026,2,25
+Phenethyl_1-10_0.5ml,pilot027,2,28
+Propbut,pilot040,4,50
+Propbut,pilot041,4,100
+Propbut,pilot042,4,40
+Propbut,pilot043,4,70
+Propbut,pilot044,4,50
+Propbut,pilot045,4,75
+Propbut,pilot046,4,30
+Propbut,pilot047,4,30
+Propbut,pilot048,4,70
+Propbut,pilot049,4,40
+Propbut,pilot050,4,80
+Pyrazin,pilot040,4,10
+Pyrazin,pilot041,4,80
+Pyrazin,pilot042,4,70
+Pyrazin,pilot043,4,85
+Pyrazin,pilot044,4,50
+Pyrazin,pilot045,4,70
+Pyrazin,pilot046,4,45
+Pyrazin,pilot047,4,30
+Pyrazin,pilot048,4,20
+Pyrazin,pilot049,4,20
+Pyrazin,pilot050,4,80
+Rcamph_1-100_0.5ml,pilot091,9 & 10,70
+Rcamph_1-100_0.5ml,pilot092,9 & 10,75
+Rcamph_1-100_0.5ml,pilot093,9 & 10,84
+Rcamph_1-100_0.5ml,pilot094,9 & 10,60
+Rcamph_1-100_0.5ml,pilot095,9 & 10,70
+Rcamph_1-100_0.5ml,pilot096,9 & 10,60
+Rcamph_1-100_0.5ml,pilot097,9 & 10,30
+Rcamph_1-100_0.5ml,pilot098,9 & 10,5
+Rcamph_1-100_0.5ml,pilot099,9 & 10,60
+Rcamph_1-100_0.5ml,pilot100,9 & 10,90
+Rlina,pilot081,8,65
+Rlina,pilot082,8,60
+Rlina,pilot083,8,70
+Rlina,pilot084,8,30
+Rlina,pilot085,8,50
+Rlina,pilot086,8,50
+Rlina,pilot087,8,100
+Rlina,pilot088,8,30
+Rlina,pilot089,8,40
+Rlina,pilot090,8,50
+Scitron,pilot061,6,80
+Scitron,pilot062,6,80
+Scitron,pilot063,6,65
+Scitron,pilot064,6,40
+Scitron,pilot065,6,20
+Scitron,pilot066,6,75
+Scitron,pilot067,6,25
+Scitron,pilot068,6,50
+Scitron,pilot069,6,50
+Scitron,pilot070,6,50
+Tolual,pilot051,5,20
+Tolual,pilot052,5,60
+Tolual,pilot053,5,55
+Tolual,pilot054,5,5
+Tolual,pilot055,5,60
+Tolual,pilot056,5,60
+Tolual,pilot057,5,55
+Tolual,pilot058,5,70
+Tolual,pilot059,5,30
+Tolual,pilot060,5,45
+Tolyl,pilot014,1,50
+Tolyl,pilot015,1,50
+Tolyl,pilot016,1,40
+Tolyl,pilot017,1,60
+Tolyl_1-10_0.5ml,pilot001,1,35
+Tolyl_1-10_0.5ml,pilot002,1,70
+Tolyl_1-10_0.5ml,pilot003,1,65
+Tolyl_1-10_0.5ml,pilot004,1,80
+Tolyl_1-10_0.5ml,pilot005,1,50
+Tolyl_1-10_0.5ml,pilot006,1,50
+Tolyl_1-10_0.5ml,pilot007,1,50
+Tolyl_1-10_0.5ml,pilot008,1,50
+Tolyl_1-10_0.5ml,pilot009,1,40
+Tolyl_1-10_0.5ml,pilot010,1,60
+Tribut_undiluted_0.5ml,pilot001,1,10
+Tribut_undiluted_0.5ml,pilot002,1,80
+Tribut_undiluted_0.5ml,pilot003,1,50
+Tribut_undiluted_0.5ml,pilot004,1,10
+Tribut_undiluted_0.5ml,pilot005,1,20
+Tribut_undiluted_0.5ml,pilot006,1,30
+Tribut_undiluted_0.5ml,pilot007,1,50
+Tribut_undiluted_0.5ml,pilot008,1,40
+Tribut_undiluted_0.5ml,pilot009,1,40
+Tribut_undiluted_0.5ml,pilot010,1,90
+Tribut_undiluted_0.75ml,pilot014,1,50
+Tribut_undiluted_0.75ml,pilot015,1,40
+Tribut_undiluted_0.75ml,pilot016,1,40
+Tribut_undiluted_0.75ml,pilot017,1,90
+Triver,pilot071,7,85
+Triver,pilot072,7,50
+Triver,pilot073,7,60
+Triver,pilot074,7,80
+Triver,pilot075,7,80
+Triver,pilot076,7,70
+Triver,pilot077,7,95
+Triver,pilot078,7,50
+Triver,pilot079,7,60
+Triver,pilot080,7,70
+Vanillon_1-1_0.5ml,pilot061,6,60
+Vanillon_1-1_0.5ml,pilot062,6,80
+Vanillon_1-1_0.5ml,pilot063,6,50
+Vanillon_1-1_0.5ml,pilot064,6,50
+Vanillon_1-1_0.5ml,pilot065,6,60
+Vanillon_1-1_0.5ml,pilot066,6,30
+Vanillon_1-1_0.5ml,pilot067,6,100
+Vanillon_1-1_0.5ml,pilot068,6,90
+Vanillon_1-1_0.5ml,pilot069,6,15
+Vanillon_1-1_0.5ml,pilot070,6,20
