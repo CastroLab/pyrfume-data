@@ -1,0 +1,41 @@
+Stimulus,CID,name,concentration_ppmv,level,diluent,cylinder_concentration_ppmv,source_gas_code,source_concentration_code
+GCO_F010,281,carbon monoxide,25.0,1,dry air,1000,CO,F010
+GCO_F020,281,carbon monoxide,50.0,2,dry air,1000,CO,F020
+GCO_F030,281,carbon monoxide,75.0,3,dry air,1000,CO,F030
+GCO_F040,281,carbon monoxide,100.0,4,dry air,1000,CO,F040
+GCO_F050,281,carbon monoxide,125.0,5,dry air,1000,CO,F050
+GCO_F060,281,carbon monoxide,150.0,6,dry air,1000,CO,F060
+GCO_F070,281,carbon monoxide,175.0,7,dry air,1000,CO,F070
+GCO_F080,281,carbon monoxide,200.0,8,dry air,1000,CO,F080
+GCO_F090,281,carbon monoxide,225.0,9,dry air,1000,CO,F090
+GCO_F100,281,carbon monoxide,250.0,10,dry air,1000,CO,F100
+GEa_F010,702,ethanol,12.5,1,dry air,500,Ea,F010
+GEa_F020,702,ethanol,25.0,2,dry air,500,Ea,F020
+GEa_F030,702,ethanol,37.5,3,dry air,500,Ea,F030
+GEa_F040,702,ethanol,50.0,4,dry air,500,Ea,F040
+GEa_F050,702,ethanol,62.5,5,dry air,500,Ea,F050
+GEa_F060,702,ethanol,75.0,6,dry air,500,Ea,F060
+GEa_F070,702,ethanol,87.5,7,dry air,500,Ea,F070
+GEa_F080,702,ethanol,100.0,8,dry air,500,Ea,F080
+GEa_F090,702,ethanol,112.5,9,dry air,500,Ea,F090
+GEa_F100,702,ethanol,125.0,10,dry air,500,Ea,F100
+GEy_F010,6325,ethylene,12.5,1,dry air,500,Ey,F010
+GEy_F020,6325,ethylene,25.0,2,dry air,500,Ey,F020
+GEy_F030,6325,ethylene,37.5,3,dry air,500,Ey,F030
+GEy_F040,6325,ethylene,50.0,4,dry air,500,Ey,F040
+GEy_F050,6325,ethylene,62.5,5,dry air,500,Ey,F050
+GEy_F060,6325,ethylene,75.0,6,dry air,500,Ey,F060
+GEy_F070,6325,ethylene,87.5,7,dry air,500,Ey,F070
+GEy_F080,6325,ethylene,100.0,8,dry air,500,Ey,F080
+GEy_F090,6325,ethylene,112.5,9,dry air,500,Ey,F090
+GEy_F100,6325,ethylene,125.0,10,dry air,500,Ey,F100
+GMe_F010,297,methane,25.0,1,dry air,1000,Me,F010
+GMe_F020,297,methane,50.0,2,dry air,1000,Me,F020
+GMe_F030,297,methane,75.0,3,dry air,1000,Me,F030
+GMe_F040,297,methane,100.0,4,dry air,1000,Me,F040
+GMe_F050,297,methane,125.0,5,dry air,1000,Me,F050
+GMe_F060,297,methane,150.0,6,dry air,1000,Me,F060
+GMe_F070,297,methane,175.0,7,dry air,1000,Me,F070
+GMe_F080,297,methane,200.0,8,dry air,1000,Me,F080
+GMe_F090,297,methane,225.0,9,dry air,1000,Me,F090
+GMe_F100,297,methane,250.0,10,dry air,1000,Me,F100

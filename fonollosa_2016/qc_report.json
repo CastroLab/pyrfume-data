@@ -1,0 +1,233 @@
+{
+ "archive": "fonollosa_2016",
+ "n_checks": 20,
+ "n_passed": 20,
+ "checks": [
+  {
+   "check": "n_trials (UCI '# Instances')",
+   "expected": 640,
+   "observed": 640,
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays (# Instances: 640)"
+  },
+  {
+   "check": "n_trials (paper: 640 measurements over 22 days)",
+   "expected": 640,
+   "observed": 640,
+   "passed": true,
+   "source": "paper Sec. 2.3 / Table 3: 16 unit-days x 40 conditions"
+  },
+  {
+   "check": "trials per board (4,4,4,2,2 test days x 40)",
+   "expected": {
+    "1": 160,
+    "2": 160,
+    "3": 160,
+    "4": 80,
+    "5": 80
+   },
+   "observed": {
+    "1": 160,
+    "2": 160,
+    "3": 160,
+    "4": 80,
+    "5": 80
+   },
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+  },
+  {
+   "check": "n_stimuli (4 gases x 10 levels)",
+   "expected": 40,
+   "observed": 40,
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+  },
+  {
+   "check": "trials per stimulus = 16 (every condition once per unit-day)",
+   "expected": [
+    16
+   ],
+   "observed": [
+    16
+   ],
+   "passed": true,
+   "source": "paper Sec. 2.3"
+  },
+  {
+   "check": "n_subjects (5 units x 8 sensors)",
+   "expected": 40,
+   "observed": 40,
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+  },
+  {
+   "check": "physiology_1 rows = trials x 8",
+   "expected": 5120,
+   "observed": 5120,
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "physiology_2 rows = trials x 600 s",
+   "expected": 384000,
+   "observed": 384000,
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "concentrations ethanol/ethylene ppm",
+   "expected": [
+    12.5,
+    25.0,
+    37.5,
+    50.0,
+    62.5,
+    75.0,
+    87.5,
+    100.0,
+    112.5,
+    125.0
+   ],
+   "observed": [
+    12.5,
+    25.0,
+    37.5,
+    50.0,
+    62.5,
+    75.0,
+    87.5,
+    100.0,
+    112.5,
+    125.0
+   ],
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+  },
+  {
+   "check": "concentrations CO/methane ppm",
+   "expected": [
+    25.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0,
+    150.0,
+    175.0,
+    200.0,
+    225.0,
+    250.0
+   ],
+   "observed": [
+    25.0,
+    50.0,
+    75.0,
+    100.0,
+    125.0,
+    150.0,
+    175.0,
+    200.0,
+    225.0,
+    250.0
+   ],
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+  },
+  {
+   "check": "UCI example B1_GEa_F040_R2 = ethanol 50 ppm",
+   "expected": [
+    "ethanol",
+    50.0
+   ],
+   "observed": [
+    "ethanol",
+    50.0
+   ],
+   "passed": true,
+   "source": "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
+  },
+  {
+   "check": "CIDs (name -> PubChem)",
+   "expected": {
+    "ethanol": 702,
+    "methane": 297,
+    "carbon monoxide": 281,
+    "ethylene": 6325
+   },
+   "observed": {
+    "carbon monoxide": 281,
+    "ethanol": 702,
+    "ethylene": 6325,
+    "methane": 297
+   },
+   "passed": true,
+   "source": "PubChem: ethanol CCO 702, methane C 297, carbon monoxide [C-]#[O+] 281, ethylene C=C 6325"
+  },
+  {
+   "check": "molecules.csv SMILES",
+   "expected": {
+    "702": "CCO",
+    "297": "C",
+    "281": "[C-]#[O+]",
+    "6325": "C=C"
+   },
+   "observed": {
+    "281": "[C-]#[O+]",
+    "297": "C",
+    "702": "CCO",
+    "6325": "C=C"
+   },
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "unit 5 methane trials flagged as discarded by paper",
+   "expected": 20,
+   "observed": 20,
+   "passed": true,
+   "source": "paper Sec. 4.3"
+  },
+  {
+   "check": "all resistances > 0 and finite",
+   "expected": true,
+   "observed": true,
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "Rmin_exposure <= Rss_exposure",
+   "expected": true,
+   "observed": true,
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "reducing gases lower MOX resistance: fraction of top-level rows with Rss/R0 < 1",
+   "expected": ">= 0.9",
+   "observed": 1.0,
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "12 random physiology_1 rows re-derived from raw (4 features each, tol 6e-5 kOhm)",
+   "expected": [],
+   "observed": [],
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "12 random physiology_2 rows (8 channels each) re-derived from raw (tol 6e-4)",
+   "expected": [],
+   "observed": [],
+   "passed": true,
+   "source": ""
+  },
+  {
+   "check": "6 random trials: n_samples equals raw line count",
+   "expected": [],
+   "observed": [],
+   "passed": true,
+   "source": ""
+  }
+ ]
+}
