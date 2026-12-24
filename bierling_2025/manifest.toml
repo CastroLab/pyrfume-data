@@ -45,7 +45,7 @@ Paper vs deposit: 37,691 free-description terms vs 37,041 in the paper; descript
 "qc.py" = "Writes qc_report.json: counts vs paper, ranges, CID structure checks, random row spot checks (needs rdkit)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 101
 n_molecules = 73
 n_rows = 51519

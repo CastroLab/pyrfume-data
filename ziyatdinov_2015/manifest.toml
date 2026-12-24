@@ -60,7 +60,7 @@ Relevance: acetone and ethanol are odorous volatiles. \
 "qc.py" = "QC against the raw zip and the UCI page; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 12
 n_molecules = 2
 n_rows = 303554

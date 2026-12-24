@@ -104,7 +104,7 @@ physiology_1 values are exactly the source olfr_de values; 6 rows have LR slight
 "qc.py" = "Writes qc_report.json (counts, ranges, spot checks against raw; python3 -I qc.py <archive dir>)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 72
 n_molecules = 61
 n_subjects = 1102

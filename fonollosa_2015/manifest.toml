@@ -14,7 +14,7 @@ accessed = 2026-12-23
 extra = """
 Paper: Sensors and Actuators B: Chemical 215:618-629 (2015). Data release: J Fonollosa (2015), Gas sensor array under dynamic gas mixtures [Dataset], UCI Machine Learning Repository, doi 10.24432/C5WP4C (donated 2015-03-19).
 
-LICENSE: the UCI page states "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license." The donor's description on the same page also says "The data set can be used exclusively for research purposes. Commercial purposes are fully excluded." This contradicts CC BY 4.0; the archive records the repository licence (CC-BY-4.0) and flags the sentence for maintainer decision (same situation as vergara_2012).
+LICENSE: the UCI page states "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license." The donor's description on the same page also says "The data set can be used exclusively for research purposes. Commercial purposes are fully excluded." This contradicts CC BY 4.0; so the archive is classed license_class = "nc" with both statements quoted in terms (STANDARDS v1.1 §12.1; same situation as vergara_2012).
 
 DESIGN (UCI page): 16 Figaro MOX sensors (TGS2600, TGS2602, TGS2610, TGS2620, 4 of each), heater at 5 V, 60 ml chamber, 300 ml/min constant flow, sampled at 100 Hz. Two continuous recordings (series) of ~12 h each: ethylene + CO in air, and ethylene + methane in air. Set points change at random times (80-120 s) to random levels; predefined pure-gas patterns at the beginning, end and about every 10,000 s. Set point columns in the files are the concentration SET POINTS (ppm), not measured concentrations.
 
@@ -52,7 +52,7 @@ OVERLAPS: none in recordings. Related but distinct UCI releases from the same la
 "qc.py" = "QC against the UCI description and independent re-computation from the raw text; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 168
 n_molecules = 3
 n_rows = 96603

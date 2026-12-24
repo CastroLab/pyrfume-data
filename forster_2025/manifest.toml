@@ -37,7 +37,7 @@ Not included: genome-wide summary statistics (13 traits x all/female/male, about
 "build_cids_cache.py" = "Builds cids_cache.json from the SD14 CAS numbers with tools/pubchem_bulk.py (run once; needs PUBCHEM_BULK_DIR)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 12
 n_molecules = 43
 n_rows = 180

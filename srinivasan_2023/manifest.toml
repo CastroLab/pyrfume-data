@@ -41,7 +41,7 @@ Raw NWB files (171-249 MB) are not committed. main.py reads them from $SRINIVASA
 "main.py" = "Processing workflow: NWB (DANDI, sha256-verified) + S1 Data -> processed CSVs; asserts the mouse-164 channel->odor assignment; offline given cached raw files and cids_cache.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 50
 n_molecules = 8
 n_rows = 98338

@@ -38,7 +38,7 @@ MEASUREMENTS: physiology_1 = DESeq2 results from the source (exposed vs matched 
 "qc.py" = "QC against the raw workbooks and the paper; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 6
 n_molecules = 4
 n_rows = 49960

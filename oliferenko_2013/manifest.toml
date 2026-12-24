@@ -35,7 +35,7 @@ Overlap: the Table 1 carboxamide MEDs were published earlier (Katritzky et al. 2
 "build_cids_cache.py" = "Builds cids_cache.json from the printed compound names with tools/pubchem_bulk.py (run once; needs the PubChem bulk files)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 94
 n_molecules = 38
 n_rows = 109

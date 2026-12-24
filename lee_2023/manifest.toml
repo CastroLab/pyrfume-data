@@ -41,7 +41,7 @@ CONVENTIONS: Stimulus IDs are the source's RedJade codes (3 letters) and, for th
 "build_cids_cache.py" = "Builds cids_cache.json from source SMILES with tools/pubchem_bulk.py"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 440
 n_molecules = 227
 n_rows = 833540  # measurement rows (behavior_1-4)

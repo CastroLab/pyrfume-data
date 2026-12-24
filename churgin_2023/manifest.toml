@@ -47,7 +47,7 @@ Remote zip sha256 computed by streaming the full 5,746,411,394-byte download on 
 "extract_zenodo.py" = "One-off extraction of the raw intermediates from the Zenodo zip by HTTP range requests (remotezip, scipy), CRC-32-verified; documents exactly which members are used"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 13
 n_molecules = 11
 n_rows = 40409

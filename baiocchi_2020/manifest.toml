@@ -33,7 +33,7 @@ Not included: mutant, neuron-ablation, rescue and IAA comparisons (Figures 2, 4-
 "build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (CAS confirmed by name)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 1
 n_molecules = 1
 n_rows = 66

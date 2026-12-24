@@ -68,7 +68,7 @@ home recordings of the paper (537 days) were not released."""
 "qc.py" = "QC: independent stdlib re-parse of the raw files, reconciliation with UCI page and paper; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 3
 n_molecules = 0
 n_rows = 94752

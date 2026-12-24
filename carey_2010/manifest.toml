@@ -59,7 +59,7 @@ OVERLAP: none in pyrfume-data; not in M2OR (mammalian) or DoOR (Drosophila). The
 "qc.py" = "QC: counts vs paper, cross-table consistency (2a/2b symbols vs 2c minus diluent), spot checks, ranges -> qc_report.json in main.py's build directory (outside the repo; --out DIR)"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 113
 n_molecules = 111
 n_rows = 5650

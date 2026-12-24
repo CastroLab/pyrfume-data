@@ -122,7 +122,7 @@ Overlap: none of the 54 ChEMBL documents shares a DOI with M2OR (M2OR_20230428) 
 "qc.py" = "QC: recounts, row spot checks vs raw, InChIKey structure check of CIDs, ranges, overlap with M2OR/iOBPdb; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 2934
 n_molecules = 2882
 n_rows = 18075

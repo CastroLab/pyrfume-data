@@ -35,7 +35,7 @@ Not processed: fMRI (BOLD/anat NIfTI, multi-GB on OpenNeuro S3, not downloaded),
 "qc.py" = "QC checks against the dataset documentation and the raw participants.tsv; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 2
 n_molecules = 1
 n_rows = 144

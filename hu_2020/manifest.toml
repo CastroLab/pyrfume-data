@@ -60,7 +60,7 @@ Overlap with vihani_2021: physiology_1 (pS6-IP-Seq, 8 conditions) comes from the
 "qc.py" = "QC against the paper and an independent openpyxl read of the raw files; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 14
 n_molecules = 2
 n_rows = 11687

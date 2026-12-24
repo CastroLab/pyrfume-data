@@ -47,7 +47,7 @@ while the data tables use "Muench.2016.*"; harmonised to the latter in main.py. 
 "qc.py" = "QC checks against the raw zip and the paper (counts, Table 1, spot checks); writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 693
 n_molecules = 684
 n_rows = 18718

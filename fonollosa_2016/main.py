@@ -5,7 +5,7 @@ Regenerates every [processed] file in manifest.toml from the UCI zip, determinis
 offline (molecules.csv comes from the frozen cids_cache.json; build it with build_cids_cache.py).
 
 The raw zip (204 MB, 640 x ~4.3 MB text files, 2.77 GB unpacked) is too large to commit. It is read
-from $FONOLLOSA_2016_RAW_DIR (default: this directory). If absent it is downloaded from UCI, and its
+from $FONOLLOSA_2016_RAW_DIR (default: ~/.cache/pyrfume/fonollosa_2016, outside the repo). If absent it is downloaded from UCI, and its
 sha256 is always verified before use.
 
 All arithmetic on sensor values is exact integer arithmetic on the source's two-decimal strings
@@ -64,7 +64,11 @@ def sha256(path):
 
 
 def raw_zip():
-    path = Path(os.environ.get("FONOLLOSA_2016_RAW_DIR", HERE)) / RAW_NAME
+    default = Path.home() / ".cache" / "pyrfume" / "fonollosa_2016"  # keep the 204 MB zip out of the repo
+    if (HERE / RAW_NAME).exists():  # a copy placed here by hand is still used
+        default = HERE
+    path = Path(os.environ.get("FONOLLOSA_2016_RAW_DIR", default)) / RAW_NAME
+    path.parent.mkdir(parents=True, exist_ok=True)
     if not path.exists():
         print(f"downloading {RAW_URL} -> {path}")
         tmp = path.with_suffix(".part")

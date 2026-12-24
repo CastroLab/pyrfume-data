@@ -32,7 +32,7 @@ No molecules: stimuli are human body odours (no molecules.csv, no PubChem lookup
 "qc.py" = "QC: counts, design, reproduction of the authors' processed sheets, random spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 64
 n_molecules = 0
 n_rows = 24288

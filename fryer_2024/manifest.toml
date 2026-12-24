@@ -74,7 +74,7 @@ S3 Data (s009: human vs software worm counts, lists experimenter first names), t
 "qc.py" = "Reconciles processed tables with the paper and raw supplements; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 96
 n_molecules = 89
 n_rows = 185185

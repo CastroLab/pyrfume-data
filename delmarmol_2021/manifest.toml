@@ -51,7 +51,7 @@ independently with pdfplumber and requires an exact match."""
 "qc.py" = "QC: independent pdfplumber re-extraction of every row, counts, spot checks, ranges -> qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 54
 n_molecules = 52
 n_rows = 285

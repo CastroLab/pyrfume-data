@@ -273,7 +273,7 @@ extra = "Scalp EEG (64-ch BioSemi, 2048 Hz) from 22 healthy adults (26 enrolled;
 "raw_sha256.json" = "sha256 of every extracted member under raw/"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 10
 n_molecules = 9
 n_rows = 240829

@@ -29,7 +29,7 @@ Odorants (odorants.py): code, name, CAS and % v/v dilution in mineral oil exactl
 "qc.py" = "QC: counts, CID list, spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 25
 n_molecules = 25
 n_rows = 90

@@ -28,7 +28,7 @@ Source inconsistencies kept as released (see qc_report.json observations): for P
 "qc.py" = "QC checks and source-consistency observations; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 40
 n_molecules = 0
 n_rows = 120

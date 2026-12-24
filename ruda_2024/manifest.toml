@@ -30,7 +30,7 @@ Reconciliation with the paper: subject counts by group and gender match Table 1 
 "qc.py" = "QC: counts and descriptives vs paper Tables 1, 3, 4, 5; spot checks; privacy check; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 5
 n_molecules = 0
 n_rows = 2360

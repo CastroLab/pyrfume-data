@@ -28,7 +28,7 @@ Source quirks: four cells of Table 1 are empty in the source (group I: p50 DIS a
 "qc.py" = "QC checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 4
 n_molecules = 0
 n_rows = 117

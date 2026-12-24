@@ -36,7 +36,7 @@ physiology_1.csv holds the donor measurements (not odour responses) in long form
 "qc.py" = "QC: counts, design, cross-file agreement, random spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 60
 n_molecules = 0
 n_rows = 2699

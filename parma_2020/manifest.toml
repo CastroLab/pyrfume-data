@@ -34,7 +34,7 @@ Overlap: GCCR002 (gerkin_2021) re-released a later cut of the same survey (15,74
 "qc.py" = "QC: counts, ranges, paper reconciliation, raw spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 21
 n_molecules = 0
 n_rows = 179787

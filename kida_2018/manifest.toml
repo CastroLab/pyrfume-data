@@ -51,7 +51,7 @@ Supplementary Table 1 (estimated saturated vapor ppm of the undiluted odorants) 
 "qc.py" = "QC: counts, reproduces source averages/fold changes, cross-checks vs Suppl. Data 11 and paper text; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 78
 n_molecules = 20
 n_rows = 46380

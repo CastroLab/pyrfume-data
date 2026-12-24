@@ -44,7 +44,7 @@ OVERLAP: M2OR (M2OR_20230428.csv) has 117 rows from this DOI, all from Table S5 
 "build_cids_cache.py" = "Builds cids_cache.json from the source CIDs with tools/pubchem_bulk.py (one resolve + one properties call), recording CAS/SMILES cross-checks"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 257
 n_molecules = 255
 n_rows = 16165
