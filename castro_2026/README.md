@@ -40,7 +40,7 @@ archive becomes a normal committed archive with no code change:
 
 1. In `manifest.toml` `[source]`: set `license = "CC-BY-4.0"`, `license_class = "open"`,
    `license_url` = the new LICENSE file's URL (pinned to its commit), and delete `terms` and the
-   "LINK-ONLY archive" sentence of `extra`. Uncomment the `[processed]` block. (If the data files
+   "LINK-ONLY archive" sentence of `extra`. Rename the `[outputs]` table to `[processed]`. (If the data files
    changed in that commit, update the `[raw]` URLs, `sha256` and `size_bytes`; otherwise only the
    pinned commit in the URLs may be bumped.)
 2. Run `python main.py --in-place` (writes `raw/*.csv` and the four tables into this directory),

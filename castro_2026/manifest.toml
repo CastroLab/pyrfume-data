@@ -25,13 +25,14 @@ Overlap: companion to burton_2022 (same lab and odor-code system; 185 odorants a
 "raw/low_all_subjects.csv" = { description = "Glomerulus x odorant response matrix, 'low' concentration: 376 rows (gloms, subject, x-Pos, y-Pos + 59 odorant columns named '<odor code> <name>')", url = "https://raw.githubusercontent.com/WachowiakLab/OdorMapping2-Concentrations/27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5/data/full_datasets/low_all_subjects.csv", sha256 = "036e92fe36e88c9d8d61982781d07f6218046519d8bf7a4e4b405597fb0f9ab9", size_bytes = 69954 }
 "raw/high_all_subjects.csv" = { description = "Same glomeruli and odorants at 'high' concentration (25x 'low')", url = "https://raw.githubusercontent.com/WachowiakLab/OdorMapping2-Concentrations/27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5/data/full_datasets/high_all_subjects.csv", sha256 = "fff8d4ad439d6499fa657023d48dd6b81986519e19da0ad9a6a2a849290f8cd6", size_bytes = 90263 }
 
-# Link-only: [processed] files are built locally by main.py and are not committed. After a license
-# is added at the source, uncomment this block (see README.md, "Converting to a committed open archive").
-# [processed]
-# "molecules.csv" = "Molecules used (PubChem, offline bulk resolver; from cids_cache.json)"
-# "stimuli.csv" = "118 stimuli = 59 odorants x {low, high}: CID, name, source_id (odor code), concentration_regime, concentration_rel_low_fold, raw_column"
-# "subjects.csv" = "376 glomeruli: mouse, glomerulus_index, x_pos_um, y_pos_um"
-# "physiology_1.csv" = "Long form Stimulus, Subject, response_dF_F (glomerular response amplitude as released; 0 = no response)"
+# Link-only: these tables are built locally by main.py and are not committed (STANDARDS §12.2).
+# After a license is added at the source, rename [outputs] to [processed] (see README.md,
+# "Converting to a committed open archive").
+[outputs]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver; from cids_cache.json)"
+"stimuli.csv" = "118 stimuli = 59 odorants x {low, high}: CID, name, source_id (odor code), concentration_regime, concentration_rel_low_fold, raw_column"
+"subjects.csv" = "376 glomeruli: mouse, glomerulus_index, x_pos_um, y_pos_um"
+"physiology_1.csv" = "Long form Stimulus, Subject, response_dF_F (glomerular response amplitude as released; 0 = no response)"
 
 [code]
 "main.py" = "Workflow: downloads and verifies the raw files, builds the tables (link-only by default; --in-place after a license is added)"
