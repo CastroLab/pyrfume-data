@@ -1,0 +1,9 @@
+Subject,channel,sensor_model,manufacturer,sensor_type,raw_column
+1,1,MP3B,Winsen,metal oxide semiconductor (MOS),MP3B传感器(V)
+2,2,TGS2620,Figaro,metal oxide semiconductor (MOS),TGS2620传感器(V)
+3,3,MP801,Winsen,metal oxide semiconductor (MOS),MP801传感器(V)
+4,4,WSP2110,Winsen,metal oxide semiconductor (MOS),WSP2110传感器(V)
+5,5,TGS2609,Figaro,metal oxide semiconductor (MOS),TGS2609传感器(V)
+6,6,TGS2603,Figaro,metal oxide semiconductor (MOS),TGS2603传感器(V)
+7,7,TGS2602,Figaro,metal oxide semiconductor (MOS),TGS2602传感器(V)
+8,8,TGS2600,Figaro,metal oxide semiconductor (MOS),TGS2600传感器(V)

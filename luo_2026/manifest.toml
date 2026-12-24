@@ -1,0 +1,54 @@
+# Manifest for Luo et al., 2026: 8-sensor MOS electronic nose, rice vinegar / cooking wine / soy sauce in water and their binary/ternary mixtures (286 compositions), 9,200 samples
+[source]
+url = "https://github.com/mismiklik-iff/E-Nose-Dataset-for-Multi-Component-Liquid-Condiment-Concentration-Prediction"
+title = "E-Nose Dataset for Multi-Component Liquid Condiment Concentration Prediction"
+authors = "M Luo, Y Su, H Liu, J Yue"
+year = 2026
+tags = "nonbiological;chemosensor;mixtures;naturalProducts;academic"
+license = "CC-BY-NC-SA-4.0"
+license_url = "https://raw.githubusercontent.com/mismiklik-iff/E-Nose-Dataset-for-Multi-Component-Liquid-Condiment-Concentration-Prediction/280ada7b715be4ceedacc6269d7b6a1cf4a037fd/LICENSE"
+license_class = "nc"
+terms = "Repository LICENSE file (commit 280ada7b715be4ceedacc6269d7b6a1cf4a037fd), verbatim: \"This work is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/\". NonCommercial + ShareAlike: every processed file in this archive is an adaptation and is distributed under CC BY-NC-SA 4.0 (see LICENSE)."
+accessed = 2026-12-24
+commit = "280ada7b715be4ceedacc6269d7b6a1cf4a037fd"
+related = "Paper: M Luo, Y Su, H Liu, J Yue, 'A Quantitative Analysis Method for Condiments Based on Feature Fusion Temporal Convolutional Network', status 'Under Review' per the repository README (no DOI, journal not named)."
+extra = """
+SOURCE AND NAME. Data release on GitHub (owner account mismiklik-iff), pinned to commit 280ada7b715be4ceedacc6269d7b6a1cf4a037fd (main branch HEAD on 2026-12-24; commit time 2026-07-03 from the tarball's pax header). The README names the paper authors as "Luo Minghao, Su Yongqing, Liu Haichuan, Yue Jiguang" (surname first, Chinese order); archive name luo_2026 = first author's surname + year of the data release (the paper is unpublished, so the release/commit year 2026 is used). The 'iff' in the owner name is not evidence of any company affiliation; no affiliation is stated. No DOI and no durable-archive copy (Zenodo etc.) exists; the raw tarball therefore points at GitHub codeload pinned to the commit sha (reviewer: GitHub is not on the STANDARDS §3 durable-host list). The GitHub API and github.com HTML are blocked from the ingestion host, so first-commit date and repository metadata could not be read; the README, README_CN and LICENSE are committed verbatim (source_*).
+
+LICENSE. CC BY-NC-SA 4.0 (license_class nc, maintainer-approved policy). ShareAlike applies to all derived files here; NonCommercial use only.
+
+DESIGN (layout follows vergara_2012). Subjects = the 8 MOS sensors in source column order: MP3B, TGS2620, MP801, WSP2110, TGS2609, TGS2603, TGS2602, TGS2600 (subjects.csv; manufacturer column is curator knowledge from the part numbers, not in the source). Stimuli = the 286 compositions, Stimulus id = the source directory name '<rv>-<cw>-<ss>' with levels in tens of percent (e.g. '2-3-0' = 20 % rice vinegar, 30 % cooking wine, 0 % soy sauce). rice_vinegar_pct / cooking_wine_pct / soy_sauce_pct = the source percentages (10 % steps); the README does not state the basis (v/v, w/w) of the percentages. water_pct = 100 - sum, derived on the reading that samples are condiments diluted in water (the README: "A shared 0% concentration sample is represented by pure water"; it does not state the diluent of the other samples explicitly), solvent = 'water' for 0 < sum < 100 and blank for 100 % (undiluted) and for the water stimulus itself. '0-0-0' (pure water) is the only single-molecule stimulus: CID 962. Single-condiment stimuli (30: 3 condiments x 10 levels) have CID blank and name = condiment (natural products, no CID). Binary (135) and ternary (120) mixtures reference mixtures.csv (long form, one row per condiment, identified by name, no CID column since none has a CID; concentration_pct, solvent water). The three condiments are commercial products whose brand/composition are not given. Counts: SINGLE 31 compositions x 50 samples = 1,550; MIXED 255 x 30 = 7,650; total 9,200 (matches the README exactly).
+
+MEASUREMENTS. Each source sample is a 90 s voltage time series per sensor at 5 Hz (450 points, t = 0.2 ... 90.0 s): 30 s baseline followed by 60 s sample exposure (README; the chamber-cleaning stages are not released). Units: volts as released (sensor load-circuit output read by an ADS1256 24-bit ADC; load resistor, heater voltage, flow rate, and sample volume are not stated). Full series = 33.1 M values (~325 MB as text), too large to commit, so the archive commits (a) physiology_1.csv: 9 per-sample x sensor features computed from the full 5 Hz series, and (b) physiology_2/3/4.csv: a deterministic 1 Hz decimation (exact source values at t = 1, 2, ..., 90 s, i.e. every 5th point, no averaging or interpolation). The full series is reproduced by main.py from the remote tarball. Features: baseline = points with t <= 30.0 s (150 points), exposure = t = 30.2 ... 90.0 s (300 points); the exact valve switching instant is not documented, so the boundary is the README's nominal 30 s. baseline_mean_V, baseline_final_V (t = 30.0), response_mean_V, response_max_V, response_t_max_s (time of first maximum within exposure), response_min_V, response_final_V (t = 90.0), delta_max_V = response_max_V - baseline_mean_V, ratio_max = response_max_V / baseline_mean_V (dimensionless). Features are curator-defined (the paper's feature-fusion features are not released). 'rep' = source sample index within a composition; 'sample_id' = source txt file stem. Acquisition order, dates and session/batch of the samples are not released, so drift or order confounds with composition cannot be assessed. No missing values; no values changed.
+
+FILES. The source also ships SINGLEcsv/ and MIXEDcsv/ (same data, Chinese headers and file names such as 20%米醋30%料酒00%酱油1号样本.csv); qc.py verifies all 9,200 CSV files are value-identical to the txt files; main.py reads the txt files only.
+"""
+
+[raw]
+"repo_280ada7b715be4ceedacc6269d7b6a1cf4a037fd.tar.gz" = { description = "GitHub codeload tarball of the repository at the pinned commit: SINGLE/ and MIXED/ (9,200 space-separated txt files, 450 x 9: time_s + 8 sensor V), SINGLEcsv/ and MIXEDcsv/ (same data as CSV), README.md, README_CN.md, LICENSE. Byte-identical across two downloads; main.py also verifies a content digest of the 9,200 txt files (TXT_TREE_SHA256) in case GitHub re-gzips", url = "https://codeload.github.com/mismiklik-iff/E-Nose-Dataset-for-Multi-Component-Liquid-Condiment-Concentration-Prediction/tar.gz/280ada7b715be4ceedacc6269d7b6a1cf4a037fd", sha256 = "9a4309ea10aa308beca82eb921d0f44e32b7a7b312cd01198f62e3e58b871ad0", size_bytes = 245974738 }
+"source_README.md" = "Repository README.md at the pinned commit, verbatim (English; dataset description, protocol, sensor order, file naming). sha256 e2307f86ec8024ae37a578270d9ba8373c0f6e73ca5dae844306f2dfd226cd2e"
+"source_README_CN.md" = "Repository README_CN.md at the pinned commit, verbatim (Chinese version). sha256 f6ff202e8cbc36e2852d352da108a562b56f6cddedc6324d27b61680136ffdee"
+"source_LICENSE" = "Repository LICENSE at the pinned commit, verbatim (CC BY-NC-SA 4.0 statement). sha256 b1ec1ca01d1f6adc71a5133861fc2f127e0a769a50d342ddd15722d9c703230d"
+
+[processed]
+"molecules.csv" = "The single molecule used as a stimulus: water (CID 962), PubChem via offline bulk resolver"
+"stimuli.csv" = "286 stimuli (compositions): Stimulus ('<rv>-<cw>-<ss>', levels in tens of %), CID (water only), Mixture, name, rice_vinegar_pct, cooking_wine_pct, soy_sauce_pct, water_pct (derived = 100 - sum), solvent, n_condiments, subset (SINGLE|MIXED), n_samples"
+"mixtures.csv" = "255 binary/ternary mixtures, long form: Mixture, name (condiment), concentration_pct, solvent. No CID column: all components are natural products without a CID (an all-blank column is not allowed)"
+"subjects.csv" = "8 MOS sensors: Subject (1-8 = source column 2-9), channel, sensor_model, manufacturer (curator), sensor_type, raw_column (original CSV header)"
+"physiology_1.csv" = "Per-sample features, one row per sample x sensor (9,200 x 8 = 73,600): Stimulus, Subject, sample_id, subset, rep, baseline_mean_V, baseline_final_V, response_mean_V, response_max_V, response_t_max_s, response_min_V, response_final_V, delta_max_V, ratio_max (see extra)"
+"physiology_2.csv" = "1 Hz decimated voltage series (exact source values at t = 1..90 s), documented wide form, one row per sample x sensor: Stimulus, Subject, sample_id, subset, rep, V_t001s ... V_t090s (volts). Water + single-condiment samples (1,550 x 8 rows)"
+"physiology_3.csv" = "As physiology_2, binary mixtures (135 compositions x 30 samples x 8 sensors)"
+"physiology_4.csv" = "As physiology_2, ternary mixtures (120 compositions x 30 samples x 8 sensors)"
+
+[code]
+"main.py" = "Processing workflow: downloads/verifies the remote tarball (cached outside the repo), reads it without extraction, writes all processed tables; offline given the tarball"
+"build_cids_cache.py" = "Builds cids_cache.json (water) with tools/pubchem_bulk.py"
+"qc.py" = "QC against the raw tarball and the README counts; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 286
+n_molecules = 1
+n_rows = 147200
+unresolved_stimuli = 30
+notes = "30 single-condiment stimuli (natural products) have no CID; the 255 mixture stimuli reference mixtures.csv, whose components are the same 3 natural products (no CID); only pure water resolves (CID 962). n_rows = physiology_1 (73,600) + physiology_2-4 (73,600)."

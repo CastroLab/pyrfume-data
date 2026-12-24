@@ -1,0 +1,23 @@
+Data in this archive (luo_2026) are derived from the GitHub repository
+https://github.com/mismiklik-iff/E-Nose-Dataset-for-Multi-Component-Liquid-Condiment-Concentration-Prediction
+(commit 280ada7b715be4ceedacc6269d7b6a1cf4a037fd), whose LICENSE file reads, exactly:
+
+    This work is licensed under CC BY-NC-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+(committed unchanged as source_LICENSE).
+
+License: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+ShareAlike: all processed files in this directory (stimuli.csv, mixtures.csv, molecules.csv,
+subjects.csv, physiology_1.csv ... physiology_4.csv, qc_report.json) are adaptations of the source data
+and are distributed under the same CC BY-NC-SA 4.0 license. NonCommercial: no commercial use.
+Changes made: per-sample features and a 1 Hz decimated series were computed from the source voltage
+time series; tables were reshaped to the pyrfume-data standard (see main.py). No values were altered.
+
+Attribution: dataset by M Luo, Y Su, H Liu, J Yue (GitHub: mismiklik-iff), "E-Nose Dataset for
+Multi-Component Liquid Condiment Concentration Prediction", released with the paper "A Quantitative
+Analysis Method for Condiments Based on Feature Fusion Temporal Convolutional Network" (under review).
+
+The pyrfume-data code in this directory (main.py, qc.py, build_cids_cache.py) is under the repository's
+own license (see ../LICENSE). molecules.csv content (water, CID 962) is from PubChem.
