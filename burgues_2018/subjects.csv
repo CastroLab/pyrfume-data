@@ -1,0 +1,15 @@
+Subject,channel,manufacturer,sensor_model,sensor_type,load_resistor_MOhm
+1,R1,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+2,R2,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+3,R3,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+4,R4,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+5,R5,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+6,R6,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+7,R7,Figaro Engineering,TGS 3870-A04,"metal oxide (MOX), temperature-modulated",1.0
+8,R8,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0
+9,R9,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0
+10,R10,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0
+11,R11,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0
+12,R12,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0
+13,R13,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0
+14,R14,FIS,SB-500-12,"metal oxide (MOX), temperature-modulated",1.0

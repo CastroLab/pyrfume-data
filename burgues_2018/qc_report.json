@@ -1,0 +1,359 @@
+{
+ "archive": "burgues_2018",
+ "n_pass": 19,
+ "n_fail": 1,
+ "checks": [
+  {
+   "check": "13 experiment files (README: 'presented in 13 text files')",
+   "pass": true,
+   "archive": 13
+  },
+  {
+   "check": "total raw samples (UCI page '# Instances 4095000')",
+   "pass": true,
+   "archive": 3843160,
+   "uci_stated": 4095000,
+   "note": "UCI instance count does not match the files (3,843,160 rows); archive keeps every row"
+  },
+  {
+   "check": "14 sensors, R1-R7 Figaro TGS 3870-A04, R8-R14 FIS SB-500-12 (README)",
+   "pass": true,
+   "archive": 14
+  },
+  {
+   "check": "100 measurements per experiment = 10 concentrations x 10 replicates (README)",
+   "pass": true,
+   "archive_steps": 1300,
+   "replicates_per_level": [
+    10
+   ]
+  },
+  {
+   "check": "10 concentrations uniformly in 0-20 ppm (README)",
+   "pass": true,
+   "levels": [
+    0.0,
+    2.22,
+    4.44,
+    6.67,
+    8.89,
+    11.11,
+    13.33,
+    15.56,
+    17.78,
+    20.0
+   ]
+  },
+  {
+   "check": "15-min steps (README: 15 min each)",
+   "pass": true,
+   "min_s": 892.4659999999994,
+   "max_s": 900.9419999999955
+  },
+  {
+   "check": "CO set-point sequence identical in all 13 experiments (observation, not stated by source)",
+   "pass": true,
+   "min_between_day_corr_of_step_rh": 0.853
+  },
+  {
+   "check": "step mean humidity within 15-75 %r.h. (README: uniform 15-75 %r.h.)",
+   "pass": true,
+   "min": 17.5796,
+   "max": 73.5381
+  },
+  {
+   "check": "chamber temperature variation per experiment (README: below 3 C), step means",
+   "pass": false,
+   "range_C_per_experiment": {
+    "1": 0.79,
+    "2": 0.43,
+    "3": 1.94,
+    "4": 3.69,
+    "5": 3.03,
+    "6": 1.72,
+    "7": 0.55,
+    "8": 0.28,
+    "9": 1.07,
+    "10": 1.2,
+    "11": 1.74,
+    "12": 1.07,
+    "13": 1.14
+   },
+   "note": "experiments 4 (3.69 C) and 5 (3.03 C) exceed the README's 'below 3 C' on step means; source discrepancy, documented, values unchanged"
+  },
+  {
+   "check": "13 working days spanning 17 days (README)",
+   "pass": true,
+   "first": "2016-09-30 20:37:18",
+   "last": "2016-10-16 05:36:56"
+  },
+  {
+   "check": "sampling rate (README: 3.5 Hz)",
+   "pass": true,
+   "median_dt_s": 0.30799999999908323,
+   "median_rate_Hz": 3.247,
+   "note": "observed median rate is ~3.25 Hz, below the stated 3.5 Hz; documented, not changed"
+  },
+  {
+   "check": "heater cycles of 20 and 25 s with ~5 s at 0.9 V (README: 'cycles of 20 and 25 s')",
+   "pass": true,
+   "n_20s": 26259,
+   "n_25s": 26254,
+   "median_high_s": 4.943,
+   "heater_high_V_median": 0.89603,
+   "heater_low_V_median": 0.20062,
+   "note": "README sequence '0.9 V 5 s, 0.2 V 20 s, 0.9 V 5 s, 0.2 V 25 s' implies 25/30-s cycles; data show 0.2 V phases of ~15 and ~20 s (20/25-s cycles)"
+  },
+  {
+   "check": "irregular heater cycles flagged",
+   "pass": true,
+   "n_irregular": 5,
+   "where": [
+    {
+     "experiment": 3,
+     "step": 6,
+     "duration_s": 14.022,
+     "time_ok": true
+    },
+    {
+     "experiment": 3,
+     "step": 6,
+     "duration_s": -1.201,
+     "time_ok": false
+    },
+    {
+     "experiment": 3,
+     "step": 6,
+     "duration_s": 3.051,
+     "time_ok": true
+    },
+    {
+     "experiment": 3,
+     "step": 6,
+     "duration_s": 21.739,
+     "time_ok": true
+    },
+    {
+     "experiment": 10,
+     "step": 89,
+     "duration_s": 25.009,
+     "time_ok": false
+    }
+   ]
+  },
+  {
+   "check": "physiology_1/2 rows = cycles x 7 sensors each",
+   "pass": true,
+   "p1": 367591,
+   "p2": 367591
+  },
+  {
+   "check": "physiology_3/4 rows = every 10th raw sample",
+   "pass": true,
+   "rows": 384321
+  },
+  {
+   "check": "resistances positive and finite",
+   "pass": true,
+   "min_MOhm": 0.0292,
+   "max_MOhm": 208.7106
+  },
+  {
+   "check": "Stimulus/Subject references resolve",
+   "pass": true
+  },
+  {
+   "check": "spot-check physiology_3/4 rows equal raw rows",
+   "pass": true,
+   "rows": [
+    {
+     "experiment": 5,
+     "sample": 7170,
+     "t_s": 2207.956,
+     "R5_MOhm": 53.0277,
+     "raw_R5": 53.0277,
+     "heater_V": 0.2,
+     "match": true
+    },
+    {
+     "experiment": 8,
+     "sample": 167020,
+     "t_s": 51398.888,
+     "R5_MOhm": 38.0783,
+     "raw_R5": 38.0783,
+     "heater_V": 0.2,
+     "match": true
+    },
+    {
+     "experiment": 7,
+     "sample": 223340,
+     "t_s": 68659.061,
+     "R5_MOhm": 40.0465,
+     "raw_R5": 40.0465,
+     "heater_V": 0.1995,
+     "match": true
+    },
+    {
+     "experiment": 4,
+     "sample": 7760,
+     "t_s": 2383.52,
+     "R5_MOhm": 0.1866,
+     "raw_R5": 0.1866,
+     "heater_V": 0.9,
+     "match": true
+    },
+    {
+     "experiment": 8,
+     "sample": 41490,
+     "t_s": 12751.919,
+     "R5_MOhm": 8.4727,
+     "raw_R5": 8.4727,
+     "heater_V": 0.1998,
+     "match": true
+    }
+   ]
+  },
+  {
+   "check": "spot-check physiology_1/2 features recomputed from raw",
+   "pass": true,
+   "rows": [
+    {
+     "cycle": 30405,
+     "Subject": 5,
+     "archive_r_mean": 35.30258,
+     "raw_r_mean": 35.30258,
+     "archive_r_end_high": 0.2488,
+     "raw_r_end_high": 0.2488,
+     "match": true
+    },
+    {
+     "cycle": 10337,
+     "Subject": 3,
+     "archive_r_mean": 19.60187,
+     "raw_r_mean": 19.60187,
+     "archive_r_end_high": 1.002,
+     "raw_r_end_high": 1.002,
+     "match": true
+    },
+    {
+     "cycle": 25325,
+     "Subject": 6,
+     "archive_r_mean": 17.60628,
+     "raw_r_mean": 17.60628,
+     "archive_r_end_high": 0.8828,
+     "raw_r_end_high": 0.8828,
+     "match": true
+    },
+    {
+     "cycle": 29039,
+     "Subject": 5,
+     "archive_r_mean": 31.93494,
+     "raw_r_mean": 31.93494,
+     "archive_r_end_high": 1.668,
+     "raw_r_end_high": 1.668,
+     "match": true
+    },
+    {
+     "cycle": 4029,
+     "Subject": 2,
+     "archive_r_mean": 14.50032,
+     "raw_r_mean": 14.50032,
+     "archive_r_end_high": 0.2124,
+     "raw_r_end_high": 0.2124,
+     "match": true
+    },
+    {
+     "cycle": 27025,
+     "Subject": 13,
+     "archive_r_mean": 39.82567,
+     "raw_r_mean": 39.82567,
+     "archive_r_end_high": 3.5273,
+     "raw_r_end_high": 3.5273,
+     "match": true
+    },
+    {
+     "cycle": 16763,
+     "Subject": 12,
+     "archive_r_mean": 22.3002,
+     "raw_r_mean": 22.3002,
+     "archive_r_end_high": 1.034,
+     "raw_r_end_high": 1.034,
+     "match": true
+    },
+    {
+     "cycle": 44813,
+     "Subject": 10,
+     "archive_r_mean": 35.24347,
+     "raw_r_mean": 35.24347,
+     "archive_r_end_high": 0.3149,
+     "raw_r_end_high": 0.3149,
+     "match": true
+    },
+    {
+     "cycle": 31956,
+     "Subject": 12,
+     "archive_r_mean": 38.00913,
+     "raw_r_mean": 38.00913,
+     "archive_r_end_high": 1.799,
+     "raw_r_end_high": 1.799,
+     "match": true
+    },
+    {
+     "cycle": 47234,
+     "Subject": 10,
+     "archive_r_mean": 48.05449,
+     "raw_r_mean": 48.05449,
+     "archive_r_end_high": 1.3497,
+     "raw_r_end_high": 1.3497,
+     "match": true
+    }
+   ]
+  },
+  {
+   "check": "spot-check steps.csv against raw",
+   "pass": true,
+   "rows": [
+    {
+     "experiment": 7,
+     "step": 23,
+     "co_ppm": 17.78,
+     "rh_pct_mean": 46.5611,
+     "raw_rh_mean": 46.5611,
+     "match": true
+    },
+    {
+     "experiment": 7,
+     "step": 14,
+     "co_ppm": 15.56,
+     "rh_pct_mean": 47.7941,
+     "raw_rh_mean": 47.7941,
+     "match": true
+    },
+    {
+     "experiment": 10,
+     "step": 97,
+     "co_ppm": 17.78,
+     "rh_pct_mean": 42.4165,
+     "raw_rh_mean": 42.4165,
+     "match": true
+    },
+    {
+     "experiment": 6,
+     "step": 37,
+     "co_ppm": 11.11,
+     "rh_pct_mean": 49.4977,
+     "raw_rh_mean": 49.4977,
+     "match": true
+    },
+    {
+     "experiment": 1,
+     "step": 72,
+     "co_ppm": 6.67,
+     "rh_pct_mean": 52.1566,
+     "raw_rh_mean": 52.1566,
+     "match": true
+    }
+   ]
+  }
+ ]
+}

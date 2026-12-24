@@ -1,0 +1,62 @@
+# Manifest for Burgues et al., 2018: 14 temperature-modulated MOX gas sensors, carbon monoxide 0-20 ppm in humid synthetic air, 13 experiments x 100 steps (UCI #487)
+[source]
+doi = "10.1016/j.aca.2018.01.062"
+url = "https://archive.ics.uci.edu/dataset/487/gas+sensor+array+temperature+modulation"
+title = "Estimation of the limit of detection in semiconductor gas sensors through linearized calibration models"
+authors = "J Burgues, JM Jimenez-Soto, S Marco"
+year = 2018
+journal = "Analytica Chimica Acta 1013:13-25"
+tags = "nonbiological;chemosensor;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/487/gas+sensor+array+temperature+modulation"
+license_class = "open"
+terms = "UCI #487 page: \"This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. This allows for the sharing and adaptation of the datasets for any purpose, provided that the appropriate credit is given.\" No research-only or other restricting sentence appears on the UCI page or in the donor README (checked 2026-12-24). README citation request: \"The following citations are requested if you use the dataset: Burgues, Javier, Juan Manuel Jimenez-Soto, and Santiago Marco. 'Estimation of the limit of detection in semiconductor gas sensors through linearized calibration models.' Analytica chimica acta 1013 (2018): 13-25; Burgues, Javier, and Santiago Marco. 'Multivariate estimation of the limit of detection by orthogonal partial least squares in temperature-modulated MOX sensors.' Analytica chimica acta 1019 (2018): 49-64.\""
+accessed = 2026-12-24
+data_doi = "10.24432/C5S302"
+related = "J Burgues, S Marco (2018) Multivariate estimation of the limit of detection by orthogonal partial least squares in temperature-modulated MOX sensors, Analytica Chimica Acta 1019:49-64, doi 10.1016/j.aca.2018.03.005 (second citation requested by the donors); L Fernandez, J Yan, J Fonollosa, J Burgues, A Gutierrez, S Marco (2018) A practical method to estimate the resolving power of a chemical sensor array: application to feature selection, Frontiers in Chemistry 6:209, doi 10.3389/fchem.2018.00209 (uses the dataset). Dataset citation (UCI): Burgues, J. (2018). Gas sensor array temperature modulation [Dataset]. UCI Machine Learning Repository. doi 10.24432/C5S302."
+extra = """
+OLFACTORY RELEVANCE IS LOW. The only analyte is carbon monoxide, an odourless inorganic gas, delivered in humid synthetic air; no odorant is involved. The archive is included under the maintainers' generous scope for volatile-sensing (electronic-nose) data, as a well-documented temperature-modulated MOX benchmark with humidity as the dominant interferent. It is not an olfaction dataset in the perceptual or biological sense. (The pyrfume-data verifier initially rejected it for this reason; the lead re-scoped.)
+
+SOURCE AND CITATIONS. Data: UCI #487 (donated 2019-04-14, data DOI 10.24432/C5S302), creator J Burgues, donors J Burgues and S Marco (IBEC, Barcelona). The UCI page lists no introductory paper and no paper DOIs; the donor README (committed as uci487_README.txt) names [1] and [2] as describing the setup and requests both citations. [1] is the primary source recorded here (first author/year -> burgues_2018); DOIs of [1] and [2] were verified via Europe PMC (PMID 29501088, 29625684) because doi.org/Elsevier are blocked from this environment; titles, journal, volume and pages agree with the README. Paper full texts were not accessible (Elsevier), so QC is against the UCI page/README and the paper abstracts.
+
+DESIGN. Subjects = the 14 MOX sensors (subjects.csv): R1-R7 Figaro TGS 3870-A04, R8-R14 FIS SB-500-12 (README), voltage dividers with 1 MOhm load resistors at 5 V; resistances are released in MOhm. Stimuli = CO set point (10 levels, stimuli.csv): 0 ppm (blank: humid synthetic air only, CID blank by design, not an unresolved molecule) and 2.22-20.00 ppm carbon monoxide (CID 281); 'solvent' = carrier gas, humid synthetic air (21% O2). Humidity is NOT part of the stimulus identity: each step has its own relative humidity (README: random, uniform 15-75 %r.h.), recorded as measured covariates in steps.csv / cycles.csv / physiology_3-4. Experiments = the 13 raw files (experiments.csv; 'measurement days', start time from the file name, local time, time zone not stated). Each file = step 0 (15-min cleaning with synthetic air, 0 ppm), steps 1-100 (15 min each, 10 levels x 10 replicates in random order) and step 101 ('post', the ~18 samples after the final set-point change to 0 ppm a few seconds before each file ends).
+
+STEP SEGMENTATION (main.py segment_steps). The CO column holds the set point with 3-4 linearly interpolated samples at each change. Step boundaries = first sample of each set-point transition (changes < 10 s apart grouped); where consecutive steps share a set point (no transition), the gap (n x ~900 s) is split into n equal-duration steps. Every file yields exactly 100 exposure steps of 892-901 s; every level has exactly 10 replicates per experiment (asserted, qc_report.json). OBSERVATION: the set-point sequence is identical in all 13 experiments and the step-mean humidity sequence is nearly identical too (between-day correlation >= 0.85), i.e. one randomisation was reused every day; concentration and humidity are therefore confounded with time-of-experiment in the same way on every day.
+
+HEATER MODULATION AND CYCLES (cycles.csv, physiology_1-2). The heater voltage is released per sample ('Heater voltage (V)'); it is kept for every 10th sample in physiology_3-4 and summarised per cycle in cycles.csv (heater_V_high_mean, heater_V_low_mean, n_samples_high, high_duration_s). A cycle runs from a rising edge of the heater pulse (heater_V crossing 0.55 V, midpoint of the 0.2/0.9 V levels) to the next rising edge; samples before the first and after the last edge of each file (incomplete cycles) are not in cycles.csv but are in physiology_3-4. Observed: 0.9 V pulses of ~5 s alternating with 0.2 V phases of ~15 s and ~20 s, i.e. cycles of ~20 s and ~25 s (cycle_type '20s' / '25s', 26,259 / 26,254 cycles). This matches the README's 'cycles of 20 and 25 s' but NOT its spelled-out sequence '0.9 V for 5s, 0.2 V for 20s, 0.9 V for 5 s, 0.2 V for 25 s' (which would give 25/30-s cycles); the data are kept as released. A cycle is assigned to the step (and Stimulus) in which it starts; co_constant=False marks the 1,239 cycles that straddle a set-point change. regular=False marks 5 cycles: 4 in experiment 3 step 6 (a backward time jump of ~7 s at raw row 20413 and an irregular heater burst) and 1 in experiment 10 step 89 (a 3.8-s sampling gap at raw row 263029); time_ok=False marks the 2 cycles containing the time anomaly. Nothing is dropped.
+
+FEATURES (physiology_1 = Figaro, Subjects 1-7; physiology_2 = FIS, Subjects 8-14; long form, one row per cycle x sensor, split by sensor model to keep files < 50 MB). r_mean_MOhm = mean resistance over the cycle (rounded to 5 decimals; source precision is 4 decimals); r_min_MOhm / r_max_MOhm = min / max over the cycle; r_end_high_MOhm = last sample of the 0.9 V pulse; r_end_low_MOhm = last sample of the cycle (end of the 0.2 V phase). min/max/end values are raw values exactly. Join to cycles.csv on 'cycle' for timing, heater, humidity, temperature and flow. These are simple, documented summaries chosen by the curator, not the features of the papers (which used the full cycle waveforms / PLS).
+
+DOWNSAMPLED SERIES (physiology_3 = experiments 1-7, physiology_4 = experiments 8-13; documented wide form, the source's own 20 columns). Every 10th raw row of each file (raw row index % 10 == 0; 'sample' = 0-based raw row index), all values exactly as released, plus Stimulus/experiment/step from the segmentation. 384,321 of 3,843,160 rows (~0.32 Hz). At this rate a 0.9 V pulse is covered by ~1-2 samples, so heater-phase structure is aliased: use physiology_1-2 for phase-resolved features and the remote raw zip (main.py downloads it) for full-rate work.
+
+DATA NOTES. Total raw rows 3,843,160 (295,391-295,881 per file); the UCI page's '# Instances 4095000' does not match the files. Median sampling interval 0.308 s (~3.25 Hz) vs the stated 3.5 Hz. Flow drops (min 18 mL/min) occur briefly at set-point transitions; flow_mL_min_min per cycle exposes them. Step-mean chamber temperature varies by up to 3.69 C within an experiment (experiments 4 and 5 exceed the README's 'below 3 C'). Step-mean humidity 17.6-73.5 %r.h. No missing values; no values changed. Carbon monoxide resolved by name (unambiguous) to CID 281; CAS 630-08-0 (curator-supplied, not in the source) used only as a cross-check.
+"""
+
+[raw]
+"gas+sensor+array+temperature+modulation.zip" = { description = "Exact zip from UCI #487 (README.txt + inner zip 'gas-sensor-array-temperature-modulation.zip', sha256 4a6b4e3609aeff297dcbed084e7c85f1c88a8c5219417afebe99281c369dcd11, with 13 CSVs yyyymmdd_HHMMSS.csv: Time (s), CO (ppm), Humidity (%r.h.), Temperature (C), Flow rate (mL/min), Heater voltage (V), R1-R14 (MOhm)). Not committed (183 MB); main.py downloads it if absent and verifies sha256", url = "https://archive.ics.uci.edu/static/public/487/gas+sensor+array+temperature+modulation.zip", sha256 = "cb5ce4a6af1a51b933d1979952d7845f0e9baac54e15a81a1e3599e8b85905d4", size_bytes = 183298753 }
+"uci487_README.txt" = "Donor README.txt, extracted unchanged from the UCI zip (renamed only; CRLF line endings as released): protocol, sensor models, column definitions, relevant papers, citation request. sha256 e57c941b707a76172d36dbfe095a59bd57866553fced0a1e241787ba1036b344"
+
+[processed]
+"molecules.csv" = "The single analyte, carbon monoxide (PubChem, offline bulk resolver)"
+"stimuli.csv" = "10 stimuli = CO set point: Stimulus, CID (blank for the 0 ppm blank), name, concentration_ppm, solvent (carrier gas), is_blank"
+"subjects.csv" = "14 MOX sensors: Subject (1-14), channel (R1-R14), manufacturer, sensor_model, sensor_type, load_resistor_MOhm"
+"experiments.csv" = "13 experiments (raw files): file, start_local (from file name), n_samples, t_last_s, n_steps, n_cycles, n_cycles_regular, n_backward_time_steps, n_gaps_over_1s, n_samples_downsampled"
+"steps.csv" = "1,326 steps (13 x [cleaning + 100 CO steps + post]): experiment, step, phase, Stimulus, co_ppm, first_sample (0-based raw row), n_samples, t_start_s, t_end_s, rh_pct_mean/min/max, temp_C_mean, flow_mL_min_mean"
+"cycles.csv" = "52,513 heater-modulation cycles: cycle (global id), experiment, step, Stimulus, first_sample, n_samples, n_samples_high, t_start_s, duration_s, high_duration_s, cycle_type (20s/25s), heater_V_high_mean, heater_V_low_mean, co_ppm_start, co_constant, rh_pct_mean, temp_C_mean, flow_mL_min_mean, flow_mL_min_min, time_ok, regular"
+"physiology_1.csv" = "Per heater cycle x Figaro sensor (Subjects 1-7), long form: Stimulus, Subject, experiment, cycle, r_mean_MOhm, r_min_MOhm, r_max_MOhm, r_end_high_MOhm, r_end_low_MOhm"
+"physiology_2.csv" = "Per heater cycle x FIS sensor (Subjects 8-14), same columns as physiology_1"
+"physiology_3.csv" = "Documented wide form, downsampled series for experiments 1-7: every 10th raw row, Stimulus, experiment, step, sample (0-based raw row), t_s, co_ppm, rh_pct, temp_C, flow_mL_min, heater_V, R1_MOhm..R14_MOhm (values exactly as released)"
+"physiology_4.csv" = "Same as physiology_3 for experiments 8-13"
+
+[code]
+"main.py" = "Processing workflow (downloads/verifies raw zip if absent -> processed tables), offline when raw is present"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py"
+"qc.py" = "QC against raw files and the UCI/README protocol; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 10
+n_molecules = 1
+n_rows = 1119503
+unresolved_stimuli = 1
+notes = "n_rows = physiology_1 + physiology_2 (735,182 cycle x sensor rows) + physiology_3 + physiology_4 (384,321 downsampled samples). unresolved_stimuli = 1 is Stimulus 1, the 0 ppm blank (CID blank by design, no molecule; the validator counts it as unresolved). No molecule failed to resolve. Low olfactory relevance (CO is odourless), see extra."
