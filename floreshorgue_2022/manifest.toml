@@ -1,0 +1,48 @@
+# Manifest for Flores Horgue et al., 2022: activity-dependent transcription in OR-defined mouse OSN populations after odor exposure
+[source]
+doi = "10.1038/s41467-022-30511-4"
+url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/PMC9132991.1.xml"
+title = "Transcriptional adaptation of olfactory sensory neurons to GPCR identity and activity"
+authors = "L Flores Horgue, A Assens, L Fodoulian, L Marconi, J Tuberosa, A Haider, M Boillat, A Carleton, I Rodriguez"
+year = 2022
+tags = "mouse;rodent;transcriptomics;receptorResponse;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Nat Commun 13:2929 (PMC9132991; corrected publication 2023). Article <permissions>: "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons license, and indicate if changes were made." (license_ref https://creativecommons.org/licenses/by/4.0/). Changes made: tables reshaped to long form; no values altered. \
+SCOPE: every source-data table that compares an odor exposure with its vehicle control. (1) FACS-seq of GFP-tagged OSN populations: Olfr151 (M71) OSNs after acetophenone and Olfr16 (MOR23) OSNs after lyral, 5 h, vs DMSO (Fig 3 summary sheets; Fig 5 exon-only/intron-only re-analysis). (2) Bulk RNA-seq of wild-type MOE after ethyl isobutyrate vs control (Fig 5i; reads from von der Weid et al. 2015, Nat Neurosci, re-analysed here). (3) In situ hybridization: RNAscope Mustn1/Olfr16 in Olfr16 OSNs after lyral (Fig 3r-t) or acetophenone (Supp Fig 10d-f), and Olfr171 transcription-focus intensity after 1 h ethyl isobutyrate (Fig 5j). \
+Left out (no odor-vs-control contrast): scRNA-seq of resting OSNs (Figs 1-2, Supp Figs 1-8; counts on GEO GSE185168), between-population comparisons at rest or after each population's own ligand (Fig 4, Supp Data 2), raw count matrices (inside the committed source-data zip and on GEO). Supp Data 1 and 3 are thresholded subsets of the Fig 3 results (fold change = 2^log2FC) and are kept as raw and used only for QC. Supp Fig 9 / 13 are OR-gene subsets of the same normalized counts. \
+STIMULI: 4 odor conditions + 3 vehicle controls (is_control = True, no CID; counted as unresolved by the validator). Protocol per Methods: 200 uL of 5% odorant in DMSO on a cotton swab in the home cage, 5 h (FACS-seq, RNAscope) or 1 h (Olfr171 ISH); controls DMSO only. For the bulk RNA-seq (Fig 5i) the exposure was done in von der Weid et al. 2015 and is not restated in this paper, so concentration, duration and solvent are blank. Lyral = CID 91604 (4-(4-hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde, CAS 31906-04-4, name and CAS agree); commercial Lyral can also contain the 3-substituted isomer, which the paper does not mention. CIDs from name lookups in PubChem synonyms (offline bulk resolver), each confirmed by a curator-supplied CAS (see cids_cache.json). \
+SUBJECTS: the OSN population or tissue sampled (subject = OR-defined population per STANDARDS §8; gene_symbol = the OR defining it, pre-2021 MGI 'Olfr' symbols as in the source, not mapped to current 'Or' symbols; no accession given in the source). wt_moe is whole MOE (no OR population). The measured gene is the gene column of the measurement tables. \
+MEASUREMENTS: physiology_1 = DESeq2 results (Wald test, two-tailed, BH-adjusted; the paper calls genes modulated at padj < 0.1 and |log2FC| > 0.5), read_feature: gene = FACS-seq counts on the full Ensembl GRCm38 annotation (Fig 3; source gives no baseMean or p_value for these), exon / intron = exon-intron split with a protein-coding-only annotation (Fig 5; intron counts = whole-transcript minus exon reads). Fig 5i exonic results cover OR genes only (869), intronic results all genes; only Fig 5i gives the Wald statistic. source_modulation is the source's own flag (Upreg/Downreg/n.s.). physiology_2 = DESeq2-normalized counts per sample (each sample a pool of 4 mice for FACS-seq; one mouse for bulk). physiology_3 = one row per source spreadsheet row; for RNAscope the three panels (Mustn1 puncta, Olfr16 labeled pixels, Olfr16 total pixel intensity, arbitrary units) are laid out side by side with equal n per condition and come from the same manually drawn Olfr16+ cell ROI (Methods), but the source does not label cells, so row alignment is as given. The lyral and acetophenone RNAscope experiments were run on different days, each with its own DMSO control group (experiment column). Fig 5j gives only exposed cells, as intensity divided by the mean of control cells (reference_stimulus = dmso_1h). \
+GENE NAMES: Excel converted some gene names (MARCH/SEPT families) into date serial numbers in the source workbooks (e.g. 37316 = 2002-03-01, '1-Mar', which can be Marchf1 or Mtarc1, and appears twice). These cannot be mapped back unambiguously: gene is blank and the serial is kept in gene_excel_serial (13-16 rows per FACS-seq DESeq2 table, 90 rows in physiology_1 in all; none in Fig 5i)."""
+
+[raw]
+"PMC9132991.1.xml" = "JATS full text of the article from PMC Open Access (license, Methods, figure legends); https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/PMC9132991.1.xml"
+"41467_2022_30511_MOESM7_ESM.zip" = "Source Data (18 xlsx workbooks, one per figure; DESeq2 results, normalized and raw counts, ISH quantifications); https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/41467_2022_30511_MOESM7_ESM.zip"
+"41467_2022_30511_MOESM4_ESM.xlsx" = "Supplementary Data 1: genes modulated in Olfr16 / Olfr151 OSNs after agonist exposure (fold change; padj < 0.1, |log2FC| > 0.5); https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/41467_2022_30511_MOESM4_ESM.xlsx"
+"41467_2022_30511_MOESM5_ESM.xlsx" = "Supplementary Data 2: genes differing between Olfr151 and Olfr16 OSNs at rest (not ingested: no odor contrast); https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/41467_2022_30511_MOESM5_ESM.xlsx"
+"41467_2022_30511_MOESM6_ESM.xlsx" = "Supplementary Data 3: genes strongly modulated in one population only (fold change, padj, population specificity); https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/41467_2022_30511_MOESM6_ESM.xlsx"
+"41467_2022_30511_MOESM3_ESM.pdf" = "Description of Additional Supplementary Files (selection criteria of Supp Data 1-3); https://pmc-oa-opendata.s3.amazonaws.com/PMC9132991.1/41467_2022_30511_MOESM3_ESM.pdf"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "7 exposure conditions (4 odor, 3 vehicle control): CID, name, concentration_pct_in_solvent, solvent, volume_uL, exposure_duration_h, delivery, supplier, is_control, source_figures"
+"subjects.csv" = "OSN populations / tissue sampled: Subject, gene_symbol (OR defining the population), species, alias (no accession column: the source gives none), variant (mouse line), population, sampling"
+"physiology_1.csv" = "DESeq2 exposed-vs-control results, long form: Stimulus (exposed), Subject, gene, gene_excel_serial, read_feature (gene|exon|intron), control_stimulus, base_mean_normalized_count, log2_fold_change, log2_fold_change_se, wald_stat, p_value, padj_bh, source_modulation, source_sheet"
+"physiology_2.csv" = "DESeq2-normalized counts per sample, long form: Stimulus, Subject, gene, gene_excel_serial, read_feature, sample, normalized_count, source_sheet"
+"physiology_3.csv" = "In situ hybridization per cell (source row): Stimulus, Subject, experiment, source_row, mustn1_puncta_per_cell, olfr16_labeled_pixels_per_cell, olfr16_total_pixel_intensity_au, olfr171_foci_intensity_rel_control_mean, reference_stimulus, source_sheet"
+
+[code]
+"main.py" = "Processing workflow (offline; reads cids_cache.json and the committed raw files)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once; not called by main.py)"
+"qc.py" = "QC against the raw workbooks, the Supplementary Data and the paper text; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 7
+n_molecules = 3
+n_rows = 432940
+unresolved_stimuli = 3
+notes = "Unresolved = the 3 vehicle controls (no odorant); all 3 odorants resolved (name + CAS agree). physiology_1 = 61791 DESeq2 rows (Fig 3: 8716 + 8545 genes; Fig 5 exon/intron: 8540 + 6570 + 8355 + 6670; Fig 5i: 869 OR exonic + 13526 intronic), physiology_2 = 6 x 61791 normalized counts, physiology_3 = 389 ISH cells. DE counts match the paper exactly (Olfr151/acetophenone 645 up, 752 down; Olfr16/lyral 419 up, 356 down), as do Supp Data 1 and 3, the fold-change ranges in the text and the Supp Table 1 statistics recomputed from the archive (Wilcoxon W, Fig 5i t values). Source inconsistencies kept as given: Supp Table 1 swaps the W values of the RNAscope '# pixels' and 'total pixel intensity' panels relative to the Source Data headings; Fig 5j lists 127 exposed cells where Supp Table 1 says n=128. See qc_report.json."
