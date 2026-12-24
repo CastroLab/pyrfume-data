@@ -1,0 +1,66 @@
+{
+ "all_checks_pass": true,
+ "archive": "horberg_2025",
+ "checks": [
+  {
+   "check": "n_stimuli",
+   "detail": "16 odors; article: '16-item Sniffin' TOM test', Table 1 lists 16 targets",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "n_rows",
+   "detail": "320 rows = 16 odors x 20 misnamings ('The 20 most frequent misnamings of each odor')",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "ranks",
+   "detail": "ranks 1-20 per odor",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "counts_non_increasing",
+   "detail": "within each odor, counts are non-increasing in printed order (table is sorted by frequency)",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "counts_positive_int",
+   "detail": "counts 6-445",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "labels_nonblank",
+   "detail": "every row has a misnaming label",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "misnaming_not_target",
+   "detail": "no misnaming equals its own target name",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "spot_check_supp_table1",
+   "detail": "12 cells vs independent pdftotext extraction (incl. all 3 wrapped labels); mismatches: none",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "duplicate_labels_within_odor",
+   "detail": "duplicate labels within an odor: none",
+   "kind": "observation",
+   "pass": true
+  },
+  {
+   "check": "name_mismatch_petrol",
+   "detail": "Supplementary Table 1 names the pen 'gasoline', article Table 1 'Petrol'; stored as Stimulus 'petrol' with raw_name_supp_table1 = 'gasoline'",
+   "kind": "observation",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+# Manifest for Perszyk et al., 2023: rose and cookie odour thresholds and ratings of 47 adults (OpenNeuro ds004327 participants.tsv)
+[source]
+doi = "10.1038/s42255-023-00874-z"
+url = "https://openneuro.org/datasets/ds004327/versions/1.0.3"
+title = "Odour-imagery ability is linked to food craving, intake, and adiposity change in humans"
+authors = "EE Perszyk, XS Davis, J Djordjevic, M Jones-Gotman, J Trinh, Z Hutelin, MG Veldhuizen, L Koban, TD Wager, H Kober, DM Small"
+year = 2023
+tags = "human;threshold;intensity;familiarity;pleasantness;academic"
+license = "CC0-1.0"
+license_url = "https://raw.githubusercontent.com/OpenNeuroDatasets/ds004327/main/dataset_description.json"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: OpenNeuro ds004327 v1.0.3 (dataset DOI 10.18112/openneuro.ds004327.v1.0.3). The files were taken from the OpenNeuro GitHub mirror (OpenNeuroDatasets/ds004327, commit c4e066f12a9612e1b8a7bc0ff4c0d38a62688ad7). dataset_description.json states "License": "CC0". The author list order follows the Nature Metabolism article (Europe PMC). The dataset author order differs.
+Stimuli (dataset README): 'phenylethyl alcohol white extra' (rose, IFF #001059147) and 'cookie dough' (cookie, IFF #10610208), both diluted in food-grade propylene glycol. The rose odour maps to CID 6054 (2-phenylethanol). The lookup used the compound name 'phenylethyl alcohol' ('white extra' is IFF's grade name) and gave a unique PubChem synonym match (pubchem_bulk, snapshot 2026-12-23). The cookie odour is a proprietary flavour and stays unresolved. Concentrations of the rating stimuli are not given in the dataset.
+behavior_1.csv: one row per participant x odour. threshold_bottle_1_16 is the detection threshold from a 2-alternative forced-choice staircase over a 16-step dilution series (4% v/v to 1.22 ppm), as a continuous bottle number. participants.json does not say which end of the series is bottle 1. intensity_log10_gLMS is the mean of pre- and post-scan gLMS ratings, log10-transformed. familiarity_0_1 and edibility_0_1 are means of pre/post-scan visual analogue scales as a fraction of the scale. liking_LHS_neg100_pos100 is the mean of pre/post-scan Labeled Hedonic Scale ratings. Only per-participant means are released, not pre and post separately.
+subjects.csv: participant_id, age, sex and handedness as released, plus the authors' exclusions from the README 'NOT ANALYZED' section. sub-2484 and sub-2509 were excluded entirely by the authors because their thresholds could not be obtained (detection accuracy below 50% chance). Their threshold values are still present in participants.tsv and are kept unchanged, so users should apply the exclusion. sub-2505 is listed in the README but is not in the dataset.
+Not processed: fMRI (BOLD/anat NIfTI, multi-GB on OpenNeuro S3, not downloaded), in-scanner events (stimulus timing only, no responses), sniff traces, and the non-odour columns of participants.tsv (body measures, race/ethnicity/education/income, internal-state ratings, questionnaires, food craving and intake). These remain in the committed raw participants.tsv and on OpenNeuro."""
+
+[raw]
+"participants.tsv" = "OpenNeuro ds004327 participants.tsv as downloaded (47 participants, 45 columns)"
+"participants.json" = "OpenNeuro ds004327 participants.json: column descriptions and units"
+"dataset_description.json" = "OpenNeuro ds004327 dataset_description.json (License: CC0)"
+"source_README" = "OpenNeuro ds004327 README (stimuli, task, exclusions)"
+"CHANGES" = "OpenNeuro ds004327 CHANGES (version history up to 1.0.3)"
+
+[processed]
+"molecules.csv" = "1 molecule: 2-phenylethanol (CID 6054), the rose odour"
+"stimuli.csv" = "2 stimuli (rose, cookie): CID, name as in the source, supplier, supplier_id, solvent"
+"subjects.csv" = "47 participants: age_years, sex, handedness, authors_exclusion"
+"behavior_1.csv" = "One row per stimulus x participant (94): threshold_bottle_1_16, intensity_log10_gLMS, familiarity_0_1, liking_LHS_neg100_pos100, edibility_0_1"
+
+[code]
+"main.py" = "Processing workflow (offline; reads cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (one resolve + one properties call)"
+"qc.py" = "QC checks against the dataset documentation and the raw participants.tsv; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 2
+n_molecules = 1
+n_rows = 144
+unresolved_stimuli = 1
+notes = "cookie dough is a proprietary IFF flavour without CID"

@@ -1,0 +1,317 @@
+{
+ "archive": "lin_2023",
+ "checks": [
+  {
+   "check": "n_odorants",
+   "passed": true,
+   "archive": 23,
+   "paper": "23-odorant panel (Fig. 2)"
+  },
+  {
+   "check": "n_neuron_classes",
+   "passed": true,
+   "archive": 11,
+   "paper": "11 chemosensory neuron pairs"
+  },
+  {
+   "check": "n_stimulus_conditions",
+   "passed": true,
+   "archive": 86,
+   "paper": ">70 stimulus conditions (23 odorants x 3 dil + 6 x 2 dil = 81 WT, + 5 unc-13)"
+  },
+  {
+   "check": "unc13_odorants",
+   "passed": true,
+   "archive": [
+    "1-octanol_1e-4",
+    "benzaldehyde_1e-4",
+    "diacetyl_1e-4",
+    "ethyl-acetate_1e-4",
+    "isoamyl-alcohol_1e-4"
+   ],
+   "paper": "five odorants in unc-13(s69) (Fig. 3)"
+  },
+  {
+   "check": "1-octanol_1e-4_animals",
+   "passed": true,
+   "archive_max_n_trials": 84,
+   "paper": "Fig. 1D: 1-octanol 10^-4 averaged across 14 animals; 14 animals x 3 pulses x 2 sides = 84",
+   "note": "assumes 3 pulses/animal and L+R pooling; consistent with every Ns being a multiple of 6"
+  },
+  {
+   "check": "n_trials_structure",
+   "passed": true,
+   "fraction_multiple_of_6": 0.9894291754756871,
+   "exceptions": [
+    "butyl-butyrate_1e-5"
+   ],
+   "note": "exceptions have n_trials divisible by 5"
+  },
+  {
+   "check": "presentations_per_condition",
+   "passed": true,
+   "archive_median_max_n_trials": 96.0,
+   "paper": "~80 odor presentations per stimulus condition"
+  },
+  {
+   "check": "unc13_magnitude_ratio",
+   "passed": true,
+   "archive": 0.6,
+   "paper": "unc-13 response magnitudes ~60% of wild type"
+  },
+  {
+   "check": "cid_count",
+   "passed": true,
+   "n_molecules": 23,
+   "unresolved": 0
+  },
+  {
+   "check": "physiology_1_rows_equal_raw",
+   "passed": true,
+   "rows_checked": 946,
+   "rows": 946
+  },
+  {
+   "check": "physiology_2_rows_equal_raw",
+   "passed": true,
+   "rows_checked": 90816,
+   "rows": 90816
+  },
+  {
+   "check": "peak_definition",
+   "passed": true,
+   "note": "peak_F == signed mean_trace value at max |mean_trace| over 0-37.9 s for all rows; 157 of 946 peaks fall after 20 s (paper text: onset to 10 s after odor removal)"
+  },
+  {
+   "check": "peak_range_dF_F0",
+   "passed": true,
+   "min": -0.48624956334758745,
+   "max": 1.6964372981604379
+  },
+  {
+   "check": "time_axis",
+   "passed": true,
+   "max_time_s": 37.94384311219395
+  },
+  {
+   "check": "no_missing_in_p1",
+   "passed": true
+  }
+ ],
+ "spot_checks": [
+  {
+   "table": "physiology_1",
+   "file": "compiled_data_conc_5.mat",
+   "odor": "2,3-pentanedione",
+   "neuron": "AWC",
+   "raw_peak_F": -0.3109513916687491,
+   "archive_peak": -0.3109513916687491,
+   "raw_N": 42,
+   "archive_n": 42
+  },
+  {
+   "table": "physiology_1",
+   "file": "compiled_data_conc_5.mat",
+   "odor": "isoamyl alcohol",
+   "neuron": "ASG",
+   "raw_peak_F": 0.21388062357090903,
+   "archive_peak": 0.21388062357090903,
+   "raw_N": 36,
+   "archive_n": 36
+  },
+  {
+   "table": "physiology_1",
+   "file": "compiled_data_conc_6.mat",
+   "odor": "2-isobutylthiazole",
+   "neuron": "ASK",
+   "raw_peak_F": -0.07374981892931162,
+   "archive_peak": -0.07374981892931162,
+   "raw_N": 102,
+   "archive_n": 102
+  },
+  {
+   "table": "physiology_1",
+   "file": "compiled_data_conc_5.mat",
+   "odor": "ethyl heptanoate",
+   "neuron": "ASJ",
+   "raw_peak_F": 0.15759088905843832,
+   "archive_peak": 0.15759088905843832,
+   "raw_N": 36,
+   "archive_n": 36
+  },
+  {
+   "table": "physiology_1",
+   "file": "compiled_data_conc_4.mat",
+   "odor": "diacetyl",
+   "neuron": "AWC",
+   "raw_peak_F": -0.37726290971798515,
+   "archive_peak": -0.37726290971798515,
+   "raw_N": 132,
+   "archive_n": 132
+  },
+  {
+   "table": "physiology_1",
+   "file": "compiled_data_conc_6.mat",
+   "odor": "2,5-dimethyl pyrazine",
+   "neuron": "ADL",
+   "raw_peak_F": -0.040359747550879996,
+   "archive_peak": -0.040359747550879996,
+   "raw_N": 66,
+   "archive_n": 66
+  }
+ ],
+ "cid_checks": [
+  {
+   "CID": 240,
+   "name": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O",
+   "source_name": "benzaldehyde"
+  },
+  {
+   "CID": 650,
+   "name": "2,3-butanedione",
+   "IsomericSMILES": "CC(=O)C(=O)C",
+   "source_name": "diacetyl"
+  },
+  {
+   "CID": 957,
+   "name": "1-octanol",
+   "IsomericSMILES": "CCCCCCCCO",
+   "source_name": "1-octanol"
+  },
+  {
+   "CID": 4133,
+   "name": "methyl salicylate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "source_name": "methyl salicylate"
+  },
+  {
+   "CID": 6276,
+   "name": "1-pentanol",
+   "IsomericSMILES": "CCCCCO",
+   "source_name": "1-pentanol"
+  },
+  {
+   "CID": 6569,
+   "name": "2-butanone",
+   "IsomericSMILES": "CCC(=O)C",
+   "source_name": "2-butanone"
+  },
+  {
+   "CID": 7762,
+   "name": "ethyl butyrate",
+   "IsomericSMILES": "CCCC(=O)OCC",
+   "source_name": "ethyl butyrate"
+  },
+  {
+   "CID": 7797,
+   "name": "ethyl heptanoate",
+   "IsomericSMILES": "CCCCCCC(=O)OCC",
+   "source_name": "ethyl heptanoate"
+  },
+  {
+   "CID": 7976,
+   "name": "2-methylpyrazine",
+   "IsomericSMILES": "CC1=NC=CN=C1",
+   "source_name": "2-methyl pyrazine"
+  },
+  {
+   "CID": 7983,
+   "name": "butyl butyrate",
+   "IsomericSMILES": "CCCCOC(=O)CCC",
+   "source_name": "butyl butyrate"
+  },
+  {
+   "CID": 8051,
+   "name": "2-heptanone",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "source_name": "2-heptanone"
+  },
+  {
+   "CID": 8103,
+   "name": "1-hexanol",
+   "IsomericSMILES": "CCCCCCO",
+   "source_name": "1-hexanol"
+  },
+  {
+   "CID": 8129,
+   "name": "1-heptanol",
+   "IsomericSMILES": "CCCCCCCO",
+   "source_name": "1-heptanol"
+  },
+  {
+   "CID": 8857,
+   "name": "ethyl acetate",
+   "IsomericSMILES": "CCOC(=O)C",
+   "source_name": "ethyl acetate"
+  },
+  {
+   "CID": 8914,
+   "name": "1-nonanol",
+   "IsomericSMILES": "CCCCCCCCCO",
+   "source_name": "1-nonanol"
+  },
+  {
+   "CID": 11747,
+   "name": "2,3-pentanedione",
+   "IsomericSMILES": "CCC(=O)C(=O)C",
+   "source_name": "2,3-pentanedione"
+  },
+  {
+   "CID": 12348,
+   "name": "amyl acetate",
+   "IsomericSMILES": "CCCCCOC(=O)C",
+   "source_name": "pentyl acetate"
+  },
+  {
+   "CID": 13187,
+   "name": "2-nonanone",
+   "IsomericSMILES": "CCCCCCCC(=O)C",
+   "source_name": "2-nonanone"
+  },
+  {
+   "CID": 31252,
+   "name": "2,5-dimethylpyrazine",
+   "IsomericSMILES": "CC1=CN=C(C=N1)C",
+   "source_name": "2,5-dimethyl pyrazine"
+  },
+  {
+   "CID": 31260,
+   "name": "isoamyl alcohol",
+   "IsomericSMILES": "CC(C)CCO",
+   "source_name": "isoamyl alcohol"
+  },
+  {
+   "CID": 61653,
+   "name": "2,4,5-trimethylthiazole",
+   "IsomericSMILES": "CC1=C(SC(=N1)C)C",
+   "source_name": "2,4,5-trimethylthiazole"
+  },
+  {
+   "CID": 62725,
+   "name": "2-isobutylthiazole",
+   "IsomericSMILES": "CC(C)CC1=NC=CS1",
+   "source_name": "2-isobutylthiazole"
+  },
+  {
+   "CID": 637566,
+   "name": "geraniol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C",
+   "source_name": "geraniol"
+  }
+ ],
+ "nan_cells_physiology_2": {
+  "mean_dF_F0": 0,
+  "sd_dF_F0": 0
+ },
+ "counts": {
+  "n_stimuli": 81,
+  "n_molecules": 23,
+  "unresolved": 0,
+  "n_subjects": 11,
+  "physiology_1_rows": 946,
+  "physiology_2_rows": 90816,
+  "total_trials": 60940
+ },
+ "all_passed": true
+}

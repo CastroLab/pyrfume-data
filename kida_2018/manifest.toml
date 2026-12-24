@@ -1,0 +1,58 @@
+# Manifest for Kida et al., 2018: mouse OR responses (Dual-Glo luciferase dose-responses; GloSensor liquid and vapor time courses)
+[source]
+doi = "10.1038/s41467-018-06806-w"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6212438/"
+title = "Vapor detection and discrimination with a panel of odorant receptors"
+authors = "H Kida, Y Fukutani, JD Mainland, CA de March, A Vihani, YR Li, Q Chi, A Toyama, L Liu, M Kameda, M Yohda, H Matsunami"
+year = 2018
+tags = "mouse;invitro;receptorResponse;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Nat Commun 9:4556 (PMID 30385742, PMCID PMC6212438). Article and supplements are CC BY 4.0 (article license statement; PMC OA metadata license_code "CC BY"). Files fetched from the PMC open-data bucket https://pmc-oa-opendata.s3.amazonaws.com/PMC6212438.1/ (md5 equal to the bucket manifest).
+Subjects are receptors: 112 mouse ORs in Suppl. Data 1 (Hana3A, Dual-Glo CRE-luciferase, RTP1S + M3-R, 4 h) and a 31-OR panel + empty pCI vector in the GloSensor cAMP data (Hana3A, RTP1S). 20 odorants named in the paper; structures checked against Fig. 1a, Fig. 6a, Suppl. Fig. 26A where legible (see cids_cache.json / build_cids_cache.py).
+physiology_1 (Suppl. Data 1): firefly/Renilla luminescence per well, triplicate, at 0 (medium alone, Stimulus blank_liq_cd293, per odorant plate; column odorant_sheet), 1, 10, 100 uM in CD293. 185 entries = 170 unique OR x odorant pairs over 112 ORs; 15 pairs are listed twice in one sheet with different values (column entry keeps them apart). The paper text says 176 pairs / 138 ORs passed the secondary screen and Fig. 1d gives other per-odorant counts; the archive follows the data file. The source's 'average' and 'fold change' columns are reproduced exactly from the replicates (qc_report.json) and are not stored. Receptor labels in Suppl. Data 1 carry a trailing prime (Olfr556') on 178/185 rows; its meaning is not documented, the raw label is kept in raw_receptor_label and Subject is the label without the prime. "Olf1079'" is fixed to Olfr1079 in main.py.
+physiology_2..5 (Suppl. Data 2, 3, 5, 9): GloSensor normalized luminescence time courses, 20 reads at 90 s intervals (0-1710 s), mean and s.e.m. of n = 3 wells as released (per-well values are not in the supplement). Normalization per the paper: each well's luminescence divided by its initial value / vector-control value at the same cycle (Fig. 3 legend, Methods); t = 0 mean is 1 everywhere. AUC as used in the paper = sum of the 20 points (checked against Suppl. Data 11). Vapor stimuli: odorant diluted v/v in mineral oil (10^0 undiluted, 10^-2..10^-8), mineral oil alone as blank (source label 10^-inf, Stimulus blank_vap_mineral_oil, per odorant experiment). Liquid GloSensor (Suppl. Data 2): 50 uM odorant in the assay buffer; solvent recorded as hbss from Methods (cells are held in HBSS + 10 mM HEPES + 1 mM glucose), not stated explicitly for the liquid series.
+Suppl. Data 9: block label "EG_+Ces1d" is eugenol acetate with Ces1d co-expression (confirmed by Suppl. Data 10, Suppl. Fig. 26B and the 2.8-fold Olfr979 change quoted in Results); its "BA" is benzyl acetate (abbreviation BeA here, as in Suppl. Data 10), whereas BA in Suppl. Data 5 is benzaldehyde.
+Not processed (kept as raw): statistics workbooks (Suppl. Data 4, 6, 8, 10: ANOVA/Tukey/FDR; Suppl. Data 11: AUC vs peak), R classifier code (Suppl. Data 7). The 813-OR primary screen is only shown as SI figures, not released as data.
+M2OR overlap: M2OR_20230428 has 0 rows with this DOI or 'Kida' reference; DoOR does not include it. Entire archive is additive.
+Supplementary Table 1 (estimated saturated vapor ppm of the undiluted odorants) is an image in the SI PDF; its 7 values are transcribed in main.py (stimuli.sat_vapor_ppm_undiluted)."""
+
+[raw]
+"41467_2018_6806_MOESM1_ESM.pdf" = "Supplementary Information PDF (figure legends, Suppl. Table 1 vapor ppm, structures in Suppl. Figs. 25-26)"
+"41467_2018_6806_MOESM2_ESM.docx" = "Description of Additional Supplementary Files (maps MOESM numbers to Supplementary Data 1-11)"
+"41467_2018_6806_MOESM3_ESM.xlsx" = "Supplementary Data 1: large-scale screening, Dual-Glo luciferase raw triplicates at 0/1/10/100 uM, 7 sheets (one per odorant)"
+"41467_2018_6806_MOESM4_ESM.xlsx" = "Supplementary Data 2: GloSensor raw traces, liquid stimulation 50 uM, 7 odorants x 31 ORs + pCI (mean, s.e.m.)"
+"41467_2018_6806_MOESM5_ESM.xlsx" = "Supplementary Data 3: GloSensor raw traces, vapor stimulation, 7 odorants x 6 dilutions (mean, s.e.m.)"
+"41467_2018_6806_MOESM6_ESM.xlsx" = "Supplementary Data 4: ANOVA and Tukey post hoc tests at 10^-2 dilution (not processed)"
+"41467_2018_6806_MOESM7_ESM.xlsx" = "Supplementary Data 5: GloSensor raw traces, vapor 10^-2, acetophenone and eugenol analogs (mean, s.e.m.)"
+"41467_2018_6806_MOESM8_ESM.xlsx" = "Supplementary Data 6: ANOVA and Tukey tests, acetophenone analogs (not processed)"
+"41467_2018_6806_MOESM9_ESM.txt" = "Supplementary Data 7: R classifier command lines (not processed)"
+"41467_2018_6806_MOESM10_ESM.xlsx" = "Supplementary Data 8: ANOVA and Tukey tests, eugenol analogs (not processed)"
+"41467_2018_6806_MOESM11_ESM.xlsx" = "Supplementary Data 9: GloSensor raw traces with and without Ces1d co-expression, vapor 10^-2 (mean, s.e.m.)"
+"41467_2018_6806_MOESM12_ESM.xlsx" = "Supplementary Data 10: ANOVA and FDR values with Ces1d co-expression (not processed)"
+"41467_2018_6806_MOESM13_ESM.xlsx" = "Supplementary Data 11: AUC vs peak response comparison (used in qc.py)"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "Stimulus = odorant x delivery x concentration: CID, paper name, abbreviation, phase (liquid/vapor), concentration_uM (liquid), dilution_log10_v_v (vapor, v/v in mineral oil; 0 = undiluted), solvent, sat_vapor_ppm_undiluted (Suppl. Table 1). Blanks: blank_liq_cd293, blank_vap_mineral_oil"
+"subjects.csv" = "Receptors: Subject (Olfr symbol as written by the source), gene_symbol, species, target_type, alias (I7, mOR-EG/MOR-EG, SR1, M72 as given by the source), construct. pCI = empty vector control"
+"physiology_1.csv" = "Suppl. Data 1, Dual-Glo luciferase, long form: Stimulus, Subject, raw_receptor_label, odorant_sheet, entry (row within sheet), concentration_uM, rep (1-3), luc_firefly_per_renilla"
+"physiology_2.csv" = "Suppl. Data 2, GloSensor liquid 50 uM, long form: Stimulus, Subject, raw_receptor_label, time_s, luminescence_norm_mean, luminescence_norm_sem (n = 3)"
+"physiology_3.csv" = "Suppl. Data 3, GloSensor vapor dilution series, long form: Stimulus, Subject, raw_receptor_label, odorant_sheet, dilution_log10_v_v, time_s, luminescence_norm_mean, luminescence_norm_sem (n = 3)"
+"physiology_4.csv" = "Suppl. Data 5, GloSensor vapor 10^-2 analog panels, long form: Stimulus, Subject, raw_receptor_label, experiment (AC_analogs / EG_analogs), time_s, luminescence_norm_mean, luminescence_norm_sem (n = 3)"
+"physiology_5.csv" = "Suppl. Data 9, GloSensor vapor 10^-2 with/without Ces1d co-expression, long form: Stimulus, Subject, raw_receptor_label, ces1d_coexpressed, raw_condition_label, time_s, luminescence_norm_mean, luminescence_norm_sem (n = 3)"
+
+[code]
+"main.py" = "Processing workflow (raw -> processed, offline)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (names + structures transcribed from figures)"
+"qc.py" = "QC: counts, reproduces source averages/fold changes, cross-checks vs Suppl. Data 11 and paper text; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 78
+n_molecules = 20
+n_rows = 46380
+unresolved_stimuli = 2
+notes = "All 20 odorants resolved (2 via figure structure over a conflicting name hit: 2-hydroxy acetophenone -> CID 8375, menthone -> CID 6986 stereo-unspecified). The 2 unresolved stimuli are the no-odor blanks (CD293 medium, mineral oil). 115 subjects = 114 mouse ORs + pCI vector. qc.py: 23/23 checks pass."

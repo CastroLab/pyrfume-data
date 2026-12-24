@@ -1,0 +1,105 @@
+{
+ "archive": "nakanishi_2024",
+ "date": "2026-12-23",
+ "counts": {
+  "stimuli_archive": 20,
+  "stimuli_paper": 20,
+  "subjects_archive": 1852,
+  "subjects_paper_table1": 1832,
+  "subjects_paper_normative": 1299,
+  "rows_archive": 37040,
+  "rows_expected": 37040,
+  "note": "Deposit has 1852 rows; paper Table 1 reports 1832 participants; 20-row difference unexplained, no exclusion flags in deposit."
+ },
+ "value_checks": {
+  "correct_values": [
+   "False",
+   "True"
+  ],
+  "mean_total_archive": 17.349,
+  "sd_total_archive": 2.286,
+  "median_total_archive": 18.0,
+  "paper_normative_subsample": "mean 17.5, SD 2.1, median 18 (n=1299, subset of full sample)",
+  "total_score_range": [
+   2,
+   20
+  ]
+ },
+ "spot_checks": [
+  {
+   "table": "behavior_1.csv",
+   "row": 30807,
+   "Stimulus": "cinnamon",
+   "Subject": 1176,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 11908,
+   "Stimulus": "rose",
+   "Subject": 797,
+   "archive": false,
+   "raw_sav": 0.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 19906,
+   "Stimulus": "menthol",
+   "Subject": 1387,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 13120,
+   "Stimulus": "coffee",
+   "Subject": 157,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 26875,
+   "Stimulus": "banana",
+   "Subject": 948,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 17381,
+   "Stimulus": "bubblegum",
+   "Subject": 714,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 34942,
+   "Stimulus": "pizza",
+   "Subject": 1607,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 16067,
+   "Stimulus": "grass",
+   "Subject": 1252,
+   "archive": true,
+   "raw_sav": 1.0,
+   "match": true
+  }
+ ],
+ "all_spot_checks_match": true,
+ "cid_checks": "n/a: no stimulus mapped to a CID",
+ "unresolved": "all 20 items are Givaudan odour preparations named by descriptor"
+}

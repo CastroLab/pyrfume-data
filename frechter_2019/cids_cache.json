@@ -1,0 +1,932 @@
+{
+ "lookups": {
+  "1-hexanol": {
+   "candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "via": "name"
+  },
+  "100-52-7": {
+   "candidates": [
+    240
+   ],
+   "cid": 240,
+   "via": "cas"
+  },
+  "103-45-7": {
+   "candidates": [
+    7654
+   ],
+   "cid": 7654,
+   "via": "cas"
+  },
+  "103-82-2": {
+   "candidates": [
+    999
+   ],
+   "cid": 999,
+   "via": "cas"
+  },
+  "105-87-3": {
+   "candidates": [
+    1549026
+   ],
+   "cid": 1549026,
+   "via": "cas"
+  },
+  "106-22-9": {
+   "candidates": [
+    8842
+   ],
+   "cid": 8842,
+   "via": "cas"
+  },
+  "107-92-6": {
+   "candidates": [
+    264
+   ],
+   "cid": 264,
+   "via": "cas"
+  },
+  "109-60-4": {
+   "candidates": [
+    7997
+   ],
+   "cid": 7997,
+   "via": "cas"
+  },
+  "11-cis vaccenyl acetate": {
+   "candidates": [
+    5363286
+   ],
+   "cid": 5363286,
+   "via": "name"
+  },
+  "110-60-1": {
+   "candidates": [
+    1045
+   ],
+   "cid": 1045,
+   "via": "cas"
+  },
+  "110-86-1": {
+   "candidates": [
+    1049
+   ],
+   "cid": 1049,
+   "via": "cas"
+  },
+  "111-27-3": {
+   "candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "via": "cas"
+  },
+  "111-82-0": {
+   "candidates": [
+    8139
+   ],
+   "cid": 8139,
+   "via": "cas"
+  },
+  "112-39-0": {
+   "candidates": [
+    8181
+   ],
+   "cid": 8181,
+   "via": "cas"
+  },
+  "119-36-8": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "via": "cas"
+  },
+  "122-78-1": {
+   "candidates": [
+    998
+   ],
+   "cid": 998,
+   "via": "cas"
+  },
+  "123-66-0": {
+   "candidates": [
+    31265
+   ],
+   "cid": 31265,
+   "via": "cas"
+  },
+  "123-92-2": {
+   "candidates": [
+    31276
+   ],
+   "cid": 31276,
+   "via": "cas"
+  },
+  "124-10-7": {
+   "candidates": [
+    31284
+   ],
+   "cid": 31284,
+   "via": "cas"
+  },
+  "124-19-6": {
+   "candidates": [
+    31289
+   ],
+   "cid": 31289,
+   "via": "cas"
+  },
+  "124-20-9": {
+   "candidates": [
+    1102
+   ],
+   "cid": 1102,
+   "via": "cas"
+  },
+  "141-78-6": {
+   "candidates": [
+    8857
+   ],
+   "cid": 8857,
+   "via": "cas"
+  },
+  "142-92-7": {
+   "candidates": [
+    8908
+   ],
+   "cid": 8908,
+   "via": "cas"
+  },
+  "16423-19-1": {
+   "candidates": [
+    15559490
+   ],
+   "cid": 15559490,
+   "via": "cas"
+  },
+  "2,3-butanedione": {
+   "candidates": [
+    650
+   ],
+   "cid": 650,
+   "via": "name"
+  },
+  "2-butanone": {
+   "candidates": [
+    6569
+   ],
+   "cid": 6569,
+   "via": "name"
+  },
+  "2-phenethyl acetate": {
+   "candidates": [
+    7654
+   ],
+   "cid": 7654,
+   "via": "name"
+  },
+  "2785-89-9": {
+   "candidates": [
+    62465
+   ],
+   "cid": 62465,
+   "via": "cas"
+  },
+  "4-ethylguaiacol": {
+   "candidates": [
+    62465
+   ],
+   "cid": 62465,
+   "via": "name"
+  },
+  "431-03-8": {
+   "candidates": [
+    650
+   ],
+   "cid": 650,
+   "via": "cas"
+  },
+  "4602-84-0": {
+   "candidates": [
+    445070
+   ],
+   "cid": 445070,
+   "via": "cas"
+  },
+  "462-94-2": {
+   "candidates": [
+    273
+   ],
+   "cid": 273,
+   "via": "cas"
+  },
+  "4630-07-3": {
+   "candidates": [
+    9855795
+   ],
+   "cid": 9855795,
+   "via": "cas"
+  },
+  "4906-24-5": {
+   "candidates": [
+    521246
+   ],
+   "cid": 521246,
+   "via": "cas"
+  },
+  "513-86-0": {
+   "candidates": [
+    179
+   ],
+   "cid": 179,
+   "via": "cas"
+  },
+  "5405-41-4": {
+   "candidates": [
+    62572
+   ],
+   "cid": 62572,
+   "via": "cas"
+  },
+  "60-12-8": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "via": "cas"
+  },
+  "6186-98-7": {
+   "candidates": [
+    5363286
+   ],
+   "cid": 5363286,
+   "via": "cas"
+  },
+  "64-04-0": {
+   "candidates": [
+    1001
+   ],
+   "cid": 1001,
+   "via": "cas"
+  },
+  "64-19-7": {
+   "candidates": [
+    176
+   ],
+   "cid": 176,
+   "via": "cas"
+  },
+  "6728-26-3": {
+   "candidates": [
+    5281168
+   ],
+   "cid": 5281168,
+   "via": "cas"
+  },
+  "71-44-3": {
+   "candidates": [
+    1103
+   ],
+   "cid": 1103,
+   "via": "cas"
+  },
+  "75-04-7": {
+   "candidates": [
+    6341
+   ],
+   "cid": 6341,
+   "via": "cas"
+  },
+  "7647-01-0": {
+   "candidates": [
+    313
+   ],
+   "cid": 313,
+   "via": "cas"
+  },
+  "7664-41-7": {
+   "candidates": [
+    222
+   ],
+   "cid": 222,
+   "via": "cas"
+  },
+  "78-70-6": {
+   "candidates": [
+    6549
+   ],
+   "cid": 6549,
+   "via": "cas"
+  },
+  "78-93-3": {
+   "candidates": [
+    6569
+   ],
+   "cid": 6569,
+   "via": "cas"
+  },
+  "79-09-4": {
+   "candidates": [
+    1032
+   ],
+   "cid": 1032,
+   "via": "cas"
+  },
+  "79-20-9": {
+   "candidates": [
+    6584
+   ],
+   "cid": 6584,
+   "via": "cas"
+  },
+  "acetic acid": {
+   "candidates": [
+    176
+   ],
+   "cid": 176,
+   "via": "name"
+  },
+  "acetoin": {
+   "candidates": [
+    179
+   ],
+   "cid": 179,
+   "via": "name"
+  },
+  "acetoin acetate": {
+   "candidates": [
+    521246
+   ],
+   "cid": 521246,
+   "via": "name"
+  },
+  "ammonia": {
+   "candidates": [
+    222
+   ],
+   "cid": 222,
+   "via": "name"
+  },
+  "benzaldehyde": {
+   "candidates": [
+    240
+   ],
+   "cid": 240,
+   "via": "name"
+  },
+  "beta-citronellol": {
+   "candidates": [
+    8842
+   ],
+   "cid": 8842,
+   "via": "name"
+  },
+  "butyric acid": {
+   "candidates": [
+    264
+   ],
+   "cid": 264,
+   "via": "name"
+  },
+  "cadaverine": {
+   "candidates": [
+    273
+   ],
+   "cid": 273,
+   "via": "name"
+  },
+  "carbon dioxide": {
+   "candidates": [
+    280
+   ],
+   "cid": 280,
+   "via": "name"
+  },
+  "ethyl 3-hydroxybutyrate": {
+   "candidates": [
+    62572
+   ],
+   "cid": 62572,
+   "via": "name"
+  },
+  "ethyl acetate": {
+   "candidates": [
+    8857
+   ],
+   "cid": 8857,
+   "via": "name"
+  },
+  "ethyl hexanoate": {
+   "candidates": [
+    31265
+   ],
+   "cid": 31265,
+   "via": "name"
+  },
+  "ethylamine": {
+   "candidates": [
+    6341
+   ],
+   "cid": 6341,
+   "via": "name"
+  },
+  "farnesol": {
+   "candidates": [
+    445070
+   ],
+   "cid": 445070,
+   "via": "name"
+  },
+  "geosmin": {
+   "candidates": [
+    29746
+   ],
+   "cid": 29746,
+   "via": "name"
+  },
+  "geranyl acetate": {
+   "candidates": [
+    1549026
+   ],
+   "cid": 1549026,
+   "via": "name"
+  },
+  "hcl": {
+   "candidates": [
+    313
+   ],
+   "cid": 313,
+   "via": "name"
+  },
+  "hexyl acetate": {
+   "candidates": [
+    8908
+   ],
+   "cid": 8908,
+   "via": "name"
+  },
+  "isoamyl acetate": {
+   "candidates": [
+    31276
+   ],
+   "cid": 31276,
+   "via": "name"
+  },
+  "linalool": {
+   "candidates": [
+    6549
+   ],
+   "cid": 6549,
+   "via": "name"
+  },
+  "methyl acetate": {
+   "candidates": [
+    6584
+   ],
+   "cid": 6584,
+   "via": "name"
+  },
+  "methyl laurate": {
+   "candidates": [
+    8139
+   ],
+   "cid": 8139,
+   "via": "name"
+  },
+  "methyl myristate": {
+   "candidates": [
+    31284
+   ],
+   "cid": 31284,
+   "via": "name"
+  },
+  "methyl palmitate": {
+   "candidates": [
+    8181
+   ],
+   "cid": 8181,
+   "via": "name"
+  },
+  "methyl salicylate": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "via": "name"
+  },
+  "nonanal": {
+   "candidates": [
+    31289
+   ],
+   "cid": 31289,
+   "via": "name"
+  },
+  "phenethyl alcohol": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "via": "name"
+  },
+  "phenethylamine": {
+   "candidates": [
+    1001
+   ],
+   "cid": 1001,
+   "via": "name"
+  },
+  "phenylacetaldehyde": {
+   "candidates": [
+    998
+   ],
+   "cid": 998,
+   "via": "name"
+  },
+  "phenylacetic acid": {
+   "candidates": [
+    999
+   ],
+   "cid": 999,
+   "via": "name"
+  },
+  "propionic acid": {
+   "candidates": [
+    1032
+   ],
+   "cid": 1032,
+   "via": "name"
+  },
+  "propyl acetate": {
+   "candidates": [
+    7997
+   ],
+   "cid": 7997,
+   "via": "name"
+  },
+  "putrescine": {
+   "candidates": [
+    1045
+   ],
+   "cid": 1045,
+   "via": "name"
+  },
+  "pyridine": {
+   "candidates": [
+    1049
+   ],
+   "cid": 1049,
+   "via": "name"
+  },
+  "spermidine": {
+   "candidates": [
+    1102
+   ],
+   "cid": 1102,
+   "via": "name"
+  },
+  "spermine": {
+   "candidates": [
+    1103
+   ],
+   "cid": 1103,
+   "via": "name"
+  },
+  "trans-2-hexenal": {
+   "candidates": [
+    5281168
+   ],
+   "cid": 5281168,
+   "via": "name"
+  },
+  "valencene": {
+   "candidates": [
+    9855795
+   ],
+   "cid": 9855795,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "1001": {
+   "CID": 1001,
+   "IUPACName": "2-phenylethanamine",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCN",
+   "MolecularWeight": 121.18,
+   "name": "phenethylamine"
+  },
+  "1032": {
+   "CID": 1032,
+   "IUPACName": "propanoic acid",
+   "IsomericSMILES": "CCC(=O)O",
+   "MolecularWeight": 74.08,
+   "name": "propionic acid"
+  },
+  "1045": {
+   "CID": 1045,
+   "IUPACName": "butane-1,4-diamine",
+   "IsomericSMILES": "C(CCN)CN",
+   "MolecularWeight": 88.15,
+   "name": "1,4-diaminobutane"
+  },
+  "1049": {
+   "CID": 1049,
+   "IUPACName": "pyridine",
+   "IsomericSMILES": "C1=CC=NC=C1",
+   "MolecularWeight": 79.1,
+   "name": "pyridine"
+  },
+  "1102": {
+   "CID": 1102,
+   "IUPACName": "N'-(3-aminopropyl)butane-1,4-diamine",
+   "IsomericSMILES": "C(CCNCCCN)CN",
+   "MolecularWeight": 145.25,
+   "name": "spermidine"
+  },
+  "1103": {
+   "CID": 1103,
+   "IUPACName": "N,N'-bis(3-aminopropyl)butane-1,4-diamine",
+   "IsomericSMILES": "C(CCNCCCN)CNCCCN",
+   "MolecularWeight": 202.35,
+   "name": "spermine"
+  },
+  "1549026": {
+   "CID": 1549026,
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "IsomericSMILES": "CC(=CCC/C(=C/COC(=O)C)/C)C",
+   "MolecularWeight": 196.29,
+   "name": "geranyl acetate"
+  },
+  "15559490": {
+   "CID": 15559490,
+   "IUPACName": "(4R,4aR,8aS)-4,8a-dimethyl-1,2,3,4,5,6,7,8-octahydronaphthalen-4a-ol",
+   "IsomericSMILES": "C[C@@H]1CCC[C@]2([C@]1(CCCC2)O)C",
+   "MolecularWeight": 182.31,
+   "name": "(+)-geosmin"
+  },
+  "176": {
+   "CID": 176,
+   "IUPACName": "acetic acid",
+   "IsomericSMILES": "CC(=O)O",
+   "MolecularWeight": 60.05,
+   "name": "acetic acid"
+  },
+  "179": {
+   "CID": 179,
+   "IUPACName": "3-hydroxybutan-2-one",
+   "IsomericSMILES": "CC(C(=O)C)O",
+   "MolecularWeight": 88.11,
+   "name": "acetoin"
+  },
+  "222": {
+   "CID": 222,
+   "IUPACName": "azane",
+   "IsomericSMILES": "N",
+   "MolecularWeight": 17.03,
+   "name": "ammonia"
+  },
+  "240": {
+   "CID": 240,
+   "IUPACName": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O",
+   "MolecularWeight": 106.12,
+   "name": "benzaldehyde"
+  },
+  "264": {
+   "CID": 264,
+   "IUPACName": "butanoic acid",
+   "IsomericSMILES": "CCCC(=O)O",
+   "MolecularWeight": 88.11,
+   "name": "butyric acid"
+  },
+  "273": {
+   "CID": 273,
+   "IUPACName": "pentane-1,5-diamine",
+   "IsomericSMILES": "C(CCN)CCN",
+   "MolecularWeight": 102.18,
+   "name": "pentane-1,5-diamine"
+  },
+  "280": {
+   "CID": 280,
+   "IUPACName": "carbon dioxide",
+   "IsomericSMILES": "C(=O)=O",
+   "MolecularWeight": 44.01,
+   "name": "carbon dioxide"
+  },
+  "29746": {
+   "CID": 29746,
+   "IUPACName": "(4S,4aS,8aR)-4,8a-dimethyl-1,2,3,4,5,6,7,8-octahydronaphthalen-4a-ol",
+   "IsomericSMILES": "C[C@H]1CCC[C@@]2([C@@]1(CCCC2)O)C",
+   "MolecularWeight": 182.31,
+   "name": "geosmin"
+  },
+  "31265": {
+   "CID": 31265,
+   "IUPACName": "ethyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OCC",
+   "MolecularWeight": 144.21,
+   "name": "ethyl hexanoate"
+  },
+  "31276": {
+   "CID": 31276,
+   "IUPACName": "3-methylbutyl acetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "isoamyl acetate"
+  },
+  "31284": {
+   "CID": 31284,
+   "IUPACName": "methyl tetradecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCCCC(=O)OC",
+   "MolecularWeight": 242.4,
+   "name": "methyl tetradecanoate"
+  },
+  "31289": {
+   "CID": 31289,
+   "IUPACName": "nonanal",
+   "IsomericSMILES": "CCCCCCCCC=O",
+   "MolecularWeight": 142.24,
+   "name": "nonanal"
+  },
+  "313": {
+   "CID": 313,
+   "IUPACName": "chlorane",
+   "IsomericSMILES": "Cl",
+   "MolecularWeight": 36.46,
+   "name": "hydrochloric acid"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "445070": {
+   "CID": 445070,
+   "IUPACName": "(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CC/C(=C/CO)/C)/C)C",
+   "MolecularWeight": 222.37,
+   "name": "farnesol"
+  },
+  "521246": {
+   "CID": 521246,
+   "IUPACName": "3-oxobutan-2-yl acetate",
+   "IsomericSMILES": "CC(C(=O)C)OC(=O)C",
+   "MolecularWeight": 130.14,
+   "name": "acetoin acetate"
+  },
+  "5281168": {
+   "CID": 5281168,
+   "IUPACName": "(E)-hex-2-enal",
+   "IsomericSMILES": "CCC/C=C/C=O",
+   "MolecularWeight": 98.14,
+   "name": "trans-2-hexenal"
+  },
+  "5363286": {
+   "CID": 5363286,
+   "IUPACName": "[(Z)-octadec-11-enyl] acetate",
+   "IsomericSMILES": "CCCCCC/C=C\\CCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 310.52,
+   "name": "cis-vaccenyl acetate"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "62465": {
+   "CID": 62465,
+   "IUPACName": "4-ethyl-2-methoxyphenol",
+   "IsomericSMILES": "CCC1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 152.19,
+   "name": "4-ethyl-2-methoxyphenol"
+  },
+  "62572": {
+   "CID": 62572,
+   "IUPACName": "ethyl 3-hydroxybutanoate",
+   "IsomericSMILES": "CCOC(=O)CC(C)O",
+   "MolecularWeight": 132.16,
+   "name": "ethyl 3-hydroxybutyrate"
+  },
+  "6341": {
+   "CID": 6341,
+   "IUPACName": "ethanamine",
+   "IsomericSMILES": "CCN",
+   "MolecularWeight": 45.09,
+   "name": "ethanamine"
+  },
+  "650": {
+   "CID": 650,
+   "IUPACName": "butane-2,3-dione",
+   "IsomericSMILES": "CC(=O)C(=O)C",
+   "MolecularWeight": 86.09,
+   "name": "2,3-butanedione"
+  },
+  "6549": {
+   "CID": 6549,
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol",
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C",
+   "MolecularWeight": 154.25,
+   "name": "linalool"
+  },
+  "6569": {
+   "CID": 6569,
+   "IUPACName": "butan-2-one",
+   "IsomericSMILES": "CCC(=O)C",
+   "MolecularWeight": 72.11,
+   "name": "2-butanone"
+  },
+  "6584": {
+   "CID": 6584,
+   "IUPACName": "methyl acetate",
+   "IsomericSMILES": "CC(=O)OC",
+   "MolecularWeight": 74.08,
+   "name": "methyl acetate"
+  },
+  "7654": {
+   "CID": 7654,
+   "IUPACName": "2-phenylethyl acetate",
+   "IsomericSMILES": "CC(=O)OCCC1=CC=CC=C1",
+   "MolecularWeight": 164.2,
+   "name": "phenethyl acetate"
+  },
+  "7997": {
+   "CID": 7997,
+   "IUPACName": "propyl acetate",
+   "IsomericSMILES": "CCCOC(=O)C",
+   "MolecularWeight": 102.13,
+   "name": "propyl acetate"
+  },
+  "8103": {
+   "CID": 8103,
+   "IUPACName": "hexan-1-ol",
+   "IsomericSMILES": "CCCCCCO",
+   "MolecularWeight": 102.18,
+   "name": "1-hexanol"
+  },
+  "8139": {
+   "CID": 8139,
+   "IUPACName": "methyl dodecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCC(=O)OC",
+   "MolecularWeight": 214.35,
+   "name": "methyl laurate"
+  },
+  "8181": {
+   "CID": 8181,
+   "IUPACName": "methyl hexadecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCCCCCC(=O)OC",
+   "MolecularWeight": 270.46,
+   "name": "methyl palmitate"
+  },
+  "8842": {
+   "CID": 8842,
+   "IUPACName": "3,7-dimethyloct-6-en-1-ol",
+   "IsomericSMILES": "CC(CCC=C(C)C)CCO",
+   "MolecularWeight": 156.27,
+   "name": "citronellol"
+  },
+  "8857": {
+   "CID": 8857,
+   "IUPACName": "ethyl acetate",
+   "IsomericSMILES": "CCOC(=O)C",
+   "MolecularWeight": 88.11,
+   "name": "ethyl acetate"
+  },
+  "8908": {
+   "CID": 8908,
+   "IUPACName": "hexyl acetate",
+   "IsomericSMILES": "CCCCCCOC(=O)C",
+   "MolecularWeight": 144.21,
+   "name": "hexyl acetate"
+  },
+  "9855795": {
+   "CID": 9855795,
+   "IUPACName": "(3R,4aS,5R)-4a,5-dimethyl-3-prop-1-en-2-yl-2,3,4,5,6,7-hexahydro-1H-naphthalene",
+   "IsomericSMILES": "C[C@@H]1CCC=C2[C@]1(C[C@@H](CC2)C(=C)C)C",
+   "MolecularWeight": 204.36,
+   "name": "valencene"
+  },
+  "998": {
+   "CID": 998,
+   "IUPACName": "2-phenylacetaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)CC=O",
+   "MolecularWeight": 120.15,
+   "name": "phenylacetaldehyde"
+  },
+  "999": {
+   "CID": 999,
+   "IUPACName": "2-phenylacetic acid",
+   "IsomericSMILES": "C1=CC=C(C=C1)CC(=O)O",
+   "MolecularWeight": 136.15,
+   "name": "phenylacetic acid"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

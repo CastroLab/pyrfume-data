@@ -1,0 +1,862 @@
+{
+ "lookups": {
+  "1032": {
+   "candidates": [
+    1032
+   ],
+   "cid": 1032,
+   "via": "source_cid"
+  },
+  "10409": {
+   "candidates": [
+    10409
+   ],
+   "cid": 10409,
+   "via": "source_cid"
+  },
+  "10430": {
+   "candidates": [
+    10430
+   ],
+   "cid": 10430,
+   "via": "source_cid"
+  },
+  "1049": {
+   "candidates": [
+    1049
+   ],
+   "cid": 1049,
+   "via": "source_cid"
+  },
+  "1068": {
+   "candidates": [
+    1068
+   ],
+   "cid": 1068,
+   "via": "source_cid"
+  },
+  "10925": {
+   "candidates": [
+    10925
+   ],
+   "cid": 10925,
+   "via": "source_cid"
+  },
+  "11583": {
+   "candidates": [
+    11583
+   ],
+   "cid": 11583,
+   "via": "source_cid"
+  },
+  "122370": {
+   "candidates": [
+    122370
+   ],
+   "cid": 122370,
+   "via": "source_cid"
+  },
+  "15510": {
+   "candidates": [
+    15510
+   ],
+   "cid": 15510,
+   "via": "source_cid"
+  },
+  "162148": {
+   "candidates": [
+    162148
+   ],
+   "cid": 162148,
+   "via": "source_cid"
+  },
+  "165675": {
+   "candidates": [
+    165675
+   ],
+   "cid": 165675,
+   "via": "source_cid"
+  },
+  "16666": {
+   "candidates": [
+    16666
+   ],
+   "cid": 16666,
+   "via": "source_cid"
+  },
+  "16724": {
+   "candidates": [
+    16724
+   ],
+   "cid": 16724,
+   "via": "source_cid"
+  },
+  "16867": {
+   "candidates": [
+    16867
+   ],
+   "cid": 16867,
+   "via": "source_cid"
+  },
+  "19310": {
+   "candidates": [
+    19310
+   ],
+   "cid": 19310,
+   "via": "source_cid"
+  },
+  "240": {
+   "candidates": [
+    240
+   ],
+   "cid": 240,
+   "via": "source_cid"
+  },
+  "263626": {
+   "candidates": [
+    263626
+   ],
+   "cid": 263626,
+   "via": "source_cid"
+  },
+  "264": {
+   "candidates": [
+    264
+   ],
+   "cid": 264,
+   "via": "source_cid"
+  },
+  "2723888": {
+   "candidates": [
+    2723888
+   ],
+   "cid": 2723888,
+   "via": "source_cid"
+  },
+  "27457": {
+   "candidates": [
+    27457
+   ],
+   "cid": 27457,
+   "via": "source_cid"
+  },
+  "2879": {
+   "candidates": [
+    2879
+   ],
+   "cid": 2879,
+   "via": "source_cid"
+  },
+  "31244": {
+   "candidates": [
+    31244
+   ],
+   "cid": 31244,
+   "via": "source_cid"
+  },
+  "31252": {
+   "candidates": [
+    31252
+   ],
+   "cid": 31252,
+   "via": "source_cid"
+  },
+  "31276": {
+   "candidates": [
+    31276
+   ],
+   "cid": 31276,
+   "via": "source_cid"
+  },
+  "32052": {
+   "candidates": [
+    32052
+   ],
+   "cid": 32052,
+   "via": "source_cid"
+  },
+  "4133": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "via": "source_cid"
+  },
+  "439570": {
+   "candidates": [
+    439570
+   ],
+   "cid": 439570,
+   "via": "source_cid"
+  },
+  "440917": {
+   "candidates": [
+    440917
+   ],
+   "cid": 440917,
+   "via": "source_cid"
+  },
+  "443163": {
+   "candidates": [
+    443163
+   ],
+   "cid": 443163,
+   "via": "source_cid"
+  },
+  "454": {
+   "candidates": [
+    454
+   ],
+   "cid": 454,
+   "via": "source_cid"
+  },
+  "460": {
+   "candidates": [
+    460
+   ],
+   "cid": 460,
+   "via": "source_cid"
+  },
+  "5281163": {
+   "candidates": [
+    5281163
+   ],
+   "cid": 5281163,
+   "via": "source_cid"
+  },
+  "5281515": {
+   "candidates": [
+    5281515
+   ],
+   "cid": 5281515,
+   "via": "source_cid"
+  },
+  "5281517": {
+   "candidates": [
+    5281517
+   ],
+   "cid": 5281517,
+   "via": "source_cid"
+  },
+  "5319754": {
+   "candidates": [
+    5319754
+   ],
+   "cid": 5319754,
+   "via": "source_cid"
+  },
+  "536095": {
+   "candidates": [
+    536095
+   ],
+   "cid": 536095,
+   "via": "source_cid"
+  },
+  "5367745": {
+   "candidates": [
+    5367745
+   ],
+   "cid": 5367745,
+   "via": "source_cid"
+  },
+  "6054": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "via": "source_cid"
+  },
+  "61653": {
+   "candidates": [
+    61653
+   ],
+   "cid": 61653,
+   "via": "source_cid"
+  },
+  "637511": {
+   "candidates": [
+    637511
+   ],
+   "cid": 637511,
+   "via": "source_cid"
+  },
+  "637523": {
+   "candidates": [
+    637523
+   ],
+   "cid": 637523,
+   "via": "source_cid"
+  },
+  "637566": {
+   "candidates": [
+    637566
+   ],
+   "cid": 637566,
+   "via": "source_cid"
+  },
+  "638011": {
+   "candidates": [
+    638011
+   ],
+   "cid": 638011,
+   "via": "source_cid"
+  },
+  "638014": {
+   "candidates": [
+    638014
+   ],
+   "cid": 638014,
+   "via": "source_cid"
+  },
+  "6387": {
+   "candidates": [
+    6387
+   ],
+   "cid": 6387,
+   "via": "source_cid"
+  },
+  "6433451": {
+   "candidates": [
+    6433451
+   ],
+   "cid": 6433451,
+   "via": "source_cid"
+  },
+  "650": {
+   "candidates": [
+    650
+   ],
+   "cid": 650,
+   "via": "source_cid"
+  },
+  "6549": {
+   "candidates": [
+    6549
+   ],
+   "cid": 6549,
+   "via": "source_cid"
+  },
+  "6654": {
+   "candidates": [
+    6654
+   ],
+   "cid": 6654,
+   "via": "source_cid"
+  },
+  "6852393": {
+   "candidates": [
+    6852393
+   ],
+   "cid": 6852393,
+   "via": "source_cid"
+  },
+  "7410": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "via": "source_cid"
+  },
+  "7762": {
+   "candidates": [
+    7762
+   ],
+   "cid": 7762,
+   "via": "source_cid"
+  },
+  "798": {
+   "candidates": [
+    798
+   ],
+   "cid": 798,
+   "via": "source_cid"
+  },
+  "80080": {
+   "candidates": [
+    80080
+   ],
+   "cid": 80080,
+   "via": "source_cid"
+  },
+  "8051": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "via": "source_cid"
+  },
+  "8094": {
+   "candidates": [
+    8094
+   ],
+   "cid": 8094,
+   "via": "source_cid"
+  },
+  "8130": {
+   "candidates": [
+    8130
+   ],
+   "cid": 8130,
+   "via": "source_cid"
+  },
+  "8375": {
+   "candidates": [
+    8375
+   ],
+   "cid": 8375,
+   "via": "source_cid"
+  },
+  "8500": {
+   "candidates": [
+    8500
+   ],
+   "cid": 8500,
+   "via": "source_cid"
+  },
+  "8842": {
+   "candidates": [
+    8842
+   ],
+   "cid": 8842,
+   "via": "source_cid"
+  },
+  "89755": {
+   "candidates": [
+    89755
+   ],
+   "cid": 89755,
+   "via": "source_cid"
+  }
+ },
+ "properties": {
+  "1032": {
+   "CID": 1032,
+   "IUPACName": "propanoic acid",
+   "IsomericSMILES": "CCC(=O)O",
+   "MolecularWeight": 74.08,
+   "name": "propionic acid"
+  },
+  "10409": {
+   "CID": 10409,
+   "IUPACName": "cyclopentadecanone",
+   "IsomericSMILES": "C1CCCCCCCC(=O)CCCCCC1",
+   "MolecularWeight": 224.39,
+   "name": "cyclopentadecanone"
+  },
+  "10430": {
+   "CID": 10430,
+   "IUPACName": "3-methylbutanoic acid",
+   "IsomericSMILES": "CC(C)CC(=O)O",
+   "MolecularWeight": 102.13,
+   "name": "isovaleric acid"
+  },
+  "1049": {
+   "CID": 1049,
+   "IUPACName": "pyridine",
+   "IsomericSMILES": "C1=CC=NC=C1",
+   "MolecularWeight": 79.1,
+   "name": "pyridine"
+  },
+  "1068": {
+   "CID": 1068,
+   "IUPACName": "methylsulfanylmethane",
+   "IsomericSMILES": "CSC",
+   "MolecularWeight": 62.14,
+   "name": "dimethyl sulfide"
+  },
+  "10925": {
+   "CID": 10925,
+   "IUPACName": "3-methylbutane-1-thiol",
+   "IsomericSMILES": "CC(C)CCS",
+   "MolecularWeight": 104.22,
+   "name": "3-methyl-1-butanethiol"
+  },
+  "11583": {
+   "CID": 11583,
+   "IUPACName": "hexan-2-one",
+   "IsomericSMILES": "CCCCC(=O)C",
+   "MolecularWeight": 100.16,
+   "name": "2-hexanone"
+  },
+  "122370": {
+   "CID": 122370,
+   "IUPACName": "methylsulfanylmethanethiol",
+   "IsomericSMILES": "CSCS",
+   "MolecularWeight": 94.2,
+   "name": "(methylthio)methanethiol"
+  },
+  "15510": {
+   "CID": 15510,
+   "IUPACName": "cyclopentanethiol",
+   "IsomericSMILES": "C1CCC(C1)S",
+   "MolecularWeight": 102.2,
+   "name": "cyclopentanethiol"
+  },
+  "162148": {
+   "CID": 162148,
+   "IUPACName": "2-butan-2-yl-4,5-dihydro-1,3-thiazole",
+   "IsomericSMILES": "CCC(C)C1=NCCS1",
+   "MolecularWeight": 143.25,
+   "name": "2-(sec-butyl)-4,5-dihydrothiazole"
+  },
+  "165675": {
+   "CID": 165675,
+   "IUPACName": "(1S,2R,5S)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+   "IsomericSMILES": "C[C@H]1CC[C@@H]([C@H](C1)O)C(C)C",
+   "MolecularWeight": 156.27,
+   "name": "(+)-menthol"
+  },
+  "16666": {
+   "CID": 16666,
+   "IUPACName": "(1R,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+   "IsomericSMILES": "C[C@@H]1CC[C@H]([C@@H](C1)O)C(C)C",
+   "MolecularWeight": 156.27,
+   "name": "l-menthol"
+  },
+  "16724": {
+   "CID": 16724,
+   "IUPACName": "(5S)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "d-carvone"
+  },
+  "16867": {
+   "CID": 16867,
+   "IUPACName": "2-methyl-4,5-dihydro-1,3-thiazole",
+   "IsomericSMILES": "CC1=NCCS1",
+   "MolecularWeight": 101.17,
+   "name": "2-methyl-2-thiazoline"
+  },
+  "19310": {
+   "CID": 19310,
+   "IUPACName": "(methyltrisulfanyl)methane",
+   "IsomericSMILES": "CSSSC",
+   "MolecularWeight": 126.27,
+   "name": "dimethyl trisulfide"
+  },
+  "240": {
+   "CID": 240,
+   "IUPACName": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O",
+   "MolecularWeight": 106.12,
+   "name": "benzaldehyde"
+  },
+  "263626": {
+   "CID": 263626,
+   "IUPACName": "2,4,5-trimethyl-4,5-dihydro-1,3-thiazole",
+   "IsomericSMILES": "CC1C(SC(=N1)C)C",
+   "MolecularWeight": 129.23,
+   "name": "2,5-dihydro-2,4,5-trimethylthiazoline"
+  },
+  "264": {
+   "CID": 264,
+   "IUPACName": "butanoic acid",
+   "IsomericSMILES": "CCCC(=O)O",
+   "MolecularWeight": 88.11,
+   "name": "butyric acid"
+  },
+  "2723888": {
+   "CID": 2723888,
+   "IUPACName": "(2S)-octan-2-ol",
+   "IsomericSMILES": "CCCCCC[C@H](C)O",
+   "MolecularWeight": 130.23,
+   "name": "2-octanol, (2s)-"
+  },
+  "27457": {
+   "CID": 27457,
+   "IUPACName": "2-ethyl-3-methylpyrazine",
+   "IsomericSMILES": "CCC1=NC=CN=C1C",
+   "MolecularWeight": 122.17,
+   "name": "2-ethyl-3-methylpyrazine"
+  },
+  "2879": {
+   "CID": 2879,
+   "IUPACName": "4-methylphenol",
+   "IsomericSMILES": "CC1=CC=C(C=C1)O",
+   "MolecularWeight": 108.14,
+   "name": "p-cresol"
+  },
+  "31244": {
+   "CID": 31244,
+   "IUPACName": "4-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C=O",
+   "MolecularWeight": 136.15,
+   "name": "4-methoxybenzaldehyde"
+  },
+  "31252": {
+   "CID": 31252,
+   "IUPACName": "2,5-dimethylpyrazine",
+   "IsomericSMILES": "CC1=CN=C(C=N1)C",
+   "MolecularWeight": 108.14,
+   "name": "2,5-dimethylpyrazine"
+  },
+  "31276": {
+   "CID": 31276,
+   "IUPACName": "3-methylbutyl acetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "isoamyl acetate"
+  },
+  "32052": {
+   "CID": 32052,
+   "IUPACName": "1-(2,6,6-trimethylcyclohexen-1-yl)but-2-en-1-one",
+   "IsomericSMILES": "CC=CC(=O)C1=C(CCCC1(C)C)C",
+   "MolecularWeight": 192.3,
+   "name": "1-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2-buten-1-one"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "439570": {
+   "CID": 439570,
+   "IUPACName": "(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "(-)-carvone"
+  },
+  "440917": {
+   "CID": 440917,
+   "IUPACName": "(4R)-1-methyl-4-prop-1-en-2-ylcyclohexene",
+   "IsomericSMILES": "CC1=CC[C@@H](CC1)C(=C)C",
+   "MolecularWeight": 136.24,
+   "name": "d-limonene"
+  },
+  "443163": {
+   "CID": 443163,
+   "IUPACName": "(1R,2R,5R)-2-methyl-5-prop-1-en-2-ylcyclohexan-1-ol",
+   "IsomericSMILES": "C[C@@H]1CC[C@H](C[C@H]1O)C(=C)C",
+   "MolecularWeight": 154.25,
+   "name": "cyclohexanol, 2-methyl-5-(1-methylethenyl)-, (1r,2r,5r)-rel-"
+  },
+  "454": {
+   "CID": 454,
+   "IUPACName": "octanal",
+   "IsomericSMILES": "CCCCCCCC=O",
+   "MolecularWeight": 128.22,
+   "name": "octanal"
+  },
+  "460": {
+   "CID": 460,
+   "IUPACName": "2-methoxyphenol",
+   "IsomericSMILES": "COC1=CC=CC=C1O",
+   "MolecularWeight": 124.14,
+   "name": "guaiacol"
+  },
+  "5281163": {
+   "CID": 5281163,
+   "IUPACName": "ethyl (E)-2-methylbut-2-enoate",
+   "IsomericSMILES": "CCOC(=O)/C(=C/C)/C",
+   "MolecularWeight": 128.17,
+   "name": "ethyl tiglate"
+  },
+  "5281515": {
+   "CID": 5281515,
+   "IUPACName": "(1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene",
+   "IsomericSMILES": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+   "MolecularWeight": 204.36,
+   "name": "beta-caryophyllene"
+  },
+  "5281517": {
+   "CID": 5281517,
+   "IUPACName": "(6E)-7,11-dimethyl-3-methylidenedodeca-1,6,10-triene",
+   "IsomericSMILES": "CC(=CCC/C(=C/CCC(=C)C=C)/C)C",
+   "MolecularWeight": 204.36,
+   "name": "trans-beta-farnesene"
+  },
+  "5319754": {
+   "CID": 5319754,
+   "IUPACName": "(E)-2-methylpent-2-enal",
+   "IsomericSMILES": "CC/C=C(\\C)/C=O",
+   "MolecularWeight": 98.14,
+   "name": "(e)-2-methyl-2-pentenal"
+  },
+  "536095": {
+   "CID": 536095,
+   "IUPACName": "7-ethyl-5-methyl-6,8-dioxabicyclo[3.2.1]oct-3-ene",
+   "IsomericSMILES": "CCC1C2CC=CC(O2)(O1)C",
+   "MolecularWeight": 154.21,
+   "name": "3,4-dehydrobrevicomin"
+  },
+  "5367745": {
+   "CID": 5367745,
+   "IUPACName": "propan-2-yl (E)-2-methylbut-2-enoate",
+   "IsomericSMILES": "C/C=C(\\C)/C(=O)OC(C)C",
+   "MolecularWeight": 142.2,
+   "name": "isopropyl tiglate"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "61653": {
+   "CID": 61653,
+   "IUPACName": "2,4,5-trimethyl-1,3-thiazole",
+   "IsomericSMILES": "CC1=C(SC(=N1)C)C",
+   "MolecularWeight": 127.21,
+   "name": "2,4,5-trimethylthiazole"
+  },
+  "637511": {
+   "CID": 637511,
+   "IUPACName": "(E)-3-phenylprop-2-enal",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/C=O",
+   "MolecularWeight": 132.16,
+   "name": "cinnamaldehyde"
+  },
+  "637523": {
+   "CID": 637523,
+   "IUPACName": "hexyl (E)-2-methylbut-2-enoate",
+   "IsomericSMILES": "CCCCCCOC(=O)/C(=C/C)/C",
+   "MolecularWeight": 184.28,
+   "name": "hexyl tiglate"
+  },
+  "637566": {
+   "CID": 637566,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C",
+   "MolecularWeight": 154.25,
+   "name": "geraniol"
+  },
+  "638011": {
+   "CID": 638011,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "IsomericSMILES": "CC(=CCC/C(=C/C=O)/C)C",
+   "MolecularWeight": 152.24,
+   "name": "citral"
+  },
+  "638014": {
+   "CID": 638014,
+   "IUPACName": "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "MolecularWeight": 192.3,
+   "name": "beta-ionone"
+  },
+  "6387": {
+   "CID": 6387,
+   "IUPACName": "2-methylpropane-2-thiol",
+   "IsomericSMILES": "CC(C)(C)S",
+   "MolecularWeight": 90.19,
+   "name": "2-methyl-2-propanethiol"
+  },
+  "6433451": {
+   "CID": 6433451,
+   "IUPACName": "(E)-but-2-ene-1-thiol",
+   "IsomericSMILES": "C/C=C/CS",
+   "MolecularWeight": 88.17,
+   "name": "(e)-2-butene-1-thiol"
+  },
+  "650": {
+   "CID": 650,
+   "IUPACName": "butane-2,3-dione",
+   "IsomericSMILES": "CC(=O)C(=O)C",
+   "MolecularWeight": 86.09,
+   "name": "2,3-butanedione"
+  },
+  "6549": {
+   "CID": 6549,
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol",
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C",
+   "MolecularWeight": 154.25,
+   "name": "linalool"
+  },
+  "6654": {
+   "CID": 6654,
+   "IUPACName": "2,6,6-trimethylbicyclo[3.1.1]hept-2-ene",
+   "IsomericSMILES": "CC1=CCC2CC1C2(C)C",
+   "MolecularWeight": 136.24,
+   "name": "alpha-pinene"
+  },
+  "6852393": {
+   "CID": 6852393,
+   "IUPACName": "(5S,8R,9S,10S,13R,14S)-10,13-dimethyl-1,2,4,5,6,7,8,9,11,12,14,15-dodecahydrocyclopenta[a]phenanthren-3-one",
+   "IsomericSMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC=C2)CC[C@@H]4[C@@]3(CCC(=O)C4)C",
+   "MolecularWeight": 272.43,
+   "name": "androstenone"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7762": {
+   "CID": 7762,
+   "IUPACName": "ethyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OCC",
+   "MolecularWeight": 116.16,
+   "name": "ethyl butyrate"
+  },
+  "798": {
+   "CID": 798,
+   "IUPACName": "1H-indole",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=CN2",
+   "MolecularWeight": 117.15,
+   "name": "indole"
+  },
+  "80080": {
+   "CID": 80080,
+   "IUPACName": "(2R)-octan-2-ol",
+   "IsomericSMILES": "CCCCCC[C@@H](C)O",
+   "MolecularWeight": 130.23,
+   "name": "(r)-2-octanol"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "8094": {
+   "CID": 8094,
+   "IUPACName": "heptanoic acid",
+   "IsomericSMILES": "CCCCCCC(=O)O",
+   "MolecularWeight": 130.19,
+   "name": "heptanoic acid"
+  },
+  "8130": {
+   "CID": 8130,
+   "IUPACName": "heptanal",
+   "IsomericSMILES": "CCCCCCC=O",
+   "MolecularWeight": 114.19,
+   "name": "heptanal"
+  },
+  "8375": {
+   "CID": 8375,
+   "IUPACName": "1-(2-hydroxyphenyl)ethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 136.15,
+   "name": "2'-hydroxyacetophenone"
+  },
+  "8500": {
+   "CID": 8500,
+   "IUPACName": "1-(4-methylphenyl)ethanone",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C(=O)C",
+   "MolecularWeight": 134.18,
+   "name": "4'-methylacetophenone"
+  },
+  "8842": {
+   "CID": 8842,
+   "IUPACName": "3,7-dimethyloct-6-en-1-ol",
+   "IsomericSMILES": "CC(CCC=C(C)C)CCO",
+   "MolecularWeight": 156.27,
+   "name": "citronellol"
+  },
+  "89755": {
+   "CID": 89755,
+   "IUPACName": "(1S,2S,5S)-2-methyl-5-prop-1-en-2-ylcyclohexan-1-ol",
+   "IsomericSMILES": "C[C@H]1CC[C@@H](C[C@@H]1O)C(=C)C",
+   "MolecularWeight": 154.25,
+   "name": "cyclohexanol, 2-methyl-5-(1-methylethenyl)-, (1.alpha.,2.beta.,5.alpha.)-"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
