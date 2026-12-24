@@ -66,7 +66,7 @@ def stimuli_table():
         dict(Stimulus="SST_ID_total", test="Sniffin' Sticks identification", item_number=pd.NA,
              stimulus_type="Sniffin' Sticks identification total score", score_min=0, score_max=16),
         dict(Stimulus="SST_TH", test="Sniffin' Sticks threshold", item_number=pd.NA,
-             stimulus_type="Sniffin' Sticks threshold score", score_min=1, score_max=16),
+             stimulus_type="Sniffin' Sticks threshold score", score_min=0, score_max=16),
         dict(Stimulus="SST_DS", test="Sniffin' Sticks discrimination", item_number=pd.NA,
              stimulus_type="Sniffin' Sticks discrimination score", score_min=0, score_max=16),
     ]

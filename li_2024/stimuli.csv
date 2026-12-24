@@ -57,5 +57,5 @@ SST_ID_15,Sniffin' Sticks identification,15,Sniffin' Sticks identification pen,0
 SST_ID_16,Sniffin' Sticks identification,16,Sniffin' Sticks identification pen,0,1
 UPSIT_total,UPSIT,,UPSIT total score,0,40
 SST_ID_total,Sniffin' Sticks identification,,Sniffin' Sticks identification total score,0,16
-SST_TH,Sniffin' Sticks threshold,,Sniffin' Sticks threshold score,1,16
+SST_TH,Sniffin' Sticks threshold,,Sniffin' Sticks threshold score,0,16
 SST_DS,Sniffin' Sticks discrimination,,Sniffin' Sticks discrimination score,0,16
