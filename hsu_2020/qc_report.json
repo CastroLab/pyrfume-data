@@ -1,0 +1,107 @@
+{
+ "archive": "hsu_2020",
+ "n_checks": 20,
+ "n_pass": 20,
+ "checks": [
+  {
+   "check": "n_stimuli_1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "n_reports_116100",
+   "pass": true,
+   "detail": "116100 vs raw 116100"
+  },
+  {
+   "check": "report_ids_unique_sequential",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "files_le_50MB",
+   "pass": true,
+   "detail": "{'behavior_1.csv': 22333589}"
+  },
+  {
+   "check": "range_smell_value_1_5",
+   "pass": true,
+   "detail": "{1: 9685, 2: 5569, 3: 27631, 4: 37223, 5: 35992}"
+  },
+  {
+   "check": "smell_value_dist_equals_raw",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "time_range",
+   "pass": true,
+   "detail": "2016-10-31T17:32:14Z to 2026-04-16T02:35:29Z"
+  },
+  {
+   "check": "has_desc_equals_raw",
+   "pass": true,
+   "detail": "82058"
+  },
+  {
+   "check": "desc_flags_blank_without_text",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "paper_v1_reports",
+   "pass": true,
+   "detail": "v2.2 reports in v1 window and v1 zipcodes: 10357; v1 file (paper): 10353"
+  },
+  {
+   "check": "info_v1_value_agreement",
+   "pass": true,
+   "detail": "7878 reports match v1 on (EpochTime, zipcode); smell_value agrees for 0.9991"
+  },
+  {
+   "check": "spot_behavior",
+   "pass": true,
+   "detail": "report 44677: 2020-05-14T11:03:38Z/2020-05-14T11:03:38Z value 5/5 lat 40.4/40.437153 sulfur True/True; report 34882: 2019-11-23T12:58:16Z/2019-11-23T12:58:16Z value 4/4 lat 40.5/40.454391 sulfur False/False; report 886: 2016-12-02T22:10:12Z/2016-12-02T22:10:12Z value 1/1 lat 40.5/40.456020 sulfur nan/False; report 107947: 2025-07-25T10:58:01Z/2025-07-25T10:58:01Z value 4/4 lat 40.5/40.485956 sulfur nan/False; report 61411: 2021-04-24T12:49:57Z/2021-04-24T12:49:57Z value 3/3 lat 40.6/40.647785 sulfur True/True"
+  },
+  {
+   "check": "keyword_desc_industrial",
+   "pass": true,
+   "detail": "15195 reports 'industrial'"
+  },
+  {
+   "check": "keyword_desc_sulfur_rotten_egg",
+   "pass": true,
+   "detail": "4647 reports 'rotten eggs'"
+  },
+  {
+   "check": "keyword_desc_woodsmoke",
+   "pass": true,
+   "detail": "1348 reports 'woodsmoke'"
+  },
+  {
+   "check": "keyword_desc_sewage",
+   "pass": true,
+   "detail": "463 reports 'sewage'"
+  },
+  {
+   "check": "keyword_desc_exhaust_diesel",
+   "pass": true,
+   "detail": "251 reports 'diesel exhaust'"
+  },
+  {
+   "check": "privacy_no_zipcode_or_text_columns",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy_no_free_text_values",
+   "pass": true,
+   "detail": "{'Stimulus': 0, 'time_utc': 0, 'smell_value_label': 0, 'desc_sulfur_rotten_egg': 0, 'desc_industrial': 0, 'desc_woodsmoke': 0, 'desc_smoke': 0, 'desc_burning': 0, 'desc_chemical': 0, 'desc_acrid': 0, 'desc_sewage': 0, 'desc_gas': 0, 'desc_exhaust_diesel': 0, 'desc_tar_asphalt': 0, 'desc_garbage_rot': 0, 'desc_plastic_rubber': 0, 'desc_metallic': 0, 'desc_coal': 0, 'desc_skunk_cannabis': 0, 'symptom_headache': 0, 'symptom_throat': 0, 'symptom_eye': 0, 'symptom_nose_sinus': 0, 'symptom_nausea': 0, 'symptom_cough': 0, 'symptom_breathing': 0, 'symptom_dizziness': 0}"
+  },
+  {
+   "check": "privacy_grid_k_min_10",
+   "pass": true,
+   "detail": "30 cells, min 11 reports; blanked 9"
+  }
+ ]
+}
