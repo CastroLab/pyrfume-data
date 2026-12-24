@@ -1,0 +1,2009 @@
+Subject,cohort,sex,age_years,race,ethnicity
+MON0001,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0002,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0003,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0004,monell_bhr_self_administered,Male,65,Caucasian,Latino
+MON0005,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0006,monell_bhr_self_administered,Female,78,Caucasian,Not latino
+MON0007,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0008,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0009,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0010,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0011,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0012,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0013,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0014,monell_bhr_self_administered,Female,58,Asian,Not latino
+MON0015,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0016,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0017,monell_bhr_self_administered,Male,76,Mixed,Not latino
+MON0018,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0019,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0020,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0021,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0022,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0023,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0024,monell_bhr_self_administered,Male,71,Native American,Not latino
+MON0025,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0026,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON0027,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0028,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0029,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0030,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0031,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0032,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0033,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0034,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0035,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0036,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0037,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0038,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0039,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0040,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0041,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0042,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0043,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0044,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0045,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0046,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0047,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0048,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0049,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0050,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0051,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0052,monell_bhr_self_administered,Male,57,Caucasian,Not latino
+MON0053,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0054,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0055,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0056,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0057,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0058,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0059,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0060,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0061,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0062,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0063,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0064,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0065,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0066,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0067,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0068,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON0069,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0070,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0071,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0072,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0073,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0074,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0075,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0076,monell_bhr_self_administered,Male,55,Caucasian,Not latino
+MON0077,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0078,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0079,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0080,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0081,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0082,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0083,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0084,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0085,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0086,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0087,monell_bhr_self_administered,Male,77,Caucasian,Not latino
+MON0088,monell_bhr_self_administered,Male,54,Caucasian,Not latino
+MON0089,monell_bhr_self_administered,Male,82,Caucasian,Not latino
+MON0090,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0091,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0092,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0093,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0094,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0095,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0096,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0097,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0098,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0099,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0100,monell_bhr_self_administered,Male,79,Caucasian,Not latino
+MON0101,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0102,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0103,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0104,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0105,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0106,monell_bhr_self_administered,Female,52,Mixed,Not latino
+MON0107,monell_bhr_self_administered,Female,58,African American,Not latino
+MON0108,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0109,monell_bhr_self_administered,Male,50,Caucasian,Not latino
+MON0110,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0111,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0112,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0113,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0114,monell_bhr_self_administered,Male,62,Caucasian,Not latino
+MON0115,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0116,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0117,monell_bhr_self_administered,Female,46,Caucasian,Latino
+MON0118,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0119,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0120,monell_bhr_self_administered,Male,63,Caucasian,
+MON0121,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0122,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON0123,monell_bhr_self_administered,Female,49,Caucasian,Not latino
+MON0124,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0125,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0126,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON0127,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0128,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0129,monell_bhr_self_administered,Female,53,Asian,Not latino
+MON0130,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0131,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0132,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0133,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0134,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0135,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0136,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0137,monell_bhr_self_administered,Female,67,Mixed,Not latino
+MON0138,monell_bhr_self_administered,Male,79,Caucasian,Not latino
+MON0139,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0140,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0141,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON0142,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0143,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0144,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0145,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0146,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0147,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0148,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0149,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0150,monell_bhr_self_administered,Female,46,Caucasian,Not latino
+MON0151,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0152,monell_bhr_self_administered,Male,52,Caucasian,Not latino
+MON0153,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0154,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0155,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0156,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0157,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0158,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0159,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0160,monell_bhr_self_administered,Male,53,Caucasian,Not latino
+MON0161,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0162,monell_bhr_self_administered,Male,67,Asian,Not latino
+MON0163,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0164,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0165,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0166,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0167,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0168,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0169,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0170,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0171,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0172,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0173,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0174,monell_bhr_self_administered,Female,71,Caucasian,
+MON0175,monell_bhr_self_administered,Male,81,Caucasian,Not latino
+MON0176,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0177,monell_bhr_self_administered,Female,63,Other,Not latino
+MON0178,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0179,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0180,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0181,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0182,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0183,monell_bhr_self_administered,Female,40,Caucasian,Not latino
+MON0184,monell_bhr_self_administered,Male,62,Other,Latino
+MON0185,monell_bhr_self_administered,Male,79,Caucasian,Not latino
+MON0186,monell_bhr_self_administered,Male,77,Caucasian,Not latino
+MON0187,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0188,monell_bhr_self_administered,Male,49,Caucasian,Latino
+MON0189,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0190,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0191,monell_bhr_self_administered,Male,80,Caucasian,Not latino
+MON0192,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0193,monell_bhr_self_administered,Female,61,Mixed,Not latino
+MON0194,monell_bhr_self_administered,Female,78,Caucasian,Not latino
+MON0195,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0196,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0197,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0198,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0199,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0200,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0201,monell_bhr_self_administered,Male,80,Caucasian,Not latino
+MON0202,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0203,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0204,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0205,monell_bhr_self_administered,Male,53,Caucasian,Not latino
+MON0206,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0207,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0208,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0209,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0210,monell_bhr_self_administered,Male,69,Caucasian,
+MON0211,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON0212,monell_bhr_self_administered,Female,45,Caucasian,Not latino
+MON0213,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0214,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0215,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0216,monell_bhr_self_administered,Female,62,Caucasian,
+MON0217,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0218,monell_bhr_self_administered,Female,76,Caucasian,Latino
+MON0219,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0220,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0221,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0222,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0223,monell_bhr_self_administered,Male,63,Caucasian,
+MON0224,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0225,monell_bhr_self_administered,Female,78,Caucasian,Not latino
+MON0226,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0227,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0228,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0229,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0230,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0231,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0232,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0233,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0234,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0235,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON0236,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0237,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0238,monell_bhr_self_administered,Female,60,Mixed,Not latino
+MON0239,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0240,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0241,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0242,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0243,monell_bhr_self_administered,Male,54,Caucasian,
+MON0244,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0245,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0246,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0247,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0248,monell_bhr_self_administered,Male,79,Caucasian,Not latino
+MON0249,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0250,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0251,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0252,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0253,monell_bhr_self_administered,Male,78,Caucasian,Not latino
+MON0254,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0255,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0256,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0257,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0258,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0259,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0260,monell_bhr_self_administered,Female,61,Caucasian,
+MON0261,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0262,monell_bhr_self_administered,Female,67,African American,Not latino
+MON0263,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0264,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0265,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0266,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0267,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0268,monell_bhr_self_administered,Female,47,Caucasian,Not latino
+MON0269,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0270,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0271,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0272,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0273,monell_bhr_self_administered,Female,82,Caucasian,Not latino
+MON0274,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0275,monell_bhr_self_administered,Male,62,Caucasian,Not latino
+MON0276,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0277,monell_bhr_self_administered,Female,67,African American,
+MON0278,monell_bhr_self_administered,Female,63,Mixed,Not latino
+MON0279,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0280,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0281,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0282,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0283,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0284,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0285,monell_bhr_self_administered,Female,82,Caucasian,Not latino
+MON0286,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0287,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0288,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0289,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0290,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0291,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0292,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0293,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0294,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0295,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0296,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0297,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0298,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0299,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0300,monell_bhr_self_administered,Female,67,Asian,Not latino
+MON0301,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0302,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0303,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0304,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0305,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0306,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0307,monell_bhr_self_administered,Female,79,Caucasian,Not latino
+MON0308,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0309,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0310,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0311,monell_bhr_self_administered,Female,63,Asian,Not latino
+MON0312,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0313,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0314,monell_bhr_self_administered,Female,60,Caucasian,
+MON0315,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0316,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0317,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0318,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0319,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0320,monell_bhr_self_administered,Male,83,Caucasian,Not latino
+MON0321,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0322,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0323,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0324,monell_bhr_self_administered,Male,59,Caucasian,
+MON0325,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0326,monell_bhr_self_administered,Male,50,Asian,Not latino
+MON0327,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0328,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0329,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0330,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0331,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0332,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0333,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0334,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0335,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0336,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0337,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0338,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0339,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0340,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0341,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0342,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0343,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON0344,monell_bhr_self_administered,Female,40,Caucasian,Not latino
+MON0345,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0346,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0347,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0348,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0349,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0350,monell_bhr_self_administered,Male,41,Caucasian,Not latino
+MON0351,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0352,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0353,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0354,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0355,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0356,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0357,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0358,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0359,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0360,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0361,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0362,monell_bhr_self_administered,Female,47,Mixed,Not latino
+MON0363,monell_bhr_self_administered,Female,78,Caucasian,Not latino
+MON0364,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0365,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0366,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0367,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0368,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0369,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0370,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0371,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0372,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0373,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0374,monell_bhr_self_administered,Female,62,Mixed,Not latino
+MON0375,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0376,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0377,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0378,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0379,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0380,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0381,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0382,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0383,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0384,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0385,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0386,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0387,monell_bhr_self_administered,Female,63,Other,Latino
+MON0388,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0389,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0390,monell_bhr_self_administered,Female,54,Caucasian,
+MON0391,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0392,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0393,monell_bhr_self_administered,Male,50,Caucasian,Not latino
+MON0394,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0395,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0396,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0397,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0398,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0399,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0400,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0401,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0402,monell_bhr_self_administered,Male,52,Caucasian,Not latino
+MON0403,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0404,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0405,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON0406,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0407,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0408,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON0409,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0410,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0411,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0412,monell_bhr_self_administered,Female,45,Caucasian,Not latino
+MON0413,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0414,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0415,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0416,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0417,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0418,monell_bhr_self_administered,Male,78,Caucasian,Not latino
+MON0419,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0420,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0421,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0422,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0423,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0424,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0425,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0426,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0427,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0428,monell_bhr_self_administered,Female,53,Asian,Not latino
+MON0429,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0430,monell_bhr_self_administered,Male,71,Caucasian,
+MON0431,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0432,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0433,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0434,monell_bhr_self_administered,Female,46,Caucasian,Not latino
+MON0435,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0436,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0437,monell_bhr_self_administered,Female,57,Asian,Not latino
+MON0438,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0439,monell_bhr_self_administered,Male,62,Caucasian,Not latino
+MON0440,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0441,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0442,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0443,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0444,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0445,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0446,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0447,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0448,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0449,monell_bhr_self_administered,Female,79,Caucasian,Not latino
+MON0450,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0451,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0452,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0453,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0454,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0455,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0456,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON0457,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0458,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0459,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0460,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0461,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0462,monell_bhr_self_administered,Female,59,African American,Not latino
+MON0463,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0464,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0465,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0466,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0467,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0468,monell_bhr_self_administered,Male,79,Caucasian,Not latino
+MON0469,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0470,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0471,monell_bhr_self_administered,Female,59,,
+MON0472,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0473,monell_bhr_self_administered,Female,69,Pacific Islander,Not latino
+MON0474,monell_bhr_self_administered,Female,71,Caucasian,
+MON0475,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0476,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0477,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0478,monell_bhr_self_administered,Male,45,Caucasian,Not latino
+MON0479,monell_bhr_self_administered,Female,59,Mixed,Not latino
+MON0480,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0481,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0482,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0483,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0484,monell_bhr_self_administered,Male,76,Asian,Not latino
+MON0485,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0486,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0487,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0488,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0489,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0490,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0491,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0492,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0493,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0494,monell_bhr_self_administered,Male,56,Asian,Not latino
+MON0495,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0496,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0497,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0498,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0499,monell_bhr_self_administered,Female,47,Caucasian,Latino
+MON0500,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0501,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0502,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0503,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0504,monell_bhr_self_administered,Female,83,Caucasian,Not latino
+MON0505,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0506,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0507,monell_bhr_self_administered,Male,57,Caucasian,Not latino
+MON0508,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0509,monell_bhr_self_administered,Male,81,Caucasian,Not latino
+MON0510,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0511,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0512,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0513,monell_bhr_self_administered,Male,76,Caucasian,Not latino
+MON0514,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0515,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0516,monell_bhr_self_administered,Male,50,Caucasian,Not latino
+MON0517,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0518,monell_bhr_self_administered,Male,53,Caucasian,Not latino
+MON0519,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0520,monell_bhr_self_administered,Female,56,African American,
+MON0521,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0522,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0523,monell_bhr_self_administered,Female,70,Mixed,Not latino
+MON0524,monell_bhr_self_administered,Female,73,Other,Not latino
+MON0525,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0526,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0527,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0528,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0529,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0530,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0531,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0532,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0533,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0534,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0535,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0536,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0537,monell_bhr_self_administered,Male,41,Caucasian,Not latino
+MON0538,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0539,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0540,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0541,monell_bhr_self_administered,Male,52,Caucasian,Not latino
+MON0542,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0543,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0544,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON0545,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0546,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0547,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0548,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0549,monell_bhr_self_administered,Male,56,Caucasian,Not latino
+MON0550,monell_bhr_self_administered,Male,76,Caucasian,Not latino
+MON0551,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0552,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0553,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0554,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0555,monell_bhr_self_administered,Female,56,African American,Not latino
+MON0556,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0557,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0558,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0559,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0560,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0561,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0562,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0563,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0564,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0565,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0566,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0567,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0568,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0569,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0570,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0571,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0572,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0573,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0574,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0575,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0576,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0577,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0578,monell_bhr_self_administered,Female,65,Mixed,Not latino
+MON0579,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0580,monell_bhr_self_administered,Male,83,Caucasian,Not latino
+MON0581,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0582,monell_bhr_self_administered,Male,50,Caucasian,Not latino
+MON0583,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0584,monell_bhr_self_administered,Female,62,Asian,Not latino
+MON0585,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0586,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0587,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0588,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0589,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0590,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON0591,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0592,monell_bhr_self_administered,Female,77,Native American,Latino
+MON0593,monell_bhr_self_administered,Male,56,Caucasian,Not latino
+MON0594,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0595,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0596,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0597,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0598,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0599,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0600,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0601,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0602,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0603,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0604,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0605,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0606,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0607,monell_bhr_self_administered,Female,65,,
+MON0608,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0609,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0610,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0611,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0612,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0613,monell_bhr_self_administered,Female,49,Caucasian,Not latino
+MON0614,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0615,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0616,monell_bhr_self_administered,Female,64,Mixed,Not latino
+MON0617,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0618,monell_bhr_self_administered,Female,72,Native American,Not latino
+MON0619,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0620,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0621,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0622,monell_bhr_self_administered,Male,77,Caucasian,Not latino
+MON0623,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0624,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0625,monell_bhr_self_administered,Female,64,Other,Not latino
+MON0626,monell_bhr_self_administered,Male,56,Caucasian,Not latino
+MON0627,monell_bhr_self_administered,Female,73,Caucasian,
+MON0628,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0629,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0630,monell_bhr_self_administered,Female,58,Asian,Not latino
+MON0631,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0632,monell_bhr_self_administered,Male,76,Mixed,Not latino
+MON0633,monell_bhr_self_administered,Female,61,Caucasian,
+MON0634,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0635,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0636,monell_bhr_self_administered,Female,58,Caucasian,Latino
+MON0637,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0638,monell_bhr_self_administered,Female,63,Asian,Not latino
+MON0639,monell_bhr_self_administered,Female,80,Caucasian,Not latino
+MON0640,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0641,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0642,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON0643,monell_bhr_self_administered,Male,53,Caucasian,Not latino
+MON0644,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0645,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0646,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0647,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0648,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0649,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0650,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0651,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0652,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0653,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0654,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0655,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0656,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0657,monell_bhr_self_administered,Female,70,Caucasian,
+MON0658,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0659,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0660,monell_bhr_self_administered,Male,56,Caucasian,Not latino
+MON0661,monell_bhr_self_administered,Female,84,Asian,Not latino
+MON0662,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0663,monell_bhr_self_administered,Male,77,Caucasian,Not latino
+MON0664,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0665,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0666,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0667,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0668,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0669,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0670,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0671,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0672,monell_bhr_self_administered,Female,62,Mixed,Not latino
+MON0673,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0674,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0675,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0676,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0677,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0678,monell_bhr_self_administered,Female,51,Other,Latino
+MON0679,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0680,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0681,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0682,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0683,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0684,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0685,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0686,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0687,monell_bhr_self_administered,Female,49,Caucasian,Not latino
+MON0688,monell_bhr_self_administered,Male,76,Caucasian,
+MON0689,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0690,monell_bhr_self_administered,Male,51,Caucasian,Not latino
+MON0691,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0692,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0693,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0694,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0695,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0696,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0697,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0698,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0699,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0700,monell_bhr_self_administered,Female,62,African American,Not latino
+MON0701,monell_bhr_self_administered,Male,90,Caucasian,Not latino
+MON0702,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0703,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0704,monell_bhr_self_administered,Female,80,Mixed,Not latino
+MON0705,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0706,monell_bhr_self_administered,Female,59,Mixed,Latino
+MON0707,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0708,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0709,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0710,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0711,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0712,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0713,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0714,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0715,monell_bhr_self_administered,Female,57,Asian,Not latino
+MON0716,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0717,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0718,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0719,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0720,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0721,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0722,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0723,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0724,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0725,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0726,monell_bhr_self_administered,Male,45,Caucasian,Not latino
+MON0727,monell_bhr_self_administered,Male,85,Caucasian,Not latino
+MON0728,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0729,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0730,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0731,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0732,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0733,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0734,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0735,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0736,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0737,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0738,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0739,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0740,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0741,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0742,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0743,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0744,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0745,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0746,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0747,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0748,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0749,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0750,monell_bhr_self_administered,Male,71,Mixed,Not latino
+MON0751,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0752,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0753,monell_bhr_self_administered,Female,41,Caucasian,Latino
+MON0754,monell_bhr_self_administered,Male,52,Caucasian,Not latino
+MON0755,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0756,monell_bhr_self_administered,Male,59,Caucasian,Not latino
+MON0757,monell_bhr_self_administered,Male,78,Caucasian,Not latino
+MON0758,monell_bhr_self_administered,Female,62,African American,Not latino
+MON0759,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0760,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0761,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0762,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0763,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0764,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0765,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0766,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0767,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0768,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0769,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0770,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0771,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0772,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0773,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0774,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0775,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0776,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0777,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0778,monell_bhr_self_administered,Male,78,Caucasian,Not latino
+MON0779,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0780,monell_bhr_self_administered,Female,56,Asian,Not latino
+MON0781,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0782,monell_bhr_self_administered,Female,60,African American,Not latino
+MON0783,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0784,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0785,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0786,monell_bhr_self_administered,Female,50,Caucasian,Not latino
+MON0787,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0788,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0789,monell_bhr_self_administered,Female,69,Caucasian,
+MON0790,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0791,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0792,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0793,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0794,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0795,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0796,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0797,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0798,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0799,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0800,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0801,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0802,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0803,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0804,monell_bhr_self_administered,Female,78,Caucasian,Not latino
+MON0805,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0806,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0807,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0808,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON0809,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0810,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0811,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0812,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0813,monell_bhr_self_administered,Male,52,Caucasian,Not latino
+MON0814,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0815,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON0816,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0817,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON0818,monell_bhr_self_administered,Male,76,Caucasian,Not latino
+MON0819,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0820,monell_bhr_self_administered,Female,44,Caucasian,Not latino
+MON0821,monell_bhr_self_administered,Female,57,Caucasian,Latino
+MON0822,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0823,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0824,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0825,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0826,monell_bhr_self_administered,Female,83,Caucasian,Latino
+MON0827,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0828,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0829,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0830,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0831,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0832,monell_bhr_self_administered,Male,54,Caucasian,Not latino
+MON0833,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0834,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0835,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON0836,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0837,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0838,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0839,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0840,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0841,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0842,monell_bhr_self_administered,Female,52,Mixed,Not latino
+MON0843,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0844,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0845,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON0846,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0847,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0848,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0849,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0850,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0851,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0852,monell_bhr_self_administered,Female,49,Caucasian,Not latino
+MON0853,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0854,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0855,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0856,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0857,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0858,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0859,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0860,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0861,monell_bhr_self_administered,Male,71,Mixed,Not latino
+MON0862,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0863,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0864,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0865,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0866,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0867,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0868,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0869,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0870,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0871,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0872,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0873,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0874,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0875,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON0876,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON0877,monell_bhr_self_administered,Female,72,Caucasian,
+MON0878,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON0879,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0880,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON0881,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0882,monell_bhr_self_administered,Female,49,Caucasian,Not latino
+MON0883,monell_bhr_self_administered,Male,66,Mixed,Not latino
+MON0884,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0885,monell_bhr_self_administered,Female,58,Mixed,Not latino
+MON0886,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0887,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0888,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0889,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0890,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0891,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0892,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0893,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0894,monell_bhr_self_administered,Female,56,Caucasian,Latino
+MON0895,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0896,monell_bhr_self_administered,Male,62,Caucasian,Not latino
+MON0897,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON0898,monell_bhr_self_administered,Female,58,Other,Not latino
+MON0899,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0900,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0901,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0902,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0903,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0904,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0905,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON0906,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON0907,monell_bhr_self_administered,Male,57,Caucasian,Not latino
+MON0908,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0909,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0910,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0911,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0912,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0913,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON0914,monell_bhr_self_administered,Male,68,Caucasian,Latino
+MON0915,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON0916,monell_bhr_self_administered,Female,85,Other,Not latino
+MON0917,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0918,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0919,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0920,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0921,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0922,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0923,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON0924,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0925,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0926,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0927,monell_bhr_self_administered,Male,69,Asian,Not latino
+MON0928,monell_bhr_self_administered,Female,42,Caucasian,Not latino
+MON0929,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0930,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0931,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0932,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0933,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0934,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0935,monell_bhr_self_administered,Female,65,Asian,Not latino
+MON0936,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0937,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON0938,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0939,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0940,monell_bhr_self_administered,Male,54,Caucasian,Not latino
+MON0941,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0942,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON0943,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0944,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0945,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0946,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0947,monell_bhr_self_administered,Male,45,Caucasian,Not latino
+MON0948,monell_bhr_self_administered,Male,80,Asian,Not latino
+MON0949,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0950,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0951,monell_bhr_self_administered,Female,46,Caucasian,Not latino
+MON0952,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON0953,monell_bhr_self_administered,Male,78,Caucasian,Not latino
+MON0954,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON0955,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON0956,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0957,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON0958,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0959,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0960,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0961,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON0962,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0963,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON0964,monell_bhr_self_administered,Male,73,Caucasian,Not latino
+MON0965,monell_bhr_self_administered,Female,67,Caucasian,
+MON0966,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON0967,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0968,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0969,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0970,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0971,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0972,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON0973,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0974,monell_bhr_self_administered,Female,85,Caucasian,Not latino
+MON0975,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0976,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON0977,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON0978,monell_bhr_self_administered,Female,48,Caucasian,Not latino
+MON0979,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON0980,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON0981,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON0982,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON0983,monell_bhr_self_administered,Male,65,Caucasian,Not latino
+MON0984,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON0985,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON0986,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON0987,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON0988,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0989,monell_bhr_self_administered,Male,56,Caucasian,Not latino
+MON0990,monell_bhr_self_administered,Male,53,Caucasian,Not latino
+MON0991,monell_bhr_self_administered,Male,70,Caucasian,Not latino
+MON0992,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON0993,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON0994,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON0995,monell_bhr_self_administered,Male,62,Caucasian,Not latino
+MON0996,monell_bhr_self_administered,Male,55,Caucasian,Not latino
+MON0997,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON0998,monell_bhr_self_administered,Female,54,Caucasian,
+MON0999,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1000,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1001,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON1002,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1003,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON1004,monell_bhr_self_administered,Male,75,Caucasian,Not latino
+MON1005,monell_bhr_self_administered,Male,57,Caucasian,Not latino
+MON1006,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON1007,monell_bhr_self_administered,Male,45,Mixed,Not latino
+MON1008,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1009,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON1010,monell_bhr_self_administered,Male,63,Caucasian,Not latino
+MON1011,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1012,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1013,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON1014,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON1015,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON1016,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1017,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON1018,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON1019,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON1020,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1021,monell_bhr_self_administered,Female,78,Caucasian,Not latino
+MON1022,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON1023,monell_bhr_self_administered,Female,67,Caucasian,Latino
+MON1024,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON1025,monell_bhr_self_administered,Male,76,Caucasian,Not latino
+MON1026,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON1027,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON1028,monell_bhr_self_administered,Male,90,Caucasian,Not latino
+MON1029,monell_bhr_self_administered,Female,68,Mixed,Not latino
+MON1030,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON1031,monell_bhr_self_administered,Male,61,Caucasian,Not latino
+MON1032,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON1033,monell_bhr_self_administered,Male,66,Caucasian,Not latino
+MON1034,monell_bhr_self_administered,Male,80,Caucasian,Not latino
+MON1035,monell_bhr_self_administered,Female,72,Mixed,Not latino
+MON1036,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON1037,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON1038,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1039,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON1040,monell_bhr_self_administered,Male,43,Caucasian,Not latino
+MON1041,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON1042,monell_bhr_self_administered,Male,69,,
+MON1043,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON1044,monell_bhr_self_administered,Female,46,Caucasian,Not latino
+MON1045,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON1046,monell_bhr_self_administered,Male,77,Caucasian,Not latino
+MON1047,monell_bhr_self_administered,Male,69,Caucasian,Not latino
+MON1048,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON1049,monell_bhr_self_administered,Male,74,Other,Not latino
+MON1050,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1051,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON1052,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1053,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON1054,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON1055,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON1056,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON1057,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON1058,monell_bhr_self_administered,Female,58,Mixed,Not latino
+MON1059,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON1060,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON1061,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1062,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON1063,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON1064,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON1065,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1066,monell_bhr_self_administered,Male,84,Caucasian,Not latino
+MON1067,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON1068,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON1069,monell_bhr_self_administered,Male,79,Caucasian,Not latino
+MON1070,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1071,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1072,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1073,monell_bhr_self_administered,Male,78,Caucasian,Not latino
+MON1074,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON1075,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1076,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON1077,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON1078,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1079,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON1080,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON1081,monell_bhr_self_administered,Female,53,Caucasian,Not latino
+MON1082,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON1083,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON1084,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON1085,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1086,monell_bhr_self_administered,Female,77,Caucasian,Not latino
+MON1087,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON1088,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON1089,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON1090,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON1091,monell_bhr_self_administered,Female,74,Caucasian,Not latino
+MON1092,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON1093,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON1094,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON1095,monell_bhr_self_administered,Female,75,Caucasian,Not latino
+MON1096,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON1097,monell_bhr_self_administered,Male,64,Caucasian,Not latino
+MON1098,monell_bhr_self_administered,Female,49,Caucasian,Not latino
+MON1099,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1100,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON1101,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON1102,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON1103,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON1104,monell_bhr_self_administered,Female,52,Caucasian,Not latino
+MON1105,monell_bhr_self_administered,Female,54,Caucasian,Not latino
+MON1106,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1107,monell_bhr_self_administered,Female,69,African American,Not latino
+MON1108,monell_bhr_self_administered,Female,70,Caucasian,Not latino
+MON1109,monell_bhr_self_administered,Male,72,Caucasian,Not latino
+MON1110,monell_bhr_self_administered,Female,51,Caucasian,Not latino
+MON1111,monell_bhr_self_administered,Female,44,Native American,Latino
+MON1112,monell_bhr_self_administered,Male,67,Caucasian,Latino
+MON1113,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON1114,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON1115,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1116,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON1117,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+MON1118,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON1119,monell_bhr_self_administered,Female,65,Caucasian,Not latino
+MON1120,monell_bhr_self_administered,Female,61,Caucasian,Not latino
+MON1121,monell_bhr_self_administered,Female,68,Mixed,Not latino
+MON1122,monell_bhr_self_administered,Female,59,Caucasian,Not latino
+MON1123,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON1124,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON1125,monell_bhr_self_administered,Female,76,Caucasian,Not latino
+MON1126,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON1127,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1128,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1129,monell_bhr_self_administered,Male,67,Caucasian,Not latino
+MON1130,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON1131,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON1132,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON1133,monell_bhr_self_administered,Female,69,Caucasian,Not latino
+MON1134,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1135,monell_bhr_self_administered,Female,72,Caucasian,Not latino
+MON1136,monell_bhr_self_administered,Female,60,Caucasian,Not latino
+MON1137,monell_bhr_self_administered,Female,55,Caucasian,Not latino
+MON1138,monell_bhr_self_administered,Male,57,Caucasian,Not latino
+MON1139,monell_bhr_self_administered,Female,64,Caucasian,Not latino
+MON1140,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON1141,monell_bhr_self_administered,Male,71,Caucasian,Not latino
+MON1142,monell_bhr_self_administered,Male,60,Caucasian,Not latino
+MON1143,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON1144,monell_bhr_self_administered,Female,73,Caucasian,Not latino
+MON1145,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1146,monell_bhr_self_administered,Male,58,Caucasian,Not latino
+MON1147,monell_bhr_self_administered,Female,58,Caucasian,Not latino
+MON1148,monell_bhr_self_administered,Female,54,Caucasian,
+MON1149,monell_bhr_self_administered,Female,57,Caucasian,Not latino
+MON1150,monell_bhr_self_administered,Female,63,Caucasian,Not latino
+MON1151,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON1152,monell_bhr_self_administered,Male,53,Caucasian,Not latino
+MON1153,monell_bhr_self_administered,Female,56,Caucasian,Not latino
+MON1154,monell_bhr_self_administered,Male,54,Caucasian,Not latino
+MON1155,monell_bhr_self_administered,Female,54,Asian,Not latino
+MON1156,monell_bhr_self_administered,Male,53,Mixed,Latino
+MON1157,monell_bhr_self_administered,Female,62,Caucasian,Not latino
+MON1158,monell_bhr_self_administered,Female,66,Caucasian,Not latino
+MON1159,monell_bhr_self_administered,Female,68,Caucasian,Not latino
+MON1160,monell_bhr_self_administered,Female,71,Caucasian,Not latino
+MON1161,monell_bhr_self_administered,Male,74,Caucasian,Not latino
+MON1162,monell_bhr_self_administered,Male,68,Caucasian,Not latino
+MON1163,monell_bhr_self_administered,Female,67,Caucasian,Not latino
+12016,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+13910,nih_toolbox_norming_tester_administered,Male,40,White,Not Hispanic or Latino
+14698,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+15744,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+15944,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+17265,nih_toolbox_norming_tester_administered,Male,40,White,Hispanic or Latino
+17661,nih_toolbox_norming_tester_administered,Female,40,White,Hispanic or Latino
+18043,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+18049,nih_toolbox_norming_tester_administered,Male,40,White,Hispanic or Latino
+18327,nih_toolbox_norming_tester_administered,Male,40,White,Not Hispanic or Latino
+18496,nih_toolbox_norming_tester_administered,Male,40,White,Hispanic or Latino
+22305,nih_toolbox_norming_tester_administered,Female,40,White,Hispanic or Latino
+23908,nih_toolbox_norming_tester_administered,Female,40,White,Hispanic or Latino
+27669,nih_toolbox_norming_tester_administered,Male,40,White,Not Hispanic or Latino
+34219,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+41298,nih_toolbox_norming_tester_administered,Male,40,White,Not Hispanic or Latino
+46099,nih_toolbox_norming_tester_administered,Female,40,White,Not provided
+56708,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+57759,nih_toolbox_norming_tester_administered,Female,40,Asian,Not Hispanic or Latino
+58660,nih_toolbox_norming_tester_administered,Male,40,White,Not Hispanic or Latino
+60112,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+62551,nih_toolbox_norming_tester_administered,Female,40,White,Not Hispanic or Latino
+62757,nih_toolbox_norming_tester_administered,Female,40,White,Hispanic or Latino
+69328,nih_toolbox_norming_tester_administered,Female,40,American Indian or Alaska Native,Hispanic or Latino
+69956,nih_toolbox_norming_tester_administered,Male,40,White,Not Hispanic or Latino
+12640,nih_toolbox_norming_tester_administered,Male,40,Black or African American,Not Hispanic or Latino
+17830,nih_toolbox_norming_tester_administered,Female,40,Black or African American,Not Hispanic or Latino
+17972,nih_toolbox_norming_tester_administered,Female,40,Black or African American,Not Hispanic or Latino
+17991,nih_toolbox_norming_tester_administered,Female,40,Black or African American,Hispanic or Latino
+23508,nih_toolbox_norming_tester_administered,Male,40,Black or African American,Hispanic or Latino
+25739,nih_toolbox_norming_tester_administered,Male,40,Black or African American,Not Hispanic or Latino
+60351,nih_toolbox_norming_tester_administered,Male,40,Black or African American,Not Hispanic or Latino
+12089,nih_toolbox_norming_tester_administered,Female,40,,Hispanic or Latino
+38790,nih_toolbox_norming_tester_administered,Female,40,,Hispanic or Latino
+67569,nih_toolbox_norming_tester_administered,Male,40,,Hispanic or Latino
+10666,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+11224,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+11588,nih_toolbox_norming_tester_administered,Male,41,White,Hispanic or Latino
+14294,nih_toolbox_norming_tester_administered,Male,41,White,Hispanic or Latino
+14490,nih_toolbox_norming_tester_administered,Male,41,White,Not Hispanic or Latino
+17336,nih_toolbox_norming_tester_administered,Male,41,White,Hispanic or Latino
+17598,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+17806,nih_toolbox_norming_tester_administered,Male,41,White,Not Hispanic or Latino
+18177,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+18506,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+18689,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+22716,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+26246,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+26565,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+28594,nih_toolbox_norming_tester_administered,Female,41,Asian,Not Hispanic or Latino
+29047,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+45192,nih_toolbox_norming_tester_administered,Male,41,American Indian or Alaska Native,Hispanic or Latino
+46882,nih_toolbox_norming_tester_administered,Male,41,White,Not Hispanic or Latino
+48609,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+54812,nih_toolbox_norming_tester_administered,Male,41,White,Hispanic or Latino
+58299,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+58824,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+60409,nih_toolbox_norming_tester_administered,Male,41,White,Not Hispanic or Latino
+62635,nih_toolbox_norming_tester_administered,Male,41,White,Hispanic or Latino
+67994,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+68802,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+72860,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+76576,nih_toolbox_norming_tester_administered,Female,41,White,Not Hispanic or Latino
+94863,nih_toolbox_norming_tester_administered,Female,41,White,Hispanic or Latino
+22979,nih_toolbox_norming_tester_administered,Female,41,Black or African American,Not Hispanic or Latino
+24075,nih_toolbox_norming_tester_administered,Female,41,Black or African American,Not Hispanic or Latino
+38357,nih_toolbox_norming_tester_administered,Female,41,Black or African American,Not Hispanic or Latino
+48037,nih_toolbox_norming_tester_administered,Female,41,Black or African American,Not Hispanic or Latino
+67542,nih_toolbox_norming_tester_administered,Female,41,Black or African American,Not Hispanic or Latino
+26995,nih_toolbox_norming_tester_administered,Female,41,,Hispanic or Latino
+38000,nih_toolbox_norming_tester_administered,Female,41,,Hispanic or Latino
+38562,nih_toolbox_norming_tester_administered,Female,41,,Not Hispanic or Latino
+13207,nih_toolbox_norming_tester_administered,Male,42,White,Hispanic or Latino
+13364,nih_toolbox_norming_tester_administered,Male,42,White,Not Hispanic or Latino
+14499,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+15017,nih_toolbox_norming_tester_administered,Male,42,Asian,Not Hispanic or Latino
+16204,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+24473,nih_toolbox_norming_tester_administered,Male,42,White,Not Hispanic or Latino
+33939,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+38880,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+42381,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+42692,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+43128,nih_toolbox_norming_tester_administered,Male,42,White,Hispanic or Latino
+44064,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+44348,nih_toolbox_norming_tester_administered,Female,42,White,Hispanic or Latino
+46244,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+50183,nih_toolbox_norming_tester_administered,Male,42,White,Not provided
+55373,nih_toolbox_norming_tester_administered,Male,42,White,Hispanic or Latino
+60667,nih_toolbox_norming_tester_administered,Female,42,White,Not Hispanic or Latino
+62189,nih_toolbox_norming_tester_administered,Female,42,White,Hispanic or Latino
+66943,nih_toolbox_norming_tester_administered,Male,42,White,Hispanic or Latino
+73763,nih_toolbox_norming_tester_administered,Female,42,Asian and White,Not Hispanic or Latino
+18218,nih_toolbox_norming_tester_administered,Male,42,Black or African American,Hispanic or Latino
+26140,nih_toolbox_norming_tester_administered,Female,42,Black or African American,Not Hispanic or Latino
+29138,nih_toolbox_norming_tester_administered,Female,42,Black or African American,Not Hispanic or Latino
+13736,nih_toolbox_norming_tester_administered,Male,42,,Hispanic or Latino
+14451,nih_toolbox_norming_tester_administered,Female,42,,Hispanic or Latino
+10542,nih_toolbox_norming_tester_administered,Male,43,White,Hispanic or Latino
+15705,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+16669,nih_toolbox_norming_tester_administered,Male,43,White,
+17485,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+18439,nih_toolbox_norming_tester_administered,Female,43,White,Hispanic or Latino
+18578,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+18776,nih_toolbox_norming_tester_administered,Female,43,American Indian or Alaska Native and White,Hispanic or Latino
+18978,nih_toolbox_norming_tester_administered,Female,43,White,Hispanic or Latino
+19064,nih_toolbox_norming_tester_administered,Female,43,White,Hispanic or Latino
+25465,nih_toolbox_norming_tester_administered,Male,43,White,Hispanic or Latino
+26199,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+26617,nih_toolbox_norming_tester_administered,Female,43,White,Hispanic or Latino
+27232,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+27821,nih_toolbox_norming_tester_administered,Female,43,White,Hispanic or Latino
+28322,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+32503,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+33950,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+34301,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+40137,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+40157,nih_toolbox_norming_tester_administered,Female,43,White,Hispanic or Latino
+40356,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+41599,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+43577,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+59891,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+61974,nih_toolbox_norming_tester_administered,Male,43,White,Hispanic or Latino
+71811,nih_toolbox_norming_tester_administered,Male,43,Asian,Not Hispanic or Latino
+73534,nih_toolbox_norming_tester_administered,Male,43,White,Not Hispanic or Latino
+76427,nih_toolbox_norming_tester_administered,Female,43,White,Not Hispanic or Latino
+11073,nih_toolbox_norming_tester_administered,Female,43,American Indian or Alaska Native and Black or African American,Hispanic or Latino
+41169,nih_toolbox_norming_tester_administered,Male,43,Black or African American,
+43970,nih_toolbox_norming_tester_administered,Female,43,Black or African American,Not Hispanic or Latino
+57119,nih_toolbox_norming_tester_administered,Female,43,Black or African American,Not Hispanic or Latino
+60548,nih_toolbox_norming_tester_administered,Female,43,Black or African American,Not Hispanic or Latino
+10534,nih_toolbox_norming_tester_administered,Female,44,White,Hispanic or Latino
+10537,nih_toolbox_norming_tester_administered,Female,44,American Indian or Alaska Native,Hispanic or Latino
+10713,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+14636,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+14906,nih_toolbox_norming_tester_administered,Female,44,American Indian or Alaska Native,Hispanic or Latino
+15194,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+16079,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+16299,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+19508,nih_toolbox_norming_tester_administered,Male,44,White,Hispanic or Latino
+20201,nih_toolbox_norming_tester_administered,Female,44,White,Hispanic or Latino
+25238,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+25304,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+26071,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+32847,nih_toolbox_norming_tester_administered,Female,44,American Indian or Alaska Native,Not Hispanic or Latino
+37564,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+46641,nih_toolbox_norming_tester_administered,Female,44,White,Hispanic or Latino
+46755,nih_toolbox_norming_tester_administered,Male,44,White,Not Hispanic or Latino
+67736,nih_toolbox_norming_tester_administered,Female,44,White,Not Hispanic or Latino
+75900,nih_toolbox_norming_tester_administered,Male,44,White,Not Hispanic or Latino
+18470,nih_toolbox_norming_tester_administered,Male,44,Black or African American,Hispanic or Latino
+19588,nih_toolbox_norming_tester_administered,Male,44,Black or African American,Hispanic or Latino
+25793,nih_toolbox_norming_tester_administered,Female,44,Black or African American,Not Hispanic or Latino
+28308,nih_toolbox_norming_tester_administered,Female,44,Black or African American,Not Hispanic or Latino
+44124,nih_toolbox_norming_tester_administered,Male,44,Black or African American,Not Hispanic or Latino
+50309,nih_toolbox_norming_tester_administered,Female,44,Black or African American,Not Hispanic or Latino
+54849,nih_toolbox_norming_tester_administered,Female,44,,Not Hispanic or Latino
+10141,nih_toolbox_norming_tester_administered,Male,45,White,Not Hispanic or Latino
+17960,nih_toolbox_norming_tester_administered,Female,45,American Indian or Alaska Native,Hispanic or Latino
+19331,nih_toolbox_norming_tester_administered,Female,45,White,Hispanic or Latino
+22562,nih_toolbox_norming_tester_administered,Male,45,White,Hispanic or Latino
+24181,nih_toolbox_norming_tester_administered,Male,45,White,Not Hispanic or Latino
+26642,nih_toolbox_norming_tester_administered,Female,45,White,Not Hispanic or Latino
+28180,nih_toolbox_norming_tester_administered,Female,45,White,Not Hispanic or Latino
+29067,nih_toolbox_norming_tester_administered,Female,45,White,Not Hispanic or Latino
+43533,nih_toolbox_norming_tester_administered,Female,45,White,Hispanic or Latino
+54550,nih_toolbox_norming_tester_administered,Female,45,White,Hispanic or Latino
+55017,nih_toolbox_norming_tester_administered,Male,45,White,Not Hispanic or Latino
+16287,nih_toolbox_norming_tester_administered,Female,45,Black or African American,Not Hispanic or Latino
+19016,nih_toolbox_norming_tester_administered,Female,45,Asian0,Hispanic or Latino
+27053,nih_toolbox_norming_tester_administered,Female,45,Black or African American,Not Hispanic or Latino
+49254,nih_toolbox_norming_tester_administered,Female,45,Black or African American,Not provided
+49761,nih_toolbox_norming_tester_administered,Female,45,Black or African American,Not Hispanic or Latino
+72154,nih_toolbox_norming_tester_administered,Female,45,Black or African American,Not Hispanic or Latino
+37969,nih_toolbox_norming_tester_administered,Male,45,,Hispanic or Latino
+11700,nih_toolbox_norming_tester_administered,Female,46,White,Hispanic or Latino
+11726,nih_toolbox_norming_tester_administered,Male,46,White,Not Hispanic or Latino
+13476,nih_toolbox_norming_tester_administered,Male,46,White,Hispanic or Latino
+14875,nih_toolbox_norming_tester_administered,Male,46,White,Not Hispanic or Latino
+18075,nih_toolbox_norming_tester_administered,Female,46,White,Not Hispanic or Latino
+21378,nih_toolbox_norming_tester_administered,Female,46,White,Hispanic or Latino
+25007,nih_toolbox_norming_tester_administered,Female,46,White,Not Hispanic or Latino
+26540,nih_toolbox_norming_tester_administered,Female,46,White,Not Hispanic or Latino
+32829,nih_toolbox_norming_tester_administered,Male,46,Native Hawaiian or Other Pacific Islander,Hispanic or Latino
+44231,nih_toolbox_norming_tester_administered,Female,46,White,Hispanic or Latino
+46252,nih_toolbox_norming_tester_administered,Male,46,White,Not Hispanic or Latino
+49288,nih_toolbox_norming_tester_administered,Female,46,White,Not Hispanic or Latino
+57437,nih_toolbox_norming_tester_administered,Female,46,White,Not Hispanic or Latino
+60618,nih_toolbox_norming_tester_administered,Male,46,White,Hispanic or Latino
+66295,nih_toolbox_norming_tester_administered,Male,46,White,Not Hispanic or Latino
+22717,nih_toolbox_norming_tester_administered,Male,46,Black or African American,Hispanic or Latino
+25716,nih_toolbox_norming_tester_administered,Female,46,Black or African American,Not Hispanic or Latino
+27822,nih_toolbox_norming_tester_administered,Male,46,Black or African American,Not Hispanic or Latino
+92341,nih_toolbox_norming_tester_administered,Male,46,Black or African American,Not Hispanic or Latino
+72028,nih_toolbox_norming_tester_administered,Male,46,,Hispanic or Latino
+11550,nih_toolbox_norming_tester_administered,Male,47,White,Hispanic or Latino
+13556,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+14546,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+17003,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+17868,nih_toolbox_norming_tester_administered,Female,47,White,Hispanic or Latino
+18533,nih_toolbox_norming_tester_administered,Male,47,White,Hispanic or Latino
+20999,nih_toolbox_norming_tester_administered,Female,47,White,Hispanic or Latino
+21010,nih_toolbox_norming_tester_administered,Male,47,White,Not Hispanic or Latino
+22572,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+23143,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+23333,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+24579,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+24941,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+37509,nih_toolbox_norming_tester_administered,Male,47,White,
+39977,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+49736,nih_toolbox_norming_tester_administered,Male,47,White,Not Hispanic or Latino
+51545,nih_toolbox_norming_tester_administered,Male,47,White,Not Hispanic or Latino
+62349,nih_toolbox_norming_tester_administered,Female,47,White,Hispanic or Latino
+68332,nih_toolbox_norming_tester_administered,Female,47,White,Hispanic or Latino
+70816,nih_toolbox_norming_tester_administered,Female,47,Asian,Not Hispanic or Latino
+74948,nih_toolbox_norming_tester_administered,Female,47,White,Not Hispanic or Latino
+76934,nih_toolbox_norming_tester_administered,Male,47,White,Not Hispanic or Latino
+14602,nih_toolbox_norming_tester_administered,Female,47,Black or African American,
+19642,nih_toolbox_norming_tester_administered,Male,47,,Hispanic or Latino
+10738,nih_toolbox_norming_tester_administered,Male,48,White,Not Hispanic or Latino
+11186,nih_toolbox_norming_tester_administered,Female,48,White,Not Hispanic or Latino
+11373,nih_toolbox_norming_tester_administered,Female,48,White,Hispanic or Latino
+11829,nih_toolbox_norming_tester_administered,Male,48,American Indian or Alaska Native,Hispanic or Latino
+13820,nih_toolbox_norming_tester_administered,Female,48,White,Hispanic or Latino
+15756,nih_toolbox_norming_tester_administered,Female,48,White,Not Hispanic or Latino
+16430,nih_toolbox_norming_tester_administered,Male,48,White,Not Hispanic or Latino
+18020,nih_toolbox_norming_tester_administered,Female,48,White,Hispanic or Latino
+20151,nih_toolbox_norming_tester_administered,Male,48,White,Hispanic or Latino
+25379,nih_toolbox_norming_tester_administered,Male,48,White,Not Hispanic or Latino
+28252,nih_toolbox_norming_tester_administered,Male,48,White,Not Hispanic or Latino
+43377,nih_toolbox_norming_tester_administered,Female,48,White,Not Hispanic or Latino
+44627,nih_toolbox_norming_tester_administered,Male,48,White,Not Hispanic or Latino
+57848,nih_toolbox_norming_tester_administered,Female,48,White,Hispanic or Latino
+66863,nih_toolbox_norming_tester_administered,Female,48,White,Not Hispanic or Latino
+19956,nih_toolbox_norming_tester_administered,Female,48,AsianAmerican Indian or Alaska Native,Hispanic or Latino
+24294,nih_toolbox_norming_tester_administered,Female,48,Black or African American,Not Hispanic or Latino
+25090,nih_toolbox_norming_tester_administered,Female,48,Black or African American,Not Hispanic or Latino
+10252,nih_toolbox_norming_tester_administered,Male,49,White,Hispanic or Latino
+12088,nih_toolbox_norming_tester_administered,Female,49,White,Hispanic or Latino
+14198,nih_toolbox_norming_tester_administered,Female,49,White,Hispanic or Latino
+15698,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+16378,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+17857,nih_toolbox_norming_tester_administered,Male,49,White,Not Hispanic or Latino
+21791,nih_toolbox_norming_tester_administered,Male,49,White,Hispanic or Latino
+22901,nih_toolbox_norming_tester_administered,Male,49,White,Not Hispanic or Latino
+27402,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+41887,nih_toolbox_norming_tester_administered,Female,49,Asian,Not Hispanic or Latino
+43254,nih_toolbox_norming_tester_administered,Male,49,White,Hispanic or Latino
+46778,nih_toolbox_norming_tester_administered,Female,49,White,Hispanic or Latino
+54913,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+55470,nih_toolbox_norming_tester_administered,Male,49,White,Hispanic or Latino
+58763,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+61280,nih_toolbox_norming_tester_administered,Male,49,White,Not Hispanic or Latino
+67040,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+74691,nih_toolbox_norming_tester_administered,Female,49,White,Not Hispanic or Latino
+11407,nih_toolbox_norming_tester_administered,Female,49,Black or African American,Not Hispanic or Latino
+22039,nih_toolbox_norming_tester_administered,Female,49,Black or African American,Not Hispanic or Latino
+11945,nih_toolbox_norming_tester_administered,Male,50,White,Hispanic or Latino
+12865,nih_toolbox_norming_tester_administered,Female,50,White,Not Hispanic or Latino
+13835,nih_toolbox_norming_tester_administered,Male,50,White,Not Hispanic or Latino
+17682,nih_toolbox_norming_tester_administered,Male,50,White,Hispanic or Latino
+17686,nih_toolbox_norming_tester_administered,Male,50,White,Hispanic or Latino
+18631,nih_toolbox_norming_tester_administered,Female,50,White,Hispanic or Latino
+18716,nih_toolbox_norming_tester_administered,Female,50,White,Not Hispanic or Latino
+21900,nih_toolbox_norming_tester_administered,Female,50,White,Hispanic or Latino
+22952,nih_toolbox_norming_tester_administered,Female,50,White,Not Hispanic or Latino
+32117,nih_toolbox_norming_tester_administered,Female,50,White,Not Hispanic or Latino
+39629,nih_toolbox_norming_tester_administered,Male,50,White,Not Hispanic or Latino
+40867,nih_toolbox_norming_tester_administered,Male,50,White,Not Hispanic or Latino
+45016,nih_toolbox_norming_tester_administered,Male,50,White,Hispanic or Latino
+45421,nih_toolbox_norming_tester_administered,Female,50,White,Not Hispanic or Latino
+47436,nih_toolbox_norming_tester_administered,Female,50,White,Hispanic or Latino
+48804,nih_toolbox_norming_tester_administered,Female,50,American Indian or Alaska Native and White,Not Hispanic or Latino
+62683,nih_toolbox_norming_tester_administered,Female,50,White,Hispanic or Latino
+68604,nih_toolbox_norming_tester_administered,Female,50,White,Hispanic or Latino
+68642,nih_toolbox_norming_tester_administered,Female,50,White,Hispanic or Latino
+70699,nih_toolbox_norming_tester_administered,Male,50,White,Not provided
+12617,nih_toolbox_norming_tester_administered,Male,50,Black or African American,Not Hispanic or Latino
+17873,nih_toolbox_norming_tester_administered,Female,50,Black or African American,Hispanic or Latino
+26179,nih_toolbox_norming_tester_administered,Female,50,Black or African American,Not Hispanic or Latino
+12183,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+12446,nih_toolbox_norming_tester_administered,Male,51,White,Not Hispanic or Latino
+13849,nih_toolbox_norming_tester_administered,Female,51,White,Hispanic or Latino
+14379,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+15485,nih_toolbox_norming_tester_administered,Male,51,White,Not Hispanic or Latino
+15805,nih_toolbox_norming_tester_administered,Male,51,White,Not Hispanic or Latino
+16470,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+18152,nih_toolbox_norming_tester_administered,Female,51,White,Hispanic or Latino
+18701,nih_toolbox_norming_tester_administered,Female,51,White,Hispanic or Latino
+22271,nih_toolbox_norming_tester_administered,Male,51,White,Hispanic or Latino
+24461,nih_toolbox_norming_tester_administered,Male,51,White,Not Hispanic or Latino
+25905,nih_toolbox_norming_tester_administered,Male,51,White,Hispanic or Latino
+28081,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+28865,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+46033,nih_toolbox_norming_tester_administered,Male,51,White,Hispanic or Latino
+47553,nih_toolbox_norming_tester_administered,Female,51,White,Hispanic or Latino
+56989,nih_toolbox_norming_tester_administered,Female,51,White,Hispanic or Latino
+58887,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+68792,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+73796,nih_toolbox_norming_tester_administered,Female,51,White,Not Hispanic or Latino
+74671,nih_toolbox_norming_tester_administered,Male,51,White,Not Hispanic or Latino
+24899,nih_toolbox_norming_tester_administered,Female,51,Black or African American,Not Hispanic or Latino
+48993,nih_toolbox_norming_tester_administered,Male,51,Black or African American,Not Hispanic or Latino
+10643,nih_toolbox_norming_tester_administered,Female,52,White,Hispanic or Latino
+11861,nih_toolbox_norming_tester_administered,Male,52,White,Not Hispanic or Latino
+13770,nih_toolbox_norming_tester_administered,Female,52,White,Hispanic or Latino
+14041,nih_toolbox_norming_tester_administered,Male,52,White,Not Hispanic or Latino
+15215,nih_toolbox_norming_tester_administered,Female,52,White,Not Hispanic or Latino
+18424,nih_toolbox_norming_tester_administered,Female,52,White,Hispanic or Latino
+23856,nih_toolbox_norming_tester_administered,Male,52,White,Not Hispanic or Latino
+24454,nih_toolbox_norming_tester_administered,Male,52,White,Hispanic or Latino
+43402,nih_toolbox_norming_tester_administered,Male,52,White,Hispanic or Latino
+54935,nih_toolbox_norming_tester_administered,Female,52,White,Not Hispanic or Latino
+56377,nih_toolbox_norming_tester_administered,Female,52,White,Hispanic or Latino
+59096,nih_toolbox_norming_tester_administered,Female,52,White,Hispanic or Latino
+60399,nih_toolbox_norming_tester_administered,Female,52,White,Not Hispanic or Latino
+62488,nih_toolbox_norming_tester_administered,Female,52,White,Hispanic or Latino
+68572,nih_toolbox_norming_tester_administered,Female,52,White,Not Hispanic or Latino
+69975,nih_toolbox_norming_tester_administered,Female,52,White,Not Hispanic or Latino
+74984,nih_toolbox_norming_tester_administered,Male,52,White,Not Hispanic or Latino
+14617,nih_toolbox_norming_tester_administered,Female,52,Black or African American,Not Hispanic or Latino
+57416,nih_toolbox_norming_tester_administered,Female,52,Black or African American,Not Hispanic or Latino
+70909,nih_toolbox_norming_tester_administered,Female,52,Black or African American,Hispanic or Latino
+10103,nih_toolbox_norming_tester_administered,Female,53,White,Hispanic or Latino
+12426,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+12547,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+13474,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+14613,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+17398,nih_toolbox_norming_tester_administered,Female,53,White,Hispanic or Latino
+20040,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+23222,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+23244,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+24276,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+27180,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+28554,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+38270,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+40659,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+41366,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+42284,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+43029,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+43219,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+43698,nih_toolbox_norming_tester_administered,Female,53,White,Hispanic or Latino
+44377,nih_toolbox_norming_tester_administered,Female,53,Asian,Not Hispanic or Latino
+45519,nih_toolbox_norming_tester_administered,Female,53,White,Not Hispanic or Latino
+58813,nih_toolbox_norming_tester_administered,Male,53,White,Hispanic or Latino
+62366,nih_toolbox_norming_tester_administered,Male,53,White,Not Hispanic or Latino
+62583,nih_toolbox_norming_tester_administered,Male,53,American Indian or Alaska Native,Hispanic or Latino
+12771,nih_toolbox_norming_tester_administered,Female,53,Black or African American,Not Hispanic or Latino
+18782,nih_toolbox_norming_tester_administered,Female,53,Black or African American,Not Hispanic or Latino
+23845,nih_toolbox_norming_tester_administered,Female,53,Black or African American,Not Hispanic or Latino
+24370,nih_toolbox_norming_tester_administered,Female,53,Black or African American,Not Hispanic or Latino
+46403,nih_toolbox_norming_tester_administered,Female,53,Black or African American,Not Hispanic or Latino
+19545,nih_toolbox_norming_tester_administered,Male,53,,Hispanic or Latino
+11057,nih_toolbox_norming_tester_administered,Male,54,American Indian or Alaska Native,Hispanic or Latino
+12037,nih_toolbox_norming_tester_administered,Male,54,White,Hispanic or Latino
+17909,nih_toolbox_norming_tester_administered,Male,54,White,Hispanic or Latino
+25405,nih_toolbox_norming_tester_administered,Female,54,White,Hispanic or Latino
+25493,nih_toolbox_norming_tester_administered,Female,54,White,Not Hispanic or Latino
+25975,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+26641,nih_toolbox_norming_tester_administered,Female,54,White,Hispanic or Latino
+27624,nih_toolbox_norming_tester_administered,Female,54,White,Not Hispanic or Latino
+28495,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+40446,nih_toolbox_norming_tester_administered,Male,54,White,Hispanic or Latino
+41536,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+43227,nih_toolbox_norming_tester_administered,Female,54,White,Hispanic or Latino
+47361,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+54865,nih_toolbox_norming_tester_administered,Male,54,White,Hispanic or Latino
+56552,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+56562,nih_toolbox_norming_tester_administered,Male,54,White,Hispanic or Latino
+60385,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+60633,nih_toolbox_norming_tester_administered,Male,54,White,Hispanic or Latino
+71948,nih_toolbox_norming_tester_administered,Male,54,White,Not Hispanic or Latino
+16154,nih_toolbox_norming_tester_administered,Female,54,Black or African American,Not Hispanic or Latino
+18705,nih_toolbox_norming_tester_administered,Male,54,American Indian or Alaska Native and Black or African American,Not Hispanic or Latino
+21225,nih_toolbox_norming_tester_administered,Male,54,Black or African American,Not Hispanic or Latino
+32156,nih_toolbox_norming_tester_administered,Female,54,Black or African American,Not Hispanic or Latino
+50386,nih_toolbox_norming_tester_administered,Female,54,Black or African American,Not Hispanic or Latino
+61507,nih_toolbox_norming_tester_administered,Female,54,Black or African American,Not Hispanic or Latino
+65967,nih_toolbox_norming_tester_administered,Female,54,Black or African American,
+10445,nih_toolbox_norming_tester_administered,Male,55,American Indian or Alaska Native,Hispanic or Latino
+13605,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+17577,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+18700,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+21885,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+28052,nih_toolbox_norming_tester_administered,Female,55,White,Hispanic or Latino
+32392,nih_toolbox_norming_tester_administered,Male,55,White,Not Hispanic or Latino
+40294,nih_toolbox_norming_tester_administered,Male,55,White,Not Hispanic or Latino
+49999,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+55592,nih_toolbox_norming_tester_administered,Female,55,White,Not Hispanic or Latino
+62268,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+76937,nih_toolbox_norming_tester_administered,Male,55,White,Hispanic or Latino
+28701,nih_toolbox_norming_tester_administered,Male,55,Black or African American,Not Hispanic or Latino
+33528,nih_toolbox_norming_tester_administered,Male,55,Black or African American,Not Hispanic or Latino
+43599,nih_toolbox_norming_tester_administered,Female,55,,Not Hispanic or Latino
+14033,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+15208,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+17390,nih_toolbox_norming_tester_administered,Female,56,Asian,Not Hispanic or Latino
+17979,nih_toolbox_norming_tester_administered,Female,56,White,Hispanic or Latino
+18890,nih_toolbox_norming_tester_administered,Male,56,White,Hispanic or Latino
+19913,nih_toolbox_norming_tester_administered,Male,56,White,Not Hispanic or Latino
+20014,nih_toolbox_norming_tester_administered,Male,56,American Indian or Alaska Native,Hispanic or Latino
+21503,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+22686,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+28392,nih_toolbox_norming_tester_administered,Male,56,White,Not Hispanic or Latino
+32961,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+43039,nih_toolbox_norming_tester_administered,Male,56,White,Not Hispanic or Latino
+45521,nih_toolbox_norming_tester_administered,Male,56,White,Hispanic or Latino
+47109,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+47866,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+55588,nih_toolbox_norming_tester_administered,Male,56,White,Not Hispanic or Latino
+60759,nih_toolbox_norming_tester_administered,Female,56,American Indian or Alaska Native,Hispanic or Latino
+76292,nih_toolbox_norming_tester_administered,Female,56,White,Not Hispanic or Latino
+35353,nih_toolbox_norming_tester_administered,Female,56,Black or African American,Not Hispanic or Latino
+60086,nih_toolbox_norming_tester_administered,Female,56,Black or African American,Not Hispanic or Latino
+32233,nih_toolbox_norming_tester_administered,Female,56,,Hispanic or Latino
+15200,nih_toolbox_norming_tester_administered,Male,57,White,Not Hispanic or Latino
+19570,nih_toolbox_norming_tester_administered,Female,57,White,Not Hispanic or Latino
+28136,nih_toolbox_norming_tester_administered,Female,57,White,Not Hispanic or Latino
+44781,nih_toolbox_norming_tester_administered,Male,57,White,Hispanic or Latino
+60702,nih_toolbox_norming_tester_administered,Male,57,White,Not Hispanic or Latino
+73356,nih_toolbox_norming_tester_administered,Female,57,White,Not Hispanic or Latino
+18169,nih_toolbox_norming_tester_administered,Female,57,Black or African American,Not Hispanic or Latino
+21861,nih_toolbox_norming_tester_administered,Female,57,Black or African American,Hispanic or Latino
+14404,nih_toolbox_norming_tester_administered,Female,57,,Not Hispanic or Latino
+71781,nih_toolbox_norming_tester_administered,Female,57,,Hispanic or Latino
+10510,nih_toolbox_norming_tester_administered,Female,58,White,Hispanic or Latino
+10579,nih_toolbox_norming_tester_administered,Male,58,White,Not Hispanic or Latino
+11666,nih_toolbox_norming_tester_administered,Female,58,American Indian or Alaska Native,Hispanic or Latino
+13315,nih_toolbox_norming_tester_administered,Female,58,White,Hispanic or Latino
+14559,nih_toolbox_norming_tester_administered,Female,58,White,Not Hispanic or Latino
+15009,nih_toolbox_norming_tester_administered,Male,58,White,Not Hispanic or Latino
+16019,nih_toolbox_norming_tester_administered,Female,58,Asian,Not Hispanic or Latino
+18986,nih_toolbox_norming_tester_administered,Male,58,Asian,Hispanic or Latino
+39495,nih_toolbox_norming_tester_administered,Female,58,Asian,Not Hispanic or Latino
+39968,nih_toolbox_norming_tester_administered,Female,58,White,Not Hispanic or Latino
+43845,nih_toolbox_norming_tester_administered,Female,58,White,Hispanic or Latino
+71276,nih_toolbox_norming_tester_administered,Male,58,White,Not Hispanic or Latino
+30615,nih_toolbox_norming_tester_administered,Female,58,Black or African American,Not Hispanic or Latino
+73620,nih_toolbox_norming_tester_administered,Female,58,Black or African American,Not Hispanic or Latino
+10734,nih_toolbox_norming_tester_administered,Female,59,White,Not Hispanic or Latino
+11902,nih_toolbox_norming_tester_administered,Male,59,White,Not Hispanic or Latino
+12487,nih_toolbox_norming_tester_administered,Male,59,White,Not Hispanic or Latino
+14885,nih_toolbox_norming_tester_administered,Male,59,White,Not Hispanic or Latino
+15176,nih_toolbox_norming_tester_administered,Male,59,White,Not Hispanic or Latino
+19187,nih_toolbox_norming_tester_administered,Female,59,White,Hispanic or Latino
+28467,nih_toolbox_norming_tester_administered,Female,59,White,Not Hispanic or Latino
+40049,nih_toolbox_norming_tester_administered,Male,59,White,Not Hispanic or Latino
+61575,nih_toolbox_norming_tester_administered,Female,59,White,Hispanic or Latino
+62508,nih_toolbox_norming_tester_administered,Female,59,White,Not Hispanic or Latino
+10545,nih_toolbox_norming_tester_administered,Female,60,American Indian or Alaska Native,Hispanic or Latino
+10772,nih_toolbox_norming_tester_administered,Female,60,White,Hispanic or Latino
+13451,nih_toolbox_norming_tester_administered,Female,60,White,Not Hispanic or Latino
+17486,nih_toolbox_norming_tester_administered,Female,60,White,Hispanic or Latino
+18111,nih_toolbox_norming_tester_administered,Female,60,White,Not Hispanic or Latino
+21265,nih_toolbox_norming_tester_administered,Female,60,White,Not Hispanic or Latino
+22254,nih_toolbox_norming_tester_administered,Female,60,White,Not Hispanic or Latino
+32127,nih_toolbox_norming_tester_administered,Female,60,White,Hispanic or Latino
+45365,nih_toolbox_norming_tester_administered,Female,60,White,Hispanic or Latino
+54773,nih_toolbox_norming_tester_administered,Female,60,White,Not Hispanic or Latino
+57396,nih_toolbox_norming_tester_administered,Male,60,White,Not Hispanic or Latino
+59867,nih_toolbox_norming_tester_administered,Male,60,White,Hispanic or Latino
+83455,nih_toolbox_norming_tester_administered,Male,60,White,Hispanic or Latino
+13761,nih_toolbox_norming_tester_administered,Male,60,Black or African American,Not Hispanic or Latino
+18580,nih_toolbox_norming_tester_administered,Female,60,Black or African American,Hispanic or Latino
+26087,nih_toolbox_norming_tester_administered,Female,60,Black or African American,Not Hispanic or Latino
+56764,nih_toolbox_norming_tester_administered,Male,60,Black or African American,Not Hispanic or Latino
+14805,nih_toolbox_norming_tester_administered,Female,60,,Not Hispanic or Latino
+11252,nih_toolbox_norming_tester_administered,Male,61,White,Hispanic or Latino
+12579,nih_toolbox_norming_tester_administered,Female,61,White,Hispanic or Latino
+13716,nih_toolbox_norming_tester_administered,Male,61,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino
+15109,nih_toolbox_norming_tester_administered,Female,61,White,Not Hispanic or Latino
+16788,nih_toolbox_norming_tester_administered,Male,61,White,Not Hispanic or Latino
+17985,nih_toolbox_norming_tester_administered,Female,61,White,Not Hispanic or Latino
+18708,nih_toolbox_norming_tester_administered,Female,61,White,Hispanic or Latino
+23294,nih_toolbox_norming_tester_administered,Male,61,White,Hispanic or Latino
+24025,nih_toolbox_norming_tester_administered,Female,61,White,Not Hispanic or Latino
+39296,nih_toolbox_norming_tester_administered,Female,61,White,Not Hispanic or Latino
+43118,nih_toolbox_norming_tester_administered,Female,61,White,Hispanic or Latino
+43992,nih_toolbox_norming_tester_administered,Female,61,American Indian or Alaska Native,Not Hispanic or Latino
+48820,nih_toolbox_norming_tester_administered,Male,61,White,Not Hispanic or Latino
+54807,nih_toolbox_norming_tester_administered,Male,61,White,Not Hispanic or Latino
+70932,nih_toolbox_norming_tester_administered,Male,61,Asian,Not Hispanic or Latino
+72453,nih_toolbox_norming_tester_administered,Female,61,White,Not Hispanic or Latino
+14951,nih_toolbox_norming_tester_administered,Male,61,Black or African American,Not Hispanic or Latino
+19741,nih_toolbox_norming_tester_administered,Male,61,Black or African American,Not Hispanic or Latino
+25489,nih_toolbox_norming_tester_administered,Female,61,Black or African American,Hispanic or Latino
+27087,nih_toolbox_norming_tester_administered,Female,61,AsianAmerican Indian or Alaska Native,Not Hispanic or Latino
+24558,nih_toolbox_norming_tester_administered,Male,61,,Hispanic or Latino
+12084,nih_toolbox_norming_tester_administered,Male,62,White,Hispanic or Latino
+13090,nih_toolbox_norming_tester_administered,Female,62,White,Hispanic or Latino
+14862,nih_toolbox_norming_tester_administered,Male,62,White,Not Hispanic or Latino
+14868,nih_toolbox_norming_tester_administered,Male,62,White,Not Hispanic or Latino
+16262,nih_toolbox_norming_tester_administered,Female,62,White,Not Hispanic or Latino
+19023,nih_toolbox_norming_tester_administered,Male,62,White,Not Hispanic or Latino
+19201,nih_toolbox_norming_tester_administered,Female,62,White,Hispanic or Latino
+22233,nih_toolbox_norming_tester_administered,Female,62,White,Not Hispanic or Latino
+25871,nih_toolbox_norming_tester_administered,Female,62,Asian,Not Hispanic or Latino
+25915,nih_toolbox_norming_tester_administered,Female,62,White,Not Hispanic or Latino
+27355,nih_toolbox_norming_tester_administered,Male,62,White,Not Hispanic or Latino
+33698,nih_toolbox_norming_tester_administered,Female,62,White,Not Hispanic or Latino
+49699,nih_toolbox_norming_tester_administered,Female,62,White,Not provided
+55726,nih_toolbox_norming_tester_administered,Female,62,White,Not Hispanic or Latino
+71311,nih_toolbox_norming_tester_administered,Female,62,White,Not Hispanic or Latino
+12603,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+13528,nih_toolbox_norming_tester_administered,Female,63,White,Hispanic or Latino
+15554,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+16236,nih_toolbox_norming_tester_administered,Male,63,White,Not Hispanic or Latino
+16741,nih_toolbox_norming_tester_administered,Male,63,White,Not Hispanic or Latino
+16932,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+18069,nih_toolbox_norming_tester_administered,Male,63,White,Not Hispanic or Latino
+22511,nih_toolbox_norming_tester_administered,Male,63,White,Hispanic or Latino
+22654,nih_toolbox_norming_tester_administered,Male,63,White,Not Hispanic or Latino
+24385,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+24393,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+34329,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+40939,nih_toolbox_norming_tester_administered,Male,63,White,Not Hispanic or Latino
+56132,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+56663,nih_toolbox_norming_tester_administered,Male,63,White,Hispanic or Latino
+59613,nih_toolbox_norming_tester_administered,Female,63,White,Hispanic or Latino
+62827,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+73583,nih_toolbox_norming_tester_administered,Female,63,White,Not Hispanic or Latino
+15045,nih_toolbox_norming_tester_administered,Male,63,American Indian or Alaska Native and Black or African American,Not Hispanic or Latino
+18961,nih_toolbox_norming_tester_administered,Female,63,Black or African American,Not Hispanic or Latino
+19149,nih_toolbox_norming_tester_administered,Male,63,Black or African American,Hispanic or Latino
+24031,nih_toolbox_norming_tester_administered,Female,63,Black or African American,Not Hispanic or Latino
+24279,nih_toolbox_norming_tester_administered,Female,63,Black or African American,Not Hispanic or Latino
+77132,nih_toolbox_norming_tester_administered,Female,63,Black or African American,Not Hispanic or Latino
+10034,nih_toolbox_norming_tester_administered,Male,64,White,Hispanic or Latino
+11002,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+12703,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+15891,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+16200,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+17606,nih_toolbox_norming_tester_administered,Female,64,White,Hispanic or Latino
+17782,nih_toolbox_norming_tester_administered,Female,64,White,Hispanic or Latino
+21459,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+38040,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+41721,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+45169,nih_toolbox_norming_tester_administered,Female,64,White,Hispanic or Latino
+46503,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+48199,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+50963,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+62207,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+68237,nih_toolbox_norming_tester_administered,Female,64,White,Not Hispanic or Latino
+71688,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+76914,nih_toolbox_norming_tester_administered,Male,64,White,Not Hispanic or Latino
+25775,nih_toolbox_norming_tester_administered,Female,64,Black or African American,Not Hispanic or Latino
+41706,nih_toolbox_norming_tester_administered,Female,64,Black or African American,Not Hispanic or Latino
+10344,nih_toolbox_norming_tester_administered,Female,65,White,Not Hispanic or Latino
+11127,nih_toolbox_norming_tester_administered,Male,65,White,Hispanic or Latino
+16233,nih_toolbox_norming_tester_administered,Female,65,White,Not Hispanic or Latino
+25591,nih_toolbox_norming_tester_administered,Male,65,White,Hispanic or Latino
+28415,nih_toolbox_norming_tester_administered,Female,65,White,Not Hispanic or Latino
+28732,nih_toolbox_norming_tester_administered,Female,65,White,Not Hispanic or Latino
+48781,nih_toolbox_norming_tester_administered,Female,65,White,Not provided
+51286,nih_toolbox_norming_tester_administered,Female,65,White,Not Hispanic or Latino
+56517,nih_toolbox_norming_tester_administered,Female,65,White,Hispanic or Latino
+58893,nih_toolbox_norming_tester_administered,Female,65,Black or African American,Not Hispanic or Latino
+15469,nih_toolbox_norming_tester_administered,Female,65,,Not Hispanic or Latino
+10307,nih_toolbox_norming_tester_administered,Female,66,White,Hispanic or Latino
+10831,nih_toolbox_norming_tester_administered,Male,66,White,Not Hispanic or Latino
+12045,nih_toolbox_norming_tester_administered,Male,66,White,Hispanic or Latino
+13681,nih_toolbox_norming_tester_administered,Female,66,White,Not Hispanic or Latino
+14281,nih_toolbox_norming_tester_administered,Female,66,White,Not Hispanic or Latino
+16012,nih_toolbox_norming_tester_administered,Female,66,White,Not Hispanic or Latino
+22913,nih_toolbox_norming_tester_administered,Male,66,White,Hispanic or Latino
+23581,nih_toolbox_norming_tester_administered,Male,66,White,Not Hispanic or Latino
+37491,nih_toolbox_norming_tester_administered,Female,66,White,Hispanic or Latino
+38393,nih_toolbox_norming_tester_administered,Male,66,White,Not Hispanic or Latino
+46216,nih_toolbox_norming_tester_administered,Male,66,White,Hispanic or Latino
+60823,nih_toolbox_norming_tester_administered,Male,66,White,Not Hispanic or Latino
+10578,nih_toolbox_norming_tester_administered,Male,66,Black or African American,Hispanic or Latino
+26206,nih_toolbox_norming_tester_administered,Female,66,Black or African American,Not Hispanic or Latino
+10434,nih_toolbox_norming_tester_administered,Female,67,White,Hispanic or Latino
+12962,nih_toolbox_norming_tester_administered,Male,67,White,Hispanic or Latino
+16335,nih_toolbox_norming_tester_administered,Female,67,Asian,Not Hispanic or Latino
+26323,nih_toolbox_norming_tester_administered,Male,67,White,Not Hispanic or Latino
+38752,nih_toolbox_norming_tester_administered,Male,67,White,Not Hispanic or Latino
+42292,nih_toolbox_norming_tester_administered,Female,67,White,Not Hispanic or Latino
+45983,nih_toolbox_norming_tester_administered,Female,67,White,Not Hispanic or Latino
+57371,nih_toolbox_norming_tester_administered,Male,67,White,Not Hispanic or Latino
+58195,nih_toolbox_norming_tester_administered,Female,67,White,Not Hispanic or Latino
+60262,nih_toolbox_norming_tester_administered,Male,67,White,Not Hispanic or Latino
+76990,nih_toolbox_norming_tester_administered,Female,67,White,Not Hispanic or Latino
+17946,nih_toolbox_norming_tester_administered,Female,67,Black or African American,Hispanic or Latino
+23265,nih_toolbox_norming_tester_administered,Male,68,White,Not Hispanic or Latino
+49752,nih_toolbox_norming_tester_administered,Male,68,White,Not provided
+56105,nih_toolbox_norming_tester_administered,Male,68,White,Hispanic or Latino
+69412,nih_toolbox_norming_tester_administered,Male,68,White,Not Hispanic or Latino
+73357,nih_toolbox_norming_tester_administered,Male,68,White,Not Hispanic or Latino
+12361,nih_toolbox_norming_tester_administered,Female,68,Black or African American,Not Hispanic or Latino
+19126,nih_toolbox_norming_tester_administered,Male,68,Black or African American,Hispanic or Latino
+17005,nih_toolbox_norming_tester_administered,Male,68,,Not Hispanic or Latino
+10070,nih_toolbox_norming_tester_administered,Female,69,White,Hispanic or Latino
+12506,nih_toolbox_norming_tester_administered,Female,69,White,Hispanic or Latino
+17848,nih_toolbox_norming_tester_administered,Male,69,Asian,Not Hispanic or Latino
+18246,nih_toolbox_norming_tester_administered,Female,69,White,Hispanic or Latino
+18830,nih_toolbox_norming_tester_administered,Male,69,White,Hispanic or Latino
+21886,nih_toolbox_norming_tester_administered,Female,69,White,Not Hispanic or Latino
+25019,nih_toolbox_norming_tester_administered,Male,69,White,Not Hispanic or Latino
+34207,nih_toolbox_norming_tester_administered,Female,69,White,Hispanic or Latino
+42515,nih_toolbox_norming_tester_administered,Male,69,White,Not Hispanic or Latino
+45190,nih_toolbox_norming_tester_administered,Female,69,White,Hispanic or Latino
+56289,nih_toolbox_norming_tester_administered,Female,69,White,Not Hispanic or Latino
+61980,nih_toolbox_norming_tester_administered,Female,69,White,Hispanic or Latino
+70988,nih_toolbox_norming_tester_administered,Female,69,White,Not Hispanic or Latino
+39910,nih_toolbox_norming_tester_administered,Female,69,Black or African American,Not Hispanic or Latino
+78011,nih_toolbox_norming_tester_administered,Male,69,Black or African American,Not Hispanic or Latino
+10004,nih_toolbox_norming_tester_administered,Female,70,White,Hispanic or Latino
+10215,nih_toolbox_norming_tester_administered,Male,70,White,Hispanic or Latino
+10792,nih_toolbox_norming_tester_administered,Female,70,Asian,Not Hispanic or Latino
+11540,nih_toolbox_norming_tester_administered,Female,70,White,Not Hispanic or Latino
+12219,nih_toolbox_norming_tester_administered,Male,70,White,Hispanic or Latino
+13949,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+19324,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+20662,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+33788,nih_toolbox_norming_tester_administered,Female,70,White,Not Hispanic or Latino
+42221,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+43475,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+46708,nih_toolbox_norming_tester_administered,Female,70,White,Not Hispanic or Latino
+46842,nih_toolbox_norming_tester_administered,Female,70,White,Not Hispanic or Latino
+57134,nih_toolbox_norming_tester_administered,Female,70,White,Hispanic or Latino
+60177,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+60483,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+69666,nih_toolbox_norming_tester_administered,Female,70,White,Not Hispanic or Latino
+70898,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+71323,nih_toolbox_norming_tester_administered,Male,70,White,Not Hispanic or Latino
+71834,nih_toolbox_norming_tester_administered,Female,70,Asian,Not Hispanic or Latino
+90573,nih_toolbox_norming_tester_administered,Female,70,American Indian or Alaska Native,Hispanic or Latino
+32469,nih_toolbox_norming_tester_administered,Female,70,Black or African American,Not Hispanic or Latino
+61745,nih_toolbox_norming_tester_administered,Female,70,Black or African American,Not Hispanic or Latino
+12392,nih_toolbox_norming_tester_administered,Female,71,White,Not Hispanic or Latino
+18033,nih_toolbox_norming_tester_administered,Male,71,White,Hispanic or Latino
+18245,nih_toolbox_norming_tester_administered,Male,71,White,Not Hispanic or Latino
+18478,nih_toolbox_norming_tester_administered,Female,71,White,Not Hispanic or Latino
+23515,nih_toolbox_norming_tester_administered,Female,71,White,Not Hispanic or Latino
+25141,nih_toolbox_norming_tester_administered,Male,71,White,Not Hispanic or Latino
+27361,nih_toolbox_norming_tester_administered,Female,71,White,Hispanic or Latino
+28728,nih_toolbox_norming_tester_administered,Male,71,White,Not Hispanic or Latino
+40221,nih_toolbox_norming_tester_administered,Female,71,White,Not Hispanic or Latino
+41769,nih_toolbox_norming_tester_administered,Male,71,White,
+43496,nih_toolbox_norming_tester_administered,Male,71,White,Not Hispanic or Latino
+45079,nih_toolbox_norming_tester_administered,Female,71,White,Hispanic or Latino
+46379,nih_toolbox_norming_tester_administered,Female,71,White,Hispanic or Latino
+55537,nih_toolbox_norming_tester_administered,Female,71,White,Not Hispanic or Latino
+57478,nih_toolbox_norming_tester_administered,Male,71,White,Not Hispanic or Latino
+71537,nih_toolbox_norming_tester_administered,Female,71,White,Not Hispanic or Latino
+19632,nih_toolbox_norming_tester_administered,Female,71,Black or African American,Hispanic or Latino
+27425,nih_toolbox_norming_tester_administered,Female,71,Black or African American,Not Hispanic or Latino
+18755,nih_toolbox_norming_tester_administered,Male,71,,Hispanic or Latino
+10109,nih_toolbox_norming_tester_administered,Male,72,White,Not Hispanic or Latino
+10173,nih_toolbox_norming_tester_administered,Female,72,White,Hispanic or Latino
+10565,nih_toolbox_norming_tester_administered,Female,72,White,Not Hispanic or Latino
+11164,nih_toolbox_norming_tester_administered,Male,72,American Indian or Alaska Native,Hispanic or Latino
+12402,nih_toolbox_norming_tester_administered,Male,72,White,Hispanic or Latino
+15578,nih_toolbox_norming_tester_administered,Female,72,White,Not Hispanic or Latino
+24520,nih_toolbox_norming_tester_administered,Female,72,White,Not Hispanic or Latino
+26736,nih_toolbox_norming_tester_administered,Female,72,White,Not Hispanic or Latino
+31832,nih_toolbox_norming_tester_administered,Female,72,White,Not Hispanic or Latino
+34104,nih_toolbox_norming_tester_administered,Male,72,White,Not Hispanic or Latino
+36597,nih_toolbox_norming_tester_administered,Male,72,White,Hispanic or Latino
+43513,nih_toolbox_norming_tester_administered,Male,72,White,Hispanic or Latino
+56608,nih_toolbox_norming_tester_administered,Female,72,White,Not Hispanic or Latino
+56627,nih_toolbox_norming_tester_administered,Female,72,White,Hispanic or Latino
+57109,nih_toolbox_norming_tester_administered,Male,72,White,Hispanic or Latino
+57226,nih_toolbox_norming_tester_administered,Male,72,White,Not Hispanic or Latino
+71965,nih_toolbox_norming_tester_administered,Male,72,White,Not Hispanic or Latino
+15622,nih_toolbox_norming_tester_administered,Male,72,Black or African American,Not Hispanic or Latino
+10372,nih_toolbox_norming_tester_administered,Female,73,White,Hispanic or Latino
+11402,nih_toolbox_norming_tester_administered,Male,73,White,Hispanic or Latino
+14105,nih_toolbox_norming_tester_administered,Male,73,White,Not Hispanic or Latino
+19555,nih_toolbox_norming_tester_administered,Female,73,White,Not Hispanic or Latino
+29163,nih_toolbox_norming_tester_administered,Male,73,White,Not Hispanic or Latino
+34408,nih_toolbox_norming_tester_administered,Female,73,White,Not Hispanic or Latino
+37681,nih_toolbox_norming_tester_administered,Male,73,White,Not Hispanic or Latino
+40130,nih_toolbox_norming_tester_administered,Female,73,White,Not Hispanic or Latino
+42559,nih_toolbox_norming_tester_administered,Male,73,White,Not Hispanic or Latino
+47127,nih_toolbox_norming_tester_administered,Female,73,White,Not Hispanic or Latino
+61506,nih_toolbox_norming_tester_administered,Female,73,White,Hispanic or Latino
+62486,nih_toolbox_norming_tester_administered,Male,73,White,Hispanic or Latino
+66243,nih_toolbox_norming_tester_administered,Female,73,White,Not Hispanic or Latino
+66747,nih_toolbox_norming_tester_administered,Female,73,White,Not Hispanic or Latino
+73896,nih_toolbox_norming_tester_administered,Male,73,White,Not Hispanic or Latino
+74385,nih_toolbox_norming_tester_administered,Male,73,White,Not Hispanic or Latino
+50893,nih_toolbox_norming_tester_administered,Male,73,,Hispanic or Latino
+75382,nih_toolbox_norming_tester_administered,Female,73,,Not Hispanic or Latino
+10303,nih_toolbox_norming_tester_administered,Male,74,American Indian or Alaska Native,Hispanic or Latino
+10845,nih_toolbox_norming_tester_administered,Female,74,White,Hispanic or Latino
+11709,nih_toolbox_norming_tester_administered,Male,74,American Indian or Alaska Native,Hispanic or Latino
+15246,nih_toolbox_norming_tester_administered,Female,74,White,Not Hispanic or Latino
+15399,nih_toolbox_norming_tester_administered,Female,74,White,Not Hispanic or Latino
+16657,nih_toolbox_norming_tester_administered,Male,74,White,Not Hispanic or Latino
+16925,nih_toolbox_norming_tester_administered,Male,74,White,Not Hispanic or Latino
+19144,nih_toolbox_norming_tester_administered,Male,74,White,Not Hispanic or Latino
+21474,nih_toolbox_norming_tester_administered,Female,74,White,Hispanic or Latino
+26279,nih_toolbox_norming_tester_administered,Male,74,White,Not Hispanic or Latino
+27842,nih_toolbox_norming_tester_administered,Male,74,White,Not Hispanic or Latino
+41961,nih_toolbox_norming_tester_administered,Female,74,White,Not Hispanic or Latino
+57103,nih_toolbox_norming_tester_administered,Male,74,White,Hispanic or Latino
+69968,nih_toolbox_norming_tester_administered,Female,74,White,Not Hispanic or Latino
+76117,nih_toolbox_norming_tester_administered,Male,74,White,Hispanic or Latino
+10191,nih_toolbox_norming_tester_administered,Male,75,American Indian or Alaska Native,Hispanic or Latino
+10820,nih_toolbox_norming_tester_administered,Female,75,White,Hispanic or Latino
+11548,nih_toolbox_norming_tester_administered,Male,75,White,Not Hispanic or Latino
+11822,nih_toolbox_norming_tester_administered,Male,75,White,Not Hispanic or Latino
+17025,nih_toolbox_norming_tester_administered,Male,75,White,Not Hispanic or Latino
+17395,nih_toolbox_norming_tester_administered,Female,75,White,Hispanic or Latino
+19761,nih_toolbox_norming_tester_administered,Male,75,White,Hispanic or Latino
+71094,nih_toolbox_norming_tester_administered,Male,75,White,Not Hispanic or Latino
+73812,nih_toolbox_norming_tester_administered,Female,75,White,Not Hispanic or Latino
+92878,nih_toolbox_norming_tester_administered,Female,75,White,Hispanic or Latino
+10379,nih_toolbox_norming_tester_administered,Male,75,Black or African American,Not Hispanic or Latino
+16514,nih_toolbox_norming_tester_administered,Male,75,Black or African American,Not Hispanic or Latino
+27519,nih_toolbox_norming_tester_administered,Female,75,Black or African American,Not Hispanic or Latino
+13795,nih_toolbox_norming_tester_administered,Male,76,White,Not Hispanic or Latino
+15078,nih_toolbox_norming_tester_administered,Male,76,White,Not Hispanic or Latino
+15510,nih_toolbox_norming_tester_administered,Male,76,White,Not Hispanic or Latino
+16810,nih_toolbox_norming_tester_administered,Female,76,White,Not Hispanic or Latino
+17058,nih_toolbox_norming_tester_administered,Female,76,White,Not Hispanic or Latino
+17827,nih_toolbox_norming_tester_administered,Female,76,White,Not Hispanic or Latino
+23818,nih_toolbox_norming_tester_administered,Female,76,White,Not Hispanic or Latino
+25656,nih_toolbox_norming_tester_administered,Female,76,White,Not Hispanic or Latino
+40498,nih_toolbox_norming_tester_administered,Male,76,White,Not Hispanic or Latino
+56782,nih_toolbox_norming_tester_administered,Male,76,White,Not Hispanic or Latino
+61649,nih_toolbox_norming_tester_administered,Female,76,White,Not Hispanic or Latino
+25012,nih_toolbox_norming_tester_administered,Female,76,,Not Hispanic or Latino
+12758,nih_toolbox_norming_tester_administered,Male,77,American Indian or Alaska Native,Hispanic or Latino
+19489,nih_toolbox_norming_tester_administered,Female,77,White,Hispanic or Latino
+26375,nih_toolbox_norming_tester_administered,Male,77,White,Not Hispanic or Latino
+40218,nih_toolbox_norming_tester_administered,Female,77,White,Not Hispanic or Latino
+44818,nih_toolbox_norming_tester_administered,Female,77,White,Not provided
+29215,nih_toolbox_norming_tester_administered,Male,77,Black or African American,Not Hispanic or Latino
+12458,nih_toolbox_norming_tester_administered,Female,78,American Indian or Alaska Native,Hispanic or Latino
+17153,nih_toolbox_norming_tester_administered,Female,78,White,Not Hispanic or Latino
+17666,nih_toolbox_norming_tester_administered,Male,78,White,Hispanic or Latino
+22732,nih_toolbox_norming_tester_administered,Male,78,White,Not Hispanic or Latino
+26648,nih_toolbox_norming_tester_administered,Female,78,White,Not Hispanic or Latino
+27556,nih_toolbox_norming_tester_administered,Male,78,White,Not Hispanic or Latino
+33936,nih_toolbox_norming_tester_administered,Female,78,White,
+42982,nih_toolbox_norming_tester_administered,Male,78,White,Not Hispanic or Latino
+46875,nih_toolbox_norming_tester_administered,Female,78,White,Not Hispanic or Latino
+54424,nih_toolbox_norming_tester_administered,Male,78,White,Not Hispanic or Latino
+55355,nih_toolbox_norming_tester_administered,Female,78,American Indian or Alaska Native,Hispanic or Latino
+56968,nih_toolbox_norming_tester_administered,Male,78,White,Not Hispanic or Latino
+12166,nih_toolbox_norming_tester_administered,Male,79,American Indian or Alaska Native,Not Hispanic or Latino
+28585,nih_toolbox_norming_tester_administered,Male,79,American Indian or Alaska Native,Hispanic or Latino
+38478,nih_toolbox_norming_tester_administered,Male,79,American Indian or Alaska Native,Not Hispanic or Latino
+38609,nih_toolbox_norming_tester_administered,Female,79,White,Not Hispanic or Latino
+55284,nih_toolbox_norming_tester_administered,Male,79,White,Not Hispanic or Latino
+62642,nih_toolbox_norming_tester_administered,Male,79,White,Hispanic or Latino
+72611,nih_toolbox_norming_tester_administered,Male,79,White,Not Hispanic or Latino
+10334,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+10543,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+11555,nih_toolbox_norming_tester_administered,Male,80,White,Hispanic or Latino
+11757,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+12331,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+16266,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+16440,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+17910,nih_toolbox_norming_tester_administered,Male,80,White,Hispanic or Latino
+18573,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+19702,nih_toolbox_norming_tester_administered,Female,80,White,Hispanic or Latino
+20035,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+22873,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+25203,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+25206,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+33547,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+38970,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+39989,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+41914,nih_toolbox_norming_tester_administered,Female,80,White,Not Hispanic or Latino
+56436,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+61151,nih_toolbox_norming_tester_administered,Female,80,White,Hispanic or Latino
+70025,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+72598,nih_toolbox_norming_tester_administered,Male,80,White,Not Hispanic or Latino
+11017,nih_toolbox_norming_tester_administered,Female,80,Black or African American,Not Hispanic or Latino
+16428,nih_toolbox_norming_tester_administered,Male,80,Black or African American,Not Hispanic or Latino
+17932,nih_toolbox_norming_tester_administered,Male,80,Black or African American,Not Hispanic or Latino
+19464,nih_toolbox_norming_tester_administered,Female,80,Black or African American,Hispanic or Latino
+45683,nih_toolbox_norming_tester_administered,Female,80,Black or African American,Not Hispanic or Latino
+10049,nih_toolbox_norming_tester_administered,Male,81,American Indian or Alaska Native,Hispanic or Latino
+15479,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+15743,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+17305,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+17368,nih_toolbox_norming_tester_administered,Male,81,White,Hispanic or Latino
+17952,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+19500,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+21431,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+22502,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+25189,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+38691,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+42177,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+42768,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+54630,nih_toolbox_norming_tester_administered,Male,81,White,Hispanic or Latino
+56485,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+60439,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+61265,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+71377,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+72413,nih_toolbox_norming_tester_administered,Male,81,White,Not Hispanic or Latino
+75012,nih_toolbox_norming_tester_administered,Female,81,White,Not Hispanic or Latino
+16890,nih_toolbox_norming_tester_administered,Female,81,,Not Hispanic or Latino
+12741,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+14492,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+14525,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+15183,nih_toolbox_norming_tester_administered,Male,82,White,Not Hispanic or Latino
+15397,nih_toolbox_norming_tester_administered,Male,82,White,Not Hispanic or Latino
+15941,nih_toolbox_norming_tester_administered,Male,82,White,
+23954,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+28774,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+38418,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+39340,nih_toolbox_norming_tester_administered,Male,82,White,Not Hispanic or Latino
+39622,nih_toolbox_norming_tester_administered,Male,82,Asian,Not Hispanic or Latino
+54540,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+57223,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+61142,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+71507,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+73956,nih_toolbox_norming_tester_administered,Female,82,White,Not Hispanic or Latino
+10136,nih_toolbox_norming_tester_administered,Male,83,White,Not Hispanic or Latino
+10816,nih_toolbox_norming_tester_administered,Female,83,White,Hispanic or Latino
+14715,nih_toolbox_norming_tester_administered,Male,83,White,Not Hispanic or Latino
+15066,nih_toolbox_norming_tester_administered,Male,83,White,Not Hispanic or Latino
+15930,nih_toolbox_norming_tester_administered,Female,83,White,Not Hispanic or Latino
+16103,nih_toolbox_norming_tester_administered,Female,83,White,Not Hispanic or Latino
+18080,nih_toolbox_norming_tester_administered,Female,83,White,Not Hispanic or Latino
+25987,nih_toolbox_norming_tester_administered,Female,83,White,Not Hispanic or Latino
+28056,nih_toolbox_norming_tester_administered,Female,83,White,Not Hispanic or Latino
+38617,nih_toolbox_norming_tester_administered,Male,83,White,Not Hispanic or Latino
+56647,nih_toolbox_norming_tester_administered,Female,83,White,Not Hispanic or Latino
+62559,nih_toolbox_norming_tester_administered,Male,83,White,Not Hispanic or Latino
+40975,nih_toolbox_norming_tester_administered,Male,83,,Not Hispanic or Latino
+42109,nih_toolbox_norming_tester_administered,Male,83,,Not Hispanic or Latino
+13723,nih_toolbox_norming_tester_administered,Female,84,White,Not Hispanic or Latino
+14642,nih_toolbox_norming_tester_administered,Female,84,White,Not Hispanic or Latino
+15236,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+15364,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+24206,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+25076,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+27310,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+28908,nih_toolbox_norming_tester_administered,Female,84,White,Not Hispanic or Latino
+39806,nih_toolbox_norming_tester_administered,Female,84,White,Hispanic or Latino
+41326,nih_toolbox_norming_tester_administered,Female,84,White,Not Hispanic or Latino
+57379,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+61498,nih_toolbox_norming_tester_administered,Female,84,White,Not Hispanic or Latino
+75972,nih_toolbox_norming_tester_administered,Male,84,White,Not Hispanic or Latino
+11166,nih_toolbox_norming_tester_administered,Male,85,White,Hispanic or Latino
+55264,nih_toolbox_norming_tester_administered,Male,85,White,Not Hispanic or Latino
+57724,nih_toolbox_norming_tester_administered,Male,85,White,Not Hispanic or Latino
+74701,nih_toolbox_norming_tester_administered,Male,85,White,Not Hispanic or Latino
+78638,nih_toolbox_norming_tester_administered,Female,85,White,Not Hispanic or Latino

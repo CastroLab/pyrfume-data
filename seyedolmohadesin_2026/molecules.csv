@@ -1,0 +1,7 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+5234,58.44,[Na+].[Cl-],sodium chloride,sodium chloride
+5780,182.17,C([C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O)O,"(2R,3R,4R,5S)-hexane-1,2,3,4,5,6-hexol",d-sorbitol
+16850,332.31,C1=CC=C2C(=C1)C(=O)OC23C4=C(C=C(C=C4)O)OC5=C3C=CC(=C5)O,"3',6'-dihydroxyspiro[2-benzofuran-3,9'-xanthene]-1-one",fluorescein
+24462,159.61,[O-]S(=O)(=O)[O-].[Cu+2],copper sulfate,copper sulfate
+31260,88.15,CC(C)CCO,3-methylbutan-1-ol,isoamyl alcohol
+16066476,302.37,C[C@H]1[C@@H](C[C@H]([C@@H](O1)O[C@H](C)CCCC/C=C/C(=O)O)O)O,"(E,8R)-8-[(2R,3R,5R,6S)-3,5-dihydroxy-6-methyloxan-2-yl]oxynon-2-enoic acid",ascaroside c9

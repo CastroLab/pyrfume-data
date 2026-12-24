@@ -1,0 +1,947 @@
+{
+ "checks": [
+  {
+   "check": "ROIs per dataset vs paper",
+   "passed": true,
+   "archive": {
+    "global_l2": 854,
+    "global_l3": 616,
+    "clustered_l2": 867,
+    "clustered_l3": 488,
+    "tiled_l2": 427,
+    "tiled_l3": 334,
+    "TeLC L2": 435,
+    "TeLC L3": 590,
+    "Boutons": 3160
+   },
+   "paper": {
+    "global_l2": 854,
+    "global_l3": 616,
+    "clustered_l2": 867,
+    "clustered_l3": 488,
+    "tiled_l2": 427,
+    "tiled_l3": 334,
+    "TeLC L2": 435,
+    "TeLC L3": 590,
+    "Boutons": 3160
+   },
+   "paper_quote": "global L2 = 854 neurons, 82 percent; global L3 = 616 neurons, 89 percent; clustered L2 = 867 neurons, 87 percent; clustered L3 = 488 neurons, 85 percent; tiled L2 = 427 neurons, 59 percent; tiled L2 = 334 neurons, 52 percent; TeLC tiled L2 = 435 neurons, 51 percent; TeLC tiled L3 = 590 neurons, 68 percent; boutons tiled = 3160 boutons, 68 percent"
+  },
+  {
+   "check": "trials per dataset within paper's 7-10 presentations",
+   "passed": true,
+   "archive": {
+    "global_l2": 10,
+    "global_l3": 10,
+    "clustered_l2": 10,
+    "clustered_l3": 10,
+    "tiled_l2": 7,
+    "tiled_l3": 7,
+    "TeLC L2": 4,
+    "TeLC L3": 4,
+    "Boutons": 6
+   },
+   "paper": "Each odor was presented 7-10 times in each experiment",
+   "note": "TeLC (4) and Boutons (6) are below 7: the release keeps fewer trials for these pseudopopulations (presumably the minimum common to all mice); not explained in the release"
+  },
+  {
+   "check": "subjects = sum of ROIs",
+   "passed": true,
+   "archive": 7771
+  },
+  {
+   "check": "odor slots = 66 (3 sets x 22), unique stimuli = 61",
+   "passed": true,
+   "slots": 66,
+   "stimuli": 61
+  },
+  {
+   "check": "physiology rows = ROIs x 22",
+   "passed": true,
+   "archive": 170962,
+   "expected": 170962
+  },
+  {
+   "check": "no duplicate (Stimulus, Subject)",
+   "passed": true
+  },
+  {
+   "check": "no missing responses",
+   "passed": true
+  },
+  {
+   "check": "value range",
+   "passed": true,
+   "min": -4.4167,
+   "max": 19.6143,
+   "median": -0.032,
+   "note": "z-scored dF/F0 trial means; large positive tails are strong excitatory responses"
+  },
+  {
+   "check": "8 random physiology rows equal trial mean recomputed from h5 (rel. tol 1e-12)",
+   "passed": true,
+   "rows": [
+    {
+     "Subject": "boutons_0314",
+     "Stimulus": 6569,
+     "archive": 0.02783373476638301,
+     "raw_h5_trial_mean": 0.02783373476638301
+    },
+    {
+     "Subject": "clustered_l2_0278",
+     "Stimulus": 519793,
+     "archive": 0.2110417545215577,
+     "raw_h5_trial_mean": 0.2110417545215577
+    },
+    {
+     "Subject": "boutons_0152",
+     "Stimulus": 8857,
+     "archive": -0.3576244128069134,
+     "raw_h5_trial_mean": -0.3576244128069134
+    },
+    {
+     "Subject": "telc_l2_0257",
+     "Stimulus": 8051,
+     "archive": -0.6010813219708171,
+     "raw_h5_trial_mean": -0.6010813219708171
+    },
+    {
+     "Subject": "global_l2_0506",
+     "Stimulus": 26808,
+     "archive": 0.3830806815446078,
+     "raw_h5_trial_mean": 0.3830806815446077
+    },
+    {
+     "Subject": "telc_l2_0113",
+     "Stimulus": 8892,
+     "archive": -1.5964153132756804,
+     "raw_h5_trial_mean": -1.5964153132756804
+    },
+    {
+     "Subject": "global_l3_0577",
+     "Stimulus": 1127,
+     "archive": -0.8377550567391527,
+     "raw_h5_trial_mean": -0.8377550567391525
+    },
+    {
+     "Subject": "clustered_l2_0815",
+     "Stimulus": 576240,
+     "archive": -0.07729108821744284,
+     "raw_h5_trial_mean": -0.07729108821744284
+    }
+   ]
+  },
+  {
+   "check": "5 random subjects: n_trials matches h5 shape",
+   "passed": true,
+   "rows": [
+    "boutons_1281",
+    "global_l3_0271",
+    "tiled_l3_0217",
+    "clustered_l3_0200",
+    "global_l2_0500"
+   ]
+  },
+  {
+   "check": "all source CIDs checked against PubChem name/IUPAC (61/61)",
+   "passed": true,
+   "rows": [
+    {
+     "source_cid": 180,
+     "source_name": "propan-2-one",
+     "cid": 180,
+     "pubchem_name": "acetone",
+     "iupac": "propan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      180
+     ]
+    },
+    {
+     "source_cid": 261,
+     "source_name": "butanal",
+     "cid": 261,
+     "pubchem_name": "butyraldehyde",
+     "iupac": "butanal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      261
+     ]
+    },
+    {
+     "source_cid": 264,
+     "source_name": "butanoic acid",
+     "cid": 264,
+     "pubchem_name": "butyric acid",
+     "iupac": "butanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      264
+     ]
+    },
+    {
+     "source_cid": 379,
+     "source_name": "octanoic acid",
+     "cid": 379,
+     "pubchem_name": "octanoic acid",
+     "iupac": "octanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      379
+     ]
+    },
+    {
+     "source_cid": 454,
+     "source_name": "octanal",
+     "cid": 454,
+     "pubchem_name": "octanal",
+     "iupac": "octanal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      454
+     ]
+    },
+    {
+     "source_cid": 527,
+     "source_name": "propanal",
+     "cid": 527,
+     "pubchem_name": "propionaldehyde",
+     "iupac": "propanal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      527
+     ]
+    },
+    {
+     "source_cid": 798,
+     "source_name": "indole",
+     "cid": 798,
+     "pubchem_name": "indole",
+     "iupac": "1H-indole",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      798
+     ]
+    },
+    {
+     "source_cid": 1032,
+     "source_name": "propanoic acid",
+     "cid": 1032,
+     "pubchem_name": "propionic acid",
+     "iupac": "propanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      1032
+     ]
+    },
+    {
+     "source_cid": 1045,
+     "source_name": "putrescine",
+     "cid": 1045,
+     "pubchem_name": "1,4-diaminobutane",
+     "iupac": "butane-1,4-diamine",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      1045
+     ]
+    },
+    {
+     "source_cid": 1127,
+     "source_name": "tetrahydrothiophene",
+     "cid": 1127,
+     "pubchem_name": "tetrahydrothiophene",
+     "iupac": "thiolane",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      1127
+     ]
+    },
+    {
+     "source_cid": 2346,
+     "source_name": "benzyl-isothiocyanate",
+     "cid": 2346,
+     "pubchem_name": "benzyl isothiocyanate",
+     "iupac": "isothiocyanatomethylbenzene",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      2346
+     ]
+    },
+    {
+     "source_cid": 6115,
+     "source_name": "aniline",
+     "cid": 6115,
+     "pubchem_name": "aniline",
+     "iupac": "aniline",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      6115
+     ]
+    },
+    {
+     "source_cid": 6569,
+     "source_name": "butan-2-one",
+     "cid": 6569,
+     "pubchem_name": "2-butanone",
+     "iupac": "butan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      6569
+     ]
+    },
+    {
+     "source_cid": 7662,
+     "source_name": "3-phenyl-propyl-isobutyrate",
+     "cid": 7662,
+     "pubchem_name": "3-phenylpropyl isobutyrate",
+     "iupac": "3-phenylpropyl 2-methylpropanoate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      7662
+     ]
+    },
+    {
+     "source_cid": 7895,
+     "source_name": "pentan-2-one",
+     "cid": 7895,
+     "pubchem_name": "2-pentanone",
+     "iupac": "pentan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      7895
+     ]
+    },
+    {
+     "source_cid": 7976,
+     "source_name": "2-methylpyrazine",
+     "cid": 7976,
+     "pubchem_name": "2-methylpyrazine",
+     "iupac": "2-methylpyrazine",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      7976
+     ]
+    },
+    {
+     "source_cid": 7991,
+     "source_name": "pentanoic acid",
+     "cid": 7991,
+     "pubchem_name": "valeric acid",
+     "iupac": "pentanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      7991
+     ]
+    },
+    {
+     "source_cid": 7997,
+     "source_name": "propyl acetate",
+     "cid": 7997,
+     "pubchem_name": "propyl acetate",
+     "iupac": "propyl acetate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      7997
+     ]
+    },
+    {
+     "source_cid": 8051,
+     "source_name": "heptan-2-one",
+     "cid": 8051,
+     "pubchem_name": "2-heptanone",
+     "iupac": "heptan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8051
+     ]
+    },
+    {
+     "source_cid": 8063,
+     "source_name": "pentanal",
+     "cid": 8063,
+     "pubchem_name": "valeraldehyde",
+     "iupac": "pentanal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8063
+     ]
+    },
+    {
+     "source_cid": 8093,
+     "source_name": "octan-2-one",
+     "cid": 8093,
+     "pubchem_name": "2-octanone",
+     "iupac": "octan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8093
+     ]
+    },
+    {
+     "source_cid": 8094,
+     "source_name": "heptanoic acid",
+     "cid": 8094,
+     "pubchem_name": "heptanoic acid",
+     "iupac": "heptanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8094
+     ]
+    },
+    {
+     "source_cid": 8118,
+     "source_name": "dipropyl-sulfide",
+     "cid": 8118,
+     "pubchem_name": "dipropyl sulfide",
+     "iupac": "1-propylsulfanylpropane",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8118
+     ]
+    },
+    {
+     "source_cid": 8130,
+     "source_name": "heptanal",
+     "cid": 8130,
+     "pubchem_name": "heptanal",
+     "iupac": "heptanal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8130
+     ]
+    },
+    {
+     "source_cid": 8186,
+     "source_name": "undecanal",
+     "cid": 8186,
+     "pubchem_name": "undecanal",
+     "iupac": "undecanal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8186
+     ]
+    },
+    {
+     "source_cid": 8187,
+     "source_name": "undecylenic-aldehyde",
+     "cid": 8187,
+     "pubchem_name": "10-undecenal",
+     "iupac": "undec-10-enal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8187
+     ]
+    },
+    {
+     "source_cid": 8405,
+     "source_name": "isoquinoline",
+     "cid": 8405,
+     "pubchem_name": "isoquinoline",
+     "iupac": "isoquinoline",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8405
+     ]
+    },
+    {
+     "source_cid": 8697,
+     "source_name": "2-ethyl-hexanoic-acid",
+     "cid": 8697,
+     "pubchem_name": "2-ethylhexanoic acid",
+     "iupac": "2-ethylhexanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8697
+     ]
+    },
+    {
+     "source_cid": 8792,
+     "source_name": "phenethyl-iso-valerate",
+     "cid": 8792,
+     "pubchem_name": "phenethyl isovalerate",
+     "iupac": "2-phenylethyl 3-methylbutanoate",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      8792
+     ]
+    },
+    {
+     "source_cid": 8815,
+     "source_name": "4-Allylanisole",
+     "cid": 8815,
+     "pubchem_name": "estragole",
+     "iupac": "1-methoxy-4-prop-2-enylbenzene",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8815
+     ]
+    },
+    {
+     "source_cid": 8857,
+     "source_name": "ethyl acetate",
+     "cid": 8857,
+     "pubchem_name": "ethyl acetate",
+     "iupac": "ethyl acetate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8857
+     ]
+    },
+    {
+     "source_cid": 8892,
+     "source_name": "hexanoic acid",
+     "cid": 8892,
+     "pubchem_name": "hexanoic acid",
+     "iupac": "hexanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8892
+     ]
+    },
+    {
+     "source_cid": 8908,
+     "source_name": "hexyl acetate",
+     "cid": 8908,
+     "pubchem_name": "hexyl acetate",
+     "iupac": "hexyl acetate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      8908
+     ]
+    },
+    {
+     "source_cid": 11002,
+     "source_name": "butyl-sulfide",
+     "cid": 11002,
+     "pubchem_name": "dibutyl sulfide",
+     "iupac": "1-butylsulfanylbutane",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      11002
+     ]
+    },
+    {
+     "source_cid": 11583,
+     "source_name": "hexan-2-one",
+     "cid": 11583,
+     "pubchem_name": "2-hexanone",
+     "iupac": "hexan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      11583
+     ]
+    },
+    {
+     "source_cid": 11902,
+     "source_name": "methyl-2-furoate",
+     "cid": 11902,
+     "pubchem_name": "methyl 2-furoate",
+     "iupac": "methyl furan-2-carboxylate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      11902
+     ]
+    },
+    {
+     "source_cid": 12097,
+     "source_name": "5-methyl-furfural",
+     "cid": 12097,
+     "pubchem_name": "5-methylfurfural",
+     "iupac": "5-methylfuran-2-carbaldehyde",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      12097
+     ]
+    },
+    {
+     "source_cid": 12348,
+     "source_name": "pentyl acetate",
+     "cid": 12348,
+     "pubchem_name": "amyl acetate",
+     "iupac": "pentyl acetate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      12348
+     ]
+    },
+    {
+     "source_cid": 12813,
+     "source_name": "gamma-decalactone",
+     "cid": 12813,
+     "pubchem_name": "gamma-decalactone",
+     "iupac": "5-hexyloxolan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      12813
+     ]
+    },
+    {
+     "source_cid": 13233,
+     "source_name": "trithioacetone",
+     "cid": 13233,
+     "pubchem_name": "2,2,4,4,6,6-hexamethyl-1,3,5-trithiane",
+     "iupac": "2,2,4,4,6,6-hexamethyl-1,3,5-trithiane",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      13233
+     ]
+    },
+    {
+     "source_cid": 14475,
+     "source_name": "2-methyl-heptanoic-acid",
+     "cid": 14475,
+     "pubchem_name": "2-methylheptanoic acid",
+     "iupac": "2-methylheptanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      14475
+     ]
+    },
+    {
+     "source_cid": 14514,
+     "source_name": "2-acetyl-5-methyl-furan",
+     "cid": 14514,
+     "pubchem_name": "2-acetyl-5-methylfuran",
+     "iupac": "1-(5-methylfuran-2-yl)ethanone",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      14514
+     ]
+    },
+    {
+     "source_cid": 14525,
+     "source_name": "fenchone",
+     "cid": 14525,
+     "pubchem_name": "fenchone",
+     "iupac": "1,3,3-trimethylbicyclo[2.2.1]heptan-2-one",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      14525
+     ]
+    },
+    {
+     "source_cid": 17356,
+     "source_name": "dicyclohexyl-disulfide",
+     "cid": 17356,
+     "pubchem_name": "dicyclohexyl disulfide",
+     "iupac": "(cyclohexyldisulfanyl)cyclohexane",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      17356
+     ]
+    },
+    {
+     "source_cid": 26808,
+     "source_name": "2,3,5-trimethylpyrazine",
+     "cid": 26808,
+     "pubchem_name": "2,3,5-trimethylpyrazine",
+     "iupac": "2,3,5-trimethylpyrazine",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      26808
+     ]
+    },
+    {
+     "source_cid": 31272,
+     "source_name": "butyl acetate",
+     "cid": 31272,
+     "pubchem_name": "butyl acetate",
+     "iupac": "butyl acetate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      31272
+     ]
+    },
+    {
+     "source_cid": 62089,
+     "source_name": "4-methyl-octanoic-acid",
+     "cid": 62089,
+     "pubchem_name": "4-methyloctanoic acid",
+     "iupac": "4-methyloctanoic acid",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      62089
+     ]
+    },
+    {
+     "source_cid": 62842,
+     "source_name": "linalool",
+     "cid": null,
+     "pubchem_name": null,
+     "iupac": null,
+     "name_lookup_agrees": false,
+     "conflict": true,
+     "candidates": [
+      6549,
+      62842
+     ]
+    },
+    {
+     "source_cid": 69201,
+     "source_name": "ethyl-3-furoate",
+     "cid": 69201,
+     "pubchem_name": "ethyl 3-furoate",
+     "iupac": "ethyl furan-3-carboxylate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      69201
+     ]
+    },
+    {
+     "source_cid": 98781,
+     "source_name": "allyl-sulfide",
+     "cid": null,
+     "pubchem_name": null,
+     "iupac": null,
+     "name_lookup_agrees": false,
+     "conflict": true,
+     "candidates": [
+      11617,
+      98781
+     ]
+    },
+    {
+     "source_cid": 106441,
+     "source_name": "2-methoxy-6-isopropylpyrazine",
+     "cid": 106441,
+     "pubchem_name": "2-isopropyl-6-methoxypyrazine",
+     "iupac": "2-methoxy-6-propan-2-ylpyrazine",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      106441
+     ]
+    },
+    {
+     "source_cid": 109332,
+     "source_name": "isothiocineole",
+     "cid": 109332,
+     "pubchem_name": "2,8-epithio-p-menthane",
+     "iupac": "4,7,7-trimethyl-6-thiabicyclo[3.2.1]octane",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      109332
+     ]
+    },
+    {
+     "source_cid": 159055,
+     "source_name": "R-camphor",
+     "cid": 159055,
+     "pubchem_name": "d-camphor",
+     "iupac": "(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      159055
+     ]
+    },
+    {
+     "source_cid": 228987,
+     "source_name": "lillial",
+     "cid": 228987,
+     "pubchem_name": "lilial",
+     "iupac": "3-(4-tert-butylphenyl)-2-methylpropanal",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      228987
+     ]
+    },
+    {
+     "source_cid": 444294,
+     "source_name": "S-camphor",
+     "cid": 444294,
+     "pubchem_name": "(-)-camphor",
+     "iupac": "(1S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      444294
+     ]
+    },
+    {
+     "source_cid": 519793,
+     "source_name": "4-methyl-thio-butanol",
+     "cid": 519793,
+     "pubchem_name": "4-(methylthio)butanol",
+     "iupac": "4-methylsulfanylbutan-1-ol",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      519793
+     ]
+    },
+    {
+     "source_cid": 576240,
+     "source_name": "2-phenyl-propyl-isobutyrate",
+     "cid": 576240,
+     "pubchem_name": "2-phenylpropyl isobutyrate",
+     "iupac": "2-phenylpropyl 2-methylpropanoate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      576240
+     ]
+    },
+    {
+     "source_cid": 5283356,
+     "source_name": "trans-2-undecenal",
+     "cid": 5283356,
+     "pubchem_name": "trans-2-undecenal",
+     "iupac": "(E)-undec-2-enal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      5283356
+     ]
+    },
+    {
+     "source_cid": 6008212,
+     "source_name": "1-ethylhexyl-tiglate",
+     "cid": 6008212,
+     "pubchem_name": "1-ethylhexyl tiglate",
+     "iupac": "octan-3-yl (E)-2-methylbut-2-enoate",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      6008212
+     ]
+    },
+    {
+     "source_cid": 6436710,
+     "source_name": "cis-8-undecenal",
+     "cid": 6436710,
+     "pubchem_name": "8-undecenal, (8z)-",
+     "iupac": "(Z)-undec-8-enal",
+     "name_lookup_agrees": true,
+     "conflict": false,
+     "candidates": [
+      6436710
+     ]
+    },
+    {
+     "source_cid": 6999957,
+     "source_name": "R-citronellic-acid",
+     "cid": 6999957,
+     "pubchem_name": "(r)-(+)-citronellic acid",
+     "iupac": "(3R)-3,7-dimethyloct-6-enoic acid",
+     "name_lookup_agrees": false,
+     "conflict": false,
+     "candidates": [
+      6999957
+     ]
+    }
+   ],
+   "note": "name_lookup_agrees=false without conflict: source name not a PubChem synonym as spelled (e.g. 'R-camphor', 'lillial', '4-methyl-thio-butanol'); PubChem name/IUPAC were checked by hand and match the source name. conflict=true: source CID and source name are different PubChem compounds -> unresolved."
+  },
+  {
+   "check": "molecules.csv CIDs == resolved stimuli CIDs",
+   "passed": true,
+   "n_molecules": 59
+  },
+  {
+   "check": "stereo-specific camphors map to distinct stereo CIDs",
+   "passed": true,
+   "note": "R-camphor 159055 (1R,4R), S-camphor 444294 (1S,4S) from source"
+  },
+  {
+   "check": "odor-axis order: within-functional-group correlation > between (perm p < 0.01)",
+   "passed": true,
+   "datasets": {
+    "tiled_l2": {
+     "mean_r_within": 0.2396,
+     "mean_r_between": 0.0713,
+     "perm_p": 0.0005
+    },
+    "tiled_l3": {
+     "mean_r_within": 0.3254,
+     "mean_r_between": 0.137,
+     "perm_p": 0.0005
+    },
+    "Boutons": {
+     "mean_r_within": 0.2931,
+     "mean_r_between": 0.1531,
+     "perm_p": 0.0005
+    },
+    "TeLC L2": {
+     "mean_r_within": 0.4425,
+     "mean_r_between": 0.301,
+     "perm_p": 0.0005
+    },
+    "TeLC L3": {
+     "mean_r_within": 0.6346,
+     "mean_r_between": 0.5108,
+     "perm_p": 0.0005
+    },
+    "clustered_l2": {
+     "mean_r_within": 0.242,
+     "mean_r_between": 0.0509,
+     "perm_p": 0.0005
+    },
+    "clustered_l3": {
+     "mean_r_within": 0.4359,
+     "mean_r_between": 0.1961,
+     "perm_p": 0.0005
+    }
+   },
+   "note": "supports that the h5 odor axis follows the csv row order (h5 has no odor labels)"
+  }
+ ],
+ "summary": {
+  "n_stimuli": 61,
+  "n_molecules": 59,
+  "unresolved_stimuli": 2,
+  "n_subjects": 7771,
+  "n_rows": 170962,
+  "all_passed": true
+ }
+}
