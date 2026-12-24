@@ -30,6 +30,7 @@ have F/Br replaced by the word 'Yes' (kept verbatim). 613/621 stimuli resolved t
 Raw files are in raw/ verbatim; they contain the source's own mis-decoded citation text (e.g. 'GonzÃ¡lez'), repaired in subjects.csv. \
 Compound_info column 'OBPs' is the number of exact (non-censored) Ki values per compound and matches the archive for 620/621 rows (qc_report.json). Functional-group and VOC-source flag columns are left in the raw Compound_info.csv. \
 Not included: AlphaFold_Denovo_PDBs.zip (predicted structures, 8.5 MB, same Zenodo record). \
+subjects.accession is OBP_info's 'Accession number / ID' column as given (not altered): 352 of 368 non-blank values are protein accessions, but 13 are RefSeq mRNA (NM_) accessions, all Apis mellifera: AmelOBP10 NM_001040204, AmelOBP11 NM_001040226, AmelOBP13 NM_001040224, AmelOBP14 NM_001040223, AmelOBP15 ITB NM_001040208, AmelOBP15 RJB NM_001040208, AmelOBP16 NM_001040205, AmelOBP17 NM_001040207, AmelOBP18 NM_001040227, AmelOBP19 NM_001040209, AmelOBP21 NM_001040206, AmelOBP8 NM_001171044, AmelOBP9 NM_001040225 (no XM_ values); the other 3 are 2 PDB chain IDs (5NGH_A, 6QQ4_A) and 'ADP\u00c2\u00a076647' (source mis-encoding of ADP 76647). \
 Overlap: none with M2OR or DoOR (no OBPs there); ChEMBL has ~16 aphid OBP activities that may come from the same papers."""
 
 [raw]
@@ -40,7 +41,7 @@ Overlap: none with M2OR or DoOR (no OBPs there); ChEMBL has ~16 aphid OBP activi
 [processed]
 "molecules.csv" = "Resolved molecules (PubChem, offline bulk resolver)"
 "stimuli.csv" = "Stimulus (source row), CID, name, CAS (normalised), raw_CAS (if changed), source SMILES, molecular_formula, cid_via, cid_note"
-"subjects.csv" = "One row per binding protein: Subject (source name), protein_name, variant, target_type, species, accession (GenBank protein), uniprot, pdb, n_cysteines, assay, source_ref (DOI or URL; '|'-separated if several), source_date (ISO; '|'-separated), citation, sequence, sequence_mature, binding_table_header"
+"subjects.csv" = "One row per binding protein: Subject (source name), protein_name, variant, target_type, species, accession (GenBank/RefSeq accession as given by the source: mostly protein, 13 RefSeq mRNA; see extra), uniprot, pdb, n_cysteines, assay, source_ref (DOI or URL; '|'-separated if several), source_date (ISO; '|'-separated), citation, sequence, sequence_mature, binding_table_header"
 "physiology_1.csv" = "Long form, one row per non-empty source cell: Stimulus, Subject, ki_qualifier ('=' exact, '>' right-censored), ki_uM (value or lower bound, µM), raw_value (source text)"
 
 [code]
