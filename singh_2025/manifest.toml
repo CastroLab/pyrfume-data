@@ -1,0 +1,37 @@
+# Manifest for Singh et al., 2025: ScentAware-16 digital odor identification, per-item choice frequencies (Egypt, n=125)
+[source]
+doi = "10.1177/25424823251362132"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365445/"
+title = "Digital adaptation of odor identification test: Current knowledge, gaps, and initial insights from a DAC global cohort"
+authors = "J Singh, SA Moustafa, S Mondal, F Waheed, IB Meier, VA Narayan, M Rizig, M Salama"
+year = 2025
+tags = "human;identification;naturalProducts;academic"
+license = "CC-BY-NC-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC12365445/"
+license_class = "nc"
+terms = "This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License"
+accessed = 2026-12-23
+extra = """NON-COMMERCIAL LICENSE: the article (and so its Table 3) is CC-BY-NC-4.0 ("This article is distributed under the terms of the Creative Commons Attribution-NonCommercial 4.0 License"); license_class is nc (STANDARDS v1.1 §12); the data is a table of the article itself, and there is no data deposit. \
+Content: Table 3 only (per-item choice frequencies, %). Participant-level data are not public ("Data will be made available through the Alzheimer's Drug Discovery Initiative (ADDI) Workbench"). \
+Stimuli: the 16 ScentAware items (15 odors, peppermint twice for test-retest), delivered in inhaler tubes; per the paper "Odorants used are essential oils used without any dilution or diluted in mineral oil" — the per-item dilution is not reported, so no concentration/solvent columns. No CIDs (natural products), 16 unresolved stimuli. \
+Stimulus IDs 1-16 are the row order of Table 3 (the paper gives no item numbers or presentation order; distractor positions were randomized per session, so option order is not recorded). \
+Percentages are consistent with 124 responders (every value is a multiple of 1/124) although Table 1 reports 125 participants; the sum of correct proportions (8.565) does not exactly reproduce Table 1's mean score of 8.45. Both kept as released; see qc_report.json."""
+
+[raw]
+"PMC12365445.xml" = "JATS full text of the article from Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12365445/fullTextXML), unchanged; Table 3 (id table3-25424823251362132) is the data source"
+
+[processed]
+"stimuli.csv" = "16 ScentAware items: Stimulus (1-16, Table 3 row order), name (lowercase), raw_name, stimulus_type, repeated_item (True for the two peppermint items)"
+"behavior_1.csv" = "Long form, one row per item x answer option (80 rows): Stimulus, response_option (lowercase), raw_response_option, is_target, is_no_odor_option, response_pct_0_100 (percent of participants choosing the option)"
+
+[code]
+"main.py" = "Processing workflow: parses Table 3 from the JATS XML (offline, no PubChem)"
+"qc.py" = "QC checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.2"
+n_stimuli = 16
+n_molecules = 0
+n_rows = 80
+unresolved_stimuli = 16
+notes = "All 16 stimuli are essential-oil odor items without a CID"

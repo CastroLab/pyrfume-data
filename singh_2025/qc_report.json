@@ -1,0 +1,66 @@
+{
+ "all_checks_pass": true,
+ "archive": "singh_2025",
+ "checks": [
+  {
+   "check": "n_stimuli",
+   "detail": "16 items; paper: '15 different odors ... with a second odorant for peppermint to comprise a total of 16 odorants'",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "n_rows",
+   "detail": "80 rows = 16 items x (4 choices + 'No Odor Detected')",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "five_options_per_item",
+   "detail": "every item has 5 answer options",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "one_target_per_item",
+   "detail": "exactly one correct option and one 'No Odor Detected' option per item",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "row_sums_100",
+   "detail": "percentages sum to 100 per item within rounding; max |sum-100| = 0.01",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "range_0_100",
+   "detail": "min 2.42, max 76.61",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "denominator_124",
+   "detail": "every percentage x 124 / 100 is within 0.006 of an integer (Table 1 reports 125 participants)",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "mean_score_vs_table1",
+   "detail": "sum of correct-answer proportions = 8.565; Table 1 'Olfactory Score (ScentAware-16) 8.45 \u00b1 3.02'; difference unexplained by the paper, data kept as released",
+   "kind": "observation",
+   "pass": false
+  },
+  {
+   "check": "spot_check_table3",
+   "detail": "7 cells compared with Table 3 as rendered on PMC: {(1, 'banana'): 39.52, (3, 'garlic'): 76.61, (7, 'coffee'): 66.94, (9, 'rose'): 70.97, (12, 'wood'): 31.45, (15, 'leather'): 41.94, (16, 'glue'): 19.35}",
+   "kind": "check",
+   "pass": true
+  },
+  {
+   "check": "peppermint_retest_pair",
+   "detail": "peppermint items [8, 11], correct [62.1, 70.97] %",
+   "kind": "check",
+   "pass": true
+  }
+ ]
+}

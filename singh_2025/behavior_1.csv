@@ -1,0 +1,81 @@
+Stimulus,response_option,raw_response_option,is_target,is_no_odor_option,response_pct_0_100
+1,banana,Banana,True,False,39.52
+1,coconut,Coconut,False,False,20.16
+1,cherry,Cherry,False,False,14.52
+1,peanut,Peanut,False,False,10.48
+1,no odor detected,No Odor Detected,False,True,15.32
+2,peach,Peach,False,False,4.84
+2,lemon,Lemon,True,False,55.65
+2,orange,Orange,False,False,28.23
+2,apple,Apple,False,False,4.84
+2,no odor detected,No Odor Detected,False,True,6.45
+3,garlic,Garlic,True,False,76.61
+3,onion,Onion,False,False,9.68
+3,carrot,Carrot,False,False,3.23
+3,vinegar,Vinegar,False,False,4.03
+3,no odor detected,No Odor Detected,False,True,6.45
+4,cinnamon,Cinnamon,True,False,74.19
+4,vanilla,Vanilla,False,False,7.26
+4,honey,Honey,False,False,2.42
+4,chocolate,Chocolate,False,False,3.23
+4,no odor detected,No Odor Detected,False,True,12.9
+5,eucalyptus,Eucalyptus,True,False,39.52
+5,orange,Orange,False,False,28.23
+5,onion,Onion,False,False,15.32
+5,apple,Apple,False,False,7.26
+5,no odor detected,No Odor Detected,False,True,9.68
+6,lemon,Lemon,False,False,31.45
+6,strawberry,Strawberry,False,False,4.84
+6,pineapple,Pineapple,False,False,4.84
+6,orange,Orange,True,False,50.81
+6,no odor detected,No Odor Detected,False,True,8.06
+7,smoke,Smoke,False,False,8.06
+7,wood,Wood,False,False,7.26
+7,coffee,Coffee,True,False,66.94
+7,cigarette,Cigarette,False,False,7.26
+7,no odor detected,No Odor Detected,False,True,10.48
+8,eucalyptus,Eucalyptus,False,False,10.48
+8,peppermint,Peppermint,True,False,62.1
+8,cinnamon,Cinnamon,False,False,11.29
+8,orange,Orange,False,False,5.65
+8,no odor detected,No Odor Detected,False,True,10.48
+9,cookie,Cookie,False,False,2.42
+9,alcohol,Alcohol,False,False,4.84
+9,rose,Rose,True,False,70.97
+9,chamomile,Chamomile,False,False,12.1
+9,no odor detected,No Odor Detected,False,True,9.68
+10,onion,Onion,False,False,6.45
+10,vinegar,Vinegar,False,False,11.29
+10,mustard,Mustard,False,False,8.06
+10,cloves,Cloves,True,False,66.94
+10,no odor detected,No Odor Detected,False,True,7.26
+11,peppermint,Peppermint,True,False,70.97
+11,cloves,Cloves,False,False,4.03
+11,eucalyptus,Eucalyptus,False,False,12.9
+11,vinegar,Vinegar,False,False,4.03
+11,no odor detected,No Odor Detected,False,True,8.06
+12,coffee,Coffee,False,False,8.06
+12,cigarette,Cigarette,False,False,25.81
+12,smoke,Smoke,True,False,26.61
+12,wood,Wood,False,False,31.45
+12,no odor detected,No Odor Detected,False,True,8.06
+13,coffee,Coffee,False,False,9.68
+13,cigarette,Cigarette,False,False,27.42
+13,smoke,Smoke,False,False,5.65
+13,wood,Wood,True,False,46.77
+13,no odor detected,No Odor Detected,False,True,10.48
+14,lemon,Lemon,False,False,10.48
+14,strawberry,Strawberry,False,False,31.45
+14,pineapple,Pineapple,True,False,40.32
+14,orange,Orange,False,False,8.06
+14,no odor detected,No Odor Detected,False,True,9.68
+15,leather,Leather,False,False,41.94
+15,lavender,Lavender,True,False,31.45
+15,smoke,Smoke,False,False,7.26
+15,rose,Rose,False,False,8.06
+15,no odor detected,No Odor Detected,False,True,11.29
+16,leather,Leather,True,False,37.1
+16,glue,Glue,False,False,19.35
+16,smoke,Smoke,False,False,9.68
+16,grass,Grass,False,False,23.39
+16,no odor detected,No Odor Detected,False,True,10.48
