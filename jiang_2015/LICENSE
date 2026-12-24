@@ -1,0 +1,42 @@
+Terms for the data in this archive (jiang_2015)
+================================================
+
+Data: NCBI Gene Expression Omnibus (GEO) series GSE59324, submitted by H Matsunami and Y Jiang
+(Duke University), public on 2015-08-24. Files: GSE59324_RAW.tar (supplementary count tables)
+and GSE59324_family.soft.gz (GEO sample metadata), downloaded 2026-12-23 from
+https://ftp.ncbi.nlm.nih.gov/geo/series/GSE59nnn/GSE59324/ .
+
+GEO terms ("GEO Disclaimer", https://www.ncbi.nlm.nih.gov/geo/info/disclaimer.html,
+page "Last modified: July 16, 2024"). Exact sentences verified (see note below):
+
+  "NCBI places no restrictions on the use or distribution of the GEO data"
+
+  "The GEO database is designed to provide and encourage access within the scientific community"
+
+  (Copyright Status) "Unless otherwise stated, documents and files on NCBI Web servers may be
+  freely downloaded and reproduced."
+
+The same page states (paraphrased; exact wording not verified, see note) that some submitters may
+claim patent, copyright, or other intellectual property rights in all or a portion of the data
+they have submitted, and that NCBI is not in a position to assess the validity of such claims and
+therefore cannot provide comment or unrestricted permission concerning use, copying, or
+distribution of the information contained in GEO. The GSE59324 record states no submitter
+restriction.
+
+NCBI FTP server banner (https://ftp.ncbi.nlm.nih.gov/README.ftp, the server these files were
+downloaded from; sha256 ac6a8fc1098fac0e0f73ce1e5379427d2ec286c24f1c5190aa73c9fdad60e5e6):
+
+  "NOTE: ALL DATA HERE IS PUBLIC, NON-SENSITIVE, UNRESTRICTED SCIENTIFIC DATA SHARING AMONG
+  SCIENTIFIC COMMUNITIES. THESE SERVERS ARE INTENTIONALLY PUBLIC."
+
+Note on verification: www.ncbi.nlm.nih.gov served a bot challenge to this pipeline on 2026-12-23.
+The disclaimer wording was checked through a web search (exact-phrase match for the first quoted
+sentence on the disclaimer page) and through a public mirror of the page
+(git.lsit.ucsb.edu/publicdata/nih-gov, commit dated 2025-03-17) read by a summarising fetch tool.
+A reviewer should open the disclaimer URL and confirm the quoted text.
+
+The article (Jiang Y, Gong NN, Hu XS, Ni MJ, Pasi R, Matsunami H. Molecular profiling of activated
+olfactory neurons identifies odorant receptors for odors in vivo. Nat Neurosci 18:1446-1454, 2015,
+doi:10.1038/nn.4104) is NOT openly licensed (NIH author manuscript PMC4583814, academic-use /
+text-and-data-mining terms). No article text, figure or supplementary file is included here; only
+the GEO deposit is redistributed. Please cite the article when using these data.

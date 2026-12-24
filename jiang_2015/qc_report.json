@@ -1,0 +1,303 @@
+{
+ "checks": [
+  {
+   "archive": 23,
+   "check": "samples total = 23 (GEO GSE59324)",
+   "pass": true,
+   "source": 23
+  },
+  {
+   "archive": {
+    "acetophenone_100pct": 3,
+    "acetophenone_1pct": 3,
+    "control_water": 9,
+    "tmt_100pct": 4,
+    "tmt_1pct": 4
+   },
+   "check": "samples per stimulus",
+   "paper": "Results: acetophenone 'Three pairs of mice ... for each pS6-IP RNA-Seq experiment' (100% and 1%); TMT 'n = 4 pairs'. GEO: 5 acetophenone-series controls (litter 3 control shared by its 100% and 1% littermates) + 4 TMT-series controls = 9.",
+   "pass": true
+  },
+  {
+   "check": "every litter has exactly one control",
+   "litters": {
+    "acetophenone_litter1": [
+     "acetophenone_100pct",
+     "control_water"
+    ],
+    "acetophenone_litter2": [
+     "acetophenone_100pct",
+     "control_water"
+    ],
+    "acetophenone_litter3": [
+     "acetophenone_100pct",
+     "acetophenone_1pct",
+     "control_water"
+    ],
+    "acetophenone_litter4": [
+     "acetophenone_1pct",
+     "control_water"
+    ],
+    "acetophenone_litter5": [
+     "acetophenone_1pct",
+     "control_water"
+    ],
+    "tmt_litter1": [
+     "control_water",
+     "tmt_100pct",
+     "tmt_1pct"
+    ],
+    "tmt_litter2": [
+     "control_water",
+     "tmt_100pct",
+     "tmt_1pct"
+    ],
+    "tmt_litter3": [
+     "control_water",
+     "tmt_100pct",
+     "tmt_1pct"
+    ],
+    "tmt_litter4": [
+     "control_water",
+     "tmt_100pct",
+     "tmt_1pct"
+    ]
+   },
+   "pass": true
+  },
+  {
+   "archive": 1122,
+   "check": "OR genes = 1122",
+   "paper": "Results: 75 ORs enriched (p<0.05) + 1047 ORs not enriched by 100% acetophenone = 1122",
+   "pass": true
+  },
+  {
+   "archive": 15,
+   "check": "TAAR genes",
+   "pass": true
+  },
+  {
+   "archive": 26151,
+   "check": "rows = samples x subjects",
+   "expected": 26151,
+   "pass": true
+  },
+  {
+   "check": "no duplicate (sample, Subject)",
+   "pass": true
+  },
+  {
+   "check": "read_count >= read_count_unique >= 0 (cumulative iterations)",
+   "n_fractional": 7174,
+   "pass": true,
+   "read_count_max": 1019.0
+  },
+  {
+   "check": "10 random rows equal raw GEO values (byte-exact text)",
+   "pass": true,
+   "rows": [
+    {
+     "Subject": "Olfr862",
+     "archive": [
+      "0",
+      "0"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "0",
+      "0"
+     ],
+     "sample": "GSM1612028"
+    },
+    {
+     "Subject": "Olfr1044",
+     "archive": [
+      "0",
+      "0"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "0",
+      "0"
+     ],
+     "sample": "GSM1435031"
+    },
+    {
+     "Subject": "Olfr1097",
+     "archive": [
+      "0",
+      "0"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "0",
+      "0"
+     ],
+     "sample": "GSM1612025"
+    },
+    {
+     "Subject": "Olfr530",
+     "archive": [
+      "5",
+      "13.9416083675338"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "5",
+      "13.9416083675338"
+     ],
+     "sample": "GSM1435027"
+    },
+    {
+     "Subject": "Olfr394",
+     "archive": [
+      "3",
+      "6.89150426840345"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "3",
+      "6.89150426840345"
+     ],
+     "sample": "GSM1612018"
+    },
+    {
+     "Subject": "Olfr389",
+     "archive": [
+      "1",
+      "1.10706300811712"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "1",
+      "1.10706300811712"
+     ],
+     "sample": "GSM1435030"
+    },
+    {
+     "Subject": "Olfr1325",
+     "archive": [
+      "0",
+      "0"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "0",
+      "0"
+     ],
+     "sample": "GSM1435032"
+    },
+    {
+     "Subject": "Olfr316",
+     "archive": [
+      "3",
+      "12.8221486746918"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "3",
+      "12.8221486746918"
+     ],
+     "sample": "GSM1435031"
+    },
+    {
+     "Subject": "Olfr397",
+     "archive": [
+      "62",
+      "70.90011094046"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "62",
+      "70.90011094046"
+     ],
+     "sample": "GSM1435023"
+    },
+    {
+     "Subject": "Olfr455",
+     "archive": [
+      "15",
+      "15"
+     ],
+     "match": true,
+     "raw_col1_col20": [
+      "15",
+      "15"
+     ],
+     "sample": "GSM1435031"
+    }
+   ]
+  },
+  {
+   "check": "all rows equal raw GEO values",
+   "pass": true
+  },
+  {
+   "check": "Olfr160 read_count higher in 100% acetophenone than littermate control in every pair",
+   "paper": "Olfr160 (M72) significantly enriched by 100% acetophenone (Fig. 2c,d)",
+   "pass": true,
+   "per_litter": {
+    "acetophenone_litter1": {
+     "acetophenone_100pct": "15",
+     "control_water": "11"
+    },
+    "acetophenone_litter2": {
+     "acetophenone_100pct": "143",
+     "control_water": "0"
+    },
+    "acetophenone_litter3": {
+     "acetophenone_100pct": "63",
+     "acetophenone_1pct": "19",
+     "control_water": "6"
+    },
+    "acetophenone_litter4": {
+     "acetophenone_1pct": "15",
+     "control_water": "9"
+    },
+    "acetophenone_litter5": {
+     "acetophenone_1pct": "18",
+     "control_water": "3"
+    }
+   }
+  },
+  {
+   "check": "CIDs (all 2) by name/structure; same CIDs as hu_2020 for the same names",
+   "cids": [
+    {
+     "cid": "7410",
+     "found": true,
+     "name": "acetophenone",
+     "smiles": "CC(=O)C1=CC=CC=C1",
+     "smiles_ok": true
+    },
+    {
+     "cid": "263626",
+     "found": true,
+     "name": "2,5-dihydro-2,4,5-trimethylthiazoline",
+     "smiles": "CC1C(SC(=N1)C)C",
+     "smiles_ok": true
+    }
+   ],
+   "note": "TMT: the source name is a PubChem synonym of CID 263626 only (2-thiazoline). The fox-odor 'TMT' is often the 3-thiazoline (CAS 60633-24-1, CID 181287); the source gives no CAS or structure to decide. Flagged for reviewer.",
+   "pass": true
+  },
+  {
+   "check": "stimuli: 5, unresolved 1 (water control)",
+   "pass": true
+  },
+  {
+   "check": "M2OR rows with DOI 10.1038/nn.4104",
+   "m2or_file": "M2OR_20230428.csv",
+   "m2or_rows": 0,
+   "pass": true
+  }
+ ],
+ "summary": {
+  "all_pass": true,
+  "n_molecules": 2,
+  "n_rows_physiology_1": 26151,
+  "n_samples": 23,
+  "n_stimuli": 5,
+  "n_subjects": 1137
+ }
+}

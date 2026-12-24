@@ -1,0 +1,514 @@
+{
+ "archive": "oliferenko_2013",
+ "generated_by": "independent regex re-parse of PMC3765160.1.xml (not main.py's parser) plus manual CID review",
+ "date": "2026-12-23",
+ "n_stimuli": 94,
+ "n_molecules": 38,
+ "n_resolved_stimuli": 38,
+ "n_unresolved_stimuli": 56,
+ "unresolved_reasons": {
+  "named_not_in_pubchem_synonyms": 33,
+  "table5_code_only_structure_in_figure": 23
+ },
+ "n_measurement_rows": 109,
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "n_stimuli Table1",
+   "paper": "43 carboxamides + DEET = 44 (Table 1 title)",
+   "archive": "44",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "n_stimuli Table2",
+   "paper": "27 assorted compounds (Table 2 title)",
+   "archive": "27",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "n_stimuli Table5",
+   "paper": "27 of 36 hit-expansion compounds tested (Results); Table 5 lists 23 codes",
+   "archive": "23",
+   "note": "Text says 27 tested but Table 5 prints 23 rows (X3, X6, X13, X22 absent); archive follows the table",
+   "pass": true
+  },
+  {
+   "check": "n_rows behavior_1",
+   "paper": "71 compounds in Tables 1-2",
+   "archive": "71",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "n_rows behavior_2",
+   "paper": "23 rows in Table 5",
+   "archive": "23",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "n_rows behavior_3",
+   "paper": "15 rows in Table 4",
+   "archive": "15",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "subjects",
+   "paper": "5 volunteers; values are averaged across them, no per-subject data",
+   "archive": "no subjects.csv",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 NR4",
+   "paper": "methyl salicylate obs=0.312 pred=0.278",
+   "archive": "obs=0.312 pred=0.278",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 5v",
+   "paper": "N-ethyl-2-methyl-N-(2-methyl-2-propenyl)benzamide obs=0.145 pred=0.093",
+   "archive": "obs=0.145 pred=0.093",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 NR6",
+   "paper": "benzyl benzoate obs=0.023 pred=0.071",
+   "archive": "obs=0.023 pred=0.071",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 YF20",
+   "paper": "2-phenoxyethanol obs=0.563 pred=0.578",
+   "archive": "obs=0.563 pred=0.578",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 5w",
+   "paper": "N-ethyl-2-methyl-N-phenylbenzamide obs=5.160 pred=7.012",
+   "archive": "obs=5.16 pred=7.012",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 YF39",
+   "paper": "(2-iodophenyl)methanol obs=0.070 pred=0.066",
+   "archive": "obs=0.07 pred=0.066",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 YF12",
+   "paper": "2-ethyl-1-hexanol obs=1.875 pred=1.351",
+   "archive": "obs=1.875 pred=1.351",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_1 5d'",
+   "paper": "N-ethyl-N,3-diphenyl-2-propenamide obs=20.250 pred=24.890",
+   "archive": "obs=20.25 pred=24.89",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_2 X25",
+   "paper": "glide=- pred=0.198 obs=1.87",
+   "archive": "glide= pred=0.198 obs=1.87 censored=False",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_2 X1",
+   "paper": "glide=-9.109 pred=0.307 obs=>2.5a",
+   "archive": "glide=-9.109 pred=0.307 obs=2.5 censored=True",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_2 X26",
+   "paper": "glide=- pred=0.010 obs=>2.5",
+   "archive": "glide= pred=0.01 obs=2.5 censored=True",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_2 X9",
+   "paper": "glide=-8.106 pred=0.182 obs=>2.5",
+   "archive": "glide=-8.106 pred=0.182 obs=2.5 censored=True",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_2 X18",
+   "paper": "glide=- pred=0.219 obs=>2.5",
+   "archive": "glide= pred=0.219 obs=2.5 censored=True",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_2 X20",
+   "paper": "glide=-7.666 pred=- obs=>2.5",
+   "archive": "glide=-7.666 pred= obs=2.5 censored=True",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_3 5m",
+   "paper": "obs=0.172 glide=-7.203",
+   "archive": "obs=0.172 glide=-7.203",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_3 5i'",
+   "paper": "obs=20.500 glide=-8.334",
+   "archive": "obs=20.5 glide=-8.334",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_3 YF24",
+   "paper": "obs=0.039 glide=-8.491",
+   "archive": "obs=0.039 glide=-8.491",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_3 YF25",
+   "paper": "obs=0.078 glide=-8.210",
+   "archive": "obs=0.078 glide=-8.21",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "behavior_3 C40",
+   "paper": "obs=25.00 glide=-8.367",
+   "archive": "obs=25.0 glide=-8.367",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "stimuli DEET",
+   "paper": "N,N-diethyl-3-methylbenzamide",
+   "archive": "N,N-diethyl-3-methylbenzamide",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "stimuli 5x",
+   "paper": "N-butyl-N-ethyl-3-methyl-2-butenamide",
+   "archive": "N-butyl-N-ethyl-3-methyl-2-butenamide",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "stimuli 5u",
+   "paper": "(E)-2-methyl-N,N-di-2-propenyl-2-pentenamide",
+   "archive": "(E)-2-methyl-N,N-di-2-propenyl-2-pentenamide",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "stimuli X15",
+   "paper": "(Table 5 code only)",
+   "archive": "",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "stimuli NR9",
+   "paper": "2-nonanol",
+   "archive": "2-nonanol",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "CID 5b",
+   "paper": "N-butyl-N-ethylhexanamide",
+   "archive": "CID 20081710 N-butyl-N-ethylhexanamide CCCCCC(=O)N(CC)CCCC",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5c",
+   "paper": "N,N-diallylhexanamide",
+   "archive": "CID 3546331 N,N-bis(prop-2-enyl)hexanamide CCCCCC(=O)N(CC=C)CC=C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5g",
+   "paper": "N-butyl-N-ethyl-2-methylpentanamide",
+   "archive": "CID 44890675 N-butyl-N-ethyl-2-methylpentanamide CCCCN(CC)C(=O)C(C)CCC",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5i",
+   "paper": "N-butyl-N,2-diethylbutanamide",
+   "archive": "CID 3634955 N-butyl-N,2-diethylbutanamide CCCCN(CC)C(=O)C(CC)CC",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5l",
+   "paper": "N,N-diisobutyl-3-methylbutanamide",
+   "archive": "CID 233656 3-methyl-N,N-bis(2-methylpropyl)butanamide CC(C)CC(=O)N(CC(C)C)CC(C)C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5f",
+   "paper": "N-ethyl-N-phenylhexanamide",
+   "archive": "CID 4563563 N-ethyl-N-phenylhexanamide CCCCCC(=O)N(CC)C1=CC=CC=C1",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5m",
+   "paper": "N-cyclohexyl-N-ethyl-3-methylbutanamide",
+   "archive": "CID 670174 N-cyclohexyl-N-ethyl-3-methylbutanamide CCN(C1CCCCC1)C(=O)CC(C)C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5w",
+   "paper": "N-ethyl-2-methyl-N-phenylbenzamide",
+   "archive": "CID 3266792 N-ethyl-2-methyl-N-phenylbenzamide CCN(C1=CC=CC=C1)C(=O)C2=CC=CC=C2C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID 5d",
+   "paper": "Hexahydro-1-(1-oxohexyl)-1H-azepine",
+   "archive": "CID 246832 1-(azepan-1-yl)hexan-1-one CCCCCC(=O)N1CCCCCC1",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID C40",
+   "paper": "4-methyl-N-phenylbenzamide",
+   "archive": "CID 730569 4-methyl-N-phenylbenzamide CC1=CC=C(C=C1)C(=O)NC2=CC=CC=C2",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID C41",
+   "paper": "2-methyl-N-phenylbenzamide",
+   "archive": "CID 23466 2-methyl-N-phenylbenzamide CC1=CC=CC=C1C(=O)NC2=CC=CC=C2",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID DEET",
+   "paper": "N,N-diethyl-3-methylbenzamide",
+   "archive": "CID 4284 N,N-diethyl-3-methylbenzamide CCN(CC)C(=O)C1=CC=CC(=C1)C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF4",
+   "paper": "dibutyl fumarate",
+   "archive": "CID 5271570 dibutyl (E)-but-2-enedioate CCCCOC(=O)/C=C/C(=O)OCCCC",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF6",
+   "paper": "2-hydroxyethyl 2-hydroxybenzoate",
+   "archive": "CID 6880 2-hydroxyethyl 2-hydroxybenzoate C1=CC=C(C(=C1)C(=O)OCCO)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF7",
+   "paper": "2-chlorophenethyl alcohol",
+   "archive": "CID 88266 2-(2-chlorophenyl)ethanol C1=CC=C(C(=C1)CCO)Cl",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF8",
+   "paper": "2-bromophenethyl alcohol",
+   "archive": "CID 2734089 2-(2-bromophenyl)ethanol C1=CC=C(C(=C1)CCO)Br",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF12",
+   "paper": "2-ethyl-1-hexanol",
+   "archive": "CID 7720 2-ethylhexan-1-ol CCCCC(CC)CO",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF15",
+   "paper": "2-anilinoethanol",
+   "archive": "CID 31235 2-anilinoethanol C1=CC=C(C=C1)NCCO",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF16",
+   "paper": "3-phenyl-1-propanol",
+   "archive": "CID 31234 3-phenylpropan-1-ol C1=CC=C(C=C1)CCCO",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF18",
+   "paper": "1,2-pentanediol",
+   "archive": "CID 93000 pentane-1,2-diol CCCC(CO)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF19",
+   "paper": "1,2,3,4-tetrahydro-1-naphthol",
+   "archive": "CID 10723 1,2,3,4-tetrahydronaphthalen-1-ol C1CC(C2=CC=CC=C2C1)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF20",
+   "paper": "2-phenoxyethanol",
+   "archive": "CID 31236 2-phenoxyethanol C1=CC=C(C=C1)OCCO",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF21",
+   "paper": "2-(N-ethylanilino)-ethanol",
+   "archive": "CID 62338 2-(N-ethylanilino)ethanol CCN(CCO)C1=CC=CC=C1",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF22",
+   "paper": "2-(p-chlorophenoxy)-ethanol",
+   "archive": "CID 15907 2-(4-chlorophenoxy)ethanol C1=CC(=CC=C1OCCO)Cl",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF23",
+   "paper": "2-cyclohexyl-cyclohexanol",
+   "archive": "CID 94327 2-cyclohexylcyclohexan-1-ol C1CCC(CC1)C2CCCCC2O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF24",
+   "paper": "2-phenyl-cyclohexanol",
+   "archive": "CID 15046 2-phenylcyclohexan-1-ol C1CCC(C(C1)C2=CC=CC=C2)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF25",
+   "paper": "1,2,3,4-tetrahydro-2-naphthol",
+   "archive": "CID 10747 1,2,3,4-tetrahydronaphthalen-2-ol C1CC2=CC=CC=C2CC1O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF27",
+   "paper": "2-(2-bromophenyl)-1,3-dioxolane",
+   "archive": "CID 553534 2-(2-bromophenyl)-1,3-dioxolane C1COC(O1)C2=CC=CC=C2Br",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID YF39",
+   "paper": "(2-iodophenyl)methanol",
+   "archive": "CID 107629 (2-iodophenyl)methanol C1=CC=C(C(=C1)CO)I",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR1",
+   "paper": "2-nonanone",
+   "archive": "CID 13187 nonan-2-one CCCCCCCC(=O)C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR2",
+   "paper": "2-undecanone",
+   "archive": "CID 8163 undecan-2-one CCCCCCCCCC(=O)C",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR3",
+   "paper": "valencene",
+   "archive": "CID 9855795 (3R,4aS,5R)-4a,5-dimethyl-3-prop-1-en-2-yl-2,3,4,5,6,7-hexahydro-1H-naphthalene C[C@@H]1CCC=C2[C@]1(C[C@@H](CC2)C(=C)C)C",
+   "note": "manual review: PubChem structure matches the printed name; PubChem record is (+)-valencene (stereo-specific), the only CID carrying the synonym 'valencene'; paper gives no stereo",
+   "pass": true
+  },
+  {
+   "check": "CID NR4",
+   "paper": "methyl salicylate",
+   "archive": "CID 4133 methyl 2-hydroxybenzoate COC(=O)C1=CC=CC=C1O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR5",
+   "paper": "carvacrol",
+   "archive": "CID 10364 2-methyl-5-propan-2-ylphenol CC1=C(C=C(C=C1)C(C)C)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR6",
+   "paper": "benzyl benzoate",
+   "archive": "CID 2345 benzyl benzoate C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR7",
+   "paper": "thymol",
+   "archive": "CID 6989 5-methyl-2-propan-2-ylphenol CC1=CC(=C(C=C1)C(C)C)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR8",
+   "paper": "carvacrol methyl ether",
+   "archive": "CID 80790 2-methoxy-1-methyl-4-propan-2-ylbenzene CC1=C(C=C(C=C1)C(C)C)OC",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "CID NR9",
+   "paper": "2-nonanol",
+   "archive": "CID 12367 nonan-2-ol CCCCCCCC(C)O",
+   "note": "manual review: PubChem structure matches the printed name",
+   "pass": true
+  },
+  {
+   "check": "range behavior_1 MEDobs",
+   "paper": "0.013 (NR5 carvacrol) .. 25.000 (C39-C43)",
+   "archive": "(np.float64(0.013), np.float64(25.0))",
+   "note": "",
+   "pass": true
+  },
+  {
+   "check": "range behavior_2 MEDobs",
+   "paper": "0.039 (X23) .. >2.5 (highest dose)",
+   "archive": "(np.float64(0.039), np.float64(2.5))",
+   "note": "",
+   "pass": true
+  }
+ ]
+}

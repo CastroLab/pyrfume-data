@@ -1,0 +1,41 @@
+# Manifest for Baiocchi et al., 2020: prenol (20 mM) chemotaxis of 66 C. elegans wild isolates (CeNDR)
+[source]
+doi = "10.1534/genetics.120.303280"
+url = "https://doi.org/10.25386/genetics.12616691"
+title = "Signaling by AWC Olfactory Neurons Is Necessary for Caenorhabditis elegans' Response to Prenol, an Odor Associated with Nematode-Infected Insects"
+authors = "T Baiocchi, K Anesko, N Mercado, H Park, K Kin, B Strickhouser-Monzon, P Robles, C Bowman, H Wang, PW Sternberg, AR Dillman"
+year = 2020
+tags = "celegans;behavior;academic"
+license = "CC-BY-4.0"
+license_url = "https://api.figshare.com/v2/articles/12616691"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Journal: Genetics 216(1):145-157 (PMC7463287). Supplement item 'Supplemental Material for Baiocchi et al., 2020' on GSA Figshare, license field 'CC BY 4.0' (https://creativecommons.org/licenses/by/4.0/); the article itself states: 'This is an open-access article distributed under the terms of the Creative Commons Attribution 4.0 International License'. \
+Data: mean quadrant chemotaxis index (QCI) to 20 mM prenol (3-methyl-2-buten-1-ol, CAS 556-82-1) for the 66 C. elegans wild isolates of Figure 3A, from Table S25 sheet 'Key and Reference'. 6 cm quadrant assay (Margie et al. 2013): 1 ul of 20 mM prenol in 0.5 M aqueous sodium azide on two opposite quadrants, 1 ul 0.5 M sodium azide (control) on the other two, ~200 washed young adults, 1 h at room temperature, plate kept only if >=50 worms entered a quadrant. QCI as in Margie et al. 2013 / Figure S3E (worms in odor quadrants minus worms in control quadrants, over worms in all quadrants), range -1..1. Each value is the mean of biological replicates (3 experiments x 3 technical plates for most strains; the divergent set had 6 experiments, normalised to 3 in Figure 3) - per-replicate values and SDs are not released (figure only). \
+The per-gene sheets of Table S25 repeat these 66 means grouped by REF/ALT genotype and are not new data; main.py checks that all 6909 strain/value pairs in them equal the Key values. S25 'Sheet1' (two unlabeled strain lists, one entry 'ECA369' not among the tested strains, likely ECA396) is unused. \
+subjects.csv cendr_panel comes from Table S21 (divergent_set 12, mapping_set_1 33, alternative_strains 8); 13 tested strains are not listed in S21 and have a blank panel. \
+Not included: mutant, neuron-ablation, rescue and IAA comparisons (Figures 2, 4-6, S1, S9-S14, S20, S22-S24) exist only as figure images; the dose-response in the 10 cm assay (Figure 1, S4) likewise. Other supplementary tables (S2, S6-S8, S18, S19) are gene/variant lists with no odor-response values."""
+
+[raw]
+"S25_phenotype_by_genotype.xlsx" = { description = "Table S25 'Phenotype by Genotype evaluations (list) for Moderate and High impact variants within dcap-2, clec-39, dod-17 and rsd-2', exactly as downloaded from Figshare (md5 acb01b339eff3d4786b14e54dbee8eca matches the Figshare API)", url = "https://ndownloader.figshare.com/files/23715683", sha256 = "a882769fcc2c18a2de62ca972fa32ada43b7f6b2e63cdb01d673df9786618c0a", size_bytes = 1772139 }
+"S21_resources_summary.xlsx" = { description = "Table S21 'Resources summary' (strains, sources, CeNDR panels), exactly as downloaded from Figshare (md5 d942b409dd904c7f48f0ee692b2e0634)", url = "https://ndownloader.figshare.com/files/23715665", sha256 = "e5d7cef4368c4c1c33259666caa10da8b627b02d0ef8208ded8fbc8bfec310a5", size_bytes = 38910 }
+"PMC7463287.1.xml" = { description = "JATS XML of the article from PMC Open Access (license statement in <permissions>; methods)", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC7463287.1/PMC7463287.1.xml", sha256 = "2ed95e00813d77b61b62848560876f52b3e8db8b9de59cccf415fe29260dc23b", size_bytes = 176189 }
+"figshare_12616691.json" = { description = "Figshare API record of the supplement (license, file list, md5 checksums)", url = "https://api.figshare.com/v2/articles/12616691", sha256 = "e8a4794899a4829c1672765398fc02a35d6e26248776639a6c317eef9d049384", size_bytes = 14061 }
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, via the offline bulk resolver): prenol"
+"stimuli.csv" = "One stimulus, prenol_20mM: CID, name, CAS, concentration_mM, solvent (water) and additive (0.5 M sodium azide)"
+"subjects.csv" = "66 C. elegans wild isolates (CeNDR strain names as given): species, strain_type, strain_source, cendr_panel (from Table S21; blank if not listed)"
+"behavior_1.csv" = "Long form, one row per strain: Stimulus, Subject, qci_mean_neg1_pos1 (mean quadrant chemotaxis index, -1..1)"
+
+[code]
+"main.py" = "Processing workflow: raw xlsx -> processed CSVs (offline)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (CAS confirmed by name)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 1
+n_molecules = 1
+n_rows = 66
+unresolved_stimuli = 0
+notes = "66 strains as in the paper (Figure 3A); top strain JU1242 0.943 as stated in the text; see qc_report.json"

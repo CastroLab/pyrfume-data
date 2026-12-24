@@ -1,0 +1,555 @@
+{
+ "archive": "yang_2026",
+ "checks": [
+  {
+   "check": "n molecules (README: 8,892 unique SMILES)",
+   "expected": 8892,
+   "observed": 8892,
+   "pass": true
+  },
+  {
+   "check": "n source records (README: 23,247)",
+   "expected": 23247,
+   "observed": 23247,
+   "pass": true
+  },
+  {
+   "check": "train/test split (README: 7,114 / 1,778)",
+   "expected": {
+    "train": 7114,
+    "test": 1778
+   },
+   "observed": {
+    "train": 7114,
+    "test": 1778
+   },
+   "pass": true
+  },
+  {
+   "check": "positive label counts (data dictionary)",
+   "expected": {
+    "green&herbal": 2809,
+    "fruity&vegetable": 1711,
+    "floral": 1619,
+    "odorless": 1359,
+    "pungent&disagreeable": 1306,
+    "sweety&gourmand": 1300,
+    "woody&mossy": 1091,
+    "spice": 662,
+    "resinous&balsamic": 515,
+    "animalic&ambery": 442,
+    "nutty": 327,
+    "cooked": 301
+   },
+   "observed": {
+    "green&herbal": 2809,
+    "fruity&vegetable": 1711,
+    "floral": 1619,
+    "odorless": 1359,
+    "pungent&disagreeable": 1306,
+    "sweety&gourmand": 1300,
+    "woody&mossy": 1091,
+    "spice": 662,
+    "resinous&balsamic": 515,
+    "animalic&ambery": 442,
+    "nutty": 327,
+    "cooked": 301
+   },
+   "pass": true
+  },
+  {
+   "check": "blank label counts (data dictionary)",
+   "expected": {
+    "fruity&vegetable": 2635,
+    "sweety&gourmand": 1945,
+    "pungent&disagreeable": 1786,
+    "animalic&ambery": 1550,
+    "green&herbal": 1544,
+    "woody&mossy": 1490,
+    "spice": 1328,
+    "cooked": 1101,
+    "floral": 1066,
+    "nutty": 590,
+    "resinous&balsamic": 542,
+    "odorless": 228
+   },
+   "observed": {
+    "fruity&vegetable": 2635,
+    "sweety&gourmand": 1945,
+    "pungent&disagreeable": 1786,
+    "animalic&ambery": 1550,
+    "green&herbal": 1544,
+    "woody&mossy": 1490,
+    "spice": 1328,
+    "cooked": 1101,
+    "floral": 1066,
+    "nutty": 590,
+    "resinous&balsamic": 542,
+    "odorless": 228
+   },
+   "pass": true
+  },
+  {
+   "check": "test split has no blank labels",
+   "expected": 0,
+   "observed": 0,
+   "pass": true
+  },
+  {
+   "check": "source record counts per archive (docs/source_catalog.md)",
+   "expected": {
+    "sharma_2021b": 5103,
+    "goodscents": 4622,
+    "sharma_2021a": 4006,
+    "leffingwell": 3522,
+    "arctander_1960": 2824,
+    "ifra_2019": 1060,
+    "aromadb": 869,
+    "flavornet": 716,
+    "flavordb": 525
+   },
+   "observed": {
+    "sharma_2021b": 5103,
+    "goodscents": 4622,
+    "sharma_2021a": 4006,
+    "leffingwell": 3522,
+    "arctander_1960": 2824,
+    "ifra_2019": 1060,
+    "aromadb": 869,
+    "flavornet": 716,
+    "flavordb": 525
+   },
+   "pass": true
+  },
+  {
+   "check": "expert mapping relations (190 listed, 2 exact repeats)",
+   "expected": 188,
+   "observed": 188,
+   "pass": true
+  },
+  {
+   "check": "CIDs unique per stimulus",
+   "expected": true,
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "unresolved stimuli = ambiguous (>1 CID) + no match",
+   "expected": 518,
+   "observed": 518,
+   "pass": true
+  },
+  {
+   "check": "all resolved CIDs: RDKit InChIKey(OdorNet SMILES) == InChIKey(PubChem SMILES)",
+   "expected": 0,
+   "observed": 0,
+   "pass": true
+  }
+ ],
+ "spot_checks": [
+  {
+   "inchikey_mismatches_first_10": [],
+   "n": 0
+  },
+  {
+   "cid_check": 520568,
+   "odornet_smiles": "CCc1csc(C)n1",
+   "pubchem_name": "4-ethyl-2-methylthiazole",
+   "pubchem_iupac": "4-ethyl-2-methyl-1,3-thiazole",
+   "source_iupac_name": "4-ethyl-2-methyl-1,3-thiazole"
+  },
+  {
+   "cid_check": 62578,
+   "odornet_smiles": "CC(C)CC(=O)OCCCc1ccccc1",
+   "pubchem_name": "3-phenylpropyl isovalerate",
+   "pubchem_iupac": "3-phenylpropyl 3-methylbutanoate",
+   "source_iupac_name": "3-phenylpropyl 3-methylbutanoate"
+  },
+  {
+   "cid_check": 5363453,
+   "odornet_smiles": "C=CC(C)(CC/C=C(\\C)CCC=C(C)C)OC(=O)C(C)C",
+   "pubchem_name": "3,7,11-trimethyl-1,6,10-dodecatrien-3-yl isobutyrate",
+   "pubchem_iupac": "[(6E)-3,7,11-trimethyldodeca-1,6,10-trien-3-yl] 2-methylpropanoate",
+   "source_iupac_name": "[(6E)-3,7,11-trimethyldodeca-1,6,10-trien-3-yl] 2-methylpropanoate"
+  },
+  {
+   "cid_check": 101680,
+   "odornet_smiles": "CC1(C)C2CCC(C2)C1(C)O",
+   "pubchem_name": "camphene hydrate",
+   "pubchem_iupac": "2,3,3-trimethylbicyclo[2.2.1]heptan-2-ol",
+   "source_iupac_name": "2,3,3-trimethylbicyclo[2.2.1]heptan-2-ol"
+  },
+  {
+   "cid_check": 109187,
+   "odornet_smiles": "COC(CC(C)CCCC(C)C)OC",
+   "pubchem_name": "1,1-dimethoxy-3,7-dimethyloctane",
+   "pubchem_iupac": "1,1-dimethoxy-3,7-dimethyloctane",
+   "source_iupac_name": "1,1-dimethoxy-3,7-dimethyloctane"
+  },
+  {
+   "cid_check": 12391,
+   "odornet_smiles": "CCCCCCCCCCCCCCC",
+   "pubchem_name": "pentadecane",
+   "pubchem_iupac": "pentadecane",
+   "source_iupac_name": "pentadecane"
+  },
+  {
+   "cid_check": 31256,
+   "odornet_smiles": "CC(=O)CC(C)(C)O",
+   "pubchem_name": "diacetone alcohol",
+   "pubchem_iupac": "4-hydroxy-4-methylpentan-2-one",
+   "source_iupac_name": "4-hydroxy-4-methylpentan-2-one"
+  },
+  {
+   "cid_check": 90978,
+   "odornet_smiles": "CC1(C)C2CCC3(C2)C1C(=O)CCC3(C)C",
+   "pubchem_name": "2h-2,4a-methanonaphthalen-8(5h)-one, 1,3,4,6,7,8a-hexahydro-1,1,5,5-tetramethyl-",
+   "pubchem_iupac": "2,2,8,8-tetramethyl-octahydro-1H-2,4a-methanonapthalen-10-one",
+   "source_iupac_name": "2,2,8,8-tetramethyl-octahydro-1H-2,4a-methanonapthalen-10-one"
+  },
+  {
+   "cid_check": 289729,
+   "odornet_smiles": "CC1=CC(=O)CC(C)C2CC(=C(C)C)CC12",
+   "pubchem_name": "4,8-dimethyl-2-(propan-2-ylidene)-2,3,3a,4,5,8a-hexahydroazulen-6(1h)-one",
+   "pubchem_iupac": "4,8-dimethyl-2-propan-2-ylidene-1,3,3a,4,5,8a-hexahydroazulen-6-one",
+   "source_iupac_name": "4,8-dimethyl-2-propan-2-ylidene-1,3,3a,4,5,8a-hexahydroazulen-6-one"
+  },
+  {
+   "cid_check": 72607,
+   "odornet_smiles": "C[C@@H]1CC[C@H](C(C)(C)O)CC2=C1CC[C@H]2C",
+   "pubchem_name": "5-azulenemethanol, 1,2,3,4,5,6,7,8-octahydro-.alpha.,.alpha.,3,8-tetramethyl-, [3s-(3.alpha.,5.alpha.,8.alpha.)]-",
+   "pubchem_iupac": "2-[(3R,5S,8R)-3,8-dimethyl-1,2,3,4,5,6,7,8-octahydroazulen-5-yl]propan-2-ol",
+   "source_iupac_name": "2-[(3R,5S,8R)-3,8-dimethyl-1,2,3,4,5,6,7,8-octahydroazulen-5-yl]propan-2-ol"
+  },
+  {
+   "cid_check": 155724,
+   "odornet_smiles": "C=C1CC[C@@H]2S[C@@H]1[C@H]1[C@H](C(C)C)CC[C@]12C",
+   "pubchem_name": "4,8-epithioazulene, decahydro-3a-methyl-7-methylene-1-(1-methylethyl)-, (1s-(1alpha,3aalpha,4alpha,8alpha,8aalpha))-",
+   "pubchem_iupac": "(1S,2R,5S,6S,7R)-2-methyl-8-methylidene-5-propan-2-yl-11-thiatricyclo[5.3.1.02,6]undecane",
+   "source_iupac_name": "(1S,2R,5S,6S,7R)-2-methyl-8-methylidene-5-propan-2-yl-11-thiatricyclo[5.3.1.02,6]undecane"
+  },
+  {
+   "cid_check": 5364430,
+   "odornet_smiles": "CCCCCCCC/C=C/CCCCCCCC(=O)OCC",
+   "pubchem_name": "ethyl elaidate",
+   "pubchem_iupac": "ethyl (E)-octadec-9-enoate",
+   "source_iupac_name": "ethyl (E)-octadec-9-enoate"
+  },
+  {
+   "behavior_1_stimulus": 8319,
+   "smiles": "O=C(O)C(Cc1ccccc1)c1ccccc1",
+   "archive": {
+    "animalic&ambery": false,
+    "sweety&gourmand": true,
+    "floral": true,
+    "fruity&vegetable": false,
+    "pungent&disagreeable": false,
+    "green&herbal": false,
+    "nutty": false,
+    "woody&mossy": false,
+    "resinous&balsamic": false,
+    "cooked": false,
+    "odorless": false,
+    "spice": false
+   },
+   "zenodo": {
+    "animalic&ambery": 0.0,
+    "sweety&gourmand": 1.0,
+    "floral": 1.0,
+    "fruity&vegetable": 0.0,
+    "pungent&disagreeable": 0.0,
+    "green&herbal": 0.0,
+    "nutty": 0.0,
+    "woody&mossy": 0.0,
+    "resinous&balsamic": 0.0,
+    "cooked": 0.0,
+    "odorless": 0.0,
+    "spice": 0.0
+   },
+   "pass": true
+  },
+  {
+   "behavior_1_stimulus": 1121,
+   "smiles": "C#CC(C)(C)NC(=O)c1cc(Cl)cc(Cl)c1",
+   "archive": {
+    "animalic&ambery": false,
+    "sweety&gourmand": false,
+    "floral": false,
+    "fruity&vegetable": false,
+    "pungent&disagreeable": false,
+    "green&herbal": false,
+    "nutty": false,
+    "woody&mossy": false,
+    "resinous&balsamic": false,
+    "cooked": false,
+    "odorless": true,
+    "spice": false
+   },
+   "zenodo": {
+    "animalic&ambery": 0.0,
+    "sweety&gourmand": 0.0,
+    "floral": 0.0,
+    "fruity&vegetable": 0.0,
+    "pungent&disagreeable": 0.0,
+    "green&herbal": 0.0,
+    "nutty": 0.0,
+    "woody&mossy": 0.0,
+    "resinous&balsamic": 0.0,
+    "cooked": 0.0,
+    "odorless": 1.0,
+    "spice": 0.0
+   },
+   "pass": true
+  },
+  {
+   "behavior_1_stimulus": 1692,
+   "smiles": "CCCCC/C=C/C/C=C/C/C=C/C/C=C/CCCC(=O)O",
+   "archive": {
+    "animalic&ambery": NaN,
+    "sweety&gourmand": false,
+    "floral": false,
+    "fruity&vegetable": false,
+    "pungent&disagreeable": true,
+    "green&herbal": false,
+    "nutty": false,
+    "woody&mossy": false,
+    "resinous&balsamic": false,
+    "cooked": false,
+    "odorless": false,
+    "spice": false
+   },
+   "zenodo": {
+    "animalic&ambery": NaN,
+    "sweety&gourmand": 0.0,
+    "floral": 0.0,
+    "fruity&vegetable": 0.0,
+    "pungent&disagreeable": 1.0,
+    "green&herbal": 0.0,
+    "nutty": 0.0,
+    "woody&mossy": 0.0,
+    "resinous&balsamic": 0.0,
+    "cooked": 0.0,
+    "odorless": 0.0,
+    "spice": 0.0
+   },
+   "pass": true
+  },
+  {
+   "behavior_1_stimulus": 1662,
+   "smiles": "CC1=C(S)CCO1",
+   "archive": {
+    "animalic&ambery": NaN,
+    "sweety&gourmand": false,
+    "floral": NaN,
+    "fruity&vegetable": false,
+    "pungent&disagreeable": NaN,
+    "green&herbal": false,
+    "nutty": false,
+    "woody&mossy": false,
+    "resinous&balsamic": false,
+    "cooked": NaN,
+    "odorless": false,
+    "spice": false
+   },
+   "zenodo": {
+    "animalic&ambery": NaN,
+    "sweety&gourmand": 0.0,
+    "floral": NaN,
+    "fruity&vegetable": 0.0,
+    "pungent&disagreeable": NaN,
+    "green&herbal": 0.0,
+    "nutty": 0.0,
+    "woody&mossy": 0.0,
+    "resinous&balsamic": 0.0,
+    "cooked": NaN,
+    "odorless": 0.0,
+    "spice": 0.0
+   },
+   "pass": true
+  },
+  {
+   "behavior_1_stimulus": 1928,
+   "smiles": "O=C([O-])[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO.O=C([O-])[C@H](O)[C@@H](O)[C@H](O)[C@H](O)CO.[Ca+2]",
+   "archive": {
+    "animalic&ambery": false,
+    "sweety&gourmand": false,
+    "floral": false,
+    "fruity&vegetable": false,
+    "pungent&disagreeable": false,
+    "green&herbal": false,
+    "nutty": false,
+    "woody&mossy": false,
+    "resinous&balsamic": false,
+    "cooked": false,
+    "odorless": true,
+    "spice": false
+   },
+   "zenodo": {
+    "animalic&ambery": 0.0,
+    "sweety&gourmand": 0.0,
+    "floral": 0.0,
+    "fruity&vegetable": 0.0,
+    "pungent&disagreeable": 0.0,
+    "green&herbal": 0.0,
+    "nutty": 0.0,
+    "woody&mossy": 0.0,
+    "resinous&balsamic": 0.0,
+    "cooked": 0.0,
+    "odorless": 1.0,
+    "spice": 0.0
+   },
+   "pass": true
+  },
+  {
+   "behavior_1_stimulus": 2741,
+   "smiles": "C=C(C)C(=S)OCCCC",
+   "archive": {
+    "animalic&ambery": false,
+    "sweety&gourmand": false,
+    "floral": false,
+    "fruity&vegetable": NaN,
+    "pungent&disagreeable": false,
+    "green&herbal": false,
+    "nutty": false,
+    "woody&mossy": false,
+    "resinous&balsamic": false,
+    "cooked": false,
+    "odorless": false,
+    "spice": false
+   },
+   "zenodo": {
+    "animalic&ambery": 0.0,
+    "sweety&gourmand": 0.0,
+    "floral": 0.0,
+    "fruity&vegetable": NaN,
+    "pungent&disagreeable": 0.0,
+    "green&herbal": 0.0,
+    "nutty": 0.0,
+    "woody&mossy": 0.0,
+    "resinous&balsamic": 0.0,
+    "cooked": 0.0,
+    "odorless": 0.0,
+    "spice": 0.0
+   },
+   "pass": true
+  },
+  {
+   "behavior_2_record": 18122,
+   "archive": [
+    6238,
+    "sharma_2021a"
+   ],
+   "zenodo": [
+    "CC(C)OC(=O)c1ccccc1N",
+    "sharma_2021a"
+   ],
+   "pass": true
+  },
+  {
+   "behavior_2_record": 21324,
+   "archive": [
+    7612,
+    "arctander_1960"
+   ],
+   "zenodo": [
+    "CC/C=C\\CCOC(=O)C=Cc1ccccc1",
+    "arctander_1960"
+   ],
+   "pass": true
+  },
+  {
+   "behavior_2_record": 8976,
+   "archive": [
+    3103,
+    "sharma_2021a"
+   ],
+   "zenodo": [
+    "CCCCCCCCCCOC=O",
+    "sharma_2021a"
+   ],
+   "pass": true
+  },
+  {
+   "behavior_2_record": 16817,
+   "archive": [
+    5780,
+    "sharma_2021a"
+   ],
+   "zenodo": [
+    "CC(C)O",
+    "sharma_2021a"
+   ],
+   "pass": true
+  },
+  {
+   "behavior_2_record": 903,
+   "archive": [
+    310,
+    "sharma_2021a"
+   ],
+   "zenodo": [
+    "CC(C)=CCCC(C)C1(O)CC=C(C)CC1",
+    "sharma_2021a"
+   ],
+   "pass": true
+  },
+  {
+   "behavior_2_record": 23196,
+   "archive": [
+    8857,
+    "sharma_2021b"
+   ],
+   "zenodo": [
+    "C=C(C)C1C=CC(C)=CC1",
+    "sharma_2021b"
+   ],
+   "pass": true
+  },
+  {
+   "mapping_row": {
+    "descriptor": "lettuce",
+    "category": "green&herbal",
+    "layer": "ai_vote",
+    "strength": "strong"
+   },
+   "pass": true
+  },
+  {
+   "mapping_row": {
+    "descriptor": "corn",
+    "category": "fruity&vegetable",
+    "layer": "expert",
+    "strength": ""
+   },
+   "pass": true
+  },
+  {
+   "mapping_row": {
+    "descriptor": "needles",
+    "category": "green&herbal",
+    "layer": "ai_vote",
+    "strength": "weak"
+   },
+   "pass": true
+  },
+  {
+   "mapping_row": {
+    "descriptor": "cassie",
+    "category": "sweety&gourmand",
+    "layer": "ai_vote",
+    "strength": "weak"
+   },
+   "pass": true
+  },
+  {
+   "mapping_row": {
+    "descriptor": "pastry",
+    "category": "cooked",
+    "layer": "ai_vote",
+    "strength": "weak"
+   },
+   "pass": true
+  }
+ ],
+ "all_pass": true
+}

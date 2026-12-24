@@ -1,0 +1,5 @@
+Subject,strain_as_printed,species,genotype,phenotype,rrid
+N2,N2 (Bristol),Caenorhabditis elegans,wild-type,,RRID:WB-STRAIN:WBStrain00000001
+PR678,PR678,Caenorhabditis elegans,tax-4(p678),defective in thermotaxis and chemotaxis,RRID:WB-STRAIN:WBStrain00030785
+CX10,CX10,Caenorhabditis elegans,osm-9(ky10),"defective is osmosensation, noxious chemical avoidance, and nose touch avoidance",RRID:WB-STRAIN:WBStrain00005214
+GN1077,GN1077,Caenorhabditis elegans,tax-4(p678) III; osm-9(ky10) IV,defective for all chemotaxis behaviors,

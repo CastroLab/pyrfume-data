@@ -1,0 +1,6 @@
+Stimulus,name,stimulus_type,product,concentration_pct,solvent
+beef,beef aroma,food flavour (commercial aroma),"Symrise AG, beef aroma type cooked",10.0,propylene glycol
+cheese,cheese aroma,food flavour (commercial aroma),"Symrise AG, pizza aroma type Margherita",7.5,propylene glycol
+coffee,coffee,food product,"Edeka, coffee powder, 100% Arabica",100.0,
+empty,odourless control (pure propylene glycol),solvent blank,propylene glycol,,propylene glycol
+mango,mango aroma,food flavour (commercial aroma),"CPL Aromas Ltd., Mango AR681772",10.0,propylene glycol

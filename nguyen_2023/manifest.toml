@@ -1,0 +1,33 @@
+# Manifest for Nguyen et al., 2023: GCCR004 global chemosensory home test (link-only, CC BY-NC-ND 4.0)
+[source]
+doi = "10.1093/chemse/bjad020"
+url = "https://github.com/GCCR/GCCR004/tree/56b26b085813aa8c9caa870bf740026ca47404ab"
+title = "Covid-19 affects taste independent of taste-smell confusions: results from a combined chemosensory home test and online survey from a large global cohort"
+authors = "H Nguyen, J Albayay, R Höchenberger, S Bhutani, S Boesveldt, NA Busch, I Croijmans, KW Cooper, JHB de Groot, MC Farruggia, AW Fjaeldstad, JE Hayes, T Hummel, PV Joseph, TK Laktionova, T Thomas-Danguin, MG Veldhuizen, VV Voznessenskaya, V Parma, MY Pepino, K Ohla"
+year = 2023
+tags = "human;intensity;academic"
+license = "CC-BY-NC-ND-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC10396355/"
+license_class = "link_only"
+terms = "Article Data Availability statement (Chem Senses 2023;48:bjad020, PMC10396355): \"Data and code are available in the project GitHub repository ( https://github.com/GCCR/GCCR004 ) with Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International Public License (CC BY-NC-ND 4.0; https://creativecommons.org/licenses/by-nc-nd/4.0/ ).\" The repository's own LICENSE file is the GNU General Public License v2 (\"GNU GENERAL PUBLIC LICENSE Version 2, June 1991\"), which conflicts; the more restrictive data statement (ND) is applied, so the data are not redistributed here."
+accessed = 2026-12-23
+extra = """Link-only archive: nothing from the source is committed. main.py downloads data/raw_data_edit.csv from GCCR/GCCR004 at commit 56b26b085813aa8c9caa870bf740026ca47404ab, verifies sha256 and size, and builds the tables listed in [outputs] into a directory outside the repository (default ~/.pyrfume-link-only/nguyen_2023). \
+Stimuli are household items that participants chose from fixed lists and self-tested at home (4 smell categories, 1 nasal irritant, 4 tastes, 1 oral irritant), plus 8 self-rating survey questions (stimulus_type survey_question). No item is a single molecule, so there is no molecules.csv and stimuli.csv has no CID column (83 stimuli: 75 household items incl. 4 tastants, 8 survey questions; item names are the source's English option labels, spelling kept, e.g. 'suncreen'). \
+One Subject = one survey session (the source row id); subjects.csv carries a pseudonymous participant number (order of first appearance) and the session number, so repeated sessions can be linked without the source user_id. \
+Consent: the 805 sessions with consent = No, and 11 follow-up sessions of participants without a Yes in session 1, are dropped; 11,357 of 12,173 sessions (10,981 participants) remain. The paper's analysis applies further exclusions (N = 10,953 participants in the medRxiv title); none are applied here. \
+Privacy (dropped even though the source released them): user_id, id_from_other_study, zipcode, area (city/region text), all free-text fields (covid_other, symptoms_other, symptom_order, medication, conditions_other, share, *_other_6m, *_other_today), exact illness/diagnosis dates (ri_date, covid_date, non_covid_date, covid_onset_date, ri_onset_date) and the time of day of each session (session_date_iso keeps the date). period_covid / period_ri (days since onset, as released) are kept. \
+Corrections in code: socialcontact values mangled by Excel ('05. Okt' -> '5-10', '20-Nov' -> '11-20'). \
+behavior_1 quality_changed is the source *_parosmia answer ('Did it smell different than typical?'), asked for the 4 smell items only (blank for irritants and tastes)."""
+
+[raw]
+"raw_data_edit.csv" = { description = "GCCR004 survey + home-test export, one row per session (12,173 rows x 76 columns), data/raw_data_edit.csv at commit 56b26b0", url = "https://raw.githubusercontent.com/GCCR/GCCR004/56b26b085813aa8c9caa870bf740026ca47404ab/data/raw_data_edit.csv", sha256 = "7fecb0e70b12613e6c21710ca5ac2c69dbfe92471f2d05500971deeefa9901d1", size_bytes = 9089097 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] file, drops identifying fields, builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "83 stimuli: Stimulus (category:item or survey question id), name, modality (smell, nasal_irritation, taste, oral_irritation; self ratings: smell, blockage, taste, oral), category, category_description, stimulus_type (household_item | survey_question)"
+"subjects.csv" = "One row per session: Subject (source row id), participant (pseudonymous), session, session_date_iso, language, consent, pregnant, born, gender, education, ses, socialcontact, region, country, smoker, conditions, any_ri, ri, covid, non_covid, period_covid, period_ri, symptoms, smell_qual_6m, taste_qual_6m, smell_qual_today, receive_info"
+"behavior_1.csv" = "Home-test intensity ratings, long form: Stimulus, Subject, intensity_0_100 (0 = no sensation, 100 = very intense), quality_changed (True/False, smell items only)"
+"behavior_2.csv" = "Self-rated chemosensory ability, long form: Stimulus (survey question), Subject, rating_0_100 (anchors in stimuli.csv category_description)"

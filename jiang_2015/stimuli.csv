@@ -1,0 +1,6 @@
+Stimulus,CID,name,concentration_pct_v_v
+acetophenone_100pct,7410,acetophenone,100.0
+acetophenone_1pct,7410,acetophenone,1.0
+control_water,,distilled water (no-odor control),
+tmt_100pct,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",100.0
+tmt_1pct,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",1.0
