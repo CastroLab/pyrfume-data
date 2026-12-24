@@ -1,0 +1,51 @@
+# Manifest for Zhao et al., 2023: 10-sensor MOS gas sensor array, 6 VOCs at 50/100/200 ppb (below the sensors' detection limits), 90 samples, full 900 s time series (UCI #1081)
+[source]
+url = "https://archive.ics.uci.edu/dataset/1081/gas+sensor+array+low-concentration"
+title = "Feature Ensemble Learning for Sensor Array Data Classification Under Low-Concentration Gas"
+authors = "L Zhao, F Tian, J Qian, H Li, Z Wu"
+year = 2023
+journal = "IEEE Transactions on Instrumentation and Measurement (2023)"
+tags = "nonbiological;chemosensor;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/1081/gas+sensor+array+low-concentration"
+license_class = "open"
+accessed = 2026-12-24
+data_doi = "10.24432/C5CK6F"
+data_citation = "Tian, F., Zhao, L., & Deng, S. (2023). Gas sensor array low-concentration [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CK6F"
+related = "UCI #1081 introductory paper (as listed by UCI, no DOI given): L Zhao, F Tian, J Qian, H Li, Z Wu (2023) Feature Ensemble Learning for Sensor Array Data Classification Under Low-Concentration Gas, IEEE Trans Instrum Meas; UCI link https://www.semanticscholar.org/paper/1f09e4d8fc8e3f72283c75b8a5825409295b2b9b"
+extra = """
+LICENSE. UCI #1081 landing page: "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license. This allows for the sharing and adaptation of the datasets for any purpose, provided that the appropriate credit is given." The page carries no donor research-only / non-commercial sentence (checked 2026-12-24, full page text and UCI API metadata), so license_class = open. Attribution: cite the UCI data DOI 10.24432/C5CK6F (data_citation) and the introductory paper.
+
+NAMING and DOI. Archive named after the first author of the introductory paper UCI links (Leilei Zhao, IEEE TIM 2023; STANDARDS 1). The UCI dataset record lists creators Fengchun Tian, Leilei Zhao, Siyuan Deng (Chongqing University), year of creation 2023, donated 2024-11-16, file dated 2024-11-17. UCI gives no DOI for the paper and the DOI/Crossref/Semantic Scholar/OpenAlex hosts are not reachable from the ingestion environment, so the paper DOI is not recorded here (the paper was not read; all protocol facts below come from the UCI page). [source] has url + data_doi (dataset DOI) instead of a paper doi.
+
+DESIGN (follows vergara_2012). Subjects = the 10 sensors in the order given by UCI ("TGS2603, TGS2630, TGS813, TGS822, MQ-135, MQ-137, MQ-138, 2M012, VOCS-P, 2SH12"); UCI describes them all as metal oxide semiconductor sensors; manufacturers are not stated by the source and are not added. Stimuli = gas x concentration (6 x 3 = 18): ethanol, acetone, toluene, ethyl acetate, isopropanol, n-hexane at 50, 100, 200 ppb. The carrier/background gas, humidity, temperature, chamber and gas-generation method are not stated on the UCI page, so stimuli.csv has no solvent column. Samples: the 90 raw rows (sample = 1-based raw row number); rep = order of appearance of the sample within its stimulus in gsalc.csv (1..5); UCI does not give recording order or dates, so rep does not imply time order.
+
+TIME SERIES. UCI: "The collection process is divided into three stages: baseline (5 minutes), injection (10 minutes), and cleaning (15 minutes), with a sampling frequency of 1Hz. This dataset provides the response of the baseline and injection stages." Each sensor has 900 points per sample, so time_s = 0..899 (point index, 1 s steps), phase = baseline for time_s < 300 and injection for time_s >= 300 (derived from the stated durations; the exact injection instant is not marked in the file, QC finds the largest mean step change at t >= 300 s). The cleaning stage is not in the release. physiology_1.csv carries every one of the 810,000 raw values verbatim (copied as text, not re-formatted). UNITS: not stated by the source; values range 0.21-4.04 and are consistent with a load-resistor output voltage (V), but this is not confirmed, so the column is 'response' with no unit.
+
+FEATURES. physiology_2.csv contains simple per sample x sensor summaries computed by main.py (not by the source): baseline_mean, baseline_sd (ddof=1) over t = 0-299 s; injection_mean, injection_max, injection_min over t = 300-899 s; injection_last (t = 899 s); delta_max = injection_max - baseline_mean; delta_mean = injection_mean - baseline_mean; ratio_max = injection_max / baseline_mean. Same units as response.
+
+CAVEATS. Concentrations are below the sensors' minimum detection limits by design (UCI abstract); responses are small relative to noise and of mixed sign across sensors: per-sensor mean (injection_mean - baseline_mean) is negative for TGS2630, MQ-138 and 2SH12; only MQ-137 shows a large, consistent rise (median peak z about 10 baseline SDs; qc_report.json). TGS2603 shows a 2-point alternating pattern in its raw values. These are properties of the released data, not processing artefacts. 'hexane' (file label) is 'n-hexane' in the UCI text; both resolve to the same CID. All 6 analytes resolved by name (unambiguous); curator CAS numbers (not in the source) used only as a cross-check, all agree. No missing values, no duplicated traces. No values were changed.
+"""
+
+[raw]
+"uci1081_gas_sensor_array_low_concentration.zip" = "Exact zip from UCI #1081 (https://archive.ics.uci.edu/static/public/1081/gas+sensor+array+low-concentration.zip; renamed only), 610,209 bytes, contains gsalc.csv (5,222,034 bytes): 90 rows, no header, gas label, concentration label, 9000 response points (10 sensors x 900). sha256 813ebb7d00ed9172114b68d27ab3213170d6c220b8b23907dce91e9838cd48ab"
+
+[processed]
+"molecules.csv" = "The 6 analytes (PubChem, offline bulk resolver)"
+"stimuli.csv" = "18 stimuli = gas x concentration: Stimulus, CID, name, concentration_ppb, raw_gas_label, raw_concentration_label"
+"subjects.csv" = "10 MOS sensors: Subject (1-10 = column block in raw order), sensor_model, technology, raw_point_first, raw_point_last (1-based within the 9000 response points)"
+"physiology_1.csv" = "Full time series, long form, one row per sample x sensor x second: Stimulus, Subject, sample (raw row 1-90), rep (1-5 within stimulus), time_s (0-899), phase (baseline | injection), response (verbatim; unit not stated by source)"
+"physiology_2.csv" = "Per sample x sensor summary features computed by main.py: Stimulus, Subject, sample, rep, baseline_mean, baseline_sd, injection_mean, injection_max, injection_min, injection_last, delta_max, delta_mean, ratio_max (same unit as response; ratio_max unitless)"
+
+[code]
+"main.py" = "Processing workflow (raw zip -> processed tables), offline"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py"
+"qc.py" = "QC against raw and UCI-stated counts; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 18
+n_molecules = 6
+n_rows = 810900
+unresolved_stimuli = 0
+notes = "physiology_1 = 90 samples x 10 sensors x 900 s = 810,000 rows; physiology_2 = 900 derived feature rows"

@@ -1,0 +1,143 @@
+{
+ "cas_crosscheck": {
+  "acetone": {
+   "agrees": true,
+   "candidates": [
+    180
+   ],
+   "cas": "67-64-1"
+  },
+  "ethanol": {
+   "agrees": true,
+   "candidates": [
+    702
+   ],
+   "cas": "64-17-5"
+  },
+  "ethyl acetate": {
+   "agrees": true,
+   "candidates": [
+    8857
+   ],
+   "cas": "141-78-6"
+  },
+  "hexane": {
+   "agrees": true,
+   "candidates": [
+    8058
+   ],
+   "cas": "110-54-3"
+  },
+  "isopropanol": {
+   "agrees": true,
+   "candidates": [
+    3776
+   ],
+   "cas": "67-63-0"
+  },
+  "toluene": {
+   "agrees": true,
+   "candidates": [
+    1140
+   ],
+   "cas": "108-88-3"
+  }
+ },
+ "lookups": {
+  "acetone": {
+   "candidates": [
+    180
+   ],
+   "cid": 180,
+   "via": "name"
+  },
+  "ethanol": {
+   "candidates": [
+    702
+   ],
+   "cid": 702,
+   "via": "name"
+  },
+  "ethyl acetate": {
+   "candidates": [
+    8857
+   ],
+   "cid": 8857,
+   "via": "name"
+  },
+  "hexane": {
+   "candidates": [
+    8058
+   ],
+   "cid": 8058,
+   "via": "name"
+  },
+  "isopropanol": {
+   "candidates": [
+    3776
+   ],
+   "cid": 3776,
+   "via": "name"
+  },
+  "n-hexane": {
+   "candidates": [
+    8058
+   ],
+   "cid": 8058,
+   "via": "name"
+  },
+  "toluene": {
+   "candidates": [
+    1140
+   ],
+   "cid": 1140,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "1140": {
+   "CID": 1140,
+   "IUPACName": "toluene",
+   "IsomericSMILES": "CC1=CC=CC=C1",
+   "MolecularWeight": 92.14,
+   "name": "toluene"
+  },
+  "180": {
+   "CID": 180,
+   "IUPACName": "propan-2-one",
+   "IsomericSMILES": "CC(=O)C",
+   "MolecularWeight": 58.08,
+   "name": "acetone"
+  },
+  "3776": {
+   "CID": 3776,
+   "IUPACName": "propan-2-ol",
+   "IsomericSMILES": "CC(C)O",
+   "MolecularWeight": 60.1,
+   "name": "isopropyl alcohol"
+  },
+  "702": {
+   "CID": 702,
+   "IUPACName": "ethanol",
+   "IsomericSMILES": "CCO",
+   "MolecularWeight": 46.07,
+   "name": "ethanol"
+  },
+  "8058": {
+   "CID": 8058,
+   "IUPACName": "hexane",
+   "IsomericSMILES": "CCCCCC",
+   "MolecularWeight": 86.18,
+   "name": "hexane"
+  },
+  "8857": {
+   "CID": 8857,
+   "IUPACName": "ethyl acetate",
+   "IsomericSMILES": "CCOC(=O)C",
+   "MolecularWeight": 88.11,
+   "name": "ethyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
