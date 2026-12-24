@@ -8,7 +8,8 @@ year = 2016
 tags = "nonbiological;chemosensor;academic"
 license = "CC-BY-4.0"
 license_url = "https://archive.ics.uci.edu/dataset/361/twin+gas+sensor+arrays"
-license_class = "open"
+license_class = "nc"
+terms = "UCI: \"This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.\" Donor description on the same page: \"The data set can be used exclusively for research purposes. Commercial purposes are fully excluded.\" Classed nc (more restrictive statement wins, STANDARDS 12.1)."
 accessed = 2026-12-23
 extra = """Data release: J Fonollosa (2016) Twin gas sensor arrays [Dataset], UCI Machine Learning Repository #361, doi 10.24432/C5MW3K, donated 2016-05-18. Paper: Sensors and Actuators B: Chemical (2016), doi 10.1016/j.snb.2016.05.089; protocol details from the accepted manuscript (University of Barcelona repository, hdl 2445/115587).
 LICENSE: the UCI page states 'This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.' The donor's description on the same page also says 'The data set can be used exclusively for research purposes. Commercial purposes are fully excluded.' This contradicts CC BY 4.0; recorded here for the maintainer (same situation as vergara_2012). The accepted manuscript itself is CC BY-NC-ND and is NOT redistributed here.
