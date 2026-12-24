@@ -1,0 +1,39 @@
+# Manifest for Yao et al., 2020: odor intensity, sniff flow, nasal pressure and sniff vigor for phenylethyl alcohol, guaiacol and indole under nasal-airflow manipulations (4 experiments x 36 participants)
+[source]
+doi = "10.1098/rspb.2020.1772"
+url = "https://doi.org/10.6084/m9.figshare.13106681"
+title = "Nasal airflow engages central olfactory processing and shapes olfactory percepts"
+authors = "F Yao, Y Ye, W Zhou"
+year = 2020
+tags = "human;intensity;behavior;academic"
+license = "CC-BY-4.0"
+license_url = "https://doi.org/10.6084/m9.figshare.13106681"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: electronic supplementary material 'Experimental Data from Nasal airflow engages central olfactory processing and shapes olfactory percepts' (rspb20201772_si_002.xlsx) on figshare, item license CC BY 4.0 (figshare API license.name = "CC BY 4.0"). The article itself (Proc R Soc B 287:20201772, PMC7661314) is "© 2020 The Author(s) Published by the Royal Society. All rights reserved."; the license here is the data item's own explicit license (see PR). \
+Design (paper): 144 participants, 36 per experiment; odors presented to one nostril: phenylethyl alcohol (PEA, 1% v/v), guaiacol (GUA, 1% v/v), indole (IND, 2% m/v), all in propylene glycol. Exp 1: normal sniffing vs other nostril pinched shut with mouth slightly open; Exp 2: normal vs 5 l/min air blown into the unexposed nostril; Exp 3: normal vs air blown onto the contralateral hand; Exp 4: before/after tetracaine HCl or saline on the unexposed nostril (two days, order in day_order); treated_nostril = the source column `nostril` ("treated nostril" per the sheet legend), i.e. the drug-treated nostril, which is NOT the odor-exposed one. Values are per participant x odor x condition as released (Exp 1-3: 12 trials per participant = 3 odors x 2 nostrils x 2 conditions, so each value averages 2 trials; Exp 4: 4 trials per odor per session). \
+Measures (legend rows in each sheet): intensity_0_100 = perceived intensity on a 100-unit VAS; odor_flow_rate and nasal_pressure = averaged odor flow rate and nasal pressure in the exposed nostril during sniffing, from the rhinomanometer, in the instrument's units (not stated in the file or paper text; kept as released); sniff_vigor_1_10 = self-reported sniff vigor (10-point). behavior_2.csv: Exp 4 nasal partitioning ratios (columns NPR.a / NPR.p in the source, read as actual and perceived NPR from the paper's text on 'actual nasal partitioning ratio' and 'sensation of airflow'), linked to the pseudo-stimulus NONE (no odor). \
+Subject IDs are prefixed with the experiment (E1_S01 ...) because the source restarts S01 in each sheet and different people took part in each experiment (36 each, 144 total). CIDs from the paper's compound names via tools/pubchem_bulk.py (each matched one CID)."""
+
+[raw]
+"rspb20201772_si_002.xlsx" = "Electronic supplementary material, exact file from figshare (ndownloader file 25124012, md5 9de327aa81fe5673f6fb0be8675cdd68); sheets Exp. 1-4 with legend rows"
+
+[processed]
+"molecules.csv" = "3 odorants (PubChem properties)"
+"stimuli.csv" = "4 stimuli: PEA, GUA, IND (CID, name, concentration_pct_v_v or concentration_pct_m_v, solvent) and NONE (no odor, NPR measurement)"
+"subjects.csv" = "144 participants: Subject (E<exp>_S<nn>), experiment, age_years, sex, treated_nostril (drug-treated nostril, not exposed to odor) and day_order (Exp 4 only)"
+"behavior_1.csv" = "Per participant x odor x condition (1,080): Stimulus, Subject, experiment, condition, intensity_0_100, odor_flow_rate, nasal_pressure, sniff_vigor_1_10"
+"behavior_2.csv" = "Exp 4 nasal partitioning ratios (144): Stimulus (NONE), Subject, experiment, condition, npr_actual, npr_perceived"
+
+[code]
+"main.py" = "Processing workflow (offline; CIDs from cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once from the repo root)"
+"qc.py" = "Demographics vs paper and spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 4
+n_molecules = 3
+n_rows = 1224
+unresolved_stimuli = 1
+notes = "The 1 unresolved stimulus is NONE, a no-odor pseudo-stimulus for the nasal partitioning ratios; all 3 odorants resolved."

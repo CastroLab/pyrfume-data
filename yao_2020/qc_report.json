@@ -1,0 +1,51 @@
+{
+ "all_pass": true,
+ "archive": "yao_2020",
+ "checks": [
+  {
+   "check": "exp1_n_males_age",
+   "detail": "archive (36, 17, 22.1, 2.3) vs paper (36, 17, 22.1, 2.3)",
+   "pass": true
+  },
+  {
+   "check": "exp2_n_males_age",
+   "detail": "archive (36, 17, 21.9, 2.7) vs paper (36, 17, 21.9, 2.7)",
+   "pass": true
+  },
+  {
+   "check": "exp3_n_males_age",
+   "detail": "archive (36, 18, 21.7, 2.6) vs paper (36, 18, 21.7, 2.6)",
+   "pass": true
+  },
+  {
+   "check": "exp4_n_males_age",
+   "detail": "archive (36, 18, 21.2, 2.3) vs paper (36, 18, 21.2, 2.3)",
+   "pass": true
+  },
+  {
+   "check": "n_rows_behavior_1",
+   "detail": "1080",
+   "pass": true
+  },
+  {
+   "check": "n_rows_behavior_2",
+   "detail": "144",
+   "pass": true
+  },
+  {
+   "check": "no_missing",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "ranges",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "spot_checks",
+   "detail": "[{\"row\": {\"Stimulus\": \"PEA\", \"Subject\": \"E1_S35\", \"experiment\": 1, \"condition\": \"normal_sniffing\", \"intensity_0_100\": 45.0, \"odor_flow_rate\": 30.6, \"nasal_pressure\": 50.553, \"sniff_vigor_1_10\": 5.0}, \"ok\": true}, {\"row\": {\"Stimulus\": \"PEA\", \"Subject\": \"E2_S35\", \"experiment\": 2, \"condition\": \"normal_sniffing\", \"intensity_0_100\": 35.0, \"odor_flow_rate\": 29.18, \"nasal_pressure\": 45.16, \"sniff_vigor_1_10\": 5.5}, \"ok\": true}, {\"row\": {\"Stimulus\": \"GUA\", \"Subject\": \"E2_S06\", \"experiment\": 2, \"condition\": \"air_blown_into_other_nostril\", \"intensity_0_100\": 80.5, \"odor_flow_rate\": 26.36, \"nasal_pressure\": 42.41, \"sniff_vigor_1_10\": 7.0}, \"ok\": true}, {\"row\": {\"Stimulus\": \"IND\", \"Subject\": \"E3_S14\", \"experiment\": 3, \"condition\": \"air_blown_onto_contralateral_hand\", \"intensity_0_100\": 42.5, \"odor_flow_rate\": 21.3, \"nasal_pressure\": 43.95, \"sniff_vigor_1_10\": 5.5}, \"ok\": true}, {\"row\": {\"Stimulus\": \"PEA\", \"Subject\": \"E4_S28\", \"experiment\": 4, \"condition\": \"before_tetracaine\", \"intensity_0_100\": 46.79, \"odor_flow_rate\": 45.45, \"nasal_pressure\": 98.9, \"sniff_vigor_1_10\": 8.0}, \"ok\": true}, {\"row\": {\"Stimulus\": \"PEA\", \"Subject\": \"E4_S15\", \"experiment\": 4, \"condition\": \"before_tetracaine\", \"intensity_0_100\": 26.79, \"odor_flow_rate\": 61.43, \"nasal_pressure\": 141.69, \"sniff_vigor_1_10\": 4.0}, \"ok\": true}, {\"row\": {\"Stimulus\": \"NONE\", \"Subject\": \"E4_S26\", \"experiment\": 4, \"condition\": \"before_tetracaine\", \"npr_actual\": 0.189, \"npr_perceived\": -0.0588}, \"ok\": true}, {\"row\": {\"Stimulus\": \"NONE\", \"Subject\": \"E4_S20\", \"experiment\": 4, \"condition\": \"after_tetracaine\", \"npr_actual\": 0.1103, \"npr_perceived\": 0.125}, \"ok\": true}, {\"row\": {\"Stimulus\": \"NONE\", \"Subject\": \"E4_S31\", \"experiment\": 4, \"condition\": \"before_saline\", \"npr_actual\": 0.0569, \"npr_perceived\": 0.0}, \"ok\": true}, {\"row\": {\"Stimulus\": \"NONE\", \"Subject\": \"E4_S23\", \"experiment\": 4, \"condition\": \"before_tetracaine\", \"npr_actual\": -0.2698, \"npr_perceived\": -0.1765}, \"ok\": true}, {\"row\": {\"Stimulus\": \"NONE\", \"Subject\": \"E4_S14\", \"experiment\": 4, \"condition\": \"before_tetracaine\", \"npr_actual\": 0.1475, \"npr_perceived\": 0.0526}, \"ok\": true}]",
+   "pass": true
+  }
+ ]
+}
