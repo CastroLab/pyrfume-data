@@ -1,0 +1,9 @@
+Subject,column_in_file,model,manufacturer,technology,heater_voltage_V
+CH0,4,TGS2600,Figaro,MOX,5
+CH1,5,TGS2602,Figaro,MOX,5
+CH2,6,TGS2602,Figaro,MOX,5
+CH3,7,TGS2620,Figaro,MOX,5
+CH4,8,TGS2612,Figaro,MOX,5
+CH5,9,TGS2620,Figaro,MOX,5
+CH6,10,TGS2611,Figaro,MOX,5
+CH7,11,TGS2610,Figaro,MOX,5

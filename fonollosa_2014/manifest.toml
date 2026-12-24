@@ -1,0 +1,53 @@
+# Manifest for Fonollosa et al., 2014: 8-sensor MOX array in a wind tunnel exposed to turbulent ethylene + methane / CO mixtures (UCI #309)
+[source]
+doi = "10.3390/s141019336"
+url = "https://archive.ics.uci.edu/dataset/309/gas+sensor+array+exposed+to+turbulent+gas+mixtures"
+title = "Chemical Discrimination in Turbulent Gas Mixtures with MOX Sensors Validated by Gas Chromatography-Mass Spectrometry"
+authors = "J Fonollosa, I Rodriguez-Lujan, M Trincavelli, A Vergara, R Huerta"
+year = 2014
+journal = "Sensors 14(10):19336-19353 (PMC4239943)"
+data_doi = "10.24432/C5JS5P"
+data_citation = "Fonollosa, J. (2014). Gas sensor array exposed to turbulent gas mixtures [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5JS5P"
+tags = "nonbiological;chemosensor;mixtures;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/309/gas+sensor+array+exposed+to+turbulent+gas+mixtures"
+license_class = "open"
+accessed = 2026-12-23
+extra = """
+DESIGN. 8 Figaro MOX sensors (subjects.csv; heater 5 V) on one platform in a 2.5 x 1.2 x 0.4 m wind tunnel with two gas sources. Ethylene was released at one source and methane or carbon monoxide at the other, each at zero/low/medium/high flow, giving 30 configurations (zero+zero not recorded) x 6 repetitions = 180 measurements of 300 s (60 s clean air, 180 s release from t=60 s, 60 s recovery). Cylinders: ethylene 2500 ppm, methane 1000 ppm, CO 4000 ppm in medical dry air.
+STIMULI. stimuli.csv has one row per source configuration; the Stimulus ID is the configuration code of the UCI file names (Et_<ethylene level>_<Me|CO>_<interferent level>; n = zero). 18 two-gas configurations reference mixtures.csv (Mixture = same code); 12 one-gas configurations carry the CID directly. Et_<x>_CO_n and Et_<x>_Me_n are chemically the same stimulus (ethylene alone) recorded in the CO and methane series respectively; they are kept separate because the source treats them as separate configurations. concentration_ppm / ethylene_ppm / interferent_ppm are the GC-MS-estimated MEAN concentrations at the sensor location (UCI page; paper Table 3), not instantaneous values: the plume concentration fluctuates. Methane and CO values were derived by the authors from the ethylene GC-MS calibration scaled by the nominal cylinder concentration (paper section 4.1). 'solvent' = air (carrier). flow_sccm is the source flow from paper Table 2.
+SOURCE INCONSISTENCIES (kept, not corrected). (1) CO flows: paper Table 2 gives CO high/medium/low = 200/140/80 sccm; Table 3 lists the CO GC-MS samples at 200/180/140 sccm. Table 2 (the dataset table) is used for flow_sccm; ppm values follow the UCI page / Table 3 by level. (2) Source assignment: paper section 2.3 and the UCI description say ethylene was released at source1, but the UCI file-name description says ethylene at source2; source2 has a 20 sccm max (paper 2.2), consistent with ethylene flows 8-20 sccm. No source column is given. (3) The UCI page example '007_Et_L_Me_H' does not exist in the zip (file 007 is 007_Et_L_Me_L). (4) Sensor sampling is stated as every 20 ms, but the raw timestamps are irregular: 13,531-28,720 samples per 300 s file, repeated timestamps and gaps up to 0.99 s (per-trial counts in trials.csv). (5) One single-sample glitch: trial 21 (021_Et_L_Me_n) at t=201.85 s has CH2 A=37 and CH7 A=3 between neighbours of ~591 and ~912; it is kept in the raw data and does not affect the features (medians; peak uses 1-s medians).
+COMMITTED VS REMOTE. Everything is committed: the exact UCI zip (23.4 MB; 180 raw 20 ms files + the authors' 180 down-sampled 100 ms files, 298 MB uncompressed) plus derived tables. physiology_1.csv = per-trial per-sensor features; physiology_2.csv = deterministic 1 Hz down-sampled time series. Neither truncates the data; full resolution remains in the zip.
+FEATURE DEFINITIONS (physiology_1.csv, computed from the 20 ms raw files; A = acquired value in ADC counts, t = file time in s, Rs(kOhm) = 10*(3110-A)/A as given on the UCI page). A_baseline = median A over t < 60. A_late_release = median A over 180 <= t < 240 (last 60 s of release). A_end = median A over 290 <= t < 300. A_peak_1s = maximum over 1-s bins k = 60..299 of the bin median A (bin k = samples with k <= t < k+1), t_peak_s = first bin k reaching it. R0_kohm, Rmin_kohm, R_late_release_kohm, R_end_kohm = Rs evaluated at A_baseline, A_peak_1s, A_late_release, A_end. R0_over_Rmin = R0_kohm / Rmin_kohm (MOX resistance falls on exposure to reducing gases, so values > 1 indicate a response).
+TIME SERIES (physiology_2.csv, wide by sensor as in the source). One row per (trial, 1-s bin k), k = floor(t), 0 <= k <= 299; bins with no samples are omitted (no row). n_samples = raw samples in the bin; temperature_degC, rh_pct, CH0_A..CH7_A = bin medians of the raw values (A in ADC counts; convert with the Rs formula above). Columns CH0..CH7 are subjects.csv channels.
+TRIALS. trials.csv: Trial = the 3-digit local file id (UCI: 'not related to the order of the measurements'); the true acquisition order is not released. Repetitions were shuffled within each batch (paper section 4.2).
+RELEVANCE / OVERLAP. Analytes are ethylene (faint odour, plant volatile/ripening hormone), methane and carbon monoxide (odourless). Same group and wind tunnel as UCI #251 (vergara_2013 candidate, single gases) and related to UCI #322 (fonollosa_2015 candidate, mixtures in a chamber), but no recordings are shared: these 180 measurements appear only in UCI #309.
+CITATION. UCI asks for the dataset DOI 10.24432/C5JS5P; the paper is open access under CC BY 4.0. Molecules resolved offline from PubChem bulk files (cids_cache.json); CAS/SMILES cross-checks were added by the archive author, not taken from the source.
+"""
+
+[raw]
+"uci309_gas_sensor_array_exposed_to_turbulent_gas_mixtures.zip" = "Exact UCI #309 download (renamed only) from https://archive.ics.uci.edu/static/public/309/gas+sensor+array+exposed+to+turbulent+gas+mixtures.zip, 23,403,793 bytes, sha256 5e9b707e7a44b3dcaf39b62bb46597403fcdd98ec89814b15e4876694db5f41e. dataset_twosources_raw/: 180 headerless CSV files (time s, temperature degC, RH %, 8 sensor A values); dataset_twosources_downsampled/: the authors' 100 ms subsample of the same files"
+
+[processed]
+"molecules.csv" = "3 gases (PubChem, from cids_cache.json)"
+"stimuli.csv" = "30 source configurations: Stimulus (configuration code), CID (one-gas) or Mixture (two-gas), name, concentration_ppm (GC-MS mean, one-gas only), ethylene/interferent level, ppm and flow_sccm, solvent (air), n_trials"
+"mixtures.csv" = "18 two-gas mixtures, long form: Mixture, CID, concentration_ppm (GC-MS mean at sensors), solvent, name, level, flow_sccm (paper Table 2), source_concentration_ppm (cylinder)"
+"subjects.csv" = "8 sensors: Subject (channel CH0-CH7 in file column order), column_in_file (1-based), model, manufacturer, technology, heater_voltage_V"
+"trials.csv" = "180 measurements: Trial (local file id), Stimulus, source_file, n_samples, t_first_s, t_last_s, n_repeated_timestamps, max_sampling_gap_s, temperature_degC_median, rh_pct_median"
+"physiology_1.csv" = "Per-trial per-sensor response features, long form (180 x 8 = 1440 rows): Stimulus, Trial, Subject, A_baseline, A_peak_1s, A_late_release, A_end (ADC counts), t_peak_s, R0_kohm, Rmin_kohm, R_late_release_kohm, R_end_kohm, R0_over_Rmin; definitions in [source].extra"
+"physiology_2.csv" = "1 Hz down-sampled time series, wide by sensor (documented): Stimulus, Trial, time_s (bin start), n_samples, temperature_degC, rh_pct, CH0_A..CH7_A (bin medians, ADC counts); definitions in [source].extra"
+
+[code]
+"main.py" = "Processing workflow: raw zip -> processed tables (offline, deterministic)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "QC against the paper / UCI page and independent spot checks from the raw zip; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 30
+n_molecules = 3
+n_mixtures = 18
+n_measurements = 180
+n_rows = 55489
+unresolved_stimuli = 0
+notes = "All 30 stimuli resolved: 12 one-gas stimuli carry a CID, 18 two-gas stimuli reference mixtures.csv (CID blank by design; the validator counts these 18 as unresolved=18). 0 truly unresolved. measurement_rows = 1440 (physiology_1) + 53792 (physiology_2)"

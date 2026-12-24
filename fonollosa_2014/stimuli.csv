@@ -1,0 +1,31 @@
+Stimulus,CID,Mixture,name,concentration_ppm,ethylene_level,interferent,interferent_level,ethylene_ppm,interferent_ppm,ethylene_flow_sccm,interferent_flow_sccm,solvent,n_trials
+Et_H_CO_H,,Et_H_CO_H,ethylene + carbon monoxide,,high,carbon monoxide,high,96,460,20,200,air,6
+Et_H_CO_L,,Et_H_CO_L,ethylene + carbon monoxide,,high,carbon monoxide,low,96,270,20,80,air,6
+Et_H_CO_M,,Et_H_CO_M,ethylene + carbon monoxide,,high,carbon monoxide,medium,96,397,20,140,air,6
+Et_H_CO_n,6325,,ethylene,96,high,carbon monoxide,zero,96,0,20,0,air,6
+Et_H_Me_H,,Et_H_Me_H,ethylene + methane,,high,methane,high,96,131,20,300,air,6
+Et_H_Me_L,,Et_H_Me_L,ethylene + methane,,high,methane,low,96,51,20,100,air,6
+Et_H_Me_M,,Et_H_Me_M,ethylene + methane,,high,methane,medium,96,115,20,200,air,6
+Et_H_Me_n,6325,,ethylene,96,high,methane,zero,96,0,20,0,air,6
+Et_L_CO_H,,Et_L_CO_H,ethylene + carbon monoxide,,low,carbon monoxide,high,31,460,8,200,air,6
+Et_L_CO_L,,Et_L_CO_L,ethylene + carbon monoxide,,low,carbon monoxide,low,31,270,8,80,air,6
+Et_L_CO_M,,Et_L_CO_M,ethylene + carbon monoxide,,low,carbon monoxide,medium,31,397,8,140,air,6
+Et_L_CO_n,6325,,ethylene,31,low,carbon monoxide,zero,31,0,8,0,air,6
+Et_L_Me_H,,Et_L_Me_H,ethylene + methane,,low,methane,high,31,131,8,300,air,6
+Et_L_Me_L,,Et_L_Me_L,ethylene + methane,,low,methane,low,31,51,8,100,air,6
+Et_L_Me_M,,Et_L_Me_M,ethylene + methane,,low,methane,medium,31,115,8,200,air,6
+Et_L_Me_n,6325,,ethylene,31,low,methane,zero,31,0,8,0,air,6
+Et_M_CO_H,,Et_M_CO_H,ethylene + carbon monoxide,,medium,carbon monoxide,high,46,460,14,200,air,6
+Et_M_CO_L,,Et_M_CO_L,ethylene + carbon monoxide,,medium,carbon monoxide,low,46,270,14,80,air,6
+Et_M_CO_M,,Et_M_CO_M,ethylene + carbon monoxide,,medium,carbon monoxide,medium,46,397,14,140,air,6
+Et_M_CO_n,6325,,ethylene,46,medium,carbon monoxide,zero,46,0,14,0,air,6
+Et_M_Me_H,,Et_M_Me_H,ethylene + methane,,medium,methane,high,46,131,14,300,air,6
+Et_M_Me_L,,Et_M_Me_L,ethylene + methane,,medium,methane,low,46,51,14,100,air,6
+Et_M_Me_M,,Et_M_Me_M,ethylene + methane,,medium,methane,medium,46,115,14,200,air,6
+Et_M_Me_n,6325,,ethylene,46,medium,methane,zero,46,0,14,0,air,6
+Et_n_CO_H,281,,carbon monoxide,460,zero,carbon monoxide,high,0,460,0,200,air,6
+Et_n_CO_L,281,,carbon monoxide,270,zero,carbon monoxide,low,0,270,0,80,air,6
+Et_n_CO_M,281,,carbon monoxide,397,zero,carbon monoxide,medium,0,397,0,140,air,6
+Et_n_Me_H,297,,methane,131,zero,methane,high,0,131,0,300,air,6
+Et_n_Me_L,297,,methane,51,zero,methane,low,0,51,0,100,air,6
+Et_n_Me_M,297,,methane,115,zero,methane,medium,0,115,0,200,air,6

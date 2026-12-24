@@ -1,0 +1,283 @@
+{
+ "archive": "fonollosa_2014",
+ "checks": [
+  {
+   "archive": "5e9b707e7a44b3dcaf39b62bb46597403fcdd98ec89814b15e4876694db5f41e",
+   "check": "raw_zip_sha256",
+   "pass": true,
+   "reference": "sha256 recorded at download 2026-12-23",
+   "source": "https://archive.ics.uci.edu/static/public/309/"
+  },
+  {
+   "archive": 180,
+   "check": "n_measurements",
+   "pass": true,
+   "reference": "180 measurements",
+   "source": "UCI page '# Instances 180'; paper section 2.3"
+  },
+  {
+   "archive": {
+    "n_config": 30,
+    "reps": [
+     6
+    ]
+   },
+   "check": "configurations_x_6_reps",
+   "pass": true,
+   "reference": "30 configurations x 6 repetitions (Table 2; zero+zero absent)",
+   "source": "paper Table 2; UCI page"
+  },
+  {
+   "archive": {
+    "CO": 15,
+    "methane": 15
+   },
+   "check": "configs_per_interferent",
+   "pass": true,
+   "reference": "15 ethylene+CO, 15 ethylene+methane",
+   "source": "UCI page 'Experimental protocol'"
+  },
+  {
+   "archive": "none",
+   "check": "no_zero_zero_config",
+   "pass": true,
+   "reference": "Table 2 shows '\u2014' for 0 sccm + 0 sccm",
+   "source": "paper Table 2"
+  },
+  {
+   "archive": {
+    "TGS2600": 1,
+    "TGS2602": 2,
+    "TGS2610": 1,
+    "TGS2611": 1,
+    "TGS2612": 1,
+    "TGS2620": 2
+   },
+   "check": "sensor_models",
+   "pass": true,
+   "reference": "TGS2611 x1, TGS2612 x1, TGS2610 x1, TGS2600 x1, TGS2602 x2, TGS2620 x2",
+   "source": "paper Table 1"
+  },
+  {
+   "archive": [
+    "TGS2600",
+    "TGS2602",
+    "TGS2602",
+    "TGS2620",
+    "TGS2612",
+    "TGS2620",
+    "TGS2611",
+    "TGS2610"
+   ],
+   "check": "sensor_order",
+   "pass": true,
+   "reference": "TGS2600, TGS2602, TGS2602, TGS2620, TGS2612, TGS2620, TGS2611, TGS2610",
+   "source": "UCI page 'Variable Information'"
+  },
+  {
+   "archive": {
+    "carbon monoxide/high": 460,
+    "carbon monoxide/low": 270,
+    "carbon monoxide/medium": 397,
+    "ethylene/high": 96,
+    "ethylene/low": 31,
+    "ethylene/medium": 46,
+    "methane/high": 131,
+    "methane/low": 51,
+    "methane/medium": 115
+   },
+   "check": "mixture_concentrations_ppm",
+   "pass": true,
+   "reference": "Ethylene (l: 31, m: 46, h: 96), CO (l: 270, m: 397, h: 460), Methane (l: 51, m: 115, h: 131) ppm",
+   "source": "UCI page; paper Table 3"
+  },
+  {
+   "archive": {
+    "bad": [],
+    "n_single": 12
+   },
+   "check": "single_gas_concentrations_ppm",
+   "pass": true,
+   "reference": "12 one-gas configurations, ppm as above",
+   "source": "UCI page; paper Table 3"
+  },
+  {
+   "archive": {
+    "Et_L_Me_H": {
+     "ethylene_ppm": 31,
+     "methane_ppm": 131
+    },
+    "note": "the zip's file 007 is 007_Et_L_Me_L (UCI example names '007_Et_L_Me_H', which is not in the zip; Et_L_Me_H files are 001, 033, 067, 099, 133, 165)"
+   },
+   "check": "uci_example_code_decoding",
+   "pass": true,
+   "reference": "'file 007_Et_L_Me_H contains time series acquired when Ethylene was released at Low concentration (31 ppm ...) and Methane at High concentration (131 ppm ...)'",
+   "source": "UCI page"
+  },
+  {
+   "archive": {
+    "281": "carbon monoxide",
+    "297": "methane",
+    "6325": "ethylene"
+   },
+   "check": "cids",
+   "pass": true,
+   "reference": "ethylene, methane, carbon monoxide (all 3 checked)",
+   "source": "UCI page / paper section 2.3"
+  },
+  {
+   "archive": 1440,
+   "check": "physiology_1_rows",
+   "pass": true,
+   "reference": "180 measurements x 8 sensors = 1440",
+   "source": ""
+  },
+  {
+   "archive": 53792,
+   "check": "physiology_2_rows",
+   "pass": true,
+   "reference": "53792 non-empty 1-s bins (t<300 s) in raw",
+   "source": ""
+  },
+  {
+   "archive": {
+    "mismatch": [],
+    "rows_checked": [
+     45,
+     88,
+     254,
+     334,
+     353,
+     845,
+     885,
+     1229,
+     1393,
+     1413
+    ]
+   },
+   "check": "spot_physiology_1",
+   "pass": true,
+   "reference": "recomputed from raw zip (numpy)",
+   "source": ""
+  },
+  {
+   "archive": {
+    "mismatch": [],
+    "rows_checked": [
+     5028,
+     11105,
+     16263,
+     19105,
+     33283,
+     39075,
+     41381,
+     45728,
+     48914,
+     50452
+    ]
+   },
+   "check": "spot_physiology_2",
+   "pass": true,
+   "reference": "recomputed from raw zip (numpy)",
+   "source": ""
+  },
+  {
+   "archive": {
+    "mismatch": [],
+    "rows_checked": [
+     5,
+     8,
+     16,
+     125,
+     138
+    ]
+   },
+   "check": "spot_trials",
+   "pass": true,
+   "reference": "recomputed from raw zip (numpy)",
+   "source": ""
+  },
+  {
+   "archive": {
+    "files_not_subset": [],
+    "rows_per_file": [
+     2970
+    ]
+   },
+   "check": "uci_downsampled_is_subset_of_raw",
+   "pass": true,
+   "reference": "'subsampled by selecting the closest measurement in the interval from 3 s to 300 s, in steps of 100 ms'",
+   "source": "paper section 3"
+  },
+  {
+   "archive": {
+    "max": 1204.0,
+    "min": 3.0,
+    "n_values_below_100": 2
+   },
+   "check": "adc_range",
+   "pass": true,
+   "reference": "0 < A < 3110 so that Rs = 10*(3110-A)/A > 0",
+   "source": "UCI page formula"
+  },
+  {
+   "archive": {
+    "RH_pct": [
+     35.61,
+     45.35
+    ],
+    "T_degC": [
+     20.04,
+     22.46
+    ]
+   },
+   "check": "env_ranges",
+   "pass": true,
+   "reference": "plausible indoor range",
+   "source": ""
+  },
+  {
+   "archive": {
+    "max_gap_s": 0.99,
+    "n_samples_range": [
+     13531,
+     28720
+    ],
+    "t_first_s": [
+     1.0,
+     3.92
+    ],
+    "t_last_s": [
+     299.79,
+     300.31
+    ]
+   },
+   "check": "sampling_20ms",
+   "pass": true,
+   "reference": "sampled every 20 ms for 300 s (=15000 samples)",
+   "source": "paper section 2.3 (informational: actual timestamps are irregular, see trials.csv)"
+  },
+  {
+   "archive": {
+    "min_median_R0_over_Rmin": 1.0221362429607015
+   },
+   "check": "every_stimulus_gives_response",
+   "pass": true,
+   "reference": "MOX resistance decreases on exposure (R0/Rmin > 1)",
+   "source": ""
+  },
+  {
+   "archive": {
+    "high": 1.3528903426249423,
+    "low": 1.1743347777495847,
+    "medium": 1.272391534865148
+   },
+   "check": "ethylene_dose_order",
+   "pass": true,
+   "reference": "'gas sensors showed higher responses to plumes generated with higher flow rates' (low/medium close: 31 vs 46 ppm)",
+   "source": "paper section 2.3"
+  }
+ ],
+ "n_checks": 22,
+ "n_pass": 22
+}
