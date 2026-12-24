@@ -18,9 +18,6 @@ extra = "link_only because the SI is CC BY-NC-ND 4.0 (no derivatives; STANDARDS 
 "oc1c01495_si_002.xlsx" = { description = "Data File S1: (A) compiled literature OR-odorant pairs (training set), (B) ORs with Orphan/Deorphanized status, (C) odorants with CID, CAS, SMILES", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/oc1c01495_si_002.xlsx", sha256 = "f831f1272b93a07309da44142f7ba5262c257257ae89be75c147b00605f5114e", size_bytes = 360979 }
 "oc1c01495_si_003.xlsx" = { description = "Data File S2: (A) training/test summary, (B) 5-fold CV, (C) RF predictions vs in vitro test results per model, (D) test-set performance", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/oc1c01495_si_003.xlsx", sha256 = "72e3e81ccde0ab675e53fb3eb987176b7e6995b43bc94ef63646742b7fd627a4", size_bytes = 294105 }
 
-[processed]
-# Built locally by main.py into $CONG_2022_DIR/build/ (not committed; link_only)
-
 [qc]
 validator_version = "1.1"
 n_stimuli = 257
@@ -28,6 +25,14 @@ n_molecules = 255
 n_rows = 16309
 unresolved_stimuli = 2
 notes = "link_only: counts are for the locally built tables (not committed). n_rows = measurement rows (441 + 116 + 15752). Unresolved: source CIDs 443157 and 76951386 contradicted by the source's own name and SMILES."
+
+[outputs]
+"molecules.csv" = "255 odorant molecules (PubChem, offline bulk resolver): CID, MolecularWeight, IsomericSMILES, IUPACName, name"
+"stimuli.csv" = "257 odorants: Stimulus, CID, name, CAS, raw_CAS (Excel-mangled values kept), source_smiles, in_test_set, cid_note"
+"subjects.csv" = "910 receptors (human and mouse ORs and variants): Subject, gene_symbol, species, variant, training_status, in_test_panel, tested_in_vitro_here"
+"physiology_1.csv" = "new luciferase test set (SI3 sheet C), 441 unique pairs: Stimulus, Subject, responsive (True/False), tested_for_models"
+"physiology_2.csv" = "Table S5 dose-responses, 116 rows: Stimulus, Subject, responsive, ec50_uM, ec50_ci95_low_uM, ec50_ci95_high_uM, ec50_approximate, raw_ec50 (printed text), note"
+"physiology_3.csv" = "COMPILED literature training set (SI2 sheet A), 15,752 rows, not new measurements: Stimulus, Subject, responsive, source_reference, source_doi"
 
 [code]
 "main.py" = "Link-only workflow: downloads and verifies the SI from the PMC OA bucket, builds molecules.csv, stimuli.csv, subjects.csv, physiology_1.csv (Stimulus, Subject, responsive, tested_for_models: NEW in vitro test-set pairs), physiology_2.csv (Stimulus, Subject, responsive, ec50_uM, ec50_ci95_low_uM, ec50_ci95_high_uM, ec50_approximate, raw_ec50, note: Table S5), physiology_3.csv (Stimulus, Subject, responsive, source_reference, source_doi: COMPILED literature training set)"
