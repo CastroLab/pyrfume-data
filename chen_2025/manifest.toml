@@ -1,0 +1,54 @@
+# Manifest for Chen et al., 2025: MORE-Q-G1, PBE+D3 quantum-mechanical properties of 102 skin body-odour-volatilome molecules (GFN2-xTB geometries)
+[source]
+doi = "10.1038/s41597-025-04616-6"
+url = "https://zenodo.org/records/13741197"
+title = "MORE-Q, a dataset for molecular olfactorial receptor engineering by quantum mechanics"
+authors = "L Chen, L Medrano Sandonas, P Traber, A Dianat, N Tverdokhleb, M Hurevich, S Yitzchaik, R Gutierrez, A Croy, G Cuniberti"
+year = 2025
+journal = "Scientific Data 12:324 (published 2025-02-22; PMC11846975, PMID 39987132)"
+data_doi = "10.5281/zenodo.13741197"
+data_title = "Datasets and geometries for \"MORE-Q, Dataset for molecular olfactorial receptor engineering by quantum mechanics\" (Zenodo, published 2024-09-10)"
+tags = "nonbiological;physicochemical;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/13741197"
+license_class = "open"
+terms = "Zenodo record 13741197 metadata license: cc-by-4.0 (Creative Commons Attribution 4.0 International). Article (Sci Data 12:324): \"This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made.\""
+accessed = 2026-12-24
+related = "Code / user guide: https://github.com/LiC1117/MORE-Q (MIT license per its LICENSE file; not used by main.py). Molecule selection: Keller & Vosshall 2016 (pyrfume archive keller_2016) intersected with Drabinska et al. 2021 J Breath Res 15:034001 (skin volatilome)."
+extra = """
+WHAT THIS IS. Computed (not measured) data. MORE-Q-G1 'OM' group: 102 body-odour-volatilome (BOV) molecules, each one geometry optimised with GFN2-xTB+D4 (xTB 6.6.0), then a single-point PBE/def2-TZVPP+D3 calculation (ORCA 5.0.3) giving 37 properties (paper Table 2). One geometry (conformer) per molecule; no conformer ensemble is released for G1. Tag 'nonbiological' (pure computational chemistry, STANDARDS section 4) + 'physicochemical'. There are no subjects, so no subjects.csv. Stimulus = source molecule key ('01_om'..'102_om'; bov_index = the number used in SI Fig. S1).
+
+IDENTITIES. The HDF5 stores no names, SMILES or CIDs. build_cids_cache.py rebuilt every molecule from atNUM/atXYZ with RDKit rdDetermineBonds (charge 0), computed the standard InChIKey with stereo perceived from the 3D geometry and without stereo, and matched both exactly against PubChem (tools/pubchem_bulk.py, bulk snapshot 2026-12-23). The paper states the 102 molecules are the CID intersection of Keller & Vosshall 2016 and the Drabinska 2021 skin set; the Keller 2016 CID list (keller_2016/molecules.csv) was used as the second identifier to choose between the 3D-stereo CID and the stereo-unspecified CID. Result: 102/102 resolved, 102 distinct CIDs, all in the Keller 2016 set, 0 unresolved, 0 ambiguous (rule per molecule in stimuli.csv cid_rule). 7 molecules had more than one candidate CID (isoeugenol, octanoic acid, 1-octen-3-ol, trans-2-octen-1-ol, cis-3-hexenyl salicylate, camphor, acetic acid), each settled by Keller membership. For 8 molecules with a stereocentre (tonalide, gamma-decalactone, linalool, 2-ethylhexanoic acid, 2-ethylhexanol, 1-hepten-3-ol, 1-octen-3-ol, camphor) the geometry is one arbitrary enantiomer of a stereo-unspecified PubChem/Keller record; smiles_from_xyz keeps the 3D-perceived stereo, CID is the unspecified record. All 102 structures were also checked by eye against SI Fig. S1 (consistent, including E/Z of geranyl/neryl acetate and cis-3-hexenyl salicylate).
+
+TABLES. physiology_1.csv: one row per molecule (natively wide, 102 rows x 69 property columns), every scalar property and every vector/tensor component as its own column, units in names; tensor order xx yy zz xy xz yz, vector order x y z (SI 4.2). physiology_2.csv: one row per atom (2311 rows): element, GFN2-xTB coordinates (Angstrom), Mulliken/Loewdin/Mayer charges (e), PBE+D3 forces (eV/Angstrom); atom = 1-based position in the HDF5 arrays. physiology_3.csv: orbital energies as released (eORB, eV; 22 per molecule, 2244 rows), orbital = 1-based position, occupied = energy <= the source HOMO energy eH. The paper does not define which orbital window eORB holds.
+
+UNIT CORRECTIONS vs paper Table 2 (verified numerically for all 102 molecules, see qc_report.json): (a) vEDIP, vNDIP, vDIP are in e*a0, not Debye: |vDIP| x 2.541746 = DIP (Debye) to within 0.02%; columns named *_e_bohr. vRSDIP is in Debye as stated (|vRSDIP| = DIP). (b) mQP is in e*a0^2, not Buckingham: mQP = mean(diag(NQP+EQP)) to 7e-6, while TQP = 1.34503 x (NQP+EQP) is the Buckingham tensor as stated. Values themselves are unchanged.
+
+OTHER CONSISTENCY CHECKS (all pass): HLgap = eL - eH; mPOL = mean(diag(mTPOL)); RG recomputed from atXYZ and standard atomic masses matches to 6e-7 Angstrom; eigenvalues of the inertia tensor IM give the rotational constants vRS (B = 505379.0/I) to 1e-6; vEDIP + vNDIP = vDIP.
+
+NOT INCLUDED. (1) MORE_Q_G1.hdf5 'REC' group: 18 synthetic mucin-derived glycan receptors on graphene (not odorants; kept in the committed raw HDF5, not tabulated). (2) MORE-Q-G2 (23,838 BOV-receptor dimer configurations, GFN2-xTB + PBE+D3 for 1,836) and MORE-Q-G3 (1,836 BOV-receptor-graphene complexes, VASP PBE+D3): docking/sensor-material data outside pyrfume scope, not downloaded, so not listed in [raw] (no sha256 available; Zenodo md5 given here): MORE_Q_G2.hdf5 1092740778 bytes md5 1ed0ea82b6c00e73664a45b2dccee115, MORE_Q_G3.hdf5 179345541 bytes md5 d498cc7a3705ab0d40d6807409f023d4, Geos.zip 118497482 bytes md5 a0467f77f41786560f10f6132cb6d4b4, all at https://zenodo.org/records/13741197. Their OM sub-tables would add per-dimer BOV properties, not new molecules.
+"""
+
+[raw]
+"MORE_Q_G1.hdf5" = "Zenodo 13741197 file MORE_Q_G1.hdf5 as downloaded (2080175 bytes, md5 88496ebeffe8dd8a4f53295e0fe60114, sha256 b2a4ec9320ea24a160eac9fd5d73039a40cbdf98a9fd5fe12b8c787bcbb06975): groups OM (102 BOV molecules) and REC (18 receptors), keys per paper Table 2"
+"README.txt" = "Zenodo 13741197 README.txt as downloaded (usage notes for the HDF5 files)"
+"createDF.py" = "Zenodo 13741197 createDF.py as downloaded (authors' HDF5 -> pandas reader; documentation only, not run)"
+
+[processed]
+"molecules.csv" = "102 molecules (PubChem, via pubchem_bulk from InChIKeys rebuilt from the geometries)"
+"stimuli.csv" = "Stimulus (source key NN_om) -> CID, name, bov_index (SI Fig. S1 number), formula, n_atoms, smiles_from_xyz, inchikey_from_xyz, inchikey_nostereo_from_xyz (RDKit from atNUM/atXYZ), cid_rule"
+"physiology_1.csv" = "Per-molecule PBE+D3 properties, wide (one row per Stimulus): energies (eV), HOMO/LUMO/gap (eV), atomisation energy (eV), C6 (Eh*a0^6), dipole scalar (D), dipole vectors (e*a0), rotational constants (MHz), rotational-frame dipole (D), nuclear/electronic quadrupole tensors (e*a0^2), total quadrupole tensor (Buckingham), isotropic quadrupole (e*a0^2), polarisability tensor and isotropic (a0^3), radius of gyration (Angstrom), inertia tensor (amu*Angstrom^2), n_atoms, n_orbital_energies"
+"physiology_2.csv" = "Per-atom data, long (Stimulus, atom): atomic_number, element, x_A, y_A, z_A (GFN2-xTB geometry), charge_mulliken_e, charge_loewdin_e, charge_mayer_e, force_{x,y,z}_eV_per_A (PBE+D3)"
+"physiology_3.csv" = "Orbital energies as released, long (Stimulus, orbital): orbital_energy_eV, occupied (energy <= source HOMO eH)"
+
+[code]
+"main.py" = "Processing workflow (offline; h5py, numpy, pandas)"
+"build_cids_cache.py" = "One-off identity reconstruction (RDKit xyz -> InChIKey) and PubChem bulk lookup that writes cids_cache.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 102
+n_molecules = 102
+n_rows = 4861
+unresolved_stimuli = 0
+notes = "Computed data; identities rebuilt from geometries, 102/102 resolved; two unit corrections vs paper Table 2 (dipole vectors e*a0, mQP e*a0^2)"
