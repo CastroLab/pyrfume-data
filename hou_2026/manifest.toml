@@ -14,7 +14,7 @@ extra = """Journal: npj Science of Food (2026), PMCID PMC13558726. The data are 
 Scope: only Table S2 is ingested. It holds aqueous ODTs determined in the authors' laboratory (Methods: 30 trained panelists, age 25 +/- 3, 1:1 gender ratio, ISO 8586:2023 selection, 3-AFC per ISO 13301:2018, threefold geometric dilution series in ultrapure water, 20 mL in 60 mL amber bottles, each level in triplicate, individual BET thresholds, group ODT = geometric mean across panelists, SD of log10 individual thresholds, 95% CI). It covers 177 'External Validation' and 12 'Screening Verification' compounds. Table S1 (1003-compound modelling set) is NOT ingested: Methods say it "used the monograph Odor Thresholds (2011 edition) edited by Van Gemert as the primary data source", a commercial compilation. Tables S3-S5 are model outputs or descriptors.
 Not processed: model predictions in Table S2 (Predicted_pT, Predicted_ODT_mg_L, Absolute_error_pT); they remain in the committed raw file. No per-panelist data were released, so there is no subjects.csv. Measurements are per-stimulus aggregates over 30 panelists.
 Stimulus IDs are the source CAS numbers. 7 stimuli are left unresolved (CID blank) because the source compound name names a different molecule than the CAS number (see stimuli.csv unresolved_reason and main.py NAME_CAS_CONFLICTS).
-Stereo caveats: CIDs follow the CAS number. PubChem maps the generic CAS of citral (5392-40-5) and nerolidol (7212-44-4) to the (E) isomers, and other CAS numbers map to stereo-specific CIDs (e.g. 103-54-8 to (E)-cinnamyl acetate). 93-16-3 is named (E) in the source, but the CAS matched 3 CIDs and the source SMILES confirmed the non-stereo CID 7128. 75-65-0 is named 'Butanol' in the source, and the CAS is tert-butanol.
+Stereo caveats: CIDs follow the CAS number. PubChem maps the generic CAS of citral (5392-40-5) and nerolidol (7212-44-4) to the (E) isomers, and other CAS numbers map to stereo-specific CIDs (e.g. 103-54-8 to (E)-cinnamyl acetate). 93-16-3 is named (E) in the source and the CAS matched 3 CIDs; the source SMILES has no stereo marks, so the CAS candidate that is also an exact hit for the source name, (E)-methyl isoeugenol CID 637776, is used (structure agrees with the source SMILES; reviewer finding on PR #2). 75-65-0 is named 'Butanol' in the source, and the CAS is tert-butanol.
 Data caveats: for 5 compounds (589-82-2, 21662-13-5, 2179-60-4, 24168-70-5, 24683-00-9) the published 95% CI does not contain the published group ODT. Values are kept as published. purity_pct is parsed from the mixed source strings (fractions such as '0.98', or percents with qualifiers such as '>=98%'); qualifiers are dropped and the original is kept in purity_raw. 3 Table S2 compounds also occur in Table S1 (15111-56-5, 24168-70-5, 24683-00-9), although the paper says validation compounds were not used in training."""
 
 [raw]
@@ -30,7 +30,7 @@ Data caveats: for 5 compounds (589-82-2, 21662-13-5, 2179-60-4, 24168-70-5, 2468
 "build_cids_cache.py" = "One-off builder of cids_cache.json using tools/pubchem_bulk.py (CAS, cross-checked against source SMILES)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 189
 n_molecules = 182
 n_rows = 189

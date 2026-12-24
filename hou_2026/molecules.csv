@@ -14,7 +14,6 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 6998,122.12,C1=CC=C(C(=C1)C=O)O,2-hydroxybenzaldehyde,salicylaldehyde
 7044,138.25,C1CCC2CCCCC2C1,"1,2,3,4,4a,5,6,7,8,8a-decahydronaphthalene",decahydronaphthalene
 7095,154.21,C1=CC=C(C=C1)C2=CC=CC=C2,"1,1'-biphenyl",biphenyl
-7128,178.23,CC=CC1=CC(=C(C=C1)OC)OC,"1,2-dimethoxy-4-prop-1-enylbenzene",methyl isoeugenol
 7165,150.18,CCOC(=O)C1=CC=CC=C1,ethyl benzoate,ethyl benzoate
 7175,180.2,CCCOC(=O)C1=CC=C(C=C1)O,propyl 4-hydroxybenzoate,propylparaben
 7193,192.26,CC(C)CCOC(=O)C1=CC=CC=C1,3-methylbutyl benzoate,isoamyl benzoate
@@ -159,6 +158,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 520098,166.22,CCC(C)C1=NC=CN=C1OC,2-butan-2-yl-3-methoxypyrazine,2-sec-butyl-3-methoxypyrazine
 520326,172.27,CCC(C)C(=O)OCCC(C)C,3-methylbutyl 2-methylbutanoate,3-methylbutyl 2-methylbutanoate
 522214,144.21,CCC(C)C(=O)OC(C)C,propan-2-yl 2-methylbutanoate,isopropyl 2-methylbutyrate
+637776,178.23,C/C=C/C1=CC(=C(C=C1)OC)OC,"1,2-dimethoxy-4-[(E)-prop-1-enyl]benzene",methylisoeugenol
 638011,152.24,CC(=CCC/C(=C/C=O)/C)C,"(2E)-3,7-dimethylocta-2,6-dienal",citral
 697993,167.26,C1=CC=C2C(=C1)NC(=S)S2,"3H-1,3-benzothiazole-2-thione",2-mercaptobenzothiazole
 853433,164.2,C/C=C/C1=CC(=C(C=C1)O)OC,2-methoxy-4-[(E)-prop-1-enyl]phenol,isoeugenol

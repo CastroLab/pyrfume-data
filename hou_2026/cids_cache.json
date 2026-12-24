@@ -2060,13 +2060,13 @@
     637776,
     1549045
    ],
-   "cid": 7128,
-   "note": "CAS ambiguous; confirmed by source SMILES",
+   "cid": 637776,
+   "note": "CAS ambiguous; confirmed by source name (structure agrees with source SMILES)",
    "smiles": "CC=CC1=CC(=C(C=C1)OC)OC",
    "smiles_candidates": [
     7128
    ],
-   "via": "cas+smiles"
+   "via": "cas+name"
   },
   "93-89-0": {
    "candidates": [
@@ -3023,6 +3023,13 @@
    "MolecularWeight": 113.19,
    "name": "4,5-dimethylthiazole"
   },
+  "637776": {
+   "CID": 637776,
+   "IUPACName": "1,2-dimethoxy-4-[(E)-prop-1-enyl]benzene",
+   "IsomericSMILES": "C/C=C/C1=CC(=C(C=C1)OC)OC",
+   "MolecularWeight": 178.23,
+   "name": "methylisoeugenol"
+  },
   "638011": {
    "CID": 638011,
    "IUPACName": "(2E)-3,7-dimethylocta-2,6-dienal",
@@ -3127,13 +3134,6 @@
    "IsomericSMILES": "C1=CC=C(C=C1)C2=CC=CC=C2",
    "MolecularWeight": 154.21,
    "name": "biphenyl"
-  },
-  "7128": {
-   "CID": 7128,
-   "IUPACName": "1,2-dimethoxy-4-prop-1-enylbenzene",
-   "IsomericSMILES": "CC=CC1=CC(=C(C=C1)OC)OC",
-   "MolecularWeight": 178.23,
-   "name": "methyl isoeugenol"
   },
   "7165": {
    "CID": 7165,
