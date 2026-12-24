@@ -26,7 +26,13 @@ M2OR overlap: M2OR_20230428 has 19,882 rows with this DOI (40 receptors, 170 InC
 "OdorantDilutionGuide.xlsx" = { description = "Odorant dilution guide for the 20171201 screen: names, CAS, MW, notes (114 rows)", url = "https://raw.githubusercontent.com/KosuriLab/olfaction/97d11d8acd1e6ea3d35c8e20e5ad807034c913e9/SelfContainedR/OdorantDilutionGuide.xlsx", sha256 = "68cb1ca99a260b6fb85a0a854cdbd784a301c9a1121af224988186c548231bd2", size_bytes = 46849 }
 "20171018_Odorant_list-cdm.xlsx" = { description = "Odorant list for the 20171018 screen (81 rows; one CAS)", url = "https://raw.githubusercontent.com/KosuriLab/olfaction/97d11d8acd1e6ea3d35c8e20e5ad807034c913e9/SelfContainedR/20171018_Odorant_list-cdm.xlsx", sha256 = "b0600f8693617268429912ce6c9a0d139b2a213e21add8446f536e98b946b0e6", size_bytes = 12119 }
 
-[processed]
+[outputs]
+"molecules.csv" = "164 odorant molecules (PubChem, offline bulk resolver): CID, MolecularWeight, IsomericSMILES, IUPACName, name"
+"stimuli.csv" = "186 stimuli (173 odorants, 9 mixtures/perfumes/essential oils, 4 controls): Stimulus, CID, name, CAS, stimulus_type, solvent, in_edger_output, note"
+"subjects.csv" = "43 receptor lines: Subject (MORx-y), source_or_code, source_realname, name_source, gene_symbol, species, variant, in_edger_output, in_paper_analysis"
+"physiology_1.csv" = "edgeR output, 22,120 rows: Stimulus, Subject, concentration_uM (10/100/1000), log2_fold_change, log2_cpm, likelihood_ratio, p_value, fdr_bh"
+"physiology_2.csv" = "per-plate barcode frequencies and fold induction, 28,683 rows: Stimulus, Subject, concentration_uM, plate, rep1-3_freq (fraction of well reads), freq_mean, freq_sd, population_freq, population_sem, well_median_norm_activation, corrected_fold_induction (unitless), corrected_fold_induction_sd, sd_diff"
+"physiology_3.csv" = "per-replicate barcode read counts, 86,049 rows: Stimulus, Subject, concentration_uM, plate, rep, barcode_reads, well_total_reads (counts)"
 
 [code]
 "main.py" = "Link-only workflow: downloads the pinned raw files, verifies sha256/size, builds molecules/stimuli/subjects/physiology_1..3 locally (offline except the download)"
