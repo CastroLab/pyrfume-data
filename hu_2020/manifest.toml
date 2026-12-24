@@ -11,15 +11,16 @@ license_url = "https://creativecommons.org/licenses/by/4.0/"
 license_class = "oa_supplement"
 accessed = 2026-12-23
 extra = """Journal: eNeuro 7(2):ENEURO.0103-19.2019 (PMC7189481). License statement in the PMC OA record (PMC7189481.1.txt, PMC open-data bucket): "This is an open-access article distributed under the terms of the Creative Commons Attribution 4.0 International license"; Extended Data files are part of that article.
-Three assays, one table each (subject = mouse OR, source names Olfr*):
+Four tables (subject = mouse OR, source names Olfr*):
  physiology_1 = pS6-IP-Seq in vivo, C57BL/6J mice (P20-22), 1 h exposure to 10 ul odorant on blotting paper at 0.01/0.1/1/100 % (v/v, diluted in distilled water; 100 % = neat) starting concentration; edgeR exposed vs unexposed, n = 3 mice each (Ext. Data 2-2..2-9). 8 stimuli x 1088 intact ORs.
  physiology_2 = cAMP luciferase reporter in Hana3A cells, 516 ORs x acetophenone 3/30/300 uM (Ext. Data 4-1). These in vitro values were originally reported by Jiang et al. 2015 Nat Neurosci (doi 10.1038/nn.4104) and are republished here under CC BY. Values are normalized (Fig. 4 legend: 100 = fold increase of Olfr1126 at 300 uM; 0 = empty Rho-pCI vector at 3 uM); source header 'FoldLuciferaseInduction<conc>'. Negative values are as released.
  physiology_3 = edgeR re-analysis (authors' UTR+STAR pipeline) of the von der Weid et al. 2015 Nat Neurosci (doi 10.1038/nn.4100) DREAM RNA-Seq, 5 % acetophenone (Ext. Data 5-3), 1087 ORs (Olfr329 absent in source). In DREAM, activated ORs are DOWN-regulated (negative log2FC), the opposite sign convention to pS6-IP-Seq. The original von der Weid data are not openly licensed; only this CC BY re-analysis is included. The '5% ACT' columns of Ext. Data 3-3 (s20) are these DREAM values.
+ physiology_4 = Hu et al.'s re-analysis of the Jiang et al. 2015 Nat Neurosci (doi 10.1038/nn.4104) pS6-IP-Seq fastq for acetophenone 1 % and 100 % (Ext. Data 4-2, s23): 87 ORs = the 86 ACT-responsive ORs reported by Jiang 2015 + Olfr888 (column jiang2015_act_responsive = False for Olfr888 only), each analysed with two pipelines (alignment_pipeline = 'CDS+Bowtie', Jiang's original coding-exon annotation, or 'UTR+STAR', Hu's UTR-inclusive pipeline); columns log2_fold_change (edgeR logFC) and p_value_fdr only, as released (no raw p, base means or read counts in the source). 2 stimuli x 87 ORs x 2 pipelines = 348 rows. Separate stimulus IDs ACT_1pct_Jiang2015 / ACT_100pct_Jiang2015 because these are Jiang 2015's exposures (polyclonal pS6 antibody, different mice), not this paper's ACT_1pct / ACT_100pct; their solvent is left blank (not stated by Hu et al.). The source's third column pair per concentration ('Current 2019 fastq, UTR+STAR') equals physiology_1 ACT_1pct / ACT_100pct exactly (QC) and is not duplicated. One source cell is the literal string 'NA' (Olfr1245, 1 % ACT, CDS+Bowtie logFC, FDR = 1) and is an empty cell here. QC reproduces the Discussion statement that 51 of Jiang's 86 ORs are enriched in this study.
 physiology_1/3 columns: edgeR logFC (log2, odor/control), raw p, FDR-adjusted p, baseMean / baseMeanA (control) / baseMeanB (odor) normalized counts, then raw read counts of the 3 control (No1-3) and 3 exposed (Ac1-3 / TMT1-3) libraries. Wide in replicates as released. Controls are shared between some conditions (e.g. ACT 0.01 % and 0.1 % have identical No1-3 counts), as in the source. ORs with zero reads in all libraries keep edgeR's output (logFC ~1e-16, p = 1).
 Precision: s10 (0.1 % ACT) logFC and s13 (0.01 % TMT) values are rounded in the source (8-10 and ~3-10 significant digits); summary sheets s18/s19 carry more digits for enriched ORs. Values are kept as in the per-condition files; QC confirms agreement within rounding.
 subjects.csv: gene_symbol = source symbol (2019 MGI 'Olfr' nomenclature), not remapped to current 'Or' symbols (no source mapping table). accession and variant columns omitted: the source gives neither (endogenous C57BL/6J genes in vivo). Dorsal/ventral RNA-Seq classification (412 dorsal / 558 ventral / 117 unclassified) and log2(ventral/dorsal) + FDR from Ext. Data 2-10; gene strand, locus (Ensembl GRCm38 coordinates per Methods), class I flag and inferred zone index (Tan & Xie 2018, as given; 'low expression'/'unusual' kept in inferred_zone_index_note) from the same sheet. 6 names occur twice there (two loci); a field is blank where the two rows disagree.
 Molecules: both odorants given by name and drawn in Fig. 2A (no CAS). TMT: the name '2,5-dihydro-2,4,5-trimethylthiazoline' is a PubChem synonym of CID 263626 only, and the Fig. 2A structure (C=N between the S- and N-bound ring carbon) has the same InChIKey (CIEKNJJOENYFQL-UHFFFAOYSA-N, 2,4,5-trimethyl-4,5-dihydrothiazole). Note for users: the name literally denotes the 3-thiazoline isomer (CID 181287), which is how 'TMT' fox odor is often described; the archive follows the source's drawn structure and the unique name match. No stereo given (racemic/unspecified). 0 unresolved stimuli.
-Not tabulated (raw only): Ext. Data 2-11/2-12/3-3/3-4/5-2 are subsets of the tabulated data; Ext. Data 4-2 (s23) is a re-analysis of Jiang et al. 2015 fastq for 87 ORs at 1/100 % ACT; Ext. Data 1 (s26) is the authors' R code.
+Not tabulated (raw only): Ext. Data 2-11/2-12/3-3/3-4/5-2 are subsets of the tabulated data; Ext. Data 1 (s26) is the authors' R code.
 Raw reads: GEO GSE135101 (reference only, not mirrored): https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135101
 M2OR overlap: 0 rows in M2OR (M2OR_20230428.csv) carry this DOI; 0 rows carry Jiang 2015 (10.1038/nn.4104) or von der Weid 2015 (10.1038/nn.4100). Everything here is new relative to M2OR."""
 
@@ -38,18 +39,19 @@ M2OR overlap: 0 rows in M2OR (M2OR_20230428.csv) carry this DOI; 0 rows carry Ji
 "enu-eN-NWR-0103-19-s20.xlsx" = "Extended Data 3-3: 138 ACT-enriched ORs incl. DREAM 5% ACT columns (subset; QC only)"
 "enu-eN-NWR-0103-19-s21.xlsx" = "Extended Data 3-4: 80 TMT-enriched ORs (subset; QC only)"
 "enu-eN-NWR-0103-19-s22.xlsx" = "Extended Data 4-1: in vitro luciferase vs in vivo FDR, 516 ORs"
-"enu-eN-NWR-0103-19-s23.xlsx" = "Extended Data 4-2: Jiang et al. 2015 fastq re-analysis, 86 ACT ORs + Olfr888 (not tabulated)"
+"enu-eN-NWR-0103-19-s23.xlsx" = "Extended Data 4-2: Jiang et al. 2015 fastq re-analysis, 86 ACT ORs + Olfr888, 1/100 % ACT (physiology_4)"
 "enu-eN-NWR-0103-19-s24.xlsx" = "Extended Data 5-2: DREAM vs pS6-IP-Seq, 45 ORs (subset; not tabulated)"
 "enu-eN-NWR-0103-19-s25.xlsx" = "Extended Data 5-3: edgeR re-analysis of von der Weid 2015 DREAM data, 5% ACT, 1087 ORs"
 "enu-eN-NWR-0103-19-s26.zip" = "Extended Data 1: R code for differential expression analysis"
 
 [processed]
 "molecules.csv" = "Molecules used (PubChem, offline bulk resolver): acetophenone, TMT"
-"stimuli.csv" = "12 stimuli: odorant x concentration x assay (concentration_pct_v_v for in vivo, concentration_uM for in vitro; solvent; assay)"
+"stimuli.csv" = "14 stimuli: odorant x concentration x assay/source experiment (concentration_pct_v_v for in vivo, concentration_uM for in vitro; solvent; assay)"
 "subjects.csv" = "1088 mouse ORs: source symbol, species, dorsal/ventral class and stats, strand, locus, class I, inferred zone index"
 "physiology_1.csv" = "pS6-IP-Seq in vivo, long by Stimulus x Subject: log2_fold_change, p_value, p_value_fdr, base means (normalized counts), raw reads per replicate (3 control, 3 odor)"
 "physiology_2.csv" = "Luciferase in vitro (Hana3A), long by Stimulus x Subject: luciferase_response_norm_pct (100 = Olfr1126 at 300 uM ACT, 0 = empty vector at 3 uM)"
 "physiology_3.csv" = "DREAM re-analysis (5% ACT), by Subject: same columns as physiology_1 (activated ORs have negative log2_fold_change)"
+"physiology_4.csv" = "Jiang et al. 2015 pS6-IP-Seq fastq re-analysed by Hu et al. (ACT 1/100 %), long by Stimulus x Subject x alignment_pipeline (CDS+Bowtie | UTR+STAR): log2_fold_change, p_value_fdr, jiang2015_act_responsive"
 
 [code]
 "main.py" = "Processing workflow (offline)"
@@ -58,8 +60,8 @@ M2OR overlap: 0 rows in M2OR (M2OR_20230428.csv) carry this DOI; 0 rows carry Ji
 
 [qc]
 validator_version = "1.0"
-n_stimuli = 12
+n_stimuli = 14
 n_molecules = 2
-n_rows = 11339
+n_rows = 11687
 unresolved_stimuli = 0
-notes = "25 checks, 24 pass; 1 documented discrepancy: Ext. Data 4-1 has 106 ORs > 2.33 at 300 uM ACT vs 105 stated in the text"
+notes = "30 checks, 29 pass; 1 documented discrepancy: Ext. Data 4-1 has 106 ORs > 2.33 at 300 uM ACT vs 105 stated in the text"

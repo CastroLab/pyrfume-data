@@ -15,7 +15,7 @@ Raw file -> Extended Data (ED) mapping (from the article's ED list, in order):
   s18, s19  ED 2-11/2-12 subsets of s09..s16 (enriched ORs), used only for QC
   s20, s21  ED 3-3/3-4   subsets (138 ACT / 80 TMT ORs), used only for QC
   s22       ED 4-1       in vitro luciferase (Hana3A) for 516 ORs at 3/30/300 uM ACT
-  s23       ED 4-2       Jiang et al. 2015 fastq re-analysis, 87 ORs (raw only, not tabulated)
+  s23       ED 4-2       Jiang et al. 2015 fastq re-analysis, 86 Jiang ACT ORs + Olfr888, 1/100 % ACT
   s24       ED 5-2       DREAM vs pS6 comparison (45 ORs), subset, raw only
   s25       ED 5-3       edgeR re-analysis of von der Weid et al. 2015 DREAM data, 5% ACT
   s26       ED 1         R code for the differential expression analysis (zip)
@@ -24,6 +24,7 @@ Outputs
   physiology_1.csv  pS6-IP-Seq in vivo (8 stimuli x 1088 ORs), long form
   physiology_2.csv  luciferase in vitro (3 stimuli x 516 ORs), long form
   physiology_3.csv  DREAM re-analysis in vivo (1 stimulus x 1087 ORs)
+  physiology_4.csv  Jiang et al. 2015 pS6-IP-Seq fastq re-analysed (2 stimuli x 87 ORs x 2 pipelines)
 """
 import json
 from pathlib import Path
@@ -50,6 +51,15 @@ LUC = {
     "FoldLuciferaseInduction300uM": ("ACT_300uM", 300.0),
 }
 DREAM = ("ACT_5pct_DREAM", ACT, 5.0)
+# ED 4-2 (s23): Jiang et al. 2015 pS6-IP-Seq fastq (polyclonal antibody, separate experiment from
+# s09-s12), re-analysed by Hu et al. with two pipelines. Separate stimulus IDs because the exposure
+# experiment differs from this paper's ACT_1pct / ACT_100pct (same odorant and % v/v).
+# (stimulus id, % v/v, first column of the 9-column block for this concentration)
+JIANG = [("ACT_1pct_Jiang2015", 1.0, 0), ("ACT_100pct_Jiang2015", 100.0, 10)]
+# Within a block: +0 id, then (logFC, FDR) pairs at these offsets; the third pair ('Current 2019
+# fastq UTR+STAR') repeats physiology_1 ACT_1pct / ACT_100pct (checked in qc.py) and is not copied.
+JIANG_PIPELINES = [("CDS+Bowtie", 1), ("UTR+STAR", 4)]
+JIANG_EXTRA_OR = "Olfr888"  # sheet title '86 Jiang ACT ORs Olfr888': last row, not one of Jiang's 86
 
 EDGER_COLS = {
     "id": "Subject",
@@ -114,6 +124,45 @@ def physiology_dream():
     assert len(df) == 1087, len(df)  # paper: re-analysis over 1087 ORs (Olfr329 absent)
     df.insert(0, "Stimulus", DREAM[0])
     return df.sort_values("Subject").set_index("Stimulus")
+
+
+def physiology_jiang():
+    """ED 4-2 (s23). Row 0 = condition banner, row 1 = header, then 87 ORs. Two side-by-side
+    blocks (1 % ACT cols 0-8, 100 % ACT cols 10-18), each: label/id, then logFC + FDR for
+    'Jiang et al. 2015 fastq, CDS+Bowtie alignment', 'Jiang et al. 2015 fastq, UTR+STAR
+    alignment', 'Current 2019 fastq, UTR+STAR alignment'.
+    """
+    # keep_default_na=False so that the one literal 'NA' string (Olfr1245, 1 % ACT, CDS+Bowtie
+    # logFC; edgeR NA, FDR = 1) is converted explicitly below rather than by pandas' NA heuristics.
+    raw = pd.read_excel(HERE / RAW.format(23), header=None, engine="openpyxl", keep_default_na=False)
+    raw = raw.mask(raw.eq(""))  # empty cells (blank spacer columns 9, 19)
+    na_cells = raw.iloc[2:].eq("NA")
+    assert int(na_cells.values.sum()) == 1, int(na_cells.values.sum())
+    raw = raw.mask(raw.eq("NA"))  # missing value -> empty cell (STANDARDS §8)
+    banner, hdr, body = raw.iloc[0], raw.iloc[1], raw.iloc[2:].reset_index(drop=True)
+    assert len(body) == 87, len(body)  # 86 Jiang 2015 ACT ORs + Olfr888
+    assert body.iloc[-1, 0] == JIANG_EXTRA_OR
+    parts = []
+    for stim, pct, c0 in JIANG:
+        assert str(banner[c0]).strip() == f"{pct:g}% ACT", banner[c0]
+        ids = body[c0]
+        # every block repeats the OR id; all must agree row by row
+        for off in (3, 6):
+            assert hdr[c0 + off] == "id" and (body[c0 + off] == ids).all()
+        assert ids.is_unique and ids.notna().all()
+        for pipe, off in JIANG_PIPELINES:
+            # banner over each pair: 'Jiang et al. 2015 fastq' | '<pipeline> alignment'
+            assert "Jiang" in str(banner[c0 + off]), banner[c0 + off]
+            assert str(banner[c0 + off + 1]).startswith(pipe), banner[c0 + off + 1]
+            assert hdr[c0 + off] == "logFoldChange" and hdr[c0 + off + 1] == "PValueFDRadjusted"
+            parts.append(pd.DataFrame({
+                "Stimulus": stim, "Subject": ids.values, "alignment_pipeline": pipe,
+                "log2_fold_change": body[c0 + off].astype(float).values,
+                "p_value_fdr": body[c0 + off + 1].astype(float).values,
+                "jiang2015_act_responsive": (ids != JIANG_EXTRA_OR).values,
+            }))
+    out = pd.concat(parts, ignore_index=True)
+    return out.sort_values(["Stimulus", "Subject", "alignment_pipeline"]).set_index("Stimulus")
 
 
 def zone_annotation():
@@ -183,6 +232,10 @@ def stimuli_table(cache):
                          assay="cAMP luciferase reporter in Hana3A cells (data of Jiang et al. 2015)"))
     rows.append(dict(Stimulus=DREAM[0], name=DREAM[1], concentration_pct_v_v=DREAM[2],
                      assay="DREAM in vivo (von der Weid et al. 2015 data, re-analysed)"))
+    for stim, pct, _ in JIANG:
+        # solvent left blank: Hu et al. do not state the dilution solvent of the Jiang 2015 exposures
+        rows.append(dict(Stimulus=stim, name=ACT, concentration_pct_v_v=pct,
+                         assay="pS6-IP-Seq in vivo (Jiang et al. 2015 data, fastq re-analysed)"))
     st = pd.DataFrame(rows)
     st.insert(1, "CID", st["name"].map(cid).astype("Int64"))
     st = st[["Stimulus", "CID", "name", "concentration_pct_v_v", "concentration_uM", "solvent", "assay"]]
@@ -200,9 +253,10 @@ def main():
     p1 = physiology_ps6()
     p2 = physiology_luciferase()
     p3 = physiology_dream()
+    p4 = physiology_jiang()
     stimuli = stimuli_table(cache)
     molecules = molecules_table(cache, stimuli["CID"].dropna())
-    ids = set(p1["Subject"]) | set(p2["Subject"]) | set(p3["Subject"])
+    ids = set(p1["Subject"]) | set(p2["Subject"]) | set(p3["Subject"]) | set(p4["Subject"])
     subjects = subjects_table(ids)
 
     molecules.to_csv(HERE / "molecules.csv", **CSV_KW)
@@ -211,6 +265,7 @@ def main():
     p1.to_csv(HERE / "physiology_1.csv", **CSV_KW)
     p2.to_csv(HERE / "physiology_2.csv", **CSV_KW)
     p3.to_csv(HERE / "physiology_3.csv", **CSV_KW)
+    p4.to_csv(HERE / "physiology_4.csv", **CSV_KW)
 
 
 if __name__ == "__main__":

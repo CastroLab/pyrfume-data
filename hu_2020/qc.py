@@ -30,6 +30,7 @@ def raw_rows(n, header_row):
 p1 = pd.read_csv(HERE / "physiology_1.csv")
 p2 = pd.read_csv(HERE / "physiology_2.csv")
 p3 = pd.read_csv(HERE / "physiology_3.csv")
+p4 = pd.read_csv(HERE / "physiology_4.csv")
 st = pd.read_csv(HERE / "stimuli.csv")
 sb = pd.read_csv(HERE / "subjects.csv")
 mol = pd.read_csv(HERE / "molecules.csv")
@@ -40,10 +41,10 @@ check("pS6 ORs per condition", "1088 intact OR genes (Methods)",
 check("luciferase ORs", "516 out of the 1088 ... ORs (Fig. 4A legend)", p2.Subject.nunique(),
       p2.Subject.nunique() == 516)
 check("DREAM re-analysis ORs", "1087 ORs (verification note; Ext. Data 5-3)", len(p3), len(p3) == 1087)
-check("stimuli", "ACT, TMT x 0.01/0.1/1/100 % (pS6); ACT 3/30/300 uM (in vitro); 5 % ACT (DREAM)",
-      len(st), len(st) == 12)
-check("measurement rows", "8x1088 + 3x516 + 1087 = 11339", len(p1) + len(p2) + len(p3),
-      len(p1) + len(p2) + len(p3) == 11339)
+check("stimuli", "ACT, TMT x 0.01/0.1/1/100 % (pS6); ACT 3/30/300 uM (in vitro); 5 % ACT (DREAM); "
+      "ACT 1/100 % (Jiang 2015 re-analysis)", len(st), len(st) == 14)
+check("measurement rows", "8x1088 + 3x516 + 1087 + 2x87x2 = 11687", len(p1) + len(p2) + len(p3) + len(p4),
+      len(p1) + len(p2) + len(p3) + len(p4) == 11687)
 
 # --- enriched-OR counts vs Fig. 2B/D and text ------------------------------------------------
 paper_005 = {"ACT_0.01pct": 6, "ACT_0.1pct": 9, "ACT_1pct": 33, "ACT_100pct": 115,
@@ -105,6 +106,39 @@ tested = act_enr & set(act300.Subject)
 both = act_enr & set(act300[act300.luciferase_response_norm_pct > 2.33].Subject)
 check("in vivo enriched tested / activated in vitro", "89 out of the 138 ... tested in vitro and 46 (52%) were activated",
       (len(tested), len(both)), len(tested) == 89 and len(both) == 46)
+
+# --- Ext. Data 4-2: Jiang et al. 2015 fastq re-analysis (physiology_4) ----------------------
+hdr23, rows23 = raw_rows(23, 1)
+check("Jiang re-analysis rows vs source", "Ext. Data 4-2: 86 Jiang ACT ORs + Olfr888 (87 rows) x 2 conc x 2 pipelines",
+      {"rows": len(p4), "raw_ORs": len(rows23), "ORs": p4.Subject.nunique(),
+       "jiang_flagged": p4[p4.jiang2015_act_responsive].Subject.nunique()},
+      len(rows23) == 87 and len(p4) == 87 * 2 * 2 and p4.Subject.nunique() == 87
+      and p4[p4.jiang2015_act_responsive].Subject.nunique() == 86
+      and set(p4[~p4.jiang2015_act_responsive].Subject) == {"Olfr888"})
+jiang86 = set(p4[p4.jiang2015_act_responsive].Subject)
+ov = len(jiang86 & act_enr)
+check("Jiang 86 ORs also enriched here", "Out of the total 86 ACT responsive ORs reported by Jiang et al. (2015), "
+      "51 of these ORs were also identified by our current study (Discussion)", ov, ov == 51,
+      "enriched = FDR < 0.05 and logFC > 0 at any ACT concentration in physiology_1")
+# 'Current 2019 fastq UTR+STAR' columns of ED 4-2 (cols 7-8 / 17-18) must equal physiology_1
+d = 0.0
+for stim, c in [("ACT_1pct", 7), ("ACT_100pct", 17)]:
+    for r in rows23:
+        d = max(d, abs(v(stim, r[c - 1], "log2_fold_change") - r[c]),
+                abs(v(stim, r[c - 1], "p_value_fdr") - r[c + 1]) / max(abs(r[c + 1]), 1e-300))
+check("Ext. Data 4-2 '2019 fastq' columns equal physiology_1", "same edgeR results", d, d < 1e-9,
+      "max abs logFC diff or relative FDR diff; these columns are therefore not copied into physiology_4")
+na_raw = [(r[0], c) for r in rows23 for c, x in enumerate(r) if x == "NA"]
+na_arch = p4[p4.log2_fold_change.isna()][["Stimulus", "Subject", "alignment_pipeline"]].values.tolist()
+check("physiology_4 missing values", "Ext. Data 4-2 has one literal 'NA' (edgeR NA logFC, FDR = 1)",
+      {"raw_NA_cells": na_raw, "archive_blank": na_arch},
+      na_raw == [("Olfr1245", 1)] and na_arch == [["ACT_1pct_Jiang2015", "Olfr1245", "CDS+Bowtie"]])
+ok4 = (p4.p_value_fdr.between(0, 1).all() and p4.drop(columns="log2_fold_change").isna().sum().sum() == 0
+       and set(p4.alignment_pipeline) == {"CDS+Bowtie", "UTR+STAR"}
+       and set(p4.Stimulus) == {"ACT_1pct_Jiang2015", "ACT_100pct_Jiang2015"}
+       and not p4.duplicated(["Stimulus", "Subject", "alignment_pipeline"]).any())
+check("physiology_4 ranges", "FDR in [0,1]; no blanks; unique Stimulus x Subject x pipeline",
+      {"logFC_min": p4.log2_fold_change.min(), "logFC_max": p4.log2_fold_change.max()}, ok4)
 
 # --- subjects --------------------------------------------------------------------------------
 dv = sb.dv_class.value_counts().to_dict()
@@ -172,6 +206,16 @@ for i in rng.sample(range(len(p2)), 5):
     spots.append(dict(table="physiology_2", Stimulus=row.Stimulus, Subject=row.Subject,
                       archive=row.luciferase_response_norm_pct, raw=r[col[row.Stimulus]],
                       ok=float(row.luciferase_response_norm_pct) == float(r[col[row.Stimulus]])))
+jcol = {("ACT_1pct_Jiang2015", "CDS+Bowtie"): 1, ("ACT_1pct_Jiang2015", "UTR+STAR"): 4,
+        ("ACT_100pct_Jiang2015", "CDS+Bowtie"): 11, ("ACT_100pct_Jiang2015", "UTR+STAR"): 14}
+for i in rng.sample(range(len(p4)), 5):
+    row = p4.iloc[i]
+    c = jcol[(row.Stimulus, row.alignment_pipeline)]
+    r = next(x for x in rows23 if x[c - 1] == row.Subject)
+    arch, rawv = [row.log2_fold_change, row.p_value_fdr], [r[c], r[c + 1]]
+    spots.append(dict(table="physiology_4", Stimulus=row.Stimulus, Subject=row.Subject,
+                      pipeline=row.alignment_pipeline, archive=arch, raw=rawv,
+                      ok=all((pd.isna(a) and b == "NA") or float(a) == float(b) for a, b in zip(arch, rawv))))
 hdr, rows17 = raw_rows(17, 0)
 for i in rng.sample(range(len(sb)), 5):
     row = sb.iloc[i]

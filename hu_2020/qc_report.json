@@ -1,6 +1,6 @@
 {
  "archive": "hu_2020",
- "n_checks": 25,
+ "n_checks": 30,
  "n_failed": 1,
  "checks": [
   {
@@ -35,15 +35,15 @@
   },
   {
    "check": "stimuli",
-   "paper": "ACT, TMT x 0.01/0.1/1/100 % (pS6); ACT 3/30/300 uM (in vitro); 5 % ACT (DREAM)",
-   "archive": 12,
+   "paper": "ACT, TMT x 0.01/0.1/1/100 % (pS6); ACT 3/30/300 uM (in vitro); 5 % ACT (DREAM); ACT 1/100 % (Jiang 2015 re-analysis)",
+   "archive": 14,
    "ok": true,
    "note": ""
   },
   {
    "check": "measurement rows",
-   "paper": "8x1088 + 3x516 + 1087 = 11339",
-   "archive": 11339,
+   "paper": "8x1088 + 3x516 + 1087 + 2x87x2 = 11687",
+   "archive": 11687,
    "ok": true,
    "note": ""
   },
@@ -166,6 +166,63 @@
    "note": ""
   },
   {
+   "check": "Jiang re-analysis rows vs source",
+   "paper": "Ext. Data 4-2: 86 Jiang ACT ORs + Olfr888 (87 rows) x 2 conc x 2 pipelines",
+   "archive": {
+    "rows": 348,
+    "raw_ORs": 87,
+    "ORs": 87,
+    "jiang_flagged": 86
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "Jiang 86 ORs also enriched here",
+   "paper": "Out of the total 86 ACT responsive ORs reported by Jiang et al. (2015), 51 of these ORs were also identified by our current study (Discussion)",
+   "archive": 51,
+   "ok": true,
+   "note": "enriched = FDR < 0.05 and logFC > 0 at any ACT concentration in physiology_1"
+  },
+  {
+   "check": "Ext. Data 4-2 '2019 fastq' columns equal physiology_1",
+   "paper": "same edgeR results",
+   "archive": 2.347292609857515e-13,
+   "ok": true,
+   "note": "max abs logFC diff or relative FDR diff; these columns are therefore not copied into physiology_4"
+  },
+  {
+   "check": "physiology_4 missing values",
+   "paper": "Ext. Data 4-2 has one literal 'NA' (edgeR NA logFC, FDR = 1)",
+   "archive": {
+    "raw_NA_cells": [
+     [
+      "Olfr1245",
+      1
+     ]
+    ],
+    "archive_blank": [
+     [
+      "ACT_1pct_Jiang2015",
+      "Olfr1245",
+      "CDS+Bowtie"
+     ]
+    ]
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_4 ranges",
+   "paper": "FDR in [0,1]; no blanks; unique Stimulus x Subject x pipeline",
+   "archive": {
+    "logFC_min": -1.53909069393025,
+    "logFC_max": 9.08137587201795
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
    "check": "dorsal/ventral classification",
    "paper": "412 and 558 ORs ... dorsal and ventral; 117 unclassified",
    "archive": {
@@ -232,7 +289,7 @@
   {
    "check": "random row spot checks (5 per table)",
    "paper": "raw xlsx",
-   "archive": "20/20 match",
+   "archive": "25/25 match",
    "ok": true,
    "note": ""
   },
@@ -497,31 +554,78 @@
    "ok": true
   },
   {
-   "table": "subjects",
-   "Subject": "Olfr1361",
-   "archive": -3.09018757664862,
-   "raw": -3.09018757664862,
+   "table": "physiology_4",
+   "Stimulus": "ACT_100pct_Jiang2015",
+   "Subject": "Olfr196",
+   "pipeline": "CDS+Bowtie",
+   "archive": [
+    1.67378051517471,
+    0.216399843585158
+   ],
+   "raw": [
+    1.67378051517471,
+    0.216399843585158
+   ],
    "ok": true
   },
   {
-   "table": "subjects",
-   "Subject": "Olfr835",
-   "archive": 0.265857143314613,
-   "raw": 0.265857143314613,
+   "table": "physiology_4",
+   "Stimulus": "ACT_1pct_Jiang2015",
+   "Subject": "Olfr1513",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    0.0961030517280922,
+    0.998098316425449
+   ],
+   "raw": [
+    0.0961030517280922,
+    0.998098316425449
+   ],
    "ok": true
   },
   {
-   "table": "subjects",
-   "Subject": "Olfr791",
-   "archive": -1.88494021638501,
-   "raw": -1.88494021638501,
+   "table": "physiology_4",
+   "Stimulus": "ACT_1pct_Jiang2015",
+   "Subject": "Olfr1463",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    1.378731862022,
+    0.129354137928186
+   ],
+   "raw": [
+    1.378731862022,
+    0.129354137928186
+   ],
    "ok": true
   },
   {
-   "table": "subjects",
-   "Subject": "Olfr1262",
-   "archive": 4.55462681025264,
-   "raw": 4.55462681025264,
+   "table": "physiology_4",
+   "Stimulus": "ACT_100pct_Jiang2015",
+   "Subject": "Olfr1451",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    2.00692156791169,
+    0.20827457004093
+   ],
+   "raw": [
+    2.00692156791169,
+    0.20827457004093
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_4",
+   "Stimulus": "ACT_1pct_Jiang2015",
+   "Subject": "Olfr937",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    3.73799498107175,
+    0.0384754478741798
+   ],
+   "raw": [
+    3.73799498107175,
+    0.0384754478741798
+   ],
    "ok": true
   },
   {
@@ -529,6 +633,34 @@
    "Subject": "Olfr1393",
    "archive": 2.64484110318696,
    "raw": 2.64484110318696,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr894",
+   "archive": -0.278422395895819,
+   "raw": -0.278422395895819,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr850",
+   "archive": -0.70135932524929,
+   "raw": -0.70135932524929,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr111",
+   "archive": 1.27743465368938,
+   "raw": 1.27743465368938,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr768",
+   "archive": -0.0227600245099842,
+   "raw": -0.0227600245099842,
    "ok": true
   }
  ]
