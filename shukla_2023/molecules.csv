@@ -590,11 +590,11 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 12315492,204.36,C[C@@H](CCC=C(C)C)[C@H]1CCC(=C)C=C1,(3R)-3-[(2S)-6-methylhept-5-en-2-yl]-6-methylidenecyclohexene,beta-sesquiphellandrene
 13831423,224.34,CCCC/C=C/C=C\CCCCOC(=O)C,"[(5Z,7E)-dodeca-5,7-dienyl] acetate","5z,7e-dodecadienyl acetate"
 13999819,96.13,C1C2CC1(C2)C=O,bicyclo[1.1.1]pentane-1-carbaldehyde,bicyclo[1.1.1]pentane-1-carbaldehyde
-16129878,1701.21,C1=C(C=C(C(=C1O)O)O)C(=O)OC2=CC(=CC(=C2O)O)C(=O)OCC3C(C(C(C(O3)OC(=O)C4=CC(=C(C(=C4)OC(=O)C5=CC(=C(C(=C5)O)O)O)O)O)OC(=O)C6=CC(=C(C(=C6)OC(=O)C7=CC(=C(C(=C7)O)O)O)O)O)OC(=O)C8=CC(=C(C(=C8)OC(=O)C9=CC(=C(C(=C9)O)O)O)O)O)OC(=O)C1=CC(=C(C(=C1)OC(=O)C1=CC(=C(C(=C1)O)O)O)O)O,"[2,3-dihydroxy-5-[[3,4,5,6-tetrakis[[3,4-dihydroxy-5-(3,4,5-trihydroxybenzoyl)oxybenzoyl]oxy]oxan-2-yl]methoxycarbonyl]phenyl] 3,4,5-trihydroxybenzoate",refchem:1099393
+16129878,1701.21,C1=C(C=C(C(=C1O)O)O)C(=O)OC2=CC(=CC(=C2O)O)C(=O)OCC3C(C(C(C(O3)OC(=O)C4=CC(=C(C(=C4)OC(=O)C5=CC(=C(C(=C5)O)O)O)O)O)OC(=O)C6=CC(=C(C(=C6)OC(=O)C7=CC(=C(C(=C7)O)O)O)O)O)OC(=O)C8=CC(=C(C(=C8)OC(=O)C9=CC(=C(C(=C9)O)O)O)O)O)OC(=O)C1=CC(=C(C(=C1)OC(=O)C1=CC(=C(C(=C1)O)O)O)O)O,"[2,3-dihydroxy-5-[[3,4,5,6-tetrakis[[3,4-dihydroxy-5-(3,4,5-trihydroxybenzoyl)oxybenzoyl]oxy]oxan-2-yl]methoxycarbonyl]phenyl] 3,4,5-trihydroxybenzoate",tannic acid (jp17/usp)
 21151017,368.47,C[C@]1(C[C@@]23C[C@H]([C@]4([C@@H]([C@H]5[C@@H](C4(C)C)O5)[C@]([C@@H]2CC[C@@H]1[C@H]3O)(C)O)O)O)O,"(1S,3R,4R,6R,8S,9S,10R,11R,14R,15R,17R)-5,5,10,15-tetramethyl-7-oxapentacyclo[12.2.1.01,11.04,9.06,8]heptadecane-3,4,10,15,17-pentol",rhodojaponin iii
 22468156,186.25,CC(=CCCC(C)(CC(=O)O)O)C,"3-hydroxy-3,7-dimethyloct-6-enoic acid","3-hydroxy-3,7-dimethyloct-6-enoic acid"
 23079093,262.39,CC(C)CCCC(C)CCOC(=O)C1=CC=CC=C1,"3,7-dimethyloctyl benzoate","3,7-dimethyloctyl benzoate"
-45933907,436.41,C1=CC(=CC=C1CCC(=O)C2=C(C=C(C=C2O[C@H]3C([C@@H]([C@@H](C(O3)CO)O)O)O)O)O)O,"1-[2,4-dihydroxy-6-[(2S,4R,5S)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyphenyl]-3-(4-hydroxyphenyl)propan-1-one",refchem:1095069
+45933907,436.41,C1=CC(=CC=C1CCC(=O)C2=C(C=C(C=C2O[C@H]3C([C@@H]([C@@H](C(O3)CO)O)O)O)O)O)O,"1-[2,4-dihydroxy-6-[(2S,4R,5S)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyphenyl]-3-(4-hydroxyphenyl)propan-1-one","1-(2,4-dihydroxy-6-((2s,4r,5s)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl)oxyphenyl)-3-(4-hydroxyphenyl)propan-1-one"
 53700773,248.45,CCCCCCCCC=CCC=CCC=CCC,"octadeca-3,6,9-triene","octadeca-3,6,9-triene"
 53955250,100.16,CCCCC=CO,hex-1-en-1-ol,hexenol
 54102420,238.41,CCCCCC=CCCCCCCCCC=O,hexadec-10-enal,"10-hexadecenal, (10z)-"
