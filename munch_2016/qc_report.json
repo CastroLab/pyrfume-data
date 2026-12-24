@@ -1,0 +1,733 @@
+{
+ "archive": "munch_2016",
+ "checks": [
+  {
+   "check": "odorant_count",
+   "pass": true,
+   "paper": "693 odorants (incl. the SFR row, as counted by DoOR)",
+   "archive": "693 stimuli = 691 odorants + SFR + solvent"
+  },
+  {
+   "check": "responding_units",
+   "pass": true,
+   "paper": "78 responding units",
+   "archive": 78
+  },
+  {
+   "check": "consensus_data_points",
+   "pass": true,
+   "paper": "7381 data points",
+   "archive": 7381
+  },
+  {
+   "check": "odorants_per_unit_range",
+   "pass": true,
+   "paper": "11 to 497 (incl. SFR row)",
+   "archive": [
+    11,
+    497
+   ]
+  },
+  {
+   "check": "studies",
+   "pass": true,
+   "paper": "42 DoOR datasets (door_dataset_info.csv)",
+   "archive": 42
+  },
+  {
+   "check": "physiology_1_rows_vs_raw_cells",
+   "pass": true,
+   "raw_non_NA_cells": 11337,
+   "archive": 11337
+  },
+  {
+   "check": "paper_table1_best_ligand_responses",
+   "pass": true,
+   "note": "Paper Table 1 'Response' equals the consensus value minus the unit's SFR row; 45/45 parsed Table 1 rows matched (best ligand, #odorants, #studies, response)",
+   "values": [
+    {
+     "unit": "Or83c",
+     "stimulus": "CRDAMVZIKSXKFV-UHFFFAOYSA-N",
+     "paper_table1": 0.92,
+     "archive_consensus": 1.0,
+     "archive_minus_SFR": 0.92
+    },
+    {
+     "unit": "Or19a",
+     "stimulus": "QEBNYNLSCGVZOH-UHFFFAOYSA-N",
+     "paper_table1": 0.78,
+     "archive_consensus": 0.8753,
+     "archive_minus_SFR": 0.78
+    },
+    {
+     "unit": "Or22a",
+     "stimulus": "SHZIWNPUGXLXDT-UHFFFAOYSA-N",
+     "paper_table1": 0.78,
+     "archive_consensus": 0.8664,
+     "archive_minus_SFR": 0.78
+    },
+    {
+     "unit": "Or42b",
+     "stimulus": "PFCHFHIRKBAQGU-UHFFFAOYSA-N",
+     "paper_table1": 0.85,
+     "archive_consensus": 0.8989,
+     "archive_minus_SFR": 0.85
+    },
+    {
+     "unit": "Gr21a.Gr63a",
+     "stimulus": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+     "paper_table1": 0.86,
+     "archive_consensus": 1.0,
+     "archive_minus_SFR": 0.86
+    },
+    {
+     "unit": "Or10a",
+     "stimulus": "OSWPMRLSEDHDFF-UHFFFAOYSA-N",
+     "paper_table1": 0.75,
+     "archive_consensus": 0.8051,
+     "archive_minus_SFR": 0.75
+    },
+    {
+     "unit": "ab5B",
+     "stimulus": "PGMYKACGEOXYJE-UHFFFAOYSA-N",
+     "paper_table1": 0.92,
+     "archive_consensus": 0.9498,
+     "archive_minus_SFR": 0.92
+    },
+    {
+     "unit": "Or67b",
+     "stimulus": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+     "paper_table1": 0.94,
+     "archive_consensus": 0.994,
+     "archive_minus_SFR": 0.94
+    },
+    {
+     "unit": "Ir75a",
+     "stimulus": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+     "paper_table1": 0.56,
+     "archive_consensus": 0.6442,
+     "archive_minus_SFR": 0.56
+    },
+    {
+     "unit": "Or47b",
+     "stimulus": "ULDHMXUKGWMISQ-VIFPVBQESA-N",
+     "paper_table1": 0.11,
+     "archive_consensus": 0.3089,
+     "archive_minus_SFR": 0.11
+    },
+    {
+     "unit": "Or7a",
+     "stimulus": "MBDOYVRWFFCFHM-SNAWJCMRSA-N",
+     "paper_table1": 0.82,
+     "archive_consensus": 0.8503,
+     "archive_minus_SFR": 0.82
+    },
+    {
+     "unit": "Or85d",
+     "stimulus": "ICMAFTSLXCXHRK-UHFFFAOYSA-N",
+     "paper_table1": 0.52,
+     "archive_consensus": 0.5646,
+     "archive_minus_SFR": 0.52
+    }
+   ]
+  },
+  {
+   "check": "physiology_1_spot_checks",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": "JHIVVAPYMSGYDF-UHFFFAOYSA-N",
+     "Subject": "Or42b",
+     "study": "Kreher.2008.EN",
+     "archive": 39.0,
+     "raw": "39",
+     "ok": true
+    },
+    {
+     "Stimulus": "HMNKTRSOROOSPP-UHFFFAOYSA-N",
+     "Subject": "Or71a",
+     "study": "Dweck.2015.WT",
+     "archive": 110.0,
+     "raw": "110",
+     "ok": true
+    },
+    {
+     "Stimulus": "UXFSPRAGHGMRSQ-UHFFFAOYSA-N",
+     "Subject": "Or98a",
+     "study": "Bruyne.2001.RR",
+     "archive": 0.0,
+     "raw": "0",
+     "ok": true
+    },
+    {
+     "Stimulus": "BDZBKCUKTQZUTL-UHFFFAOYSA-N",
+     "Subject": "Or85b",
+     "study": "Marshall.2010.WT",
+     "archive": -6.0,
+     "raw": "-6",
+     "ok": true
+    },
+    {
+     "Stimulus": "LHXDLQBQYFFVNW-OIBJUYFYSA-N",
+     "Subject": "Or19a",
+     "study": "Dweck.2013.WT",
+     "archive": 10.0,
+     "raw": "10",
+     "ok": true
+    },
+    {
+     "Stimulus": "XLYOFNOQVPJJNP-UHFFFAOYSA-N",
+     "Subject": "Or13a",
+     "study": "Marshall.2010.WT",
+     "archive": 27.333,
+     "raw": "27.333",
+     "ok": true
+    },
+    {
+     "Stimulus": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+     "Subject": "Or33b",
+     "study": "Hallem.2004.EN",
+     "archive": 36.917,
+     "raw": "36.917",
+     "ok": true
+    },
+    {
+     "Stimulus": "CURLTUGMZLYLDI-UHFFFAOYSA-N",
+     "Subject": "Or42b",
+     "study": "Bruyne.2001.WT",
+     "archive": 22.333,
+     "raw": "22.333",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "physiology_2_spot_checks",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": "WTARULDDTDQWMU-UHFFFAOYSA-N",
+     "Subject": "Or65a",
+     "archive": [
+      0.0387336993445788,
+      0.169032713345405
+     ],
+     "raw": [
+      "0.0387336993445788",
+      "0.169032713345405"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "HPNMFZURTQLUMO-UHFFFAOYSA-N",
+     "Subject": "Or19a",
+     "archive": [
+      0.0242143064948761,
+      0.0276636905327889
+     ],
+     "raw": [
+      "0.0242143064948761",
+      "0.0276636905327889"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "JBFHTYHTHYHCDJ-UHFFFAOYSA-N",
+     "Subject": "ac1B",
+     "archive": [
+      0.0392222594703319,
+      0.236842105263158
+     ],
+     "raw": [
+      "0.0392222594703319",
+      "0.236842105263158"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "UHEPJGULSIKKTP-UHFFFAOYSA-N",
+     "Subject": "Or19a",
+     "archive": [
+      0.253880305398361,
+      0.290046142861715
+     ],
+     "raw": [
+      "0.253880305398361",
+      "0.290046142861715"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "YIWUKEYIRIRTPP-UHFFFAOYSA-N",
+     "Subject": "Or19a",
+     "archive": [
+      0.0999469359546299,
+      0.114184608447672
+     ],
+     "raw": [
+      "0.0999469359546299",
+      "0.114184608447672"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "XSIFPSYPOVKYCO-UHFFFAOYSA-N",
+     "Subject": "Or19a",
+     "archive": [
+      0.140996630873646,
+      0.16108192747456
+     ],
+     "raw": [
+      "0.140996630873646",
+      "0.16108192747456"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "USMNOWBWPHYOEA-MRTMQBJTSA-N",
+     "Subject": "Or42b",
+     "archive": [
+      0.0604826183328445,
+      0.0672858969003305
+     ],
+     "raw": [
+      "0.0604826183328445",
+      "0.0672858969003305"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+     "Subject": "ac2B",
+     "archive": [
+      0.0531708667959014,
+      0.260869565217391
+     ],
+     "raw": [
+      "0.0531708667959014",
+      "0.260869565217391"
+     ],
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "stimuli_spot_checks",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": "LGYNIFWIKSEESD-UHFFFAOYSA-N",
+     "archive_name_CAS": [
+      "2-ethyl hexanal",
+      "123-05-7"
+     ],
+     "raw_name_CAS": [
+      "2-ethyl hexanal",
+      "123-05-7"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "CDOSHBSSFJOMGT-SNVBAGLBSA-N",
+     "archive_name_CAS": [
+      "S-(+)linalool",
+      "126-90-9"
+     ],
+     "raw_name_CAS": [
+      "S-(+)linalool",
+      "126-90-9"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "DHMQDGOQFOQNFH-UHFFFAOYSA-N",
+     "archive_name_CAS": [
+      "glycine",
+      "56-40-6"
+     ],
+     "raw_name_CAS": [
+      "glycine",
+      "56-40-6"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "KIDHWZJUCRJVML-UHFFFAOYSA-N",
+     "archive_name_CAS": [
+      "putrescine",
+      "110-60-1"
+     ],
+     "raw_name_CAS": [
+      "putrescine",
+      "110-60-1"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "OSPSWZSRKYCQPF-UHFFFAOYSA-N",
+     "archive_name_CAS": [
+      "diethyl phosphite",
+      "1809-19-4"
+     ],
+     "raw_name_CAS": [
+      "diethyl phosphite",
+      "1809-19-4"
+     ],
+     "ok": true
+    },
+    {
+     "Stimulus": "AJKVQEKCUACUMD-UHFFFAOYSA-N",
+     "archive_name_CAS": [
+      "2-acetylpyridine",
+      "1122-62-9"
+     ],
+     "raw_name_CAS": [
+      "2-acetylpyridine",
+      "1122-62-9"
+     ],
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "subjects_spot_checks",
+   "pass": true,
+   "rows": [
+    {
+     "Subject": "ab4B",
+     "archive_sensillum_osn_glomerulus": [
+      "ab4",
+      "ab4B",
+      "DA2"
+     ],
+     "raw": [
+      "ab4",
+      "ab4B",
+      "DA2"
+     ],
+     "ok": true
+    },
+    {
+     "Subject": "Or23a",
+     "archive_sensillum_osn_glomerulus": [
+      "at2",
+      "at2B",
+      "DA3"
+     ],
+     "raw": [
+      "at2",
+      "at2B",
+      "DA3"
+     ],
+     "ok": true
+    },
+    {
+     "Subject": "Ir84a",
+     "archive_sensillum_osn_glomerulus": [
+      "ac4",
+      "ac4",
+      "VL2a"
+     ],
+     "raw": [
+      "ac4",
+      "ac4",
+      "VL2a"
+     ],
+     "ok": true
+    },
+    {
+     "Subject": "Or94b",
+     "archive_sensillum_osn_glomerulus": [
+      NaN,
+      NaN,
+      NaN
+     ],
+     "raw": [
+      "",
+      "",
+      ""
+     ],
+     "ok": true
+    },
+    {
+     "Subject": "Or1a",
+     "archive_sensillum_osn_glomerulus": [
+      NaN,
+      NaN,
+      NaN
+     ],
+     "raw": [
+      "",
+      "",
+      ""
+     ],
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "studies_spot_checks",
+   "pass": true,
+   "rows": [
+    {
+     "study": "Muench.2016.AntGC3",
+     "archive_technique_datatype": [
+      "calcium imaging",
+      "mean deltaF/F"
+     ],
+     "raw": [
+      "calcium imaging",
+      "mean deltaF/F"
+     ],
+     "ok": true
+    },
+    {
+     "study": "Hallem.2006.EN",
+     "archive_technique_datatype": [
+      "electrophysiology",
+      "spikes"
+     ],
+     "raw": [
+      "electrophysiology",
+      "spikes"
+     ],
+     "ok": true
+    },
+    {
+     "study": "Dweck.2015.EN",
+     "archive_technique_datatype": [
+      "electrophysiology",
+      "spikes"
+     ],
+     "raw": [
+      "electrophysiology",
+      "spikes"
+     ],
+     "ok": true
+    },
+    {
+     "study": "Bruyne.2001.WT",
+     "archive_technique_datatype": [
+      "electrophysiology",
+      "spikes"
+     ],
+     "raw": [
+      "electrophysiology",
+      "spikes"
+     ],
+     "ok": true
+    },
+    {
+     "study": "Silbering.2011.AL_8a",
+     "archive_technique_datatype": [
+      "calcium imaging",
+      "spikes"
+     ],
+     "raw": [
+      "calcium imaging",
+      "spikes"
+     ],
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "cid_structure_vs_door_inchikey",
+   "pass": true,
+   "n_resolved": 684,
+   "full_inchikey_equal": 654,
+   "skeleton_equal": 683,
+   "note": "differences are the documented CAS/name-confirmed overrides and stereo-unspecified mappings in cids_cache.json notes"
+  },
+  {
+   "check": "cid_name_spot_checks",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": "MLLAPOCBLWUFAP-UHFFFAOYSA-N",
+     "door_name": "isoamyl benzoate",
+     "CAS": "94-46-2",
+     "CID": 7193,
+     "pubchem_name": "isoamyl benzoate",
+     "pubchem_iupac": "3-methylbutyl benzoate"
+    },
+    {
+     "Stimulus": "IOJUPLGTWVMSFF-UHFFFAOYSA-N",
+     "door_name": "benzothiazole",
+     "CAS": "95-16-9",
+     "CID": 7222,
+     "pubchem_name": "benzothiazole",
+     "pubchem_iupac": "1,3-benzothiazole"
+    },
+    {
+     "Stimulus": "HNJBEVLQSNELDL-UHFFFAOYSA-N",
+     "door_name": "2-pyrrolidinone",
+     "CAS": "616-45-5",
+     "CID": 12025,
+     "pubchem_name": "2-pyrrolidinone",
+     "pubchem_iupac": "pyrrolidin-2-one"
+    },
+    {
+     "Stimulus": "ATHGHQPFGPMSJY-UHFFFAOYSA-N",
+     "door_name": "spermidine",
+     "CAS": "124-20-9",
+     "CID": 1102,
+     "pubchem_name": "spermidine",
+     "pubchem_iupac": "N'-(3-aminopropyl)butane-1,4-diamine"
+    },
+    {
+     "Stimulus": "LCOSCMLXPAQCLQ-UHFFFAOYSA-N",
+     "door_name": "beta-himachalene",
+     "CAS": "1461-03-6",
+     "CID": 15095,
+     "pubchem_name": "3,5,5,9-tetramethyl-2,4a,5,6,7,8-hexahydro-1h-benzo[7]annulene",
+     "pubchem_iupac": "3,5,5,9-tetramethyl-1,2,4a,6,7,8-hexahydrobenzo[7]annulene"
+    },
+    {
+     "Stimulus": "QRGSTISKDZCDHV-XCVCLJGOSA-N",
+     "door_name": "benzyl trans-2-methyl-2-butenoate",
+     "CAS": "37526-88-8",
+     "CID": 250096,
+     "pubchem_name": "benzyl tiglate",
+     "pubchem_iupac": "benzyl (E)-2-methylbut-2-enoate"
+    },
+    {
+     "Stimulus": "WTEVQBCEXWBHNA-JXMROGBWSA-N",
+     "door_name": "citral",
+     "CAS": "5392-40-5",
+     "CID": 638011,
+     "pubchem_name": "citral",
+     "pubchem_iupac": "(2E)-3,7-dimethylocta-2,6-dienal"
+    },
+    {
+     "Stimulus": "CBJPZHSWLMJQRI-UHFFFAOYSA-N",
+     "door_name": "furfuryl disulfide",
+     "CAS": "4437-20-1",
+     "CID": 20499,
+     "pubchem_name": "difurfuryl disulfide",
+     "pubchem_iupac": "2-[(furan-2-ylmethyldisulfanyl)methyl]furan"
+    },
+    {
+     "Stimulus": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+     "door_name": "dodecane",
+     "CAS": "112-40-3",
+     "CID": 8182,
+     "pubchem_name": "dodecane",
+     "pubchem_iupac": "dodecane"
+    },
+    {
+     "Stimulus": "KEBDNKNVCHQIJU-UHFFFAOYSA-N",
+     "door_name": "isobutyl isovalerate",
+     "CAS": "589-59-3",
+     "CID": 11514,
+     "pubchem_name": "isobutyl isovalerate",
+     "pubchem_iupac": "2-methylpropyl 3-methylbutanoate"
+    },
+    {
+     "Stimulus": "QAIPRVGONGVQAS-RQOWECAXSA-N",
+     "door_name": "caffeic acid",
+     "CAS": "331-39-5",
+     "CID": 689043,
+     "pubchem_name": "caffeic acid",
+     "pubchem_iupac": "(E)-3-(3,4-dihydroxyphenyl)prop-2-enoic acid"
+    },
+    {
+     "Stimulus": "HUAZGNHGCJGYNP-UHFFFAOYSA-N",
+     "door_name": "propyl butanoate",
+     "CAS": "105-66-8",
+     "CID": 7770,
+     "pubchem_name": "propyl butyrate",
+     "pubchem_iupac": "propyl butanoate"
+    }
+   ],
+   "note": "manually reviewed: each PubChem record names the DoOR odorant"
+  },
+  {
+   "check": "consensus_range_0_1",
+   "pass": true,
+   "min": 0.0,
+   "max": 1.0
+  },
+  {
+   "check": "physiology_1_ranges_by_unit",
+   "pass": true,
+   "ranges": [
+    {
+     "response_unit": "EC50",
+     "min": -0.129294,
+     "max": 6.9,
+     "count": 177
+    },
+    {
+     "response_unit": "mean deltaF/F",
+     "min": -3.512,
+     "max": 17.611,
+     "count": 534
+    },
+    {
+     "response_unit": "normalized mean deltaF/F",
+     "min": -6.41,
+     "max": 5.47,
+     "count": 605
+    },
+    {
+     "response_unit": "spikes",
+     "min": -51.5,
+     "max": 314.0,
+     "count": 10021
+    }
+   ],
+   "note": "spikes: change in spikes/s (negative = inhibition); deltaF/F values; EC50 as stored by DoOR (Pelz 2006: 1.97-6.9)"
+  },
+  {
+   "check": "excluded_from_consensus",
+   "pass": true,
+   "unit_study_pairs": 40,
+   "rows": 1127
+  },
+  {
+   "check": "unresolved_stimuli",
+   "pass": true,
+   "n": 7,
+   "stimuli": [
+    {
+     "Stimulus": "HRHOWZHRCRZVCU-WAYWQWQTSA-N",
+     "name": "E2-hexenyl acetate",
+     "CAS": "2497-18-9"
+    },
+    {
+     "Stimulus": "KITGYVIOYOCIIE-PTFSRLPTSA-N",
+     "name": "cis-2-hexenyl crotonate",
+     "CAS": "65405-80-3"
+    },
+    {
+     "Stimulus": "KJSVCIRMHUQNGQ-ADYYPQGGSA-N",
+     "name": "(Z,Z)-7,11-octacosadiene",
+     "CAS": ""
+    },
+    {
+     "Stimulus": "RWSOTUBLDIXVET-UHFFFAOYSA-N",
+     "name": "sulfur",
+     "CAS": "7704-34-9"
+    },
+    {
+     "Stimulus": "VLXDPFLIRFYIME-ZPWMNFGTSA-N",
+     "name": "(-)-a-copaene",
+     "CAS": "3856-25-5"
+    },
+    {
+     "Stimulus": "WHUUTDBJXJRKMK-UHFFFAOYSA-N",
+     "name": "glutamate",
+     "CAS": "56-86-0"
+    },
+    {
+     "Stimulus": "XPFTVTFOOTVHIA-FNORWQNLSA-N",
+     "name": "hexenyl-cis-3-valerate",
+     "CAS": "35852-46-1"
+    }
+   ],
+   "reasons": "see cids_cache.json lookups[...].note: InChIKey/CAS stereo conflicts not settled by name (4), glutamate (ambiguous InChIKey, CAS = L-glutamic acid), (Z,Z)-7,11-octacosadiene (not in PubChem by InChIKey; no CAS)"
+  }
+ ],
+ "all_pass": true
+}

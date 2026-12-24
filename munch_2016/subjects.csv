@@ -1,0 +1,79 @@
+Subject,unit_type,gene_symbol,variant,species,sensillum,osn,glomerulus,door_glomerulus_code,co_receptor,expressed_receptors,sensillum_type,adult,larva,door_comment
+Gr21a.Gr63a,receptor,Gr21a;Gr63a,,Drosophila melanogaster,ab1,ab1C,V,V,,Gr21a+Gr63a,antennal basiconic,True,True,
+Ir31a,receptor,Ir31a,,Drosophila melanogaster,ac1,ac1,VL2p,VL2p,Ir8a,Ir31a,antennal coeloconic,True,,
+Ir41a,receptor,Ir41a,,Drosophila melanogaster,ac2,ac2,VC5,VC5,Ir76b,Ir41a,antennal coeloconic,True,,
+Ir64a.DC4,receptor,Ir64a,DC4,Drosophila melanogaster,sacIII,sacII,DC4,DC4,Ir8a,Ir64a,sacculus,True,,
+Ir64a.DP1m,receptor,Ir64a,DP1m,Drosophila melanogaster,sacIII,sacII,DP1m,DP1m,Ir8a,Ir64a,sacculus,True,,
+Ir75a,receptor,Ir75a,,Drosophila melanogaster,ac2,ac2,DP1l,DP1l,Ir8a,Ir75a,antennal coeloconic,True,,"Ir75a is the sole receptor expressed in some ac2 neurons projecting to glomerulus DP1l, Ir75a is also expressed in ac3A neurons projecting to glomerulus DL2d+v, here along with Ir75b and Ir75c (see data set ac3A for responses)"
+Ir75d,receptor,Ir75d,,Drosophila melanogaster,"ac1, ac2, ac4",,VL1,VL1,Ir25a,Ir75d,antennal coeloconic,True,,"Ir75a is expressed in one ORN of each of the ac1, ac2 and the ac4 sensilla"
+Ir76a,receptor,Ir76a,,Drosophila melanogaster,ac4,ac4,VM4,VM4,"Ir25a, Ir76b",Ir76a,antennal coeloconic,True,,
+Ir84a,receptor,Ir84a,,Drosophila melanogaster,ac4,ac4,VL2a,VL2a,Ir8a,Ir84a,antennal coeloconic,True,,
+Ir92a,receptor,Ir92a,,Drosophila melanogaster,ac1,ac1,VM1,VM1,"Ir25a, Ir76b",Ir92a,antennal coeloconic,True,,
+Or10a,receptor,Or10a,,Drosophila melanogaster,ab1,ab1D,DL1,DL1,Orco,Or10a+Gr10a,antennal basiconic,True,,
+Or13a,receptor,Or13a,,Drosophila melanogaster,ab6,ab6A,DC2,DC2,Orco,Or13a,antennal basiconic,True,,
+Or19a,receptor,Or19a,,Drosophila melanogaster,at3,at3,DC1,DC1,Orco,Or19a+b,antennal trichoid / intermediate,True,,named ai2A in Dweck et al. 2013
+Or1a,receptor,Or1a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or22a,receptor,Or22a,,Drosophila melanogaster,ab3,ab3A,DM2,DM2,Orco,Or22a+b,antennal basiconic,True,,
+Or22b,receptor,Or22b,,Drosophila melanogaster,ab3,ab3A,DM2,,Orco,Or22a+b,antennal basiconic,True,,
+Or22c,receptor,Or22c,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or23a,receptor,Or23a,,Drosophila melanogaster,at2,at2B,DA3,DA3,Orco,Or23a,antennal trichoid / intermediate,True,,named ai2B in Ronderos et al. 2014
+Or24a,receptor,Or24a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or2a,receptor,Or2a,,Drosophila melanogaster,at3,at3,DA4m,DA4m,Orco,Or2a,antennal trichoid / intermediate,True,True,named ai2 in Dweck et al. 2013
+Or30a,receptor,Or30a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or33a,receptor,Or33a,,Drosophila melanogaster,ab4,ab4B,DA2,,Orco,Or33a+56a,antennal basiconic,True,True,
+Or33b,receptor,Or33b,,Drosophila melanogaster,ab2+ab5,ab2B+ab5B,DM5+DM3,,Orco,Or85a+33b,antennal basiconic,True,True,
+Or33c,receptor,Or33c,,Drosophila melanogaster,pb2,pb2A,VC1,,Orco,Or33c+85e,maxillary palp,True,,
+Or35a,receptor,Or35a,,Drosophila melanogaster,ac3,ac3B,VC3,,"Orco, Ir76b",Or35a,antennal coeloconic,True,True,
+Or42a,receptor,Or42a,,Drosophila melanogaster,pb1,pb1A,VM7d,VM7d,Orco,Or42a,maxillary palp,True,True,
+Or42b,receptor,Or42b,,Drosophila melanogaster,ab1,ab1A,DM1,DM1,Orco,Or42b,antennal basiconic,True,True,
+Or43a,receptor,Or43a,,Drosophila melanogaster,at3,at3,DA4l,DA4l,Orco,Or43a,antennal trichoid / intermediate,True,,named ai2 in Dweck et al. 2013
+Or43b,receptor,Or43b,,Drosophila melanogaster,ab8,ab8A,VM2,VM2,Orco,Or43b,antennal basiconic,True,,
+Or45a,receptor,Or45a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or45b,receptor,Or45b,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or46a,receptor,Or46a,,Drosophila melanogaster,pb2,pb2B,VA7l,VA7l,Orco,Or46a,maxillary palp,True,,
+Or47a,receptor,Or47a,,Drosophila melanogaster,ab5,ab5B,DM3,,Orco,Or47a+33b,antennal basiconic,True,True,
+Or47b,receptor,Or47b,,Drosophila melanogaster,at4,at4A,VA1v,VA1v,Orco,Or47b,antennal trichoid,True,,
+Or49a,receptor,Or49a,,Drosophila melanogaster,ab10,ab10B,DL4,,Orco,Or49a+85f,antennal basiconic,True,True,
+Or49b,receptor,Or49b,,Drosophila melanogaster,ab6,ab6B,VA5,VA5,Orco,Or49b,antennal basiconic,True,,
+Or59a,receptor,Or59a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or59b,receptor,Or59b,,Drosophila melanogaster,ab2,ab2A,DM4,DM4,Orco,Or59b,antennal basiconic,True,,
+Or59c,receptor,Or59c,,Drosophila melanogaster,pb3,pb3A,VM7v,VM7v,Orco,Or59c,maxillary palp,True,,
+Or65a,receptor,Or65a,,Drosophila melanogaster,at4,at4B,DL3,DL3,Orco,Or65a+b+c,antennal trichoid,True,,
+Or67a,receptor,Or67a,,Drosophila melanogaster,ab10,ab10A,DM6,DM6,Orco,Or67a,antennal basiconic,True,,
+Or67b,receptor,Or67b,,Drosophila melanogaster,ab9,ab9,VA3,VA3,Orco,Or67b,antennal basiconic,True,True,
+Or67c,receptor,Or67c,,Drosophila melanogaster,ab7,ab7B,VC4,VC4,Orco,Or67c,antennal basiconic,True,,
+Or67d,receptor,Or67d,,Drosophila melanogaster,at1,at1A,DA1,DA1,Orco,Or67d,antennal trichoid,True,,
+Or69a,receptor,Or69a,,Drosophila melanogaster,ab9,ab9,D,D,Orco,Or69a,antennal basiconic,True,,
+Or71a,receptor,Or71a,,Drosophila melanogaster,pb1,pb1B,VC2,VC2,Orco,Or71a,maxillary palp,True,,
+Or74a,receptor,Or74a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or7a,receptor,Or7a,,Drosophila melanogaster,ab4,ab4A,DL5,DL5,Orco,Or7a,antennal basiconic,True,True,
+Or82a,receptor,Or82a,,Drosophila melanogaster,ab5,ab5A,VA6,VA6,Orco,Or82a,antennal basiconic,True,True,
+Or83c,receptor,Or83c,,Drosophila melanogaster,at2,at2A,DC3,DC3,Orco,Or83c,antennal trichoid / intermediate,True,,named ai2A in Ronderos et al. 2014
+Or85a,receptor,Or85a,,Drosophila melanogaster,ab2,ab2B,DM5,,Orco,Or85a+33b,antennal basiconic,True,,
+Or85b,receptor,Or85b,,Drosophila melanogaster,ab3,ab3B,VM5d,VM5d,Orco,Or85b+98b,antennal basiconic,True,,
+Or85c,receptor,Or85c,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or85d,receptor,Or85d,,Drosophila melanogaster,pb3,pb3B,VA4,VA4,Orco,Or85d,maxillary palp,True,,
+Or85e,receptor,Or85e,,Drosophila melanogaster,pb2,pb2A,VC1,,Orco,Or33c+85e,maxillary palp,True,,
+Or85f,receptor,Or85f,,Drosophila melanogaster,ab10,ab10B,DL4,DL4,Orco,Or49a+85f,antennal basiconic,True,,
+Or88a,receptor,Or88a,,Drosophila melanogaster,at4,at4C,VA1d,VA1d,Orco,Or88a,antennal trichoid,True,,
+Or92a,receptor,Or92a,,Drosophila melanogaster,ab1,ab1B,VA2,VA2,Orco,Or92a,antennal basiconic,True,,
+Or94a,receptor,Or94a,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or94b,receptor,Or94b,,Drosophila melanogaster,,,,,Orco,,,False,True,
+Or98a,receptor,Or98a,,Drosophila melanogaster,ab7,ab7A,VM5v,VM5v,Orco,Or98a,antennal basiconic,True,,
+Or9a,receptor,Or9a,,Drosophila melanogaster,ab8,ab8B,VM3,VM3,Orco,Or9a,antennal basiconic,True,True,
+ab2B,neuron,,,Drosophila melanogaster,ab2,ab2B,DM5,DM5,Orco,Or85a+33b,antennal basiconic,,,
+ab4B,neuron,,,Drosophila melanogaster,ab4,ab4B,DA2,DA2,Orco,Or33a+56a,antennal basiconic,,,
+ab5B,neuron,,,Drosophila melanogaster,ab5,ab5B,DM3,DM3,Orco,Or47a+33b,antennal basiconic,,,
+ac1,neuron,,,Drosophila melanogaster,ac1,ac1A+B+C,VL1+VM1+VL2p,,,,antennal coeloconic,,,"summed responses, individual ORNs could not be separated (Silbering et al. 2011)"
+ac1A,neuron,,,Drosophila melanogaster,ac1,ac1A,?,,,,antennal coeloconic,,,
+ac1B,neuron,,,Drosophila melanogaster,ac1,ac1B,?,,,,antennal coeloconic,,,
+ac1BC,neuron,,,Drosophila melanogaster,ac1,ac1B+C,?,,,,antennal coeloconic,,,"summed responses from ac1B and C ORNs, only A neuron could be separated (Marshall et al. 2010)"
+ac2,neuron,,,Drosophila melanogaster,ac2,ac2A+B+C,VL1+DP1l+VC5,,,,antennal coeloconic,,,"summed responses, individual ORNs could not be separated (Silbering et al. 2011)"
+ac2A,neuron,,,Drosophila melanogaster,ac2,ac2A,?,,,,antennal coeloconic,,,
+ac2B,neuron,,,Drosophila melanogaster,ac2,ac2B,?,,,,antennal coeloconic,,,
+ac2BC,neuron,,,Drosophila melanogaster,ac2,ac2B+C,?,,,,antennal coeloconic,,,"summed responses from ac2B and C ORNs, only A neuron could be separated (Marshall et al. 2010)"
+ac3A,neuron,,,Drosophila melanogaster,ac3,ac3A,DL2d/v,DL2d;DL2v,Ir8a,Ir75a+b+c,antennal coeloconic,,,"mapping to DL2d&v, separation unclear"
+ac3B,neuron,,,Drosophila melanogaster,ac3,ac3B,VC3,VC3,"Orco, Ir76b",Or35a,antennal coeloconic,,,
+ac3_noOr35a,neuron,,,Drosophila melanogaster,ac3,ac3A+B,DL2d/v+VC3,,,,antennal coeloconic,,,"summed responses from the ac3 sensillum, Or35a was knocked down (Silbering et al. 2011)"
+ac4,neuron,,,Drosophila melanogaster,ac4,ac4,?,,,,antennal coeloconic,,,"summed responses, individual ORNs could not be separated (Silbering et al. 2011)"
+pb2A,neuron,,,Drosophila melanogaster,pb2,pb2A,VC1,VC1,Orco,Or33c+85e,maxillary palp,,,
