@@ -81,7 +81,7 @@ NWB general/subject/sex is 'O' for every file; sex is taken from the NWB subject
 "extract_nwb.py" = "Streams the small trace/stimulus/NeuroPAL tables from the 47 remote NWB files (never the image volumes) and writes nwb_sessions.csv and nwb_window_means.csv.gz"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 10
 n_molecules = 6
 n_rows = 327032

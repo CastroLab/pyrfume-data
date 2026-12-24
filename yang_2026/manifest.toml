@@ -42,7 +42,7 @@ CIDs: offline resolver (pubchem_bulk, snapshot in cids_cache.json), SMILES -> RD
 "qc.py" = "QC: counts vs data dictionary, spot checks vs Zenodo files, InChIKey check of every CID; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 8892
 n_molecules = 8374
 n_rows = 50479

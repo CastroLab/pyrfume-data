@@ -29,7 +29,7 @@ The CSV used is identical in content to the xlsx sheet 'Olfactory Lexicon' (qc.p
 "qc.py" = "QC: counts and README facts, CSV vs xlsx, spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 857
 n_molecules = 0
 n_rows = 857

@@ -29,7 +29,7 @@ The supplement PDF was obtained from the Europe PMC supplementaryFiles zip for P
 "qc.py" = "QC checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 16
 n_molecules = 0
 n_rows = 320

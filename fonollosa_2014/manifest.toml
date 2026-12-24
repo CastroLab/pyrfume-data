@@ -43,7 +43,7 @@ CITATION. UCI asks for the dataset DOI 10.24432/C5JS5P; the paper is open access
 "qc.py" = "QC against the paper / UCI page and independent spot checks from the raw zip; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 30
 n_molecules = 3
 n_mixtures = 18

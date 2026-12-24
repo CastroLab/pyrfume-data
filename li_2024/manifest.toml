@@ -32,7 +32,7 @@ Deviations/corrections (all in main.py): visit 'BL' (Ottawa, PROBE) and 'baselin
 "qc.py" = "QC checks against the raw files; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 60
 n_molecules = 0
 n_rows = 28133

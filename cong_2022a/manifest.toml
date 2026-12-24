@@ -37,7 +37,7 @@ OVERLAP: M2OR (M2OR_20230428.csv) has 117 rows from this DOI, all from Table S5 
 "main.py" = "Link-only workflow: downloads and verifies the SI from the PMC OA bucket to $PYRFUME_BUILD_DIR/cong_2022a/raw (or --out DIR), cross-checks it against the committed cong_2022 tables, builds the six [outputs] tables outside the repository"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 257
 n_molecules = 255
 n_rows = 15871

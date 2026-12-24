@@ -33,7 +33,7 @@ Excluded: h5 key 'Model' (72914 simulated random-network PCx units, not a measur
 "qc.py" = "Writes qc_report.json: counts vs paper, raw spot checks, CID checks, odor-axis order check"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 61
 n_molecules = 59
 n_rows = 170962

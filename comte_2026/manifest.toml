@@ -29,7 +29,7 @@ extra = "LINK-ONLY (STANDARDS 12.2): the SSR data live only in an unlicensed Git
 "build_cids_cache.py" = "Builds cids_cache.json: pheromone abbreviation -> isomeric SMILES -> InChIKey match in PubChem bulk files (tools/pubchem_bulk.py)"
 
 [qc]  # counts of the locally built tables (link-only: not committed); validated with a temporary non-link manifest
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 64
 n_molecules = 28
 n_rows = 1008

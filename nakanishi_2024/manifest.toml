@@ -24,7 +24,7 @@ extra = "Data: Zenodo record 10.5281/zenodo.8079860 (Nakanishi M, Brandão PRP, 
 "main.py" = "Processing workflow (needs pandas + pyreadstat)"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 20
 n_molecules = 0
 n_rows = 37040

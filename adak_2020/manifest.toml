@@ -54,7 +54,7 @@ Everything is committed; nothing is remote."""
 "qc.py" = "QC checks against raw data, UCI page and paper; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 25
 n_molecules = 5
 n_rows = 1250

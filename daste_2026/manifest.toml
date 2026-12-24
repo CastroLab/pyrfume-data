@@ -88,7 +88,7 @@ extra = "Data: DANDI:000785 version 0.260520.1603 (61 NWB files, 18 mice, CC-BY-
 "main.py" = "Processing workflow"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 16
 n_molecules = 8
 n_rows = 1382388

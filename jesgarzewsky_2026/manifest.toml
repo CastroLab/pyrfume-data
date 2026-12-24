@@ -35,7 +35,7 @@ Extra dependency: pyarrow (the released trial table is an Arrow IPC file). compu
 "qc.py" = "QC: counts vs paper, ranges, CID checks, random spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 6
 n_molecules = 6
 n_rows = 116542

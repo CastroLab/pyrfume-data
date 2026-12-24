@@ -25,7 +25,7 @@ extra = "S1 Data of PLOS ONE 19(4):e0301264 (article CC-BY-4.0, PMC11025917: 'Th
 "main.py" = "Processing workflow"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 9
 n_molecules = 0
 n_rows = 18072

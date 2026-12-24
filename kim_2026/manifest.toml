@@ -38,7 +38,7 @@ Source quirks kept as released: (1) participants 39, 47 and 49 are flagged demog
 "qc.py" = "QC checks against the raw files and the source's stated counts; writes qc_report.json"
 
 [qc]
-validator_version = "1.0"
+validator_version = "1.2"
 n_stimuli = 100
 n_molecules = 0
 n_rows = 17000

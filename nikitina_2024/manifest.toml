@@ -28,7 +28,7 @@ SOURCE DEFECT: the Zenodo CSV/TSV/JSON/NDJSON exports of v2.0 are lossy: they ke
 "qc.py" = "QC: counts, tag totals, xlsx vs CSV export, spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 975
 n_molecules = 0
 n_rows = 975

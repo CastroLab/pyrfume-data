@@ -36,7 +36,7 @@ Not included: the luciferase in vitro data of this paper (acetophenone 3/30/300 
 "qc.py" = "QC against raw files and the paper; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 5
 n_molecules = 2
 n_rows = 26151

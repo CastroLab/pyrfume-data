@@ -31,7 +31,7 @@ Subject IDs are prefixed with the experiment (E1_S01 ...) because the source res
 "qc.py" = "Demographics vs paper and spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 4
 n_molecules = 3
 n_rows = 1224
