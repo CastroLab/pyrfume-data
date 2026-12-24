@@ -33,3 +33,27 @@ One line per archive added or changed (see STANDARDS.md §15):
 - 2026-12-24  add lin_2023 (91762 rows, 23 molecules) #31
 - 2026-12-24  add vergara_2012 (222560 rows, 6 molecules) #33
 - 2026-12-24  add pashkovski_2020 (170962 rows, 59 molecules) #34
+- 2026-12-24  add hsu_2020 (116100 rows, 0 molecules) #38
+- 2026-12-24  add yang_2026 (32139 rows, 8374 molecules) #39
+- 2026-12-24  add oleszkiewicz_2019 (117 rows, 0 molecules) #42
+- 2026-12-24  add kato_2022 (240788 rows, 9 molecules) #43
+- 2026-12-24  add concha_2019 (40 rows, 1 molecules) #45
+- 2026-12-24  add baiocchi_2020 (66 rows, 1 molecules) #46
+- 2026-12-24  add ibarrasoria_2017 (49960 rows, 4 molecules) #47
+- 2026-12-24  add forster_2025 (180 rows, 43 molecules) #49
+- 2026-12-24  add oliferenko_2013 (109 rows, 38 molecules) #50
+- 2026-12-24  add fryer_2024 (184996 rows, 89 molecules) #51
+- 2026-12-24  add woggon_2024 (2699 rows, 0 molecules) #52
+- 2026-12-24  add ruda_2024 (2360 rows, 0 molecules) #53
+- 2026-12-24  add nguyen_2023 (link-only) #55
+- 2026-12-24  add hoover_2020 (link-only) #56
+- 2026-12-24  add kumar_2021 (link-only) #57
+- 2026-12-24  add casillas_2019 (link-only) #58
+- 2026-12-24  add sagar_2023 (link-only) #59
+- 2026-12-24  add satarifard_2026 (link-only) #60
+- 2026-12-24  add morlein_2016 (12411 rows, 2 molecules) #62
+- 2026-12-24  add gilbert_2018 (38857 rows, 0 molecules) #63
+- 2026-12-24  add ernstgard_2017 (444 rows, 3 molecules) #64
+- 2026-12-24  add brandao_2025 (2304 rows, 0 molecules) #65
+- 2026-12-24  add jiang_2015 (26151 rows, 2 molecules) #69
+- 2026-12-24  add floreshorgue_2022 (432926 rows, 3 molecules) #75
