@@ -1,0 +1,7 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+8369,126.11,CC1=C(C(=O)C=CO1)O,3-hydroxy-2-methylpyran-4-one,maltol
+8785,150.18,CC(=O)OCC1=CC=CC=C1,benzyl acetate,benzyl acetate
+8797,150.18,CC1=CC=C(C=C1)OC(=O)C,(4-methylphenyl) acetate,p-tolyl acetate
+10886,186.29,CCCCCC(=O)OCCCCC,pentyl hexanoate,pentyl hexanoate
+12813,170.25,CCCCCCC1CCC(=O)O1,5-hexyloxolan-2-one,gamma-decalactone
+439570,150.22,CC1=CC[C@H](CC1=O)C(=C)C,(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,(-)-carvone
