@@ -1,0 +1,109 @@
+{
+ "resolver": "pubchem_bulk",
+ "pubchem_snapshot": "2026-12-23",
+ "notes": "Offline lookups with tools/pubchem_bulk.py against PubChem FTP Compound/Extras bulk files downloaded 2026-12-23 (CID-Synonym-filtered, CID-SMILES, CID-IUPAC, CID-Mass, CID-InChI-Key). Identifiers are the names used in the paper/NWB; every lookup returned exactly one CID and alternative names (confirmed_by_names) returned the same CID.",
+ "lookups": {
+  "CuSO4": {
+   "cid": 24462,
+   "via": "name",
+   "candidates": [
+    24462
+   ],
+   "confirmed_by_names": [
+    "copper(II) sulfate",
+    "cupric sulfate"
+   ]
+  },
+  "NaCl": {
+   "cid": 5234,
+   "via": "name",
+   "candidates": [
+    5234
+   ],
+   "confirmed_by_names": [
+    "sodium chloride"
+   ]
+  },
+  "ascr#3": {
+   "cid": 16066476,
+   "via": "name",
+   "candidates": [
+    16066476
+   ],
+   "confirmed_by_names": []
+  },
+  "fluorescein": {
+   "cid": 16850,
+   "via": "name",
+   "candidates": [
+    16850
+   ],
+   "confirmed_by_names": []
+  },
+  "isoamyl alcohol": {
+   "cid": 31260,
+   "via": "name",
+   "candidates": [
+    31260
+   ],
+   "confirmed_by_names": [
+    "3-methylbutan-1-ol",
+    "isopentyl alcohol"
+   ]
+  },
+  "sorbitol": {
+   "cid": 5780,
+   "via": "name",
+   "candidates": [
+    5780
+   ],
+   "confirmed_by_names": [
+    "D-sorbitol"
+   ]
+  }
+ },
+ "properties": {
+  "5234": {
+   "CID": 5234,
+   "MolecularWeight": 58.44,
+   "IsomericSMILES": "[Na+].[Cl-]",
+   "IUPACName": "sodium chloride",
+   "name": "sodium chloride"
+  },
+  "5780": {
+   "CID": 5780,
+   "MolecularWeight": 182.17,
+   "IsomericSMILES": "C([C@H]([C@H]([C@@H]([C@H](CO)O)O)O)O)O",
+   "IUPACName": "(2R,3R,4R,5S)-hexane-1,2,3,4,5,6-hexol",
+   "name": "d-sorbitol"
+  },
+  "16850": {
+   "CID": 16850,
+   "MolecularWeight": 332.31,
+   "IsomericSMILES": "C1=CC=C2C(=C1)C(=O)OC23C4=C(C=C(C=C4)O)OC5=C3C=CC(=C5)O",
+   "IUPACName": "3',6'-dihydroxyspiro[2-benzofuran-3,9'-xanthene]-1-one",
+   "name": "fluorescein"
+  },
+  "24462": {
+   "CID": 24462,
+   "MolecularWeight": 159.61,
+   "IsomericSMILES": "[O-]S(=O)(=O)[O-].[Cu+2]",
+   "IUPACName": "copper sulfate",
+   "name": "copper sulfate"
+  },
+  "31260": {
+   "CID": 31260,
+   "MolecularWeight": 88.15,
+   "IsomericSMILES": "CC(C)CCO",
+   "IUPACName": "3-methylbutan-1-ol",
+   "name": "isoamyl alcohol"
+  },
+  "16066476": {
+   "CID": 16066476,
+   "MolecularWeight": 302.37,
+   "IsomericSMILES": "C[C@H]1[C@@H](C[C@H]([C@@H](O1)O[C@H](C)CCCC/C=C/C(=O)O)O)O",
+   "IUPACName": "(E,8R)-8-[(2R,3R,5R,6S)-3,5-dihydroxy-6-methyloxan-2-yl]oxynon-2-enoic acid",
+   "name": "ascaroside c9"
+  }
+ }
+}

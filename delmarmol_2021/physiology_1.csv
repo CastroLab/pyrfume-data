@@ -1,0 +1,286 @@
+Stimulus,Subject,source_table,source_row,activity_index,activity_index_sem,log10_ec50_M,log10_ec50_M_sem,log10_value_is_ic50,log10_ec50_assigned_not_fitted,max_dF_F_norm,max_dF_F_norm_sem,max_dF_F_normalized_to,baseline_norm,baseline_norm_sem,n_biological_replicates
+1,MhOR5,S1,1,4.202,0.156,-4.324,0.047,False,False,0.972,0.036,MhOR5 + eugenol,,,10
+2,MhOR5,S1,2,4.661,0.14,-4.985,0.033,False,False,0.935,0.026,MhOR5 + eugenol,,,13
+3,MhOR5,S1,3,4.692,0.324,-4.931,0.131,False,False,0.953,0.061,MhOR5 + eugenol,,,12
+4,MhOR5,S1,4,1.434,0.062,-2.0,0.0,False,True,0.717,0.031,MhOR5 + eugenol,,,11
+5,MhOR5,S1,5,4.545,0.178,-5.245,0.079,False,False,0.868,0.034,MhOR5 + eugenol,,,14
+6,MhOR5,S1,6,5.143,0.211,-5.062,0.109,False,False,1.015,0.033,MhOR5 + eugenol,,,15
+7,MhOR5,S1,7,4.733,0.233,-4.956,0.08,False,False,0.955,0.045,MhOR5 + eugenol,,,11
+8,MhOR5,S1,8,0.437,0.082,-2.0,0.0,False,True,0.218,0.041,MhOR5 + eugenol,,,7
+9,MhOR5,S1,9,0.357,0.061,-2.0,0.0,False,True,0.178,0.03,MhOR5 + eugenol,,,3
+10,MhOR5,S1,10,4.641,0.173,-4.875,0.062,False,False,0.954,0.038,MhOR5 + eugenol,,,15
+11,MhOR5,S1,11,4.856,0.144,-5.018,0.045,False,False,0.968,0.029,MhOR5 + eugenol,,,13
+12,MhOR5,S1,12,5.177,0.202,-5.158,0.07,False,False,1.003,0.036,MhOR5 + eugenol,,,15
+13,MhOR5,S1,13,4.867,0.188,-4.887,0.079,False,False,0.994,0.03,MhOR5 + eugenol,,,13
+14,MhOR5,S1,14,1.169,0.133,-2.0,0.0,False,True,0.584,0.067,MhOR5 + eugenol,,,7
+15,MhOR5,S1,15,0.265,0.081,-2.0,0.0,False,True,0.133,0.04,MhOR5 + eugenol,,,4
+16,MhOR5,S1,16,5.265,0.162,-5.487,0.052,False,False,0.961,0.031,MhOR5 + eugenol,,,13
+17,MhOR5,S1,17,4.188,0.151,-4.314,0.047,False,False,0.972,0.036,MhOR5 + eugenol,,,11
+18,MhOR5,S1,18,0.202,0.062,-2.0,0.0,False,True,0.101,0.031,MhOR5 + eugenol,,,4
+19,MhOR5,S1,19,5.314,0.291,-4.976,0.08,False,False,1.068,0.055,MhOR5 + eugenol,,,13
+20,MhOR5,S1,20,5.107,0.273,-5.047,0.068,False,False,1.014,0.054,MhOR5 + eugenol,,,13
+21,MhOR5,S1,21,0.5,0.088,-2.0,0.0,False,True,0.25,0.044,MhOR5 + eugenol,,,11
+22,MhOR5,S1,22,0.108,0.043,-2.0,0.0,False,True,0.054,0.021,MhOR5 + eugenol,,,4
+23,MhOR5,S1,23,0.175,0.054,-2.0,0.0,False,True,0.087,0.027,MhOR5 + eugenol,,,4
+24,MhOR5,S1,24,1.399,0.063,-2.0,0.0,False,True,0.7,0.032,MhOR5 + eugenol,,,11
+25,MhOR5,S1,25,3.114,0.155,-4.298,0.061,False,False,0.724,0.035,MhOR5 + eugenol,,,12
+26,MhOR5,S1,26,-0.035,0.012,-3.963,0.056,True,False,-0.009,0.003,MhOR5 + eugenol,,,7
+27,MhOR5,S1,27,0.707,0.096,-2.0,0.0,False,True,0.354,0.048,MhOR5 + eugenol,,,7
+28,MhOR5,S1,28,4.161,0.191,-4.147,0.114,False,False,1.006,0.041,MhOR5 + eugenol,,,14
+29,MhOR5,S1,29,5.06,0.191,-5.129,0.091,False,False,0.983,0.027,MhOR5 + eugenol,,,17
+30,MhOR5,S1,30,5.701,0.026,-5.702,0.018,False,False,1.0,0.0,MhOR5 + eugenol,,,122
+31,MhOR5,S1,31,3.677,0.162,-4.308,0.071,False,False,0.855,0.04,MhOR5 + eugenol,,,11
+32,MhOR5,S1,32,0.232,0.101,-2.0,0.0,False,True,0.116,0.051,MhOR5 + eugenol,,,4
+33,MhOR5,S1,33,0.562,0.086,-2.0,0.0,False,True,0.281,0.043,MhOR5 + eugenol,,,12
+34,MhOR5,S1,34,4.228,0.249,-4.48,0.097,False,False,0.943,0.051,MhOR5 + eugenol,,,11
+35,MhOR5,S1,35,5.053,0.28,-5.106,0.139,False,False,0.982,0.036,MhOR5 + eugenol,,,13
+36,MhOR5,S1,36,4.552,0.159,-4.705,0.076,False,False,0.967,0.03,MhOR5 + eugenol,,,14
+37,MhOR5,S1,37,4.357,0.18,-4.669,0.061,False,False,0.934,0.039,MhOR5 + eugenol,,,13
+38,MhOR5,S1,38,0.419,0.094,-2.0,0.0,False,True,0.21,0.047,MhOR5 + eugenol,,,10
+39,MhOR5,S1,39,4.964,0.141,-5.539,0.115,False,False,0.899,0.025,MhOR5 + eugenol,,,13
+40,MhOR5,S1,40,4.111,0.139,-4.572,0.053,False,False,0.899,0.026,MhOR5 + eugenol,,,14
+41,MhOR5,S1,41,5.42,0.334,-5.348,0.124,False,False,1.01,0.052,MhOR5 + eugenol,,,13
+42,MhOR5,S1,42,4.907,0.252,-5.075,0.112,False,False,0.967,0.043,MhOR5 + eugenol,,,14
+43,MhOR5,S1,43,0.346,0.064,-2.0,0.0,False,True,0.173,0.032,MhOR5 + eugenol,,,11
+44,MhOR5,S1,44,0.283,0.092,-2.0,0.0,False,True,0.141,0.046,MhOR5 + eugenol,,,4
+45,MhOR5,S1,45,0.641,0.14,-2.0,0.0,False,True,0.321,0.07,MhOR5 + eugenol,,,7
+46,MhOR5,S1,46,4.277,0.164,-4.55,0.053,False,False,0.942,0.038,MhOR5 + eugenol,,,13
+47,MhOR5,S1,47,0.794,0.097,-2.0,0.0,False,True,0.397,0.049,MhOR5 + eugenol,,,12
+48,MhOR5,S1,48,4.197,0.174,-4.542,0.071,False,False,0.928,0.043,MhOR5 + eugenol,,,12
+49,MhOR5,S1,49,4.103,0.207,-4.198,0.046,False,False,0.977,0.047,MhOR5 + eugenol,,,11
+50,MhOR5,S1,50,0.215,0.061,-2.0,0.0,False,True,0.108,0.03,MhOR5 + eugenol,,,4
+51,MhOR5,S1,51,4.682,0.228,-4.773,0.06,False,False,0.982,0.047,MhOR5 + eugenol,,,13
+52,MhOR5,S1,52,0.899,0.097,-2.0,0.0,False,True,0.45,0.049,MhOR5 + eugenol,,,10
+53,MhOR5,S1,53,1.719,0.054,-2.0,0.0,False,True,0.859,0.027,MhOR5 + eugenol,,,10
+54,MhOR5,S1,54,-0.105,0.053,-4.814,0.141,True,False,-0.022,0.012,MhOR5 + eugenol,,,7
+30,MhOR5,S2,1,5.701,0.026,-5.702,0.018,False,False,1.0,0.0,MhOR5 + eugenol,2.201,0.092,122
+30,MhOR5_T87A,S2,2,6.635,0.385,-5.59,0.058,False,False,1.186,0.064,MhOR5 + eugenol,1.511,0.195,7
+30,MhOR5_V88A,S2,3,6.817,0.503,-4.907,0.048,False,False,1.391,0.108,MhOR5 + eugenol,1.196,0.092,6
+30,MhOR5_Y91A,S2,4,9.811,0.588,-4.589,0.061,False,False,2.133,0.107,MhOR5 + eugenol,1.275,0.129,6
+30,MhOR5_F92A,S2,5,0.545,0.035,-2.0,0.0,False,True,0.272,0.018,MhOR5 + eugenol,4.152,0.311,7
+30,MhOR5_S151A,S2,6,0.098,0.01,-2.0,0.0,False,True,0.049,0.005,MhOR5 + eugenol,5.227,0.437,6
+30,MhOR5_G154A,S2,7,0.583,0.053,-2.0,0.0,False,True,0.291,0.026,MhOR5 + eugenol,2.486,0.249,6
+30,MhOR5_W158A,S2,8,0.167,0.029,-2.0,0.0,False,True,0.084,0.014,MhOR5 + eugenol,1.208,0.134,6
+30,MhOR5_M209A,S2,9,0.218,0.047,-2.0,0.0,False,True,0.109,0.024,MhOR5 + eugenol,5.701,0.24,7
+30,MhOR5_M209V,S2,10,5.075,0.292,-4.707,0.046,False,False,1.078,0.062,MhOR5 + eugenol,1.671,0.087,6
+30,MhOR5_M209L,S2,11,9.586,0.873,-5.0,0.026,False,False,1.939,0.18,MhOR5 + eugenol,1.184,0.155,6
+30,MhOR5_I213A,S2,12,0.375,0.043,-2.0,0.0,False,True,0.187,0.022,MhOR5 + eugenol,2.418,0.781,6
+30,MhOR5_I213M,S2,13,6.362,0.865,-5.046,0.042,False,False,1.258,0.169,MhOR5 + eugenol,2.006,0.089,7
+30,MhOR5_Y362A,S2,14,8.12,0.748,-4.655,0.031,False,False,1.741,0.154,MhOR5 + eugenol,1.33,0.216,6
+30,MhOR5_Y362F,S2,15,5.255,0.264,-5.606,0.187,False,False,0.944,0.061,MhOR5 + eugenol,1.752,0.088,6
+30,MhOR5_L379A,S2,16,5.192,0.305,-5.59,0.071,False,False,0.932,0.063,MhOR5 + eugenol,1.481,0.126,6
+30,MhOR5_Y380A,S2,17,0.115,0.005,-2.0,0.0,False,True,0.057,0.003,MhOR5 + eugenol,8.025,0.947,6
+30,MhOR5_Y383A,S2,18,0.282,0.035,-2.0,0.0,False,True,0.141,0.017,MhOR5 + eugenol,1.129,0.094,6
+30,MhOR5_L465A,S2,19,0.441,0.051,-2.0,0.0,False,True,0.221,0.025,MhOR5 + eugenol,1.168,0.116,6
+30,MhOR5_Q467A,S2,20,0.083,0.011,-2.0,0.0,False,True,0.041,0.005,MhOR5 + eugenol,1.311,0.142,7
+30,MhOR5_Q467E,S2,21,0.108,0.018,-2.0,0.0,False,True,0.054,0.009,MhOR5 + eugenol,8.386,1.014,6
+30,MhOR5_Q467R,S2,22,0.856,0.185,-2.0,0.0,False,True,0.428,0.092,MhOR5 + eugenol,1.164,0.093,7
+30,MhOR5_Q467N,S2,23,7.81,0.643,-5.269,0.137,False,False,1.472,0.087,MhOR5 + eugenol,1.22,0.103,6
+30,MhOR5_V468A,S2,24,4.475,0.199,-5.779,0.131,False,False,0.778,0.047,MhOR5 + eugenol,2.924,0.285,6
+30,MhOR5_V468Q,S2,25,7.944,0.568,-5.39,0.049,False,False,1.472,0.1,MhOR5 + eugenol,1.943,0.274,6
+54,AbOrco,S3,1,4.258,0.03,-4.258,0.03,False,False,1.0,0.0,A. bakeri Orco + VUAA1,,,8
+54,AbOrco_Q472A,S3,2,0.239,0.068,-2.0,0.0,False,True,0.12,0.034,A. bakeri Orco + VUAA1,,,5
+16,AbOrco+AgOR28,S3,3,4.846,0.081,-4.846,0.081,False,False,1.0,0.0,A. bakeri Orco / A. gambiae OR28 + acetophenone,,,7
+16,AbOrco_Q472A+AgOR28,S3,4,4.29,0.652,-3.989,0.053,False,False,1.068,0.152,A. bakeri Orco / A. gambiae OR28 + acetophenone,,,7
+16,AbOrco,S3,5,0.122,0.039,-2.0,0.0,False,True,0.061,0.019,A. bakeri Orco / A. gambiae OR28 + acetophenone,,,4
+16,AgOR28,S3,6,0.07,0.009,-2.0,0.0,False,True,0.035,0.005,A. bakeri Orco / A. gambiae OR28 + acetophenone,,,4
+25,MhOR5,S4,1,3.114,0.155,-4.298,0.061,False,False,0.724,0.035,MhOR5 + eugenol,1.837,0.157,12
+25,MhOR5_M209A,S4,2,0.895,0.122,-5.243,0.1,False,False,0.173,0.026,MhOR5 + eugenol,3.965,0.364,9
+25,MhOR5_M209V,S4,3,6.654,0.32,-5.122,0.08,False,False,1.301,0.065,MhOR5 + eugenol,1.484,0.21,6
+25,MhOR5_M209L,S4,4,6.057,1.031,-4.158,0.03,False,False,1.452,0.242,MhOR5 + eugenol,1.027,0.122,8
+25,MhOR5_I213A,S4,5,0.323,0.056,-2.0,0.0,False,True,0.162,0.028,MhOR5 + eugenol,4.962,1.131,7
+25,MhOR5_I213M,S4,6,0.042,0.007,-2.0,0.0,False,True,0.021,0.004,MhOR5 + eugenol,1.807,0.23,6
+30,MhOR5_M209V,S5a,1,5.075,0.292,-4.707,0.046,False,False,1.078,0.062,MhOR5 + eugenol,,,6
+41,MhOR5_M209V,S5a,2,3.764,0.351,-4.19,0.034,False,False,0.899,0.086,MhOR5 + eugenol,,,5
+19,MhOR5_M209V,S5a,3,4.273,0.327,-3.679,0.019,False,False,1.161,0.088,MhOR5 + eugenol,,,6
+16,MhOR5_M209V,S5a,4,4.178,0.359,-4.246,0.04,False,False,0.983,0.081,MhOR5 + eugenol,,,6
+12,MhOR5_M209V,S5a,5,4.935,0.439,-4.259,0.109,False,False,1.158,0.101,MhOR5 + eugenol,,,6
+6,MhOR5_M209V,S5a,6,5.261,0.327,-4.376,0.023,False,False,1.202,0.072,MhOR5 + eugenol,,,6
+20,MhOR5_M209V,S5a,7,5.069,0.439,-3.903,0.054,False,False,1.295,0.104,MhOR5 + eugenol,,,6
+29,MhOR5_M209V,S5a,8,1.184,0.206,-2.0,0.0,False,True,0.592,0.103,MhOR5 + eugenol,,,6
+35,MhOR5_M209V,S5a,9,6.108,0.37,-4.282,0.043,False,False,1.425,0.08,MhOR5 + eugenol,,,6
+39,MhOR5_M209V,S5a,10,5.945,0.234,-5.101,0.037,False,False,1.166,0.045,MhOR5 + eugenol,,,6
+42,MhOR5_M209V,S5a,11,5.049,0.265,-4.095,0.053,False,False,1.231,0.054,MhOR5 + eugenol,,,6
+13,MhOR5_M209V,S5a,12,6.422,0.29,-4.527,0.041,False,False,1.419,0.064,MhOR5 + eugenol,,,6
+11,MhOR5_M209V,S5a,13,4.333,0.225,-3.89,0.041,False,False,1.113,0.054,MhOR5 + eugenol,,,6
+7,MhOR5_M209V,S5a,14,5.141,0.308,-4.073,0.064,False,False,1.261,0.068,MhOR5 + eugenol,,,6
+3,MhOR5_M209V,S5a,15,5.066,0.254,-3.963,0.059,False,False,1.275,0.048,MhOR5 + eugenol,,,6
+51,MhOR5_M209V,S5a,16,5.429,0.242,-4.226,0.072,False,False,1.287,0.063,MhOR5 + eugenol,,,6
+2,MhOR5_M209V,S5a,17,3.215,0.266,-4.078,0.037,False,False,0.789,0.066,MhOR5 + eugenol,,,6
+10,MhOR5_M209V,S5a,18,1.733,0.141,-2.0,0.0,False,True,0.867,0.07,MhOR5 + eugenol,,,6
+36,MhOR5_M209V,S5a,19,4.824,0.387,-3.765,0.033,False,False,1.282,0.105,MhOR5 + eugenol,,,6
+5,MhOR5_M209V,S5a,20,2.622,0.276,-3.777,0.048,False,False,0.696,0.075,MhOR5 + eugenol,,,5
+37,MhOR5_M209V,S5a,21,4.174,0.235,-3.983,0.044,False,False,1.05,0.067,MhOR5 + eugenol,,,5
+46,MhOR5_M209V,S5a,22,2.036,0.116,-2.0,0.0,False,True,1.018,0.058,MhOR5 + eugenol,,,6
+34,MhOR5_M209V,S5a,23,1.536,0.187,-2.0,0.0,False,True,0.768,0.094,MhOR5 + eugenol,,,5
+1,MhOR5_M209V,S5a,24,1.325,0.145,-2.0,0.0,False,True,0.662,0.073,MhOR5 + eugenol,,,5
+48,MhOR5_M209V,S5a,25,4.806,0.248,-3.99,0.024,False,False,1.205,0.065,MhOR5 + eugenol,,,6
+17,MhOR5_M209V,S5a,26,3.272,0.454,-3.779,0.066,False,False,0.864,0.115,MhOR5 + eugenol,,,5
+28,MhOR5_M209V,S5a,27,1.41,0.169,-2.0,0.0,False,True,0.705,0.084,MhOR5 + eugenol,,,6
+40,MhOR5_M209V,S5a,28,3.67,0.106,-3.991,0.042,False,False,0.92,0.028,MhOR5 + eugenol,,,6
+49,MhOR5_M209V,S5a,29,0.864,0.196,-2.0,0.0,False,True,0.432,0.098,MhOR5 + eugenol,,,5
+31,MhOR5_M209V,S5a,30,0.199,0.034,-2.0,0.0,False,True,0.099,0.017,MhOR5 + eugenol,,,6
+25,MhOR5_M209V,S5a,31,6.654,0.32,-5.122,0.08,False,False,1.301,0.065,MhOR5 + eugenol,,,6
+53,MhOR5_M209V,S5a,32,0.241,0.031,-2.0,0.0,False,True,0.12,0.016,MhOR5 + eugenol,,,5
+4,MhOR5_M209V,S5a,33,0.114,0.018,-2.0,0.0,False,True,0.057,0.009,MhOR5 + eugenol,,,5
+24,MhOR5_M209V,S5a,34,0.185,0.038,-2.0,0.0,False,True,0.093,0.019,MhOR5 + eugenol,,,5
+52,MhOR5_M209V,S5a,35,0.087,0.014,-2.0,0.0,False,True,0.043,0.007,MhOR5 + eugenol,,,5
+47,MhOR5_M209V,S5a,36,0.07,0.016,-2.0,0.0,False,True,-0.035,0.008,MhOR5 + eugenol,,,5
+33,MhOR5_M209V,S5a,37,0.054,0.008,-2.0,0.0,False,True,0.027,0.004,MhOR5 + eugenol,,,5
+21,MhOR5_M209V,S5a,38,0.04,0.017,-2.0,0.0,False,True,0.02,0.008,MhOR5 + eugenol,,,5
+38,MhOR5_M209V,S5a,39,0.037,0.009,-2.0,0.0,False,True,0.019,0.004,MhOR5 + eugenol,,,5
+43,MhOR5_M209V,S5a,40,0.051,0.014,-2.0,0.0,False,True,0.026,0.007,MhOR5 + eugenol,,,5
+30,MhOR5_I213M,S5b,1,6.362,0.865,-5.046,0.042,False,False,1.258,0.169,MhOR5 + eugenol,,,7
+41,MhOR5_I213M,S5b,2,2.81,0.22,-4.429,0.178,False,False,0.631,0.028,MhOR5 + eugenol,,,6
+19,MhOR5_I213M,S5b,3,1.891,0.188,-2.0,0.0,False,True,0.945,0.094,MhOR5 + eugenol,,,6
+16,MhOR5_I213M,S5b,4,3.188,0.405,-4.349,0.06,False,False,0.732,0.09,MhOR5 + eugenol,,,6
+12,MhOR5_I213M,S5b,5,3.999,0.252,-4.565,0.034,False,False,0.877,0.059,MhOR5 + eugenol,,,6
+6,MhOR5_I213M,S5b,6,3.661,0.34,-4.369,0.102,False,False,0.842,0.081,MhOR5 + eugenol,,,6
+20,MhOR5_I213M,S5b,7,1.347,0.583,-3.926,0.083,False,False,0.946,0.136,MhOR5 + eugenol,,,6
+29,MhOR5_I213M,S5b,8,0.631,0.067,-2.0,0.0,False,True,0.315,0.034,MhOR5 + eugenol,,,6
+35,MhOR5_I213M,S5b,9,3.695,0.547,-4.328,0.16,False,False,0.85,0.117,MhOR5 + eugenol,,,6
+39,MhOR5_I213M,S5b,10,4.302,0.519,-4.853,0.099,False,False,0.882,0.101,MhOR5 + eugenol,,,6
+42,MhOR5_I213M,S5b,11,3.961,0.482,-3.933,0.043,False,False,1.005,0.119,MhOR5 + eugenol,,,6
+13,MhOR5_I213M,S5b,12,4.724,0.571,-4.567,0.101,False,False,1.038,0.129,MhOR5 + eugenol,,,6
+11,MhOR5_I213M,S5b,13,1.439,0.175,-2.0,0.0,False,True,0.632,0.045,MhOR5 + eugenol,,,6
+7,MhOR5_I213M,S5b,14,1.65,0.094,-2.0,0.0,False,True,0.825,0.047,MhOR5 + eugenol,,,6
+3,MhOR5_I213M,S5b,15,1.588,0.189,-2.0,0.0,False,True,0.631,0.033,MhOR5 + eugenol,,,6
+51,MhOR5_I213M,S5b,16,1.732,0.142,-2.0,0.0,False,True,0.866,0.071,MhOR5 + eugenol,,,6
+2,MhOR5_I213M,S5b,17,1.937,0.183,-3.87,0.059,False,False,0.505,0.055,MhOR5 + eugenol,,,6
+10,MhOR5_I213M,S5b,18,2.808,0.355,-3.772,0.041,False,False,0.754,0.107,MhOR5 + eugenol,,,6
+36,MhOR5_I213M,S5b,19,1.656,0.364,-2.0,0.0,False,True,0.694,0.059,MhOR5 + eugenol,,,6
+5,MhOR5_I213M,S5b,20,2.37,0.181,-4.277,0.172,False,False,0.559,0.05,MhOR5 + eugenol,,,6
+37,MhOR5_I213M,S5b,21,2.953,0.305,-3.934,0.219,False,False,0.758,0.092,MhOR5 + eugenol,,,5
+46,MhOR5_I213M,S5b,22,1.696,0.162,-2.0,0.0,False,True,0.848,0.081,MhOR5 + eugenol,,,6
+34,MhOR5_I213M,S5b,23,1.603,0.164,-2.0,0.0,False,True,0.801,0.082,MhOR5 + eugenol,,,5
+1,MhOR5_I213M,S5b,24,0.708,0.083,-2.0,0.0,False,True,0.354,0.041,MhOR5 + eugenol,,,5
+48,MhOR5_I213M,S5b,25,1.614,0.193,-2.0,0.0,False,True,0.807,0.096,MhOR5 + eugenol,,,6
+17,MhOR5_I213M,S5b,26,4.274,0.499,-4.598,0.096,False,False,0.938,0.122,MhOR5 + eugenol,,,5
+28,MhOR5_I213M,S5b,27,1.107,0.216,-2.0,0.0,False,True,0.554,0.108,MhOR5 + eugenol,,,6
+40,MhOR5_I213M,S5b,28,2.723,0.268,-3.996,0.06,False,False,0.685,0.074,MhOR5 + eugenol,,,6
+49,MhOR5_I213M,S5b,29,0.822,0.218,-2.0,0.0,False,True,0.411,0.109,MhOR5 + eugenol,,,5
+31,MhOR5_I213M,S5b,30,4.259,0.425,-5.202,0.064,False,False,0.816,0.074,MhOR5 + eugenol,,,6
+25,MhOR5_I213M,S5b,31,0.058,0.019,-2.0,0.0,False,True,0.021,0.004,MhOR5 + eugenol,,,6
+53,MhOR5_I213M,S5b,32,0.26,0.026,-2.0,0.0,False,True,0.13,0.013,MhOR5 + eugenol,,,5
+4,MhOR5_I213M,S5b,33,0.183,0.023,-2.0,0.0,False,True,0.092,0.011,MhOR5 + eugenol,,,5
+24,MhOR5_I213M,S5b,34,0.207,0.031,-2.0,0.0,False,True,0.104,0.015,MhOR5 + eugenol,,,5
+52,MhOR5_I213M,S5b,35,0.207,0.064,-2.0,0.0,False,True,0.104,0.032,MhOR5 + eugenol,,,5
+47,MhOR5_I213M,S5b,36,0.071,0.012,-2.0,0.0,False,True,0.035,0.006,MhOR5 + eugenol,,,5
+33,MhOR5_I213M,S5b,37,0.262,0.173,-2.0,0.0,False,True,0.131,0.086,MhOR5 + eugenol,,,5
+21,MhOR5_I213M,S5b,38,0.065,0.016,-2.0,0.0,False,True,0.032,0.008,MhOR5 + eugenol,,,5
+38,MhOR5_I213M,S5b,39,0.061,0.008,-2.0,0.0,False,True,0.031,0.004,MhOR5 + eugenol,,,5
+43,MhOR5_I213M,S5b,40,0.054,0.014,-2.0,0.0,False,True,0.027,0.007,MhOR5 + eugenol,,,6
+1,MhOR1,S6,1,1.262,0.175,-2.0,0.0,False,True,0.631,0.088,MhOR1 + eugenol,,,4
+2,MhOR1,S6,2,8.261,0.414,-4.01,0.039,False,False,2.057,0.087,MhOR1 + eugenol,,,7
+3,MhOR1,S6,3,0.5,0.083,-2.0,0.0,False,True,0.25,0.042,MhOR1 + eugenol,,,4
+4,MhOR1,S6,4,0.366,0.069,-2.0,0.0,False,True,0.183,0.035,MhOR1 + eugenol,,,4
+5,MhOR1,S6,5,5.139,0.383,-3.635,0.122,False,False,1.421,0.116,MhOR1 + eugenol,,,5
+6,MhOR1,S6,6,1.087,0.281,-2.0,0.0,False,True,0.543,0.141,MhOR1 + eugenol,,,3
+7,MhOR1,S6,7,0.843,0.191,-2.0,0.0,False,True,0.421,0.095,MhOR1 + eugenol,,,3
+8,MhOR1,S6,8,0.225,0.149,-2.0,0.0,False,True,0.113,0.074,MhOR1 + eugenol,,,3
+9,MhOR1,S6,9,0.063,0.022,-2.0,0.0,False,True,0.032,0.011,MhOR1 + eugenol,,,3
+10,MhOR1,S6,10,4.137,0.33,-3.436,0.101,False,False,1.2,0.076,MhOR1 + eugenol,,,5
+11,MhOR1,S6,11,0.155,0.039,-2.0,0.0,False,True,0.078,0.019,MhOR1 + eugenol,,,4
+12,MhOR1,S6,12,0.917,0.184,-2.0,0.0,False,True,0.458,0.092,MhOR1 + eugenol,,,3
+13,MhOR1,S6,13,0.882,0.121,-2.0,0.0,False,True,0.441,0.061,MhOR1 + eugenol,,,4
+14,MhOR1,S6,14,0.168,0.021,-2.0,0.0,False,True,0.084,0.01,MhOR1 + eugenol,,,3
+15,MhOR1,S6,15,0.089,0.04,-2.0,0.0,False,True,0.045,0.02,MhOR1 + eugenol,,,3
+16,MhOR1,S6,16,5.3,0.626,-3.517,0.041,False,False,1.503,0.167,MhOR1 + eugenol,,,6
+17,MhOR1,S6,17,1.469,0.296,-2.0,0.0,False,True,0.735,0.148,MhOR1 + eugenol,,,3
+18,MhOR1,S6,18,0.093,0.052,-2.0,0.0,False,True,0.046,0.026,MhOR1 + eugenol,,,3
+19,MhOR1,S6,19,6.364,0.859,-4.006,0.068,False,False,1.598,0.226,MhOR1 + eugenol,,,8
+20,MhOR1,S6,20,0.806,0.097,-2.0,0.0,False,True,0.403,0.049,MhOR1 + eugenol,,,3
+21,MhOR1,S6,21,0.093,0.035,-2.0,0.0,False,True,0.046,0.018,MhOR1 + eugenol,,,3
+22,MhOR1,S6,22,0.12,0.067,-2.0,0.0,False,True,0.06,0.034,MhOR1 + eugenol,,,3
+23,MhOR1,S6,23,0.075,0.047,-2.0,0.0,False,True,0.037,0.024,MhOR1 + eugenol,,,3
+24,MhOR1,S6,24,0.308,0.122,-2.0,0.0,False,True,0.154,0.061,MhOR1 + eugenol,,,3
+25,MhOR1,S6,25,0.067,0.063,-2.0,0.0,False,True,0.034,0.032,MhOR1 + eugenol,,,3
+26,MhOR1,S6,26,0.492,0.263,-2.0,0.0,False,True,0.246,0.132,MhOR1 + eugenol,,,4
+27,MhOR1,S6,27,0.14,0.024,-2.0,0.0,False,True,0.07,0.012,MhOR1 + eugenol,,,4
+28,MhOR1,S6,28,0.139,0.033,-2.0,0.0,False,True,0.069,0.016,MhOR1 + eugenol,,,3
+29,MhOR1,S6,29,0.105,0.057,-2.0,0.0,False,True,0.052,0.029,MhOR1 + eugenol,,,3
+30,MhOR1,S6,30,3.988,0.065,-4.082,0.027,False,False,1.0,0.0,MhOR1 + eugenol,,,21
+31,MhOR1,S6,31,0.033,0.008,-2.0,0.0,False,True,0.016,0.004,MhOR1 + eugenol,,,4
+32,MhOR1,S6,32,0.085,0.042,-2.0,0.0,False,True,0.043,0.021,MhOR1 + eugenol,,,4
+33,MhOR1,S6,33,0.088,0.027,-2.0,0.0,False,True,0.044,0.013,MhOR1 + eugenol,,,4
+34,MhOR1,S6,34,0.985,0.095,-2.0,0.0,False,True,0.492,0.047,MhOR1 + eugenol,,,3
+35,MhOR1,S6,35,4.138,0.337,-3.837,0.07,False,False,1.074,0.073,MhOR1 + eugenol,,,6
+36,MhOR1,S6,36,1.014,0.236,-2.0,0.0,False,True,0.507,0.118,MhOR1 + eugenol,,,6
+37,MhOR1,S6,37,0.068,0.02,-2.0,0.0,False,True,0.034,0.01,MhOR1 + eugenol,,,4
+38,MhOR1,S6,38,0.114,0.029,-2.0,0.0,False,True,0.057,0.014,MhOR1 + eugenol,,,4
+39,MhOR1,S6,39,7.238,0.318,-3.95,0.023,False,False,1.832,0.079,MhOR1 + eugenol,,,7
+40,MhOR1,S6,40,0.443,0.049,-2.0,0.0,False,True,0.222,0.025,MhOR1 + eugenol,,,3
+41,MhOR1,S6,41,0.547,0.045,-2.0,0.0,False,True,0.274,0.022,MhOR1 + eugenol,,,3
+42,MhOR1,S6,42,0.335,0.113,-2.0,0.0,False,True,0.167,0.056,MhOR1 + eugenol,,,3
+43,MhOR1,S6,43,0.08,0.023,-2.0,0.0,False,True,0.04,0.011,MhOR1 + eugenol,,,4
+44,MhOR1,S6,44,0.076,0.056,-2.0,0.0,False,True,0.038,0.028,MhOR1 + eugenol,,,3
+45,MhOR1,S6,45,0.066,0.032,-2.0,0.0,False,True,0.033,0.016,MhOR1 + eugenol,,,4
+46,MhOR1,S6,46,0.452,0.136,-2.0,0.0,False,True,0.226,0.068,MhOR1 + eugenol,,,4
+47,MhOR1,S6,47,0.101,0.046,-2.0,0.0,False,True,0.05,0.023,MhOR1 + eugenol,,,4
+48,MhOR1,S6,48,0.241,0.085,-2.0,0.0,False,True,0.12,0.042,MhOR1 + eugenol,,,4
+49,MhOR1,S6,49,0.21,0.058,-2.0,0.0,False,True,0.105,0.029,MhOR1 + eugenol,,,4
+50,MhOR1,S6,50,0.085,0.064,-2.0,0.0,False,True,0.043,0.032,MhOR1 + eugenol,,,3
+51,MhOR1,S6,51,0.634,0.195,-2.0,0.0,False,True,0.317,0.097,MhOR1 + eugenol,,,3
+52,MhOR1,S6,52,0.162,0.024,-2.0,0.0,False,True,0.081,0.012,MhOR1 + eugenol,,,4
+53,MhOR1,S6,53,0.243,0.036,-2.0,0.0,False,True,0.122,0.018,MhOR1 + eugenol,,,4
+54,MhOR1,S6,54,0.196,0.038,-2.0,0.0,False,True,0.019,0.098,MhOR1 + eugenol,,,4
+30,MhOR1,S10a,1,4.103,0.033,-4.103,0.033,False,False,1.0,0.0,MhOR1 + eugenol,,,9
+30,MhOR1_L102A,S10a,2,4.657,0.455,-3.758,0.12,False,False,1.234,0.082,MhOR1 + eugenol,,,3
+30,MhOR1_T103A,S10a,3,0.127,0.034,-2.0,0.0,False,True,0.064,0.017,MhOR1 + eugenol,,,3
+30,MhOR1_Y106A,S10a,4,0.121,0.031,-2.0,0.0,False,True,0.06,0.015,MhOR1 + eugenol,,,3
+30,MhOR1_I107A,S10a,5,0.135,0.024,-2.0,0.0,False,True,0.067,0.012,MhOR1 + eugenol,,,3
+30,MhOR1_S166A,S10a,6,0.22,0.03,-2.0,0.0,False,True,0.11,0.015,MhOR1 + eugenol,,,3
+30,MhOR1_G169A,S10a,7,-0.123,0.011,-2.0,0.0,False,True,-0.062,0.006,MhOR1 + eugenol,,,3
+30,MhOR1_W173A,S10a,8,0.115,0.006,-2.0,0.0,False,True,0.057,0.003,MhOR1 + eugenol,,,3
+30,MhOR1_L227A,S10a,9,0.098,0.02,-2.0,0.0,False,True,0.049,0.01,MhOR1 + eugenol,,,3
+30,MhOR1_M231A,S10a,10,0.121,0.014,-2.0,0.0,False,True,0.06,0.007,MhOR1 + eugenol,,,3
+30,MhOR1_L398A,S10a,11,1.57,0.374,-4.697,0.014,False,False,0.334,0.079,MhOR1 + eugenol,,,3
+30,MhOR1_Y399A,S10a,12,0.346,0.061,-2.0,0.0,False,True,0.173,0.031,MhOR1 + eugenol,,,3
+30,MhOR1_C402A,S10a,13,4.002,0.866,-4.163,0.079,False,False,0.967,0.217,MhOR1 + eugenol,,,3
+2,MhOR1,S10b,1,7.858,0.361,-4.24,0.061,False,False,1.856,0.1,MhOR1 + eugenol,,,4
+2,MhOR1_L102A,S10b,2,6.628,0.587,-4.249,0.017,False,False,1.559,0.133,MhOR1 + eugenol,,,3
+2,MhOR1_T103A,S10b,3,0.371,0.129,-2.0,0.0,False,True,0.185,0.065,MhOR1 + eugenol,,,3
+2,MhOR1_Y106A,S10b,4,0.127,0.024,-2.0,0.0,False,True,0.063,0.012,MhOR1 + eugenol,,,3
+2,MhOR1_I107A,S10b,5,0.188,0.103,-2.0,0.0,False,True,0.094,0.051,MhOR1 + eugenol,,,3
+2,MhOR1_S166A,S10b,6,0.117,0.07,-2.0,0.0,False,True,0.059,0.035,MhOR1 + eugenol,,,3
+2,MhOR1_G169A,S10b,7,2.019,0.049,-5.403,0.025,False,False,0.374,0.01,MhOR1 + eugenol,,,3
+2,MhOR1_W173A,S10b,8,0.123,0.085,-2.0,0.0,False,True,0.061,0.042,MhOR1 + eugenol,,,3
+2,MhOR1_L227A,S10b,9,4.488,0.916,-3.347,0.03,False,False,1.344,0.283,MhOR1 + eugenol,,,3
+2,MhOR1_M231A,S10b,10,0.133,0.08,-2.0,0.0,False,True,0.066,0.04,MhOR1 + eugenol,,,3
+2,MhOR1_L398A,S10b,11,2.669,0.817,-4.684,0.343,False,False,0.581,0.177,MhOR1 + eugenol,,,3
+2,MhOR1_Y399A,S10b,12,0.245,0.025,-2.0,0.0,False,True,0.123,0.012,MhOR1 + eugenol,,,3
+2,MhOR1_C402A,S10b,13,6.906,1.381,-4.841,0.145,False,False,1.43,0.284,MhOR1 + eugenol,,,3
+19,MhOR1,S11a,1,7.938,1.299,-3.797,0.181,False,False,,,,,,4
+2,MhOR1,S11a,2,7.779,0.389,-4.237,0.022,False,False,,,,,,4
+5,MhOR1,S11a,3,6.701,0.485,-3.808,0.019,False,False,,,,,,4
+39,MhOR1,S11a,4,6.586,0.203,-3.98,0.051,False,False,,,,,,4
+16,MhOR1,S11a,5,5.742,0.671,-3.595,0.025,False,False,,,,,,3
+10,MhOR1,S11a,6,4.534,0.364,-3.408,0.122,False,False,,,,,,3
+30,MhOR1,S11a,7,4.058,0.021,-4.087,0.021,False,False,,,,,,15
+35,MhOR1,S11a,8,2.45,0.086,-2.0,0.0,False,True,,,,,,4
+6,MhOR1,S11a,9,0.97,0.169,-2.0,0.0,False,True,,,,,,4
+12,MhOR1,S11a,10,0.91,0.125,-2.0,0.0,False,True,,,,,,4
+13,MhOR1,S11a,11,0.682,0.056,-2.0,0.0,False,True,,,,,,4
+51,MhOR1,S11a,12,0.509,0.07,-2.0,0.0,False,True,,,,,,3
+41,MhOR1,S11a,13,0.498,0.046,-2.0,0.0,False,True,,,,,,4
+42,MhOR1,S11a,14,0.247,0.039,-2.0,0.0,False,True,,,,,,3
+48,MhOR1,S11a,15,0.133,0.017,-2.0,0.0,False,True,,,,,,3
+31,MhOR1,S11a,16,0.039,0.013,-2.0,0.0,False,True,,,,,,3
+25,MhOR1,S11a,17,0.02,0.01,-2.0,0.0,False,True,,,,,,4
+19,MhOR1_M231I,S11b,1,9.436,1.224,-4.313,0.1,False,False,,,,,,4
+2,MhOR1_M231I,S11b,2,8.454,0.527,-4.446,0.037,False,False,,,,,,3
+5,MhOR1_M231I,S11b,3,8.192,0.526,-4.324,0.05,False,False,,,,,,5
+39,MhOR1_M231I,S11b,4,9.004,0.563,-4.174,0.093,False,False,,,,,,4
+16,MhOR1_M231I,S11b,5,9.35,0.916,-4.337,0.051,False,False,,,,,,5
+10,MhOR1_M231I,S11b,6,7.841,1.02,-3.663,0.071,False,False,,,,,,3
+30,MhOR1_M231I,S11b,7,6.105,0.22,-4.19,0.022,False,False,,,,,,7
+35,MhOR1_M231I,S11b,8,7.699,0.418,-3.735,0.073,False,False,,,,,,4
+6,MhOR1_M231I,S11b,9,4.967,0.223,-3.489,0.016,False,False,,,,,,4
+12,MhOR1_M231I,S11b,10,3.471,0.346,-3.452,0.11,False,False,,,,,,3
+13,MhOR1_M231I,S11b,11,5.497,0.273,-3.658,0.079,False,False,,,,,,4
+51,MhOR1_M231I,S11b,12,1.483,0.099,-2.0,0.0,False,True,,,,,,3
+41,MhOR1_M231I,S11b,13,7.111,0.626,-2.0,0.0,False,True,,,,,,4
+42,MhOR1_M231I,S11b,14,1.895,0.44,-2.0,0.0,False,True,,,,,,3
+48,MhOR1_M231I,S11b,15,1.493,0.293,-2.0,0.0,False,True,,,,,,3
+31,MhOR1_M231I,S11b,16,0.019,0.021,-2.0,0.0,False,True,,,,,,3
+25,MhOR1_M231I,S11b,17,0.071,0.012,-2.0,0.0,False,True,,,,,,4

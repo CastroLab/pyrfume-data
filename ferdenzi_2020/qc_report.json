@@ -1,0 +1,92 @@
+{
+ "archive": "ferdenzi_2020",
+ "n_checks": 17,
+ "n_pass": 17,
+ "checks": [
+  {
+   "check": "n_raters_33",
+   "pass": true,
+   "detail": "{'female': 17, 'male': 16}"
+  },
+  {
+   "check": "raters_17f_16m",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "n_donors_32_16f_16m",
+   "pass": true,
+   "detail": "{'female': 16, 'male': 16}"
+  },
+  {
+   "check": "n_stimuli_64",
+   "pass": true,
+   "detail": "32 donors x {axilla, head}"
+  },
+  {
+   "check": "each_rater_16_opposite_sex_donors_x2_sites",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "opposite_sex_design",
+   "pass": true,
+   "detail": "female raters rated male samples and vice versa"
+  },
+  {
+   "check": "behavior_1_rows",
+   "pass": true,
+   "detail": "1056 rows = 2112 raw responses / 2 questions"
+  },
+  {
+   "check": "behavior_2_rows",
+   "pass": true,
+   "detail": "23232 = 1056 raw rows x 22 descriptors"
+  },
+  {
+   "check": "missing_ratings_kept_blank",
+   "pass": true,
+   "detail": "28 blank responses in source"
+  },
+  {
+   "check": "selected_count",
+   "pass": true,
+   "detail": "2709 descriptor choices"
+  },
+  {
+   "check": "rating_range_0_100",
+   "pass": true,
+   "detail": "min 0.0 max 100.0; all multiples of 100/700"
+  },
+  {
+   "check": "reproduces_processed_ratings_sheet",
+   "pass": true,
+   "detail": "128 donor x site x scale means; max abs diff 1.42e-14"
+  },
+  {
+   "check": "reproduces_table_A_axilla",
+   "pass": true,
+   "detail": "32 donors x 22 descriptors; 0 mismatches"
+  },
+  {
+   "check": "reproduces_table_A_head",
+   "pass": true,
+   "detail": "32 donors x 22 descriptors; 0 mismatches"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "10/10"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "10/10 rater x sample rows (22 descriptors each)"
+  },
+  {
+   "check": "spot_subjects",
+   "pass": true,
+   "detail": "10/10"
+  }
+ ]
+}

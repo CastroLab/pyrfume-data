@@ -1,0 +1,49 @@
+# Manifest for Lee et al., 2023: prospective validation panel (400 novel odorants, 55-descriptor RATA, intensity, pleasantness), screening pretest, triplet perceptual distances, GC-O purity QC
+[source]
+doi = "10.1126/science.ade4401"
+url = "https://github.com/osmoai/publications/tree/main/lee_et_al_2023/data"
+title = "A principal odor map unifies diverse tasks in olfactory perception"
+authors = "BK Lee, EJ Mayhew, B Sanchez-Lengeling, JN Wei, WW Qian, KA Little, M Andres, BB Nguyen, T Moloy, J Yasonik, JK Parker, RC Gerkin, JD Mainland, AB Wiltschko"
+year = 2023
+tags = "human;odorCharacter;intensity;pleasantness;similarity;gcOlfactometry;academic"
+license = "CC-BY-4.0"
+license_url = "https://github.com/osmoai/publications/blob/main/README.md"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: osmoai/publications GitHub repo (Git-LFS, commit on branch main as of 2026-12-23), whose README states: "All datasets in this repository are released under the CC BY 4.0 International license ... All source files in this repository are released under the Apache 2.0 license". The identical files are archived at Zenodo 10.5281/zenodo.7992168 (record licensed Apache-2.0; byte-identical sha256 for every data file, verified). The same Data S1-S7 are the Science supplementary data (PMC11898014, author manuscript). Raw files are committed byte-identical to the source; only spaces in file names were replaced by underscores ("Data S3.csv" -> "Data_S3.csv").
+
+INCLUDED (new measurements of this paper only): (1) Data S3: prospective validation panel, 400 novel odorants (398 rated; SZG and ZSB in Data S1 have no ratings), 18 panelists (paper: ">=15 panelists"; per-odorant 15-18), 2 replicates, 13282 trials; per trial 0-10 intensity, 0-10 pleasantness (blank in the trials where it was not collected, ~27%), a no-odor flag, and 55 RATA descriptor ratings 0-5. (2) Data S2: panelist screening pretest, 20 common named odorants, 26 candidate panelists, 3 replicates, 55 RATA descriptors (paper: subjects with test-retest R > 0.35 were invited to the panel). (3) triplets.csv: explicit perceptual distance ratings for every pair within 41 triplets (Fig. 4), 17 panelists, 1-2 replicates; perceptual_distance is the source value (range 0.66-134.4; the authors' notebook divides it by 100), structural_distance is the authors' structural distance between the pair as released (computed, not measured). triplets.csv contains 194 rows that exactly duplicate another row (all in 3 triplets, where each subject x rep has 5 instead of 3 pair rows); identical continuous ratings cannot be independent responses, so main.py drops them (behavior_4.csv: 3948 rows, exactly 3 pairs per subject x triplet x rep); the raw file is unchanged. (4) Data S1: per-odorant dilution, GC-MS/GC-O purity QC result for 50 odorants (result, contaminant SMILES, QC parameters), disqualification reason and selection reason; stored as columns of stimuli.csv. The paper reports 77 drops (42 low intensity, 2 redundancy, 1 mistaken inclusion, 19 confirmed + 13 potential contamination) leaving 323 odorants; Data S1 gives a disqualification_reason for 69 odorants (42 low intensity, 1 misplaced bottle, 26 confirmed/suspected impurity), leaving 329 rated odorants with a blank reason. The 6-odorant gap cannot be reconstructed from the released files and is not corrected here.
+
+EXCLUDED: the GoodScents/Leffingwell training set (already in pyrfume as goodscents/ and leffingwell/), DREAMTrainSet.txt (already in pyrfume as keller_2016), and all model outputs (Data S4 RF predictions, Data S5 GNN predictions, Data S6 GNN embeddings, standardized_*.csv, fig5_*.csv, fig_1_pc_data.csv, gslf_indices.csv, calibration_thresholds.csv, training_class_counts.csv).
+
+STRUCTURES: the authors withheld ~45% of validation-set structures ("~45% of chemical structures used in the validation study" excluded by agreement, paper Data Availability). Data S7 gives SMILES for 209 of the 400 RedJade codes; the other 191 validation odorants, and the 20 triplet odorants that are not in Data S1 (triplet anchors and others), have no released identity and are unresolved (CID blank). The 20 screening odorants are resolved from the SMILES in Data S2 (names kept in stimuli.name). Two SMILES did not resolve: CC(C)(C)/N=C/c1ccccc1 (E-imine; its stereo InChIKey is not in PubChem) and CSC(=N)N.OS(=O)(=O)O (InChIKey shared by 3 CIDs, no second identifier); both stay unresolved. Where a source SMILES is stereo-specific the stereo CID is used (e.g. screening odorant 628 "Linalool" with SMILES C=C[C@](C)(O)CCC=C(C)C -> CID 443158 (-)-linalool); where it is not, the non-stereo CID is used (588 "Muscone", SMILES without stereo -> CID 10947, not (R)-muscone 7160826). CIDs come from SMILES -> InChIKey exact match against the PubChem bulk files (see cids_cache.json).
+
+CONVENTIONS: Stimulus IDs are the source's RedJade codes (3 letters) and, for the screening pretest, the source's numeric SampleIdentifier; the two namespaces are disjoint (checked in main.py). Subject IDs are the source panelist codes (P1-P33), assumed to denote the same person across the three experiments as in the source. Descriptor names are lowercased from the source column headers (e.g. "Jasmine" -> "jasmine"), a one-to-one case change. Solvent abbreviations are expanded (PG -> propylene glycol, MO -> mineral oil, H2O/water/ddH2O/ddH20 -> water); raw value in raw_solvent; 139 odorants have no solvent recorded in the source (left blank, not assumed neat). concentration_fraction is "Final [ ]" from Data S1; neat odorants are 1.0, so it is a fraction, but whether v/v or w/w is not stated in the data files. GC-O temperature/time units are not stated in the source (columns carry no unit). Scales (intensity 0-10, pleasantness 0-10, RATA 0-5) are the observed ranges in the data; the supplementary methods PDF could not be retrieved to confirm anchors. In 479 of 600 trials flagged no_odor the panelist still checked at least one descriptor; kept as released."""
+
+[raw]
+"Data_S1.csv" = "Data S1: metadata for the 400 prospective validation odorants (RedJade code, solvent, final concentration, GC-O QC, disqualification and selection reasons, structural class flags). sha256 3a8a681213f2dab05d4df6f4b8a2195b6d685866937a3188ce71b6dbbcb964f0"
+"Data_S2.csv" = "Data S2: panelist screening pretest RATA ratings of 20 common odorants (with SMILES and names). sha256 9251ef591da7182f1d28d122d22347522b93e31b08fbeaa8e30451b75515a440"
+"Data_S3.csv" = "Data S3: per-panelist, per-replicate ratings of the 400 novel odorants (intensity, pleasantness, no-odor, 55 RATA descriptors). sha256 ed9a658422b11b91469d522d9d57c593b41c4497c10ef10257defe59756dfe67"
+"Data_S7.csv" = "Data S7: RedJade code to SMILES for the 209 validation odorants whose structures were released. sha256 b256dcc7fc61bad2ff5ed2bb3330417fc333ad40e87bb65b6925b57ebf9b7113"
+"triplets.csv" = "Pairwise explicit perceptual distance ratings within triplets (Fig. 4). sha256 ee3a04289bbbf97dd838df2b5f2f6b90b4edb43686bdd6c87475f59e38bc9cca"
+
+[processed]
+"molecules.csv" = "Molecules with released structures (PubChem, via bulk resolver)"
+"stimuli.csv" = "One row per odorant: Stimulus (RedJade code or S2 SampleIdentifier), CID, SMILES (source), name (S2 only), experiment membership flags, solvent, raw_solvent, concentration_fraction, GC-O QC columns (gco_*), disqualification_reason, selection_reason, class_* structural flags from Data S1"
+"subjects.csv" = "Panelist codes and the experiments each took part in (no demographics released)"
+"behavior_1.csv" = "Validation panel, one row per trial: Stimulus, Subject, Rep, start_time_utc (ISO 8601), intensity_0_10, pleasantness_0_10 (blank if not collected), no_odor (True/False)"
+"behavior_2.csv" = "Validation panel RATA, long form: Stimulus, Subject, Rep, descriptor (55, lowercase), rating_0_5"
+"behavior_3.csv" = "Screening pretest RATA, long form: Stimulus, Subject, Rep, descriptor (55, lowercase), rating_0_5"
+"behavior_4.csv" = "Triplet pairwise distances: StimulusA, StimulusB, Subject, Rep, triplet (source blinding-code triplet ID), roleA, roleB (anchor/struct_cliff/label_cliff), perceptual_distance (source scale, 0.66-134.4), structural_distance (authors' computed structural distance)"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"build_cids_cache.py" = "Builds cids_cache.json from source SMILES with tools/pubchem_bulk.py"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 440
+n_molecules = 227
+n_rows = 833540  # measurement rows (behavior_1-4)
+unresolved_stimuli = 213
+notes = "191 validation odorants with structures withheld by the authors, 20 triplet-only odorants without released identity, 2 SMILES without a unique PubChem match. See qc_report.json."

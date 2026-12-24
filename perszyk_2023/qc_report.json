@@ -1,0 +1,230 @@
+{
+ "archive": "perszyk_2023",
+ "checks": [
+  {
+   "check": "n_subjects (README: 47 participants)",
+   "expected": 47,
+   "observed": 47,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_stimuli (rose, cookie)",
+   "expected": 2,
+   "observed": 2,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "behavior rows = 47 x 2",
+   "expected": 94,
+   "observed": 94,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "no missing values in behavior",
+   "expected": 0,
+   "observed": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "threshold_bottle_1_16 within [1, 16]",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": "4.16179145..15.0"
+  },
+  {
+   "check": "intensity_log10_gLMS within [-9, 2]",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": "0.690105621..1.716003344"
+  },
+  {
+   "check": "familiarity_0_1 within [0, 1]",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": "0.51..1.0"
+  },
+  {
+   "check": "liking_LHS_neg100_pos100 within [-100, 100]",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": "-78..80"
+  },
+  {
+   "check": "edibility_0_1 within [0, 1]",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": "0.0..0.88"
+  },
+  {
+   "check": "rose -> CID 6054 (2-phenylethanol), cookie unresolved",
+   "expected": [
+    6054,
+    null
+   ],
+   "observed": [
+    6054,
+    null
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "molecules.csv = {6054}",
+   "expected": [
+    6054
+   ],
+   "observed": [
+    6054
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "subjects sex counts",
+   "expected": {
+    "female": 23,
+    "male": 24
+   },
+   "observed": {
+    "female": 23,
+    "male": 24
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "all 470 behaviour cells equal raw participants.tsv",
+   "expected": 0,
+   "observed": 0,
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "spot_checks": [
+  {
+   "row": {
+    "Stimulus": "cookie",
+    "Subject": "sub-2162",
+    "threshold_bottle_1_16": 8.485281374,
+    "intensity_log10_gLMS": 1.252574989,
+    "familiarity_0_1": 0.71,
+    "liking_LHS_neg100_pos100": 28,
+    "edibility_0_1": 0.54
+   },
+   "raw": {
+    "cookie_odor_threshold": 8.485281374,
+    "cookie_odor_intensity": 1.252574989,
+    "cookie_odor_familiarity": 0.71,
+    "cookie_odor_liking": 28,
+    "cookie_odor_edibility": 0.54
+   },
+   "pass": true
+  },
+  {
+   "row": {
+    "Stimulus": "cookie",
+    "Subject": "sub-2482",
+    "threshold_bottle_1_16": 11.14782001,
+    "intensity_log10_gLMS": 1.141650614,
+    "familiarity_0_1": 0.64,
+    "liking_LHS_neg100_pos100": -6,
+    "edibility_0_1": 0.35
+   },
+   "raw": {
+    "cookie_odor_threshold": 11.14782001,
+    "cookie_odor_intensity": 1.141650614,
+    "cookie_odor_familiarity": 0.64,
+    "cookie_odor_liking": -6,
+    "cookie_odor_edibility": 0.35
+   },
+   "pass": true
+  },
+  {
+   "row": {
+    "Stimulus": "cookie",
+    "Subject": "sub-2487",
+    "threshold_bottle_1_16": 11.11956169,
+    "intensity_log10_gLMS": 1.397592295,
+    "familiarity_0_1": 0.75,
+    "liking_LHS_neg100_pos100": 52,
+    "edibility_0_1": 0.55
+   },
+   "raw": {
+    "cookie_odor_threshold": 11.11956169,
+    "cookie_odor_intensity": 1.397592295,
+    "cookie_odor_familiarity": 0.75,
+    "cookie_odor_liking": 52,
+    "cookie_odor_edibility": 0.55
+   },
+   "pass": true
+  },
+  {
+   "row": {
+    "Stimulus": "cookie",
+    "Subject": "sub-2533",
+    "threshold_bottle_1_16": 7.968565207,
+    "intensity_log10_gLMS": 1.428666248,
+    "familiarity_0_1": 0.74,
+    "liking_LHS_neg100_pos100": 8,
+    "edibility_0_1": 0.22
+   },
+   "raw": {
+    "cookie_odor_threshold": 7.968565207,
+    "cookie_odor_intensity": 1.428666248,
+    "cookie_odor_familiarity": 0.74,
+    "cookie_odor_liking": 8,
+    "cookie_odor_edibility": 0.22
+   },
+   "pass": true
+  },
+  {
+   "row": {
+    "Stimulus": "rose",
+    "Subject": "sub-2457",
+    "threshold_bottle_1_16": 6.160140576,
+    "intensity_log10_gLMS": 1.414973348,
+    "familiarity_0_1": 0.78,
+    "liking_LHS_neg100_pos100": 30,
+    "edibility_0_1": 0.49
+   },
+   "raw": {
+    "rose_odor_threshold": 6.160140576,
+    "rose_odor_intensity": 1.414973348,
+    "rose_odor_familiarity": 0.78,
+    "rose_odor_liking": 30,
+    "rose_odor_edibility": 0.49
+   },
+   "pass": true
+  },
+  {
+   "row": {
+    "Stimulus": "rose",
+    "Subject": "sub-2487",
+    "threshold_bottle_1_16": 8.485281374,
+    "intensity_log10_gLMS": 1.378698014,
+    "familiarity_0_1": 0.63,
+    "liking_LHS_neg100_pos100": 14,
+    "edibility_0_1": 0.08
+   },
+   "raw": {
+    "rose_odor_threshold": 8.485281374,
+    "rose_odor_intensity": 1.378698014,
+    "rose_odor_familiarity": 0.63,
+    "rose_odor_liking": 14,
+    "rose_odor_edibility": 0.08
+   },
+   "pass": true
+  }
+ ],
+ "n_pass": 13,
+ "n_checks": 13
+}

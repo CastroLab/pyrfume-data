@@ -1,0 +1,51 @@
+# Manifest for Si et al., 2019: calcium-imaging dose-response of all 21 larval Drosophila ORNs to 34 odorants
+[source]
+doi = "10.1016/j.neuron.2018.12.030"
+url = "https://github.com/samuellab/Larval-ORN"
+title = "Structured Odorant Response Patterns across a Complete Olfactory Receptor Neuron Population"
+authors = "G Si, JK Kanwal, Y Hu, CJ Tabone, J Baron, M Berck, G Vignoud, ADT Samuel"
+year = 2019
+tags = "drosophila;insect;receptorResponse;imaging;academic"
+license = "MIT"
+license_url = "https://github.com/samuellab/Larval-ORN/blob/master/LICENSE"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data from the authors' GitHub repository (MIT License, copyright 2018 Samuel Lab at Harvard \
+University), commit 1618850795214b9d1649caccc5ab96fbc9ada7ba, downloaded as a codeload zip \
+(sha256 3f0977b88b88ed41997bd0c57fec4847211578c8d7ca22255e4101ae01daa123, 37388835 bytes). \
+Preparation: Orco>GCaMP6m, Orco>mCherry.NLS larvae in a microfluidic device; peak (F_peak-F0)/F0 of each \
+ORN cell body in the dorsal organ ganglion to 5 s odorant pulses interleaved with water. Odorants were \
+diluted in deionized water; concentrations are dilutions (fraction of odorant in water) as given by the \
+source, 1e-8..1e-4 for all 34 odorants plus 1e-11..1e-7 for 2-heptanone and methyl salicylate (extra \
+series recording only Or85c resp. Or22c, which were not recorded in the 1e-8..1e-4 series). Stimuli: 34 odorant-level rows (Stimulus = O01..O34, \
+dilution blank; referenced by the EC50 table) + 176 odorant x dilution rows (O01_-8 etc.; referenced by \
+the dose-response tables). Exp_ID is the source's recording/animal ID; one ID can cover up to 15 \
+odorants; 238 odorant x Exp_ID recordings (paper: 238). Exact zeros in Data S1 are kept as released (the \
+source does not document them; they appear to mark ORNs without a detectable response); NaN cells (ORN \
+not recorded in that recording; 2-heptanone, methyl salicylate, hexyl acetate) are dropped; every \
+odorant x dilution x ORN mean in physiology_2 has 5-9 recordings (paper: n>=5). Odorant name typos of the original Data S1 (4-methylcyclohexane, \
+4-pheny-2-butanol) are corrected as the authors did (Figure2 copy of Data S1 is used; values identical to \
+Figure3 copy). The 35th odorant of the paper's key resources table, pentanoic acid, has no data. CAS \
+numbers are from the paper's key resources table; two are invalid (fail the CAS check digit): \
+4-methylcyclohexanol 5899-91-3 (resolved by its unambiguous name, CID 11524) and (1R)-(-)-myrtenal 18484-69-6 (resolved via the corrected CAS 18486-69-6, confirmed by "(-)-myrtenal" and the (1R) IUPAC descriptor, to the stereo-specific CID 1201529; see \
+cids_cache.json / qc_report.json). physiology_3 = cMatrixMLE of the population maximum-likelihood fit (259 fitted pairs, paper: 259); \
+global parameters as stored in the repository's logEC50.mat (not archived): A=4.1348, AStd=2.2517, \
+n=3.6156, nStd=1.3853, noiseStd=0.15404, x0Std=0.44864 (paper: sigma_k = 0.45)."""
+
+[raw]
+"data_s1.csv" = "Data S1 of the paper: per-recording peak dF/F of 21 ORNs (columns) x odorant x dilution x Exp_ID. Exact file Larval-ORN/Figure2/data/Data S1.csv (renamed; space removed)"
+"log_10_EC50.csv" = "Fitted log10(EC50) matrix, 34 odorants x 21 ORNs (Figure 3B). Exact file Larval-ORN/Figure3/results/log_10_EC50.csv"
+"ORN_Dose_Response_Fig2A.xlsx" = "Trial-averaged dose-response matrices (Figure 2A, one sheet per dilution, with the authors' fill-in for the extended dilution series). Exact file Larval-ORN/Figure2/results/ORN_Dose_Response_Fig2A.xlsx; used only for QC"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, via tools/pubchem_bulk.py)"
+"stimuli.csv" = "Stimulus -> Odorant (O01..O34), CID, name (Data S1), paper_name, CAS (as printed in the paper), concentration_log10_dilution, concentration_dilution (fraction in water), solvent. Rows with blank dilution are odorant-level stimuli used by physiology_3"
+"subjects.csv" = "21 ORN types named by receptor (source column names): gene_symbol, species, accession (FlyBase gene IDs), ncbi_gene_id, cell_type"
+"physiology_1.csv" = "Per-recording dose-response, long form: Stimulus (odorant x dilution), Subject (ORN), exp_id (source Exp_ID), response_dF_F (peak dF/F)"
+"physiology_2.csv" = "Trial-averaged dose-response: Stimulus, Subject, response_dF_F_mean, response_dF_F_sem (sd ddof=1 / sqrt n), n_recordings"
+"physiology_3.csv" = "Fitted EC50: Stimulus (odorant-level), Subject, ec50_log10_dilution (log10 of EC50 as a dilution fraction; blank = no EC50 fitted, much lower sensitivity), ec50_fitted (True/False)"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"build_cids_cache.py" = "Builds cids_cache.json from CAS/names with tools/pubchem_bulk.py"
+"qc.py" = "QC checks against the paper and raw files; writes qc_report.json"

@@ -1,0 +1,491 @@
+{
+ "archive": "churgin_2023",
+ "validator": "[PASS] churgin_2023: 0 errors, 0 warnings",
+ "counts_vs_paper": {
+  "paper": {
+   "ORN": {
+    "flies": 65,
+    "recordings": 208,
+    "OCT-MCH": 35,
+    "OCT-AIR": 30
+   },
+   "PN": {
+    "flies": 122,
+    "recordings": 409,
+    "OCT-MCH": 69,
+    "OCT-AIR": 53
+   }
+  },
+  "archive": {
+   "ORN": {
+    "flies": 65,
+    "recordings": 208,
+    "OCT-MCH": 35,
+    "OCT-AIR": 30,
+    "recordings_with_named_glomeruli": 208
+   },
+   "PN": {
+    "flies": 122,
+    "recordings": 409,
+    "OCT-MCH": 69,
+    "OCT-AIR": 53,
+    "recordings_with_named_glomeruli": 407
+   }
+  },
+  "stimuli_paper": 13,
+  "stimuli_archive": 13,
+  "note": "2 PN recordings (181113_fly1_l_1, 191121_fly12_l_1) contain no cluster with a glomerulus name, so they contribute no physiology rows (the authors' matrix has all-NaN rows for them)."
+ },
+ "authors_matrix_reproduction": {
+  "PN": "raw/gh146rawdata.csv 409x65: 20228 finite entries reproduced, identical NaN pattern, max abs diff 5.1e-15 (MATLAB CSV export precision)",
+  "ORN": "raw/orcorawdata.csv 208x65: 9607 finite entries reproduced, identical NaN pattern, max abs diff 4.9e-15",
+  "fly_grouping": "recording->fly grouping identical to ALLPNflyindices.csv (122 flies) and ALLORNflyindices.csv (65 flies)"
+ },
+ "spot_checks": {
+  "physiology_1_spot_checks": [
+   {
+    "row": 34155,
+    "recording": "191114_fly07_r_2",
+    "cluster": 4,
+    "label_in_mat": "DC2",
+    "glomerulus": "DC2",
+    "Stimulus": 5,
+    "table": 0.006332096556391678,
+    "recomputed_from_mat": 0.006332096556391678,
+    "match": true
+   },
+   {
+    "row": 25876,
+    "recording": "181206_fly6_r_1",
+    "cluster": 8,
+    "label_in_mat": "DL5",
+    "glomerulus": "DL5",
+    "Stimulus": 7,
+    "table": 0.5970315824772546,
+    "recomputed_from_mat": 0.5970315824772546,
+    "match": true
+   },
+   {
+    "row": 37788,
+    "recording": "191202_fly2_r_2",
+    "cluster": 3,
+    "label_in_mat": "D",
+    "glomerulus": "D",
+    "Stimulus": 11,
+    "table": 0.984275029224176,
+    "recomputed_from_mat": 0.984275029224176,
+    "match": true
+   },
+   {
+    "row": 32892,
+    "recording": "191112_fly09_r_1",
+    "cluster": 2,
+    "label_in_mat": "DM3",
+    "glomerulus": "DM3",
+    "Stimulus": 3,
+    "table": -0.0441532644228784,
+    "recomputed_from_mat": -0.0441532644228784,
+    "match": true
+   },
+   {
+    "row": 30715,
+    "recording": "190305_fly02_r_1",
+    "cluster": 3,
+    "label_in_mat": "DC2",
+    "glomerulus": "DC2",
+    "Stimulus": 10,
+    "table": 0.5341754089875912,
+    "recomputed_from_mat": 0.5341754089875912,
+    "match": true
+   },
+   {
+    "row": 4900,
+    "recording": "190403_fly20_l_1",
+    "cluster": 2,
+    "label_in_mat": "DL5",
+    "glomerulus": "DL5",
+    "Stimulus": 13,
+    "table": 0.07387993340371321,
+    "recomputed_from_mat": 0.07387993340371321,
+    "match": true
+   },
+   {
+    "row": 39048,
+    "recording": "191204_fly2_l_2",
+    "cluster": 1,
+    "label_in_mat": "DM3",
+    "glomerulus": "DM3",
+    "Stimulus": 10,
+    "table": 0.8110375255990628,
+    "recomputed_from_mat": 0.8110375255990628,
+    "match": true
+   },
+   {
+    "row": 21726,
+    "recording": "181115_fly06_l_2",
+    "cluster": 2,
+    "label_in_mat": "DL5",
+    "glomerulus": "DL5",
+    "Stimulus": 4,
+    "table": 0.02324951952724469,
+    "recomputed_from_mat": 0.02324951952724469,
+    "match": true
+   },
+   {
+    "row": 36427,
+    "recording": "191121_fly6_r_2",
+    "cluster": 5,
+    "label_in_mat": "DM3",
+    "glomerulus": "DM3",
+    "Stimulus": 2,
+    "table": 0.45120281501014436,
+    "recomputed_from_mat": 0.45120281501014436,
+    "match": true
+   },
+   {
+    "row": 33391,
+    "recording": "191114_fly04_l_2",
+    "cluster": 2,
+    "label_in_mat": "DM1",
+    "glomerulus": "DM1",
+    "Stimulus": 8,
+    "table": 0.10367914362283347,
+    "recomputed_from_mat": 0.10367914362283347,
+    "match": true
+   },
+   {
+    "row": 31552,
+    "recording": "191108_fly07_r_1",
+    "cluster": 9,
+    "label_in_mat": "DM1",
+    "glomerulus": "DM1",
+    "Stimulus": 2,
+    "table": -0.0192016603575516,
+    "recomputed_from_mat": -0.0192016603575516,
+    "match": true
+   },
+   {
+    "row": 34458,
+    "recording": "191115_fly12_l_2",
+    "cluster": 6,
+    "label_in_mat": "DL5",
+    "glomerulus": "DL5",
+    "Stimulus": 9,
+    "table": 0.1482343055280602,
+    "recomputed_from_mat": 0.1482343055280602,
+    "match": true
+   }
+  ],
+  "behavior_1_spot_checks": [
+   {
+    "Subject": "PN_190305_fly12",
+    "n_folders": 4,
+    "all_folders_identical": true,
+    "occ_mat": 0.36003924133420534,
+    "preocc_mat": 0.5308909017169122,
+    "table_occ": 0.36003924133420534,
+    "table_preocc": 0.5308909017169122,
+    "table_score": -0.17085166038270688,
+    "match": true
+   },
+   {
+    "Subject": "PN_191205_fly12",
+    "n_folders": 4,
+    "all_folders_identical": true,
+    "occ_mat": 0.018194640338504937,
+    "preocc_mat": 0.4103202846975089,
+    "table_occ": 0.018194640338504937,
+    "table_preocc": 0.4103202846975089,
+    "table_score": -0.392125644359004,
+    "match": true
+   },
+   {
+    "Subject": "ORN_190206_fly01",
+    "n_folders": 4,
+    "all_folders_identical": true,
+    "occ_mat": 0.5474154938839931,
+    "preocc_mat": 0.6266502159161011,
+    "table_occ": 0.5474154938839931,
+    "table_preocc": 0.6266502159161011,
+    "table_score": -0.07923472203210802,
+    "match": true
+   },
+   {
+    "Subject": "ORN_190320_fly08",
+    "n_folders": 4,
+    "all_folders_identical": true,
+    "occ_mat": 0.5601064616294544,
+    "preocc_mat": 0.38506016565088297,
+    "table_occ": 0.5601064616294544,
+    "table_preocc": 0.38506016565088297,
+    "table_score": 0.17504629597857146,
+    "match": true
+   },
+   {
+    "Subject": "PN_181113_fly03",
+    "n_folders": 4,
+    "all_folders_identical": true,
+    "occ_mat": 0.609346914319952,
+    "preocc_mat": 0.6287071362372567,
+    "table_occ": 0.609346914319952,
+    "table_preocc": 0.6287071362372567,
+    "table_score": -0.019360221917304687,
+    "match": true
+   },
+   {
+    "Subject": "ORN_190403_fly11",
+    "n_folders": 3,
+    "all_folders_identical": true,
+    "occ_mat": 0.2983633387888707,
+    "preocc_mat": 0.4744451490171211,
+    "table_occ": 0.2983633387888707,
+    "table_preocc": 0.4744451490171211,
+    "table_score": -0.17608181022825037,
+    "match": true
+   }
+  ],
+  "subjects_spot_checks": [
+   {
+    "Subject": "PN_181205_fly03",
+    "folders": [
+     "181205_fly3_l_1",
+     "181205_fly3_l_2",
+     "181205_fly3_r_1",
+     "181205_fly3_r_2"
+    ],
+    "n_recordings_table": 4,
+    "left_table": 2,
+    "right_table": 2,
+    "match": true
+   },
+   {
+    "Subject": "PN_181204_fly10",
+    "folders": [
+     "181204_fly10_l_1",
+     "181204_fly10_l_2",
+     "181204_fly10_r_1",
+     "181204_fly10_r_2"
+    ],
+    "n_recordings_table": 4,
+    "left_table": 2,
+    "right_table": 2,
+    "match": true
+   },
+   {
+    "Subject": "PN_181215_fly10",
+    "folders": [
+     "181215_fly10_l_2",
+     "181215_fly10_r_1",
+     "181215_fly10_r_2"
+    ],
+    "n_recordings_table": 3,
+    "left_table": 1,
+    "right_table": 2,
+    "match": true
+   },
+   {
+    "Subject": "PN_191205_fly06",
+    "folders": [
+     "191205_fly6_l_1",
+     "191205_fly6_l_2",
+     "191205_fly6_r_1",
+     "191205_fly6_r_2"
+    ],
+    "n_recordings_table": 4,
+    "left_table": 2,
+    "right_table": 2,
+    "match": true
+   },
+   {
+    "Subject": "PN_181217_fly04",
+    "folders": [
+     "181217_fly4_l_1",
+     "181217_fly4_l_2",
+     "181217_fly4_r_1",
+     "181217_fly4_r_2"
+    ],
+    "n_recordings_table": 4,
+    "left_table": 2,
+    "right_table": 2,
+    "match": true
+   }
+  ]
+ },
+ "spot_check_method": "Random rows (numpy seed 20261223) recomputed directly from the original .mat files extracted from the Zenodo zip (independent of extract_zenodo.py/main.py): physiology 12 rows bit-exact incl. glomerulus label; behaviour 6 flies exact (occ, preocc identical across all of a fly's recording folders); subjects 5 flies recording/lobe counts exact.",
+ "cid_checks": [
+  {
+   "Stimulus": 2,
+   "source_name": "3-octanol",
+   "CAS": "589-98-0",
+   "CID": 11527,
+   "pubchem_iupac": "octan-3-ol",
+   "smiles": "CCCCCC(CC)O",
+   "name_lookup_cid": 11527,
+   "cas_lookup_cid": 11527,
+   "ok": true
+  },
+  {
+   "Stimulus": 3,
+   "source_name": "1-hexanol",
+   "CAS": "111-27-3",
+   "CID": 8103,
+   "pubchem_iupac": "hexan-1-ol",
+   "smiles": "CCCCCCO",
+   "name_lookup_cid": 8103,
+   "cas_lookup_cid": 8103,
+   "ok": true
+  },
+  {
+   "Stimulus": 4,
+   "source_name": "ethyl lactate",
+   "CAS": "97-64-3",
+   "CID": 7344,
+   "pubchem_iupac": "ethyl 2-hydroxypropanoate",
+   "smiles": "CCOC(=O)C(C)O",
+   "name_lookup_cid": 7344,
+   "cas_lookup_cid": 7344,
+   "ok": true
+  },
+  {
+   "Stimulus": 6,
+   "source_name": "2-heptanone",
+   "CAS": "110-43-0",
+   "CID": 8051,
+   "pubchem_iupac": "heptan-2-one",
+   "smiles": "CCCCCC(=O)C",
+   "name_lookup_cid": 8051,
+   "cas_lookup_cid": 8051,
+   "ok": true
+  },
+  {
+   "Stimulus": 7,
+   "source_name": "1-pentanol",
+   "CAS": "71-41-0",
+   "CID": 6276,
+   "pubchem_iupac": "pentan-1-ol",
+   "smiles": "CCCCCO",
+   "name_lookup_cid": 6276,
+   "cas_lookup_cid": 6276,
+   "ok": true
+  },
+  {
+   "Stimulus": 8,
+   "source_name": "ethanol",
+   "CAS": null,
+   "CID": 702,
+   "pubchem_iupac": "ethanol",
+   "smiles": "CCO",
+   "name_lookup_cid": 702,
+   "cas_lookup_cid": null,
+   "ok": true
+  },
+  {
+   "Stimulus": 9,
+   "source_name": "geranyl acetate",
+   "CAS": "105-87-3",
+   "CID": 1549026,
+   "pubchem_iupac": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "smiles": "CC(=CCC/C(=C/COC(=O)C)/C)C",
+   "name_lookup_cid": 1549026,
+   "cas_lookup_cid": 1549026,
+   "ok": true
+  },
+  {
+   "Stimulus": 10,
+   "source_name": "hexyl acetate",
+   "CAS": "142-92-7",
+   "CID": 8908,
+   "pubchem_iupac": "hexyl acetate",
+   "smiles": "CCCCCCOC(=O)C",
+   "name_lookup_cid": 8908,
+   "cas_lookup_cid": 8908,
+   "ok": true
+  },
+  {
+   "Stimulus": 11,
+   "source_name": "4-methylcyclohexanol",
+   "CAS": "589-91-3",
+   "CID": 11524,
+   "pubchem_iupac": "4-methylcyclohexan-1-ol",
+   "smiles": "CC1CCC(CC1)O",
+   "name_lookup_cid": 11524,
+   "cas_lookup_cid": 11524,
+   "ok": true
+  },
+  {
+   "Stimulus": 12,
+   "source_name": "pentyl acetate",
+   "CAS": "628-63-7",
+   "CID": 12348,
+   "pubchem_iupac": "pentyl acetate",
+   "smiles": "CCCCCOC(=O)C",
+   "name_lookup_cid": 12348,
+   "cas_lookup_cid": 12348,
+   "ok": true
+  },
+  {
+   "Stimulus": 13,
+   "source_name": "1-butanol",
+   "CAS": "71-36-3",
+   "CID": 263,
+   "pubchem_iupac": "butan-1-ol",
+   "smiles": "CCCCO",
+   "name_lookup_cid": 263,
+   "cas_lookup_cid": 263,
+   "ok": true
+  }
+ ],
+ "cid_check_note": "All 11 resolved stimuli: CAS (paper Methods) and name lookups give the same single CID; ethanol has no CAS in the paper and is resolved by name only. Geranyl acetate CAS 105-87-3 is the (E)-isomer -> CID 1549026 (stereo-specific). 3-octanol (589-98-0) and 4-methylcyclohexanol (589-91-3, cis/trans mixture) map to the non-stereo CIDs as the CAS numbers specify.",
+ "unresolved_stimuli": [
+  {
+   "Stimulus": 1,
+   "name": "air",
+   "reason": "blank control"
+  },
+  {
+   "Stimulus": 5,
+   "name": "citronella",
+   "reason": "citronella java essential oil (Aura Cacia 191112), natural mixture; no exact PubChem synonym"
+  }
+ ],
+ "value_ranges": {
+  "peak_dF_F": {
+   "min": -1.2390965333365647,
+   "max": 4.630117088285001,
+   "median": 0.3040011254872131,
+   "n_missing": 0,
+   "note": "dF/F as fraction (not %); range consistent with paper Figure 1G/S1F (peak dF/F up to ~2-4)"
+  },
+  "reference_side_occupancy_odor_fraction": [
+   0.0,
+   0.9362648867949221
+  ],
+  "reference_side_occupancy_preodor_fraction": [
+   0.09411394397230091,
+   0.967459932005828
+  ],
+  "preference_score": [
+   -0.8541615942980415,
+   0.274332822540375
+  ],
+  "note": "occupancies within [0,1]; score within [-1,1]"
+ },
+ "authors_replacements": {
+  "n_rows_flagged": 2134,
+  "by_stimulus": {
+   "2": 488,
+   "6": 730,
+   "9": 730,
+   "10": 19,
+   "11": 105,
+   "12": 62
+  }
+ },
+ "determinism": "extract_zenodo.py + main.py run twice from a clean directory: sha256 of all raw intermediates and processed CSVs identical",
+ "zip_hash": "8eeb72b8e9e1f763a87246c8640289a7e1142dbb9506a0982afe1cb743c0f170",
+ "zip_md5_vs_zenodo": {
+  "computed": "b6015b767e8accc3e6337154af40a10d",
+  "zenodo": "b6015b767e8accc3e6337154af40a10d",
+  "match": true
+ }
+}

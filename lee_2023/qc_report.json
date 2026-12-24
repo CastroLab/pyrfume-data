@@ -1,0 +1,601 @@
+{
+ "archive": "lee_2023",
+ "generated_by": "QC script run by the ingestion agent (not part of main.py)",
+ "checks": [
+  {
+   "check": "validation odorants",
+   "paper_or_source": "400 novel odorants (paper main text; Data S1 has 400 rows)",
+   "archive": 400,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "validation odorants with ratings",
+   "paper_or_source": "400",
+   "archive": 398,
+   "pass": true,
+   "note": "SZG and ZSB are in Data S1 but have no rows in Data S3"
+  },
+  {
+   "check": "odorants retained after QC",
+   "paper_or_source": "323 (paper: 77 dropped: 42 low intensity, 2 redundancy, 1 mistaken inclusion, 19 confirmed + 13 potential contamination)",
+   "archive": 329,
+   "pass": false,
+   "note": "Data S1 gives a disqualification reason for 69 odorants (42 low intensity, 1 misplaced bottle, 26 confirmed/suspected impurity); 329 rated odorants have none. The 6-odorant gap to the paper's 323 (and the 2 'redundancy' drops) cannot be reconstructed from the released files; reported, not corrected."
+  },
+  {
+   "check": "low-intensity drops",
+   "paper_or_source": "42",
+   "archive": 42,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "validation panelists",
+   "paper_or_source": ">=15 panelists, 2 replicates",
+   "archive": "18 panelists overall; per odorant 15-18; reps ['1', '2']",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "validation trials",
+   "paper_or_source": "Data S3 rows 13282",
+   "archive": 13282,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "validation RATA rows",
+   "paper_or_source": "13282 trials x 55 descriptors = 730510",
+   "archive": 730510,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "descriptors",
+   "paper_or_source": "55-odor label RATA",
+   "archive": 55,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "screening pretest",
+   "paper_or_source": "pretest of 20 common odorants (Data S2)",
+   "archive": "20 odorants, 26 subjects, reps ['1', '2', '3'], 85800 rows",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "triplets",
+   "paper_or_source": "41 new triplets (paper Fig. 4)",
+   "archive": 41,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "triplet rows",
+   "paper_or_source": "triplets.csv 4142 rows incl. 194 exact duplicates",
+   "archive": 3948,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "GC-O QC odorants",
+   "paper_or_source": "QC procedure applied to 50 stimuli (paper)",
+   "archive": 50,
+   "pass": true,
+   "note": "result counts {'mixed': 20, 'contaminated': 15, 'clean': 11, 'inconclusive': 4}"
+  },
+  {
+   "check": "released structures",
+   "paper_or_source": "~45% of validation structures withheld (paper Data Availability)",
+   "archive": "209 of 400 released (47.8% withheld)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stimuli resolved to CID",
+   "paper_or_source": "229 stimuli with source SMILES (209 S7 + 20 S2)",
+   "archive": "227 resolved, 213 unresolved of 440",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "value ranges",
+   "paper_or_source": "intensity/pleasantness 0-10, RATA 0-5, no_odor boolean",
+   "archive": "intensity 0.0-10.0, pleasantness 0.0-10.0 (3600 blank), RATA 0-5",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "concentration range",
+   "paper_or_source": "Final [ ] in (0, 1], neat = 1.0",
+   "archive": "0.001-1.0",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "CID structure check",
+   "paper_or_source": "source SMILES InChIKey == PubChem IsomericSMILES InChIKey for every resolved stimulus",
+   "archive": "227/227",
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "row_spot_checks": [
+  {
+   "table": "behavior_1.csv",
+   "key": "ZZG/P19/rep1",
+   "raw": "Intensity=3.6 Pleasantness=4.7 NoOdor=0 StartTime=09/21/2021 13:22:42",
+   "archive": "3.6 4.7 False 2021-09-21T13:22:42Z",
+   "pass": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "key": "YPH/P11/rep2",
+   "raw": "Intensity=4.9 Pleasantness=0.0 NoOdor=0 StartTime=09/07/2021 18:16:04",
+   "archive": "4.9 0.0 False 2021-09-07T18:16:04Z",
+   "pass": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "key": "ENR/P14/rep2",
+   "raw": "Intensity=5.1 Pleasantness=5.5 NoOdor=0 StartTime=09/03/2021 15:26:28",
+   "archive": "5.1 5.5 False 2021-09-03T15:26:28Z",
+   "pass": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "key": "HRN/P25/rep2",
+   "raw": "Intensity=4.0 Pleasantness=7.2 NoOdor=0 StartTime=09/09/2021 21:58:28",
+   "archive": "4.0 7.2 False 2021-09-09T21:58:28Z",
+   "pass": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "key": "QBM/P5/rep2",
+   "raw": "Intensity=4.9 Pleasantness=2.4 NoOdor=0 StartTime=05/12/2021 21:35:12",
+   "archive": "4.9 2.4 False 2021-05-12T21:35:12Z",
+   "pass": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "key": "EMF/P14/rep2/spicy",
+   "raw": "5",
+   "archive": "5",
+   "pass": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "key": "GZI/P19/rep2/spicy",
+   "raw": "4",
+   "archive": "4",
+   "pass": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "key": "AJU/P6/rep2/hay",
+   "raw": "3",
+   "archive": "3",
+   "pass": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "key": "SIE/P14/rep1/coffee",
+   "raw": "0",
+   "archive": "0",
+   "pass": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "key": "NZX/P5/rep1/musk",
+   "raw": "0",
+   "archive": "0",
+   "pass": true
+  },
+  {
+   "table": "behavior_3.csv",
+   "key": "984/P28/rep2/cooling",
+   "raw": "3",
+   "archive": "3",
+   "pass": true
+  },
+  {
+   "table": "behavior_3.csv",
+   "key": "909/P10/rep1/tropical",
+   "raw": "3",
+   "archive": "3",
+   "pass": true
+  },
+  {
+   "table": "behavior_3.csv",
+   "key": "549/P9/rep2/smoky",
+   "raw": "4",
+   "archive": "4",
+   "pass": true
+  },
+  {
+   "table": "behavior_3.csv",
+   "key": "375/P19/rep2/meaty",
+   "raw": "0",
+   "archive": "0",
+   "pass": true
+  },
+  {
+   "table": "behavior_3.csv",
+   "key": "204/P3/rep2/floral",
+   "raw": "0",
+   "archive": "0",
+   "pass": true
+  },
+  {
+   "table": "behavior_4.csv",
+   "key": "P6/036 480 813/rep1/FAC-MDD",
+   "raw": "13.19897723 0.5625",
+   "archive": "13.19897723 0.5625",
+   "pass": true
+  },
+  {
+   "table": "behavior_4.csv",
+   "key": "P27/262 594 854/rep2/AHP-CWE",
+   "raw": "127.162811 0.8695652173913043",
+   "archive": "127.162811 0.8695652173913043",
+   "pass": true
+  },
+  {
+   "table": "behavior_4.csv",
+   "key": "P9/018 058 693/rep2/ROE-QQE",
+   "raw": "77.75568211 0.5833333333333333",
+   "archive": "77.75568211 0.5833333333333333",
+   "pass": true
+  },
+  {
+   "table": "behavior_4.csv",
+   "key": "P5/238 368 838/rep1/LXZ-QBM",
+   "raw": "28.27241942 0.7878787878787878",
+   "archive": "28.27241942 0.7878787878787878",
+   "pass": true
+  },
+  {
+   "table": "behavior_4.csv",
+   "key": "P31/036 457 813/rep2/FAC-XRT",
+   "raw": "11.94805423 0.7941176470588236",
+   "archive": "11.94805423 0.7941176470588236",
+   "pass": true
+  },
+  {
+   "table": "stimuli.csv",
+   "key": "OVF",
+   "raw": "neat 1.0 nan",
+   "archive": "neat/neat 1.0 nan",
+   "pass": true
+  },
+  {
+   "table": "stimuli.csv",
+   "key": "MTJ",
+   "raw": "neat 1.0 Low intensity",
+   "archive": "neat/neat 1.0 Low intensity",
+   "pass": true
+  },
+  {
+   "table": "stimuli.csv",
+   "key": "IXF",
+   "raw": "PG 0.3 nan",
+   "archive": "propylene glycol/PG 0.3 nan",
+   "pass": true
+  },
+  {
+   "table": "stimuli.csv",
+   "key": "ECV",
+   "raw": "PG 0.01 nan",
+   "archive": "propylene glycol/PG 0.01 nan",
+   "pass": true
+  },
+  {
+   "table": "stimuli.csv",
+   "key": "XAY",
+   "raw": "PG 0.015 nan",
+   "archive": "propylene glycol/PG 0.015 nan",
+   "pass": true
+  },
+  {
+   "table": "subjects.csv",
+   "key": "all",
+   "raw": "union of SubjectCode in S2, S3, triplets",
+   "archive": "27 subjects",
+   "pass": true
+  }
+ ],
+ "cid_spot_checks": {
+  "n_checked": 227,
+  "n_inchikey_match": 227,
+  "examples": [
+   {
+    "stimulus": "166",
+    "cid": 16590,
+    "source_smiles": "C=CCSSCC=C",
+    "source_name": "Diallyl Disulfide",
+    "pubchem_name": "diallyl disulfide",
+    "pubchem_smiles": "C=CCSSCC=C",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "180",
+    "cid": 7765,
+    "source_smiles": "CCOC(C)OCC",
+    "source_name": "Acetal",
+    "pubchem_name": "acetal",
+    "pubchem_smiles": "CCOC(C)OCC",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "199",
+    "cid": 7921,
+    "source_smiles": "CC1CCC(=O)O1",
+    "source_name": "Gamma-Valerolactone",
+    "pubchem_name": "gamma-valerolactone",
+    "pubchem_smiles": "CC1CCC(=O)O1",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "204",
+    "cid": 7127,
+    "source_smiles": "C=CCc1ccc(OC)c(OC)c1",
+    "source_name": "4-allyl-1,2-dimethoxy benzene",
+    "pubchem_name": "methyl eugenol",
+    "pubchem_smiles": "COC1=C(C=C(C=C1)CC=C)OC",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "375",
+    "cid": 20499,
+    "source_smiles": "c1coc(CSSCc2ccco2)c1",
+    "source_name": "Furfuryl disulfide",
+    "pubchem_name": "difurfuryl disulfide",
+    "pubchem_smiles": "C1=COC(=C1)CSSCC2=CC=CO2",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "410",
+    "cid": 14286,
+    "source_smiles": "CC(=O)c1ccccn1",
+    "source_name": "Ortho-acetyl Pyridine",
+    "pubchem_name": "2-acetylpyridine",
+    "pubchem_smiles": "CC(=O)C1=CC=CC=N1",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "412",
+    "cid": 18635,
+    "source_smiles": "CSCCC=O",
+    "source_name": "Methional",
+    "pubchem_name": "3-(methylthio)propionaldehyde",
+    "pubchem_smiles": "CSCCC=O",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "423",
+    "cid": 10976,
+    "source_smiles": "CCCCCC(C)O",
+    "source_name": "2-Heptanol",
+    "pubchem_name": "2-heptanol",
+    "pubchem_smiles": "CCCCCC(C)O",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "479",
+    "cid": 5362720,
+    "source_smiles": "CC/C=C\\CCCCC=O",
+    "source_name": "Cis-6-nonenal",
+    "pubchem_name": "cis-6-nonenal",
+    "pubchem_smiles": "CC/C=C\\CCCCC=O",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "54",
+    "cid": 11552,
+    "source_smiles": "CC(C)CC=O",
+    "source_name": "Isovaleraldehyde",
+    "pubchem_name": "3-methylbutanal",
+    "pubchem_smiles": "CC(C)CC=O",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "549",
+    "cid": 62465,
+    "source_smiles": "CCc1ccc(O)c(OC)c1",
+    "source_name": "4-Ethylguaiacol",
+    "pubchem_name": "4-ethyl-2-methoxyphenol",
+    "pubchem_smiles": "CCC1=CC(=C(C=C1)O)OC",
+    "inchikey_match": true
+   },
+   {
+    "stimulus": "588",
+    "cid": 10947,
+    "source_smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+    "source_name": "Muscone",
+    "pubchem_name": "3-methylcyclopentadecanone",
+    "pubchem_smiles": "CC1CCCCCCCCCCCCC(=O)C1",
+    "inchikey_match": true
+   }
+  ]
+ },
+ "s2_name_vs_smiles": [
+  {
+   "name": "Diallyl Disulfide",
+   "cid_from_smiles": 16590,
+   "name_candidates": [
+    16590
+   ],
+   "agree": true
+  },
+  {
+   "name": "Acetal",
+   "cid_from_smiles": 7765,
+   "name_candidates": [
+    7765
+   ],
+   "agree": true
+  },
+  {
+   "name": "Gamma-Valerolactone",
+   "cid_from_smiles": 7921,
+   "name_candidates": [
+    7921
+   ],
+   "agree": true
+  },
+  {
+   "name": "4-allyl-1,2-dimethoxy benzene",
+   "cid_from_smiles": 7127,
+   "name_candidates": [],
+   "agree": false
+  },
+  {
+   "name": "Furfuryl disulfide",
+   "cid_from_smiles": 20499,
+   "name_candidates": [
+    20499
+   ],
+   "agree": true
+  },
+  {
+   "name": "Ortho-acetyl Pyridine",
+   "cid_from_smiles": 14286,
+   "name_candidates": [],
+   "agree": false
+  },
+  {
+   "name": "Methional",
+   "cid_from_smiles": 18635,
+   "name_candidates": [
+    18635
+   ],
+   "agree": true
+  },
+  {
+   "name": "2-Heptanol",
+   "cid_from_smiles": 10976,
+   "name_candidates": [
+    10976
+   ],
+   "agree": true
+  },
+  {
+   "name": "Cis-6-nonenal",
+   "cid_from_smiles": 5362720,
+   "name_candidates": [
+    5362720
+   ],
+   "agree": true
+  },
+  {
+   "name": "Isovaleraldehyde",
+   "cid_from_smiles": 11552,
+   "name_candidates": [
+    11552
+   ],
+   "agree": true
+  },
+  {
+   "name": "4-Ethylguaiacol",
+   "cid_from_smiles": 62465,
+   "name_candidates": [
+    62465
+   ],
+   "agree": true
+  },
+  {
+   "name": "Muscone",
+   "cid_from_smiles": 10947,
+   "name_candidates": [
+    7160826
+   ],
+   "agree": false
+  },
+  {
+   "name": "Linalool",
+   "cid_from_smiles": 443158,
+   "name_candidates": [
+    6549
+   ],
+   "agree": false
+  },
+  {
+   "name": "Ethyl 3-methyl-3-phenylglycidate",
+   "cid_from_smiles": 6501,
+   "name_candidates": [
+    6501
+   ],
+   "agree": true
+  },
+  {
+   "name": "Veilex #2",
+   "cid_from_smiles": 114533,
+   "name_candidates": [],
+   "agree": false
+  },
+  {
+   "name": "S-Methyl Thiobutyrate",
+   "cid_from_smiles": 62444,
+   "name_candidates": [
+    62444
+   ],
+   "agree": true
+  },
+  {
+   "name": "Beta-Damascenone",
+   "cid_from_smiles": 5366074,
+   "name_candidates": [
+    5366074
+   ],
+   "agree": true
+  },
+  {
+   "name": "Gamma Decalactone",
+   "cid_from_smiles": 12813,
+   "name_candidates": [
+    12813
+   ],
+   "agree": true
+  },
+  {
+   "name": "(-)-Carvone",
+   "cid_from_smiles": 439570,
+   "name_candidates": [
+    439570
+   ],
+   "agree": true
+  },
+  {
+   "name": "Thymol",
+   "cid_from_smiles": 6989,
+   "name_candidates": [
+    6989
+   ],
+   "agree": true
+  }
+ ],
+ "unresolved": {
+  "withheld_validation_structures": 191,
+  "triplet_only_no_identity": 20,
+  "smiles_lookup_failed": {
+   "CC(C)(C)/N=C/c1ccccc1": {
+    "candidates": [],
+    "cid": null,
+    "inchikey": "KFLSWDVYGSSZRX-FMIVXFBMSA-N",
+    "via": "smiles"
+   },
+   "CSC(=N)N.OS(=O)(=O)O": {
+    "candidates": [
+     75270,
+     10877892,
+     173122120
+    ],
+    "cid": null,
+    "inchikey": "NNBBQNFHCVVQHZ-UHFFFAOYSA-N",
+    "via": "smiles"
+   }
+  }
+ }
+}

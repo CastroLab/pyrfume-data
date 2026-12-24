@@ -1,0 +1,515 @@
+{
+ "archive": "kida_2018",
+ "checks": [
+  {
+   "check": "SD1 entries (OR x odorant rows in Suppl. Data 1)",
+   "pass": true,
+   "archive": 185,
+   "source": "185 data rows across 7 sheets",
+   "per_odorant": {
+    "2H": 15,
+    "AA": 12,
+    "AC": 53,
+    "CH": 20,
+    "EG": 46,
+    "HP": 14,
+    "MB": 25
+   },
+   "note": "Paper text: 176 odorant-receptor pairs / 138 ORs passed the secondary screen; Fig. 1d lists 65/21/81/18/19/30/15 pairs. Suppl. Data 1 itself holds 185 rows (AC 53, CH 20, EG 46, HP 14, 2H 15, MB 25, AA 12) over 112 unique ORs; 15 OR x odorant pairs appear twice within a sheet with different values (170 unique pairs), kept as separate entries; archive follows the data file."
+  },
+  {
+   "check": "SD1 unique ORs",
+   "pass": true,
+   "archive": 112
+  },
+  {
+   "check": "SD1 unique OR x odorant pairs",
+   "pass": true,
+   "archive": 170
+  },
+  {
+   "check": "SD1 rows = entries x 4 conc x 3 reps",
+   "pass": true,
+   "archive": 2220
+  },
+  {
+   "check": "SD2 rows = receptors x conditions x 20 time points",
+   "pass": true,
+   "archive": 4480,
+   "expected": 4480
+  },
+  {
+   "check": "SD3 rows = receptors x conditions x 20 time points",
+   "pass": true,
+   "archive": 26880,
+   "expected": 26880
+  },
+  {
+   "check": "SD5 rows = receptors x conditions x 20 time points",
+   "pass": true,
+   "archive": 8960,
+   "expected": 8960
+  },
+  {
+   "check": "SD9 rows = receptors x conditions x 20 time points",
+   "pass": true,
+   "archive": 3840,
+   "expected": 3840
+  },
+  {
+   "check": "GloSensor panel = 31 ORs + pCI",
+   "pass": true,
+   "archive": 32
+  },
+  {
+   "check": "odorants",
+   "pass": true,
+   "archive": 20,
+   "source": "7 screening odorants + 6 AC analogs + 6 EG analogs + benzyl acetate"
+  },
+  {
+   "check": "SD1 replicate means reproduce source 'average' columns",
+   "pass": true,
+   "max_abs_diff": 4.440892098500626e-16
+  },
+  {
+   "check": "SD1 fold change (mean/mean 0 uM) reproduces source 'fold change' columns",
+   "pass": true,
+   "max_abs_diff": 7.105427357601002e-15
+  },
+  {
+   "check": "SD3 AC 10^-2: sum of time course = Suppl. Data 11 AUC (32 receptors)",
+   "pass": true,
+   "max_abs_diff": 1.4210854715202004e-14,
+   "example": {
+    "Olfr145": {
+     "source_SD11_AUC": 209.4703160814789,
+     "archive_sum": 209.4703160814789
+    }
+   }
+  },
+  {
+   "check": "SD3 AC 10^-2: max of time course = Suppl. Data 11 peak (32 receptors)",
+   "pass": true,
+   "max_abs_diff": 0.0,
+   "example": {
+    "Olfr145": {
+     "source_SD11_peak": 15.439329438200973,
+     "archive_max": 15.439329438200973
+    }
+   }
+  },
+  {
+   "check": "SD9 Olfr979 Ces1d fold change vs paper (2.8 EGA, 0.13 benzyl acetate, 0.41 n-amyl acetate)",
+   "pass": true,
+   "paper": {
+    "EGA_vap_1e-2": 2.8,
+    "BeA_vap_1e-2": 0.13,
+    "AA_vap_1e-2": 0.41
+   },
+   "archive": {
+    "EGA_vap_1e-2": 2.816,
+    "BeA_vap_1e-2": 0.125,
+    "AA_vap_1e-2": 0.409
+   },
+   "note": "also confirms that source block 'EG_+Ces1d' is eugenol acetate + Ces1d"
+  },
+  {
+   "check": "GloSensor t=0 normalized mean == 1",
+   "pass": true,
+   "n": 2208
+  },
+  {
+   "check": "GloSensor s.e.m. >= 0",
+   "pass": true
+  },
+  {
+   "check": "GloSensor values finite/non-missing",
+   "pass": true
+  },
+  {
+   "check": "GloSensor time points 0..1710 s step 90",
+   "pass": true
+  },
+  {
+   "check": "SD1 luciferase ratios > 0",
+   "pass": true,
+   "min": 0.025252525252525252,
+   "max": 8.244959677419354
+  },
+  {
+   "check": "random spot checks (27 cells, >=5 per measurement table) equal source",
+   "pass": true,
+   "spots": [
+    {
+     "table": "physiology_3",
+     "sheet": "MB",
+     "block": "10^-8",
+     "receptor": "Olfr549",
+     "time_s": 1350,
+     "source": 0.9408776877487263,
+     "archive": 0.9408776877487263
+    },
+    {
+     "table": "physiology_3",
+     "sheet": "AC",
+     "block": "10^-8",
+     "receptor": "Olfr1377",
+     "time_s": 630,
+     "source": 0.6033861056049761,
+     "archive": 0.6033861056049761
+    },
+    {
+     "table": "physiology_3",
+     "sheet": "AC",
+     "block": "10^-2",
+     "receptor": "Olfr73(MOR-EG)",
+     "time_s": 1170,
+     "source": 1.4483544488093882,
+     "archive": 1.4483544488093882
+    },
+    {
+     "table": "physiology_3",
+     "sheet": "MB",
+     "block": "10^-2",
+     "receptor": "Olfr145",
+     "time_s": 1350,
+     "source": 13.777480504733164,
+     "archive": 13.777480504733164
+    },
+    {
+     "table": "physiology_3",
+     "sheet": "EG",
+     "block": "10^-\u221e",
+     "receptor": "Olfr109",
+     "time_s": 0,
+     "source": 1,
+     "archive": 1.0
+    },
+    {
+     "table": "physiology_3",
+     "sheet": "MB",
+     "block": "10^-\u221e",
+     "receptor": "Olfr124(SR1)",
+     "time_s": 270,
+     "source": 1.1687321310047052,
+     "archive": 1.1687321310047052
+    },
+    {
+     "table": "physiology_2",
+     "block": "MB",
+     "receptor": "Olfr2(I7)",
+     "time_s": 1260,
+     "source": 1.241689942759278,
+     "archive": 1.241689942759278
+    },
+    {
+     "table": "physiology_4",
+     "sheet": "AC_analogs",
+     "block": "MAC",
+     "receptor": "Olfr549",
+     "time_s": 270,
+     "source": 1.1132509202037661,
+     "archive": 1.1132509202037661
+    },
+    {
+     "table": "physiology_5",
+     "block": "NAA",
+     "receptor": "Olfr889",
+     "time_s": 1170,
+     "source": 3.808419517903971,
+     "archive": 3.808419517903971
+    },
+    {
+     "table": "physiology_2",
+     "block": "HP",
+     "receptor": "Olfr476",
+     "time_s": 1620,
+     "source": 1.293995201222103,
+     "archive": 1.293995201222103
+    },
+    {
+     "table": "physiology_4",
+     "sheet": "AC_analogs",
+     "block": "PP",
+     "receptor": "Olfr556",
+     "time_s": 990,
+     "source": 3.238972830382835,
+     "archive": 3.238972830382835
+    },
+    {
+     "table": "physiology_5",
+     "block": "BA+Ces1d",
+     "receptor": "Olfr211",
+     "time_s": 540,
+     "source": 1.2162549684217483,
+     "archive": 1.2162549684217483
+    },
+    {
+     "table": "physiology_2",
+     "block": "CH",
+     "receptor": "Olfr1062",
+     "time_s": 900,
+     "source": 1.3327516440379046,
+     "archive": 1.3327516440379046
+    },
+    {
+     "table": "physiology_4",
+     "sheet": "AC_analogs",
+     "block": "HAC",
+     "receptor": "Olfr1062",
+     "time_s": 1440,
+     "source": 4.200003602847873,
+     "archive": 4.200003602847873
+    },
+    {
+     "table": "physiology_5",
+     "block": "NAA",
+     "receptor": "Olfr1370",
+     "time_s": 270,
+     "source": 1.5673772681778406,
+     "archive": 1.5673772681778406
+    },
+    {
+     "table": "physiology_2",
+     "block": "2H",
+     "receptor": "Olfr211",
+     "time_s": 1440,
+     "source": 1.024417472025932,
+     "archive": 1.024417472025932
+    },
+    {
+     "table": "physiology_4",
+     "sheet": "AC_analogs",
+     "block": "BA",
+     "receptor": "Olfr549",
+     "time_s": 810,
+     "source": 0.9136237042930014,
+     "archive": 0.9136237042930014
+    },
+    {
+     "table": "physiology_5",
+     "block": "BA",
+     "receptor": "Olfr889",
+     "time_s": 1710,
+     "source": 6.156796073637846,
+     "archive": 6.156796073637846
+    },
+    {
+     "table": "physiology_2",
+     "block": "MB",
+     "receptor": "Olfr889",
+     "time_s": 540,
+     "source": 3.0932977002806012,
+     "archive": 3.0932977002806012
+    },
+    {
+     "table": "physiology_4",
+     "sheet": "AC_analogs",
+     "block": "AC",
+     "receptor": "Olfr978",
+     "time_s": 1620,
+     "source": 1.1169428132321082,
+     "archive": 1.1169428132321082
+    },
+    {
+     "table": "physiology_5",
+     "block": "BA",
+     "receptor": "Olfr982",
+     "time_s": 1710,
+     "source": 1.0637433517642236,
+     "archive": 1.0637433517642236
+    },
+    {
+     "table": "physiology_1",
+     "sheet": "acetophenone",
+     "receptor": "Olfr124'",
+     "conc_uM": 100,
+     "rep": 1,
+     "source": 0.3833610648918469,
+     "archive": 0.3833610648918469
+    },
+    {
+     "table": "physiology_1",
+     "sheet": "acetophenone",
+     "receptor": "Olfr1009'",
+     "conc_uM": 100,
+     "rep": 3,
+     "source": 0.14213878645658734,
+     "archive": 0.14213878645658734
+    },
+    {
+     "table": "physiology_1",
+     "sheet": "cyclohexanone",
+     "receptor": "Olfr539'",
+     "conc_uM": 0,
+     "rep": 3,
+     "source": 0.29578351164254246,
+     "archive": 0.29578351164254246
+    },
+    {
+     "table": "physiology_1",
+     "sheet": "Eugenol",
+     "receptor": "Olfr156'",
+     "conc_uM": 1,
+     "rep": 1,
+     "source": 0.12253556276516096,
+     "archive": 0.12253556276516096
+    },
+    {
+     "table": "physiology_1",
+     "sheet": "cyclohexanone",
+     "receptor": "Olfr1170'",
+     "conc_uM": 100,
+     "rep": 3,
+     "source": 0.19093548085026688,
+     "archive": 0.19093548085026688
+    },
+    {
+     "table": "physiology_1",
+     "sheet": "2-heptanone",
+     "receptor": "Olfr561'",
+     "conc_uM": 100,
+     "rep": 1,
+     "source": 7.0799304952215465,
+     "archive": 7.0799304952215465
+    }
+   ]
+  },
+  {
+   "check": "CIDs resolved",
+   "pass": true,
+   "n_odorants": 20,
+   "n_resolved": 20,
+   "unresolved": [],
+   "name_vs_pubchem": [
+    {
+     "paper": "2-heptanone",
+     "pubchem_name": "2-heptanone",
+     "CID": 8051,
+     "SMILES": "CCCCCC(=O)C"
+    },
+    {
+     "paper": "2-hydroxy acetophenone",
+     "pubchem_name": "2'-hydroxyacetophenone",
+     "CID": 8375,
+     "SMILES": "CC(=O)C1=CC=CC=C1O"
+    },
+    {
+     "paper": "2-methoxy-4-methyl phenol",
+     "pubchem_name": "2-methoxy-4-methylphenol",
+     "CID": 7144,
+     "SMILES": "CC1=CC(=C(C=C1)O)OC"
+    },
+    {
+     "paper": "4-methyl acetophenone",
+     "pubchem_name": "4'-methylacetophenone",
+     "CID": 8500,
+     "SMILES": "CC1=CC=C(C=C1)C(=O)C"
+    },
+    {
+     "paper": "N-amyl acetate",
+     "pubchem_name": "amyl acetate",
+     "CID": 12348,
+     "SMILES": "CCCCCOC(=O)C"
+    },
+    {
+     "paper": "acetophenone",
+     "pubchem_name": "acetophenone",
+     "CID": 7410,
+     "SMILES": "CC(=O)C1=CC=CC=C1"
+    },
+    {
+     "paper": "benzaldehyde",
+     "pubchem_name": "benzaldehyde",
+     "CID": 240,
+     "SMILES": "C1=CC=C(C=C1)C=O"
+    },
+    {
+     "paper": "benzyl acetate",
+     "pubchem_name": "benzyl acetate",
+     "CID": 8785,
+     "SMILES": "CC(=O)OCC1=CC=CC=C1"
+    },
+    {
+     "paper": "cyclohexanone",
+     "pubchem_name": "cyclohexanone",
+     "CID": 7967,
+     "SMILES": "C1CCC(=O)CC1"
+    },
+    {
+     "paper": "ethyl vanillin",
+     "pubchem_name": "3-ethoxy-4-hydroxybenzaldehyde",
+     "CID": 8467,
+     "SMILES": "CCOC1=C(C=CC(=C1)C=O)O"
+    },
+    {
+     "paper": "eugenol",
+     "pubchem_name": "eugenol",
+     "CID": 3314,
+     "SMILES": "COC1=C(C=CC(=C1)CC=C)O"
+    },
+    {
+     "paper": "eugenol acetate",
+     "pubchem_name": "eugenol acetate",
+     "CID": 7136,
+     "SMILES": "CC(=O)OC1=C(C=C(C=C1)CC=C)OC"
+    },
+    {
+     "paper": "guaiacol",
+     "pubchem_name": "guaiacol",
+     "CID": 460,
+     "SMILES": "COC1=CC=CC=C1O"
+    },
+    {
+     "paper": "heptanal",
+     "pubchem_name": "heptanal",
+     "CID": 8130,
+     "SMILES": "CCCCCCC=O"
+    },
+    {
+     "paper": "menthone",
+     "pubchem_name": "p-menthan-3-one",
+     "CID": 6986,
+     "SMILES": "CC1CCC(C(=O)C1)C(C)C"
+    },
+    {
+     "paper": "methyl benzoate",
+     "pubchem_name": "methyl benzoate",
+     "CID": 7150,
+     "SMILES": "COC(=O)C1=CC=CC=C1"
+    },
+    {
+     "paper": "methyl eugenol",
+     "pubchem_name": "methyl eugenol",
+     "CID": 7127,
+     "SMILES": "COC1=C(C=C(C=C1)CC=C)OC"
+    },
+    {
+     "paper": "methyl isoeugenol",
+     "pubchem_name": "methyl isoeugenol",
+     "CID": 7128,
+     "SMILES": "CC=CC1=CC(=C(C=C1)OC)OC"
+    },
+    {
+     "paper": "methyl salicylate",
+     "pubchem_name": "methyl salicylate",
+     "CID": 4133,
+     "SMILES": "COC(=O)C1=CC=CC=C1O"
+    },
+    {
+     "paper": "propiophenone",
+     "pubchem_name": "1-phenyl-1-propanone",
+     "CID": 7148,
+     "SMILES": "CCC(=O)C1=CC=CC=C1"
+    }
+   ]
+  },
+  {
+   "check": "all stimulus CIDs in molecules.csv",
+   "pass": true
+  }
+ ],
+ "n_pass": 23,
+ "n_fail": 0
+}

@@ -1,0 +1,34 @@
+Subject,age_years,sex,contraception,raw_RaterSexPill
+1,21,male,,M
+2,35,male,,M
+3,33,male,,M
+4,33,male,,M
+5,24,male,,M
+6,19,male,,M
+7,31,male,,M
+8,21,male,,M
+9,33,male,,M
+10,22,male,,M
+11,18,male,,M
+12,22,male,,M
+13,24,male,,M
+14,28,male,,M
+16,35,male,,M
+17,20,male,,M
+18,20,female,non-pill user,F-NoPill
+19,22,female,non-pill user,F-NoPill
+20,24,female,pill user,F-Pill
+21,19,female,non-pill user,F-NoPill
+22,23,female,pill user,F-Pill
+23,20,female,pill user,F-Pill
+24,22,female,non-pill user,F-NoPill
+26,23,female,pill user,F-Pill
+27,23,female,pill user,F-Pill
+28,27,female,non-pill user,F-NoPill
+29,24,female,non-pill user,F-NoPill
+30,21,female,pill user,F-Pill
+31,23,female,pill user,F-Pill
+32,34,female,non-pill user,F-NoPill
+33,26,female,non-pill user,F-NoPill
+34,23,female,non-pill user,F-NoPill
+35,30,female,pill user,F-Pill

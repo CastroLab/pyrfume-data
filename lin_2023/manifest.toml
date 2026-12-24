@@ -1,0 +1,50 @@
+# Manifest for Lin et al., 2023: calcium imaging of all 11 C. elegans amphid chemosensory neuron classes to 23 odorants at up to 5 dilutions
+[source]
+doi = "10.1126/sciadv.ade1249"
+url = "https://zenodo.org/records/7563053"
+title = "Functional imaging and quantification of multineuronal olfactory responses in C. elegans"
+authors = "A Lin, S Qin, H Casademunt, M Wu, W Hung, G Cain, NZ Tan, R Valenzuela, L Lesanpezeshki, V Venkatachalam, C Pehlevan, M Zhen, ADT Samuel"
+year = 2023
+tags = "celegans;imaging;receptorResponse;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/7563053"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data deposit: Zenodo 10.5281/zenodo.7563053 ("C. elegans chemosensory neuron ensemble odor response data"), licensed CC-BY-4.0 on the Zenodo record. The article itself (Sci Adv 9:eade1249) is CC BY-NC 4.0; only the CC-BY-4.0 Zenodo files are redistributed here. \
+Subjects are the 11 amphid chemosensory neuron classes (ADF ADL ASE ASG ASH ASI ASJ ASK AWA AWB AWC), left and right members pooled by the source. \
+A stimulus is odorant x dilution in CTX buffer (10^-4..10^-6 for all 23 odorants; 10^-7 and 10^-8 for 6 odorants). The unc-13(s69) mutant (strain ADS707) was tested at 10^-4 with 5 odorants and shares those stimuli; rows are distinguished by the strain column. \
+physiology_1: the deposited peak_F, peak_SD, peak_SE and Ns (number of usable trials = odor pulses x L/R neurons, after excluding occluded/mistracked neurons; animal IDs are not in the deposit, so n_animals is not given). In the deposit, peak_F equals the signed value of mean_trace at its maximum absolute value over the full 0-37.9 s window (verified for every cell, see qc_report.json); the paper text describes a window from odor onset to 10 s after removal. \
+physiology_2: deposited mean and SD dF/F0 trace per stimulus x neuron x strain, 96 frames at 2.5037 frames/s, frame 0 = first frame after odor onset, odor on for 0-10 s. Single-trial traces (all_traces) are in the committed .mat files and are not flattened (about 61k trials x 96 frames). \
+Cells with Ns == 0 (odor not tested in that condition; the readme says these are stored as 0) are dropped. NaN frames in mean/SD traces are left blank. \
+Not included: the 5 ascaroside pheromone conditions (ascr#1, #2, #3, #5, #8) are only present in the deposit as PNG plots (Average Traces/ascr*), with no numeric data, so they are not stimuli here. Also not included: PNG figures (average traces, phase trajectories, correlation matrices, odor-space plots) and the analysis code zip."""
+
+[raw]
+"compiled_data_conc_4.mat" = "Compiled Neural Data/compiled_data_conc_4.mat from CElegans Chemosensory Data.zip (Zenodo 7563053), unchanged: 10^-4 dilution, wild type"
+"compiled_data_conc_5.mat" = "Same, 10^-5 dilution, wild type"
+"compiled_data_conc_6.mat" = "Same, 10^-6 dilution, wild type"
+"compiled_data_conc_7.mat" = "Same, 10^-7 dilution, wild type (6 odorants tested)"
+"compiled_data_conc_8.mat" = "Same, 10^-8 dilution, wild type (6 odorants tested)"
+"compiled_data_conc_unc13.mat" = "Same, unc-13(s69) mutant at 10^-4 dilution (5 odorants tested)"
+"compiled_data_readme.txt" = "Compiled Neural Data/compiled_data_readme.txt, the deposit's description of the .mat variables"
+"CElegans Chemosensory Data.zip" = { description = "Full data deposit (compiled .mat files above plus PNG plots of traces, phase trajectories, correlation matrices, odor-space plots)", url = "https://zenodo.org/records/7563053/files/CElegans%20Chemosensory%20Data.zip", sha256 = "d193d4dd9a74b513f619694fce4c980b9f584b2590af1ba07219c04ec977acd2", size_bytes = 80221372 }
+"ImageProcessingTracesCode.zip" = { description = "Authors' MATLAB tracking/trace code (CTX_avg_traces.m defines the trace window); not used by main.py", url = "https://zenodo.org/records/7563053/files/ImageProcessingTracesCode.zip", sha256 = "c814f578263828abd5f03dc2ef9dd36730718d579e82e973bda9bce627ba6b66", size_bytes = 7549931 }
+
+[processed]
+"molecules.csv" = "The 23 odorants (PubChem, offline bulk resolver)"
+"stimuli.csv" = "Stimulus = odorant x dilution: CID, source name, dilution_log10, dilution_fold, solvent (CTX buffer)"
+"subjects.csv" = "The 11 amphid chemosensory neuron classes"
+"physiology_1.csv" = "Trial-averaged peak response, long form: Stimulus, Subject (neuron class), strain, genotype, peak_dF_F0, peak_dF_F0_sd, peak_dF_F0_se (across trials), n_trials"
+"physiology_2.csv" = "Trial-averaged response time course, long form: Stimulus, Subject, strain, frame, time_s (from odor onset), mean_dF_F0, sd_dF_F0, n_trials"
+
+[code]
+"main.py" = "Processing workflow (raw .mat -> processed CSVs); needs scipy"
+"build_cids_cache.py" = "Builds cids_cache.json from the odorant names with tools/pubchem_bulk.py"
+"qc.py" = "QC: reconciles every processed row with the raw .mat files, paper counts, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 81
+n_molecules = 23
+n_rows = 91762
+unresolved_stimuli = 0
+notes = "946 trial-averaged peak rows + 90816 mean-trace rows (946 x 96 frames); 60940 neuron-trials summarized; ascaroside conditions absent from the numeric deposit"

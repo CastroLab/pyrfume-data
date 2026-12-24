@@ -1,0 +1,12 @@
+{
+  "n_perfumes": 100,
+  "n_participants": 104,
+  "n_responses": 1000,
+  "n_ratings": 16000,
+  "keyword_roles": {
+    "random_distractor": 800,
+    "input": 400,
+    "far_distractor": 400
+  },
+  "structurally_complete": 88
+}
