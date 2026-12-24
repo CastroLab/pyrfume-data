@@ -1,0 +1,36 @@
+{
+ "lookups": {
+  "3-methyl-2-buten-1-ol": {
+   "candidates": [
+    11173
+   ],
+   "cid": 11173,
+   "via": "name"
+  },
+  "556-82-1": {
+   "candidates": [
+    11173
+   ],
+   "cid": 11173,
+   "via": "cas"
+  },
+  "prenol": {
+   "candidates": [
+    11173
+   ],
+   "cid": 11173,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "11173": {
+   "CID": 11173,
+   "IUPACName": "3-methylbut-2-en-1-ol",
+   "IsomericSMILES": "CC(=CCO)C",
+   "MolecularWeight": 86.13,
+   "name": "3-methyl-2-buten-1-ol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
