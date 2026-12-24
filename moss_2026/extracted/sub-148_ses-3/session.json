@@ -1,0 +1,46 @@
+{
+ "age_iso": "P243DT44872.836906S",
+ "asset_id": "0227ef4a-6916-486a-8975-ef1db96dd924",
+ "dandi_api_url": "https://api.dandiarchive.org/api/assets/0227ef4a-6916-486a-8975-ef1db96dd924/download/",
+ "dandiset": "001170",
+ "frame_period_s": 0.06363241500002914,
+ "frame_time_range_s": {
+  "FOV1": [
+   62.856093471,
+   10270.119242965
+  ],
+  "FOV2": [
+   62.856093471,
+   10270.119242965
+  ],
+  "FOV3": [
+   62.856093471,
+   10270.119242965
+  ]
+ },
+ "n_frames": {
+  "FOV1": 160000,
+  "FOV2": 160000,
+  "FOV3": 160000
+ },
+ "path": "sub-148/sub-148_ses-3_ophys.nwb",
+ "s3_url": "https://dandiarchive.s3.amazonaws.com/blobs/891/cb8/891cb82f-baa5-421a-9f12-165ea2b6ff44",
+ "session": "sub-148_ses-3",
+ "session_id": "3",
+ "session_start_time": "2023-03-01T11:27:52.836906-06:00",
+ "sha256": "01d80ee1fec947dac475eec3850ad065288238f3c16496c653d42e799d134061",
+ "size_bytes": 36985559201,
+ "subject": {
+  "date_of_birth": "2022-07-01T00:00:00-05:00",
+  "description": "Thy1-GCaMP6f (line GP5.11) mouse with a chronic cranial window over the olfactory bulbs, imaged head-fixed and awake on a running wheel.",
+  "genotype": "Thy1-GCaMP6f (line GP5.11)",
+  "sex": "F",
+  "species": "Mus musculus",
+  "subject_id": "148"
+ },
+ "windows": {
+  "baseline_s": 5.0,
+  "bout_gap_s": 2.0,
+  "off_s": 5.0
+ }
+}

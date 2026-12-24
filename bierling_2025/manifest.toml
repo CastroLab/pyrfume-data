@@ -1,0 +1,53 @@
+# Manifest for Bierling et al., 2025: free descriptions, 8 VAS ratings and 16 yes/no labels for 74 mono-molecular odors by 1,227 German laypeople (+ intensity piloting, questionnaires)
+[source]
+doi = "10.1038/s41597-025-04644-2"
+url = "https://zenodo.org/records/15657278"
+title = "A dataset of laymen olfactory perception for 74 mono-molecular odors"
+authors = "AL Bierling, A Croy, T Jesgarzewsky, M Rommel, G Cuniberti, T Hummel, I Croy"
+year = 2025
+tags = "human;odorCharacter;intensity;pleasantness;familiarity;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/15657278"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: Zenodo record 15657278 (DOI 10.5281/zenodo.15657278), version 3 (2025-06-13) of concept record 11472537; the paper cites version 2 (14727277). Version 3 corrects odors.xlsx row Allycap (name 'allyl caproate' -> 'amyl caproate', CID 31266 -> 10886; its CAS 540-07-8 was already amyl/pentyl hexanoate) and swaps the warm/cold columns in data.xlsx relative to version 2. The paper text still says 'allyl caproate'; this archive follows version 3. CC-BY-4.0 is stated in the Zenodo record metadata; the article is CC-BY-4.0 too.
+Design: 9 odor sets x (8 set-specific odorants + 2 anchors, Benzyl = benzyl acetate and Decan = 4-decanolide); @home (sets 1-7), @lab (sets 8-9), hyposmic patients (set 9), retest (6 odors, two occasions about 1 week apart: session test / retest). Odorants on gauze in 3 cm plastic containers. concentration_raw is the source's odor:solvent parts notation ('1/100' = 1 part odorant + 100 parts dipropylene glycol, per variables-dictionary.xlsx); concentration_ratio_odor_solvent = a/b for plain a/b notations; mass notations ('1/1g', '10/1g', '2g/10ml') are only in concentration_raw because the source does not define them.
+Stimulus IDs are the source molcodes, except 2-phenylethanol: PEA_1-10 (sets 1 and 3), PEA_1-100 (sets 9/10), PEA_set2 (35 set-2 participants got PEA instead of Decalact; not documented in odors.xlsx or the paper, so its concentration/volume/solvent are blank). Pilot-only (molcode, concentration, volume) combinations get IDs <molcode>_<conc>_<vol>ml. Retest odors are mapped to the main-study stimulus of the same molcode (odors.xlsx lists no separate retest concentrations). Cuminol (4Isoprop) is listed in odors.xlsx but was never tested and is omitted. 74 odorants as designed = 73 distinct molecules tested (PEA replaced tributyrin for some set-1 participants and cuminol in set 3, and was already in set 9).
+CIDs: odors.xlsx gives CID, CAS, SMILES, name and IUPAC name; rules in main.choose_cid, decisions in cid_decisions.json. All 73 molecules resolved. E2Hex: source CID 17243 (2-hexenyl acetate, no stereo) is replaced by 2733294 ((E)-2-hexenyl acetate), on which the CAS 2497-18-9 and the (E) SMILES agree (source name 'E-hex-2-enylacetat'). Source SMILES errors (source CID kept because other identifiers agree): Menthiso SMILES is a 2-methylbutanoate (name, CAS and CID: 3-methylbutanoate = isovalerate); Triver SMILES is 3,5-dimethyl (IUPAC name and CID: 2,4-dimethylcyclohex-3-ene-1-carbaldehyde; the CAS 27939-60-2 maps to another isomer in PubChem). 4Carvo is named '4-carvomenthol' in the source but CAS, SMILES and CID are terpinen-4-ol.
+Subjects: participant codes as released (home###, lab###, pat###, retest##); pilot participants pilot001-pilot100 (separate numbering in the source; overlap with main participants unknown). The 87 @home participants with exclusion criteria (included = False) are kept, as in the deposit; the paper's counts use included = True only. Questionnaire values in subjects.csv come from the main-study occasion or, for retest participants, the first (test) occasion; subj_olfperf and PHQ-4 from the second occasion are in subjects_retest_session.csv. Free descriptions are the authors' standardized/lemmatized German terms (negations coded 'NEG-'); the raw free texts were withheld by the authors for anonymity, and nationality/mother tongue were omitted by the authors. Only data published in the deposit are included; nothing is inferred. subjects.csv carries the deposit's health-related fields (PHQ-4, COVID-19 history, exclusion reasons incl. pregnancy) exactly as published.
+Paper vs deposit: 37,691 free-description terms vs 37,041 in the paper; description_en is applied by term to all 26,664 occurrences of the 120 translated terms (the source file lists 26,115 occurrences). 19 of 48 patients have Sniffin' Sticks TDI outside 16-30 although the paper says such patients were excluded; kept as published. Pilot intensity: 12 ratings are 0 although the scale is described as 1-100; kept verbatim. The pilot file's 'cas' column has spreadsheet fill-down artefacts and is not used (stimuli matched by molcode)."""
+
+[raw]
+"data.xlsx" = "Data Record 1: one row per participant x odor (x occasion for retest): identifiers, demographics, Sniffin' Sticks, free descriptions, 8 VAS, 16 labels, questionnaires (Zenodo 15657278)"
+"odors.xlsx" = "Data Record 2: odorants per odor set with name, IUPAC name, purity, SMILES, CID, CAS, catalogue number, final concentration and volume (Zenodo 15657278)"
+"intensity_piloting.xlsx" = "Data Record 3: intensity piloting, one row per pilot participant x odor x concentration (Zenodo 15657278)"
+"free_descriptions_translated.xlsx" = "Data Record 4: the 120 most frequent (top-100 ranks incl. ties) standardized German descriptions with English translations, one row per occurrence (Zenodo 15657278)"
+"variables-dictionary.xlsx" = "Variable dictionary for Data Records 1-3: codings and scales (Zenodo 15657278)"
+"analyses.ipynb" = { description = "Authors' analysis notebook (figures of the data descriptor); not used by main.py", url = "https://zenodo.org/records/15657278/files/analyses.ipynb", sha256 = "f3bc594a944f6276aba68bce0bb2ec5700fffaa7535e55d34687840efb001c9c", size_bytes = 4378966 }
+"data.csv" = { description = "CSV export of data.xlsx published alongside it; not used by main.py", url = "https://zenodo.org/records/15657278/files/data.csv", sha256 = "4e7ec47089cfc43df3e008ed558ffd1ee05d23f51c364e5e2538ce247ef163a4", size_bytes = 4898146 }
+"odors.csv" = { description = "CSV export of odors.xlsx; not used by main.py", url = "https://zenodo.org/records/15657278/files/odors.csv", sha256 = "04bda89e4112521f4a87a7f1ba726d577ba357ebe590bc5b4fa4e7a386f34a80", size_bytes = 9917 }
+"intensity_piloting.csv" = { description = "CSV export of intensity_piloting.xlsx; not used by main.py", url = "https://zenodo.org/records/15657278/files/intensity_piloting.csv", sha256 = "cc09e9f3f198d610a49f92b4da157e93ff8fded512f82641516bf98dc36827ab", size_bytes = 37054 }
+"free_descriptions_translated.csv" = { description = "CSV export of free_descriptions_translated.xlsx; not used by main.py", url = "https://zenodo.org/records/15657278/files/free_descriptions_translated.csv", sha256 = "96261ed19d9a54ce5e046c91cd4d1f6ed0ef6af43e726f236bcc886893bd3acd", size_bytes = 862248 }
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "One row per stimulus (molcode x concentration x volume): CID, name, CAS, molcode, concentration_raw (odor:solvent parts as given), concentration_ratio_odor_solvent, undiluted, solvent, volume_ml, purity (fraction), odor_sets, used_in (main/pilot), source_cid, source_smiles, source_iupac_name, catalogue"
+"subjects.csv" = "One row per participant: study, sampling_group (home/lab/pat/retest/pilot), odor_set, random_group, included, excl_reason, days_storage, days_diff, age (years), sex, school/profession/smoking (source codes, see variables-dictionary.xlsx), covid19, Sniffin' Sticks thr/discr/ident (0-16) and tdi (0-48), subj_olfperf (0-100) and all questionnaire items/scores (PHQ-4, BFI-2, OIM, dreams, smell behaviour; source variable names). questionnaire_session = occasion the questionnaire values come from (main or test)"
+"subjects_retest_session.csv" = "Second (retest) occasion of the 60 retest participants: subj_olfperf (0-100) and PHQ-4 items/total, the only measures collected again"
+"behavior_1.csv" = "Ratings, natively wide (one row per Stimulus x Subject x session): odor_order (1-10), 8 visual analogue scales *_1_100 (1 = not at all, 100 = very; slider starts at 50), 16 yes/no labels as True/False (Keller & Vosshall descriptors; German wording in the paper). Rows of data.xlsx without any rating are omitted"
+"behavior_2.csv" = "Free descriptions, long form: Stimulus, Subject, session, term_index (position in the participant's list), description_de (standardized German term, verbatim), description_en (authors' translation from free_descriptions_translated.xlsx; blank for terms outside the top-ranked list)"
+"behavior_3.csv" = "Intensity piloting: Stimulus, Subject (pilot###), pilot_group (odor set piloted; '9 & 10' as in source), intensive_1_100"
+"cid_decisions.json" = "Per-molcode CID decision and the rule that produced it (written by main.py)"
+
+[code]
+"main.py" = "Processing workflow: raw xlsx -> processed tables (offline)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "Writes qc_report.json: counts vs paper, ranges, CID structure checks, random row spot checks (needs rdkit)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 101
+n_molecules = 73
+n_rows = 51519
+unresolved_stimuli = 0
+notes = "101 stimuli = 74 main-study stimuli (73 molecules; PEA at 3 preparations) + 27 pilot-only concentration/volume variants; all 73 molecules resolved (72 source CIDs confirmed by CAS, SMILES and/or name lookups; E2Hex see extra). Measurement rows: behavior_1 12,862 + behavior_2 37,691 + behavior_3 966. Subjects: 1,314 main/retest participants (1,227 included + 87 excluded) + 100 pilot. qc.py: all checks pass (qc_report.json)."

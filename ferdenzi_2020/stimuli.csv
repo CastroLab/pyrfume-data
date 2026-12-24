@@ -1,0 +1,65 @@
+Stimulus,name,donor,body_site,donor_sex,donor_contraception
+f-104_axilla,"body odour, axilla, donor f-104",f-104,axilla,female,pill user
+f-104_head,"body odour, head, donor f-104",f-104,head,female,pill user
+f-111_axilla,"body odour, axilla, donor f-111",f-111,axilla,female,pill user
+f-111_head,"body odour, head, donor f-111",f-111,head,female,pill user
+f-127_axilla,"body odour, axilla, donor f-127",f-127,axilla,female,pill user
+f-127_head,"body odour, head, donor f-127",f-127,head,female,pill user
+f-160_axilla,"body odour, axilla, donor f-160",f-160,axilla,female,pill user
+f-160_head,"body odour, head, donor f-160",f-160,head,female,pill user
+f-177_axilla,"body odour, axilla, donor f-177",f-177,axilla,female,pill user
+f-177_head,"body odour, head, donor f-177",f-177,head,female,pill user
+f-190_axilla,"body odour, axilla, donor f-190",f-190,axilla,female,pill user
+f-190_head,"body odour, head, donor f-190",f-190,head,female,pill user
+f-245_axilla,"body odour, axilla, donor f-245",f-245,axilla,female,pill user
+f-245_head,"body odour, head, donor f-245",f-245,head,female,pill user
+f-286_axilla,"body odour, axilla, donor f-286",f-286,axilla,female,pill user
+f-286_head,"body odour, head, donor f-286",f-286,head,female,pill user
+fo-103_axilla,"body odour, axilla, donor fo-103",fo-103,axilla,female,"non-pill user, natural ovulation"
+fo-103_head,"body odour, head, donor fo-103",fo-103,head,female,"non-pill user, natural ovulation"
+fo-122_axilla,"body odour, axilla, donor fo-122",fo-122,axilla,female,"non-pill user, natural ovulation"
+fo-122_head,"body odour, head, donor fo-122",fo-122,head,female,"non-pill user, natural ovulation"
+fo-123_axilla,"body odour, axilla, donor fo-123",fo-123,axilla,female,"non-pill user, natural ovulation"
+fo-123_head,"body odour, head, donor fo-123",fo-123,head,female,"non-pill user, natural ovulation"
+fo-163_axilla,"body odour, axilla, donor fo-163",fo-163,axilla,female,"non-pill user, natural ovulation"
+fo-163_head,"body odour, head, donor fo-163",fo-163,head,female,"non-pill user, natural ovulation"
+fo-205_axilla,"body odour, axilla, donor fo-205",fo-205,axilla,female,"non-pill user, natural ovulation"
+fo-205_head,"body odour, head, donor fo-205",fo-205,head,female,"non-pill user, natural ovulation"
+fo-263_axilla,"body odour, axilla, donor fo-263",fo-263,axilla,female,"non-pill user, natural ovulation"
+fo-263_head,"body odour, head, donor fo-263",fo-263,head,female,"non-pill user, natural ovulation"
+fo-273_axilla,"body odour, axilla, donor fo-273",fo-273,axilla,female,"non-pill user, natural ovulation"
+fo-273_head,"body odour, head, donor fo-273",fo-273,head,female,"non-pill user, natural ovulation"
+fo-330_axilla,"body odour, axilla, donor fo-330",fo-330,axilla,female,"non-pill user, natural ovulation"
+fo-330_head,"body odour, head, donor fo-330",fo-330,head,female,"non-pill user, natural ovulation"
+m-118_axilla,"body odour, axilla, donor m-118",m-118,axilla,male,
+m-118_head,"body odour, head, donor m-118",m-118,head,male,
+m-167_axilla,"body odour, axilla, donor m-167",m-167,axilla,male,
+m-167_head,"body odour, head, donor m-167",m-167,head,male,
+m-207_axilla,"body odour, axilla, donor m-207",m-207,axilla,male,
+m-207_head,"body odour, head, donor m-207",m-207,head,male,
+m-226_axilla,"body odour, axilla, donor m-226",m-226,axilla,male,
+m-226_head,"body odour, head, donor m-226",m-226,head,male,
+m-287_axilla,"body odour, axilla, donor m-287",m-287,axilla,male,
+m-287_head,"body odour, head, donor m-287",m-287,head,male,
+m-289_axilla,"body odour, axilla, donor m-289",m-289,axilla,male,
+m-289_head,"body odour, head, donor m-289",m-289,head,male,
+m-300_axilla,"body odour, axilla, donor m-300",m-300,axilla,male,
+m-300_head,"body odour, head, donor m-300",m-300,head,male,
+m-305_axilla,"body odour, axilla, donor m-305",m-305,axilla,male,
+m-305_head,"body odour, head, donor m-305",m-305,head,male,
+m-313_axilla,"body odour, axilla, donor m-313",m-313,axilla,male,
+m-313_head,"body odour, head, donor m-313",m-313,head,male,
+m-316_axilla,"body odour, axilla, donor m-316",m-316,axilla,male,
+m-316_head,"body odour, head, donor m-316",m-316,head,male,
+m-337_axilla,"body odour, axilla, donor m-337",m-337,axilla,male,
+m-337_head,"body odour, head, donor m-337",m-337,head,male,
+m-339_axilla,"body odour, axilla, donor m-339",m-339,axilla,male,
+m-339_head,"body odour, head, donor m-339",m-339,head,male,
+m-367_axilla,"body odour, axilla, donor m-367",m-367,axilla,male,
+m-367_head,"body odour, head, donor m-367",m-367,head,male,
+m-371_axilla,"body odour, axilla, donor m-371",m-371,axilla,male,
+m-371_head,"body odour, head, donor m-371",m-371,head,male,
+m-388_axilla,"body odour, axilla, donor m-388",m-388,axilla,male,
+m-388_head,"body odour, head, donor m-388",m-388,head,male,
+m-389_axilla,"body odour, axilla, donor m-389",m-389,axilla,male,
+m-389_head,"body odour, head, donor m-389",m-389,head,male,

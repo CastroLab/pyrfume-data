@@ -1,0 +1,60 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+180,58.08,CC(=O)C,propan-2-one,acetone
+261,72.11,CCCC=O,butanal,butyraldehyde
+264,88.11,CCCC(=O)O,butanoic acid,butyric acid
+379,144.21,CCCCCCCC(=O)O,octanoic acid,octanoic acid
+454,128.22,CCCCCCCC=O,octanal,octanal
+527,58.08,CCC=O,propanal,propionaldehyde
+798,117.15,C1=CC=C2C(=C1)C=CN2,1H-indole,indole
+1032,74.08,CCC(=O)O,propanoic acid,propionic acid
+1045,88.15,C(CCN)CN,"butane-1,4-diamine","1,4-diaminobutane"
+1127,88.17,C1CCSC1,thiolane,tetrahydrothiophene
+2346,149.22,C1=CC=C(C=C1)CN=C=S,isothiocyanatomethylbenzene,benzyl isothiocyanate
+6115,93.13,C1=CC=C(C=C1)N,aniline,aniline
+6569,72.11,CCC(=O)C,butan-2-one,2-butanone
+7662,206.28,CC(C)C(=O)OCCCC1=CC=CC=C1,3-phenylpropyl 2-methylpropanoate,3-phenylpropyl isobutyrate
+7895,86.13,CCCC(=O)C,pentan-2-one,2-pentanone
+7976,94.12,CC1=NC=CN=C1,2-methylpyrazine,2-methylpyrazine
+7991,102.13,CCCCC(=O)O,pentanoic acid,valeric acid
+7997,102.13,CCCOC(=O)C,propyl acetate,propyl acetate
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8063,86.13,CCCCC=O,pentanal,valeraldehyde
+8093,128.22,CCCCCCC(=O)C,octan-2-one,2-octanone
+8094,130.19,CCCCCCC(=O)O,heptanoic acid,heptanoic acid
+8118,118.25,CCCSCCC,1-propylsulfanylpropane,dipropyl sulfide
+8130,114.19,CCCCCCC=O,heptanal,heptanal
+8186,170.3,CCCCCCCCCCC=O,undecanal,undecanal
+8187,168.28,C=CCCCCCCCCC=O,undec-10-enal,10-undecenal
+8405,129.16,C1=CC=C2C=NC=CC2=C1,isoquinoline,isoquinoline
+8697,144.21,CCCCC(CC)C(=O)O,2-ethylhexanoic acid,2-ethylhexanoic acid
+8792,206.28,CC(C)CC(=O)OCCC1=CC=CC=C1,2-phenylethyl 3-methylbutanoate,phenethyl isovalerate
+8815,148.2,COC1=CC=C(C=C1)CC=C,1-methoxy-4-prop-2-enylbenzene,estragole
+8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
+8892,116.16,CCCCCC(=O)O,hexanoic acid,hexanoic acid
+8908,144.21,CCCCCCOC(=O)C,hexyl acetate,hexyl acetate
+11002,146.3,CCCCSCCCC,1-butylsulfanylbutane,dibutyl sulfide
+11583,100.16,CCCCC(=O)C,hexan-2-one,2-hexanone
+11902,126.11,COC(=O)C1=CC=CO1,methyl furan-2-carboxylate,methyl 2-furoate
+12097,110.11,CC1=CC=C(O1)C=O,5-methylfuran-2-carbaldehyde,5-methylfurfural
+12348,130.19,CCCCCOC(=O)C,pentyl acetate,amyl acetate
+12813,170.25,CCCCCCC1CCC(=O)O1,5-hexyloxolan-2-one,gamma-decalactone
+13233,222.44,CC1(SC(SC(S1)(C)C)(C)C)C,"2,2,4,4,6,6-hexamethyl-1,3,5-trithiane","2,2,4,4,6,6-hexamethyl-1,3,5-trithiane"
+14475,144.21,CCCCCC(C)C(=O)O,2-methylheptanoic acid,2-methylheptanoic acid
+14514,124.14,CC1=CC=C(O1)C(=O)C,1-(5-methylfuran-2-yl)ethanone,2-acetyl-5-methylfuran
+14525,152.24,CC1(C2CCC(C2)(C1=O)C)C,"1,3,3-trimethylbicyclo[2.2.1]heptan-2-one",fenchone
+17356,230.44,C1CCC(CC1)SSC2CCCCC2,(cyclohexyldisulfanyl)cyclohexane,dicyclohexyl disulfide
+26808,122.17,CC1=CN=C(C(=N1)C)C,"2,3,5-trimethylpyrazine","2,3,5-trimethylpyrazine"
+31272,116.16,CCCCOC(=O)C,butyl acetate,butyl acetate
+62089,158.24,CCCCC(C)CCC(=O)O,4-methyloctanoic acid,4-methyloctanoic acid
+69201,140.14,CCOC(=O)C1=COC=C1,ethyl furan-3-carboxylate,ethyl 3-furoate
+106441,152.2,CC(C)C1=CN=CC(=N1)OC,2-methoxy-6-propan-2-ylpyrazine,2-isopropyl-6-methoxypyrazine
+109332,170.32,CC1CCC2CC1SC2(C)C,"4,7,7-trimethyl-6-thiabicyclo[3.2.1]octane","2,8-epithio-p-menthane"
+159055,152.24,C[C@@]12CC[C@@H](C1(C)C)CC2=O,"(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",d-camphor
+228987,204.31,CC(CC1=CC=C(C=C1)C(C)(C)C)C=O,3-(4-tert-butylphenyl)-2-methylpropanal,lilial
+444294,152.24,C[C@]12CC[C@H](C1(C)C)CC2=O,"(1S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",(-)-camphor
+519793,120.22,CSCCCCO,4-methylsulfanylbutan-1-ol,4-(methylthio)butanol
+576240,206.28,CC(C)C(=O)OCC(C)C1=CC=CC=C1,2-phenylpropyl 2-methylpropanoate,2-phenylpropyl isobutyrate
+5283356,168.28,CCCCCCCC/C=C/C=O,(E)-undec-2-enal,trans-2-undecenal
+6008212,212.33,CCCCCC(CC)OC(=O)/C(=C/C)/C,octan-3-yl (E)-2-methylbut-2-enoate,1-ethylhexyl tiglate
+6436710,168.28,CC/C=C\CCCCCCC=O,(Z)-undec-8-enal,"8-undecenal, (8z)-"
+6999957,170.25,C[C@H](CCC=C(C)C)CC(=O)O,"(3R)-3,7-dimethyloct-6-enoic acid",(r)-(+)-citronellic acid

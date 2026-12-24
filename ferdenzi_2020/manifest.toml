@@ -1,0 +1,40 @@
+# Manifest for Ferdenzi et al., 2020: attractiveness, intensity and odour-quality ratings of human axilla and head odours
+[source]
+doi = "10.1098/rstb.2019.0268"
+url = "https://zenodo.org/records/3676952"
+title = "Interdisciplinary challenges for elucidating human olfactory attractiveness"
+authors = "C Ferdenzi, S Richard Ortegón, S Delplanque, N Baldovini, M Bensafi"
+year = 2020
+tags = "human;intensity;pleasantness;odorCharacter;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/3676952"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: Zenodo record 3676952 (doi 10.5281/zenodo.3676952, 'Dataset related to: "Interdisciplinary challenges for elucidating human olfactory attractiveness"', C Ferdenzi and S Delplanque, published 2020-02-26, single version; Zenodo license field cc-by-4.0). The article (Phil. Trans. R. Soc. B 375:20190268, Theo Murphy meeting issue) is NOT open-licensed ('Published by the Royal Society. All rights reserved.', PMC7209927 metadata); only the Zenodo data are redistributed here, under their CC-BY-4.0 license.
+Design (from the workbooks' Readme sheets): 32 odour donors (16 female: 8 pill users 'f-', 8 non-pill users with natural ovulation 'fo-'; 16 male 'm-'), each giving an axilla and a head odour sample = 64 stimuli (Stimulus = '<donor>_<site>'). 33 raters (17 female: 8 pill users, 9 non-pill; 16 male) each smelled the 32 samples of the 16 opposite-sex donors. Sampling material and procedure are described in the article only (not in the release).
+behavior_1: attractiveness and intensity, continuous scales, cursor position 0-700 rescaled by the authors to 0-100 (all values are multiples of 100/700). 'Attractiveness' is tagged as pleasantness (closest controlled tag; it is a hedonic/attractiveness judgement, not a pleasantness scale). 28 of 2,112 responses are blank in the source and stay blank.
+behavior_2: 22 odour-quality descriptors offered as a check-list; raters ticked any number (0-22). selected=True where the source has 1, False where blank ('value 1 is used when a descriptor was chosen').
+The authors' 'Processed data' sheets (donor means; descriptor counts per donor, Tables A/B) are not re-published as tables: qc.py reproduces the mean ratings sheet and both Table A sheets exactly from the processed long tables.
+No molecules: stimuli are human body odours (no molecules.csv, no PubChem lookup). Rater age is given in years as released; no other demographics are added."""
+
+[raw]
+"OdorRatings.xlsx" = "Zenodo file as downloaded: Readme, 'Raw data' (rater, donor, StimType, Question, Response 0-100), 'Processed data' (means per donor and site)"
+"OdorQualitativeDescriptors.xlsx" = "Zenodo file as downloaded: Readme, 'Raw data' (rater x sample x 22 descriptors, 1 = chosen), 'Processed data - axilla' / '- head' (Tables A, B, B2)"
+
+[processed]
+"stimuli.csv" = "64 body-odour samples: Stimulus (<donor>_<site>), name, donor (source code), body_site (axilla/head), donor_sex, donor_contraception (pill user / non-pill user, natural ovulation; blank for male donors)"
+"subjects.csv" = "33 raters: Subject (source RaterNumber), age_years, sex, contraception (pill user / non-pill user; blank for men), raw_RaterSexPill"
+"behavior_1.csv" = "1,056 rows, one per sample x rater: Stimulus, Subject, attractiveness_0_100, intensity_0_100"
+"behavior_2.csv" = "23,232 rows, long form, one per sample x rater x descriptor: Stimulus, Subject, descriptor (lowercase, number prefix removed), selected (True/False), raw_descriptor (as in source, e.g. '01.floral')"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts, design, reproduction of the authors' processed sheets, random spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 64
+n_molecules = 0
+n_rows = 24288
+unresolved_stimuli = 64
+notes = "All 64 stimuli are human body-odour samples, which have no CID by nature (stimuli.csv has no CID column, so the validator counts unresolved=0). qc.py: 17/17 checks pass, including exact reproduction of the authors processed sheets (donor means and descriptor Table A for both sites). 28 blank ratings in the source are kept blank."

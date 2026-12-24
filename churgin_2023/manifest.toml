@@ -1,0 +1,55 @@
+# Manifest for Churgin et al., 2023: Drosophila ORN and PN glomerular calcium responses to a 13-odor panel in individually behaviour-phenotyped flies (OCT vs MCH or OCT vs air preference)
+[source]
+doi = "10.7554/eLife.90511"
+url = "https://zenodo.org/records/14252278"
+title = "A neural correlate of individual odor preference in Drosophila"
+authors = "MA Churgin, D Lavrentovich, MA Smith, R Gao, ES Boyden, BL de Bivort"
+year = 2023
+tags = "drosophila;imaging;antennalLobe;behavior;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/14252278"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Paper: eLife 12:RP90511 (reviewed preprint 2023, version of record 11 Mar 2025; earlier title "Neural correlates of individual odor preference in Drosophila"); the article is CC-BY-4.0. Data: Zenodo 14252278 (doi:10.5281/zenodo.14252278, concept 10.5281/zenodo.8092971), the version cited in the paper's Data availability statement; license on the record: cc-by-4.0. The earlier Zenodo record 7696689 (concept 7696688, 2023) carries byte-identical recording files (same size and CRC-32 for every member used here) but lacks the authors' exported peak matrices.
+Only the paired behaviour + 2-photon calcium imaging data are included (OLOI_experiments/ORNvsPN_analysis_ALLDATA). Not included: the simulated antennal-lobe model outputs (OLOI_AL_model; simulations, not measurements), Brp-Short immunohistochemistry/expansion microscopy, behaviour-only persistence experiments, and yoked-control flies (not in ALLDATA).
+Imaging: Orco-GAL4 (ORN axons) or GH146-GAL4 (PN dendrites) > UAS-GCaMP6m, isogenic isokh11 background, mated females 7-15 days post-eclosion; volumetric 2-photon imaging at 0.833 Hz (20 volumes per odor, t = 1.2-24 s), odor on 6-9.6 s, odors in randomised order, up to 4 panel deliveries per fly alternating left/right antennal lobe. A recording = one lobe x one panel delivery (folder <yymmdd>_fly<N>_<l|r>_<trial>). Glomeruli were segmented by k-means and labelled manually by the authors; only clusters carrying one of the authors' 39 glomerulus names are included (numbered/unlabelled clusters are not used by the authors and are omitted).
+Response measure (the authors'): peak_dF_F = max over volumes 6-9 (t = 7.2-10.8 s) of dF/F minus the median dF/F of volumes 1-5 (t = 1.2-6.0 s). grnResponse in the source files is already dF/F. main.py recomputes it from raw/glomerulus_timecourses.csv.gz and reproduces the authors' exported matrices (raw/gh146rawdata.csv, raw/orcorawdata.csv: 409 PN and 208 ORN recordings x 5 glomeruli x 13 odors) to within 6e-15 with an identical NaN pattern, including the authors' replacement step.
+replaced_by_authors = True marks 2,134 PN values the authors replaced by an across-fly mean before analysis (their comment: "blank odors (when solenoids failed for example)"): in the first 88 PN recordings (flies before their fly 23) all 2-heptanone and geranyl acetate responses, and 3-octanol, hexyl acetate and pentyl acetate responses when the 75th percentile across glomeruli was <= 0.3 dF/F; and 4-methylcyclohexanol in PN recordings 89-100 (flies of 181108). The physiology table keeps the measured value; users who want the authors' cleaned data should drop or impute these rows. No ORN values were replaced.
+authors_used_cluster = False (39 rows) marks clusters whose label is duplicated within a recording; the authors' code keeps only the last such cluster. in_paper_glomerulus_set marks DC2, DL5, DM1, DM2, DM3, the 5 glomeruli retained in the authors' PCA analyses.
+Behaviour (behavior_1.csv, one row per fly, measured 1-3 h before imaging): preference_score = occ - preocc, where occ and preocc are the fractions of time on the tunnel's reference side during the 3-min odor period and the 3-min pre-odor period (paper Methods). The released files and code do not name the reference side. In OCT-vs-air flies the mean odor-period occupancy is 0.24 vs 0.50 pre-odor, consistent with the reference side being the OCT side, but this is an inference, not a source statement; for OCT-vs-MCH it cannot be inferred. For 3 PN OCT-vs-air flies (191202 flies 12, 14 and 17; 10 recordings) the authors' behaviour file is named fly*_odorExperience.mat (same variables); it is used as the authors do.
+Stimuli: concentration is not per stimulus: headspace of 5 ml neat odorant in a 40 ml vial diluted with carbon-filtered air to a 10-25% saturated stream (~100 ml/min), dilution adjusted week by week (per-week values not released). 1-hexanol CAS printed as "111-27-34" in the paper (invalid) is corrected to 111-27-3 in main.py; the name resolves to the same CID. Citronella java essential oil (Aura Cacia) is unresolved (natural mixture); air is the blank control.
+Remote zip sha256 computed by streaming the full 5,746,411,394-byte download on 2026-12-23 (md5 b6015b767e8accc3e6337154af40a10d equals Zenodo's checksum). Counts match the paper: ORN 208 recordings / 65 flies (35 OCT-MCH, 30 OCT-AIR); PN 409 recordings / 122 flies (69 OCT-MCH, 53 OCT-AIR); 13 odors incl. air."""
+
+[raw]
+"odor-loci-of-individuality.zip" = { description = "Complete Zenodo release (MATLAB .mat recordings, scripts, AL model); only the members listed in raw/zip_members.csv are used, read by extract_zenodo.py via HTTP range requests", url = "https://zenodo.org/api/records/14252278/files/odor-loci-of-individuality.zip/content", sha256 = "8eeb72b8e9e1f763a87246c8640289a7e1142dbb9506a0982afe1cb743c0f170", size_bytes = 5746411394 }
+"raw/recordings.csv" = "Extracted by extract_zenodo.py: one row per recording (cell_type, recording folder, behavioural assay from the zip directory layout, n_clusters, manual cluster labels, time-vector ends, behaviour occ/preocc, source file names)"
+"raw/glomerulus_timecourses.csv.gz" = "Extracted by extract_zenodo.py: grnResponse dF/F time course (v01..v20 = 20 imaging volumes) per recording x labelled-glomerulus cluster x odor (odor_index 1-13), values verbatim from the .mat files"
+"raw/glomerulus_list.csv" = "Extracted by extract_zenodo.py: the authors' 39 glomerulus names (utilities/odorPanel_12_DoORData.mat, publishedOR.gh146glomerulusNames) in their order"
+"raw/zip_members.csv" = "Extracted by extract_zenodo.py: every zip member used, with size and CRC-32 (verified on extraction)"
+"raw/gh146rawdata.csv" = "Verbatim from the zip (ORNvsPN_analysis_ALLDATA/plot_individual_fly_data/): authors' PN peak dF/F matrix, 409 recordings x (5 glomeruli x 13 odors), after their replacement step, before NaN infilling; used by main.py for QC"
+"raw/orcorawdata.csv" = "Verbatim from the zip: authors' ORN peak dF/F matrix, 208 recordings x (5 glomeruli x 13 odors); used by main.py for QC"
+"raw/ALLPNflyindices.csv" = "Verbatim from the zip: 1-based recording (row) indices of gh146rawdata.csv per PN fly"
+"raw/ALLPNflyindicesL.csv" = "Verbatim from the zip: as ALLPNflyindices.csv, left-lobe recordings"
+"raw/ALLPNflyindicesR.csv" = "Verbatim from the zip: as ALLPNflyindices.csv, right-lobe recordings"
+"raw/ALLORNflyindices.csv" = "Verbatim from the zip: 1-based recording (row) indices of orcorawdata.csv per ORN fly"
+"raw/ALLORNflyindicesL.csv" = "Verbatim from the zip: as ALLORNflyindices.csv, left-lobe recordings"
+"raw/ALLORNflyindicesR.csv" = "Verbatim from the zip: as ALLORNflyindices.csv, right-lobe recordings"
+
+[processed]
+"molecules.csv" = "11 odorant molecules (PubChem, via tools/pubchem_bulk.py)"
+"stimuli.csv" = "13 stimuli in the source's odor order (Stimulus = odor index 1-13): CID, name, CAS (corrected) and raw_CAS (as printed), supplier, is_control (air), delivery, dilution range in percent of saturated vapor, solvent"
+"subjects.csv" = "187 flies (Subject = <ORN|PN>_<yymmdd>_fly<NN>): cell type imaged, genotype, behavioural assay, imaging date, recordings per lobe, species, sex, age range, region"
+"physiology_1.csv" = "Per-trial glomerular calcium responses, long form, 40,222 rows: Stimulus, Subject, recording, lobe, trial (panel delivery within lobe), glomerulus (authors' manual label), cluster (1-based index in the source file), peak_dF_F (see extra), replaced_by_authors, authors_used_cluster, in_paper_glomerulus_set"
+"behavior_1.csv" = "Per-fly odor preference, 187 rows: StimulusA = 3-octanol (2), StimulusB = 4-methylcyclohexanol (11) or air (1), Subject, assay, reference_side_occupancy_odor_fraction, reference_side_occupancy_preodor_fraction, preference_score (= odor minus pre-odor occupancy), source_file"
+
+[code]
+"main.py" = "Processing workflow: raw intermediates -> processed tables; reproduces the authors' exported matrices as a built-in check"
+"extract_zenodo.py" = "One-off extraction of the raw intermediates from the Zenodo zip by HTTP range requests (remotezip, scipy), CRC-32-verified; documents exactly which members are used"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 13
+n_molecules = 11
+n_rows = 40409
+unresolved_stimuli = 2
+notes = "air (blank control) and citronella java essential oil (natural mixture) have no CID"

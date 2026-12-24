@@ -1,0 +1,87 @@
+# Manifest for Moss et al., 2026: mesoscope 2P calcium imaging of dorsal olfactory bulb glomeruli in awake mice (DANDI:001170)
+[source]
+doi = "10.1016/j.isci.2026.115373"
+url = "https://dandiarchive.org/dandiset/001170"
+title = "Conserved post-odor dynamics in the olfactory systems of mice and locusts"
+authors = "EH Moss, D Ling, CL Smith, F Deng, R Kroeger, J Reimer, B Raman, BR Arenkiel"
+year = 2026
+tags = "mouse;imaging;olfactoryBulb;academic"
+license = "CC-BY-4.0"
+license_url = "https://api.dandiarchive.org/api/dandisets/001170/versions/draft/"
+license_class = "open"
+accessed = 2026-12-23
+extra = "Data: DANDI:001170 (license spdx:CC-BY-4.0 in the dandiset metadata), 12 NWB sessions converted by CatalystNeuro (github.com/catalystneuro/reimer-arenkiel-lab-to-nwb). Uses the draft assets re-converted on 2026-12-01 (trials table = odor presentations; block-protocol 'empty' channel = inter-trial air, not a stimulus; mineral oil labelled), not the older published version 0.260528.1016 (valve openings, channel 1 missing in 2 sessions). Asset ids, S3 blob URLs and sha256/size are taken from DANDI asset metadata (digest dandi:sha2-256), not from a download: the NWB files (12.5-39 GB each, ~370 GB, almost all raw imaging) were never downloaded. extract.py streams only the trials table, ROI masks and lab-pipeline ROI fluorescence (RoiResponseSeries, not dF/F) and writes the committed intermediates in extracted/; main.py builds all tables from them offline. Same sessions also analysed in Pirhayati, Smith et al. 2024 J Neurosci 10.1523/JNEUROSCI.0116-24.2024 (random protocol). Protocols: block (7 sessions; methyl salicylate, acetophenone, allyl sulfide, eugenol, 5 s, 10 solitary presentations each + 3x10 sequential pairs A(5 s)-1 s-methyl salicylate(5 s)); random (5 sessions; 11 odorants + mineral oil, 1 s, 19 s ITI, 240-480 presentations). Odorants 10% v/v in mineral oil in the reservoir, further ~1:100 in the air stream (both papers' Methods). The OdorConfig concentration recorded in the NWB has no unit and two decimals (0.1 in block sessions; 0.00-0.9 in random sessions, contradicting the Methods' 10%); it is kept as config_concentration in physiology_3.csv. Responses (au = lab-pipeline fluorescence units): baseline = mean F in 5 s before the presentation (before odor A for pairs, after Pirhayati 2024 Methods); on_dF = mean F during the presentation minus baseline (Moss 2026: average over the odor stimulation frames); off_dF = mean F in 5 s after offset minus baseline, blank for the first odor of a pair (odor B starts 1 s after) or past the end of imaging. dF/F ratios are not formed because baselines are near zero or negative for ~1% of ROI-trials in some sessions (offset-subtracted traces). One presentation (sub-124 ses-3, last trial) starts after the last imaging frame and is dropped. LABEL CONFLICT: the NWB/lab database and Pirhayati 2024 Methods name 1,4-cineole, 2-ethylphenol and anisaldehyde; Moss 2026 Methods/key resources name cineole (Sigma C80601), 2-ethylpyrazine (E85007) and isoamyl acetate (W205508). CIDs follow the NWB labels (and equal the PubChem links the provider wrote into the NWB HERD); the Moss 2026 names are kept in stimuli.csv name_in_moss2026_methods. Isomer of isoeugenol and anisaldehyde not stated in the source; the names resolve uniquely to (E)-isoeugenol CID 853433 and 4-methoxybenzaldehyde CID 31244. Mineral oil (control) is unresolved (mixture). Counts vs Moss 2026 Table 1: ROI counts match for the 9 Table-1 sessions present on DANDI (73, 210, 153, 198, 286, 318, 219, 323, 306); sub-124 ses-3, sub-125 ses-1 and sub-1716 ses-1 are not in Table 1 by ROI count; Table 1 sessions m5, m6, m9 and m10 are not on DANDI. Figshare 10.6084/m9.figshare.31435543 (paper deposit: dF/F, locust data) states no license and is not used."
+
+[raw]
+"sub-124_ses-3_ophys.nwb" = { description = "DANDI:001170 asset b5caaa38-98aa-4d36-93b9-50b6e8436a86 (sub-124_ses-3); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/775/990/77599080-0bf8-4d62-bee7-89fc5c846f50", sha256 = "9902c6500c51449e9cacb2ba0622776ee45726c4fb8172b154f58019a1785638", size_bytes = 12541052979 }
+"sub-125_ses-1_ophys.nwb" = { description = "DANDI:001170 asset c01c2142-477d-484c-9fce-799ea391dbed (sub-125_ses-1); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/235/ab9/235ab92c-c2e0-4a13-a538-425aeadad6d2", sha256 = "650e776670c644886404d7b62110e4c396a19da0a347ae94c4a5e4ef9eeea20c", size_bytes = 27457775551 }
+"sub-126_ses-1_ophys.nwb" = { description = "DANDI:001170 asset eb48f98a-c630-47f4-a9bf-63bb0df9dd9b (sub-126_ses-1); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/295/25e/29525e2e-e228-4069-9c1a-3651a4ff15cd", sha256 = "8215d65e57fc37c0e88c34cfed2f75b8dd4831e8362183244f34f6d7534ec13c", size_bytes = 25571525317 }
+"sub-134_ses-22_ophys.nwb" = { description = "DANDI:001170 asset eb85e7c5-ce60-424e-a264-c148f5cecaee (sub-134_ses-22); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/14b/2c6/14b2c64b-49b0-4f69-a6ee-2d2c7d6937cc", sha256 = "5a958e3d9a3bfbcdad72de3c72423fd05705ebd4607f0fe1133875368d70c314", size_bytes = 31772102915 }
+"sub-134_ses-6_ophys.nwb" = { description = "DANDI:001170 asset ad4e2552-298b-404a-aace-7f1d5bf8b4db (sub-134_ses-6); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/157/62a/15762a0c-875a-4d42-b337-7d4bcbd995eb", sha256 = "c3f483bc622655e321f6ba40fd7ca5db586360f83b885381e267253e67b837b7", size_bytes = 13150459523 }
+"sub-141_ses-1_ophys.nwb" = { description = "DANDI:001170 asset 8f23e09a-d227-4021-b095-daedef3a0253 (sub-141_ses-1); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/450/9f5/4509f5b0-9151-40c7-b79d-0b1fb36035b4", sha256 = "5e1aa4319276ce66934ef82fefd17b8de9896778b6b93571e0912d85c0351091", size_bytes = 34075329554 }
+"sub-141_ses-5_ophys.nwb" = { description = "DANDI:001170 asset 3fda9aeb-0918-4b16-9769-fff5989ad4c2 (sub-141_ses-5); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/7d7/84a/7d784acc-2b20-4246-853b-293a19691cff", sha256 = "9150aaddb2a067a09ebe18296620c102ff10d05aeb9715da0dea1bfec272194a", size_bytes = 35176398670 }
+"sub-141_ses-8_ophys.nwb" = { description = "DANDI:001170 asset c984d91a-7712-449a-bdaa-9b60b87a8feb (sub-141_ses-8); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/9f8/d18/9f8d186e-c5d6-48cd-be19-a229b712c0ed", sha256 = "ff2649f50136dfcd15029e27251b2f809c3a9ad258064806a7a67a7d587438af", size_bytes = 39399360166 }
+"sub-148_ses-2_ophys.nwb" = { description = "DANDI:001170 asset 45bebe00-b789-435a-a395-136abe8c9d9a (sub-148_ses-2); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/048/992/04899239-643a-4a53-8b53-6d4b65ace842", sha256 = "e5c28bb9c82c545338934201a7e810dd74327ea7e156cf9b6e768d0c0cb064e2", size_bytes = 35087995981 }
+"sub-148_ses-3_ophys.nwb" = { description = "DANDI:001170 asset 0227ef4a-6916-486a-8975-ef1db96dd924 (sub-148_ses-3); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/891/cb8/891cb82f-baa5-421a-9f12-165ea2b6ff44", sha256 = "01d80ee1fec947dac475eec3850ad065288238f3c16496c653d42e799d134061", size_bytes = 36985559201 }
+"sub-149_ses-1_ophys.nwb" = { description = "DANDI:001170 asset 6d4fdd93-d42f-4db1-9225-8fad068b8b87 (sub-149_ses-1); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/3bc/6ab/3bc6ab54-660a-4b5c-afc9-6213d1c8a395", sha256 = "cea38c170f1ffa8de4d88cb2f2b9b3bf56b857770a44d6010e262910c96f310f", size_bytes = 35090227991 }
+"sub-1716_ses-1_ophys.nwb" = { description = "DANDI:001170 asset c8db2b01-9266-4b8e-81b1-3e13b7b7f6a9 (sub-1716_ses-1); remote, never downloaded; sha256 from DANDI asset metadata", url = "https://dandiarchive.s3.amazonaws.com/blobs/aca/491/aca491ac-5ab2-44a8-bd56-24b46fafe0a0", sha256 = "023a8378bce14dad8d4fd028849944394abaf0725888251cf07875c16cd9905e", size_bytes = 26330084400 }
+"extracted/sub-124_ses-3/trials.csv" = "NWB intervals/trials of sub-124_ses-3 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-124_ses-3/rois.csv" = "Glomerular ROIs of sub-124_ses-3: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-124_ses-3/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-124_ses-3, by extract.py"
+"extracted/sub-124_ses-3/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-124_ses-3"
+"extracted/sub-125_ses-1/trials.csv" = "NWB intervals/trials of sub-125_ses-1 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-125_ses-1/rois.csv" = "Glomerular ROIs of sub-125_ses-1: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-125_ses-1/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-125_ses-1, by extract.py"
+"extracted/sub-125_ses-1/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-125_ses-1"
+"extracted/sub-126_ses-1/trials.csv" = "NWB intervals/trials of sub-126_ses-1 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-126_ses-1/rois.csv" = "Glomerular ROIs of sub-126_ses-1: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-126_ses-1/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-126_ses-1, by extract.py"
+"extracted/sub-126_ses-1/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-126_ses-1"
+"extracted/sub-134_ses-22/trials.csv" = "NWB intervals/trials of sub-134_ses-22 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-134_ses-22/rois.csv" = "Glomerular ROIs of sub-134_ses-22: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-134_ses-22/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-134_ses-22, by extract.py"
+"extracted/sub-134_ses-22/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-134_ses-22"
+"extracted/sub-134_ses-6/trials.csv" = "NWB intervals/trials of sub-134_ses-6 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-134_ses-6/rois.csv" = "Glomerular ROIs of sub-134_ses-6: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-134_ses-6/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-134_ses-6, by extract.py"
+"extracted/sub-134_ses-6/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-134_ses-6"
+"extracted/sub-141_ses-1/trials.csv" = "NWB intervals/trials of sub-141_ses-1 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-141_ses-1/rois.csv" = "Glomerular ROIs of sub-141_ses-1: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-141_ses-1/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-141_ses-1, by extract.py"
+"extracted/sub-141_ses-1/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-141_ses-1"
+"extracted/sub-141_ses-5/trials.csv" = "NWB intervals/trials of sub-141_ses-5 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-141_ses-5/rois.csv" = "Glomerular ROIs of sub-141_ses-5: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-141_ses-5/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-141_ses-5, by extract.py"
+"extracted/sub-141_ses-5/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-141_ses-5"
+"extracted/sub-141_ses-8/trials.csv" = "NWB intervals/trials of sub-141_ses-8 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-141_ses-8/rois.csv" = "Glomerular ROIs of sub-141_ses-8: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-141_ses-8/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-141_ses-8, by extract.py"
+"extracted/sub-141_ses-8/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-141_ses-8"
+"extracted/sub-148_ses-2/trials.csv" = "NWB intervals/trials of sub-148_ses-2 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-148_ses-2/rois.csv" = "Glomerular ROIs of sub-148_ses-2: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-148_ses-2/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-148_ses-2, by extract.py"
+"extracted/sub-148_ses-2/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-148_ses-2"
+"extracted/sub-148_ses-3/trials.csv" = "NWB intervals/trials of sub-148_ses-3 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-148_ses-3/rois.csv" = "Glomerular ROIs of sub-148_ses-3: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-148_ses-3/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-148_ses-3, by extract.py"
+"extracted/sub-148_ses-3/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-148_ses-3"
+"extracted/sub-149_ses-1/trials.csv" = "NWB intervals/trials of sub-149_ses-1 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-149_ses-1/rois.csv" = "Glomerular ROIs of sub-149_ses-1: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-149_ses-1/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-149_ses-1, by extract.py"
+"extracted/sub-149_ses-1/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-149_ses-1"
+"extracted/sub-1716_ses-1/trials.csv" = "NWB intervals/trials of sub-1716_ses-1 (HED column dropped) + bout/window columns added by extract.py"
+"extracted/sub-1716_ses-1/rois.csv" = "Glomerular ROIs of sub-1716_ses-1: FOV, ROI id, pixel-mask centroid (px) and pixel count, by extract.py"
+"extracted/sub-1716_ses-1/windows.npy" = "float32 (presentations x ROIs x [baseline, ON, OFF]) mean ROI fluorescence (au) of sub-1716_ses-1, by extract.py"
+"extracted/sub-1716_ses-1/session.json" = "DANDI asset id, URL, sha256, size, subject metadata, frame counts/time range of sub-1716_ses-1"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "12 stimuli (11 odorants + mineral oil control): Stimulus (NWB odorant label), CID, name, concentration_pct_v_v (reservoir, in mineral oil), solvent, name_in_moss2026_methods, note"
+"subjects.csv" = "One row per glomerular ROI (Subject = animal_session_FOV_roi): animal, session, protocol, FOV, ROI id, centroid, n_pixels, species, sex, age_days, genotype, region, cell type, Moss 2026 Table 1 label, DANDI asset"
+"physiology_1.csv" = "Block protocol, per trial (long): Stimulus, Subject, trial (NWB trials id), condition (solitary|pair_first|pair_second), pair_partner, baseline_F_au, on_dF_au, off_dF_au"
+"physiology_2.csv" = "Random protocol, per trial (long): Stimulus, Subject, trial (NWB trials id), baseline_F_au, on_dF_au, off_dF_au"
+"physiology_3.csv" = "Trial means per Stimulus x Subject x condition x pair_partner: n_trials, mean_baseline_F_au, mean_on_dF_au, n_trials_off, mean_off_dF_au, config_concentration (OdorConfig value, unitless as recorded)"
+
+[code]
+"main.py" = "Processing workflow: extracted/ + cids_cache.json -> processed tables (offline, deterministic)"
+"extract.py" = "Streams trials, ROI masks and ROI fluorescence from the 12 remote NWB files (h5py + remfile) and writes extracted/"

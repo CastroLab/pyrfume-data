@@ -1,0 +1,56 @@
+# Manifest for Shukla et al., 2023: iOBPdb, insect odorant-binding protein x VOC 1-NPN competitive binding (Ki, µM)
+[source]
+doi = "10.1038/s41597-023-02195-y"
+url = "https://zenodo.org/records/7860280"
+title = "iOBPdb A Database for Experimentally Determined Functional Characterization of Insect Odorant Binding Proteins"
+authors = "S Shukla, O Nakano-Baker, D Godin, D MacKenzie, M Sarikaya"
+year = 2023
+tags = "insect;invitro;receptorResponse;database"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/7860280"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: Zenodo 10.5281/zenodo.7860280 (v1, 2023-04-24, license cc-by-4.0 in record metadata), \
+the static release of iOBPdb described in Sci Data 10:295 (2023, CC BY 4.0). \
+Subjects are binding proteins, not receptors: classic/minus-C/plus-C/atypical OBPs, PBPs, GOBP1/2, CSPs, NPC2 \
+(subjects.csv target_type, verbatim from OBP_info.csv), incl. point mutants (variant column). \
+Every value is a 1-NPN competitive fluorescence-binding dissociation constant Ki in µM, compiled by the authors \
+from ~181 published studies (per-protein source DOI and citation in subjects.csv). \
+Right-censored values ('>50' = no Ki determinable up to the highest tested concentration) are kept: \
+ki_qualifier '>' with the bound in ki_uM; never dropped or imputed. Use ki_qualifier before any numeric analysis. \
+Stimulus = 1-based row of Compound_info.csv. Two CAS numbers occur twice in the source (469-61-4 rows 163/378, \
+628-63-7 rows 270/537) and are kept as separate stimuli mapped to the same CID; rows 163 and 378 repeat the same \
+three BhorOBPm2 values. Four binding-table headers differ from OBP_info names and are mapped in main.py \
+(HEADER_FIX; original header in subjects.binding_table_header). \
+CIDs: CAS first (the paper states SMILES were retrieved from PubChem by CAS), checked against the source SMILES \
+by InChIKey connectivity; SMILES InChIKey when no usable CAS. Source identifier conflicts are settled per stimulus in main.py IDENTIFIER_OVERRIDE (name as deciding identifier) or left unresolved. \
+Stereo: the source SMILES' E/Z descriptors are often wrong (e.g. trans SMILES for oleate), so stereo comes from the CAS record; where \
+the CAS is generic (~16 stimuli) the CID is stereo-unspecified even if the name gives E/Z. Source SMILES of 4 halogenated compounds \
+have F/Br replaced by the word 'Yes' (kept verbatim). 613/621 stimuli resolved to 605 CIDs; 8 unresolved (reasons in stimuli.cid_note). \
+Raw files are in raw/ verbatim; they contain the source's own mis-decoded citation text (e.g. 'GonzÃ¡lez'), repaired in subjects.csv. \
+Compound_info column 'OBPs' is the number of exact (non-censored) Ki values per compound and matches the archive for 620/621 rows (qc_report.json). Functional-group and VOC-source flag columns are left in the raw Compound_info.csv. \
+Not included: AlphaFold_Denovo_PDBs.zip (predicted structures, 8.5 MB, same Zenodo record). \
+Overlap: none with M2OR or DoOR (no OBPs there); ChEMBL has ~16 aphid OBP activities that may come from the same papers."""
+
+[raw]
+"raw/Compound_OBP_binding.csv" = "Zenodo 7860280 Compound_OBP_binding.csv: wide matrix, 621 compounds x 437 binding proteins, Ki (µM) text cells; sha256 7816bfd54f514d3623e27662c24516a24fe688023c85e84232e1178d9fbe486f"
+"raw/Compound_info.csv" = "Zenodo 7860280 Compound_info.csv: CAS, names, formula, SMILES, functional-group and VOC-source flags (row-aligned with the binding table); sha256 a30d3138007dd919daa714d79b8367f949aaaa574259ef1052fa343a524d92df"
+"raw/OBP_info.csv" = "Zenodo 7860280 OBP_info.csv: binding-protein type, species, source DOI/citation, assay, units, sequences, GenBank/UniProt/PDB ids; sha256 dfe33b863deab7ca4dd882cbb77a12a17cffed971d99a40f776128527ffeb029"
+
+[processed]
+"molecules.csv" = "Resolved molecules (PubChem, offline bulk resolver)"
+"stimuli.csv" = "Stimulus (source row), CID, name, CAS (normalised), raw_CAS (if changed), source SMILES, molecular_formula, cid_via, cid_note"
+"subjects.csv" = "One row per binding protein: Subject (source name), protein_name, variant, target_type, species, accession (GenBank protein), uniprot, pdb, n_cysteines, assay, source_ref (DOI or URL; '|'-separated if several), source_date (ISO; '|'-separated), citation, sequence, sequence_mature, binding_table_header"
+"physiology_1.csv" = "Long form, one row per non-empty source cell: Stimulus, Subject, ki_qualifier ('=' exact, '>' right-censored), ki_uM (value or lower bound, µM), raw_value (source text)"
+
+[code]
+"main.py" = "Processing workflow (raw -> processed), offline from cids_cache.json"
+"build_cids_cache.py" = "One-off builder of cids_cache.json with tools/pubchem_bulk.py (one resolve + one cids_to_properties call)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 621
+n_molecules = 605
+n_rows = 7852
+unresolved_stimuli = 8
+notes = "4450 exact + 3402 right-censored Ki; 437 binding-protein entries (384 distinct base names; 54 entries carry a mutant/variant suffix) from 88 species; checks in qc_report.json"
