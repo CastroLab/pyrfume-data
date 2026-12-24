@@ -1,0 +1,482 @@
+{
+ "lookups": {
+  "2-heptanone": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "code": "2H",
+   "figure_smiles": "CCCCCC(C)=O",
+   "figure_structure_candidates": [
+    8051
+   ],
+   "name_query": "2-heptanone",
+   "names_tried": [
+    "2-heptanone"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "2-hydroxy acetophenone": {
+   "candidates": [
+    68490
+   ],
+   "cid": 8375,
+   "code": "HAC",
+   "figure_smiles": "CC(=O)c1ccccc1O",
+   "figure_structure_candidates": [
+    8375
+   ],
+   "name_query": "2-hydroxy acetophenone",
+   "names_tried": [
+    "2-hydroxy acetophenone",
+    "2'-hydroxyacetophenone"
+   ],
+   "note": "name '2-hydroxy acetophenone' gives [68490]; figure structure gives [8375]; structure used",
+   "via": "smiles_from_figure"
+  },
+  "2-methoxy-4-methyl phenol": {
+   "candidates": [
+    7144
+   ],
+   "cid": 7144,
+   "code": "MMP",
+   "figure_smiles": null,
+   "figure_structure_candidates": null,
+   "name_query": "2-methoxy-4-methyl phenol",
+   "names_tried": [
+    "2-methoxy-4-methyl phenol",
+    "2-methoxy-4-methylphenol"
+   ],
+   "via": "name"
+  },
+  "4-methyl acetophenone": {
+   "candidates": [
+    8500
+   ],
+   "cid": 8500,
+   "code": "MAC",
+   "figure_smiles": "CC(=O)c1ccc(C)cc1",
+   "figure_structure_candidates": [
+    8500
+   ],
+   "name_query": "4-methyl acetophenone",
+   "names_tried": [
+    "4-methyl acetophenone",
+    "4'-methylacetophenone",
+    "4-methylacetophenone"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "N-amyl acetate": {
+   "candidates": [
+    12348
+   ],
+   "cid": 12348,
+   "code": "AA",
+   "figure_smiles": "CCCCCOC(C)=O",
+   "figure_structure_candidates": [
+    12348
+   ],
+   "name_query": "N-amyl acetate",
+   "names_tried": [
+    "N-amyl acetate",
+    "n-amyl acetate",
+    "amyl acetate",
+    "pentyl acetate"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "acetophenone": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "code": "AC",
+   "figure_smiles": "CC(=O)c1ccccc1",
+   "figure_structure_candidates": [
+    7410
+   ],
+   "name_query": "acetophenone",
+   "names_tried": [
+    "acetophenone"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "benzaldehyde": {
+   "candidates": [
+    240
+   ],
+   "cid": 240,
+   "code": "BA",
+   "figure_smiles": "O=Cc1ccccc1",
+   "figure_structure_candidates": [
+    240
+   ],
+   "name_query": "benzaldehyde",
+   "names_tried": [
+    "benzaldehyde"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "benzyl acetate": {
+   "candidates": [
+    8785
+   ],
+   "cid": 8785,
+   "code": "BeA",
+   "figure_smiles": "CC(=O)OCc1ccccc1",
+   "figure_structure_candidates": [
+    8785
+   ],
+   "name_query": "benzyl acetate",
+   "names_tried": [
+    "benzyl acetate"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "cyclohexanone": {
+   "candidates": [
+    7967
+   ],
+   "cid": 7967,
+   "code": "CH",
+   "figure_smiles": "O=C1CCCCC1",
+   "figure_structure_candidates": [
+    7967
+   ],
+   "name_query": "cyclohexanone",
+   "names_tried": [
+    "cyclohexanone"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "ethyl vanillin": {
+   "candidates": [
+    8467
+   ],
+   "cid": 8467,
+   "code": "EV",
+   "figure_smiles": null,
+   "figure_structure_candidates": null,
+   "name_query": "ethyl vanillin",
+   "names_tried": [
+    "ethyl vanillin"
+   ],
+   "via": "name"
+  },
+  "eugenol": {
+   "candidates": [
+    3314
+   ],
+   "cid": 3314,
+   "code": "EG",
+   "figure_smiles": "C=CCc1ccc(O)c(OC)c1",
+   "figure_structure_candidates": [
+    3314
+   ],
+   "name_query": "eugenol",
+   "names_tried": [
+    "eugenol"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "eugenol acetate": {
+   "candidates": [
+    7136
+   ],
+   "cid": 7136,
+   "code": "EGA",
+   "figure_smiles": "C=CCc1ccc(OC(C)=O)c(OC)c1",
+   "figure_structure_candidates": [
+    7136
+   ],
+   "name_query": "eugenol acetate",
+   "names_tried": [
+    "eugenol acetate",
+    "eugenyl acetate"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "guaiacol": {
+   "candidates": [
+    460
+   ],
+   "cid": 460,
+   "code": "GU",
+   "figure_smiles": null,
+   "figure_structure_candidates": null,
+   "name_query": "guaiacol",
+   "names_tried": [
+    "guaiacol"
+   ],
+   "via": "name"
+  },
+  "heptanal": {
+   "candidates": [
+    8130
+   ],
+   "cid": 8130,
+   "code": "HP",
+   "figure_smiles": "CCCCCCC=O",
+   "figure_structure_candidates": [
+    8130
+   ],
+   "name_query": "heptanal",
+   "names_tried": [
+    "heptanal"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "menthone": {
+   "candidates": [
+    26447
+   ],
+   "cid": 6986,
+   "code": "ME",
+   "figure_smiles": "CC(C)C1CCC(C)CC1=O",
+   "figure_structure_candidates": [
+    6986
+   ],
+   "name_query": "menthone",
+   "names_tried": [
+    "menthone"
+   ],
+   "note": "name 'menthone' gives [26447]; figure structure gives [6986]; structure used",
+   "via": "smiles_from_figure"
+  },
+  "methyl benzoate": {
+   "candidates": [
+    7150
+   ],
+   "cid": 7150,
+   "code": "MB",
+   "figure_smiles": "COC(=O)c1ccccc1",
+   "figure_structure_candidates": [
+    7150
+   ],
+   "name_query": "methyl benzoate",
+   "names_tried": [
+    "methyl benzoate"
+   ],
+   "via": "smiles_from_figure+name"
+  },
+  "methyl eugenol": {
+   "candidates": [
+    7127
+   ],
+   "cid": 7127,
+   "code": "MEG",
+   "figure_smiles": null,
+   "figure_structure_candidates": null,
+   "name_query": "methyl eugenol",
+   "names_tried": [
+    "methyl eugenol"
+   ],
+   "via": "name"
+  },
+  "methyl isoeugenol": {
+   "candidates": [
+    7128
+   ],
+   "cid": 7128,
+   "code": "MIEG",
+   "figure_smiles": null,
+   "figure_structure_candidates": null,
+   "name_query": "methyl isoeugenol",
+   "names_tried": [
+    "methyl isoeugenol"
+   ],
+   "via": "name"
+  },
+  "methyl salicylate": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "code": "MS",
+   "figure_smiles": null,
+   "figure_structure_candidates": null,
+   "name_query": "methyl salicylate",
+   "names_tried": [
+    "methyl salicylate"
+   ],
+   "via": "name"
+  },
+  "propiophenone": {
+   "candidates": [
+    7148
+   ],
+   "cid": 7148,
+   "code": "PP",
+   "figure_smiles": "CCC(=O)c1ccccc1",
+   "figure_structure_candidates": [
+    7148
+   ],
+   "name_query": "propiophenone",
+   "names_tried": [
+    "propiophenone"
+   ],
+   "via": "smiles_from_figure+name"
+  }
+ },
+ "properties": {
+  "12348": {
+   "CID": 12348,
+   "IUPACName": "pentyl acetate",
+   "IsomericSMILES": "CCCCCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "amyl acetate"
+  },
+  "240": {
+   "CID": 240,
+   "IUPACName": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O",
+   "MolecularWeight": 106.12,
+   "name": "benzaldehyde"
+  },
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "460": {
+   "CID": 460,
+   "IUPACName": "2-methoxyphenol",
+   "IsomericSMILES": "COC1=CC=CC=C1O",
+   "MolecularWeight": 124.14,
+   "name": "guaiacol"
+  },
+  "6986": {
+   "CID": 6986,
+   "IUPACName": "5-methyl-2-propan-2-ylcyclohexan-1-one",
+   "IsomericSMILES": "CC1CCC(C(=O)C1)C(C)C",
+   "MolecularWeight": 154.25,
+   "name": "p-menthan-3-one"
+  },
+  "7127": {
+   "CID": 7127,
+   "IUPACName": "1,2-dimethoxy-4-prop-2-enylbenzene",
+   "IsomericSMILES": "COC1=C(C=C(C=C1)CC=C)OC",
+   "MolecularWeight": 178.23,
+   "name": "methyl eugenol"
+  },
+  "7128": {
+   "CID": 7128,
+   "IUPACName": "1,2-dimethoxy-4-prop-1-enylbenzene",
+   "IsomericSMILES": "CC=CC1=CC(=C(C=C1)OC)OC",
+   "MolecularWeight": 178.23,
+   "name": "methyl isoeugenol"
+  },
+  "7136": {
+   "CID": 7136,
+   "IUPACName": "(2-methoxy-4-prop-2-enylphenyl) acetate",
+   "IsomericSMILES": "CC(=O)OC1=C(C=C(C=C1)CC=C)OC",
+   "MolecularWeight": 206.24,
+   "name": "eugenol acetate"
+  },
+  "7144": {
+   "CID": 7144,
+   "IUPACName": "2-methoxy-4-methylphenol",
+   "IsomericSMILES": "CC1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 138.17,
+   "name": "2-methoxy-4-methylphenol"
+  },
+  "7148": {
+   "CID": 7148,
+   "IUPACName": "1-phenylpropan-1-one",
+   "IsomericSMILES": "CCC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 134.18,
+   "name": "1-phenyl-1-propanone"
+  },
+  "7150": {
+   "CID": 7150,
+   "IUPACName": "methyl benzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 136.15,
+   "name": "methyl benzoate"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7967": {
+   "CID": 7967,
+   "IUPACName": "cyclohexanone",
+   "IsomericSMILES": "C1CCC(=O)CC1",
+   "MolecularWeight": 98.14,
+   "name": "cyclohexanone"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "8130": {
+   "CID": 8130,
+   "IUPACName": "heptanal",
+   "IsomericSMILES": "CCCCCCC=O",
+   "MolecularWeight": 114.19,
+   "name": "heptanal"
+  },
+  "8375": {
+   "CID": 8375,
+   "IUPACName": "1-(2-hydroxyphenyl)ethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 136.15,
+   "name": "2'-hydroxyacetophenone"
+  },
+  "8467": {
+   "CID": 8467,
+   "IUPACName": "3-ethoxy-4-hydroxybenzaldehyde",
+   "IsomericSMILES": "CCOC1=C(C=CC(=C1)C=O)O",
+   "MolecularWeight": 166.18,
+   "name": "3-ethoxy-4-hydroxybenzaldehyde"
+  },
+  "8500": {
+   "CID": 8500,
+   "IUPACName": "1-(4-methylphenyl)ethanone",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C(=O)C",
+   "MolecularWeight": 134.18,
+   "name": "4'-methylacetophenone"
+  },
+  "8785": {
+   "CID": 8785,
+   "IUPACName": "benzyl acetate",
+   "IsomericSMILES": "CC(=O)OCC1=CC=CC=C1",
+   "MolecularWeight": 150.18,
+   "name": "benzyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "rejected_candidate_properties": {
+  "26447": {
+   "CID": 26447,
+   "IUPACName": "trans-(2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-one",
+   "IsomericSMILES": "C[C@@H]1CC[C@H](C(=O)C1)C(C)C",
+   "MolecularWeight": 154.25,
+   "name": "menthone"
+  },
+  "68490": {
+   "CID": 68490,
+   "IUPACName": "2-hydroxy-1-phenylethanone",
+   "IsomericSMILES": "C1=CC=C(C=C1)C(=O)CO",
+   "MolecularWeight": 136.15,
+   "name": "alpha-hydroxyacetophenone"
+  }
+ },
+ "resolver": "pubchem_bulk"
+}

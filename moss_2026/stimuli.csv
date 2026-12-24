@@ -1,0 +1,13 @@
+Stimulus,CID,name,concentration_pct_v_v,solvent,name_in_moss2026_methods,note
+"1,4-cineole",10106,"1,4-cineole",10.0,mineral oil,cineole (key resources: Sigma C80601),"label conflict between sources, see manifest extra"
+2-ethylphenol,6997,2-ethylphenol,10.0,mineral oil,2-ethylpyrazine (key resources: Sigma E85007),"label conflict between sources, see manifest extra"
+2-methylpyrazine,7976,2-methylpyrazine,10.0,mineral oil,2-methylpyrazine,
+acetophenone,7410,acetophenone,10.0,mineral oil,acetophenone,
+allyl sulfide,11617,allyl sulfide,10.0,mineral oil,allyl sulfide,
+anisaldehyde,31244,anisaldehyde,10.0,mineral oil,isoamyl acetate (key resources: Sigma W205508),"label conflict between sources, see manifest extra"
+anisole,7519,anisole,10.0,mineral oil,anisole,
+eugenol,3314,eugenol,10.0,mineral oil,eugenol,
+isoeugenol,853433,isoeugenol,10.0,mineral oil,isoeugenol,
+methyl salicylate,4133,methyl salicylate,10.0,mineral oil,methyl salicylate,
+mineral oil,,mineral oil,,,mineral oil,solvent control; random protocol only
+trans-cinnamaldehyde,637511,trans-cinnamaldehyde,10.0,mineral oil,trans-cinnamaldehyde,

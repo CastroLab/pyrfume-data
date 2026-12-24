@@ -1,0 +1,294 @@
+{
+ "1Hexa": {
+  "cid": 8103,
+  "reason": "source_cid confirmed by cas+smiles+name:1-hexanol+name:hexan-1-ol"
+ },
+ "1Octa": {
+  "cid": 957,
+  "reason": "source_cid confirmed by cas+smiles+name:1-octanol+name:octan-1-ol"
+ },
+ "1Unde": {
+  "cid": 8184,
+  "reason": "source_cid confirmed by cas+smiles+name:1-undecanol+name:undecan-1-ol"
+ },
+ "2Nona": {
+  "cid": 13187,
+  "reason": "source_cid confirmed by cas+smiles+name:2-nonanone+name:nonan-2-one"
+ },
+ "2Penta": {
+  "cid": 22386,
+  "reason": "source_cid confirmed by cas+smiles+name:2-pentanol+name:pentan-2-ol"
+ },
+ "2Propa": {
+  "cid": 3776,
+  "reason": "source_cid confirmed by cas+smiles+name:2-propanol+name:propan-2-ol"
+ },
+ "3Hexa": {
+  "cid": 12178,
+  "reason": "source_cid confirmed by cas+smiles+name:3-hexanol+name:hexan-3-ol"
+ },
+ "3Hexphen": {
+  "cid": 5367698,
+  "reason": "source_cid confirmed by cas+smiles+name:[(Z)-hex-3-enyl] 2-phenylacetate+name:cis-3-hexenyl phenylacetate"
+ },
+ "4Carvo": {
+  "cid": 11230,
+  "reason": "source_cid confirmed by cas+smiles+name:4-methyl-1-propan-2-ylcyclohex-3-en-1-ol"
+ },
+ "Acepyr": {
+  "cid": 14286,
+  "reason": "source_cid confirmed by cas+smiles+name:1-pyridin-2-ylethanone+name:2-acetylpyridine"
+ },
+ "Aceto": {
+  "cid": 7410,
+  "reason": "source_cid confirmed by cas+smiles+name:1-phenylethanone+name:acetophenone"
+ },
+ "Allycap": {
+  "cid": 10886,
+  "reason": "source_cid confirmed by cas+smiles+name:amyl caproate+name:pentyl hexanoate"
+ },
+ "Amino": {
+  "cid": 11086,
+  "reason": "source_cid confirmed by cas+smiles+name:1-(2-aminophenyl)ethanone+name:2'-aminoacetophenone"
+ },
+ "Amybut": {
+  "cid": 10890,
+  "reason": "source_cid confirmed by cas+smiles+name:amyl butyrate+name:pentyl butanoate"
+ },
+ "Anisa": {
+  "cid": 31244,
+  "reason": "source_cid confirmed by cas+smiles+name:4-methoxybenzaldehyde+name:p-anisaldehyde"
+ },
+ "Anisol": {
+  "cid": 7519,
+  "reason": "source_cid confirmed by cas+smiles+name:anisole"
+ },
+ "Benzal": {
+  "cid": 240,
+  "reason": "source_cid confirmed by cas+smiles+name:benzaldehyde"
+ },
+ "Benzprop": {
+  "cid": 31219,
+  "reason": "source_cid confirmed by cas+smiles+name:benzyl propanoate+name:benzyl propionate"
+ },
+ "Benzyl": {
+  "cid": 8785,
+  "reason": "source_cid confirmed by cas+smiles+name:benzyl acetate"
+ },
+ "Butald": {
+  "cid": 261,
+  "reason": "source_cid confirmed by cas+smiles+name:butanal+name:butyraldehyde"
+ },
+ "Capron": {
+  "cid": 8892,
+  "reason": "source_cid confirmed by cas+smiles+name:caproic acid+name:hexanoic acid"
+ },
+ "Carvon": {
+  "cid": 439570,
+  "reason": "source_cid confirmed by cas+smiles+name:(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one+name:(R)-(-)-carvone"
+ },
+ "Citral": {
+  "cid": 7794,
+  "reason": "source_cid confirmed by cas+name:3,7-dimethyloct-6-enal+name:citronellal"
+ },
+ "Citro": {
+  "cid": 8842,
+  "reason": "source_cid confirmed by cas+name:3,7-dimethyloct-6-en-1-ol"
+ },
+ "Cumin": {
+  "cid": 326,
+  "reason": "source_cid confirmed by cas+smiles+name:4-propan-2-ylbenzaldehyde+name:cuminaldehyde"
+ },
+ "Decalact": {
+  "cid": 520296,
+  "reason": "source_cid confirmed by cas+smiles+name:6-nonyloxan-2-one+name:delta-tetradecalactone"
+ },
+ "Decan": {
+  "cid": 12813,
+  "reason": "source_cid confirmed by cas+smiles+name:4-decanolide+name:5-hexyloxolan-2-one"
+ },
+ "Decen": {
+  "cid": 5363233,
+  "reason": "source_cid confirmed by cas+smiles+name:(E)-dec-3-en-2-one+name:3-decen-2-one"
+ },
+ "Dibenzy": {
+  "cid": 7657,
+  "reason": "source_cid confirmed by cas+smiles+name:dibenzyl ether+name:phenylmethoxymethylbenzene"
+ },
+ "Dihydro": {
+  "cid": 660,
+  "reason": "source_cid confirmed by cas+smiles+name:3,4-dihydrochromen-2-one+name:dihydrocoumarin"
+ },
+ "Dimethoxy": {
+  "cid": 9025,
+  "reason": "source_cid confirmed by cas+smiles+name:1,3-dimethoxybenzene+name:m-dimethoxybenzene"
+ },
+ "Diphenpro": {
+  "cid": 7593,
+  "reason": "source_cid confirmed by cas+smiles+name:1,3-diphenylpropan-2-one+name:dibenzyl ketone"
+ },
+ "E2Hex": {
+  "cid": 2733294,
+  "reason": "cas+smiles agree on 2733294; source CID 17243 not confirmed by any identifier"
+ },
+ "Ethoxy": {
+  "cid": 24834,
+  "reason": "source_cid confirmed by cas+smiles+name:4-ethoxybenzaldehyde+name:p-ethoxybenzaldehyde"
+ },
+ "Ethprop": {
+  "cid": 7749,
+  "reason": "source_cid confirmed by cas+smiles+name:ethyl propanoate+name:ethyl propionate"
+ },
+ "Ethsorb": {
+  "cid": 1550470,
+  "reason": "source_cid confirmed by cas+smiles+name:ethyl (2E,4E)-hexa-2,4-dienoate+name:ethyl sorbate"
+ },
+ "Ethval": {
+  "cid": 10882,
+  "reason": "source_cid confirmed by cas+smiles+name:ethyl pentanoate+name:ethyl valerate"
+ },
+ "Ethylfuroat": {
+  "cid": 11980,
+  "reason": "source_cid confirmed by cas+smiles+name:ethyl 2-furoate+name:ethyl furan-2-carboxylate"
+ },
+ "Euca": {
+  "cid": 2758,
+  "reason": "source_cid confirmed by cas+smiles+name:1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane+name:eucalyptol"
+ },
+ "Euge": {
+  "cid": 3314,
+  "reason": "source_cid confirmed by cas+smiles+name:2-methoxy-4-prop-2-enylphenol+name:eugenol"
+ },
+ "Fench": {
+  "cid": 1201521,
+  "reason": "source_cid confirmed by cas+smiles+name:(1S)-(+)-fenchone+name:(1S,4R)-1,3,3-trimethylbicyclo[2.2.1]heptan-2-one"
+ },
+ "GUA": {
+  "cid": 460,
+  "reason": "source_cid confirmed by cas+smiles+name:2-methoxyphenol+name:o-methoxyphenol"
+ },
+ "Gera": {
+  "cid": 637566,
+  "reason": "source_cid confirmed by cas+smiles+name:(2E)-3,7-dimethylocta-2,6-dien-1-ol+name:geraniol"
+ },
+ "Guaphen": {
+  "cid": 61331,
+  "reason": "source_cid confirmed by cas+smiles+name:(2-methoxyphenyl) 2-phenylacetate+name:guaiacyl phenylacetate"
+ },
+ "Heptanal": {
+  "cid": 8130,
+  "reason": "source_cid confirmed by cas+smiles+name:heptanal"
+ },
+ "Heptanol": {
+  "cid": 8129,
+  "reason": "source_cid confirmed by cas+smiles+name:heptan-1-ol+name:heptyl alcohol"
+ },
+ "Hexameth": {
+  "cid": 89440,
+  "reason": "source_cid confirmed by cas+smiles+name:1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone+name:tonalide"
+ },
+ "Hydrohex": {
+  "cid": 61293,
+  "reason": "source_cid confirmed by cas+smiles+name:ethyl 3-hydroxyhexanoate"
+ },
+ "Isobut": {
+  "cid": 6561,
+  "reason": "source_cid confirmed by cas+smiles+name:2-methylpropanal+name:isobutyraldehyde"
+ },
+ "Isocinna": {
+  "cid": 778574,
+  "reason": "source_cid confirmed by cas+smiles+name:2-methylpropyl (E)-3-phenylprop-2-enoate+name:isobutyl cinnamate"
+ },
+ "Isoeuge": {
+  "cid": 637776,
+  "reason": "source_cid confirmed by cas+smiles+name:1,2-dimethoxy-4-[(E)-prop-1-enyl]benzene"
+ },
+ "Isometh": {
+  "cid": 14104,
+  "reason": "source_cid confirmed by cas+smiles+name:2-isopropyl-5-methylanisole+name:2-methoxy-4-methyl-1-propan-2-ylbenzene"
+ },
+ "Jasmon": {
+  "cid": 62378,
+  "reason": "source_cid confirmed by cas+smiles+name:3-methyl-2-pentylcyclopent-2-en-1-one+name:dihydrojasmone"
+ },
+ "Maltol": {
+  "cid": 8369,
+  "reason": "source_cid confirmed by cas+smiles+name:3-hydroxy-2-methylpyran-4-one+name:maltol"
+ },
+ "Menthiso": {
+  "cid": 565690,
+  "reason": "source_cid confirmed by cas+name:(5-methyl-2-propan-2-ylcyclohexyl) 3-methylbutanoate"
+ },
+ "Methamin": {
+  "cid": 8635,
+  "reason": "source_cid confirmed by cas+smiles+name:methyl 2-aminobenzoate+name:methyl anthranilate"
+ },
+ "Methyl": {
+  "cid": 4133,
+  "reason": "source_cid confirmed by cas+smiles+name:methyl 2-hydroxybenzoate+name:methyl salicylate"
+ },
+ "Nonyla": {
+  "cid": 8918,
+  "reason": "source_cid confirmed by cas+smiles+name:nonyl acetate"
+ },
+ "Octenol": {
+  "cid": 18827,
+  "reason": "source_cid confirmed by cas+smiles+name:oct-1-en-3-ol"
+ },
+ "OmePenta": {
+  "cid": 235414,
+  "reason": "source_cid confirmed by cas+smiles+name:cyclopentadecanolide+name:oxacyclohexadecan-2-one"
+ },
+ "PEA": {
+  "cid": 6054,
+  "reason": "source_cid confirmed by cas+smiles+name:2-phenylethanol"
+ },
+ "Phenbenz": {
+  "cid": 7194,
+  "reason": "source_cid confirmed by cas+smiles+name:2-phenylethyl benzoate"
+ },
+ "Phenethyl": {
+  "cid": 7601,
+  "reason": "source_cid confirmed by cas+smiles+name:2-phenylethyl 2-phenylacetate+name:phenethyl phenylacetate"
+ },
+ "Propbut": {
+  "cid": 7770,
+  "reason": "source_cid confirmed by cas+smiles+name:propyl butanoate+name:propyl butyrate"
+ },
+ "Pyrazin": {
+  "cid": 26331,
+  "reason": "source_cid confirmed by cas+smiles+name:2-ethylpyrazine"
+ },
+ "Rcamph": {
+  "cid": 159055,
+  "reason": "source_cid confirmed by cas+name:(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one+name:(R)-(+)-camphor"
+ },
+ "Rlina": {
+  "cid": 443158,
+  "reason": "source_cid confirmed by cas+smiles+name:(3R)-3,7-dimethylocta-1,6-dien-3-ol+name:(R)-(-)-Linalool"
+ },
+ "Scitron": {
+  "cid": 7793,
+  "reason": "source_cid confirmed by cas+smiles+name:(3S)-3,7-dimethyloct-6-en-1-ol+name:(S)-(-)-beta-citronellol"
+ },
+ "Tolual": {
+  "cid": 10722,
+  "reason": "source_cid confirmed by cas+smiles+name:2-methylbenzaldehyde+name:o-tolualdehyde"
+ },
+ "Tolyl": {
+  "cid": 8797,
+  "reason": "source_cid confirmed by cas+smiles+name:(4-methylphenyl) acetate+name:p-tolyl acetate"
+ },
+ "Tribut": {
+  "cid": 6050,
+  "reason": "source_cid confirmed by cas+smiles+name:2,3-di(butanoyloxy)propyl butanoate+name:tributyrin"
+ },
+ "Triver": {
+  "cid": 93375,
+  "reason": "source_cid confirmed by name:2,4-dimethylcyclohex-3-ene-1-carbaldehyde"
+ },
+ "Vanillon": {
+  "cid": 2214,
+  "reason": "source_cid confirmed by cas+smiles+name:1-(4-hydroxy-3-methoxyphenyl)ethanone+name:acetovanillone"
+ }
+}

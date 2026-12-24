@@ -36,7 +36,7 @@ try:
 except ImportError:
     Chem = None
 
-VALIDATOR_VERSION = "1.1"
+VALIDATOR_VERSION = "1.2"
 csv.field_size_limit(sys.maxsize)
 
 TAGS = {
@@ -424,6 +424,17 @@ def check_link_only(adir: Path, man: dict, rep: Report):
             rep.err("link_only_raw", f"[raw] {name!r} must be an inline table with url (and sha256, size_bytes)")
         elif not re.fullmatch(r"[0-9a-f]{64}", str(ent.get("sha256", ""))):
             rep.warn("link_only_sha", f"[raw] {name!r} has no sha256 (allowed only if the source is gated; say so in extra)")
+    outs = man.get("outputs")
+    if not isinstance(outs, dict) or not outs:
+        rep.err("link_only_outputs", "link_only archive needs an [outputs] table: built file name = description")
+    else:
+        for name, desc in outs.items():
+            if not isinstance(desc, str) or not desc.strip():
+                rep.err("link_only_outputs", f"[outputs] {name!r} needs a non-empty description string")
+            if not re.fullmatch(r"(molecules|stimuli|subjects|mixtures|(behavior|physiology)(_\d+)?|[a-z0-9_]+)\.csv", name):
+                rep.err("link_only_outputs", f"[outputs] {name!r} must be a lowercase .csv table name")
+    if man.get("processed"):
+        rep.err("link_only_processed", "link_only archive must not have [processed]; list built tables under [outputs]")
     if not (adir / "main.py").exists():
         rep.err("link_only_main", "link_only archive needs main.py that builds the standard tables locally")
     if not str((man.get("source") or {}).get("terms", "")).strip():

@@ -1,0 +1,53 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+176,60.05,CC(=O)O,acetic acid,acetic acid
+240,106.12,C1=CC=C(C=C1)C=O,benzaldehyde,benzaldehyde
+262,90.12,CC(C(C)O)O,"butane-2,3-diol","2,3-butanediol"
+264,88.11,CCCC(=O)O,butanoic acid,butyric acid
+311,192.12,C(C(=O)O)C(CC(=O)O)(C(=O)O)O,"2-hydroxypropane-1,2,3-tricarboxylic acid",citric acid
+335,108.14,CC1=CC=CC=C1O,2-methylphenol,o-cresol
+379,144.21,CCCCCCCC(=O)O,octanoic acid,octanoic acid
+798,117.15,C1=CC=C2C(=C1)C=CN2,1H-indole,indole
+957,130.23,CCCCCCCCO,octan-1-ol,1-octanol
+2519,194.19,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,"1,3,7-trimethylpurine-2,6-dione",caffeine
+3314,164.2,COC1=C(C=CC(=C1)CC=C)O,2-methoxy-4-prop-2-enylphenol,eugenol
+4284,191.27,CCN(CC)C(=O)C1=CC=CC(=C1)C,"N,N-diethyl-3-methylbenzamide",diethyltoluamide
+5793,180.16,C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O,"(3R,4S,5S,6R)-6-(hydroxymethyl)oxane-2,3,4,5-tetrol",d-glucopyranose
+5988,342.3,C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O,"(2R,3R,4S,5S,6R)-2-[(2S,3S,4S,5R)-3,4-dihydroxy-2,5-bis(hydroxymethyl)oxolan-2-yl]oxy-6-(hydroxymethyl)oxane-3,4,5-triol",sucrose
+6184,100.16,CCCCCC=O,hexanal,hexanal
+6276,88.15,CCCCCO,pentan-1-ol,1-pentanol
+6549,154.25,CC(=CCCC(C)(C=C)O)C,"3,7-dimethylocta-1,6-dien-3-ol",linalool
+6920,126.18,CC(=O)C1=CC=CS1,1-thiophen-2-ylethanone,2-acetylthiophene
+6997,122.17,CCC1=CC=CC=C1O,2-ethylphenol,2-ethylphenol
+7150,136.15,COC(=O)C1=CC=CC=C1,methyl benzoate,methyl benzoate
+7410,120.15,CC(=O)C1=CC=CC=C1,1-phenylethanone,acetophenone
+7762,116.16,CCCC(=O)OCC,ethyl butanoate,ethyl butyrate
+7765,118.18,CCOC(C)OCC,"1,1-diethoxyethane",acetal
+7824,130.19,CCCCCC(=O)OC,methyl hexanoate,methyl hexanoate
+7997,102.13,CCCOC(=O)C,propyl acetate,propyl acetate
+8038,116.16,CC(C)COC(=O)C,2-methylpropyl acetate,isobutyl acetate
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8094,130.19,CCCCCCC(=O)O,heptanoic acid,heptanoic acid
+8103,102.18,CCCCCCO,hexan-1-ol,1-hexanol
+8139,214.35,CCCCCCCCCCCC(=O)OC,methyl dodecanoate,methyl laurate
+8163,170.3,CCCCCCCCCC(=O)C,undecan-2-one,2-undecanone
+8175,156.27,CCCCCCCCCC=O,decanal,decanal
+8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
+8892,116.16,CCCCCC(=O)O,hexanoic acid,hexanoic acid
+9256,85.13,C1=CSC=N1,"1,3-thiazole",thiazole
+9862,126.2,CC(=CCCC(=O)C)C,6-methylhept-5-en-2-one,6-methyl-5-hepten-2-one
+11527,130.23,CCCCCC(CC)O,octan-3-ol,3-octanol
+14489,128.17,CC(=CCOC(=O)C)C,3-methylbut-2-enyl acetate,prenyl acetate
+19518,446.59,CC[N+](CC)(CC1=CC=CC=C1)CC(=O)NC2=C(C=CC=C2C)C.C1=CC=C(C=C1)C(=O)[O-],"benzyl-[2-(2,6-dimethylanilino)-2-oxoethyl]-diethylazanium benzoate",denatonium benzoate
+31231,164.2,CC(=O)CC1=CC=C(C=C1)OC,1-(4-methoxyphenyl)propan-2-one,4-methoxyphenylacetone
+31242,122.17,CCC1=CC=C(C=C1)O,4-ethylphenol,4-ethylphenol
+31265,144.21,CCCCCC(=O)OCC,ethyl hexanoate,ethyl hexanoate
+31272,116.16,CCCCOC(=O)C,butyl acetate,butyl acetate
+61653,127.21,CC1=C(SC(=N1)C)C,"2,4,5-trimethyl-1,3-thiazole","2,4,5-trimethylthiazole"
+82227,136.24,CC1=CC[C@@H]2C[C@H]1C2(C)C,"(1R,5R)-2,6,6-trimethylbicyclo[3.1.1]hept-2-ene",(+)-alpha-pinene
+107689,90.08,C[C@@H](C(=O)O)O,(2S)-2-hydroxypropanoic acid,l-lactic acid
+439195,150.13,C1[C@@H]([C@@H]([C@H](C(O1)O)O)O)O,"(3R,4S,5S)-oxane-2,3,4,5-tetrol",l-arabinopyranose
+440917,136.24,CC1=CC[C@@H](CC1)C(=C)C,(4R)-1-methyl-4-prop-1-en-2-ylcyclohexene,d-limonene
+1319135,367.48,CCC1=CC=C(C=C1)NC(=O)CSC2=NN=C(N2CC)C3=CN=CC=C3,"N-(4-ethylphenyl)-2-[(4-ethyl-5-pyridin-3-yl-1,2,4-triazol-3-yl)sulfanyl]acetamide",vuaa1
+5284503,100.16,CC/C=C/CCO,(E)-hex-3-en-1-ol,trans-3-hexen-1-ol
+5367745,142.2,C/C=C(\C)/C(=O)OC(C)C,propan-2-yl (E)-2-methylbut-2-enoate,isopropyl tiglate
+87090819,188.13,C(CC(=O)O)[C@@H](C(=O)O)N.O.[Na],,sodium glutamate monohydrate

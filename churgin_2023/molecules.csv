@@ -1,0 +1,12 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+263,74.12,CCCCO,butan-1-ol,1-butanol
+702,46.07,CCO,ethanol,ethanol
+6276,88.15,CCCCCO,pentan-1-ol,1-pentanol
+7344,118.13,CCOC(=O)C(C)O,ethyl 2-hydroxypropanoate,ethyl lactate
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8103,102.18,CCCCCCO,hexan-1-ol,1-hexanol
+8908,144.21,CCCCCCOC(=O)C,hexyl acetate,hexyl acetate
+11524,114.19,CC1CCC(CC1)O,4-methylcyclohexan-1-ol,4-methylcyclohexanol
+11527,130.23,CCCCCC(CC)O,octan-3-ol,3-octanol
+12348,130.19,CCCCCOC(=O)C,pentyl acetate,amyl acetate
+1549026,196.29,CC(=CCC/C(=C/COC(=O)C)/C)C,"[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",geranyl acetate
