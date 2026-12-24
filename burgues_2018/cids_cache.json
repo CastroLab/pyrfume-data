@@ -1,0 +1,31 @@
+{
+ "cas_crosscheck": {
+  "carbon monoxide": {
+   "agrees": true,
+   "candidates": [
+    281
+   ],
+   "cas": "630-08-0"
+  }
+ },
+ "lookups": {
+  "carbon monoxide": {
+   "candidates": [
+    281
+   ],
+   "cid": 281,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "281": {
+   "CID": 281,
+   "IUPACName": "carbon monoxide",
+   "IsomericSMILES": "[C-]#[O+]",
+   "MolecularWeight": 28.01,
+   "name": "carbon monoxide"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

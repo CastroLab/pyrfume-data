@@ -1,0 +1,11 @@
+Stimulus,CID,name,concentration_ppm,solvent,is_blank
+1,,"synthetic air (blank, 0 ppm carbon monoxide)",0.0,humid synthetic air,True
+2,281,carbon monoxide,2.22,humid synthetic air,False
+3,281,carbon monoxide,4.44,humid synthetic air,False
+4,281,carbon monoxide,6.67,humid synthetic air,False
+5,281,carbon monoxide,8.89,humid synthetic air,False
+6,281,carbon monoxide,11.11,humid synthetic air,False
+7,281,carbon monoxide,13.33,humid synthetic air,False
+8,281,carbon monoxide,15.56,humid synthetic air,False
+9,281,carbon monoxide,17.78,humid synthetic air,False
+10,281,carbon monoxide,20.0,humid synthetic air,False
