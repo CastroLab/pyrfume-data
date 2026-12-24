@@ -1,0 +1,79 @@
+Stimulus,CID,name,abbreviation,phase,concentration_uM,dilution_log10_v_v,solvent,sat_vapor_ppm_undiluted
+2H_liq_100uM_cd293,8051,2-heptanone,2H,liquid,100.0,,cd293,
+2H_liq_10uM_cd293,8051,2-heptanone,2H,liquid,10.0,,cd293,
+2H_liq_1uM_cd293,8051,2-heptanone,2H,liquid,1.0,,cd293,
+2H_liq_50uM_hbss,8051,2-heptanone,2H,liquid,50.0,,hbss,
+2H_vap_1e-2,8051,2-heptanone,2H,vapor,,-2,mineral oil,5066.0
+2H_vap_1e-4,8051,2-heptanone,2H,vapor,,-4,mineral oil,5066.0
+2H_vap_1e-6,8051,2-heptanone,2H,vapor,,-6,mineral oil,5066.0
+2H_vap_1e-8,8051,2-heptanone,2H,vapor,,-8,mineral oil,5066.0
+2H_vap_1e0,8051,2-heptanone,2H,vapor,,0,,5066.0
+AA_liq_100uM_cd293,12348,N-amyl acetate,AA,liquid,100.0,,cd293,
+AA_liq_10uM_cd293,12348,N-amyl acetate,AA,liquid,10.0,,cd293,
+AA_liq_1uM_cd293,12348,N-amyl acetate,AA,liquid,1.0,,cd293,
+AA_liq_50uM_hbss,12348,N-amyl acetate,AA,liquid,50.0,,hbss,
+AA_vap_1e-2,12348,N-amyl acetate,AA,vapor,,-2,mineral oil,4605.0
+AA_vap_1e-4,12348,N-amyl acetate,AA,vapor,,-4,mineral oil,4605.0
+AA_vap_1e-6,12348,N-amyl acetate,AA,vapor,,-6,mineral oil,4605.0
+AA_vap_1e-8,12348,N-amyl acetate,AA,vapor,,-8,mineral oil,4605.0
+AA_vap_1e0,12348,N-amyl acetate,AA,vapor,,0,,4605.0
+AC_liq_100uM_cd293,7410,acetophenone,AC,liquid,100.0,,cd293,
+AC_liq_10uM_cd293,7410,acetophenone,AC,liquid,10.0,,cd293,
+AC_liq_1uM_cd293,7410,acetophenone,AC,liquid,1.0,,cd293,
+AC_liq_50uM_hbss,7410,acetophenone,AC,liquid,50.0,,hbss,
+AC_vap_1e-2,7410,acetophenone,AC,vapor,,-2,mineral oil,522.0
+AC_vap_1e-4,7410,acetophenone,AC,vapor,,-4,mineral oil,522.0
+AC_vap_1e-6,7410,acetophenone,AC,vapor,,-6,mineral oil,522.0
+AC_vap_1e-8,7410,acetophenone,AC,vapor,,-8,mineral oil,522.0
+AC_vap_1e0,7410,acetophenone,AC,vapor,,0,,522.0
+BA_vap_1e-2,240,benzaldehyde,BA,vapor,,-2,mineral oil,
+BeA_vap_1e-2,8785,benzyl acetate,BeA,vapor,,-2,mineral oil,
+CH_liq_100uM_cd293,7967,cyclohexanone,CH,liquid,100.0,,cd293,
+CH_liq_10uM_cd293,7967,cyclohexanone,CH,liquid,10.0,,cd293,
+CH_liq_1uM_cd293,7967,cyclohexanone,CH,liquid,1.0,,cd293,
+CH_liq_50uM_hbss,7967,cyclohexanone,CH,liquid,50.0,,hbss,
+CH_vap_1e-2,7967,cyclohexanone,CH,vapor,,-2,mineral oil,6579.0
+CH_vap_1e-4,7967,cyclohexanone,CH,vapor,,-4,mineral oil,6579.0
+CH_vap_1e-6,7967,cyclohexanone,CH,vapor,,-6,mineral oil,6579.0
+CH_vap_1e-8,7967,cyclohexanone,CH,vapor,,-8,mineral oil,6579.0
+CH_vap_1e0,7967,cyclohexanone,CH,vapor,,0,,6579.0
+EGA_vap_1e-2,7136,eugenol acetate,EGA,vapor,,-2,mineral oil,
+EG_liq_100uM_cd293,3314,eugenol,EG,liquid,100.0,,cd293,
+EG_liq_10uM_cd293,3314,eugenol,EG,liquid,10.0,,cd293,
+EG_liq_1uM_cd293,3314,eugenol,EG,liquid,1.0,,cd293,
+EG_liq_50uM_hbss,3314,eugenol,EG,liquid,50.0,,hbss,
+EG_vap_1e-2,3314,eugenol,EG,vapor,,-2,mineral oil,29.1
+EG_vap_1e-4,3314,eugenol,EG,vapor,,-4,mineral oil,29.1
+EG_vap_1e-6,3314,eugenol,EG,vapor,,-6,mineral oil,29.1
+EG_vap_1e-8,3314,eugenol,EG,vapor,,-8,mineral oil,29.1
+EG_vap_1e0,3314,eugenol,EG,vapor,,0,,29.1
+EV_vap_1e-2,8467,ethyl vanillin,EV,vapor,,-2,mineral oil,
+GU_vap_1e-2,460,guaiacol,GU,vapor,,-2,mineral oil,
+HAC_vap_1e-2,8375,2-hydroxy acetophenone,HAC,vapor,,-2,mineral oil,
+HP_liq_100uM_cd293,8130,heptanal,HP,liquid,100.0,,cd293,
+HP_liq_10uM_cd293,8130,heptanal,HP,liquid,10.0,,cd293,
+HP_liq_1uM_cd293,8130,heptanal,HP,liquid,1.0,,cd293,
+HP_liq_50uM_hbss,8130,heptanal,HP,liquid,50.0,,hbss,
+HP_vap_1e-2,8130,heptanal,HP,vapor,,-2,mineral oil,4631.0
+HP_vap_1e-4,8130,heptanal,HP,vapor,,-4,mineral oil,4631.0
+HP_vap_1e-6,8130,heptanal,HP,vapor,,-6,mineral oil,4631.0
+HP_vap_1e-8,8130,heptanal,HP,vapor,,-8,mineral oil,4631.0
+HP_vap_1e0,8130,heptanal,HP,vapor,,0,,4631.0
+MAC_vap_1e-2,8500,4-methyl acetophenone,MAC,vapor,,-2,mineral oil,
+MB_liq_100uM_cd293,7150,methyl benzoate,MB,liquid,100.0,,cd293,
+MB_liq_10uM_cd293,7150,methyl benzoate,MB,liquid,10.0,,cd293,
+MB_liq_1uM_cd293,7150,methyl benzoate,MB,liquid,1.0,,cd293,
+MB_liq_50uM_hbss,7150,methyl benzoate,MB,liquid,50.0,,hbss,
+MB_vap_1e-2,7150,methyl benzoate,MB,vapor,,-2,mineral oil,500.0
+MB_vap_1e-4,7150,methyl benzoate,MB,vapor,,-4,mineral oil,500.0
+MB_vap_1e-6,7150,methyl benzoate,MB,vapor,,-6,mineral oil,500.0
+MB_vap_1e-8,7150,methyl benzoate,MB,vapor,,-8,mineral oil,500.0
+MB_vap_1e0,7150,methyl benzoate,MB,vapor,,0,,500.0
+MEG_vap_1e-2,7127,methyl eugenol,MEG,vapor,,-2,mineral oil,
+ME_vap_1e-2,6986,menthone,ME,vapor,,-2,mineral oil,
+MIEG_vap_1e-2,7128,methyl isoeugenol,MIEG,vapor,,-2,mineral oil,
+MMP_vap_1e-2,7144,2-methoxy-4-methyl phenol,MMP,vapor,,-2,mineral oil,
+MS_vap_1e-2,4133,methyl salicylate,MS,vapor,,-2,mineral oil,
+PP_vap_1e-2,7148,propiophenone,PP,vapor,,-2,mineral oil,
+blank_liq_cd293,,no odor (CD293 medium alone),,liquid,0.0,,cd293,
+blank_vap_mineral_oil,,no odor (mineral oil alone),,vapor,,,mineral oil,

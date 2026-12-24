@@ -1,0 +1,21 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+240,106.12,C1=CC=C(C=C1)C=O,benzaldehyde,benzaldehyde
+460,124.14,COC1=CC=CC=C1O,2-methoxyphenol,guaiacol
+3314,164.2,COC1=C(C=CC(=C1)CC=C)O,2-methoxy-4-prop-2-enylphenol,eugenol
+4133,152.15,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,methyl salicylate
+6986,154.25,CC1CCC(C(=O)C1)C(C)C,5-methyl-2-propan-2-ylcyclohexan-1-one,p-menthan-3-one
+7127,178.23,COC1=C(C=C(C=C1)CC=C)OC,"1,2-dimethoxy-4-prop-2-enylbenzene",methyl eugenol
+7128,178.23,CC=CC1=CC(=C(C=C1)OC)OC,"1,2-dimethoxy-4-prop-1-enylbenzene",methyl isoeugenol
+7136,206.24,CC(=O)OC1=C(C=C(C=C1)CC=C)OC,(2-methoxy-4-prop-2-enylphenyl) acetate,eugenol acetate
+7144,138.17,CC1=CC(=C(C=C1)O)OC,2-methoxy-4-methylphenol,2-methoxy-4-methylphenol
+7148,134.18,CCC(=O)C1=CC=CC=C1,1-phenylpropan-1-one,1-phenyl-1-propanone
+7150,136.15,COC(=O)C1=CC=CC=C1,methyl benzoate,methyl benzoate
+7410,120.15,CC(=O)C1=CC=CC=C1,1-phenylethanone,acetophenone
+7967,98.14,C1CCC(=O)CC1,cyclohexanone,cyclohexanone
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8130,114.19,CCCCCCC=O,heptanal,heptanal
+8375,136.15,CC(=O)C1=CC=CC=C1O,1-(2-hydroxyphenyl)ethanone,2'-hydroxyacetophenone
+8467,166.18,CCOC1=C(C=CC(=C1)C=O)O,3-ethoxy-4-hydroxybenzaldehyde,3-ethoxy-4-hydroxybenzaldehyde
+8500,134.18,CC1=CC=C(C=C1)C(=O)C,1-(4-methylphenyl)ethanone,4'-methylacetophenone
+8785,150.18,CC(=O)OCC1=CC=CC=C1,benzyl acetate,benzyl acetate
+12348,130.19,CCCCCOC(=O)C,pentyl acetate,amyl acetate
