@@ -1,0 +1,31 @@
+# Manifest for Baert et al., 2022: Sniffin' Sticks 16 and natural-spice odor identification in Parkinson's disease (link-only, no licence)
+[source]
+doi = "10.1155/2022/2272691"
+url = "https://doi.org/10.6084/m9.figshare.16415667.v1"
+title = "Odor Identification by Parkinson's Disease Patients Tested by Using Sniffin' Sticks versus Natural Spices"
+authors = "F Baert, G Vlaemynck, J Maselyne, C Matthys"
+year = 2022
+tags = "human;identification;pleasantness;familiarity;naturalProducts;academic"
+license = "none (no licence stated on the Figshare record)"
+license_url = "https://api.figshare.com/v2/articles/16415667"
+license_class = "link_only"
+terms = "No licence. The Figshare record 10.6084/m9.figshare.16415667.v1 ('Odor identification by Parkinson's disease patients tested by using Sniffin' sticks versus natural herbs and spices', F Baert, J Maselyne, G Vlaemynck, C Matthys, published 2021-08-23; description \"Results of smell tests in PD patients and healthy elderly\") has no licence: the Figshare API returns \"license\": {\"value\": null, \"name\": null, \"url\": null}. Article Data Availability (Parkinson's Disease 2022:2272691, PMC9072051): \"The datasets generated during and/or analyzed during this study are available in the Figshare repository, 10.6084/m9.figshare.16415667.\" The article is CC BY (\"This is an open access article distributed under the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original work is properly cited.\"); that licence covers the article, not the separately deposited data file, so the data are treated as all rights reserved and not redistributed."
+accessed = 2026-12-24
+extra = """Link-only archive: nothing from the source is committed. main.py downloads Geur_database_20210823.xlsx from Figshare, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/baert_2022). \
+Archive name: registry id baert_2021 (Figshare deposit year) -> baert_2022 (article year). \
+Two tests, two participant sets. Sheet 'Sniffin': 185 participants (80 PD, 105 healthy controls, as in the article) x the 16 pens of the Sniffin' Sticks identification test 16 (blue), 1 = correct -> behavior_1 (2,932 rows). 'rozengeur' (rose) is blank for 23 participants (their Totaal is 15), and 5 other single cells are blank; no row is written for blank cells. The released Score equals the item sum for all 185 (asserted). Sheet 'Kruidengeuren' (spice test, article: 'in a subset'): 87 participants (34 PD, 53 HC) x 15 samples (14 dried spices, a teaspoon in a foil-wrapped 40 ml container, plus 1 blank) -> behavior_2 (1,305 rows): pleasantness_0_8 (0 = very pleasant ... 8 = very unpleasant, as coded), familiarity_0_4 (0 = very familiar ... 4 = not familiar), the chosen answer from an alphabetical list of 17 options (14 spices, distractors chervil and ginger, 'no odor'; translated from Dutch in response, original in raw_response; typos Kardemon/Karwei mapped to cardamom/caraway; '*' (14 cells, unexplained) and blanks -> empty response), and correct as released (anise/fennel confusions count as correct per the legend and article). Sample identities (sample_number in stimuli.csv) follow from the source's own Correct codes; every Correct code agrees with the answer under that mapping (asserted). The two sheets use separate participant numbering and the data do not link them, so subjects are prefixed ss16_ / spice_ (source_participant_code kept). \
+Stimuli: 16 Sniffin' Sticks pens (English names; Dutch column name in raw_name) and 15 spice samples; natural products / proprietary pens, so there is no CID column and no molecules.csv. Note that ss16_* and spice_* stimuli with the same name (cinnamon, clove, garlic, anise) are different physical stimuli. \
+Subjects: sex (1 = man, 0 = woman per legend -> M/F), age, weight_kg, height_cm, BMI, PD, disease duration (years), Hoehn-Yahr, MNA-SF score and category (Dutch labels translated), medication yes/no flags, smoker, self-rated smell 0-4 (spice set only; 0 = very good), identification score. Healthy controls carry 0 for duration and Hoehn-Yahr in the source; kept as released. One stray text cell in the Sniffin MNA column ('AAA2:AC48') is blanked. Dropped for privacy: 'Extra' (free-text medication notes)."""
+
+[raw]
+"Geur_database_20210823.xlsx" = { description = "Figshare xlsx: sheets Sniffin (185 x 16 items + clinical), Kruidengeuren (87 x 15 samples: pleasantness, familiarity, answer, correct), Dutch legends", url = "https://ndownloader.figshare.com/files/30418929", sha256 = "6f1ee199aacaa0b8c5b906832743705e32be71c29581ad6e19921bcd02607e92", size_bytes = 88849 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] file, drops free text, builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "31 stimuli: Stimulus (ss16_<pen> | spice_<spice>), name, raw_name, test, stimulus_type (odor_pen | dried_spice | blank), sample_number (spice test)"
+"subjects.csv" = "272 subjects (185 Sniffin' Sticks, 87 spice test): Subject, test, source_participant_code, demographics, PD status and clinical variables (see extra)"
+"behavior_1.csv" = "Sniffin' Sticks 16 identification, long form: Stimulus, Subject, correct (True/False)"
+"behavior_2.csv" = "Spice test, long form: Stimulus, Subject, pleasantness_0_8 (0 = very pleasant), familiarity_0_4 (0 = very familiar), response, raw_response, correct"
