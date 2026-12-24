@@ -1,0 +1,148 @@
+{
+ "lookups": {
+  "acetaldehyde": {
+   "candidates": [
+    177
+   ],
+   "cid": 177,
+   "via": "name"
+  },
+  "acetone": {
+   "candidates": [
+    180
+   ],
+   "cid": 180,
+   "via": "name"
+  },
+  "ammonia": {
+   "candidates": [
+    222
+   ],
+   "cid": 222,
+   "via": "name"
+  },
+  "benzene": {
+   "candidates": [
+    241
+   ],
+   "cid": 241,
+   "via": "name"
+  },
+  "butanol": {
+   "candidates": [
+    263
+   ],
+   "cid": 263,
+   "via": "name"
+  },
+  "carbon monoxide": {
+   "candidates": [
+    281
+   ],
+   "cid": 281,
+   "via": "name"
+  },
+  "ethylene": {
+   "candidates": [
+    6325
+   ],
+   "cid": 6325,
+   "via": "name"
+  },
+  "methane": {
+   "candidates": [
+    297
+   ],
+   "cid": 297,
+   "via": "name"
+  },
+  "methanol": {
+   "candidates": [
+    887
+   ],
+   "cid": 887,
+   "via": "name"
+  },
+  "toluene": {
+   "candidates": [
+    1140
+   ],
+   "cid": 1140,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "1140": {
+   "CID": 1140,
+   "IUPACName": "toluene",
+   "IsomericSMILES": "CC1=CC=CC=C1",
+   "MolecularWeight": 92.14,
+   "name": "toluene"
+  },
+  "177": {
+   "CID": 177,
+   "IUPACName": "acetaldehyde",
+   "IsomericSMILES": "CC=O",
+   "MolecularWeight": 44.05,
+   "name": "acetaldehyde"
+  },
+  "180": {
+   "CID": 180,
+   "IUPACName": "propan-2-one",
+   "IsomericSMILES": "CC(=O)C",
+   "MolecularWeight": 58.08,
+   "name": "acetone"
+  },
+  "222": {
+   "CID": 222,
+   "IUPACName": "azane",
+   "IsomericSMILES": "N",
+   "MolecularWeight": 17.03,
+   "name": "ammonia"
+  },
+  "241": {
+   "CID": 241,
+   "IUPACName": "benzene",
+   "IsomericSMILES": "C1=CC=CC=C1",
+   "MolecularWeight": 78.11,
+   "name": "benzene"
+  },
+  "263": {
+   "CID": 263,
+   "IUPACName": "butan-1-ol",
+   "IsomericSMILES": "CCCCO",
+   "MolecularWeight": 74.12,
+   "name": "1-butanol"
+  },
+  "281": {
+   "CID": 281,
+   "IUPACName": "carbon monoxide",
+   "IsomericSMILES": "[C-]#[O+]",
+   "MolecularWeight": 28.01,
+   "name": "carbon monoxide"
+  },
+  "297": {
+   "CID": 297,
+   "IUPACName": "methane",
+   "IsomericSMILES": "C",
+   "MolecularWeight": 16.04,
+   "name": "methane"
+  },
+  "6325": {
+   "CID": 6325,
+   "IUPACName": "ethene",
+   "IsomericSMILES": "C=C",
+   "MolecularWeight": 28.05,
+   "name": "ethylene"
+  },
+  "887": {
+   "CID": 887,
+   "IUPACName": "methanol",
+   "IsomericSMILES": "CO",
+   "MolecularWeight": 32.04,
+   "name": "methanol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

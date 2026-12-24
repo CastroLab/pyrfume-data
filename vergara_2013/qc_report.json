@@ -1,0 +1,504 @@
+{
+ "archive": "vergara_2013",
+ "n_checks": 28,
+ "n_pass": 26,
+ "checks": [
+  {
+   "check": "trial files (UCI file list: 18,151 files incl. 1 non-measurement 'batch_execution')",
+   "expected": 18150,
+   "observed": 18150,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "UCI '# Instances' 18000",
+   "expected": 18000,
+   "observed": 18150,
+   "pass": false,
+   "note": "18,150 measurement files: 9 stimuli x 1800 + Butanol_100 1500 + CO_1000 450. 18,000 = 10 gases x 1800; Butanol has no L6 folder (300 short) and CO_1000 is an extra partial set (450). Expected failure, documented in extra."
+  },
+  {
+   "check": "trials per stimulus",
+   "expected": "1800 each except Butanol_100 and CO_1000",
+   "observed": {
+    "Acetaldehyde_500": 1800,
+    "Acetone_2500": 1800,
+    "Ammonia_10000": 1800,
+    "Benzene_200": 1800,
+    "Butanol_100": 1500,
+    "CO_1000": 450,
+    "CO_4000": 1800,
+    "Ethylene_500": 1800,
+    "Methane_1000": 1800,
+    "Methanol_200": 1800,
+    "Toluene_200": 1800
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "files per stimulus x location (UCI: 300 per location folder)",
+   "expected": 300,
+   "observed": {
+    "Acetaldehyde_500": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Acetone_2500": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Ammonia_10000": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Benzene_200": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Butanol_100": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 0
+    },
+    "CO_1000": {
+     "L1": 75,
+     "L2": 75,
+     "L3": 75,
+     "L4": 75,
+     "L5": 75,
+     "L6": 75
+    },
+    "CO_4000": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Ethylene_500": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Methane_1000": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Methanol_200": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    },
+    "Toluene_200": {
+     "L1": 300,
+     "L2": 300,
+     "L3": 300,
+     "L4": 300,
+     "L5": 300,
+     "L6": 300
+    }
+   },
+   "pass": true,
+   "note": "Butanol_100 has no L6 folder; CO_1000 has fewer files (see observed)"
+  },
+  {
+   "check": "repetitions per stimulus x location x heater V x fan (Dennler 2022: 20)",
+   "expected": 20,
+   "observed": "all 20",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stimuli",
+   "expected": 11,
+   "observed": 11,
+   "pass": true,
+   "note": "10 analytes; CO at 1000 and 4000 ppmv"
+  },
+  {
+   "check": "sensors (UCI: 9 modules x 8)",
+   "expected": 72,
+   "observed": 72,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "heater set-points (UCI: 4-6 V in 0.5 V steps)",
+   "expected": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0
+   ],
+   "observed": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fan set-point codes (UCI: 000/060/100)",
+   "expected": [
+    "000",
+    "060",
+    "100"
+   ],
+   "observed": [
+    "000",
+    "060",
+    "100"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "invalid trials (file holds a single sample line)",
+   "expected": "documented",
+   "observed": {
+    "n": 228,
+    "by": {
+     "('CO_4000', 'L2')": 228
+    },
+    "n_samples": [
+     1
+    ]
+   },
+   "pass": true,
+   "note": "no features or series rows for these trials"
+  },
+  {
+   "check": "duration (UCI: 260 s)",
+   "expected": "t_last_s ~ 260",
+   "observed": {
+    "min": 259.19,
+    "max": 260.5
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "samples per valid trial (UCI: 26,000 at 100 Hz)",
+   "expected": 26000,
+   "observed": {
+    "min": 10133,
+    "median": 15111.0,
+    "max": 25994
+   },
+   "pass": false,
+   "note": "Expected failure: sampling is irregular (~10-11 ms steps with gaps); most files hold fewer than 26,000 lines. Features use time windows on the raw time column, not indices."
+  },
+  {
+   "check": "time-column steps with dt <= 0 (documented, not altered)",
+   "expected": "documented",
+   "observed": {
+    "total": 594659,
+    "trials_with_any": 6233
+   },
+   "pass": true,
+   "note": "repeated or backward timestamps in the raw time column; kept as released"
+  },
+  {
+   "check": "gas release window (Dennler 2022: 20 s to 200 s)",
+   "expected": "gas_on ~20 s, gas_off ~200 s",
+   "observed": {
+    "gas_on_s": [
+     20.112,
+     20.19,
+     21.311
+    ],
+    "gas_off_s": [
+     199.31,
+     200.17,
+     200.68
+    ],
+    "n_no_release": 0
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "T / RH ranges",
+   "expected": "plausible lab air",
+   "observed": {
+    "T_degC": [
+     20.62,
+     26.53
+    ],
+    "RH_pct": [
+     25.92,
+     74.11
+    ]
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "feature rows = valid trials x 72",
+   "expected": 1290384,
+   "observed": 1290384,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "series rows = valid trials x 8 (board 5)",
+   "expected": 143376,
+   "observed": 143376,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "feature value range (raw 12-bit readings, 0-4095)",
+   "expected": [
+    0,
+    4095
+   ],
+   "observed": [
+    1.0,
+    4095.0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "missing feature cells",
+   "expected": 0,
+   "observed": 0,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "missing series cells",
+   "expected": "few",
+   "observed": 0,
+   "pass": true,
+   "note": "a 5-s bin is empty only if the raw file has no sample in it"
+  },
+  {
+   "check": "traces with any feature < 100 kOhm (sensor faults / glitches; kept as released)",
+   "expected": "documented",
+   "observed": [
+    {
+     "Trial": 6292,
+     "Subject": "B5S1",
+     "r0_kohm": 1.0,
+     "baseline_kohm": 360.0,
+     "steady_kohm": 380.0,
+     "recovery_kohm": 367.0,
+     "exposure_min_1s_kohm": 366.0,
+     "exposure_max_1s_kohm": 381.0
+    },
+    {
+     "Trial": 13961,
+     "Subject": "B5S1",
+     "r0_kohm": 1.0,
+     "baseline_kohm": 1.0,
+     "steady_kohm": 1.0,
+     "recovery_kohm": 1.0,
+     "exposure_min_1s_kohm": 1.0,
+     "exposure_max_1s_kohm": 1.0
+    },
+    {
+     "Trial": 13962,
+     "Subject": "B5S1",
+     "r0_kohm": 1.0,
+     "baseline_kohm": 1.0,
+     "steady_kohm": 1.0,
+     "recovery_kohm": 1.0,
+     "exposure_min_1s_kohm": 1.0,
+     "exposure_max_1s_kohm": 2.0
+    },
+    {
+     "Trial": 13963,
+     "Subject": "B5S1",
+     "r0_kohm": 396.0,
+     "baseline_kohm": 396.0,
+     "steady_kohm": 419.0,
+     "recovery_kohm": 398.0,
+     "exposure_min_1s_kohm": 1.0,
+     "exposure_max_1s_kohm": 420.0
+    }
+   ],
+   "pass": true,
+   "note": "e.g. B5S1 reads 1 kOhm throughout two Methane_1000 trials"
+  },
+  {
+   "check": "traces touching the 4095 ceiling (by sensor, top 10)",
+   "expected": "documented",
+   "observed": {
+    "B5S1": 3458,
+    "B5S2": 14
+   },
+   "pass": true,
+   "note": "3472 of 1290384 traces"
+  },
+  {
+   "check": "CIDs vs well-known PubChem records (all analytes)",
+   "expected": {
+    "acetaldehyde": 177,
+    "acetone": 180,
+    "ammonia": 222,
+    "benzene": 241,
+    "butanol": 263,
+    "carbon monoxide": 281,
+    "ethylene": 6325,
+    "methane": 297,
+    "methanol": 887,
+    "toluene": 1140
+   },
+   "observed": {
+    "acetaldehyde": 177,
+    "acetone": 180,
+    "ammonia": 222,
+    "benzene": 241,
+    "butanol": 263,
+    "carbon monoxide": 281,
+    "ethylene": 6325,
+    "methane": 297,
+    "methanol": 887,
+    "toluene": 1140
+   },
+   "pass": true,
+   "note": "null = name lookup ambiguous in PubChem synonyms, left unresolved by rule"
+  },
+  {
+   "check": "molecules.csv SMILES",
+   "expected": "documented",
+   "observed": {
+    "177": "CC=O",
+    "180": "CC(=O)C",
+    "222": "N",
+    "241": "C1=CC=CC=C1",
+    "263": "CCCCO",
+    "281": "[C-]#[O+]",
+    "297": "C",
+    "887": "CO",
+    "1140": "CC1=CC=CC=C1",
+    "6325": "C=C"
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "raw spot check: 12 trials x (3 sensors x 6 features + 2 sensors x 3 bins + metadata)",
+   "expected": 0,
+   "observed": [],
+   "pass": true,
+   "note": "trials [298, 2646, 3278, 3477, 3626, 4104, 8514, 9257, 11253, 12171, 13245, 14636]"
+  },
+  {
+   "check": "UCI page example line located in the raw files",
+   "expected": ">=1 file",
+   "observed": [
+    1819
+   ],
+   "pass": true,
+   "note": "UCI example shows the first 16 fields of a line; searched in files with matching conditions"
+  },
+  {
+   "check": "recording dates per stimulus (Dennler 2022: gases recorded in temporal blocks)",
+   "expected": "documented",
+   "observed": {
+    "CO_1000": [
+     "2010-12-07",
+     "2010-12-10",
+     4
+    ],
+    "Methane_1000": [
+     "2011-02-15",
+     "2011-02-24",
+     10
+    ],
+    "Toluene_200": [
+     "2011-04-23",
+     "2011-06-13",
+     14
+    ],
+    "Benzene_200": [
+     "2011-04-25",
+     "2011-05-17",
+     12
+    ],
+    "CO_4000": [
+     "2011-05-24",
+     "2011-06-18",
+     13
+    ],
+    "Ammonia_10000": [
+     "2011-05-25",
+     "2011-06-20",
+     13
+    ],
+    "Acetone_2500": [
+     "2011-07-07",
+     "2011-07-27",
+     12
+    ],
+    "Acetaldehyde_500": [
+     "2011-07-11",
+     "2011-07-26",
+     12
+    ],
+    "Ethylene_500": [
+     "2011-08-04",
+     "2011-09-23",
+     13
+    ],
+    "Methanol_200": [
+     "2011-08-05",
+     "2011-09-25",
+     15
+    ],
+    "Butanol_100": [
+     "2011-08-08",
+     "2011-09-22",
+     13
+    ]
+   },
+   "pass": true,
+   "note": "[first day, last day, n recording days]; stimulus pairs sharing a recording day: {'Acetaldehyde_500|Acetone_2500': 5, 'Ammonia_10000|CO_4000': 5, 'Ammonia_10000|Toluene_200': 2, 'Benzene_200|Toluene_200': 1, 'Butanol_100|Ethylene_500': 2, 'Butanol_100|Methanol_200': 2, 'CO_4000|Toluene_200': 1, 'Ethylene_500|Methanol_200': 2}"
+  },
+  {
+   "check": "baseline-only stimulus decoding (pre-release, board 5, nearest centroid, 5-fold CV)",
+   "expected": "chance ~0.091",
+   "observed": 0.4506,
+   "pass": true,
+   "note": "Reproduces the Dennler et al. 2022 finding qualitatively: the stimulus is predictable before any gas is released, because analytes were recorded in separate time blocks and the sensors drift. Use trial dates / baselines when benchmarking."
+  }
+ ]
+}

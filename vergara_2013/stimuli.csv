@@ -1,0 +1,12 @@
+Stimulus,CID,name,concentration_ppmv,carrier,source_id,n_trials,n_valid_trials
+Acetaldehyde_500,177,acetaldehyde,500,air,Acetaldehyde_500,1800,1800
+Acetone_2500,180,acetone,2500,air,Acetone_2500,1800,1800
+Ammonia_10000,222,ammonia,10000,air,Ammonia_10000,1800,1800
+Benzene_200,241,benzene,200,air,Benzene_200,1800,1800
+Butanol_100,263,butanol,100,air,Butanol_100,1500,1500
+CO_1000,281,carbon monoxide,1000,air,CO_1000,450,450
+CO_4000,281,carbon monoxide,4000,air,CO_4000,1800,1572
+Ethylene_500,6325,ethylene,500,air,Ethylene_500,1800,1800
+Methane_1000,297,methane,1000,air,Methane_1000,1800,1800
+Methanol_200,887,methanol,200,air,Methanol_200,1800,1800
+Toluene_200,1140,toluene,200,air,Toluene_200,1800,1800
