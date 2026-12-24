@@ -69,6 +69,6 @@ rep["cid_review"] = ("All 61 source CIDs reviewed by name and structure against 
   "Citral -> 638011 (PubChem 'citral', E isomer geranial); TMT 263626 and DHB 536095 (3,4-dehydrobrevicomin) without defined stereocentres, as given by the source.")
 rep["determinism"] = "main.py run twice from a clean state (processed CSVs deleted): byte-identical sha256 for all 5 outputs."
 rep["overlap"] = {"M2OR_20230428_rows_with_doi_or_author": 0, "DoOR": "not present",
-  "hu_2020": "acetophenone 0.01/0.1/1/100% and TMT 0.01/0.1/1/100% conditions match Hu et al. 2020 Extended Data 2-2..2-9 samples (per-sample read-count r=0.985-0.992, ~8% higher here; logFC r=0.85-0.92): same experiments, re-quantified."}
+  "hu_2020": "acetophenone 0.01/0.1/1/100% and TMT 0.01/0.1/1/100% conditions match Hu et al. 2020 Extended Data 2-2..2-9 samples (per-sample read-count r=0.985-0.992, 11-13% higher here; logFC r=0.85-0.92): same experiments, re-quantified."}
 (A/"qc_report.json").write_text(json.dumps(rep, indent=1, ensure_ascii=False, default=str) + "\n")
 print(json.dumps({k: rep[k] for k in ["counts","ranges","range_checks","spot_checks_all_match"]}, indent=1, default=str))
