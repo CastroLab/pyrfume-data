@@ -638,7 +638,7 @@ Stimulus,CID,name,pubchem_linked_cids,unresolved_reason,cid_name_check,hsdb_url
 950,10563,Barium carbonate,,,agrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/950
 951,8606,CAPTAN,,,agrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/951
 952,6129,CARBARYL,,,agrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/952
-953,172866199,CARBON BLACK,,,disagrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/953
+953,,CARBON BLACK,,"PubChem-linked CID 172866199 is a model fragment, not the substance (carbon black)",disagrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/953
 954,1548943,CAPSAICIN,,,agrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/954
 958,13081,CARBOPHENOTHION,,,agrees,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/958
 961,,CALCIUM RESINATE,,no CID linked by PubChem,,https://pubchem.ncbi.nlm.nih.gov/source/hsdb/961

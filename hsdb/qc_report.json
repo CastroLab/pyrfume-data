@@ -11,13 +11,14 @@
    "behavior_2_statements": 848,
    "behavior_2_rows": 1300,
    "stimuli": 2413,
-   "stimuli_with_cid": 2239,
-   "stimuli_unresolved": 174,
+   "stimuli_with_cid": 2238,
+   "stimuli_unresolved": 175,
    "unresolved_reasons": {
     "no CID linked by PubChem": 167,
-    "several CIDs linked by PubChem": 7
+    "several CIDs linked by PubChem": 7,
+    "PubChem-linked CID 172866199 is a model fragment, not the substance (carbon black)": 1
    },
-   "molecules": 2233,
+   "molecules": 2232,
    "excluded_non_hsdb_annotations": {
     "Odor: Pertti (Bert) Hakkinen's Toxicology and Other Annotations": 2,
     "Odor: U.S. Chemical Safety and Hazard Investigation Board (CSB)": 1
@@ -261,51 +262,51 @@
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 1708,
-    "hsdb_name": "PHENTHOATE",
-    "CID": 17435,
-    "pubchem_name": "phenthoate",
-    "IUPACName": "ethyl 2-dimethoxyphosphinothioylsulfanyl-2-phenylacetate",
+    "Stimulus": 1709,
+    "hsdb_name": "Etridiazole",
+    "CID": 17432,
+    "pubchem_name": "etridiazole",
+    "IUPACName": "5-ethoxy-3-(trichloromethyl)-1,2,4-thiadiazole",
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 3049,
-    "hsdb_name": "CYTARABINE",
-    "CID": 6253,
-    "pubchem_name": "cytarabine",
-    "IUPACName": "4-amino-1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidin-2-one",
+    "Stimulus": 3056,
+    "hsdb_name": "Dextromethorphan",
+    "CID": 5360696,
+    "pubchem_name": "dextromethorphan",
+    "IUPACName": "(1S,9S,10S)-4-methoxy-17-methyl-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5-triene",
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 3018,
-    "hsdb_name": "Butabarbital",
-    "CID": 2479,
-    "pubchem_name": "butabarbital",
-    "IUPACName": "5-butan-2-yl-5-ethyl-1,3-diazinane-2,4,6-trione",
+    "Stimulus": 3026,
+    "hsdb_name": "CHLORAMBUCIL",
+    "CID": 2708,
+    "pubchem_name": "chlorambucil",
+    "IUPACName": "4-[4-[bis(2-chloroethyl)amino]phenyl]butanoic acid",
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 7514,
-    "hsdb_name": "Galaxolide",
-    "CID": 91497,
-    "pubchem_name": "galaxolide",
-    "IUPACName": "4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",
+    "Stimulus": 7515,
+    "hsdb_name": "Tonalide",
+    "CID": 89440,
+    "pubchem_name": "tonalide",
+    "IUPACName": "1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone",
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 1403,
-    "hsdb_name": "FENTHION",
-    "CID": 3346,
-    "pubchem_name": "fenthion",
-    "IUPACName": "dimethoxy-(3-methyl-4-methylsulfanylphenoxy)-sulfanylidene-λ5-phosphane",
-    "name_crosscheck": "agrees"
+    "Stimulus": 1404,
+    "hsdb_name": "LEAD ACETATE",
+    "CID": 9317,
+    "pubchem_name": "lead(ii) acetate",
+    "IUPACName": "lead(2+) diacetate",
+    "name_crosscheck": "no_hit"
    },
    {
-    "Stimulus": 1717,
-    "hsdb_name": "FONOFOS",
-    "CID": 13676,
-    "pubchem_name": "fonofos",
-    "IUPACName": "ethoxy-ethyl-phenylsulfanyl-sulfanylidene-λ5-phosphane",
+    "Stimulus": 1721,
+    "hsdb_name": "FLUOMETURON",
+    "CID": 16562,
+    "pubchem_name": "fluometuron",
+    "IUPACName": "1,1-dimethyl-3-[3-(trifluoromethyl)phenyl]urea",
     "name_crosscheck": "agrees"
    },
    {
@@ -317,19 +318,19 @@
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 6314,
-    "hsdb_name": "PENICILLIN V",
-    "CID": 6869,
-    "pubchem_name": "penicillin v",
-    "IUPACName": "(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenoxyacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+    "Stimulus": 6315,
+    "hsdb_name": "PENICILLIN VK",
+    "CID": 23676814,
+    "pubchem_name": "penicillin v potassium",
+    "IUPACName": "potassium (2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenoxyacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylate",
     "name_crosscheck": "agrees"
    },
    {
-    "Stimulus": 3228,
-    "hsdb_name": "FLUOROURACIL",
-    "CID": 3385,
-    "pubchem_name": "5-fluorouracil",
-    "IUPACName": "5-fluoro-1H-pyrimidine-2,4-dione",
+    "Stimulus": 3229,
+    "hsdb_name": "GALLAMINE TRIETHIODIDE",
+    "CID": 6172,
+    "pubchem_name": "gallamine triethiodide",
+    "IUPACName": "2-[2,3-bis[2-(triethylazaniumyl)ethoxy]phenoxy]ethyl-triethylazanium triiodide",
     "name_crosscheck": "agrees"
    },
    {
@@ -544,8 +545,8 @@
     "their_cids": 4565,
     "shared_cids": 455
    },
-   "hsdb_cids": 2233,
-   "hsdb_cids_in_none_of_the_three": 1697,
+   "hsdb_cids": 2232,
+   "hsdb_cids_in_none_of_the_three": 1696,
    "threshold_cids_with_parsed_values": 379,
    "threshold_cids_shared_with_abraham_2012": 131
   }
