@@ -1,0 +1,287 @@
+{
+ "archive": "concha_2019",
+ "generated_by": "independent regex re-parse of PMC6350102.1.xml (not main.py's parser)",
+ "unresolved_stimuli": [],
+ "n_checks": 37,
+ "n_failed": 0,
+ "checks": [
+  {
+   "check": "n_subjects",
+   "paper": "10 dogs (Abstract: 'Ten dogs'; Table 1 has 10 rows)",
+   "archive": 10,
+   "pass": true
+  },
+  {
+   "check": "n_stimuli",
+   "paper": "13 distinct dilutions in Table 3",
+   "archive": 13,
+   "pass": true
+  },
+  {
+   "check": "n_rows_behavior_1",
+   "paper": "Table 3: 40 dog x dilution tests (4 per dog)",
+   "archive": 40,
+   "pass": true
+  },
+  {
+   "check": "n_table4_values",
+   "paper": "Table 4: 10 rows",
+   "archive": 10,
+   "pass": true
+  },
+  {
+   "check": "one_lowest_per_dog",
+   "paper": "Table 4 gives one lowest dilution per dog",
+   "archive": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "pass": true
+  },
+  {
+   "check": "behavior_stimulus_dilution_consistent",
+   "paper": "-",
+   "archive": "Stimulus->dilution_fold matches stimuli.csv",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog1",
+   "paper": "Dog 1: 1: 45,000,000, 81.71%",
+   "archive": "dilution_fold=45000000, accuracy_pct=81.71",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog2",
+   "paper": "Dog 2: 1: 45,000,000, 87.50%",
+   "archive": "dilution_fold=45000000, accuracy_pct=87.5",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog3",
+   "paper": "Dog 3: 1: 70,000,000, 96.49%",
+   "archive": "dilution_fold=70000000, accuracy_pct=96.49",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog4",
+   "paper": "Dog 4: 1: 70,000,000, 84.73%",
+   "archive": "dilution_fold=70000000, accuracy_pct=84.73",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog5",
+   "paper": "Dog 5: 1: 100,000,000, 90.90%",
+   "archive": "dilution_fold=100000000, accuracy_pct=90.9",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog6",
+   "paper": "Dog 6: 1: 100,000,000, 83.11%",
+   "archive": "dilution_fold=100000000, accuracy_pct=83.11",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog7",
+   "paper": "Dog 7: 1: 1,500,000,000, 87.05%",
+   "archive": "dilution_fold=1500000000, accuracy_pct=87.05",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog8",
+   "paper": "Dog 8: 1: 1,500,000,000, 92.86%",
+   "archive": "dilution_fold=1500000000, accuracy_pct=92.86",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog9",
+   "paper": "Dog 9: 1: 1,000,000,000, 83.33%",
+   "archive": "dilution_fold=1000000000, accuracy_pct=83.33",
+   "pass": true
+  },
+  {
+   "check": "spot_T4_dog10",
+   "paper": "Dog 10: 1: 45,000,000, 86.59%",
+   "archive": "dilution_fold=45000000, accuracy_pct=86.59",
+   "pass": true
+  },
+  {
+   "check": "spot_T1_dog7",
+   "paper": "Dog 7 (Kizzy) | Working Cocker Spaniel | 3 | Female, not spayed",
+   "archive": "Kizzy | Working Cocker Spaniel | 3 | Female, not spayed",
+   "pass": true
+  },
+  {
+   "check": "spot_T1_dog10",
+   "paper": "Dog 10 (Chester) | Labrador Retriever | 3.5 | Male, castrated",
+   "archive": "Chester | Labrador Retriever | 3.5 | Male, castrated",
+   "pass": true
+  },
+  {
+   "check": "spot_T1_dog1",
+   "paper": "Dog 1 (Casper) | Springer Spaniel | 6.10 | Male, castrated",
+   "archive": "Casper | Springer Spaniel | 6.10 | Male, castrated",
+   "pass": true
+  },
+  {
+   "check": "spot_T1_dog3",
+   "paper": "Dog 3 (Hamish) | Working Cocker Spaniel | 11.6 | Male, castrated",
+   "archive": "Hamish | Working Cocker Spaniel | 11.6 | Male, castrated",
+   "pass": true
+  },
+  {
+   "check": "spot_T1_dog5",
+   "paper": "Dog 5 (Sye) | Springer Spaniel | 2.1 | Male, castrated",
+   "archive": "Sye | Springer Spaniel | 2.1 | Male, castrated",
+   "pass": true
+  },
+  {
+   "check": "spot_T3_dog7",
+   "paper": "1: 10,000,000; 1: 100,000,000; 1: 750,000,000; 1: 1,500,000,000",
+   "archive": [
+    10000000,
+    100000000,
+    750000000,
+    1500000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "spot_T3_dog8",
+   "paper": "1: 10,000,000; 1: 100,000,000; 1: 750,000,000; 1: 1,500,000,000",
+   "archive": [
+    10000000,
+    100000000,
+    750000000,
+    1500000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "spot_T3_dog10",
+   "paper": "1: 1,000,000; 1: 15,000,000; 1: 30,000,000; 1: 45,000,000",
+   "archive": [
+    1000000,
+    15000000,
+    30000000,
+    45000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "spot_T3_dog5",
+   "paper": "1: 10,000,000; 1: 40,000,000; 1: 70,000,000; 1: 100,000,000",
+   "archive": [
+    10000000,
+    40000000,
+    70000000,
+    100000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "spot_T3_dog6",
+   "paper": "1: 10,000,000; 1: 40,000,000; 1: 70,000,000; 1: 100,000,000",
+   "archive": [
+    10000000,
+    40000000,
+    70000000,
+    100000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "spot_stimulus_8",
+   "paper": "1: 70,000,000",
+   "archive": 70000000,
+   "pass": true
+  },
+  {
+   "check": "spot_stimulus_6",
+   "paper": "1: 45,000,000",
+   "archive": 45000000,
+   "pass": true
+  },
+  {
+   "check": "spot_stimulus_10",
+   "paper": "1: 500,000,000",
+   "archive": 500000000,
+   "pass": true
+  },
+  {
+   "check": "spot_stimulus_4",
+   "paper": "1: 30,000,000",
+   "archive": 30000000,
+   "pass": true
+  },
+  {
+   "check": "spot_stimulus_9",
+   "paper": "1: 100,000,000",
+   "archive": 100000000,
+   "pass": true
+  },
+  {
+   "check": "cid_12348",
+   "paper": "amyl acetate (CAS 628-63-7) = n-pentyl acetate, CH3COO(CH2)4CH3",
+   "archive": "CID 12348 CCCCCOC(=O)C pentyl acetate",
+   "pass": true
+  },
+  {
+   "check": "mw_vs_smiles",
+   "paper": "C7H14O2 ~130.19",
+   "archive": 130.19,
+   "pass": true
+  },
+  {
+   "check": "range_accuracy_pct",
+   "paper": "Table 4 accuracy 81.71-96.49%",
+   "archive": [
+    81.71,
+    96.49
+   ],
+   "pass": true
+  },
+  {
+   "check": "range_dilution",
+   "paper": "Table 3 1:1,000,000 .. 1:1,500,000,000",
+   "archive": [
+    1000000,
+    1500000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "text_consistency_lowest",
+   "paper": "Results: thresholds 1:40,000,000 .. 1:1,500,000,000 (fitted); Table 4 lowest detected 1:45,000,000 .. 1:1,500,000,000",
+   "archive": [
+    45000000,
+    1500000000
+   ],
+   "pass": true
+  },
+  {
+   "check": "pairs",
+   "paper": "Table 3 pairs 1-2,3-4,5-6,7-8; dogs 9,10 unpaired ('2 dogs could not be paired')",
+   "archive": [
+    "1-2",
+    "1-2",
+    "3-4",
+    "3-4",
+    "5-6",
+    "5-6",
+    "7-8",
+    "7-8",
+    "",
+    ""
+   ],
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "all_pass": true,
+ "archive": "brandao_2025",
+ "checks": [
+  {
+   "check": "table3_counts_all_16_items",
+   "detail": "{\"orange\": [144, 144], \"peppermint\": [141, 141], \"cinnamon\": [140, 140], \"fish\": [140, 140], \"clove\": [133, 133], \"banana\": [132, 132], \"rose\": [123, 123], \"lemon\": [122, 122], \"anise\": [121, 121], \"leather\": [119, 119], \"pineapple\": [116, 116], \"garlic\": [115, 115], \"coffee\": [113, 113], \"licorice\": [109, 109], \"turpentine\": [104, 104], \"apple\": [81, 81]}",
+   "pass": true
+  },
+  {
+   "check": "n_subjects_144",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "n_rows_2304",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "n_stimuli_16",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "orange_reconstructed_only",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "spot_checks",
+   "detail": "[{\"row\": {\"Stimulus\": \"licorice\", \"Subject\": 138, \"correct\": false, \"reconstructed\": false}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": \"peppermint\", \"Subject\": 139, \"correct\": true, \"reconstructed\": false}, \"raw\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"apple\", \"Subject\": 22, \"correct\": false, \"reconstructed\": false}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": \"garlic\", \"Subject\": 53, \"correct\": true, \"reconstructed\": false}, \"raw\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"turpentine\", \"Subject\": 79, \"correct\": true, \"reconstructed\": false}, \"raw\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"rose\", \"Subject\": 119, \"correct\": true, \"reconstructed\": false}, \"raw\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"peppermint\", \"Subject\": 75, \"correct\": true, \"reconstructed\": false}, \"raw\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": \"leather\", \"Subject\": 91, \"correct\": true, \"reconstructed\": false}, \"raw\": 1, \"ok\": true}]",
+   "pass": true
+  }
+ ],
+ "observations": {
+  "total_score_max": 16,
+  "total_score_mean": 13.562,
+  "total_score_min": 9
+ }
+}

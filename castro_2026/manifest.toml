@@ -1,0 +1,38 @@
+# Manifest for Castro, Burton et al., 2026: OSN-input glomerular odorant responses at two concentrations (link-only)
+[source]
+doi = "10.64898/2026.10.27.762248"
+url = "https://github.com/WachowiakLab/OdorMapping2-Concentrations/tree/27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5"
+title = "Odor representations are structured by heterogeneous tuning and concentration-dependence of functionally distinct olfactory sensory neuron subpopulations"
+authors = "JB Castro, SD Burton, J Hallkaj, M Wachowiak"
+year = 2026
+tags = "mouse;imaging;olfactoryBulb;academic"
+license = "none (no license given)"
+license_url = "https://github.com/WachowiakLab/OdorMapping2-Concentrations/blob/27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5/README.md"
+license_class = "link_only"
+terms = "No license is given. The source repository WachowiakLab/OdorMapping2-Concentrations (commit 27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5) has no LICENSE, LICENSE.md, LICENSE.txt or COPYING file and no license field in pyproject.toml; its README states no terms of use. Its only rights-related statements are \"Principal Code Credit: Jason Castro.\" and, under Data Availability, \"The full matrices (`low_all_subjects.csv` and `high_all_subjects.csv`) are found in `data\\full_datasets`.\" The companion repository CastroLab/glom-explorer (commit 2d0207a736d2eed733062d08a70a77741f0a48fb) likewise has no license. The bioRxiv preprint text is CC-BY-NC-ND (Europe PMC PPR1354143), which covers the article, not the data. Without a license the data are all rights reserved, so no data file is committed here."
+accessed = 2026-12-23
+extra = """LINK-ONLY archive (STANDARDS §12.2): only manifest.toml, main.py, README.md and cids_cache.json are committed; `python main.py` downloads the two source matrices (pinned to commit 27ae9aa, sha256-verified) and builds stimuli.csv, molecules.csv, subjects.csv and physiology_1.csv locally (default ~/.cache/pyrfume-data/castro_2026). Tables built by main.py:
+stimuli.csv = 118 stimuli (59 odorants x 2 regimes), Stimulus = <Wachowiak odor code>_<low|high> (e.g. C7_low); columns CID, name (source name), source_id (odor code, as in Burton et al. 2022), concentration_regime, concentration_rel_low_fold (1 for low, 25 for high), raw_column (source header).
+molecules.csv = 56 PubChem molecules.
+subjects.csv = 376 glomeruli (subject = glomerulus ROI), Subject = m<mouse>_g<source glomerulus index, 3 digits>; columns mouse (source 'subject', 1-4), glomerulus_index (source 'gloms', 0-375, unique across mice), x_pos_um, y_pos_um (source 'x-Pos'/'y-Pos', micron centroid coordinates, zero reference at the midline per the source README). Per mouse: 95/94/93/94 glomeruli.
+physiology_1.csv = long form Stimulus, Subject, response_dF_F: 44,368 rows (376 glomeruli x 118 stimuli, complete, no missing values). Values are the released glomerular response amplitudes ('Values for glomerular responses are expressed as delta F, after manual segmentation as described in the Methods', source README; the repo's figure code calls them dF/F). Range 0-146.3 (low), 0-190.9 (high); no negative values; 0 is the source's value for no supra-threshold response and is kept as released (low 20,829 zeros / 1,355 nonzero; high 18,779 / 3,405). One scalar per glomerulus x odorant x concentration (trial-averaged as released; per-trial data are not released).
+Preparation (preprint abstract): GCaMP6 imaging from OSN axon terminals in the dorsal olfactory bulb of the anesthetized mouse; the same 376 glomeruli and 59 odorants at both regimes.
+Concentrations: 'low' and 'high' differ 25-fold ('low' (1x), 'high' (25x) in the repo's figure code; preprint abstract: "two higher-concentration regimes, 'low' and 'high', differing by 25-fold from each other and 2 - 5 log units higher than the 'most-sensitive' regime"). Absolute per-odorant concentrations are not in either repository; the bioRxiv full text was not reachable from this environment, so only the relative fold is recorded. Not included: the repo's data/burton_et_al matrices behind Fig 2A/3B (Burton's own glomeruli at 'most-sensitive', 'low' and 'high'; shipped without headers, glomerulus identities or positions); the 'most-sensitive' one is from Burton et al. 2022 hemibulb omp114L, which is in archive burton_2022.
+CIDs: by exact source name with the offline PubChem bulk resolver (no CAS given in the source). 56/59 odorants resolved; 3 unresolved (6 stimuli): P3 '2-methoxy-3(5 or 6)-isopropylpyrazine' (isomer mixture, no PubChem synonym match), S13 'ethyl-2,5-dihydro-4-methylthiazole' (ethyl position unspecified, no match), P19 '2-acetyl-3,(5 or 6)-dimethylpyrazine' (isomer mixture; the only synonym hit is a pyrazinium cation record, rejected in main.py REJECT). Non-stereo names map to the single PubChem record carrying that synonym: '3-hepten-2-one' -> 5364578 and '3-octen-2-one' -> 5363229 are the (E) records; '2-methyl-2-pentenal' -> 12177 has no stereo.
+Overlap: companion to burton_2022 (same lab and odor-code system; 185 odorants at one concentration, different glomeruli/mice). All 59 odor codes+names occur in Burton's list. 54 of the 56 CIDs equal burton_2022's; differences: '2-hydroxyacetophenone' is 8375 here (2'-hydroxyacetophenone, confirmed by the SMILES in CastroLab/glom-explorer omp8x_smiles.txt) vs 68490 (alpha-hydroxyacetophenone) in burton_2022; '2-methyl-2-pentenal' is 12177 here vs 5319754 ((E)) in burton_2022. burton_2022's hand-assigned CIDs for P3, S13 and P19 were not reused (STANDARDS §5)."""
+
+[raw]
+"raw/low_all_subjects.csv" = { description = "Glomerulus x odorant response matrix, 'low' concentration: 376 rows (gloms, subject, x-Pos, y-Pos + 59 odorant columns named '<odor code> <name>')", url = "https://raw.githubusercontent.com/WachowiakLab/OdorMapping2-Concentrations/27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5/data/full_datasets/low_all_subjects.csv", sha256 = "036e92fe36e88c9d8d61982781d07f6218046519d8bf7a4e4b405597fb0f9ab9", size_bytes = 69954 }
+"raw/high_all_subjects.csv" = { description = "Same glomeruli and odorants at 'high' concentration (25x 'low')", url = "https://raw.githubusercontent.com/WachowiakLab/OdorMapping2-Concentrations/27ae9aae42d5e3c22eef0a5ac5e35ce1746aa2d5/data/full_datasets/high_all_subjects.csv", sha256 = "fff8d4ad439d6499fa657023d48dd6b81986519e19da0ad9a6a2a849290f8cd6", size_bytes = 90263 }
+
+# Link-only: these tables are built locally by main.py and are not committed (STANDARDS §12.2).
+# After a license is added at the source, rename [outputs] to [processed] (see README.md,
+# "Converting to a committed open archive").
+[outputs]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver; from cids_cache.json)"
+"stimuli.csv" = "118 stimuli = 59 odorants x {low, high}: CID, name, source_id (odor code), concentration_regime, concentration_rel_low_fold, raw_column"
+"subjects.csv" = "376 glomeruli: mouse, glomerulus_index, x_pos_um, y_pos_um"
+"physiology_1.csv" = "Long form Stimulus, Subject, response_dF_F (glomerular response amplitude as released; 0 = no response)"
+
+[code]
+"main.py" = "Workflow: downloads and verifies the raw files, builds the tables (link-only by default; --in-place after a license is added)"

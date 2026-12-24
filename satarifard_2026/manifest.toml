@@ -1,0 +1,34 @@
+# Manifest for Satarifard et al., 2026: DREAM olfactory mixtures challenge, new test + validation data (link-only, no licence)
+[source]
+doi = "10.1073/pnas.2611057123"
+url = "https://github.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/tree/d4294949fdc55d6bab145e8d100d58c87daf1bc6"
+title = "A semantic-based community model for high-fidelity tuning of olfactory mixture distances"
+authors = "V Satarifard, L Sisson, Y Han, P Ilídio, M Hladiš, M Lalis, X Song, T Yang, W Yin, A Ravia, CX Zheng, G Andreoletti, J Albrecht, R Pellegrino, Z Wang, S Yang, R D'hondt, A Ghinis, J de Boer, FK Nakano, A Gharahighehi, JMG Vilar, L Saiz, DREAM Olfactory Mixtures Prediction Consortium, B Sanchez-Lengeling, A Keller, LB Vosshall, S Fiorucci, A Tewari, J Topin, C Vens, M Björkman, D Kragic, N Sobel, NA Christakis, JD Mainland, P Meyer"
+year = 2026
+tags = "human;similarity;discrimination;mixtures;academic"
+license = "none (all rights reserved by default)"
+license_url = "https://github.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/blob/d4294949fdc55d6bab145e8d100d58c87daf1bc6/README.md"
+license_class = "link_only"
+terms = "No licence. The repository (branch main, commit d4294949fdc55d6bab145e8d100d58c87daf1bc6) has no LICENSE or COPYING file anywhere, and the README states no terms; it describes itself as \"the public, fully reproducible code and data release accompanying the manuscript\" and asks: \"If you use models provided in this repository, please cite: ...\". The PNAS article is not open access (Europe PMC, PMID 42550911: license none). Without a licence the data cannot be redistributed, so only this code and the frozen CID lookups are committed."
+accessed = 2026-12-23
+extra = """Link-only archive: no source data are committed. main.py downloads 5 CSVs from Test_Dataset/ and Validation_Dataset/ of Satarifard/DREAM-olfactory-mixtures-prediction-challenge at commit d4294949fdc55d6bab145e8d100d58c87daf1bc6, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/satarifard_2026). Scope: only the data new to this release. Training_Dataset/ (730 rows = the 507 unique pairs of snitz_2013, bushdid_2014 and ravia_2020, already in pyrfume) and all model predictions are not used. Test set (behavior_1): the challenge's hidden test set, 46 mixture pairs (ids CGm01-10, CGc01-04, MRc23, MRc29, t01-t30), with triangle-test counts from Test_set_Split_half_triangle_metrics_stats.csv (source Disc_Exp1; total, test and retest halves). The challenge ground truth ('Experimental values' in Test_set_mixturedist.csv) equals n_correct / n_trials for all 46 pairs (checked in code). The stats file has 2 more pairs (mrm16, mrm17) with no released composition; they are kept with stimuli test_<pair>_mixA/_mixB and no Mixture. Triangle counts are pooled over subjects (no per-subject data released). Validation set (behavior_2): newly collected per-subject perceptual distance ratings, 16 subjects x 52 pairs x 2 reps = 1664 rows (README: 50 pairs; the 2 extra pairs, A_1 vs B_67 and A_11 vs B_70, use mixtures B_67, A_11 and B_70 that are absent from Mixure_Definitions_Validation_set.csv, so those 3 stimuli have no Mixture). Pair order (StimulusA = 'Mixture 1') is kept as given and varies between reps. distance_1_100: values as given, observed range 1-100; the repository does not document the scale anchors. Mixtures: 92 test + 76 validation mixtures of 9-11 molecules each, defined by CIDs only (no concentrations or solvent in the source, so mixtures.csv has none). CIDs are used as given (via source_cid), checked to exist in the PubChem bulk snapshot (build_cids_cache.py)."""
+
+[raw]
+"Test_set_Mixure_Definitions.csv" = { description = "92 test-set mixtures, 10 CIDs each", url = "https://raw.githubusercontent.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/d4294949fdc55d6bab145e8d100d58c87daf1bc6/Test_Dataset/Test_set_Mixure_Definitions.csv", sha256 = "be8bbadd23f46f0725c8b9050c184dd908950604342a05fbfe06bd01cee97ba8", size_bytes = 5396 }
+"Test_set_mixturedist.csv" = { description = "46 test pairs: Dataset id, Mixture 1, Mixture 2, Experimental values (challenge ground truth)", url = "https://raw.githubusercontent.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/d4294949fdc55d6bab145e8d100d58c87daf1bc6/Test_Dataset/Test_set_mixturedist.csv", sha256 = "b8953a3895d8168ab318805ecb63a0b5fc3e97ac601740301db3f7c9814563e3", size_bytes = 1112 }
+"Test_set_Split_half_triangle_metrics_stats.csv" = { description = "Triangle-test counts per pair (48 pairs; total, test and retest halves)", url = "https://raw.githubusercontent.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/d4294949fdc55d6bab145e8d100d58c87daf1bc6/Test_Dataset/Test_set_Split_half_triangle_metrics_stats.csv", sha256 = "0d87f411a08acfec8255d6bf4a66323e71b58f526295eb08bab181528ad73edd", size_bytes = 6594 }
+"Dream_validation_TestRetest.csv" = { description = "Validation set: Subject Code, Mixture 1, Mixture 2, Rep, Distance (1664 rows)", url = "https://raw.githubusercontent.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/d4294949fdc55d6bab145e8d100d58c87daf1bc6/Validation_Dataset/Dream_validation_TestRetest.csv", sha256 = "ca8691bacd8ba8beb14027b377146e9a334d5530e328333b81ab0374fa435a22", size_bytes = 33093 }
+"Mixure_Definitions_Validation_set.csv" = { description = "76 validation-set mixtures, 9-11 CIDs each", url = "https://raw.githubusercontent.com/Satarifard/DREAM-olfactory-mixtures-prediction-challenge/d4294949fdc55d6bab145e8d100d58c87daf1bc6/Validation_Dataset/Mixure_Definitions_Validation_set.csv", sha256 = "db1b357a63fe8b6ab262365091b02dadeb5ee6037c5f12eb858ad0f422dcbc37", size_bytes = 4907 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] files and builds the [outputs] tables outside the repo (molecules from cids_cache.json, offline)"
+"build_cids_cache.py" = "One-off: builds cids_cache.json from the mixture definitions with tools/pubchem_bulk.py (offline PubChem bulk files)"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"molecules.csv" = "Mixture components (PubChem, offline bulk snapshot via cids_cache.json)"
+"mixtures.csv" = "Long form: Mixture (test_<n> | val_<label>), CID"
+"stimuli.csv" = "Stimulus, Mixture (blank for 5 stimuli without released composition), dataset (test | validation), source_label, n_components"
+"subjects.csv" = "16 validation-set subjects: Subject (source code), n_ratings"
+"behavior_1.csv" = "Test set, one row per mixture pair: StimulusA, StimulusB, pair_id, source, n_trials, n_correct, fraction_correct, n_trials_test, n_correct_test, n_trials_retest, n_correct_retest, challenge_ground_truth"
+"behavior_2.csv" = "Validation set, long form: StimulusA, StimulusB, Subject, rep, distance_1_100"

@@ -1,0 +1,29 @@
+# Manifest for Hoover et al., 2020: Sniffin' Sticks identification in field vs lab settings (link-only, CC BY-NC-ND 4.0)
+[source]
+doi = "10.1002/ajhb.23411"
+url = "https://github.com/kchoover14/smelling-in-the-wild/tree/b7c34435e0984ba5a1581bfe217377e067695f5a"
+title = "Field-testing olfactory ability to understand human olfactory ecology"
+authors = "KC Hoover, D Botescu, P Fedurek, S Aarts, JC Berbesque"
+year = 2020
+tags = "human;identification;academic"
+license = "CC-BY-NC-ND-4.0"
+license_url = "https://github.com/kchoover14/smelling-in-the-wild/blob/b7c34435e0984ba5a1581bfe217377e067695f5a/README.md"
+license_class = "link_only"
+terms = "Repository README (commit b7c3443), section License: \"- Code and scripts are licensed under the [MIT License](LICENSE). - Data, figures, and written content © Kara C. Hoover, licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/).\" The repository also carries LICENSE-cc-by-nc-nd-4.0 (Attribution-NonCommercial-NoDerivatives 4.0 International). ND forbids the transformation pyrfume applies, so the data are not redistributed here. Conflicting older statement: the article (§2.3) says \"Data are shared at https://doi.org/10.6084/m9.figshare.11764272.v4 under the CC BY 4.0 license\", but on 2026-12-23 the Figshare API returned {\"message\": \"Entity not found: article\"} for article 11764272, so that deposit could not be verified or used; the more restrictive current GitHub terms apply."
+accessed = 2026-12-23
+extra = """Link-only archive: nothing from the source is committed. main.py downloads 4 files from kchoover14/smelling-in-the-wild at commit b7c34435e0984ba5a1581bfe217377e067695f5a, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/hoover_2020). Uses the authors' anonymised 2026 revision (revised-data-*.csv: ages binned to Under_50 / 50+, UIDs F_n field and L_n lab; field and lab participants are different people). The original data-field methods.xlsx (derived ability scores) is not used. Stimuli: 5 Sniffin' Sticks identification pens (peppermint, orange, rose, fish, garlic; paper §2.1). Pens are odour mixtures/products, so there is no CID column and no molecules.csv. Design: field study n = 29 (Tate, Southwark, Borough; 3 tests each), lab study n = 30 (Clean, Smelly; 2 tests each); 5 pens per test -> 29*15 + 30*10 = 735 trials (matches the paper and README: 59 participants). behavior_1 joins per trial: free description (as recorded), the authors' Cain (1979) 4-level code (data-cain.xlsx), the semantic code of the free description (lookup-free-codes-final.csv), the forced choice from the 22-term card and forced_correct by the authors' rule (chosen term contains the odour name, revised-script-forced.R). Free descriptions are odour-naming responses (the measurement), not personal free text; they are kept. One forced choice recorded as the string 'NA' (F_15, Tate, trial 2) is treated as missing."""
+
+[raw]
+"revised-data-free.csv" = { description = "Free descriptions, long form: Study, UID, Location, Age (binned), Sex, Trial, Odor, Free", url = "https://raw.githubusercontent.com/kchoover14/smelling-in-the-wild/b7c34435e0984ba5a1581bfe217377e067695f5a/revised-data-free.csv", sha256 = "aa98be8ea3e69a5718d26e94e053e5698a81f3b45697d0683a1d3ef58619d3c8", size_bytes = 47024 }
+"revised-data-forced.csv" = { description = "Forced choices, long form: UID, Study, Location, Sex, Age (binned), Trial, Odor, Forced", url = "https://raw.githubusercontent.com/kchoover14/smelling-in-the-wild/b7c34435e0984ba5a1581bfe217377e067695f5a/revised-data-forced.csv", sha256 = "dfc536180aee7da9b5b9eac4cf1d1e78b41e6cbc2ad094b3715fe3570e8dda4b", size_bytes = 45307 }
+"data-cain.xlsx" = { description = "Cain 4-level codes of the free descriptions, wide (sheets field, lab)", url = "https://raw.githubusercontent.com/kchoover14/smelling-in-the-wild/b7c34435e0984ba5a1581bfe217377e067695f5a/data-cain.xlsx", sha256 = "314a4ab11fbafb395b42cd3bc2fb1c35ad16bfc884da1a0a63d1750c607f9749", size_bytes = 24856 }
+"lookup-free-codes-final.csv" = { description = "Semantic code lookup for free descriptions (250 term x odour pairs)", url = "https://raw.githubusercontent.com/kchoover14/smelling-in-the-wild/b7c34435e0984ba5a1581bfe217377e067695f5a/lookup-free-codes-final.csv", sha256 = "208d0066a7534ab4a780d52435cdf0f17081b4efdf2a400a463b734e8161aa2d", size_bytes = 18543 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] files and builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "5 stimuli: Stimulus (odour), name, stimulus_type (Sniffin' Sticks identification pen), correct_forced_choice_label"
+"subjects.csv" = "59 participants: Subject (F_n field, L_n lab), study, sex, age_group (Under_50 | 50+)"
+"behavior_1.csv" = "735 trials, long form: Stimulus, Subject, study, location, location_type, trial (1-5 within test), free_response, free_cain_code (correct | near miss | far miss | incorrect), free_semantic_code, forced_choice, forced_correct (True/False)"

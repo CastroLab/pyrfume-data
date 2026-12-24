@@ -1,0 +1,77 @@
+{
+ "all_pass": true,
+ "archive": "ernstgard_2017",
+ "checks": [
+  {
+   "check": "median_OT_acrolein_17",
+   "detail": "16.75212",
+   "pass": true
+  },
+  {
+   "check": "median_OT_crotonaldehyde_0.8",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "median_OT_hexanal_97",
+   "detail": "97.4414",
+   "pass": true
+  },
+  {
+   "check": "acrolein_OT_16_of_18",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "crotonaldehyde_OT_18_of_20",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "crotonaldehyde_11_at_0.8",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "median_LT_crotonaldehyde_3",
+   "detail": "3.1",
+   "pass": true
+  },
+  {
+   "check": "amber_bottle_n_10",
+   "detail": "'Ten of the previous subjects were tested' with amber bottles",
+   "pass": true
+  },
+  {
+   "check": "molecules",
+   "detail": "[{'CID': 6184, 'MolecularWeight': 100.16, 'IsomericSMILES': 'CCCCCC=O', 'IUPACName': 'hexanal', 'name': 'hexanal'}, {'CID': 7847, 'MolecularWeight': 56.06, 'IsomericSMILES': 'C=CC=O', 'IUPACName': 'prop-2-enal', 'name': 'acrolein'}, {'CID': 447466, 'MolecularWeight': 70.09, 'IsomericSMILES': 'C/C=C/C=O', 'IUPACName': '(E)-but-2-enal', 'name': 'crotonaldehyde'}]",
+   "pass": true
+  },
+  {
+   "check": "confidence_range",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "spot_checks_behavior_1",
+   "detail": "[{\"row\": {\"Stimulus\": \"hexanal\", \"Subject\": 11, \"threshold_type\": \"odor_detection\", \"method\": \"olfactometer_bag\", \"threshold_ppb\": 14.61621}, \"raw\": 14.61621, \"ok\": \"True\"}, {\"row\": {\"Stimulus\": \"crotonaldehyde\", \"Subject\": 9, \"threshold_type\": \"odor_detection\", \"method\": \"olfactometer_bag\", \"threshold_ppb\": 0.8}, \"raw\": 0.8, \"ok\": \"True\"}, {\"row\": {\"Stimulus\": \"hexanal\", \"Subject\": 5, \"threshold_type\": \"odor_detection\", \"method\": \"olfactometer_bag\", \"threshold_ppb\": 146.1621}, \"raw\": 146.1621, \"ok\": \"True\"}, {\"row\": {\"Stimulus\": \"hexanal\", \"Subject\": 13, \"threshold_type\": \"odor_detection\", \"method\": \"olfactometer_bag\", \"threshold_ppb\": 146.1621}, \"raw\": 146.1621, \"ok\": \"True\"}, {\"row\": {\"Stimulus\": \"crotonaldehyde\", \"Subject\": 11, \"threshold_type\": \"odor_detection\", \"method\": \"olfactometer_bag\", \"threshold_ppb\": 2.2}, \"raw\": 2.2, \"ok\": \"True\"}]",
+   "pass": true
+  },
+  {
+   "check": "spot_checks_behavior_2",
+   "detail": "[{\"row\": {\"Stimulus\": \"crotonaldehyde\", \"Subject\": 6, \"confidence_pct_50_100\": 51, \"correct\": true, \"source_row\": 21}, \"raw\": [\"6\", \"cro\", \"51\", \"1\"], \"ok\": true}, {\"row\": {\"Stimulus\": \"hexanal\", \"Subject\": 3, \"confidence_pct_50_100\": 60, \"correct\": true, \"source_row\": 133}, \"raw\": [\"3\", \"hex\", \"60\", \"1\"], \"ok\": true}, {\"row\": {\"Stimulus\": \"hexanal\", \"Subject\": 1, \"confidence_pct_50_100\": 70, \"correct\": false, \"source_row\": 262}, \"raw\": [\"1\", \"hex\", \"70\", \"0\"], \"ok\": true}, {\"row\": {\"Stimulus\": \"hexanal\", \"Subject\": 10, \"confidence_pct_50_100\": 65, \"correct\": true, \"source_row\": 249}, \"raw\": [\"10\", \"hex\", \"65\", \"1\"], \"ok\": true}, {\"row\": {\"Stimulus\": \"crotonaldehyde\", \"Subject\": 18, \"confidence_pct_50_100\": 60, \"correct\": false, \"source_row\": 208}, \"raw\": [\"18\", \"cro\", \"60\", \"0\"], \"ok\": true}]",
+   "pass": true
+  }
+ ],
+ "observations": {
+  "acrolein_LT_note": "paper text: 'No lateralization threshold could be identified for acrolein'; S1 File has one acrolein LT (subject 1, 10.866 ppb)",
+  "acrolein_LT_values": 1,
+  "hexanal_LT_median_ppb": 487.207,
+  "hexanal_LT_note": "paper text gives median 390 ppb; S1 File's 8 values give 487.2",
+  "hexanal_OT_range_note": "paper text: 'individual values ranging ... (11.7-3911 ppb)'; S1 File uses a different set of concentration values (probably nominal vs measured)",
+  "hexanal_OT_range_ppb": [
+   14.61621,
+   4872.07
+  ]
+ }
+}

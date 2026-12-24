@@ -1,0 +1,60 @@
+{
+ "all_pass": true,
+ "archive": "morlein_2016",
+ "checks": [
+  {
+   "check": "n_samples_1031",
+   "detail": "1031 (r(1029) implies n = 1031)",
+   "pass": true
+  },
+  {
+   "check": "n_ratings_11000plus",
+   "detail": "11380",
+   "pass": true
+  },
+  {
+   "check": "n_assessors_10",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "pearson_skatole_0.59",
+   "detail": "0.5880",
+   "pass": true
+  },
+  {
+   "check": "pearson_androstenone_0.44",
+   "detail": "0.4432",
+   "pass": true
+  },
+  {
+   "check": "panel_mean_equals_dtM_mdev",
+   "detail": "mdev printed to 1 decimal",
+   "pass": true
+  },
+  {
+   "check": "score_range_0_5",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "molecules",
+   "detail": "[{'CID': 6736, 'name': '3-methylindole', 'IsomericSMILES': 'CC1=CNC2=CC=CC=C12'}, {'CID': 6852393, 'name': 'androstenone', 'IsomericSMILES': 'C[C@]12CC[C@H]3[C@H]([C@@H]1CC=C2)CC[C@@H]4[C@@]3(CCC(=O)C4)C'}]",
+   "pass": true
+  },
+  {
+   "check": "spot_checks",
+   "detail": "[{\"row\": {\"Stimulus\": 1223, \"Subject\": 10, \"rep\": 1, \"deviation_score_0_5\": 3}, \"raw_scores_for_pair\": [3], \"ok\": \"True\"}, {\"row\": {\"Stimulus\": 1314, \"Subject\": 3, \"rep\": 1, \"deviation_score_0_5\": 0}, \"raw_scores_for_pair\": [0], \"ok\": \"True\"}, {\"row\": {\"Stimulus\": 100, \"Subject\": 4, \"rep\": 1, \"deviation_score_0_5\": 3}, \"raw_scores_for_pair\": [3], \"ok\": \"True\"}, {\"row\": {\"Stimulus\": 682, \"Subject\": 2, \"rep\": 1, \"deviation_score_0_5\": 5}, \"raw_scores_for_pair\": [5, 4], \"ok\": \"True\"}, {\"row\": {\"Stimulus\": 1485, \"Subject\": 8, \"rep\": 1, \"deviation_score_0_5\": 3}, \"raw_scores_for_pair\": [3, 0], \"ok\": \"True\"}, {\"row\": {\"Stimulus\": 1447, \"Subject\": 10, \"rep\": 1, \"deviation_score_0_5\": 3}, \"raw_scores_for_pair\": [3], \"ok\": \"True\"}, {\"row\": {\"Mixture\": 1521, \"CID\": 6736, \"name\": \"skatole\", \"concentration_ppm\": 0.147, \"solvent\": \"pig fat\"}, \"raw\": 0.147, \"ok\": \"True\"}, {\"row\": {\"Mixture\": 1282, \"CID\": 6736, \"name\": \"skatole\", \"concentration_ppm\": 0.076, \"solvent\": \"pig fat\"}, \"raw\": 0.076, \"ok\": \"True\"}, {\"row\": {\"Mixture\": 4202, \"CID\": 6736, \"name\": \"skatole\", \"concentration_ppm\": 0.059, \"solvent\": \"pig fat\"}, \"raw\": 0.059, \"ok\": \"True\"}, {\"row\": {\"Mixture\": 1423, \"CID\": 6736, \"name\": \"skatole\", \"concentration_ppm\": 0.179, \"solvent\": \"pig fat\"}, \"raw\": 0.179, \"ok\": \"True\"}, {\"row\": {\"Mixture\": 896, \"CID\": 6736, \"name\": \"skatole\", \"concentration_ppm\": 0.038, \"solvent\": \"pig fat\"}, \"raw\": 0.038, \"ok\": \"True\"}]",
+   "pass": true
+  }
+ ],
+ "observations": {
+  "assessor_sample_pairs_rated_twice": 1390,
+  "samples_by_n_ratings": {
+   "10": 732,
+   "20": 139,
+   "8": 160
+  },
+  "samples_with_androstenone_0": 13
+ }
+}

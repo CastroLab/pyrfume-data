@@ -1,0 +1,146 @@
+{
+ "resolver": "pubchem_bulk",
+ "pubchem_snapshot": "2026-12-23",
+ "lookups": {
+  "4-pentanoic acid": {
+   "cid": null,
+   "via": "name",
+   "candidates": [],
+   "note": "Name as printed in the paper; not a valid chemical name (pentanoic acid has no 4-locant). Probably 4-pentenoic acid (CAS 591-80-0, CID 61138, a Dravnieks atlas odorant; abbreviation '4Pe'), but the atlas also lists pentanoic acid (CAS 109-52-4), so it is left unresolved."
+  },
+  "55704-78-4": {
+   "cid": 62105,
+   "via": "cas",
+   "candidates": [
+    62105
+   ],
+   "note": "CAS for 'cyclodithalfarol' is not given by Kato et al.; it is taken from the Dravnieks (1985) Atlas of Odor Character Profiles, which the paper cites (ref. 62) as the list the 10 odorants were selected from, as digitized in pyrfume dravnieks_1985/Dravnieks_molecules.xlsx (Name 'Cyclodithalfarol', CAS 55704-78-4)."
+  },
+  "acetophenone": {
+   "cid": 7410,
+   "via": "name",
+   "candidates": [
+    7410
+   ]
+  },
+  "allyl caproate": {
+   "cid": 31266,
+   "via": "name",
+   "candidates": [
+    31266
+   ]
+  },
+  "alpha-pinene": {
+   "cid": 6654,
+   "via": "name",
+   "candidates": [
+    6654
+   ]
+  },
+  "citral": {
+   "cid": 638011,
+   "via": "name",
+   "candidates": [
+    638011
+   ]
+  },
+  "cyclodithalfarol": {
+   "cid": null,
+   "via": "name",
+   "candidates": []
+  },
+  "fructone": {
+   "cid": 80865,
+   "via": "name",
+   "candidates": [
+    80865
+   ]
+  },
+  "hexanal": {
+   "cid": 6184,
+   "via": "name",
+   "candidates": [
+    6184
+   ]
+  },
+  "linalool": {
+   "cid": 6549,
+   "via": "name",
+   "candidates": [
+    6549
+   ]
+  },
+  "vanillin": {
+   "cid": 1183,
+   "via": "name",
+   "candidates": [
+    1183
+   ]
+  }
+ },
+ "properties": {
+  "1183": {
+   "CID": 1183,
+   "IsomericSMILES": "COC1=C(C=CC(=C1)C=O)O",
+   "IUPACName": "4-hydroxy-3-methoxybenzaldehyde",
+   "MolecularWeight": 152.15,
+   "name": "vanillin"
+  },
+  "6184": {
+   "CID": 6184,
+   "IsomericSMILES": "CCCCCC=O",
+   "IUPACName": "hexanal",
+   "MolecularWeight": 100.16,
+   "name": "hexanal"
+  },
+  "6549": {
+   "CID": 6549,
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C",
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol",
+   "MolecularWeight": 154.25,
+   "name": "linalool"
+  },
+  "6654": {
+   "CID": 6654,
+   "IsomericSMILES": "CC1=CCC2CC1C2(C)C",
+   "IUPACName": "2,6,6-trimethylbicyclo[3.1.1]hept-2-ene",
+   "MolecularWeight": 136.24,
+   "name": "alpha-pinene"
+  },
+  "7410": {
+   "CID": 7410,
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "IUPACName": "1-phenylethanone",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "31266": {
+   "CID": 31266,
+   "IsomericSMILES": "CCCCCC(=O)OCC=C",
+   "IUPACName": "prop-2-enyl hexanoate",
+   "MolecularWeight": 156.22,
+   "name": "allyl hexanoate"
+  },
+  "62105": {
+   "CID": 62105,
+   "IsomericSMILES": "CC1(CSC(CS1)(C)O)O",
+   "IUPACName": "2,5-dimethyl-1,4-dithiane-2,5-diol",
+   "MolecularWeight": 180.29,
+   "name": "2,5-dimethyl-1,4-dithiane-2,5-diol"
+  },
+  "80865": {
+   "CID": 80865,
+   "IsomericSMILES": "CCOC(=O)CC1(OCCO1)C",
+   "IUPACName": "ethyl 2-(2-methyl-1,3-dioxolan-2-yl)acetate",
+   "MolecularWeight": 174.2,
+   "name": "fructone"
+  },
+  "638011": {
+   "CID": 638011,
+   "IsomericSMILES": "CC(=CCC/C(=C/C=O)/C)C",
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "MolecularWeight": 152.24,
+   "name": "citral"
+  }
+ }
+}

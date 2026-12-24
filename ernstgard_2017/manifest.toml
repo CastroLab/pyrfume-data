@@ -1,0 +1,40 @@
+# Manifest for Ernstgård et al., 2017: individual odor detection and lateralization thresholds (ppb) for acrolein, crotonaldehyde and hexanal, plus trial confidence ratings, 20 subjects
+[source]
+doi = "10.1371/journal.pone.0185479"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614536/"
+title = "Measures of odor and lateralization thresholds of acrolein, crotonaldehyde, and hexanal using a novel vapor delivery technique"
+authors = "L Ernstgård, AM Dwivedi, JN Lundström, G Johanson"
+year = 2017
+tags = "human;threshold;academic"
+license = "CC-BY-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614536/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """S1 File of the PLoS ONE article ("© 2017 Ernstgård et al This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited."), downloaded from figshare (10.1371/journal.pone.0185479.s001). \
+Design (paper): 20 healthy volunteers (average age 28, range 22-40, 7 men); odor detection thresholds (OT) by a new bag olfactometer, 2-AFC with stepwise increasing concentrations; lateralization thresholds (LT) starting from the individual OT; hexanal OT repeated with amber bottles in 10 subjects; after each choice a confidence rating on a 50-100 % scale. \
+behavior_1.csv: one row per subject x compound x threshold type x method with a threshold in the S1 File (ppb as in the column headers; for the amber-bottle method the header also says ppb). Blank cells (no threshold obtained: not detected/lateralized within the tested range, or not tested) are omitted, not written as blank rows. behavior_2.csv: the 365 rated trials as released (the source sheet is sorted by confidence and does not give trial concentration or order; source_row keeps the sheet order). \
+CIDs from the compound names via tools/pubchem_bulk.py; each matched one CID. crotonaldehyde -> CID 447466 ((E)-but-2-enal), the CID PubChem files under the name 'crotonaldehyde'; the paper does not state the isomer (commercial 99.5% crotonaldehyde is predominantly trans). \
+No individual demographics released (subjects.csv has IDs only). Source-vs-text discrepancies kept as released (qc_report.json observations): one acrolein LT value in the file although the text says none could be identified; hexanal LT median 487 ppb in the file vs 390 ppb in the text; hexanal OT concentration values differ from the range quoted in the text (11.7-3911 ppb). The medians OT 17 / 0.8 / 97 ppb and LT crotonaldehyde 3 ppb match."""
+
+[raw]
+"pone.0185479.s001.xlsx" = "S1 File, exact file (sheets: OT data, LT data, Confidence rating data)"
+
+[processed]
+"molecules.csv" = "3 aldehydes (PubChem properties)"
+"stimuli.csv" = "3 stimuli: Stimulus (compound name), CID, name, purity (paper), vehicle"
+"subjects.csv" = "20 subjects: Subject (source number), group"
+"behavior_1.csv" = "Individual thresholds (79): Stimulus, Subject, threshold_type (odor_detection, lateralization), method (olfactometer_bag, amber_bottle), threshold_ppb"
+"behavior_2.csv" = "Rated trials (365): Stimulus, Subject, confidence_pct_50_100, correct (True/False), source_row"
+
+[code]
+"main.py" = "Processing workflow (offline; CIDs from cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once from the repo root)"
+"qc.py" = "Paper reconciliation and spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 3
+n_molecules = 3
+n_rows = 444
+unresolved_stimuli = 0
+notes = "Small archive; see qc_report.json observations for three source-vs-text discrepancies."

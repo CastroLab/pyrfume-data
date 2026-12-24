@@ -1,0 +1,5 @@
+Subject,gene_symbol,species,alias,variant,population,sampling
+olfr151_osn,Olfr151,Mus musculus,M71,"Olfr151-IRES-tauGFP knock-in, homozygous (Olfr151 GFP/GFP)",OSNs transcribing Olfr151,GFP+ OSNs FAC-sorted from whole MOE; 7-week-old males; 3 samples x 4 pooled mice per condition
+olfr16_osn,Olfr16,Mus musculus,MOR23,"Olfr16-IRES-tauGFP knock-in, homozygous (Olfr16 GFP/GFP)",OSNs transcribing Olfr16,"FACS-seq: GFP+ OSNs from whole MOE, 7-week-old males, 3 samples x 4 pooled mice per condition; RNAscope: Olfr16+ cells on MOE sections, 5-week-old males and females"
+olfr171_osn,Olfr171,Mus musculus,,C57BL/6J (wild type),OSNs transcribing Olfr171,"in situ hybridization (Olfr171 probe) on MOE sections; adult males, 4 exposed + 4 control mice"
+wt_moe,,Mus musculus,,wild type (von der Weid et al. 2015),whole main olfactory epithelium,bulk RNA-seq of 8-week-old male MOE (reads from von der Weid et al. 2015); 3 exposed + 3 control
