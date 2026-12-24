@@ -102,3 +102,13 @@ One line per archive added or changed (see STANDARDS.md §15):
 - 2026-12-24  add adak_2020 (1250 rows, 5 molecules) #99
 - 2026-12-24  add ziyatdinov_2015 (303456 rows, 2 molecules) #100
 - 2026-12-24  add vergara_2013 (1433760 rows, 10 molecules) #101
+- 2026-12-24  add hsdb (4433 rows, 2233 molecules) #103
+- 2026-12-24  add worner_2025 (128451 rows, 3 molecules) #104
+- 2026-12-24  add zhao_2023 (810900 rows, 6 molecules) #105
+- 2026-12-24  add ulkcdi (164580 rows, 0 molecules) #107
+- 2026-12-24  add villiere_2019 (52608 rows, 68 molecules) #108
+- 2026-12-24  add chebi (839 rows, 573 molecules) #109
+- 2026-12-24  add chen_2025 (4657 rows, 102 molecules) #110
+- 2026-12-24  add luo_2026 (147200 rows, 1 molecules) #111
+- 2026-12-24  add burns_2023 (102313 rows, 3487 molecules) #112
+- 2026-12-24  add burgues_2018 (1119503 rows, 1 molecules) #113
