@@ -22,7 +22,8 @@ subjects.csv: gene_symbol = source symbol (2019 MGI 'Olfr' nomenclature), not re
 Molecules: both odorants given by name and drawn in Fig. 2A (no CAS). TMT: the name '2,5-dihydro-2,4,5-trimethylthiazoline' is a PubChem synonym of CID 263626 only, and the Fig. 2A structure (C=N between the S- and N-bound ring carbon) has the same InChIKey (CIEKNJJOENYFQL-UHFFFAOYSA-N, 2,4,5-trimethyl-4,5-dihydrothiazole). Note for users: the name literally denotes the 3-thiazoline isomer (CID 181287), which is how 'TMT' fox odor is often described; the archive follows the source's drawn structure and the unique name match. No stereo given (racemic/unspecified). 0 unresolved stimuli.
 Not tabulated (raw only): Ext. Data 2-11/2-12/3-3/3-4/5-2 are subsets of the tabulated data; Ext. Data 1 (s26) is the authors' R code.
 Raw reads: GEO GSE135101 (reference only, not mirrored): https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135101
-M2OR overlap: 0 rows in M2OR (M2OR_20230428.csv) carry this DOI; 0 rows carry Jiang 2015 (10.1038/nn.4104) or von der Weid 2015 (10.1038/nn.4100). Everything here is new relative to M2OR."""
+M2OR overlap: 0 rows in M2OR (M2OR_20230428.csv) carry this DOI; 0 rows carry Jiang 2015 (10.1038/nn.4104) or von der Weid 2015 (10.1038/nn.4100). Everything here is new relative to M2OR.
+Overlap with vihani_2021: physiology_1 (pS6-IP-Seq, 8 conditions) comes from the same libraries as the acetophenone and TMT 0.01/0.1/1/100 % conditions of vihani_2021, which re-quantifies them over 1,102 ORs (per-sample read counts r = 0.985-0.992, 11-13 % higher there). Do not treat the two archives as independent replicates. physiology_2, physiology_3 and physiology_4 are not in vihani_2021."""
 
 [raw]
 "enu-eN-NWR-0103-19-s09.xlsx" = "Extended Data 2-2: edgeR + read counts, 0.01% ACT, 1088 ORs (PMC OA bucket PMC7189481.1)"
