@@ -1,0 +1,42 @@
+# Manifest for Parma et al., 2020: GCCR001 global survey of self-rated smell, taste and chemesthesis before/during/after respiratory illness (COVID-19)
+[source]
+doi = "10.1093/chemse/bjaa041"
+url = "https://github.com/GCCR/GCCR001"
+title = "More Than Smell—COVID-19 Is Associated With Severe Impairment of Smell, Taste, and Chemesthesis"
+authors = "V Parma, K Ohla, MG Veldhuizen, MY Niv, CE Kelly, AJ Bakke, KW Cooper, C Bouysset, N Pirastu, M Dibattista, ... GCCR Group Author, DR Reed, T Hummel, SD Munger, JE Hayes"
+year = 2020
+tags = "human;behavior;academic"
+license = "CC0-1.0"
+license_url = "https://github.com/GCCR/GCCR001/blob/e54b5ea7cf363e3cd363263a001da6d74333f035/README.md"
+license_class = "open"
+accessed = 2026-12-23
+extra = """NO PHYSICAL ODOR STIMULUS. This is a self-report survey (Global Consortium for Chemosensory Research, GCCR, wave 1, data pulled 2020-04-18, crowdsourced online in many languages). Ingested under the round-2 permissive scope rule: a 'stimulus' here is a rated survey item, e.g. smell_before_illness (stimuli.csv column stimulus_type = 'survey question (self-rated ability)' or 'survey question (check-all-that-apply change)'). There are no molecules, no CIDs and no molecules.csv.
+License: repository README, section Licenses: 'Data : CC-0 (http://creativecommons.org/publicdomain/zero/1.0/) attribution requested in reuse'; text and figures CC-BY-4.0; code MIT (DESCRIPTION 'License: MIT + file LICENSE'). Please cite Parma et al. 2020 (attribution requested).
+Raw file: analysis/paper/Covid_Results_GCCR001.csv (19,035 rows x 86 columns) at commit e54b5ea7cf363e3cd363263a001da6d74333f035 (commit id from the codeload zip comment). It is referenced remotely (url + sha256), NOT committed, because it contains free text and city of residence. GitHub is not one of the durable hosts listed in STANDARDS §3; no Zenodo/OSF deposit of this file was found; the URL is pinned to a commit hash.
+PRIVACY, dropped columns (never written): City_of_Residence; COVID_diagnosis_COMMENTS; all 8 'Comment_-_*' free-text fields; Other_medications; Other_info_-_open_end. Country_of_Residence is free text (547 spellings after case folding, some are city or county names); it is generalised to ISO 3166-1 alpha-3 (subjects.csv country_iso3) only for spellings given by >= 10 respondents that unambiguously name a country (plus 'bergamo' -> ITA, an Italian province); all other entries are blank (16,111 of 19,034 subjects have a code). Year of birth, gender and onset date are kept as released.
+Rows: one source row is dropped in code (row 51, a test submission whose free-text fields read 'TEST DELETE RESPONSES' / 'test delete data'). Subject = 1-based row number in the source file (as the paper's analysis_GCCR001.Rmd, ID = seq.int(nrow)); there are no source participant IDs. 948 subjects have no released value left (they had only free text or nothing); they are kept so that Subject = source row. Source notes respondents were de-duplicated by e-mail in the paper; e-mails are not in the release, so duplicates may remain (e.g. Subjects 1 and 2 look like a double submission).
+Scales: VAS items 0-100 (rating_0_100), continuous, as released (questions 12, 15, 16, 19 and the after-illness block; higher = better ability, except blocked_nose_* where higher = more blocked). Check-all-that-apply items (question 13 smell changes, question 17 basic tastes): ticked True/False; blank (no row) when the block was not answered. The source spells 'Chemethesis_before_illness' (sic); mapped to stimulus chemesthesis_before_illness.
+Codes (subjects.csv): gender 0 female, 1 male, 2 other, 3 prefer not to say (recode in analysis_GCCR001.Rmd). covid_diagnosis_code: 1 = diagnosed by clinical examination, 2 and 3 = lab tested (per analysis_GCCR001.Rmd); codes 4-8 are not documented in the repository (kept as released). recovery_code (Recovery_y/n, 0-3) and referred_to_survey_code (1-4) are undocumented integer codes, kept as released. cigarettes_per_day and ecigarette_days_last_30 as released (0-31). All other subject columns are the source's 0/1 tick boxes as True/False with snake_case names.
+Paper reconciliation: the paper analysed 4039 participants (2913 women, 1118 men, 8 other, aged 19-79) with a lab or clinical COVID-19 diagnosis. Selecting subjects with all 8 before/during VAS ratings and covid_diagnosis_code in {1,2,3} gives 4042 (2915 female, 1119 male, 8 other/prefer not to say); one has year_of_birth 1900 (outside 19-79) and the other 2 are presumably the e-mail duplicates the paper removed.
+Overlap: GCCR002 (gerkin_2021) re-released a later cut of the same survey (15,747 respondents with respiratory illness, data through early July 2020) with different IDs; the two archives share respondents but cannot be linked."""
+
+[raw]
+"Covid_Results_GCCR001.csv" = { description = "GCCR001 wave-1 survey export, 19,035 respondents x 86 columns (GitHub GCCR/GCCR001 analysis/paper/, commit e54b5ea). Not committed (contains free text and city)", url = "https://raw.githubusercontent.com/GCCR/GCCR001/e54b5ea7cf363e3cd363263a001da6d74333f035/analysis/paper/Covid_Results_GCCR001.csv", sha256 = "0ee3d8f983d3eab45964affb82370f5f5419b008547a1bfc67a1061b26b06ca4", size_bytes = 7211793 }
+
+[processed]
+"stimuli.csv" = "21 rated survey items (no physical stimulus): Stimulus, stimulus_type, modality (smell, taste, chemesthesis, nasal blockage), timepoint (before / during / after illness), response_scale, source_column"
+"subjects.csv" = "19,034 respondents: Subject (source row number), year_of_birth, gender, country_iso3, respiratory_illness, date_of_onset (ISO), covid_diagnosis_code, recovery_code, referred_to_survey_code, cigarettes_per_day, ecigarette_days_last_30, and True/False tick boxes for other illnesses, symptoms, smoking/vaping, prior conditions"
+"behavior_1.csv" = "Self-rated ability, long form: Stimulus, Subject, rating_0_100 (VAS). 12 items (smell, taste, chemesthesis, blocked nose x before, during, after illness)"
+"behavior_2.csv" = "Self-reported qualitative changes, long form: Stimulus, Subject, ticked (True/False). 4 smell-change items (loss, quality change/parosmia, phantom smells/phantosmia, fluctuation) and 5 basic-taste-change items"
+
+[code]
+"main.py" = "Processing workflow: downloads and verifies the remote raw file, drops private columns, writes processed tables"
+"qc.py" = "QC: counts, ranges, paper reconciliation, raw spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 21
+n_molecules = 0
+n_rows = 179787
+unresolved_stimuli = 0
+notes = "No molecular stimuli by nature (survey items); stimuli.csv has no CID column."

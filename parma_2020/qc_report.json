@@ -1,0 +1,92 @@
+{
+ "archive": "parma_2020",
+ "n_checks": 17,
+ "n_pass": 17,
+ "checks": [
+  {
+   "check": "raw_shape",
+   "pass": true,
+   "detail": "(19035, 86)"
+  },
+  {
+   "check": "n_stimuli_21",
+   "pass": true,
+   "detail": "21"
+  },
+  {
+   "check": "n_subjects_19034",
+   "pass": true,
+   "detail": "19,035 source rows minus 1 test row"
+  },
+  {
+   "check": "test_row_dropped",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "behavior_1_rows_equal_nonmissing_raw",
+   "pass": true,
+   "detail": "99526 vs 99526"
+  },
+  {
+   "check": "behavior_2_rows_equal_nonmissing_raw",
+   "pass": true,
+   "detail": "80261 vs 80261"
+  },
+  {
+   "check": "range_rating_0_100",
+   "pass": true,
+   "detail": "min 0.0 max 100.0"
+  },
+  {
+   "check": "ticked_boolean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "no_duplicate_stimulus_subject",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "privacy_text_columns_subjects",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "privacy_country_iso3_only",
+   "pass": true,
+   "detail": "{'FRA': 8513, 'ITA': 2797, 'USA': 2440, 'GBR': 753, 'BEL': 300}"
+  },
+  {
+   "check": "privacy_no_city_values",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "paper_n_4039",
+   "pass": true,
+   "detail": "archive 4042 (gender {'female': 2915, 'male': 1119, 'prefer not to say': 5, 'other': 3}) vs paper 4039 (2913 women, 1118 men, 8 other); difference = e-mail de-duplication (not reproducible) and age filter 19-79 (1 older)"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "smell_before_illness/8168: archive 99.1 raw 99.1; blocked_nose_during_illness/13727: archive 98.5 raw 98.5; taste_after_illness/529: archive 89.9 raw 89.9; smell_before_illness/12567: archive 99.1 raw 99.1; blocked_nose_during_illness/7564: archive 57.0 raw 57.0"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "taste_change_salty/14659: archive True raw True; smell_change_fluctuates/3108: archive False raw False; smell_change_phantom_phantosmia/3814: archive True raw True; taste_change_savory_umami/17655: archive True raw True; taste_change_sweet/8365: archive False raw False"
+  },
+  {
+   "check": "spot_subjects",
+   "pass": true,
+   "detail": "4804: yob 1989.0/1989.0 fever True/1.0; 9518: yob 1995.0/1995.0 fever True/1.0; 10696: yob 1989.0/1989.0 fever True/1.0; 11457: yob 1966.0/1966.0 fever nan/nan; 10087: yob 1978.0/1978.0 fever nan/nan"
+  },
+  {
+   "check": "info_mean_smell_change_lab",
+   "pass": true,
+   "detail": "mean smell during-before, lab-tested: -81.5 VAS points"
+  }
+ ]
+}
