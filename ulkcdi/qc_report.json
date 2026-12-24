@@ -1,0 +1,424 @@
+{
+ "all_pass": true,
+ "archive": "ulkcdi",
+ "checks": [
+  {
+   "check": "n raw CSV runs (verification record: 57)",
+   "expected": 57,
+   "note": "",
+   "observed": 57,
+   "pass": true
+  },
+  {
+   "check": "n runs in runs.csv",
+   "expected": 57,
+   "note": "",
+   "observed": 57,
+   "pass": true
+  },
+  {
+   "check": "fw_3_0_1 runs / fw_2_0_1 runs",
+   "expected": [
+    48,
+    9
+   ],
+   "note": "",
+   "observed": [
+    48,
+    9
+   ],
+   "pass": true
+  },
+  {
+   "check": "README: '15 different smells' = fw_3_0_1 classes",
+   "expected": 15,
+   "note": "",
+   "observed": 15,
+   "pass": true
+  },
+  {
+   "check": "fw_3_0_1 class labels == README class map (in code order)",
+   "expected": [
+    "ambient air",
+    "ambient room",
+    "cocacola",
+    "cocacola cold",
+    "dasani water",
+    "dasani water cold",
+    "motts applejuice",
+    "motts applejuice cold",
+    "pureleaf sweettea",
+    "pureleaf sweettea cold",
+    "redbull",
+    "redbull cold",
+    "starbucks dark coffee cold",
+    "starbucks dark roast coffee",
+    "starbucks dark roast coffee hot"
+   ],
+   "note": "",
+   "observed": [
+    "ambient air",
+    "ambient room",
+    "cocacola",
+    "cocacola cold",
+    "dasani water",
+    "dasani water cold",
+    "motts applejuice",
+    "motts applejuice cold",
+    "pureleaf sweettea",
+    "pureleaf sweettea cold",
+    "redbull",
+    "redbull cold",
+    "starbucks dark coffee cold",
+    "starbucks dark roast coffee",
+    "starbucks dark roast coffee hot"
+   ],
+   "pass": true
+  },
+  {
+   "check": "n stimuli (15 README classes + 2 fw_2_0_1 classes)",
+   "expected": 17,
+   "note": "",
+   "observed": 17,
+   "pass": true
+  },
+  {
+   "check": "README: '3-4 samples collected per beverage' (+1 long run in round 2); runs per fw3 beverage class",
+   "expected": "3-4 per beverage class (ambient air 1)",
+   "note": "Per beverage x round: round 1 has 3 runs (+1 ~200 s run for coca-cola and for coffee, the latter labelled without 'hot'); round 2 has 4 runs each incl. one ~200 s run, matching 'This round of data collection included 1 additional measurement for each beverage that lasted 3 minutes'.",
+   "observed": {
+    "ambient_air": 1,
+    "ambient_room": 3,
+    "cocacola": 4,
+    "cocacola_cold": 4,
+    "dasani_water": 3,
+    "dasani_water_cold": 4,
+    "motts_applejuice": 3,
+    "motts_applejuice_cold": 4,
+    "pureleaf_sweettea": 3,
+    "pureleaf_sweettea_cold": 4,
+    "redbull": 3,
+    "redbull_cold": 4,
+    "starbucks_dark_coffee_cold": 4,
+    "starbucks_dark_roast_coffee": 1,
+    "starbucks_dark_roast_coffee_hot": 3
+   },
+   "pass": true
+  },
+  {
+   "check": "samples fw_3_0_1 (raw data rows)",
+   "expected": 1452,
+   "note": "",
+   "observed": 1452,
+   "pass": true
+  },
+  {
+   "check": "samples fw_2_0_1 (raw data rows, 120 per file)",
+   "expected": 1080,
+   "note": "",
+   "observed": 1080,
+   "pass": true
+  },
+  {
+   "check": "physiology_2 rows = total samples",
+   "expected": 2532,
+   "note": "",
+   "observed": 2532,
+   "pass": true
+  },
+  {
+   "check": "physiology_1 rows = total samples x 64 channels",
+   "expected": 162048,
+   "note": "",
+   "observed": 162048,
+   "pass": true
+  },
+  {
+   "check": "n subjects (64 sensor channels)",
+   "expected": 64,
+   "note": "",
+   "observed": 64,
+   "pass": true
+  },
+  {
+   "check": "source parser active channels (dataset_gen.py channel_map)",
+   "expected": 45,
+   "note": "dataset_gen.py drops 19 of 64 channels (ch1, ch2, ch15-21, ch31-34, ch47-50, ch63, ch64); recorded, not applied",
+   "observed": 45,
+   "pass": true
+  },
+  {
+   "check": "no missing values in physiology_1.value",
+   "expected": 0,
+   "note": "",
+   "observed": 0,
+   "pass": true
+  },
+  {
+   "check": "all fw_3_0_1 runs: same device serial / firmware",
+   "expected": [
+    1,
+    1
+   ],
+   "note": "metadata device_firmware_info version is 2.1.1 although the folder is named fw_3_0_1; folder README says 'Device firmware version : 3.0.1'. Both recorded.",
+   "observed": [
+    1,
+    1
+   ],
+   "pass": true
+  },
+  {
+   "check": "sensor values within detector_type bounds [0, 350000] (from metadata)",
+   "expected": true,
+   "note": "observed min 1036.4, max 127386.8",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "temperature range (unit not stated; plausible degC)",
+   "expected": "15-40",
+   "note": "",
+   "observed": [
+    23.42,
+    30.4
+   ],
+   "pass": true
+  },
+  {
+   "check": "humidity range (unit not stated; plausible %RH)",
+   "expected": "0-100",
+   "note": "",
+   "observed": [
+    19.51,
+    95.290001
+   ],
+   "pass": true
+  },
+  {
+   "check": "fw_3_0_1 sampling interval ~2.4 s",
+   "expected": "2.25-2.55 s",
+   "note": "",
+   "observed": [
+    2.3,
+    2.475
+   ],
+   "pass": true
+  },
+  {
+   "check": "fw_2_0_1 s_k vs fw_3_0_1 ch(k+1): Spearman rho of per-channel median levels",
+   "expected": ">0.9",
+   "note": "supports the channel mapping used (s_0 = ch1 ... s_63 = ch64)",
+   "observed": 0.9914,
+   "pass": true
+  },
+  {
+   "check": "spot checks vs raw (16 random rows)",
+   "expected": 16,
+   "note": "",
+   "observed": 16,
+   "pass": true
+  }
+ ],
+ "spot_checks": [
+  {
+   "Subject": 2,
+   "archive": 26641.7,
+   "file": "raw_data/fw_3_0_1/smell_annotator/Starbucks Dark Roast Coffee 4.csv",
+   "pass": true,
+   "raw": 26641.7,
+   "run": 23,
+   "sample": 5,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 27,
+   "archive": 1391.5,
+   "file": "raw_data/fw_2_0_1/smell_sensor_usb/coffee_hkrb_2.csv",
+   "pass": true,
+   "raw": 1391.5,
+   "run": 50,
+   "sample": 37,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 14,
+   "archive": 1101.4,
+   "file": "raw_data/fw_2_0_1/smell_sensor_usb/normal_hkrb_1.csv",
+   "pass": true,
+   "raw": 1101.4,
+   "run": 53,
+   "sample": 91,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 27,
+   "archive": 1216.7,
+   "file": "raw_data/fw_2_0_1/smell_sensor_usb/normal_hkrb_5.csv",
+   "pass": true,
+   "raw": 1216.7,
+   "run": 57,
+   "sample": 54,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 44,
+   "archive": 2305.6,
+   "file": "raw_data/fw_2_0_1/smell_sensor_usb/normal_hkrb_2.csv",
+   "pass": true,
+   "raw": 2305.6,
+   "run": 54,
+   "sample": 63,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 17,
+   "archive": 106573.7,
+   "file": "raw_data/fw_3_0_1/smell_annotator/Motts_AppleJuice_Cold_1.csv",
+   "pass": true,
+   "raw": 106573.7,
+   "run": 40,
+   "sample": 35,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 57,
+   "archive": 1594.4,
+   "file": "raw_data/fw_3_0_1/smell_annotator/Dasani_Water_1.csv",
+   "pass": true,
+   "raw": 1594.4,
+   "run": 7,
+   "sample": 16,
+   "table": "physiology_1"
+  },
+  {
+   "Subject": 41,
+   "archive": 4176.7,
+   "file": "raw_data/fw_3_0_1/smell_annotator/CocaCola_Cold_1.csv",
+   "pass": true,
+   "raw": 4176.7,
+   "run": 44,
+   "sample": 48,
+   "table": "physiology_1"
+  },
+  {
+   "archive": [
+    29.91,
+    19.58
+   ],
+   "file": "raw_data/fw_2_0_1/smell_sensor_usb/normal_hkrb_2.csv",
+   "pass": true,
+   "raw": [
+    29.91,
+    19.58
+   ],
+   "run": 54,
+   "sample": 70,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    26.959999,
+    37.32
+   ],
+   "file": "raw_data/fw_3_0_1/smell_annotator/Dasani_Water_Cold_1.csv",
+   "pass": true,
+   "raw": [
+    26.959999,
+    37.32
+   ],
+   "run": 28,
+   "sample": 19,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    23.82,
+    35.73
+   ],
+   "file": "raw_data/fw_3_0_1/smell_annotator/Ambient_Room_1.csv",
+   "pass": true,
+   "raw": [
+    23.82,
+    35.73
+   ],
+   "run": 1,
+   "sample": 16,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    27.48,
+    27.33
+   ],
+   "file": "raw_data/fw_2_0_1/smell_sensor_usb/normal_hkrb_4.csv",
+   "pass": true,
+   "raw": [
+    27.48,
+    27.33
+   ],
+   "run": 56,
+   "sample": 11,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    23.42,
+    37.169998
+   ],
+   "file": "raw_data/fw_3_0_1/smell_annotator/Ambient_Room_1.csv",
+   "pass": true,
+   "raw": [
+    23.42,
+    37.169998
+   ],
+   "run": 1,
+   "sample": 1,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    27.959999,
+    35.25
+   ],
+   "file": "raw_data/fw_3_0_1/smell_annotator/PureLeaf_SweetTea_Cold_1.csv",
+   "pass": true,
+   "raw": [
+    27.959999,
+    35.25
+   ],
+   "run": 32,
+   "sample": 29,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    29.34,
+    45.110001
+   ],
+   "file": "raw_data/fw_3_0_1/smell_annotator/CocaCola_1.csv",
+   "pass": true,
+   "raw": [
+    29.34,
+    45.110001
+   ],
+   "run": 19,
+   "sample": 12,
+   "table": "physiology_2"
+  },
+  {
+   "archive": [
+    28.440001,
+    35.720001
+   ],
+   "file": "raw_data/fw_3_0_1/smell_annotator/PureLeaf_SweetTea_Cold_4.csv",
+   "pass": true,
+   "raw": [
+    28.440001,
+    35.720001
+   ],
+   "run": 35,
+   "sample": 10,
+   "table": "physiology_2"
+  }
+ ]
+}

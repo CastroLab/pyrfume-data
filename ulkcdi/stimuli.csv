@@ -1,0 +1,18 @@
+Stimulus,name,product,serving_condition,substance_name,source_class_code,firmware_dir,n_runs
+ambient_air,ambient air,ambient office air,ambient (round 2),Other,0,fw_3_0_1,1
+ambient_room,ambient room,ambient office air,ambient (round 1),Normal_air,1,fw_3_0_1,3
+cocacola,cocacola,Coca-Cola soft drink,room temperature,Soda,2,fw_3_0_1,4
+cocacola_cold,cocacola cold,Coca-Cola soft drink,refrigerated,Soda,3,fw_3_0_1,4
+coffee_hkrb,coffee hkrb,coffee (unspecified),unspecified,,,fw_2_0_1,4
+dasani_water,dasani water,Dasani bottled water,room temperature,Water,4,fw_3_0_1,3
+dasani_water_cold,dasani water cold,Dasani bottled water,refrigerated,Water,5,fw_3_0_1,4
+motts_applejuice,motts applejuice,Mott's apple juice,room temperature,Juice,6,fw_3_0_1,3
+motts_applejuice_cold,motts applejuice cold,Mott's apple juice,refrigerated,Juice,7,fw_3_0_1,4
+normal_hkrb,normal hkrb,"'normal' (unspecified; likely ambient air, not stated)",unspecified,,,fw_2_0_1,5
+pureleaf_sweettea,pureleaf sweettea,Pure Leaf sweet tea,room temperature,Tea,8,fw_3_0_1,3
+pureleaf_sweettea_cold,pureleaf sweettea cold,Pure Leaf sweet tea,refrigerated,Tea,9,fw_3_0_1,4
+redbull,redbull,Red Bull energy drink,room temperature,Energy Drink,10,fw_3_0_1,3
+redbull_cold,redbull cold,Red Bull energy drink,refrigerated,Energy Drink,11,fw_3_0_1,4
+starbucks_dark_coffee_cold,starbucks dark coffee cold,Starbucks dark roast coffee,refrigerated,Coffee,12,fw_3_0_1,4
+starbucks_dark_roast_coffee,starbucks dark roast coffee,Starbucks dark roast coffee,hot (inferred from round 1; label lacks 'hot'),Coffee,13,fw_3_0_1,1
+starbucks_dark_roast_coffee_hot,starbucks dark roast coffee hot,Starbucks dark roast coffee,hot,Coffee,14,fw_3_0_1,3

@@ -1,0 +1,50 @@
+# Manifest for ULKCDI smell-datasets (University of Kentucky IBI Innovation Core), 2023: 64-channel Smell Inspector e-nose time series for 7 commercial beverages and ambient air, 57 runs
+[source]
+url = "https://github.com/ULKCDI/smell-datasets/tree/371cbd367a4430def530a550f9d098f7f6a1863f"
+title = "smell-datasets: measurement data, data parsers, data visualization, and pretrained models for e-nose applications"
+authors = "Institute for Biomedical Informatics Innovation Core, University of Kentucky"
+year = 2023
+tags = "nonbiological;chemosensor;naturalProducts;academic"
+license = "Apache-2.0"
+license_url = "https://raw.githubusercontent.com/ULKCDI/smell-datasets/371cbd367a4430def530a550f9d098f7f6a1863f/LICENSE"
+license_class = "open"
+terms = "LICENSE: unmodified Apache License, Version 2.0, January 2004 (md5 86d3f3a95c324c9479bd8986968f4327, identical to the canonical text; appendix copyright placeholder not filled in). README: \"Unless otherwise noted, this work is derived from the Institute for Biomedical Informatics Innovation Core at the University of Kentucky.\""
+accessed = 2026-12-24
+commit = "371cbd367a4430def530a550f9d098f7f6a1863f"
+extra = """
+NAME. No paper, preprint or DOI describes these data (Europe PMC searches for the repository, organisation and device returned nothing relevant). Per STANDARDS 1 the archive uses a database-style name, `ulkcdi` (the GitHub organisation), which needs reviewer approval. The README credits the University of Kentucky Institute for Biomedical Informatics (IBI) Innovation Core (https://medicine.ai.uky.edu/); year = 2023 = date of collection (fw_3_0_1 README: "Date of collection : 03-31-2023"; all fw_3_0_1 measurement timestamps are 2023-03-31). The fw_2_0_1 files carry no date.
+
+PROVENANCE (first-party). The CSVs are native exports of the smell.Annotator desktop app (app 1.5.0): each fw_3_0_1 file embeds the measurement record (id 8738-8808, start/stop times, device serial SI2205-1474, detector batch/slot/production IDs, the operator's account), consistent with data recorded by the repository owners themselves, not a re-upload. The pinned commit is identical to the branch head 'main' at access time (tarballs diffed). The README links the companion training code https://github.com/innovationcore/ml_classifier_trainer (Innovation Core GitHub org).
+
+RAW. The committed tarball is the exact codeload.github.com/ULKCDI/smell-datasets/tar.gz/371cbd3... download (sha256 b2d5f9d80416908230a769d6db36aadffa8282f8c40a205a9b6e7d858df24305, 483,379 bytes); GitHub does not guarantee byte-stable tarballs, so a re-download may differ in bytes but not in content. It contains the whole repository: 57 data CSVs, two READMEs for the data folders, dataset_gen.py, visual_gen.py, a t-SNE figure, LICENSE. The repository README mentions a 'models' directory of pretrained models, which does not exist at this commit.
+
+DESIGN (vergara_2012 layout). Device: Smart Nanotubes Smell Inspector (device type 'Smell Inspector B1'), 4 detectors (X1-X4, Type1-Type4) x 16 = 64 channels; per-channel sensing chemistry and the channel->detector mapping are not stated by the source (manufacturer site not reachable from the ingestion environment), so subjects.csv gives only channel names. Subjects = the 64 channels (ch1..ch64 in fw_3_0_1 = s_0..s_63 in fw_2_0_1; the mapping is supported by matching per-channel value levels, qc_report.json). Stimuli = the 15 class labels of the README class map (derived from measurement names exactly as dataset_gen.py does: '_'->' ', lowercase, digits removed) plus the two fw_2_0_1 classes coffee_hkrb / normal_hkrb (file-name stems without the run number; 'hkrb' is unexplained in the source and fw_2_0_1/README.md is an empty stub). `product` and `serving_condition` are curator annotations of the label using the fw_3_0_1 README (round 1: "Beverages of room temperature (excluding coffee, which was measured hot) were poured in equal volume into identical cups"; round 2: "Beverages were refridgerated then measured at cool temperatures. This round of data collection included 1 aditional measurement for each beverage that lasted 3 minutes."; ambient office air recorded in both rounds). Stimuli are commercial beverages, not defined molecules: no molecules.csv, no CIDs.
+
+MEASUREMENTS. physiology_1.csv is long form, one row per run x sample x channel: `value` = the channel reading exactly as exported (unit not stated by the source; the device metadata gives detector bounds 0-350000, consistent with resistance in ohm, not asserted). physiology_2.csv: one row per run x sample with the device's temperature and humidity (units not stated; observed 23.4-30.4 and 19.5-95.3, consistent with degC and %RH) and, for fw_3_0_1, the sample timestamp. elapsed_s = seconds since the run's first sample (fw_3_0_1, ~2.4 s sampling); blank for fw_2_0_1, which has only a sample counter (120 samples per run, interval not stated). runs.csv: 57 runs with the measurement metadata (operator name and MAC address deliberately not exported; both remain in the committed raw files as published). round (1/2) for fw_3_0_1 is derived from start time (round 1 13:34-14:41 UTC, round 2 19:39-20:52 UTC).
+
+SOURCE QUIRKS (kept, not corrected). (1) Each fw_3_0_1 '#baseLevel' row equals the first sample exactly (timestamp and all 66 values) in all 48 files; not exported separately. (2) Folder name and folder README say firmware 3.0.1 but every measurement record says SI-Firmware 2.1.1; both recorded (firmware_dir, device_firmware_version). (3) 'Starbucks Dark Roast Coffee 4' (run 23, round 1, 196 s) lacks 'hot' in its name and forms its own README class 'starbucks dark roast coffee' (code 13); it is very likely the round-1 3-minute hot-coffee run, annotated 'hot (inferred...)'. 'Ambient_Air_4' is the only 'ambient air' run (round 2). (4) The source parser dataset_gen.py drops 19 channels as unused (ch1, ch2, ch15-21, ch31-34, ch47-50, ch63, ch64); all 64 are kept here and the flag is in subjects.source_parser_active. Several fw_2_0_1 channels sit at a flat ~1101.4 floor. (5) The header order differs between exports: fw_3_0_1 '...,ch64,humidity,temperature', fw_2_0_1 '...,s_63,temperature,humidity'; columns are taken by name. (6) The README class codes 0-14 are pandas category codes of the sorted labels (source_class_code). (7) The README's model table and 'models' directory are not part of the data and are not used.
+
+CAVEATS for users. Single device, single day (fw_3_0_1), one office; classes are confounded with time of day/round, ambient temperature and humidity (e.g. hot coffee runs show humidity up to ~95). Runs within a class are consecutive. Treat as a small demonstration dataset.
+"""
+
+[raw]
+"smell-datasets-371cbd3.tar.gz" = "Exact codeload.github.com tarball of ULKCDI/smell-datasets at commit 371cbd367a4430def530a550f9d098f7f6a1863f (whole repository, 65 files). sha256 b2d5f9d80416908230a769d6db36aadffa8282f8c40a205a9b6e7d858df24305, 483379 bytes"
+
+[processed]
+"stimuli.csv" = "17 stimuli (source class labels): Stimulus, name (source label), product, serving_condition (curator annotation from the README), substance_name (smell.Annotator substance), source_class_code (README class map 0-14; blank for fw_2_0_1), firmware_dir, n_runs. No CIDs (commercial beverages / air)"
+"subjects.csv" = "64 sensor channels: Subject (1-64), channel (fw_3_0_1 name ch1-ch64), channel_fw2 (fw_2_0_1 name s_0-s_63), device, technology (not stated by source), source_parser_active (False for the 19 channels dataset_gen.py drops)"
+"runs.csv" = "57 runs (one per raw CSV): run, Stimulus, source_file, firmware_dir, measurement metadata from the smell.Annotator '#measurement' record (name, id, type, started_at/stopped_at UTC, duration_s, size, fan_state, fan_level, connection_type, substance category/name, device type/serial/firmware, detectors, app_version; blank for fw_2_0_1), n_samples, round (1/2, fw_3_0_1 only)"
+"physiology_1.csv" = "Long form, one row per run x sample x channel (162,048 rows): Stimulus, Subject (channel 1-64), run, sample (1-based within run), elapsed_s (s since first sample; blank for fw_2_0_1), value (sensor reading as exported; unit not stated by source)"
+"physiology_2.csv" = "One row per run x sample (2,532 rows): Stimulus, run, sample, timestamp (UTC ISO, fw_3_0_1 only), elapsed_s, temperature, humidity (device environment readings; units not stated, consistent with degC and %RH)"
+
+[code]
+"main.py" = "Processing workflow (raw tarball -> processed tables), offline, deterministic"
+"qc.py" = "Independent re-parse of the raw files; checks counts, ranges, channel mapping and random spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 17
+n_molecules = 0
+n_rows = 162048
+unresolved_stimuli = 17
+notes = "All 17 stimuli are commercial beverages / ambient air (natural products, no CID by design). 57 runs, 2,532 samples x 64 channels."
