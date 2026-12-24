@@ -57,3 +57,48 @@ One line per archive added or changed (see STANDARDS.md §15):
 - 2026-12-24  add brandao_2025 (2304 rows, 0 molecules) #65
 - 2026-12-24  add jiang_2015 (26151 rows, 2 molecules) #69
 - 2026-12-24  add floreshorgue_2022 (432926 rows, 3 molecules) #75
+- 2026-12-24  add hou_2026 (189 rows, 182 molecules) #2
+- 2026-12-24  add kehl_2024 (309679 rows, 0 molecules) #6
+- 2026-12-24  add singh_2025 (80 rows, 0 molecules) #14
+- 2026-12-24  add hu_2020 (11687 rows, 2 molecules) #16
+- 2026-12-24  add daste_2026 (1369378 rows, 8 molecules) #22
+- 2026-12-24  add munch_2016 (18718 rows, 683 molecules) #32
+- 2026-12-24  add parma_2020 (179787 rows, 0 molecules) #36
+- 2026-12-24  add gerkin_2021 (318206 rows, 0 molecules) #37
+- 2026-12-24  add osmo_2026 (1904 rows, 0 molecules) #40
+- 2026-12-24  add menini_2024 (58220 rows, 0 molecules) #41
+- 2026-12-24  add castro_2026 (link-only) #44
+- 2026-12-24  add wnuk_2020 (231 rows, 0 molecules) #54
+- 2026-12-24  add li_2024 (28133 rows, 0 molecules) #61
+- 2026-12-24  add yao_2020 (1224 rows, 3 molecules) #66
+- 2026-12-24  add chembl (11872 rows, 2882 molecules) #68
+- 2026-12-24  add carey_2010 (link-only) #70
+- 2026-12-24  add jones_2019a (link-only) #71
+- 2026-12-24  add cong_2022 (16165 rows, 255 molecules) #72
+- 2026-12-24  add cong_2022a (link-only) #72
+- 2026-12-24  add comte_2026 (link-only) #73
+- 2026-12-24  update pashkovski_2020 (170962 rows, 59 molecules) #77
+- 2026-12-24  update bierling_2025 (51519 rows, 73 molecules) #78
+- 2026-12-24  add flegr_2018 (link-only) #79
+- 2026-12-24  add huang_2016 (link-only) #80
+- 2026-12-24  add baert_2022 (link-only) #81
+- 2026-12-24  add guan_2024 (link-only) #82
+- 2026-12-24  add jesgarzewsky_2026 (116542 rows, 6 molecules) #83
+- 2026-12-24  add kittrell_2018 (788 rows, 0 molecules) #84
+- 2026-12-24  add ammann_2025 (896 rows, 0 molecules) #85
+- 2026-12-24  add nikitina_2024 (975 rows, 0 molecules) #86
+- 2026-12-24  add nikitina_2026 (857 rows, 0 molecules) #87
+- 2026-12-24  add lobmaier_2018 (1540 rows, 0 molecules) #88
+- 2026-12-24  add desser_2026 (5122 rows, 0 molecules) #89
+- 2026-12-24  add joussain_2013 (90 rows, 25 molecules) #90
+- 2026-12-24  update vihani_2021 (555408 rows, 61 molecules) #91
+- 2026-12-24  update kida_2018 (46380 rows, 20 molecules) #92
+- 2026-12-24  update shukla_2023 (7852 rows, 605 molecules) #93
+- 2026-12-24  update jiang_2015 (26151 rows, 2 molecules) #94
+- 2026-12-24  add huerta_2016 (94639 rows, 0 molecules) #95
+- 2026-12-24  add fonollosa_2014 (55232 rows, 3 molecules) #96
+- 2026-12-24  add fonollosa_2016 (389120 rows, 4 molecules) #97
+- 2026-12-24  add fonollosa_2015 (95479 rows, 3 molecules) #98
+- 2026-12-24  add adak_2020 (1250 rows, 5 molecules) #99
+- 2026-12-24  add ziyatdinov_2015 (303456 rows, 2 molecules) #100
+- 2026-12-24  add vergara_2013 (1433760 rows, 10 molecules) #101

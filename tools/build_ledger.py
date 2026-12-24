@@ -83,16 +83,22 @@ def main():
     best = {}
     merged_prs = []
     for p in all_prs():
-        m = re.match(r"(Add|Update) ([a-z0-9_]+):", p["title"])
+        m = re.match(r"(Add|Update) ([a-z0-9_]+)\b[^:]*:", p["title"])
         if not m:
             continue
         arch = m.group(2)
+        # a PR may add several archives: "Add a (..) + b (..): ..."
+        extra = re.findall(r"\+ ([a-z0-9_]+_\d{4}[a-z]?)\b", p["title"].split(":")[0])
         st = "merged" if p.get("merged_at") else ("pr_open" if p["state"] == "open" else "rejected")
         key = (RANK[st], p["number"])
         if arch not in best or key > best[arch][0]:
             best[arch] = (key, st, p)
+        for x in extra:
+            if x not in best or key > best[x][0]:
+                best[x] = (key, st, p)
         if st == "merged":
-            merged_prs.append((p["number"], arch, p["merged_at"][:10]))
+            for x in [arch] + extra:
+                merged_prs.append((p["number"], x, p["merged_at"][:10], m.group(1).lower()))
     for arch, (_, st, p) in best.items():
         r = rows.setdefault(arch, dict(archive=arch, title=p["title"], doi="", license="", license_class="",
                                        organism="", data_types="", status="", pr_url="", owner_agent="",
@@ -117,11 +123,11 @@ def main():
         for arch in sorted(rows):
             w.writerow(rows[arch])
     print(dict(collections.Counter(r["status"] for r in rows.values())), len(rows), "rows")
-    for num, arch, day in sorted(merged_prs):
+    for num, arch, day, verb in sorted(merged_prs):
         if num > a.changelog_since:
             c = counts.get(arch, {}).get("counts", {})
             kind = "link-only" if c.get("link_only") else f"{c.get('measurement_rows', '?')} rows, {c.get('unique_cids', '?')} molecules"
-            print(f"CHANGELOG: - {day}  add {arch} ({kind}) #{num}")
+            print(f"CHANGELOG: - {day}  {verb} {arch} ({kind}) #{num}")
 
 
 if __name__ == "__main__":
