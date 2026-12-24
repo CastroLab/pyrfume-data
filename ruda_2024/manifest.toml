@@ -1,0 +1,38 @@
+# Manifest for Ruda et al., 2024: odour intensity and pleasantness of four food odours under low vs high cognitive distraction (Tetris), lean vs overweight/obese
+[source]
+doi = "10.3390/nu16172871"
+url = "https://zenodo.org/records/12783330"
+title = "Beyond Distracted Eating: Cognitive Distraction Downregulates Odor Pleasantness and Interacts with Weight Status"
+authors = "I Ruda, DC Chellapandian, M Rott, S Scheid, J Freiherr"
+year = 2024
+tags = "human;intensity;pleasantness;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/12783330"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Paper: Nutrients 2024, 16(17):2871 (PMC11397456; article CC BY 4.0). Data: Zenodo record 12783330 (doi 10.5281/zenodo.12783330, I Ruda and J Freiherr, published 2024-07-19, single version; Zenodo API metadata.license = {"id": "cc-by-4.0"}); the paper's Data Availability Statement points to this record.
+Raw file NOT committed: its 'participant' column holds the personal login codes issued for the online screening (paper 2.1). main.py downloads it (sha256-verified) into a cache outside the archive and recodes participants S01..S59 by first appearance; no code is written to any output (checked in qc.py).
+Design (paper 2.2-2.4): 59 normosmic adults (30 lean, 29 overweight/obese; 31 male, 28 female); 40 trials each: Tetris at low or high speed with olfactometer delivery of one of five stimuli, 4 trials per stimulus x load level; after each trial 100 mm VAS ratings of odour intensity, odour pleasantness and Tetris difficulty ('not at all' .. 'very'), archived on the 0-100 scale as released. tetris_rows_cleared = rows cleared in the trial. breathing_rate_bpm = breaths per minute (respiratory belt, NeuroKit2); scr_tonic_source_units = tonic skin-conductance component (units not stated). Blank physiology (128 breathing, 201 SCR) as in the source; 56 trials have breathing > 40 bpm (max 142.8), kept as released.
+Stimuli (paper 2.2): beef (Symrise, beef aroma type cooked, 10%), cheese (Symrise, pizza aroma type Margherita, 7.5%), coffee (Edeka, powder, 100% Arabica, undiluted), mango (CPL Aromas, Mango AR681772, 10%), all dilutions in propylene glycol (% basis not stated), and 'empty' = pure propylene glycol (odourless control). Commercial flavour mixtures: no CIDs (no molecules.csv).
+rep (1-4) counts trials per subject x stimulus x load in file order; the file order is not documented as presentation order. source_row = 1-based data row in the raw file.
+Reconciliation with the paper: subject counts by group and gender match Table 1 exactly; per-odour pleasantness and intensity means match Tables 3 and 4 to 0.01-0.03 for the four odours (odourless control differs by 0.1-0.6, presumably exclusions in the paper's analysis); Table 5 difficulty and Tetris means agree within 0.3 and 0.05. Archive BMI mean 26.17 (SD 5.10, range 18.95-39.01) vs Table 1 26.0 (4.5, 19.5-39.0): the release's BMI values differ slightly from the table; kept as released. Age, SSI and BDI are not in the release."""
+
+[raw]
+"Beyond distracted eating_dataset.csv" = { description = "Zenodo file: one row per participant x trial: odor, participant (login code), cognitive load, rating_intensity, scale_pleasantness, rating_difficulty, tetris score, BMI, group, gender, Breathing, SCR (';'-separated, decimal comma; 2,360 rows). Not committed (participant login codes)", url = "https://zenodo.org/api/records/12783330/files/Beyond%20distracted%20eating_dataset.csv/content", sha256 = "06ecd674345309fa7313658f0b2aa5d0f078d25541ba9ff0e8b1278ac984462d", size_bytes = 167406 }
+
+[processed]
+"stimuli.csv" = "5 stimuli: Stimulus (source odor label), name, stimulus_type, product, concentration_pct, solvent"
+"subjects.csv" = "59 participants: Subject (S01-S59, recoded), group (lean / overweight_obese), raw_group, gender, BMI_kg_m2"
+"behavior_1.csv" = "2,360 rows, one per participant x trial: Stimulus, Subject, cognitive_load (low/high), rep, intensity_0_100, pleasantness_0_100, difficulty_0_100 (Tetris difficulty), tetris_rows_cleared, breathing_rate_bpm, scr_tonic_source_units, source_row"
+
+[code]
+"main.py" = "Processing workflow (downloads the raw file into a cache outside the archive, sha256-verified; otherwise offline)"
+"qc.py" = "QC: counts and descriptives vs paper Tables 1, 3, 4, 5; spot checks; privacy check; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 5
+n_molecules = 0
+n_rows = 2360
+unresolved_stimuli = 5
+notes = "All 5 stimuli are commercial food flavours / coffee powder / solvent blank without a CID (stimuli.csv has no CID column). qc.py 18/18 checks pass; per-odour means reproduce paper Tables 3-4."

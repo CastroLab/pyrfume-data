@@ -1,0 +1,62 @@
+{
+ "lookups": {
+  "acetophenone": {
+   "candidates": [
+    7410
+   ],
+   "cas_candidates": [
+    7410
+   ],
+   "cas_checked": "98-86-2",
+   "cid": 7410,
+   "via": "name+cas"
+  },
+  "ethyl isobutyrate": {
+   "candidates": [
+    7342
+   ],
+   "cas_candidates": [
+    7342
+   ],
+   "cas_checked": "97-62-1",
+   "cid": 7342,
+   "via": "name+cas"
+  },
+  "lyral": {
+   "candidates": [
+    91604
+   ],
+   "cas_candidates": [
+    91604
+   ],
+   "cas_checked": "31906-04-4",
+   "cid": 91604,
+   "via": "name+cas"
+  }
+ },
+ "properties": {
+  "7342": {
+   "CID": 7342,
+   "IUPACName": "ethyl 2-methylpropanoate",
+   "IsomericSMILES": "CCOC(=O)C(C)C",
+   "MolecularWeight": 116.16,
+   "name": "ethyl isobutyrate"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "91604": {
+   "CID": 91604,
+   "IUPACName": "4-(4-hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde",
+   "IsomericSMILES": "CC(C)(CCCC1=CCC(CC1)C=O)O",
+   "MolecularWeight": 210.32,
+   "name": "hydroxyisohexyl 3-cyclohexene carboxaldehyde"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

@@ -1,0 +1,1030 @@
+{
+ "archive": "fryer_2024",
+ "n_stimuli": 96,
+ "n_molecules": 89,
+ "n_unresolved_stimuli": 4,
+ "n_rows": {
+  "behavior_1": 315,
+  "behavior_2": 252,
+  "behavior_3": 288,
+  "behavior_4": 184141
+ },
+ "checks": [
+  {
+   "check": "stimuli (conditions)",
+   "paper_or_source": "96 conditions = 90 library compounds + 6 references (Fig 3 legend; Results)",
+   "archive": 96,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "precipitate flag",
+   "paper_or_source": "17 compounds with visible precipitate, '(p)' in S1 Table (Methods)",
+   "archive": 17,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "subjects (strains)",
+   "paper_or_source": "N2, PR678 tax-4(p678), CX10 osm-9(ky10), GN1077 tax-4;osm-9 (S4 Data Key)",
+   "archive": [
+    "N2",
+    "PR678",
+    "CX10",
+    "GN1077"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "N2 per-assay rows",
+   "paper_or_source": "288 assays of wild-type worms to 96 compounds, N = 3 (Fig 3 legend)",
+   "archive": 288,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "S2 Table rows",
+   "paper_or_source": "95 conditions vs DMSO:DMSO + 94 vs DMSO:water (S2 Table)",
+   "archive": 189,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "S3 Table conditions per mutant",
+   "paper_or_source": "37 chemoactive library compounds + 4 reference odorants + water vs DMSO (Results, S3 Table)",
+   "archive": {
+    "CX10": 42,
+    "GN1077": 42,
+    "PR678": 42
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "S4 Table rows",
+   "paper_or_source": "6 strain pairs x 42 conditions",
+   "archive": 252,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "per-worm observations",
+   "paper_or_source": "S4 Data (sum of all position columns)",
+   "archive": 184141,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "DMSO control n",
+   "paper_or_source": "S2/S3 captions: DMSO:DMSO n = 1,065 (N2); 851 PR678; 936 CX10; 915 GN1077",
+   "archive": {
+    "N2": 1068,
+    "PR678": 851,
+    "CX10": 936,
+    "GN1077": 915
+   },
+   "pass": true,
+   "note": "N2 DMSO column in S4 Data holds 1,068 worms vs 1,065 in the S2 Table caption (3-worm difference in the source); all N2 mean differences still reproduce from S4 Data within rounding (next check)."
+  },
+  {
+   "check": "water control n",
+   "paper_or_source": "S2 Table caption: n = 915 for DMSO:water",
+   "archive": 915,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "mean differences reproduce from per-worm positions",
+   "paper_or_source": "S2/S3 Table mean_difference (3 decimals)",
+   "archive": "max |error| = 0.000497 mm over 315 rows",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "delta-delta = mean difference(strain_1) - mean difference(strain_2)",
+   "paper_or_source": "S4 Table vs S2/S3 Tables",
+   "archive": "max |error| = 0.001 mm over 252 rows",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "DMSO:water offset",
+   "paper_or_source": "every compound: mean diff vs DMSO - mean diff vs water = 0.418 (water vs DMSO)",
+   "archive": [
+    0.418,
+    0.419
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "S2 Table Test_n correction (DMSO:water half)",
+   "paper_or_source": "printed n shifted one row from Curcumenol on",
+   "archive": "29 rows corrected",
+   "pass": true,
+   "note": "e.g. p-Anisic acid: printed 769 -> 1024; Taurine: printed 1045 -> 985; 1-octanol: printed 625 -> 652; Octyle acetate: printed 867 -> 859"
+  },
+  {
+   "check": "n_test_worms equals S4 Data worm count",
+   "paper_or_source": "S2/S3 Table Test_n (DMSO:DMSO comparisons)",
+   "archive": "all equal",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "S2 Data per-assay totals vs S4 Data N2 counts",
+   "paper_or_source": "not stated in paper",
+   "archive": "28 of 96 conditions differ",
+   "pass": true,
+   "note": "Released as published; e.g. Diacetyl 628 vs 796; (-)-Huperzine A 811 vs 911; Citronellol 625 vs 767; β-Citronellol 797 vs 860"
+  },
+  {
+   "check": "position range (mm)",
+   "paper_or_source": "Methods: 'the total range for z is -32.5 to +32.5 mm'",
+   "archive": [
+    -32.373,
+    32.231
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "|delta-delta| range",
+   "paper_or_source": "Methods: '|dd| values (min, max = 0.02, 15.32 mm)'",
+   "archive": [
+    0.016,
+    15.318
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "S4 Table sign normalisation",
+   "paper_or_source": "S4 pairs with Strain 2 = GN1077 printed as delta(Strain 2) - delta(Strain 1)",
+   "archive": {
+    "CX10": 0,
+    "GN1077": 84,
+    "N2": 0
+   },
+   "pass": true,
+   "note": "rows whose sign was flipped, by strain_2"
+  },
+  {
+   "check": "chemotaxis index range",
+   "paper_or_source": "[-1, 1]",
+   "archive": [
+    -0.7401,
+    0.8471
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "CI brackets estimate",
+   "paper_or_source": "ci_low <= estimate <= ci_high",
+   "archive": "all rows",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "p_value range",
+   "paper_or_source": "[0, 1]",
+   "archive": [
+    1.35e-94,
+    0.9822
+   ],
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "spot_checks": [
+  {
+   "table": "behavior_1",
+   "archive": "2-Methyl-1-butanol | GN1077 | ref DMSO | n 434 | md -2.09 [-3.444, -0.752]",
+   "source": "2-Methyl-1-butanol DMSO 434 -2.09 -3.444 -0.752 GN1077",
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "archive": "Phytol | GN1077 | ref DMSO | n 678 | md -1.793 [-2.723, -0.88]",
+   "source": "Phytol DMSO 678 -1.793 -2.723 -0.88 GN1077",
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "archive": "Carnosic acid | N2 | ref Water | n 797 | md 0.116 [-1.503, 1.752]",
+   "source": "Carnosic acid H2O 797 0.116 -1.503 1.752 0.8888 0.0479",
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "archive": "2,3-Dihydrobenzofuran | PR678 | ref DMSO | n 670 | md 6.791 [5.382, 8.233]",
+   "source": "2,3-Dihydrobenzofuran DMSO 670 6.791 5.382 8.233 PR678",
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "archive": "Carnosol | N2 | ref DMSO | n 930 | md 2.521 [1.026, 3.964]",
+   "source": "Carnosol DMSO 930 2.521 1.026 3.964 7.70E-04 0.0151",
+   "pass": true
+  },
+  {
+   "table": "behavior_1",
+   "archive": "Furfural | CX10 | ref DMSO | n 780 | md 3.522 [1.92, 5.09]",
+   "source": "Furfural DMSO 780 3.522 1.92 5.09 CX10",
+   "pass": true
+  },
+  {
+   "table": "behavior_2",
+   "archive": "Piperonyl Alcohol | CX10-N2 | dd -6.562 [-8.682, -4.569] (printed -6.562)",
+   "source": "Piperonyl alcohol -8.682 -4.569 -6.562 CX10 N2",
+   "pass": true
+  },
+  {
+   "table": "behavior_2",
+   "archive": "Daucosterol | PR678-GN1077 | dd 2.487 [0.676, 4.257] (printed -2.487)",
+   "source": "Daucosterol -4.257 -0.676 -2.487 PR678 GN1077",
+   "pass": true
+  },
+  {
+   "table": "behavior_2",
+   "archive": "Carnosol | PR678-CX10 | dd 5.051 [2.982, 7.124] (printed 5.051)",
+   "source": "Carnosol 2.982 7.124 5.051 PR678 CX10",
+   "pass": true
+  },
+  {
+   "table": "behavior_2",
+   "archive": "Ethyl palmitate | CX10-N2 | dd -2.186 [-4.409, -0.031] (printed -2.186)",
+   "source": "Ethyl palmitate -4.409 -0.031 -2.186 CX10 N2",
+   "pass": true
+  },
+  {
+   "table": "behavior_2",
+   "archive": "Ethyl palmitate | GN1077-N2 | dd -3.895 [-5.656, -2.052] (printed -3.895)",
+   "source": "Ethyl palmitate -5.656 -2.052 -3.895 GN1077 N2",
+   "pass": true
+  },
+  {
+   "table": "behavior_3",
+   "archive": "Agmatine | S1_013 2C | 205 worms | CI 0.0687830687830687 | 0.905394308943087 mm",
+   "source": "S2 Data row: Agmatine | S1_013 2C | 205 | 0.0687830687830687 | 0.905394308943087",
+   "pass": true
+  },
+  {
+   "table": "behavior_3",
+   "archive": "2,5-Dihydroxybenzoic acid | S1_009 2C | 314 worms | CI 0.307984790874524 | 5.78133014861995 mm",
+   "source": "S2 Data row: 2,5-Dihydroxybenzoic acid | S1_009 2C | 314 | 0.307984790874524 | 5.78133014861995",
+   "pass": true
+  },
+  {
+   "table": "behavior_3",
+   "archive": "5-Aminolevulinic acid (hydrochloride) | S1_017 3A | 223 worms | CI -0.211538461538461 | -2.2176995515695 mm",
+   "source": "S2 Data row: 5-Aminolevulinic acid (hydrochloride) | S1_017 3A | 223 | -0.211538461538461 | -2.2176995515695",
+   "pass": true
+  },
+  {
+   "table": "behavior_3",
+   "archive": "Ursolic acid | S1_006 4A | 379 worms | CI -0.329305135951661 | -4.5489270008795 mm",
+   "source": "S2 Data row: Ursolic acid | S1_006 4A | 379 | -0.329305135951661 | -4.5489270008795",
+   "pass": true
+  },
+  {
+   "table": "behavior_3",
+   "archive": "Lapachol | S1_021 4B | 291 worms | CI 0.102362204724409 | 2.2218470790378 mm",
+   "source": "S2 Data row: Lapachol | S1_021 4B | 291 | 0.102362204724409 | 2.2218470790378",
+   "pass": true
+  },
+  {
+   "table": "behavior_4",
+   "archive": "trans-Cinnamaldehyde | N2 | worm 612 | 25.43302968",
+   "source": "S4 Data 'N2 Positions' column 'trans-Cinnamaldehyde' row 612: 25.43302968",
+   "pass": true
+  },
+  {
+   "table": "behavior_4",
+   "archive": "Leonurine | GN1077 | worm 418 | 0.646052805280529",
+   "source": "S4 Data 'GN1077 Positions' column 'Leonurine' row 418: 0.646052805280529",
+   "pass": true
+  },
+  {
+   "table": "behavior_4",
+   "archive": "Sabinene | PR678 | worm 700 | 29.767722",
+   "source": "S4 Data 'PR678 Positions' column 'Sabinene' row 700: 29.767722",
+   "pass": true
+  },
+  {
+   "table": "behavior_4",
+   "archive": "Ethyl palmitate | PR678 | worm 124 | 9.40516272189349",
+   "source": "S4 Data 'PR678 Positions' column 'Ethyl palmitate' row 124: 9.40516272189349",
+   "pass": true
+  },
+  {
+   "table": "behavior_4",
+   "archive": "2-nonanone | CX10 | worm 6 | -6.77559893048129",
+   "source": "S4 Data 'CX10 Positions' column '2-nonanone' row 6: -6.77559893048129",
+   "pass": true
+  },
+  {
+   "table": "stimuli",
+   "archive": "10 | Citronellol | 106-22-9 | MCE HY-W010201 | p=False",
+   "source": "106-22-9 Citronellol MCE HY-W010201",
+   "pass": true
+  },
+  {
+   "table": "stimuli",
+   "archive": "27 | trans-Cinnamaldehyde | 14371-10-9 | MCE HY-W019711 | p=False",
+   "source": "14371-10-9 trans-Cinnamaldehyde MCE HY-W019711",
+   "pass": true
+  },
+  {
+   "table": "stimuli",
+   "archive": "67 | Apigenin | 520-36-5 | MCE HY-N1201 | p=True",
+   "source": "520-36-5 Apigenin (p) MCE HY-N1201",
+   "pass": true
+  },
+  {
+   "table": "stimuli",
+   "archive": "89 | Rotenone | 83-79-4 | MCE HY-B1756 | p=True",
+   "source": "83-79-4 Rotenone (p) MCE HY-B1756",
+   "pass": true
+  },
+  {
+   "table": "stimuli",
+   "archive": "94 | Acetophenone | 98-86-2 | MCE HY-Y0989 | p=False",
+   "source": "98-86-2 Acetophenone MCE HY-Y0989",
+   "pass": true
+  }
+ ],
+ "cid_checks": [
+  {
+   "stimulus": "Diacetyl",
+   "CAS": "431-03-8",
+   "CID": 650,
+   "pubchem_name": "2,3-butanedione",
+   "IUPACName": "butane-2,3-dione"
+  },
+  {
+   "stimulus": "Ajmalicine",
+   "CAS": "483-04-5",
+   "CID": 441975,
+   "pubchem_name": "ajmalicine",
+   "IUPACName": "methyl (1S,15R,16S,20S)-16-methyl-17-oxa-3,13-diazapentacyclo[11.8.0.02,10.04,9.015,20]henicosa-2(10),4,6,8,18-pentaene-19-carboxylate"
+  },
+  {
+   "stimulus": "Piperitenone",
+   "CAS": "491-09-8",
+   "CID": 381152,
+   "pubchem_name": "piperitenone",
+   "IUPACName": "3-methyl-6-propan-2-ylidenecyclohex-2-en-1-one"
+  },
+  {
+   "stimulus": "p-Anisic acid",
+   "CAS": "100-09-4",
+   "CID": 7478,
+   "pubchem_name": "4-methoxybenzoic acid",
+   "IUPACName": "4-methoxybenzoic acid"
+  },
+  {
+   "stimulus": "Anisole",
+   "CAS": "100-66-3",
+   "CID": 7519,
+   "pubchem_name": "anisole",
+   "IUPACName": "anisole"
+  },
+  {
+   "stimulus": "(-)-Huperzine A",
+   "CAS": "102518-79-6",
+   "CID": 854026,
+   "pubchem_name": "huperzine a",
+   "IUPACName": "(1R,9R,13E)-1-amino-13-ethylidene-11-methyl-6-azatricyclo[7.3.1.02,7]trideca-2(7),3,10-trien-5-one"
+  },
+  {
+   "stimulus": "Cinnamyl Alcohol",
+   "CAS": "104-54-1",
+   "CID": 5315892,
+   "pubchem_name": "cinnamyl alcohol",
+   "IUPACName": "(E)-3-phenylprop-2-en-1-ol"
+  },
+  {
+   "stimulus": "p-Tolualdehyde",
+   "CAS": "104-87-0",
+   "CID": 7725,
+   "pubchem_name": "p-tolualdehyde",
+   "IUPACName": "4-methylbenzaldehyde"
+  },
+  {
+   "stimulus": "Geranyl Acetate",
+   "CAS": "105-87-3",
+   "CID": 1549026,
+   "pubchem_name": "geranyl acetate",
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate"
+  },
+  {
+   "stimulus": "Citronellol",
+   "CAS": "106-22-9",
+   "CID": 8842,
+   "pubchem_name": "citronellol",
+   "IUPACName": "3,7-dimethyloct-6-en-1-ol"
+  },
+  {
+   "stimulus": "β-Citronellol",
+   "CAS": "106-22-9",
+   "CID": 8842,
+   "pubchem_name": "citronellol",
+   "IUPACName": "3,7-dimethyloct-6-en-1-ol"
+  },
+  {
+   "stimulus": "Taurine",
+   "CAS": "107-35-7",
+   "CID": 1123,
+   "pubchem_name": "taurine",
+   "IUPACName": "2-aminoethanesulfonic acid"
+  },
+  {
+   "stimulus": "Thiophene",
+   "CAS": "110-02-1",
+   "CID": 8030,
+   "pubchem_name": "thiophene",
+   "IUPACName": "thiophene"
+  },
+  {
+   "stimulus": "1-octanol",
+   "CAS": "111-87-5",
+   "CID": 957,
+   "pubchem_name": "1-octanol",
+   "IUPACName": "octan-1-ol"
+  },
+  {
+   "stimulus": "Octyle acetate",
+   "CAS": "112-14-1",
+   "CID": 8164,
+   "pubchem_name": "octyl acetate",
+   "IUPACName": "octyl acetate"
+  },
+  {
+   "stimulus": "Methyl palmitate",
+   "CAS": "112-39-0",
+   "CID": 8181,
+   "pubchem_name": "methyl palmitate",
+   "IUPACName": "methyl hexadecanoate"
+  },
+  {
+   "stimulus": "Safranal",
+   "CAS": "116-26-7",
+   "CID": 61041,
+   "pubchem_name": "safranal",
+   "IUPACName": "2,6,6-trimethylcyclohexa-1,3-diene-1-carbaldehyde"
+  },
+  {
+   "stimulus": "Limonin",
+   "CAS": "1180-71-8",
+   "CID": 179651,
+   "pubchem_name": "limonin",
+   "IUPACName": "(1R,2R,7S,10R,13R,14R,16S,19S,20S)-19-(furan-3-yl)-9,9,13,20-tetramethyl-4,8,15,18-tetraoxahexacyclo[11.9.0.02,7.02,10.014,16.014,20]docosane-5,12,17-trione"
+  },
+  {
+   "stimulus": "Isoquinoline",
+   "CAS": "119-65-3",
+   "CID": 8405,
+   "pubchem_name": "isoquinoline",
+   "IUPACName": "isoquinoline"
+  },
+  {
+   "stimulus": "p-anisaldehyde",
+   "CAS": "123-11-5",
+   "CID": 31244,
+   "pubchem_name": "4-methoxybenzaldehyde",
+   "IUPACName": "4-methoxybenzaldehyde"
+  },
+  {
+   "stimulus": "Myrcene",
+   "CAS": "123-35-3",
+   "CID": 31253,
+   "pubchem_name": "myrcene",
+   "IUPACName": "7-methyl-3-methylideneocta-1,6-diene"
+  },
+  {
+   "stimulus": "Isoamyl alcohol",
+   "CAS": "123-51-3",
+   "CID": 31260,
+   "pubchem_name": "isoamyl alcohol",
+   "IUPACName": "3-methylbutan-1-ol"
+  },
+  {
+   "stimulus": "Spermidine",
+   "CAS": "124-20-9",
+   "CID": 1102,
+   "pubchem_name": "spermidine",
+   "IUPACName": "N'-(3-aminopropyl)butane-1,4-diamine"
+  },
+  {
+   "stimulus": "Solasodine",
+   "CAS": "126-17-0",
+   "CID": 442985,
+   "pubchem_name": "solasodine",
+   "IUPACName": "(1S,2S,4S,5'R,6R,7S,8R,9S,12S,13R,16S)-5',7,9,13-tetramethylspiro[5-oxapentacyclo[10.8.0.02,9.04,8.013,18]icos-18-ene-6,2'-piperidine]-16-ol"
+  },
+  {
+   "stimulus": "2-Methyl-1-butanol",
+   "CAS": "137-32-6",
+   "CID": 8723,
+   "pubchem_name": "2-methyl-1-butanol",
+   "IUPACName": "2-methylbutan-1-ol"
+  },
+  {
+   "stimulus": "trans-Cinnamaldehyde",
+   "CAS": "14371-10-9",
+   "CID": 637511,
+   "pubchem_name": "cinnamaldehyde",
+   "IUPACName": "(E)-3-phenylprop-2-enal"
+  },
+  {
+   "stimulus": "Menthol",
+   "CAS": "1490-04-6",
+   "CID": 1254,
+   "pubchem_name": "menthol",
+   "IUPACName": "5-methyl-2-propan-2-ylcyclohexan-1-ol"
+  },
+  {
+   "stimulus": "Phytol",
+   "CAS": "150-86-7",
+   "CID": 5280435,
+   "pubchem_name": "phytol",
+   "IUPACName": "(E,7R,11R)-3,7,11,15-tetramethylhexadec-2-en-1-ol"
+  },
+  {
+   "stimulus": "Spinosad",
+   "CAS": "168316-95-8",
+   "CID": 17754356,
+   "pubchem_name": "natroba",
+   "IUPACName": "(1S,2S,5R,7S,9S,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-4,14-dimethyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione;(1S,2R,5S,7R,9R,10S,14R,15S,19S)-15-[(2R,5S,6R)-5-(dimethylamino)-6-methyloxan-2-yl]oxy-19-ethyl-14-methyl-7-[(2R,3R,4R,5S,6S)-3,4,5-trimethoxy-6-methyloxan-2-yl]oxy-20-oxatetracyclo[10.10.0.02,10.05,9]docosa-3,11-diene-13,21-dione"
+  },
+  {
+   "stimulus": "Loganin",
+   "CAS": "18524-94-2",
+   "CID": 87691,
+   "pubchem_name": "loganin",
+   "IUPACName": "methyl (1S,4aS,6S,7R,7aS)-6-hydroxy-7-methyl-1-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-1,4a,5,6,7,7a-hexahydrocyclopenta[c]pyran-4-carboxylate"
+  },
+  {
+   "stimulus": "Pellitorine",
+   "CAS": "18836-52-7",
+   "CID": 5318516,
+   "pubchem_name": "pellitorine",
+   "IUPACName": "(2E,4E)-N-(2-methylpropyl)deca-2,4-dienamide"
+  },
+  {
+   "stimulus": "Curcumenol",
+   "CAS": "19431-84-6",
+   "CID": 167812,
+   "pubchem_name": "curcumenol",
+   "IUPACName": "(1S,2S,5S,8R)-2,6-dimethyl-9-propan-2-ylidene-11-oxatricyclo[6.2.1.01,5]undec-6-en-8-ol"
+  },
+  {
+   "stimulus": "Rosmarinic acid",
+   "CAS": "20283-92-5",
+   "CID": 5281792,
+   "pubchem_name": "rosmarinic acid",
+   "IUPACName": "(2R)-3-(3,4-dihydroxyphenyl)-2-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxypropanoic acid"
+  },
+  {
+   "stimulus": "Vincristine (sulfate)",
+   "CAS": "2068-78-2",
+   "CID": 249332,
+   "pubchem_name": "vincristine sulfate",
+   "IUPACName": "methyl (1R,9R,10S,11R,12R,19R)-11-acetyloxy-12-ethyl-4-[(13S,15S,17S)-17-ethyl-17-hydroxy-13-methoxycarbonyl-1,11-diazatetracyclo[13.3.1.04,12.05,10]nonadeca-4(12),5,7,9-tetraen-13-yl]-8-formyl-10-hydroxy-5-methoxy-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraene-10-carboxylate;sulfuric acid"
+  },
+  {
+   "stimulus": "(+)-Carvone",
+   "CAS": "2244-16-8",
+   "CID": 16724,
+   "pubchem_name": "d-carvone",
+   "IUPACName": "(5S)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one"
+  },
+  {
+   "stimulus": "Paeoniflorin",
+   "CAS": "23180-57-6",
+   "CID": 442534,
+   "pubchem_name": "paeoniflorin",
+   "IUPACName": "[(1R,2S,3R,5R,6R,8S)-6-hydroxy-8-methyl-3-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-9,10-dioxatetracyclo[4.3.1.02,5.03,8]decan-2-yl]methyl benzoate"
+  },
+  {
+   "stimulus": "Pogostone",
+   "CAS": "23800-56-8",
+   "CID": 54695756,
+   "pubchem_name": "pogostone",
+   "IUPACName": "4-hydroxy-6-methyl-3-(4-methylpentanoyl)pyran-2-one"
+  },
+  {
+   "stimulus": "Ethyl p-methoxycinnamate",
+   "CAS": "24393-56-4",
+   "CID": 5281783,
+   "pubchem_name": "ethyl methoxycinnamate",
+   "IUPACName": "ethyl (E)-3-(4-methoxyphenyl)prop-2-enoate"
+  },
+  {
+   "stimulus": "Leonurine",
+   "CAS": "24697-74-3",
+   "CID": 161464,
+   "pubchem_name": "leonurine",
+   "IUPACName": "4-(diaminomethylideneamino)butyl 4-hydroxy-3,5-dimethoxybenzoate"
+  },
+  {
+   "stimulus": "Agmatine",
+   "CAS": "2482-00-0",
+   "CID": 2794990,
+   "pubchem_name": "agmatine sulfate",
+   "IUPACName": "2-(4-aminobutyl)guanidine;sulfuric acid"
+  },
+  {
+   "stimulus": "Sabinene",
+   "CAS": "3387-41-5",
+   "CID": 18818,
+   "pubchem_name": "sabinene",
+   "IUPACName": "4-methylidene-1-propan-2-ylbicyclo[3.1.0]hexane"
+  },
+  {
+   "stimulus": "Galanthamine",
+   "CAS": "357-70-0",
+   "CID": 9651,
+   "pubchem_name": "galanthamine",
+   "IUPACName": "(1S,12S,14R)-9-methoxy-4-methyl-11-oxa-4-azatetracyclo[8.6.1.01,12.06,17]heptadeca-6(17),7,9,15-tetraen-14-ol"
+  },
+  {
+   "stimulus": "Carnosic acid",
+   "CAS": "3650-09-7",
+   "CID": 65126,
+   "pubchem_name": "carnosic acid",
+   "IUPACName": "(4aR,10aS)-5,6-dihydroxy-1,1-dimethyl-7-propan-2-yl-2,3,4,9,10,10a-hexahydrophenanthrene-4a-carboxylic acid"
+  },
+  {
+   "stimulus": "L-Citrulline",
+   "CAS": "372-75-8",
+   "CID": 9750,
+   "pubchem_name": "l-citrulline",
+   "IUPACName": "(2S)-2-amino-5-(carbamoylamino)pentanoic acid"
+  },
+  {
+   "stimulus": "Trans-Anethole",
+   "CAS": "4180-23-8",
+   "CID": 637563,
+   "pubchem_name": "anethole",
+   "IUPACName": "1-methoxy-4-[(E)-prop-1-enyl]benzene"
+  },
+  {
+   "stimulus": "Maslinic acid",
+   "CAS": "4373-41-5",
+   "CID": 73659,
+   "pubchem_name": "maslinic acid",
+   "IUPACName": "(4aS,6aR,6aS,6bR,8aR,10R,11R,12aR,14bS)-10,11-dihydroxy-2,2,6a,6b,9,9,12a-heptamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid"
+  },
+  {
+   "stimulus": "Cadaverine",
+   "CAS": "462-94-2",
+   "CID": 273,
+   "pubchem_name": "pentane-1,5-diamine",
+   "IUPACName": "pentane-1,5-diamine"
+  },
+  {
+   "stimulus": "(-)-Borneol",
+   "CAS": "464-45-9",
+   "CID": 1201518,
+   "pubchem_name": "(-)-borneol",
+   "IUPACName": "(1S,2R,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol"
+  },
+  {
+   "stimulus": "Nootkatone",
+   "CAS": "4674-50-4",
+   "CID": 1268142,
+   "pubchem_name": "nootkatone",
+   "IUPACName": "(4R,4aS,6R)-4,4a-dimethyl-6-prop-1-en-2-yl-3,4,5,6,7,8-hexahydronaphthalen-2-one"
+  },
+  {
+   "stimulus": "(-)-Cedrene",
+   "CAS": "469-61-4",
+   "CID": 6431015,
+   "pubchem_name": "alpha-cedrene",
+   "IUPACName": "(1S,2R,5S,7S)-2,6,6,8-tetramethyltricyclo[5.3.1.01,5]undec-8-ene"
+  },
+  {
+   "stimulus": "Cafestol",
+   "CAS": "469-83-0",
+   "CID": 108052,
+   "pubchem_name": "cafestol",
+   "IUPACName": "(1S,4S,12S,13R,16R,17R)-17-(hydroxymethyl)-12-methyl-8-oxapentacyclo[14.2.1.01,13.04,12.05,9]nonadeca-5(9),6-dien-17-ol"
+  },
+  {
+   "stimulus": "Eucalyptol",
+   "CAS": "470-82-6",
+   "CID": 2758,
+   "pubchem_name": "eucalyptol",
+   "IUPACName": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane"
+  },
+  {
+   "stimulus": "Daucosterol",
+   "CAS": "474-58-8",
+   "CID": 5742590,
+   "pubchem_name": "daucosterol",
+   "IUPACName": "(2R,3R,4S,5S,6R)-2-[[(3S,8S,9S,10R,13R,14S,17R)-17-[(2R,5R)-5-ethyl-6-methylheptan-2-yl]-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-yl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol"
+  },
+  {
+   "stimulus": "Sitogluside",
+   "CAS": "474-58-8",
+   "CID": 5742590,
+   "pubchem_name": "daucosterol",
+   "IUPACName": "(2R,3R,4S,5S,6R)-2-[[(3S,8S,9S,10R,13R,14S,17R)-17-[(2R,5R)-5-ethyl-6-methylheptan-2-yl]-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-yl]oxy]-6-(hydroxymethyl)oxane-3,4,5-triol"
+  },
+  {
+   "stimulus": "Ellagic acid",
+   "CAS": "476-66-4",
+   "CID": 5281855,
+   "pubchem_name": "ellagic acid",
+   "IUPACName": "6,7,13,14-tetrahydroxy-2,9-dioxatetracyclo[6.6.2.04,16.011,15]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione"
+  },
+  {
+   "stimulus": "Bergapten",
+   "CAS": "484-20-8",
+   "CID": 2355,
+   "pubchem_name": "bergapten",
+   "IUPACName": "4-methoxyfuro[3,2-g]chromen-7-one"
+  },
+  {
+   "stimulus": "Guaiazulene",
+   "CAS": "489-84-9",
+   "CID": 3515,
+   "pubchem_name": "guaiazulene",
+   "IUPACName": "1,4-dimethyl-7-propan-2-ylazulene"
+  },
+  {
+   "stimulus": "2,5-Dihydroxybenzoic acid",
+   "CAS": "490-79-9",
+   "CID": 3469,
+   "pubchem_name": "2,5-dihydroxybenzoic acid",
+   "IUPACName": "2,5-dihydroxybenzoic acid"
+  },
+  {
+   "stimulus": "Coumaran",
+   "CAS": "496-16-2",
+   "CID": 10329,
+   "pubchem_name": "2,3-dihydrobenzofuran",
+   "IUPACName": "2,3-dihydro-1-benzofuran"
+  },
+  {
+   "stimulus": "2,3-Dihydrobenzofuran",
+   "CAS": "496-16-2",
+   "CID": 10329,
+   "pubchem_name": "2,3-dihydrobenzofuran",
+   "IUPACName": "2,3-dihydro-1-benzofuran"
+  },
+  {
+   "stimulus": "Carvacrol",
+   "CAS": "499-75-2",
+   "CID": 10364,
+   "pubchem_name": "carvacrol",
+   "IUPACName": "2-methyl-5-propan-2-ylphenol"
+  },
+  {
+   "stimulus": "Oleanolic Acid",
+   "CAS": "508-02-1",
+   "CID": 10494,
+   "pubchem_name": "oleanolic acid",
+   "IUPACName": "(4aS,6aR,6aS,6bR,8aR,10S,12aR,14bS)-10-hydroxy-2,2,6a,6b,9,9,12a-heptamethyl-1,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid"
+  },
+  {
+   "stimulus": "Kaempferol",
+   "CAS": "520-18-3",
+   "CID": 5280863,
+   "pubchem_name": "kaempferol",
+   "IUPACName": "3,5,7-trihydroxy-2-(4-hydroxyphenyl)chromen-4-one"
+  },
+  {
+   "stimulus": "Apigenin",
+   "CAS": "520-36-5",
+   "CID": 5280443,
+   "pubchem_name": "apigenin",
+   "IUPACName": "5,7-dihydroxy-2-(4-hydroxyphenyl)chromen-4-one"
+  },
+  {
+   "stimulus": "Deguelin",
+   "CAS": "522-17-8",
+   "CID": 107935,
+   "pubchem_name": "deguelin",
+   "IUPACName": "(1S,14S)-17,18-dimethoxy-7,7-dimethyl-2,8,21-trioxapentacyclo[12.8.0.03,12.04,9.015,20]docosa-3(12),4(9),5,10,15,17,19-heptaen-13-one"
+  },
+  {
+   "stimulus": "Anethole trithione",
+   "CAS": "532-11-6",
+   "CID": 2194,
+   "pubchem_name": "anethole trithione",
+   "IUPACName": "5-(4-methoxyphenyl)dithiole-3-thione"
+  },
+  {
+   "stimulus": "Phenylacetylene",
+   "CAS": "536-74-3",
+   "CID": 10821,
+   "pubchem_name": "ethynylbenzene",
+   "IUPACName": "ethynylbenzene"
+  },
+  {
+   "stimulus": "5-Aminolevulinic acid (hydrochloride)",
+   "CAS": "5451-09-2",
+   "CID": 123608,
+   "pubchem_name": "5-aminolevulinic acid hydrochloride",
+   "IUPACName": "5-amino-4-oxopentanoic acid;hydrochloride"
+  },
+  {
+   "stimulus": "2-Nonylquinolin-4(1H)-one",
+   "CAS": "55396-45-7",
+   "CID": 9856730,
+   "pubchem_name": "2-nonyl-1h-quinolin-4-one",
+   "IUPACName": "2-nonyl-1H-quinolin-4-one"
+  },
+  {
+   "stimulus": "Salsolidine",
+   "CAS": "5784-74-7",
+   "CID": 10302,
+   "pubchem_name": "6,7-dimethoxy-1-methyl-1,2,3,4-tetrahydroisoquinoline",
+   "IUPACName": "6,7-dimethoxy-1-methyl-1,2,3,4-tetrahydroisoquinoline"
+  },
+  {
+   "stimulus": "Caffeine",
+   "CAS": "58-08-2",
+   "CID": 2519,
+   "pubchem_name": "caffeine",
+   "IUPACName": "1,3,7-trimethylpurine-2,6-dione"
+  },
+  {
+   "stimulus": "Carnosol",
+   "CAS": "5957-80-2",
+   "CID": 442009,
+   "pubchem_name": "carnosol",
+   "IUPACName": "(1R,8S,10S)-3,4-dihydroxy-11,11-dimethyl-5-propan-2-yl-16-oxatetracyclo[6.6.2.01,10.02,7]hexadeca-2,4,6-trien-15-one"
+  },
+  {
+   "stimulus": "Sinomenine hydrochloride",
+   "CAS": "6080-33-7",
+   "CID": 5464452,
+   "pubchem_name": "sinomenine hydrochloride",
+   "IUPACName": "(1R,9S,10S)-3-hydroxy-4,12-dimethoxy-17-methyl-17-azatetracyclo[7.5.3.01,10.02,7]heptadeca-2(7),3,5,11-tetraen-13-one;hydrochloride"
+  },
+  {
+   "stimulus": "Ethyl palmitate",
+   "CAS": "628-97-7",
+   "CID": 12366,
+   "pubchem_name": "ethyl palmitate",
+   "IUPACName": "ethyl hexadecanoate"
+  },
+  {
+   "stimulus": "Alyssin",
+   "CAS": "646-23-1",
+   "CID": 206035,
+   "pubchem_name": "alyssin",
+   "IUPACName": "1-isothiocyanato-5-methylsulfinylpentane"
+  },
+  {
+   "stimulus": "DMSO",
+   "CAS": "67-68-5",
+   "CID": 679,
+   "pubchem_name": "dimethyl sulfoxide",
+   "IUPACName": "methylsulfinylmethane"
+  },
+  {
+   "stimulus": "Micheliolide",
+   "CAS": "68370-47-8",
+   "CID": 442279,
+   "pubchem_name": "micheliolide",
+   "IUPACName": "(3aS,9R,9aS,9bS)-9-hydroxy-6,9-dimethyl-3-methylidene-4,5,7,8,9a,9b-hexahydro-3aH-azuleno[4,5-b]furan-2-one"
+  },
+  {
+   "stimulus": "Salvinorin A Propionate",
+   "CAS": "689295-71-4",
+   "CID": 644177,
+   "pubchem_name": "salvinorin a propionate",
+   "IUPACName": "methyl (2S,4aR,6aR,7R,9S,10aS,10bR)-2-(furan-3-yl)-6a,10b-dimethyl-4,10-dioxo-9-propanoyloxy-2,4a,5,6,7,8,9,10a-octahydro-1H-benzo[f]isochromene-7-carboxylate"
+  },
+  {
+   "stimulus": "Salicylic acid",
+   "CAS": "69-72-7",
+   "CID": 338,
+   "pubchem_name": "salicylic acid",
+   "IUPACName": "2-hydroxybenzoic acid"
+  },
+  {
+   "stimulus": "L-Ornithine",
+   "CAS": "70-26-8",
+   "CID": 6262,
+   "pubchem_name": "l-ornithine",
+   "IUPACName": "(2S)-2,5-diaminopentanoic acid"
+  },
+  {
+   "stimulus": "Nerolidol",
+   "CAS": "7212-44-4",
+   "CID": 5284507,
+   "pubchem_name": "nerolidol",
+   "IUPACName": "(6E)-3,7,11-trimethyldodeca-1,6,10-trien-3-ol"
+  },
+  {
+   "stimulus": "Camphor",
+   "CAS": "76-22-2",
+   "CID": 2537,
+   "pubchem_name": "camphor",
+   "IUPACName": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-one"
+  },
+  {
+   "stimulus": "Ursolic acid",
+   "CAS": "77-52-1",
+   "CID": 64945,
+   "pubchem_name": "ursolic acid",
+   "IUPACName": "(1S,2R,4aS,6aR,6aS,6bR,8aR,10S,12aR,14bS)-10-hydroxy-1,2,6a,6b,9,9,12a-heptamethyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a-carboxylic acid"
+  },
+  {
+   "stimulus": "2-nonanone",
+   "CAS": "821-55-6",
+   "CID": 13187,
+   "pubchem_name": "2-nonanone",
+   "IUPACName": "nonan-2-one"
+  },
+  {
+   "stimulus": "Skatole",
+   "CAS": "83-34-1",
+   "CID": 6736,
+   "pubchem_name": "3-methylindole",
+   "IUPACName": "3-methyl-1H-indole"
+  },
+  {
+   "stimulus": "Rotenone",
+   "CAS": "83-79-4",
+   "CID": 6758,
+   "pubchem_name": "rotenone",
+   "IUPACName": "(1S,6R,13S)-16,17-dimethoxy-6-prop-1-en-2-yl-2,7,20-trioxapentacyclo[11.8.0.03,11.04,8.014,19]henicosa-3(11),4(8),9,14,16,18-hexaen-12-one"
+  },
+  {
+   "stimulus": "Lapachol",
+   "CAS": "84-79-7",
+   "CID": 3884,
+   "pubchem_name": "lapachol",
+   "IUPACName": "4-hydroxy-3-(3-methylbut-2-enyl)naphthalene-1,2-dione"
+  },
+  {
+   "stimulus": "Beta caryophyllene",
+   "CAS": "87-44-5",
+   "CID": 5281515,
+   "pubchem_name": "beta-caryophyllene",
+   "IUPACName": "(1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene"
+  },
+  {
+   "stimulus": "Piperine",
+   "CAS": "94-62-2",
+   "CID": 638024,
+   "pubchem_name": "piperine",
+   "IUPACName": "(2E,4E)-5-(1,3-benzodioxol-5-yl)-1-piperidin-1-ylpenta-2,4-dien-1-one"
+  },
+  {
+   "stimulus": "Furfural",
+   "CAS": "98-01-1",
+   "CID": 7362,
+   "pubchem_name": "furfural",
+   "IUPACName": "furan-2-carbaldehyde"
+  },
+  {
+   "stimulus": "Acetophenone",
+   "CAS": "98-86-2",
+   "CID": 7410,
+   "pubchem_name": "acetophenone",
+   "IUPACName": "1-phenylethanone"
+  },
+  {
+   "stimulus": "α-Phellandrene",
+   "CAS": "99-83-2",
+   "CID": 7460,
+   "pubchem_name": "alpha-phellandrene",
+   "IUPACName": "2-methyl-5-propan-2-ylcyclohexa-1,3-diene"
+  }
+ ],
+ "unresolved_stimuli": [
+  {
+   "stimulus": "Piperonyl Alcohol",
+   "CAS": "120-57-0"
+  },
+  {
+   "stimulus": "L-Mimosine",
+   "CAS": "16409-43-1"
+  },
+  {
+   "stimulus": "Germacrene D",
+   "CAS": "37839-63-7"
+  },
+  {
+   "stimulus": "Water",
+   "CAS": null
+  }
+ ],
+ "unresolved_reasons": {
+  "Piperonyl Alcohol": "S1 Table CAS 120-57-0 is piperonal (CID 8438) in PubChem; the name is piperonyl alcohol (CID 10322): conflicting identifiers, left null",
+  "L-Mimosine": "S1 Table CAS 16409-43-1 is rose oxide (CID 27866); the name is L-mimosine (CID 440473): conflicting identifiers, left null",
+  "Germacrene D": "CAS 37839-63-7 matches 7 CIDs (germacrene D stereo/registry variants) and none equals the name hit (CID 5317570): ambiguous, left null",
+  "Water": "null reference condition; S1 Table gives no CAS (NA); not treated as a molecule stimulus"
+ },
+ "all_pass": true
+}

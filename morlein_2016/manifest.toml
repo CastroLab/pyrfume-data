@@ -1,0 +1,42 @@
+# Manifest for Mörlein et al., 2016: boar-taint deviation scores of 1,031 pig fat samples by 10 trained assessors, with measured androstenone and skatole contents
+[source]
+doi = "10.1021/acs.jafc.6b00355"
+url = "https://zenodo.org/records/4869352"
+title = "Interaction of Skatole and Androstenone in the Olfactory Perception of Boar Taint"
+authors = "D Mörlein, J Mörlein (Trautmann), J Gertheiss, L Meier-Dinkel, J Fischer, HJ Eynck, L Heres, C Looft, E Tholen"
+year = 2016
+tags = "human;intensity;odorCharacter;mixtures;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/4869352"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: Zenodo record 4869352 'Androstenone, skatole and the olfactory perception of boar taint' (2021-05-30, CC-BY-4.0: Creative Commons Attribution 4.0 International), which says "If using the data, please cite" the 2016 J Agric Food Chem article (64:4556-4565, PMID 27180946); the article itself is not open access, the data record is. Johanna Trautmann is listed as Johanna Mörlein on Zenodo/PubMed. \
+Design (Zenodo description and abstract): fat samples from 1,031 entire male pig carcasses; each sniffed by trained assessors (panel of 10) who scored the 'deviation from normal smell' on 0 = untainted ... 5 = strongly tainted; androstenone and skatole contents (ppm) by GC-MS. \
+Stimuli: each fat sample is a natural product. To make the measured chemistry usable, every sample is also a Mixture in mixtures.csv with its two quantified boar-taint compounds (androstenone, skatole; concentration_ppm in fat, solvent 'pig fat'). This is a PARTIAL composition: the fat matrix and any other volatiles are not described (stimuli.csv column 'composition' says so). 13 samples have androstenone = 0 ppm as released (probably below detection; kept). CIDs from the compound names via tools/pubchem_bulk.py (each name matched exactly one CID). \
+behavior_1.csv: 11,380 individual ratings. 732 samples have 10 ratings, 160 have 8, 139 have 20 (every assessor rated those twice; rep = order of appearance in dtR.csv, the source does not give presentation order). behavior_2.csv: panel mean per sample as released in dtM.csv (1 decimal). \
+Assessors are numbered 1-10 by the source; no demographics released. Paper reconciliation (qc_report.json): n = 1031 (r(1029)), 11,000+ ratings, Pearson r of panel mean with skatole 0.588 (paper 0.59) and with androstenone 0.443 (paper 0.44)."""
+
+[raw]
+"dtR.csv" = "Individual ratings (rater, product, dev, andro, skatol), exact file from Zenodo 4869352"
+"dtM.csv" = "Aggregated per product (product, mdev, andro, skatol), exact file from Zenodo 4869352"
+
+[processed]
+"molecules.csv" = "The 2 quantified compounds (androstenone, skatole), PubChem properties"
+"stimuli.csv" = "1,031 fat samples: Stimulus (source product id), Mixture (same id), name, stimulus_type, composition"
+"mixtures.csv" = "Partial composition, long form (2,062 rows): Mixture, CID, name, concentration_ppm (in fat, GC-MS), solvent (pig fat)"
+"subjects.csv" = "10 trained assessors: Subject (source rater id), role"
+"behavior_1.csv" = "Individual ratings (11,380): Stimulus, Subject, rep, deviation_score_0_5 (0 = untainted ... 5 = strongly tainted)"
+"behavior_2.csv" = "Panel mean per sample as released (1,031): Stimulus, mean_deviation_score_0_5"
+
+[code]
+"main.py" = "Processing workflow (offline; CIDs from cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once from the repo root)"
+"qc.py" = "Paper reconciliation and spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 1031
+n_molecules = 2
+n_rows = 12411
+unresolved_stimuli = 0
+notes = "Stimuli are fat samples described as partial mixtures of the 2 quantified compounds."

@@ -1,0 +1,43 @@
+# Manifest for Oliferenko et al., 2013: Aedes aegypti repellency (minimum effective dosage) of carboxamides and assorted compounds
+[source]
+doi = "10.1371/journal.pone.0064547"
+url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC3765160.1/PMC3765160.1.xml"
+title = "Promising Aedes aegypti Repellent Chemotypes Identified through Integrated QSAR, Virtual Screening, Synthesis, and Bioassay"
+authors = "PV Oliferenko, AA Oliferenko, GI Poda, DI Osolodkin, GG Pillai, UR Bernier, M Tsikolia, NM Agramonte, GG Clark, KJ Linthicum, AR Katritzky"
+year = 2013
+tags = "mosquito;insect;behavior;academic"
+license = "CC0-1.0"
+license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+license_class = "open"
+accessed = 2026-12-23
+extra = """\
+PLOS ONE 8(9): e64547 (PMC3765160). License, from the article XML <permissions>: "This is an open-access article distributed under the terms of the Creative Commons Public Domain declaration, which stipulates that, once placed in the public domain, this work may be freely reproduced, distributed, transmitted, modified, built upon, or otherwise used by anyone for any lawful purpose." (license_ref https://creativecommons.org/publicdomain/zero/1.0/). \
+Assay: cloth-patch arm-in-cage test on female Ae. aegypti (Orlando strain, USDA-ARS-CMAVE colony, ~500 per cage), 5 human volunteers; MED = lowest surface dose with <5 bites in 1 min (approx. ED99), averaged across volunteers. Per-volunteer values are not published, so there is no subjects.csv; all values are compound-level means. Standard errors are not given in the tables. \
+Tables parsed from the JATS XML: Table 1 (43 carboxamides + DEET) and Table 2 (27 assorted compounds, YF and NR series) -> behavior_1.csv; Table 5 (23 hit-expansion compounds X1-X27) -> behavior_2.csv; Table 4 (15-compound docking subset) -> behavior_3.csv. Table 3 (supergraph descriptor values) is not measurement data and is not ingested. med_pred_mfta_* and glide_sp_score are the authors' model outputs (MFTA QSAR prediction, Glide SP docking score), kept next to the observations for completeness; they are not measurements. \
+Units: Tables 1-2 MED in umol/cm2 (Table 1 footnote, Methods). Table 5 MEDobs is printed in ug/cm2 (footnote a: "repellent activity was not observed at the highest dosage of 2.5 µg/cm2"; Results: X23 "0.039 µg/cm2"); kept in the printed unit as med_obs_ug_cm2 and NOT converted (no structures/MW); this may be a misprint for umol/cm2, a reviewer cannot tell from the article. Table 5 MEDpred comes from the MFTA model trained on umol/cm2 and is labelled umol/cm2. '>2.5' (not repellent at the highest dose) is stored as med_obs_ug_cm2=2.5 with med_obs_censored=True; '-' (not computed) is blank. \
+Internal inconsistencies in the article, kept as published: Table 4 MEDobs differ from Table 2 for YF19 (0.065 vs 0.078), YF21 (0.208 vs 0.156), YF23 (0.625 vs 0.437), YF24 (0.039 vs 0.047) and YF25 (0.078 vs 0.062); all other Table 4 values match Tables 1-2. Table 2 values for YF6 and YF18 (2.500) equal the highest dose tested and may be censored; the table does not mark them. \
+Stimulus IDs are the paper's compound codes (5a..5j', C39-C43, DEET, YF2..YF39, NR1..NR9, X1..X27). Compounds are identified by printed names only (no CAS/SMILES); names were matched exactly against PubChem synonyms with tools/pubchem_bulk.py; names with no or multiple matches are unresolved. Lookup-only typo fix in main.py: 5j 'butanimide' -> 'butanamide'. Table 5 X-series compounds are shown only as structures in Figure 8 (image), so their CID and name are blank; the Results text says 27 of 36 hit-expansion compounds were bioassayed but Table 5 prints 23 (X3, X6, X13, X22 absent), the archive follows the table. Resolution: 38 of 71 named compounds resolved (exact single-CID synonym match); 33 named compounds (mostly novel carboxamides) have no PubChem synonym match and stay unresolved. Hyphenation-only lookup fixes for 6 names are listed in main.py. NR3 'valencene' maps to CID 9855795, the stereo-specific (+)-valencene record, the only CID carrying that synonym; the paper gives no stereochemistry. \
+Overlap: the Table 1 carboxamide MEDs were published earlier (Katritzky et al. 2008, PNAS, ref. 13) and the Table 2 MEDs come from USDA internal records; the same USDA repellent archive is released in Dryad (candidate ruiz_2025, not yet ingested); cross-check when that archive lands. A 2014 correction (PMC3883741, doi 10.1371/annotation/1dc83f26-8045-4b63-8a86-24c7b71a7f79) only fixes reference 46 and does not affect any data.\
+"""
+
+[raw]
+"PMC3765160.1.xml" = "JATS full-text XML of the article as downloaded from the PMC Open Access S3 bucket (https://pmc-oa-opendata.s3.amazonaws.com/PMC3765160.1/PMC3765160.1.xml); sha256 efc7fa4caecc355d2d7fc3410f834ae5a6f05a88bc703bf5a53d73b7b63d55b6, 174073 bytes. Tables 1, 2, 4, 5 are parsed from <table-wrap>."
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, via tools/pubchem_bulk.py)"
+"stimuli.csv" = "Stimulus (paper compound code), CID (blank if unresolved), name as printed, compound_set (carboxamide | assorted | hit_expansion), source_table"
+"behavior_1.csv" = "Tables 1-2, one row per compound: Stimulus, source_table, med_obs_umol_cm2 (observed minimum effective dosage, umol/cm2), med_pred_mfta_umol_cm2 (MFTA QSAR model prediction)"
+"behavior_2.csv" = "Table 5, one row per compound: Stimulus, med_obs_ug_cm2 (observed MED in the unit printed, ug/cm2; see extra), med_obs_censored (True = '>' value, no repellency at the highest dose), med_pred_mfta_umol_cm2 (MFTA prediction), glide_sp_score (Glide SP docking score vs Ae. aegypti OBP1 3K1E)"
+"behavior_3.csv" = "Table 4 as printed, one row per compound: Stimulus, med_obs_umol_cm2, glide_sp_score; 5 MED values differ from Table 2 (see extra)"
+
+[code]
+"main.py" = "Processing workflow: parses the article XML tables into the processed files (offline)"
+"build_cids_cache.py" = "Builds cids_cache.json from the printed compound names with tools/pubchem_bulk.py (run once; needs the PubChem bulk files)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 94
+n_molecules = 38
+n_rows = 109
+unresolved_stimuli = 56
+notes = "33 named compounds not found by exact PubChem synonym match (novel carboxamides etc.); 23 Table 5 compounds identified only by code with structures in a figure image"

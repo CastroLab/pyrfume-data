@@ -1,0 +1,11 @@
+Subject,name,species,breed,age_years_as_printed,sex,neutered,raw_sex,test_pair
+1,Casper,Canis lupus familiaris,Springer Spaniel,6.10,male,True,"Male, castrated",1-2
+2,Molly,Canis lupus familiaris,Labrador Retriever,3.4,female,False,"Female, not spayed",1-2
+3,Hamish,Canis lupus familiaris,Working Cocker Spaniel,11.6,male,True,"Male, castrated",3-4
+4,Tangle,Canis lupus familiaris,Working Cocker Spaniel,11,male,True,"Male, castrated",3-4
+5,Sye,Canis lupus familiaris,Springer Spaniel,2.1,male,True,"Male, castrated",5-6
+6,Amberly,Canis lupus familiaris,Labrador Retriever,3.5,female,False,"Female, not spayed",5-6
+7,Kizzy,Canis lupus familiaris,Working Cocker Spaniel,3,female,False,"Female, not spayed",7-8
+8,Ozzy,Canis lupus familiaris,Border Collie,2.6,male,False,"Male, not castrated",7-8
+9,Lacey,Canis lupus familiaris,Border Collie,5.7,female,True,"Female, spayed",
+10,Chester,Canis lupus familiaris,Labrador Retriever,3.5,male,True,"Male, castrated",

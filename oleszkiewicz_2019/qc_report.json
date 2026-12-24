@@ -1,0 +1,80 @@
+{
+ "all_pass": true,
+ "archive": "oleszkiewicz_2019",
+ "checks": [
+  {
+   "check": "rows = 4 tests x 9 age groups x 3 sexes",
+   "detail": "108",
+   "pass": true
+  },
+  {
+   "check": "all scores within the test range",
+   "detail": "out of range: []",
+   "pass": true
+  },
+  {
+   "check": "min <= percentiles (non-decreasing) <= max",
+   "detail": "[]",
+   "pass": true
+  },
+  {
+   "check": "mean within [min, max]",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "N female + N male = N all (except the one known source discrepancy)",
+   "detail": "mismatches [test, group, all, female, male]: [['ID', 'B', 1405.0, 759.0, 645.0]]",
+   "pass": true
+  },
+  {
+   "check": "TDI 10th percentile (all) matches Results text within rounding",
+   "detail": "text vs table: {}",
+   "pass": true
+  },
+  {
+   "check": "spot-check vs PMC HTML Table 1",
+   "detail": "[('THR', 'A', 'female', 'mean_score', 7.59, np.float64(7.59)), ('ID', 'C', 'all', 'n_subjects', 2833, np.int64(2833)), ('TDI', 'B', 'male', 'p90_score', 39.25, np.float64(39.25)), ('DIS', 'D', 'female', 'sd_score', 1.83, np.float64(1.83)), ('THR', 'I', 'male', 'max_score', 9.0, np.float64(9.0)), ('ID', 'I', 'female', 'p05_score', 2.0, np.float64(2.0))]",
+   "pass": true
+  },
+  {
+   "check": "Table 2 rows sum to 100 +/- 0.3",
+   "detail": "[100.0, 100.0, 100.0, 100.1, 100.0, 100.3, 99.9, 100.0, 100.0]",
+   "pass": true
+  }
+ ],
+ "observations": [
+  {
+   "observation": "Table 1 ID group B: N female 759 + N male 645 = 1404, but N all = 1405 (kept as printed)."
+  },
+  {
+   "group_n_text": {
+    "A": 889,
+    "B": 1750,
+    "C": 2995,
+    "D": 1102,
+    "E": 847,
+    "F": 737,
+    "G": 464,
+    "H": 212,
+    "I": 143
+   },
+   "max_test_n_table1": {
+    "A": 654,
+    "B": 1405,
+    "C": 2833,
+    "D": 1081,
+    "E": 846,
+    "F": 732,
+    "G": 464,
+    "H": 211,
+    "I": 143
+   },
+   "observation": "Per-test N is below the age-group size: not every subject did every subtest; TDI N is the number with all three.",
+   "sum_group_n_text": 9139
+  },
+  {
+   "observation": "Source cells blank in Table 1 (kept blank): age group I p50 DIS all; p95 DIS female, DIS male, TDI male. Blanked by main.py: age group I p25 DIS all printed '69' (impossible on 0-16; adjacent p50 cell empty)."
+  }
+ ]
+}

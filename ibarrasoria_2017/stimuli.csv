@@ -1,0 +1,7 @@
+Stimulus,CID,Mixture,name,concentration_mM,solvent,exposure_route,exposure_start,age_at_collection_weeks,is_control,source_figure
+carvone_10wk,439570,,(R)-carvone,1.0,water,drinking water,from at least E16.5,10,False,fig6
+carvone_heptanal_10wk,,carvone_heptanal_10wk,(R)-carvone + heptanal,1.0,water,drinking water,from at least E16.5,10,False,fig6
+control_10wk,,,vehicle control (water only),,water,drinking water,from at least E16.5,10,True,fig6
+control_24wk,,,vehicle control (mineral oil only),,mineral oil,drinking water,from at least E14.5,24,True,fig5
+heptanal_10wk,8130,,heptanal,1.0,water,drinking water,from at least E16.5,10,False,fig6
+mix4_24wk,,mix4_24wk,(R)-carvone + heptanal + acetophenone + eugenol,1.0,mineral oil,drinking water,from at least E14.5,24,False,fig5
