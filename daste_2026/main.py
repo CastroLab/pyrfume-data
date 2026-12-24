@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Processing workflow for daste_2025 (DANDI:000785, Fleischmann lab).
+"""Processing workflow for daste_2026 (DANDI:000785, Fleischmann lab).
 
 Two-photon calcium imaging (jGCaMP7f) of piriform cortex (PCx) neurons in head-fixed mice, with
 PCx neurons retrogradely labelled (tdTomato) by projection target: olfactory bulb (OB) or medial
@@ -7,10 +7,10 @@ prefrontal cortex (mPFC); one target per animal. Sessions: passive odor "identit
 "concentration" panels, and the passive day + Go/NoGo task days of two Go/NoGo cohorts.
 
 Regenerates every [processed] file listed in manifest.toml from the NWB files listed under [raw].
-The NWB files (6.4 GB in total) are remote (DANDI). They are read from $DASTE_2025_NWB_DIR
-(default ~/.cache/pyrfume/daste_2025, laid out as on DANDI: sub-<id>/<file>.nwb); missing files are
+The NWB files (6.4 GB in total) are remote (DANDI). They are read from $DASTE_2026_NWB_DIR
+(default ~/.cache/pyrfume/daste_2026, laid out as on DANDI: sub-<id>/<file>.nwb); missing files are
 downloaded from DANDI and their sha256 verified against the manifest. Present files are checked by
-size (set DASTE_2025_VERIFY=1 to also verify the sha256 of present files).
+size (set DASTE_2026_VERIFY=1 to also verify the sha256 of present files).
 Deterministic; runs offline once the NWB files and cids_cache.json are present. STANDARDS.md §10.
 
 Response definition (one scalar per ROI x trial; no frame-level data are exported)
@@ -48,8 +48,8 @@ import toml
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cids_cache.json"
 CSV_KW = dict(lineterminator="\n", encoding="utf-8")
-NWB_DIR = Path(os.environ.get("DASTE_2025_NWB_DIR", "~/.cache/pyrfume/daste_2025")).expanduser()
-VERIFY_PRESENT = os.environ.get("DASTE_2025_VERIFY", "0") == "1"
+NWB_DIR = Path(os.environ.get("DASTE_2026_NWB_DIR", "~/.cache/pyrfume/daste_2026")).expanduser()
+VERIFY_PRESENT = os.environ.get("DASTE_2026_VERIFY", "0") == "1"
 PUBCHEM_SNAPSHOT = "2026-12-23"  # date the PubChem FTP bulk files used for cids_cache.json were fetched
 
 # Output tables (see manifest.toml [processed])
@@ -304,7 +304,11 @@ def build_stimuli(odor_rows):
             CID=None if ctrl else int(r["CID"]),
             name=r["stim_name"].lower() if ctrl else pname,
             stim_type="control" if ctrl else "odor",
-            concentration_pct_v_v=None if ctrl else float(r["chemical_concentration"]),
+            # NWB odor_table says unit "%" (v/v), but the values look like v/v fractions: the same lab/panel/animals in
+            # Srinivasan et al. 2023 PLoS Biol Methods are 1% / 0.1%, i.e. 100x these values (beta-ionone 0.1 is the
+            # exception). Kept verbatim under a neutral name rather than converted; see manifest extra.
+            concentration_as_released=None if ctrl else float(r["chemical_concentration"]),
+            concentration_unit_as_released=None if ctrl else r["chemical_concentration_unit"],
             solvent=None if ctrl else r["chemical_solvent"].lower(),
             provider=None if ctrl else r["chemical_provider"],
             source_names="|".join(sorted(set(g["stim_name"]))),
@@ -314,7 +318,7 @@ def build_stimuli(odor_rows):
         ))
     st = pd.DataFrame(rows)
     # deterministic IDs: odors sorted by name then concentration, then controls
-    st = st.sort_values(["stim_type", "name", "concentration_pct_v_v"], ascending=[False, True, True])
+    st = st.sort_values(["stim_type", "name", "concentration_as_released"], ascending=[False, True, True])
     st.insert(0, "Stimulus", np.arange(1, len(st) + 1))
     keymap = dict(zip(st["key"], st["Stimulus"]))
     st = st.drop(columns="key").set_index("Stimulus")

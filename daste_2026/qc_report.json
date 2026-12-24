@@ -1,7 +1,7 @@
 {
- "archive": "daste_2025",
+ "archive": "daste_2026",
  "date": "2026-12-23",
- "validator": "python3 tools/validate_archive.py daste_2025 -> [PASS] 0 errors, 0 warnings",
+ "validator": "python3 tools/validate_archive.py daste_2026 -> [PASS] 0 errors, 0 warnings",
  "license": {
   "license": "CC-BY-4.0",
   "evidence": "https://api.dandiarchive.org/api/dandisets/000785/versions/0.260520.1603/ (metadata field license: ['spdx:CC-BY-4.0'])"
@@ -1019,7 +1019,7 @@
    }
   }
  },
- "units": "response_dF_F_* are dimensionless fractions (0.1 = 10% dF/F), not percent. concentration_pct_v_v verbatim from NWB odor_table (unit '%', volume/volume).",
+ "units": "response_dF_F_* are dimensionless fractions (0.1 = 10% dF/F), not percent. concentration_as_released verbatim from NWB odor_table (unit '%', volume/volume); values look like fractions, 100x below Srinivasan 2023's 1%/0.1% for the same panel.",
  "determinism": {
   "identical": true,
   "sha256": {
