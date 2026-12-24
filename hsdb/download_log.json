@@ -1,0 +1,68 @@
+{
+ "retrieved_by": "fetch_raw.py",
+ "filter": "SourceName == 'Hazardous Substances Data Bank (HSDB)'",
+ "pages": [
+  {
+   "heading": "Odor",
+   "page": 1,
+   "total_pages": 3,
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/Odor/JSON?page=1",
+   "retrieved_at": "2026-12-24T01:15:37Z",
+   "original_sha256": "0eac62800dcedb6b0b14bec7233e5c409d77f4476abab3d4a26e8af141e3096e",
+   "original_size_bytes": 2646694,
+   "annotations_by_source": {
+    "Hazardous Substances Data Bank (HSDB)": 1000
+   },
+   "committed_file": "hsdb_odor_p1.json",
+   "committed_annotations": 1000,
+   "committed_sha256": "5499e43c45cb529342b1430a2aeee530553e70f1e12be3da3a47f1fd7b23afd6"
+  },
+  {
+   "heading": "Odor",
+   "page": 2,
+   "total_pages": 3,
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/Odor/JSON?page=2",
+   "retrieved_at": "2026-12-24T01:15:42Z",
+   "original_sha256": "1f42906a4df55add948d5c774f38107eaa5edc5da53fe088458efac17681ab45",
+   "original_size_bytes": 2185690,
+   "annotations_by_source": {
+    "Hazardous Substances Data Bank (HSDB)": 1000
+   },
+   "committed_file": "hsdb_odor_p2.json",
+   "committed_annotations": 1000,
+   "committed_sha256": "792b4670eb429669fe8c6c153e2a76a76fe5a56457bfe099e772409e7a6ca5aa"
+  },
+  {
+   "heading": "Odor",
+   "page": 3,
+   "total_pages": 3,
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/Odor/JSON?page=3",
+   "retrieved_at": "2026-12-24T01:15:45Z",
+   "original_sha256": "1b6cde37cd2ae752b95fdf4782a75abc415750473bd96e4afbbfe070f3faf080",
+   "original_size_bytes": 796068,
+   "annotations_by_source": {
+    "Hazardous Substances Data Bank (HSDB)": 356,
+    "Pertti (Bert) Hakkinen's Toxicology and Other Annotations": 2,
+    "U.S. Chemical Safety and Hazard Investigation Board (CSB)": 1
+   },
+   "committed_file": "hsdb_odor_p3.json",
+   "committed_annotations": 356,
+   "committed_sha256": "6913cfcb0b338b66d48ae4287b05f166e7da052c645f9360f6d2e33c09917dbb"
+  },
+  {
+   "heading": "Odor Threshold (Complete)",
+   "page": 1,
+   "total_pages": 1,
+   "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/Odor%20Threshold%20%28Complete%29/JSON?page=1",
+   "retrieved_at": "2026-12-24T01:15:49Z",
+   "original_sha256": "7824fbbaa27516fa8946ceeb645729e2b901621e033ebe9ebe1dcf04d405039e",
+   "original_size_bytes": 1446737,
+   "annotations_by_source": {
+    "Hazardous Substances Data Bank (HSDB)": 433
+   },
+   "committed_file": "hsdb_odor_threshold_complete_p1.json",
+   "committed_annotations": 433,
+   "committed_sha256": "647d9754752101d6688c2a6fb44ec9a64d6e54b1302bd060427511101cd13fa3"
+  }
+ ]
+}
