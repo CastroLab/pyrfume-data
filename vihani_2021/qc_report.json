@@ -1233,6 +1233,6 @@
  "overlap": {
   "M2OR_20230428_rows_with_doi_or_author": 0,
   "DoOR": "not present",
-  "hu_2020": "acetophenone 0.01/0.1/1/100% and TMT 0.01/0.1/1/100% conditions match Hu et al. 2020 Extended Data 2-2..2-9 samples (per-sample read-count r=0.985-0.992, ~8% higher here; logFC r=0.85-0.92): same experiments, re-quantified."
+  "hu_2020": "acetophenone 0.01/0.1/1/100% and TMT 0.01/0.1/1/100% conditions match Hu et al. 2020 Extended Data 2-2..2-9 samples (per-sample read-count r=0.985-0.992, 11-13% higher here; logFC r=0.85-0.92): same experiments, re-quantified."
  }
 }
