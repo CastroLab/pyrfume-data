@@ -1,0 +1,1558 @@
+{
+ "lookups": {
+  "1032": {
+   "candidates": [
+    1032
+   ],
+   "cid": 1032,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "propanoic acid": [
+      1032
+     ],
+     "propanoicacid": []
+    }
+   },
+   "source_name": "propanoic acid",
+   "via": "source_cid"
+  },
+  "1045": {
+   "candidates": [
+    1045
+   ],
+   "cid": 1045,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "putrescine": [
+      1045
+     ]
+    }
+   },
+   "source_name": "putrescine",
+   "via": "source_cid"
+  },
+  "106441": {
+   "candidates": [
+    106441
+   ],
+   "cid": 106441,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2-methoxy 6-isopropylpyrazine": [],
+     "2-methoxy-6-isopropylpyrazine": [
+      106441
+     ],
+     "2-methoxy6-isopropylpyrazine": []
+    }
+   },
+   "source_name": "2-methoxy-6-isopropylpyrazine",
+   "via": "source_cid"
+  },
+  "109332": {
+   "candidates": [
+    109332
+   ],
+   "cid": 109332,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "isothiocineole": []
+    }
+   },
+   "source_name": "isothiocineole",
+   "via": "source_cid"
+  },
+  "11002": {
+   "candidates": [
+    11002
+   ],
+   "cid": 11002,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "butyl sulfide": [
+      11002
+     ],
+     "butyl-sulfide": [],
+     "butylsulfide": []
+    }
+   },
+   "source_name": "butyl-sulfide",
+   "via": "source_cid"
+  },
+  "1127": {
+   "candidates": [
+    1127
+   ],
+   "cid": 1127,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "tetrahydrothiophene": [
+      1127
+     ]
+    }
+   },
+   "source_name": "tetrahydrothiophene",
+   "via": "source_cid"
+  },
+  "11583": {
+   "candidates": [
+    11583
+   ],
+   "cid": 11583,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "hexan 2-one": [],
+     "hexan-2-one": [
+      11583
+     ],
+     "hexan2-one": []
+    }
+   },
+   "source_name": "hexan-2-one",
+   "via": "source_cid"
+  },
+  "11902": {
+   "candidates": [
+    11902
+   ],
+   "cid": 11902,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "methyl 2-furoate": [
+      11902
+     ],
+     "methyl-2-furoate": [
+      11902
+     ],
+     "methyl2-furoate": [
+      11902
+     ]
+    }
+   },
+   "source_name": "methyl-2-furoate",
+   "via": "source_cid"
+  },
+  "12097": {
+   "candidates": [
+    12097
+   ],
+   "cid": 12097,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "5-methyl furfural": [
+      12097
+     ],
+     "5-methyl-furfural": [
+      12097
+     ],
+     "5-methylfurfural": [
+      12097
+     ]
+    }
+   },
+   "source_name": "5-methyl-furfural",
+   "via": "source_cid"
+  },
+  "12348": {
+   "candidates": [
+    12348
+   ],
+   "cid": 12348,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "pentyl acetate": [
+      12348
+     ],
+     "pentylacetate": []
+    }
+   },
+   "source_name": "pentyl acetate",
+   "via": "source_cid"
+  },
+  "12813": {
+   "candidates": [
+    12813
+   ],
+   "cid": 12813,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "gamma decalactone": [
+      12813
+     ],
+     "gamma-decalactone": [
+      12813
+     ],
+     "gammadecalactone": []
+    }
+   },
+   "source_name": "gamma-decalactone",
+   "via": "source_cid"
+  },
+  "13233": {
+   "candidates": [
+    13233
+   ],
+   "cid": 13233,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "trithioacetone": [
+      13233
+     ]
+    }
+   },
+   "source_name": "trithioacetone",
+   "via": "source_cid"
+  },
+  "14475": {
+   "candidates": [
+    14475
+   ],
+   "cid": 14475,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2-methyl heptanoic acid": [],
+     "2-methyl-heptanoic-acid": [],
+     "2-methylheptanoicacid": [
+      14475
+     ]
+    }
+   },
+   "source_name": "2-methyl-heptanoic-acid",
+   "via": "source_cid"
+  },
+  "14514": {
+   "candidates": [
+    14514
+   ],
+   "cid": 14514,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2-acetyl 5-methyl furan": [
+      14514
+     ],
+     "2-acetyl-5-methyl-furan": [
+      14514
+     ],
+     "2-acetyl5-methylfuran": []
+    }
+   },
+   "source_name": "2-acetyl-5-methyl-furan",
+   "via": "source_cid"
+  },
+  "14525": {
+   "candidates": [
+    14525
+   ],
+   "cid": 14525,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "fenchone": [
+      14525
+     ]
+    }
+   },
+   "source_name": "fenchone",
+   "via": "source_cid"
+  },
+  "159055": {
+   "candidates": [
+    159055
+   ],
+   "cid": 159055,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "R camphor": [],
+     "R-camphor": [],
+     "Rcamphor": []
+    }
+   },
+   "source_name": "R-camphor",
+   "via": "source_cid"
+  },
+  "17356": {
+   "candidates": [
+    17356
+   ],
+   "cid": 17356,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "dicyclohexyl disulfide": [
+      17356
+     ],
+     "dicyclohexyl-disulfide": [],
+     "dicyclohexyldisulfide": []
+    }
+   },
+   "source_name": "dicyclohexyl-disulfide",
+   "via": "source_cid"
+  },
+  "180": {
+   "candidates": [
+    180
+   ],
+   "cid": 180,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "propan 2-one": [],
+     "propan-2-one": [
+      180
+     ],
+     "propan2-one": []
+    }
+   },
+   "source_name": "propan-2-one",
+   "via": "source_cid"
+  },
+  "228987": {
+   "candidates": [
+    228987
+   ],
+   "cid": 228987,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "lillial": []
+    }
+   },
+   "source_name": "lillial",
+   "via": "source_cid"
+  },
+  "2346": {
+   "candidates": [
+    2346
+   ],
+   "cid": 2346,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "benzyl isothiocyanate": [
+      2346
+     ],
+     "benzyl-isothiocyanate": [
+      2346
+     ],
+     "benzylisothiocyanate": [
+      2346
+     ]
+    }
+   },
+   "source_name": "benzyl-isothiocyanate",
+   "via": "source_cid"
+  },
+  "261": {
+   "candidates": [
+    261
+   ],
+   "cid": 261,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "butanal": [
+      261
+     ]
+    }
+   },
+   "source_name": "butanal",
+   "via": "source_cid"
+  },
+  "264": {
+   "candidates": [
+    264
+   ],
+   "cid": 264,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "butanoic acid": [
+      264
+     ],
+     "butanoicacid": [
+      11160239
+     ]
+    }
+   },
+   "source_name": "butanoic acid",
+   "via": "source_cid"
+  },
+  "26808": {
+   "candidates": [
+    26808
+   ],
+   "cid": 26808,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2,3,5-trimethylpyrazine": [
+      26808
+     ]
+    }
+   },
+   "source_name": "2,3,5-trimethylpyrazine",
+   "via": "source_cid"
+  },
+  "31272": {
+   "candidates": [
+    31272
+   ],
+   "cid": 31272,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "butyl acetate": [
+      31272
+     ],
+     "butylacetate": [
+      4398339
+     ]
+    }
+   },
+   "source_name": "butyl acetate",
+   "via": "source_cid"
+  },
+  "379": {
+   "candidates": [
+    379
+   ],
+   "cid": 379,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "octanoic acid": [
+      379
+     ],
+     "octanoicacid": []
+    }
+   },
+   "source_name": "octanoic acid",
+   "via": "source_cid"
+  },
+  "444294": {
+   "candidates": [
+    444294
+   ],
+   "cid": 444294,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "S camphor": [],
+     "S-camphor": [],
+     "Scamphor": []
+    }
+   },
+   "source_name": "S-camphor",
+   "via": "source_cid"
+  },
+  "454": {
+   "candidates": [
+    454
+   ],
+   "cid": 454,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "octanal": [
+      454
+     ]
+    }
+   },
+   "source_name": "octanal",
+   "via": "source_cid"
+  },
+  "519793": {
+   "candidates": [
+    519793
+   ],
+   "cid": 519793,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "4-methyl thio butanol": [],
+     "4-methyl-thio-butanol": [],
+     "4-methylthiobutanol": []
+    }
+   },
+   "source_name": "4-methyl-thio-butanol",
+   "via": "source_cid"
+  },
+  "527": {
+   "candidates": [
+    527
+   ],
+   "cid": 527,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "propanal": [
+      527
+     ]
+    }
+   },
+   "source_name": "propanal",
+   "via": "source_cid"
+  },
+  "5283356": {
+   "candidates": [
+    5283356
+   ],
+   "cid": 5283356,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "trans 2-undecenal": [],
+     "trans-2-undecenal": [
+      5283356
+     ],
+     "trans2-undecenal": []
+    }
+   },
+   "source_name": "trans-2-undecenal",
+   "via": "source_cid"
+  },
+  "576240": {
+   "candidates": [
+    576240
+   ],
+   "cid": 576240,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2-phenyl propyl isobutyrate": [],
+     "2-phenyl-propyl-isobutyrate": [],
+     "2-phenylpropylisobutyrate": [
+      576240
+     ]
+    }
+   },
+   "source_name": "2-phenyl-propyl-isobutyrate",
+   "via": "source_cid"
+  },
+  "6008212": {
+   "candidates": [
+    6008212
+   ],
+   "cid": 6008212,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "1-ethylhexyl tiglate": [
+      6008212
+     ],
+     "1-ethylhexyl-tiglate": [],
+     "1-ethylhexyltiglate": []
+    }
+   },
+   "source_name": "1-ethylhexyl-tiglate",
+   "via": "source_cid"
+  },
+  "6115": {
+   "candidates": [
+    6115
+   ],
+   "cid": 6115,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "aniline": [
+      6115
+     ]
+    }
+   },
+   "source_name": "aniline",
+   "via": "source_cid"
+  },
+  "62089": {
+   "candidates": [
+    62089
+   ],
+   "cid": 62089,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "4-methyl octanoic acid": [
+      62089
+     ],
+     "4-methyl-octanoic-acid": [],
+     "4-methyloctanoicacid": [
+      62089
+     ]
+    }
+   },
+   "source_name": "4-methyl-octanoic-acid",
+   "via": "source_cid"
+  },
+  "62842": {
+   "candidates": [
+    6549,
+    62842
+   ],
+   "cid": null,
+   "conflict": true,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "linalool": [
+      6549
+     ]
+    }
+   },
+   "source_name": "linalool",
+   "via": "source_cid"
+  },
+  "6436710": {
+   "candidates": [
+    6436710
+   ],
+   "cid": 6436710,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "cis 8-undecenal": [],
+     "cis-8-undecenal": [
+      94014,
+      6436710
+     ],
+     "cis8-undecenal": []
+    }
+   },
+   "source_name": "cis-8-undecenal",
+   "via": "source_cid"
+  },
+  "6569": {
+   "candidates": [
+    6569
+   ],
+   "cid": 6569,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "butan 2-one": [],
+     "butan-2-one": [
+      6569
+     ],
+     "butan2-one": []
+    }
+   },
+   "source_name": "butan-2-one",
+   "via": "source_cid"
+  },
+  "69201": {
+   "candidates": [
+    69201
+   ],
+   "cid": 69201,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "ethyl 3-furoate": [
+      69201
+     ],
+     "ethyl-3-furoate": [
+      69201
+     ],
+     "ethyl3-furoate": [
+      69201
+     ]
+    }
+   },
+   "source_name": "ethyl-3-furoate",
+   "via": "source_cid"
+  },
+  "6999957": {
+   "candidates": [
+    6999957
+   ],
+   "cid": 6999957,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "R citronellic acid": [],
+     "R-citronellic-acid": [],
+     "Rcitronellicacid": []
+    }
+   },
+   "source_name": "R-citronellic-acid",
+   "via": "source_cid"
+  },
+  "7662": {
+   "candidates": [
+    7662
+   ],
+   "cid": 7662,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "3-phenyl propyl isobutyrate": [
+      7662
+     ],
+     "3-phenyl-propyl-isobutyrate": [],
+     "3-phenylpropylisobutyrate": [
+      7662
+     ]
+    }
+   },
+   "source_name": "3-phenyl-propyl-isobutyrate",
+   "via": "source_cid"
+  },
+  "7895": {
+   "candidates": [
+    7895
+   ],
+   "cid": 7895,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "pentan 2-one": [],
+     "pentan-2-one": [
+      7895
+     ],
+     "pentan2-one": []
+    }
+   },
+   "source_name": "pentan-2-one",
+   "via": "source_cid"
+  },
+  "7976": {
+   "candidates": [
+    7976
+   ],
+   "cid": 7976,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2-methylpyrazine": [
+      7976
+     ]
+    }
+   },
+   "source_name": "2-methylpyrazine",
+   "via": "source_cid"
+  },
+  "798": {
+   "candidates": [
+    798
+   ],
+   "cid": 798,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "indole": [
+      798
+     ]
+    }
+   },
+   "source_name": "indole",
+   "via": "source_cid"
+  },
+  "7991": {
+   "candidates": [
+    7991
+   ],
+   "cid": 7991,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "pentanoic acid": [
+      7991
+     ],
+     "pentanoicacid": []
+    }
+   },
+   "source_name": "pentanoic acid",
+   "via": "source_cid"
+  },
+  "7997": {
+   "candidates": [
+    7997
+   ],
+   "cid": 7997,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "propyl acetate": [
+      7997
+     ],
+     "propylacetate": [
+      7997
+     ]
+    }
+   },
+   "source_name": "propyl acetate",
+   "via": "source_cid"
+  },
+  "8051": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "heptan 2-one": [],
+     "heptan-2-one": [
+      8051
+     ],
+     "heptan2-one": []
+    }
+   },
+   "source_name": "heptan-2-one",
+   "via": "source_cid"
+  },
+  "8063": {
+   "candidates": [
+    8063
+   ],
+   "cid": 8063,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "pentanal": [
+      8063
+     ]
+    }
+   },
+   "source_name": "pentanal",
+   "via": "source_cid"
+  },
+  "8093": {
+   "candidates": [
+    8093
+   ],
+   "cid": 8093,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "octan 2-one": [],
+     "octan-2-one": [
+      8093
+     ],
+     "octan2-one": []
+    }
+   },
+   "source_name": "octan-2-one",
+   "via": "source_cid"
+  },
+  "8094": {
+   "candidates": [
+    8094
+   ],
+   "cid": 8094,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "heptanoic acid": [
+      8094
+     ],
+     "heptanoicacid": []
+    }
+   },
+   "source_name": "heptanoic acid",
+   "via": "source_cid"
+  },
+  "8118": {
+   "candidates": [
+    8118
+   ],
+   "cid": 8118,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "dipropyl sulfide": [
+      8118
+     ],
+     "dipropyl-sulfide": [],
+     "dipropylsulfide": [
+      8118
+     ]
+    }
+   },
+   "source_name": "dipropyl-sulfide",
+   "via": "source_cid"
+  },
+  "8130": {
+   "candidates": [
+    8130
+   ],
+   "cid": 8130,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "heptanal": [
+      8130
+     ]
+    }
+   },
+   "source_name": "heptanal",
+   "via": "source_cid"
+  },
+  "8186": {
+   "candidates": [
+    8186
+   ],
+   "cid": 8186,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "undecanal": [
+      8186
+     ]
+    }
+   },
+   "source_name": "undecanal",
+   "via": "source_cid"
+  },
+  "8187": {
+   "candidates": [
+    8187
+   ],
+   "cid": 8187,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "undecylenic aldehyde": [
+      8187
+     ],
+     "undecylenic-aldehyde": [],
+     "undecylenicaldehyde": []
+    }
+   },
+   "source_name": "undecylenic-aldehyde",
+   "via": "source_cid"
+  },
+  "8405": {
+   "candidates": [
+    8405
+   ],
+   "cid": 8405,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "isoquinoline": [
+      8405
+     ]
+    }
+   },
+   "source_name": "isoquinoline",
+   "via": "source_cid"
+  },
+  "8697": {
+   "candidates": [
+    8697
+   ],
+   "cid": 8697,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "2-ethyl hexanoic acid": [
+      8697
+     ],
+     "2-ethyl-hexanoic-acid": [],
+     "2-ethylhexanoicacid": [
+      8697
+     ]
+    }
+   },
+   "source_name": "2-ethyl-hexanoic-acid",
+   "via": "source_cid"
+  },
+  "8792": {
+   "candidates": [
+    8792
+   ],
+   "cid": 8792,
+   "conflict": false,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "phenethyl iso valerate": [],
+     "phenethyl-iso-valerate": [],
+     "phenethylisovalerate": []
+    }
+   },
+   "source_name": "phenethyl-iso-valerate",
+   "via": "source_cid"
+  },
+  "8815": {
+   "candidates": [
+    8815
+   ],
+   "cid": 8815,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "4-Allylanisole": [
+      8815
+     ]
+    }
+   },
+   "source_name": "4-Allylanisole",
+   "via": "source_cid"
+  },
+  "8857": {
+   "candidates": [
+    8857
+   ],
+   "cid": 8857,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "ethyl acetate": [
+      8857
+     ],
+     "ethylacetate": [
+      8857
+     ]
+    }
+   },
+   "source_name": "ethyl acetate",
+   "via": "source_cid"
+  },
+  "8892": {
+   "candidates": [
+    8892
+   ],
+   "cid": 8892,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "hexanoic acid": [
+      8892
+     ],
+     "hexanoicacid": []
+    }
+   },
+   "source_name": "hexanoic acid",
+   "via": "source_cid"
+  },
+  "8908": {
+   "candidates": [
+    8908
+   ],
+   "cid": 8908,
+   "conflict": false,
+   "name_check": {
+    "agrees": true,
+    "queries": {
+     "hexyl acetate": [
+      8908
+     ],
+     "hexylacetate": [
+      8908
+     ]
+    }
+   },
+   "source_name": "hexyl acetate",
+   "via": "source_cid"
+  },
+  "98781": {
+   "candidates": [
+    11617,
+    98781
+   ],
+   "cid": null,
+   "conflict": true,
+   "name_check": {
+    "agrees": false,
+    "queries": {
+     "allyl sulfide": [
+      11617
+     ],
+     "allyl-sulfide": [],
+     "allylsulfide": []
+    }
+   },
+   "source_name": "allyl-sulfide",
+   "via": "source_cid"
+  }
+ },
+ "properties": {
+  "1032": {
+   "CID": 1032,
+   "IUPACName": "propanoic acid",
+   "IsomericSMILES": "CCC(=O)O",
+   "MolecularWeight": 74.08,
+   "name": "propionic acid"
+  },
+  "1045": {
+   "CID": 1045,
+   "IUPACName": "butane-1,4-diamine",
+   "IsomericSMILES": "C(CCN)CN",
+   "MolecularWeight": 88.15,
+   "name": "1,4-diaminobutane"
+  },
+  "106441": {
+   "CID": 106441,
+   "IUPACName": "2-methoxy-6-propan-2-ylpyrazine",
+   "IsomericSMILES": "CC(C)C1=CN=CC(=N1)OC",
+   "MolecularWeight": 152.2,
+   "name": "2-isopropyl-6-methoxypyrazine"
+  },
+  "109332": {
+   "CID": 109332,
+   "IUPACName": "4,7,7-trimethyl-6-thiabicyclo[3.2.1]octane",
+   "IsomericSMILES": "CC1CCC2CC1SC2(C)C",
+   "MolecularWeight": 170.32,
+   "name": "2,8-epithio-p-menthane"
+  },
+  "11002": {
+   "CID": 11002,
+   "IUPACName": "1-butylsulfanylbutane",
+   "IsomericSMILES": "CCCCSCCCC",
+   "MolecularWeight": 146.3,
+   "name": "dibutyl sulfide"
+  },
+  "1127": {
+   "CID": 1127,
+   "IUPACName": "thiolane",
+   "IsomericSMILES": "C1CCSC1",
+   "MolecularWeight": 88.17,
+   "name": "tetrahydrothiophene"
+  },
+  "11583": {
+   "CID": 11583,
+   "IUPACName": "hexan-2-one",
+   "IsomericSMILES": "CCCCC(=O)C",
+   "MolecularWeight": 100.16,
+   "name": "2-hexanone"
+  },
+  "11902": {
+   "CID": 11902,
+   "IUPACName": "methyl furan-2-carboxylate",
+   "IsomericSMILES": "COC(=O)C1=CC=CO1",
+   "MolecularWeight": 126.11,
+   "name": "methyl 2-furoate"
+  },
+  "12097": {
+   "CID": 12097,
+   "IUPACName": "5-methylfuran-2-carbaldehyde",
+   "IsomericSMILES": "CC1=CC=C(O1)C=O",
+   "MolecularWeight": 110.11,
+   "name": "5-methylfurfural"
+  },
+  "12348": {
+   "CID": 12348,
+   "IUPACName": "pentyl acetate",
+   "IsomericSMILES": "CCCCCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "amyl acetate"
+  },
+  "12813": {
+   "CID": 12813,
+   "IUPACName": "5-hexyloxolan-2-one",
+   "IsomericSMILES": "CCCCCCC1CCC(=O)O1",
+   "MolecularWeight": 170.25,
+   "name": "gamma-decalactone"
+  },
+  "13233": {
+   "CID": 13233,
+   "IUPACName": "2,2,4,4,6,6-hexamethyl-1,3,5-trithiane",
+   "IsomericSMILES": "CC1(SC(SC(S1)(C)C)(C)C)C",
+   "MolecularWeight": 222.44,
+   "name": "2,2,4,4,6,6-hexamethyl-1,3,5-trithiane"
+  },
+  "14475": {
+   "CID": 14475,
+   "IUPACName": "2-methylheptanoic acid",
+   "IsomericSMILES": "CCCCCC(C)C(=O)O",
+   "MolecularWeight": 144.21,
+   "name": "2-methylheptanoic acid"
+  },
+  "14514": {
+   "CID": 14514,
+   "IUPACName": "1-(5-methylfuran-2-yl)ethanone",
+   "IsomericSMILES": "CC1=CC=C(O1)C(=O)C",
+   "MolecularWeight": 124.14,
+   "name": "2-acetyl-5-methylfuran"
+  },
+  "14525": {
+   "CID": 14525,
+   "IUPACName": "1,3,3-trimethylbicyclo[2.2.1]heptan-2-one",
+   "IsomericSMILES": "CC1(C2CCC(C2)(C1=O)C)C",
+   "MolecularWeight": 152.24,
+   "name": "fenchone"
+  },
+  "159055": {
+   "CID": 159055,
+   "IUPACName": "(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+   "IsomericSMILES": "C[C@@]12CC[C@@H](C1(C)C)CC2=O",
+   "MolecularWeight": 152.24,
+   "name": "d-camphor"
+  },
+  "17356": {
+   "CID": 17356,
+   "IUPACName": "(cyclohexyldisulfanyl)cyclohexane",
+   "IsomericSMILES": "C1CCC(CC1)SSC2CCCCC2",
+   "MolecularWeight": 230.44,
+   "name": "dicyclohexyl disulfide"
+  },
+  "180": {
+   "CID": 180,
+   "IUPACName": "propan-2-one",
+   "IsomericSMILES": "CC(=O)C",
+   "MolecularWeight": 58.08,
+   "name": "acetone"
+  },
+  "228987": {
+   "CID": 228987,
+   "IUPACName": "3-(4-tert-butylphenyl)-2-methylpropanal",
+   "IsomericSMILES": "CC(CC1=CC=C(C=C1)C(C)(C)C)C=O",
+   "MolecularWeight": 204.31,
+   "name": "lilial"
+  },
+  "2346": {
+   "CID": 2346,
+   "IUPACName": "isothiocyanatomethylbenzene",
+   "IsomericSMILES": "C1=CC=C(C=C1)CN=C=S",
+   "MolecularWeight": 149.22,
+   "name": "benzyl isothiocyanate"
+  },
+  "261": {
+   "CID": 261,
+   "IUPACName": "butanal",
+   "IsomericSMILES": "CCCC=O",
+   "MolecularWeight": 72.11,
+   "name": "butyraldehyde"
+  },
+  "264": {
+   "CID": 264,
+   "IUPACName": "butanoic acid",
+   "IsomericSMILES": "CCCC(=O)O",
+   "MolecularWeight": 88.11,
+   "name": "butyric acid"
+  },
+  "26808": {
+   "CID": 26808,
+   "IUPACName": "2,3,5-trimethylpyrazine",
+   "IsomericSMILES": "CC1=CN=C(C(=N1)C)C",
+   "MolecularWeight": 122.17,
+   "name": "2,3,5-trimethylpyrazine"
+  },
+  "31272": {
+   "CID": 31272,
+   "IUPACName": "butyl acetate",
+   "IsomericSMILES": "CCCCOC(=O)C",
+   "MolecularWeight": 116.16,
+   "name": "butyl acetate"
+  },
+  "379": {
+   "CID": 379,
+   "IUPACName": "octanoic acid",
+   "IsomericSMILES": "CCCCCCCC(=O)O",
+   "MolecularWeight": 144.21,
+   "name": "octanoic acid"
+  },
+  "444294": {
+   "CID": 444294,
+   "IUPACName": "(1S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+   "IsomericSMILES": "C[C@]12CC[C@H](C1(C)C)CC2=O",
+   "MolecularWeight": 152.24,
+   "name": "(-)-camphor"
+  },
+  "454": {
+   "CID": 454,
+   "IUPACName": "octanal",
+   "IsomericSMILES": "CCCCCCCC=O",
+   "MolecularWeight": 128.22,
+   "name": "octanal"
+  },
+  "519793": {
+   "CID": 519793,
+   "IUPACName": "4-methylsulfanylbutan-1-ol",
+   "IsomericSMILES": "CSCCCCO",
+   "MolecularWeight": 120.22,
+   "name": "4-(methylthio)butanol"
+  },
+  "527": {
+   "CID": 527,
+   "IUPACName": "propanal",
+   "IsomericSMILES": "CCC=O",
+   "MolecularWeight": 58.08,
+   "name": "propionaldehyde"
+  },
+  "5283356": {
+   "CID": 5283356,
+   "IUPACName": "(E)-undec-2-enal",
+   "IsomericSMILES": "CCCCCCCC/C=C/C=O",
+   "MolecularWeight": 168.28,
+   "name": "trans-2-undecenal"
+  },
+  "576240": {
+   "CID": 576240,
+   "IUPACName": "2-phenylpropyl 2-methylpropanoate",
+   "IsomericSMILES": "CC(C)C(=O)OCC(C)C1=CC=CC=C1",
+   "MolecularWeight": 206.28,
+   "name": "2-phenylpropyl isobutyrate"
+  },
+  "6008212": {
+   "CID": 6008212,
+   "IUPACName": "octan-3-yl (E)-2-methylbut-2-enoate",
+   "IsomericSMILES": "CCCCCC(CC)OC(=O)/C(=C/C)/C",
+   "MolecularWeight": 212.33,
+   "name": "1-ethylhexyl tiglate"
+  },
+  "6115": {
+   "CID": 6115,
+   "IUPACName": "aniline",
+   "IsomericSMILES": "C1=CC=C(C=C1)N",
+   "MolecularWeight": 93.13,
+   "name": "aniline"
+  },
+  "62089": {
+   "CID": 62089,
+   "IUPACName": "4-methyloctanoic acid",
+   "IsomericSMILES": "CCCCC(C)CCC(=O)O",
+   "MolecularWeight": 158.24,
+   "name": "4-methyloctanoic acid"
+  },
+  "6436710": {
+   "CID": 6436710,
+   "IUPACName": "(Z)-undec-8-enal",
+   "IsomericSMILES": "CC/C=C\\CCCCCCC=O",
+   "MolecularWeight": 168.28,
+   "name": "8-undecenal, (8z)-"
+  },
+  "6569": {
+   "CID": 6569,
+   "IUPACName": "butan-2-one",
+   "IsomericSMILES": "CCC(=O)C",
+   "MolecularWeight": 72.11,
+   "name": "2-butanone"
+  },
+  "69201": {
+   "CID": 69201,
+   "IUPACName": "ethyl furan-3-carboxylate",
+   "IsomericSMILES": "CCOC(=O)C1=COC=C1",
+   "MolecularWeight": 140.14,
+   "name": "ethyl 3-furoate"
+  },
+  "6999957": {
+   "CID": 6999957,
+   "IUPACName": "(3R)-3,7-dimethyloct-6-enoic acid",
+   "IsomericSMILES": "C[C@H](CCC=C(C)C)CC(=O)O",
+   "MolecularWeight": 170.25,
+   "name": "(r)-(+)-citronellic acid"
+  },
+  "7662": {
+   "CID": 7662,
+   "IUPACName": "3-phenylpropyl 2-methylpropanoate",
+   "IsomericSMILES": "CC(C)C(=O)OCCCC1=CC=CC=C1",
+   "MolecularWeight": 206.28,
+   "name": "3-phenylpropyl isobutyrate"
+  },
+  "7895": {
+   "CID": 7895,
+   "IUPACName": "pentan-2-one",
+   "IsomericSMILES": "CCCC(=O)C",
+   "MolecularWeight": 86.13,
+   "name": "2-pentanone"
+  },
+  "7976": {
+   "CID": 7976,
+   "IUPACName": "2-methylpyrazine",
+   "IsomericSMILES": "CC1=NC=CN=C1",
+   "MolecularWeight": 94.12,
+   "name": "2-methylpyrazine"
+  },
+  "798": {
+   "CID": 798,
+   "IUPACName": "1H-indole",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=CN2",
+   "MolecularWeight": 117.15,
+   "name": "indole"
+  },
+  "7991": {
+   "CID": 7991,
+   "IUPACName": "pentanoic acid",
+   "IsomericSMILES": "CCCCC(=O)O",
+   "MolecularWeight": 102.13,
+   "name": "valeric acid"
+  },
+  "7997": {
+   "CID": 7997,
+   "IUPACName": "propyl acetate",
+   "IsomericSMILES": "CCCOC(=O)C",
+   "MolecularWeight": 102.13,
+   "name": "propyl acetate"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "8063": {
+   "CID": 8063,
+   "IUPACName": "pentanal",
+   "IsomericSMILES": "CCCCC=O",
+   "MolecularWeight": 86.13,
+   "name": "valeraldehyde"
+  },
+  "8093": {
+   "CID": 8093,
+   "IUPACName": "octan-2-one",
+   "IsomericSMILES": "CCCCCCC(=O)C",
+   "MolecularWeight": 128.22,
+   "name": "2-octanone"
+  },
+  "8094": {
+   "CID": 8094,
+   "IUPACName": "heptanoic acid",
+   "IsomericSMILES": "CCCCCCC(=O)O",
+   "MolecularWeight": 130.19,
+   "name": "heptanoic acid"
+  },
+  "8118": {
+   "CID": 8118,
+   "IUPACName": "1-propylsulfanylpropane",
+   "IsomericSMILES": "CCCSCCC",
+   "MolecularWeight": 118.25,
+   "name": "dipropyl sulfide"
+  },
+  "8130": {
+   "CID": 8130,
+   "IUPACName": "heptanal",
+   "IsomericSMILES": "CCCCCCC=O",
+   "MolecularWeight": 114.19,
+   "name": "heptanal"
+  },
+  "8186": {
+   "CID": 8186,
+   "IUPACName": "undecanal",
+   "IsomericSMILES": "CCCCCCCCCCC=O",
+   "MolecularWeight": 170.3,
+   "name": "undecanal"
+  },
+  "8187": {
+   "CID": 8187,
+   "IUPACName": "undec-10-enal",
+   "IsomericSMILES": "C=CCCCCCCCCC=O",
+   "MolecularWeight": 168.28,
+   "name": "10-undecenal"
+  },
+  "8405": {
+   "CID": 8405,
+   "IUPACName": "isoquinoline",
+   "IsomericSMILES": "C1=CC=C2C=NC=CC2=C1",
+   "MolecularWeight": 129.16,
+   "name": "isoquinoline"
+  },
+  "8697": {
+   "CID": 8697,
+   "IUPACName": "2-ethylhexanoic acid",
+   "IsomericSMILES": "CCCCC(CC)C(=O)O",
+   "MolecularWeight": 144.21,
+   "name": "2-ethylhexanoic acid"
+  },
+  "8792": {
+   "CID": 8792,
+   "IUPACName": "2-phenylethyl 3-methylbutanoate",
+   "IsomericSMILES": "CC(C)CC(=O)OCCC1=CC=CC=C1",
+   "MolecularWeight": 206.28,
+   "name": "phenethyl isovalerate"
+  },
+  "8815": {
+   "CID": 8815,
+   "IUPACName": "1-methoxy-4-prop-2-enylbenzene",
+   "IsomericSMILES": "COC1=CC=C(C=C1)CC=C",
+   "MolecularWeight": 148.2,
+   "name": "estragole"
+  },
+  "8857": {
+   "CID": 8857,
+   "IUPACName": "ethyl acetate",
+   "IsomericSMILES": "CCOC(=O)C",
+   "MolecularWeight": 88.11,
+   "name": "ethyl acetate"
+  },
+  "8892": {
+   "CID": 8892,
+   "IUPACName": "hexanoic acid",
+   "IsomericSMILES": "CCCCCC(=O)O",
+   "MolecularWeight": 116.16,
+   "name": "hexanoic acid"
+  },
+  "8908": {
+   "CID": 8908,
+   "IUPACName": "hexyl acetate",
+   "IsomericSMILES": "CCCCCCOC(=O)C",
+   "MolecularWeight": 144.21,
+   "name": "hexyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
