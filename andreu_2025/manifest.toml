@@ -1,0 +1,24 @@
+# Manifest for Andreu et al., 2025: honey bee AmelOR136 / AmelOR109 responses (Ca imaging + SSR in Drosophila ab3A empty neuron)
+[source]
+doi = "10.5061/dryad.rv15dv4k2"
+url = "https://datadryad.org/dataset/doi:10.5061/dryad.rv15dv4k2"
+title = "Identification of two odorant receptors tuned to alarm pheromone compounds in the honey bee Apis mellifera"
+authors = "B Andreu, J Mariette, A Delarue, V Larcher, A Hueber, D Touboul, N Montagné, T Chertemps, E Jacquin-Joly, J Carcaud, J-C Sandoz"
+year = 2025
+tags = "honeybee;receptorResponse;electrophysiology;imaging;academic"
+license = "CC0-1.0"
+license_url = "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rv15dv4k2"
+license_class = "link_only"
+terms = "Dryad dataset API: \"license\": \"https://spdx.org/licenses/CC0-1.0.html\". Dryad landing page: \"Click names to download individual files You must be logged in to download these files.\" (accessed 2026-12-23)"
+accessed = 2026-12-23
+extra = "Data are CC0-1.0 but Dryad serves the files only to logged-in users, so this archive is link_only (STANDARDS 12.2) until a maintainer downloads the zip; it can then be re-ingested as license_class open and the files committed. Article: Commun Biol 2025, doi 10.1038/s42003-025-09391-z (PMC12848076, CC BY 4.0); its supplements hold only primer/sequence/figure material, no response tables. sha256 and size_bytes below are Dryad's own published digests (API /api/v2/versions/408918/files, digestType sha-256), NOT verified locally because the files could not be downloaded. INCOMPLETE: the contents of Suppdata_AmOR.zip are unseen, so main.py verifies and inventories the zip but the parser that builds molecules/stimuli/subjects/physiology tables is not written yet; no cids_cache.json yet. Overlap: none with M2OR/DoOR (0 rows from this DOI; honeybee ORs). Expected content per paper: AmelOR136 and AmelOR109 (plus 6 other screened AmelORs) in Drosophila ab3A; Ca imaging (dF/F0) to 6 pheromone blends and their components; SSR (spikes/s, spontaneous-subtracted) to a 42-odorant panel and an 18-ester panel at 100 ug/uL in mineral oil; dose-responses 0.1-1000 ug/uL for 4 compounds per receptor."
+
+[raw]
+"README.md" = { description = "Dryad README for Suppdata_AmOR.zip (file id 4471076); download requires Dryad login", url = "https://datadryad.org/api/v2/files/4471076/download", sha256 = "00c4c7e4c78d4593bc13291e46432e46857dbe9f86ddaa4340d566c1ad1dd551", size_bytes = 7659 }
+"Suppdata_AmOR.zip" = { description = "Dryad Suppdata_AmOR.zip: calcium imaging and SSR data for AmelOR109/AmelOR136 (file id 4471027); download requires Dryad login", url = "https://datadryad.org/api/v2/files/4471027/download", sha256 = "651f27900acaf8bd4029528fd4dacb6f1eb318b4720670c985e65ef2725a0517", size_bytes = 48168 }
+
+[outputs]
+"physiology_1.csv" = "PLANNED, not yet built (blocked on the Dryad login): SSR responses of AmelOR136/AmelOR109 to the 42-odorant and 18-ester panels and dose-responses, spikes/s; stimuli.csv, subjects.csv and molecules.csv will accompany it"
+
+[code]
+"main.py" = "Link-only workflow: verifies the user-downloaded Dryad files (sha256) and inventories the zip; table builder pending (see extra)"
