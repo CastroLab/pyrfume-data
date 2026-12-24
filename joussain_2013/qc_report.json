@@ -1,0 +1,86 @@
+{
+ "archive": "joussain_2013",
+ "n_checks": 7,
+ "n_pass": 7,
+ "checks": [
+  {
+   "check": "n_stimuli_25_all_resolved",
+   "pass": true,
+   "detail": "25 stimuli, 25 molecules"
+  },
+  {
+   "check": "exp2_20_odorants",
+   "pass": true,
+   "detail": [
+    "ABU",
+    "IVA",
+    "SAN",
+    "THA",
+    "TMA"
+   ]
+  },
+  {
+   "check": "behavior_rows_90",
+   "pass": true,
+   "detail": 90
+  },
+  {
+   "check": "means_within_1_9",
+   "pass": true,
+   "detail": "1.79-7.12"
+  },
+  {
+   "check": "cid_name_list",
+   "pass": true,
+   "detail": [
+    "ABU Amyl Butyrate (540-18-1) -> 10890 amyl butyrate",
+    "ACE Acetophenone (98-86-2) -> 7410 acetophenone",
+    "ALC Allyl Caproate (123-68-2) -> 31266 allyl hexanoate",
+    "APA Amyl PhenylAcetate (102-19-2) -> 7600 isoamyl phenylacetate",
+    "BEA Benzyl Acetate (140-11-4) -> 8785 benzyl acetate",
+    "CAR Carvone-l (99-49-0) -> 7439 carvone",
+    "DEC 1-Decanol (112-30-1) -> 8174 1-decanol",
+    "DOD Dodecanal (112-54-9) -> 8194 dodecanal",
+    "DPO Diphenyl oxide (101-84-8) -> 7583 diphenyl ether",
+    "ETB Ethyl Butyrate (105-54-4) -> 7762 ethyl butyrate",
+    "EUG Eugenol (97-53-0) -> 3314 eugenol",
+    "GER Geraniol (106-24-1) -> 637566 geraniol",
+    "GUA Guaiacol (90-05-1) -> 460 guaiacol",
+    "HAL Heptanal (111-71-7) -> 8130 heptanal",
+    "HEX Hexanoic Acid (142-62-1) -> 8892 hexanoic acid",
+    "HOL Heptanol1 (111-70-6) -> 8129 1-heptanol",
+    "ION Ionone-beta (14901-07-6) -> 26955 3-buten-2-one, 4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-",
+    "ISO Isoamyl Acetate (123-92-2) -> 31276 isoamyl acetate",
+    "IVA IsoValeric Acid (503-74-2) -> 10430 isovaleric acid",
+    "MAN Methyl Anthranilate (134-20-3) -> 8635 methyl anthranilate",
+    "PEA Phenyl Ethanol (60-12-8) -> 6054 2-phenylethanol",
+    "SAN Santalol (115-71-9) -> 11085337 alpha-santalol",
+    "THA Thioglycolic Acid (68-11-1) -> 1133 mercaptoacetic acid",
+    "TMA Trimethyl Amine (75-50-3) -> 1146 trimethylamine",
+    "XOL 3-Hexanol (623-37-0) -> 12178 3-hexanol"
+   ]
+  },
+  {
+   "check": "name_cas_conflicts_flagged",
+   "pass": true,
+   "detail": [
+    "APA: paper name 'Amyl PhenylAcetate' but CAS 102-19-2 is isoamyl (3-methylbutyl) phenylacetate; CAS followed (CID 7600)",
+    "CAR: paper name 'Carvone-l' (= (R)-(-)-carvone) but CAS 99-49-0 is carvone without stereo; CAS followed (CID 7439, no stereo)"
+   ]
+  },
+  {
+   "check": "behavior_spot_checks_8",
+   "pass": true,
+   "detail": [
+    "IVA exp1 old: pleas xls 1.79 archive 1.79; int sem xls 0.52 archive 0.52",
+    "ALC exp1 old: pleas xls 5.89 archive 5.89; int sem xls 0.51 archive 0.51",
+    "ABU exp1 young: pleas xls 4.53 archive 4.53; int sem xls 0.37 archive 0.37",
+    "GER exp1 young: pleas xls 4.47 archive 4.47; int sem xls 0.40 archive 0.4",
+    "DOD exp1 old: pleas xls 3.79 archive 3.79; int sem xls 0.46 archive 0.46",
+    "DEC exp1 young: pleas xls 5.47 archive 5.47; int sem xls 0.42 archive 0.42",
+    "ACE exp1 young: pleas xls 5.63 archive 5.63; int sem xls 0.43 archive 0.43",
+    "HAL exp2 young: pleas xls 3.87 archive 3.87; int sem xls 0.29 archive 0.29"
+   ]
+  }
+ ]
+}

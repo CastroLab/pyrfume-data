@@ -1,0 +1,433 @@
+{
+ "lookups": {
+  "101-84-8": {
+   "candidates": [
+    7583
+   ],
+   "cid": 7583,
+   "code": "DPO",
+   "name_in_paper": "Diphenyl oxide",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "102-19-2": {
+   "candidates": [
+    7600
+   ],
+   "cid": 7600,
+   "code": "APA",
+   "name_in_paper": "Amyl PhenylAcetate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "105-54-4": {
+   "candidates": [
+    7762
+   ],
+   "cid": 7762,
+   "code": "ETB",
+   "name_in_paper": "Ethyl Butyrate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "106-24-1": {
+   "candidates": [
+    637566
+   ],
+   "cid": 637566,
+   "code": "GER",
+   "name_in_paper": "Geraniol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "111-70-6": {
+   "candidates": [
+    8129
+   ],
+   "cid": 8129,
+   "code": "HOL",
+   "name_in_paper": "Heptanol1",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "111-71-7": {
+   "candidates": [
+    8130
+   ],
+   "cid": 8130,
+   "code": "HAL",
+   "name_in_paper": "Heptanal",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "112-30-1": {
+   "candidates": [
+    8174
+   ],
+   "cid": 8174,
+   "code": "DEC",
+   "name_in_paper": "1-Decanol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "112-54-9": {
+   "candidates": [
+    8194
+   ],
+   "cid": 8194,
+   "code": "DOD",
+   "name_in_paper": "Dodecanal",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "115-71-9": {
+   "candidates": [
+    11085337
+   ],
+   "cid": 11085337,
+   "code": "SAN",
+   "name_in_paper": "Santalol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "123-68-2": {
+   "candidates": [
+    31266
+   ],
+   "cid": 31266,
+   "code": "ALC",
+   "name_in_paper": "Allyl Caproate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "123-92-2": {
+   "candidates": [
+    31276
+   ],
+   "cid": 31276,
+   "code": "ISO",
+   "name_in_paper": "Isoamyl Acetate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "134-20-3": {
+   "candidates": [
+    8635
+   ],
+   "cid": 8635,
+   "code": "MAN",
+   "name_in_paper": "Methyl Anthranilate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "140-11-4": {
+   "candidates": [
+    8785
+   ],
+   "cid": 8785,
+   "code": "BEA",
+   "name_in_paper": "Benzyl Acetate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "142-62-1": {
+   "candidates": [
+    8892
+   ],
+   "cid": 8892,
+   "code": "HEX",
+   "name_in_paper": "Hexanoic Acid",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "14901-07-6": {
+   "candidates": [
+    26955
+   ],
+   "cid": 26955,
+   "code": "ION",
+   "name_in_paper": "Ionone-beta",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "503-74-2": {
+   "candidates": [
+    10430
+   ],
+   "cid": 10430,
+   "code": "IVA",
+   "name_in_paper": "IsoValeric Acid",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "540-18-1": {
+   "candidates": [
+    10890
+   ],
+   "cid": 10890,
+   "code": "ABU",
+   "name_in_paper": "Amyl Butyrate",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "60-12-8": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "code": "PEA",
+   "name_in_paper": "Phenyl Ethanol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "623-37-0": {
+   "candidates": [
+    12178
+   ],
+   "cid": 12178,
+   "code": "XOL",
+   "name_in_paper": "3-Hexanol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "68-11-1": {
+   "candidates": [
+    1133
+   ],
+   "cid": 1133,
+   "code": "THA",
+   "name_in_paper": "Thioglycolic Acid",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "75-50-3": {
+   "candidates": [
+    1146
+   ],
+   "cid": 1146,
+   "code": "TMA",
+   "name_in_paper": "Trimethyl Amine",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "90-05-1": {
+   "candidates": [
+    460
+   ],
+   "cid": 460,
+   "code": "GUA",
+   "name_in_paper": "Guaiacol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "97-53-0": {
+   "candidates": [
+    3314
+   ],
+   "cid": 3314,
+   "code": "EUG",
+   "name_in_paper": "Eugenol",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "98-86-2": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "code": "ACE",
+   "name_in_paper": "Acetophenone",
+   "note": "unique CAS hit",
+   "via": "cas"
+  },
+  "99-49-0": {
+   "candidates": [
+    7439
+   ],
+   "cid": 7439,
+   "code": "CAR",
+   "name_in_paper": "Carvone-l",
+   "note": "unique CAS hit",
+   "via": "cas"
+  }
+ },
+ "properties": {
+  "10430": {
+   "CID": 10430,
+   "IUPACName": "3-methylbutanoic acid",
+   "IsomericSMILES": "CC(C)CC(=O)O",
+   "MolecularWeight": 102.13,
+   "name": "isovaleric acid"
+  },
+  "10890": {
+   "CID": 10890,
+   "IUPACName": "pentyl butanoate",
+   "IsomericSMILES": "CCCCCOC(=O)CCC",
+   "MolecularWeight": 158.24,
+   "name": "amyl butyrate"
+  },
+  "11085337": {
+   "CID": 11085337,
+   "IUPACName": "(Z)-5-[(1S,3R,6R)-2,3-dimethyl-3-tricyclo[2.2.1.02,6]heptanyl]-2-methylpent-2-en-1-ol",
+   "IsomericSMILES": "C/C(=C/CC[C@@]1(C2C[C@H]3C1([C@H]3C2)C)C)/CO",
+   "MolecularWeight": 220.36,
+   "name": "alpha-santalol"
+  },
+  "1133": {
+   "CID": 1133,
+   "IUPACName": "2-sulfanylacetic acid",
+   "IsomericSMILES": "C(C(=O)O)S",
+   "MolecularWeight": 92.12,
+   "name": "mercaptoacetic acid"
+  },
+  "1146": {
+   "CID": 1146,
+   "IUPACName": "N,N-dimethylmethanamine",
+   "IsomericSMILES": "CN(C)C",
+   "MolecularWeight": 59.11,
+   "name": "trimethylamine"
+  },
+  "12178": {
+   "CID": 12178,
+   "IUPACName": "hexan-3-ol",
+   "IsomericSMILES": "CCCC(CC)O",
+   "MolecularWeight": 102.18,
+   "name": "3-hexanol"
+  },
+  "26955": {
+   "CID": 26955,
+   "IUPACName": "4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)C=CC(=O)C",
+   "MolecularWeight": 192.3,
+   "name": "3-buten-2-one, 4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-"
+  },
+  "31266": {
+   "CID": 31266,
+   "IUPACName": "prop-2-enyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OCC=C",
+   "MolecularWeight": 156.22,
+   "name": "allyl hexanoate"
+  },
+  "31276": {
+   "CID": 31276,
+   "IUPACName": "3-methylbutyl acetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "isoamyl acetate"
+  },
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "460": {
+   "CID": 460,
+   "IUPACName": "2-methoxyphenol",
+   "IsomericSMILES": "COC1=CC=CC=C1O",
+   "MolecularWeight": 124.14,
+   "name": "guaiacol"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "637566": {
+   "CID": 637566,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C",
+   "MolecularWeight": 154.25,
+   "name": "geraniol"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7439": {
+   "CID": 7439,
+   "IUPACName": "2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CCC(CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "carvone"
+  },
+  "7583": {
+   "CID": 7583,
+   "IUPACName": "phenoxybenzene",
+   "IsomericSMILES": "C1=CC=C(C=C1)OC2=CC=CC=C2",
+   "MolecularWeight": 170.21,
+   "name": "diphenyl ether"
+  },
+  "7600": {
+   "CID": 7600,
+   "IUPACName": "3-methylbutyl 2-phenylacetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)CC1=CC=CC=C1",
+   "MolecularWeight": 206.28,
+   "name": "isoamyl phenylacetate"
+  },
+  "7762": {
+   "CID": 7762,
+   "IUPACName": "ethyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OCC",
+   "MolecularWeight": 116.16,
+   "name": "ethyl butyrate"
+  },
+  "8129": {
+   "CID": 8129,
+   "IUPACName": "heptan-1-ol",
+   "IsomericSMILES": "CCCCCCCO",
+   "MolecularWeight": 116.2,
+   "name": "1-heptanol"
+  },
+  "8130": {
+   "CID": 8130,
+   "IUPACName": "heptanal",
+   "IsomericSMILES": "CCCCCCC=O",
+   "MolecularWeight": 114.19,
+   "name": "heptanal"
+  },
+  "8174": {
+   "CID": 8174,
+   "IUPACName": "decan-1-ol",
+   "IsomericSMILES": "CCCCCCCCCCO",
+   "MolecularWeight": 158.28,
+   "name": "1-decanol"
+  },
+  "8194": {
+   "CID": 8194,
+   "IUPACName": "dodecanal",
+   "IsomericSMILES": "CCCCCCCCCCCC=O",
+   "MolecularWeight": 184.32,
+   "name": "dodecanal"
+  },
+  "8635": {
+   "CID": 8635,
+   "IUPACName": "methyl 2-aminobenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1N",
+   "MolecularWeight": 151.16,
+   "name": "methyl anthranilate"
+  },
+  "8785": {
+   "CID": 8785,
+   "IUPACName": "benzyl acetate",
+   "IsomericSMILES": "CC(=O)OCC1=CC=CC=C1",
+   "MolecularWeight": 150.18,
+   "name": "benzyl acetate"
+  },
+  "8892": {
+   "CID": 8892,
+   "IUPACName": "hexanoic acid",
+   "IsomericSMILES": "CCCCCC(=O)O",
+   "MolecularWeight": 116.16,
+   "name": "hexanoic acid"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
