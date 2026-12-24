@@ -1,0 +1,40 @@
+# Manifest for Ammann et al., 2025: item-level Sniffin' Sticks Screening 12 identification in Parkinson's disease patients and healthy controls
+[source]
+doi = "10.1002/mds.30171"
+url = "https://zenodo.org/records/15053174"
+title = "Motor Cortex Disinhibition Correlates with Olfactory Dysfunction in Parkinson's Disease"
+authors = "C Ammann, C Pagge, E Wilhelm, C Galletti, T Jimenez-Castellanos, M Matarazzo, A Ruiz-Yanzi, C Gasca-Salas, R Martinez-Fernandez, F Alonso-Frech, A Oliviero, JA Obeso, G Foffani"
+year = 2025
+tags = "human;identification;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/15053174"
+license_class = "open"
+accessed = 2026-12-24
+extra = """Data: Zenodo record 15053174 ("Motor Cortex Disinhibition Correlates with Olfactory Dysfunction in Parkinson's Disease [Dataset]", published 2025-03-19; Zenodo API metadata.license = {"id": "cc-by-4.0"}). Note: the article itself (Mov Disord 2025, PMC12160977) is CC BY-NC-ND 4.0; only the Zenodo data (CC-BY-4.0) are redistributed here, and no article text or figures are copied.
+Raw: the single Zenodo file "RAW data.zip" (281,638,707 bytes) holds 4 folders of TMS motor-evoked-potential recordings (.mat; not odor responses) and SST-12_Data.xlsx. The zip stays remote (url + sha256 + size); only SST-12_Data.xlsx is committed, extracted byte-exact from the zip (its sha256 is checked by main.py). The MEP recordings are not processed.
+Olfactory test (paper §2.3): Sniffin' Sticks Screening 12 identification test (Burghart), 4-alternative forced choice, 1 point per correct answer (0-12). Item identities are NOT named in the release (columns 'SNIFF It1'..'SNIFF It12'); main.py ASSUMES they follow the standard SST-12 pen order orange, leather, cinnamon, peppermint, banana, lemon, licorice, coffee, cloves, pineapple, rose, fish (as listed e.g. in PMC10468858). stimuli.csv keeps source_column and pen_number.
+Subjects: 45 PD patients and 35 healthy controls, as in the paper. Item-level data exist for 33 patients and all 35 controls (paper: "SST-12 subitems were available for 33 patients and all 35 healthy controls"), giving 816 item rows (behavior_1); all 80 have the total score (behavior_2, stimulus 'sst12_kit'). Item sums equal the totals for all 68. Age and sex are not in the release. Subject codes are the source's lab codes.
+subjects.csv also carries MDS-UPDRS-III (OFF) for patients and resting motor thresholds (RMT; more/less affected hemisphere for patients, non-dominant/dominant for all) exactly as released; RMT units are not stated (TMS convention would be % maximum stimulator output), hence '_source_units'. For patients the Ndom/Dom columns repeat the MA/LA values in some order in the source; kept as released.
+QC note: the paper's 51.1% anosmia (SST-12 <= 6) among patients is reproduced (23/45); its 9.3% among healthy controls is not (file: 2/35 = 5.7%)."""
+
+[raw]
+"RAW data.zip" = { description = "The single Zenodo file (md5 0db6108aaee970a9cdabf2cba0886bee): HC_SICI D_mat/, HC_SICI ND_mat/, PD_SICI MA_mat/, PD_SICI_LA_mat/ (MEP recordings, .mat) and SST-12_Data.xlsx. Not committed (282 MB); not needed by main.py", url = "https://zenodo.org/records/15053174/files/RAW%20data.zip", sha256 = "cc522c04c6abcd5443120d838bf24b8ebd327e5c3fea17439b33f00d1cc6520a", size_bytes = 281638707 }
+"SST-12_Data.xlsx" = "Member of RAW data.zip, extracted byte-exact (sha256 aeca82fa899326847ed57cdff20ed24a670b8eabd7a02eb9a4b4daa9e840b9b9): one row per subject: PD CODE, GROUP PD_HC, SNIFF TOTAL, SNIFF It1-It12 (0/1), PD UPDRS OFF, RMT MA/LA/Ndom/Dom"
+
+[processed]
+"stimuli.csv" = "13 stimuli: 12 Sniffin' Sticks Screening 12 pens (Stimulus = odor name, pen_number, source_column) + 'sst12_kit' for total scores; stimulus_type"
+"subjects.csv" = "80 subjects: Subject (source code), group (parkinsons_disease / healthy_control), mds_updrs_iii_off, rmt_more_affected/less_affected/nondominant/dominant_source_units"
+"behavior_1.csv" = "816 rows, one per subject x pen (68 subjects with item data): Stimulus, Subject, correct (True/False)"
+"behavior_2.csv" = "80 rows, one per subject: Stimulus (sst12_kit), Subject, sst12_correct_0_12, items_available"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts vs paper, item sums vs totals, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 13
+n_molecules = 0
+n_rows = 896
+unresolved_stimuli = 13
+notes = "Sniffin' Sticks pens (no CID by design). Item identity assumes the standard SST-12 pen order. qc.py 9/9 pass."

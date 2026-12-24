@@ -1,0 +1,87 @@
+{
+ "archive": "ammann_2025",
+ "n_checks": 9,
+ "n_pass": 9,
+ "checks": [
+  {
+   "check": "n_subjects_45_pd_35_hc",
+   "pass": true,
+   "detail": {
+    "parkinsons_disease": 45,
+    "healthy_control": 35
+   }
+  },
+  {
+   "check": "item_level_33_pd_35_hc",
+   "pass": true,
+   "detail": {
+    "healthy_control": 35,
+    "parkinsons_disease": 33
+   }
+  },
+  {
+   "check": "behavior_1_rows_68x12",
+   "pass": true,
+   "detail": 816
+  },
+  {
+   "check": "behavior_2_rows_80",
+   "pass": true,
+   "detail": "range 1-12"
+  },
+  {
+   "check": "item_sums_equal_totals",
+   "pass": true,
+   "detail": "68 subjects"
+  },
+  {
+   "check": "anosmia_fraction_pd_51pct",
+   "pass": true,
+   "detail": "PD 0.511 (paper 51.1%); HC 0.057 (paper 9.3%; the file gives 2/35 = 5.7%: paper HC figure not reproduced)"
+  },
+  {
+   "check": "n_stimuli_12_pens_plus_kit",
+   "pass": true,
+   "detail": [
+    "orange",
+    "leather",
+    "cinnamon",
+    "peppermint",
+    "banana",
+    "lemon",
+    "licorice",
+    "coffee",
+    "cloves",
+    "pineapple",
+    "rose",
+    "fish",
+    "sst12_kit"
+   ]
+  },
+  {
+   "check": "behavior_1_spot_checks_8",
+   "pass": true,
+   "detail": [
+    "SMACR02_PRE banana (SNIFF It5): xlsx 0.0 archive False",
+    "32_PD32_SICI leather (SNIFF It2): xlsx 0.0 archive False",
+    "06_PD6_SICI leather (SNIFF It2): xlsx 1.0 archive True",
+    "CTRL14_SICI licorice (SNIFF It7): xlsx 1.0 archive True",
+    "49_PD49_SICI rose (SNIFF It11): xlsx 1.0 archive True",
+    "47_PD47_SICI peppermint (SNIFF It4): xlsx 0.0 archive False",
+    "09_PD9_SICI pineapple (SNIFF It10): xlsx 0.0 archive False",
+    "CTRL23_DC fish (SNIFF It12): xlsx 1.0 archive True"
+   ]
+  },
+  {
+   "check": "subjects_spot_checks_5",
+   "pass": true,
+   "detail": [
+    "CTRL20_DC: RMT Dom xlsx 69 archive 69; total 9",
+    "45_PD45_SICI: RMT Dom xlsx 53 archive 53; total 12",
+    "48_PD48_SICI: RMT Dom xlsx 56 archive 56; total 6",
+    "STN21_PRE: RMT Dom xlsx 48 archive 48; total 4",
+    "CTRL14_SICI: RMT Dom xlsx 43 archive 43; total 11"
+   ]
+  }
+ ]
+}
