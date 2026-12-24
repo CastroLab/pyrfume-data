@@ -1,0 +1,53 @@
+{
+ "archive": "desser_2026",
+ "n_checks": 7,
+ "n_pass": 7,
+ "checks": [
+  {
+   "check": "subjects_47F_and_20M20F",
+   "pass": true,
+   "detail": {
+    "('cohort_1_2023', 'female')": 47,
+    "('cohort_2_2025', 'female')": 20,
+    "('cohort_2_2025', 'male')": 20
+   }
+  },
+  {
+   "check": "behavior_rows_47x6_plus_40x4",
+   "pass": true,
+   "detail": 442
+  },
+  {
+   "check": "physiology_rows_6x780",
+   "pass": true,
+   "detail": 4680
+  },
+  {
+   "check": "ratings_by_odor_reproduced",
+   "pass": true,
+   "detail": "all 30 odor x cohort x measure rows: n, mean, sd match"
+  },
+  {
+   "check": "association_counts_reproduced",
+   "pass": true,
+   "detail": "all 10 odor x cohort rows match"
+  },
+  {
+   "check": "value_ranges",
+   "pass": true,
+   "detail": "pleasantness -5.0..5.0, intensity 1.0..10.0, edibility 0.0..10.0"
+  },
+  {
+   "check": "physiology_spot_checks_6",
+   "pass": true,
+   "detail": [
+    "caramel AG_L-AON_L: matrix 0.040004 archive 0.040004",
+    "caramel CO_L-AON_L: matrix 0.015051 archive 0.015051",
+    "caramel pPaHC_L-PirF_R: matrix 0.047511 archive 0.047511",
+    "caramel FOrb_R-Amyg_L: matrix 0.15609 archive 0.15609",
+    "caramel IC_R-OlfTub_L: matrix 0.006041 archive 0.006041",
+    "caramel Put_L-EC_R: matrix 0.074505 archive 0.074505"
+   ]
+  }
+ ]
+}

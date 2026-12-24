@@ -1,0 +1,39 @@
+# Manifest for Desser et al., 2026: ratings (taste association, pleasantness, intensity, edibility) and group-mean fMRI connectivity for 6 food / non-food odors in 87 participants
+[source]
+doi = "10.5281/zenodo.25430123"
+url = "https://zenodo.org/records/25430123"
+title = "Data and code for: Functional Connectivity During Perception of Taste-Associated Food Odors: A Multi-Cohort fMRI Study"
+authors = "D Desser, M Mastinu, J Warr, A Haehner, T Hummel"
+year = 2026
+tags = "human;pleasantness;intensity;imaging;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/25430123"
+license_class = "open"
+accessed = 2026-12-24
+extra = """Data: Zenodo record 25430123 (published 2026-12-20; Revision 1 of the package accompanying a manuscript in revision; Zenodo API metadata.license = {"id": "cc-by-4.0"}; the bundled README also says "License: CC-BY 4.0"). An earlier version of the package is on OSF (10.17605/OSF.IO/H7EN3; not used). No journal article was found yet; the data release is the citation.
+Odors: caramel, marshmallow (designed sweet), grapefruit, quinine (designed sour), lavender, linen (non-food). The release names the odors only (no supplier, composition or concentration), so stimuli are unresolved (no CIDs). 'linen' is 'lilen' in the connectivity files (kept as connectivity_label).
+Participants: Cohort 1 (recruited 2023; sub-02..sub-48) 47 women, all 6 odors; Cohort 2 (2025; sub-1001..1040) 20 men + 20 women, the 4 food odors only. subjects.csv: cohort, sex, age (as released in covariates.csv, 'de-identified').
+behavior_1.csv (442 rows = 47 x 6 + 40 x 4; from revision/ratings/ratings_per_participant.csv): taste_association (sweet / sour / bitter / salty / none; 'none' covers 'neutral' and 'no assessment'), pleasantness -5..+5, intensity 0-10, edibility 0-10 (edibility missing for 8 Cohort 1 participants in the source). Cohort 2 values are from the scanner session. Three half-point ratings occur in the source and are kept (columns are float). The authors' per-odor summaries (ratings_by_odor.csv) and association counts are reproduced exactly from behavior_1 (qc.py). intensity equals covariates.csv for all participants.
+physiology_1.csv (4,680 rows): group-mean bivariate Fisher-z ROI-to-ROI functional connectivity (CONN gPPI task-based, 40 ROIs: 30 Harvard-Oxford, 8 olfactory ROIs from Zhou et al. 2019, 2 entorhinal; 780 edges, upper triangle) per odor, averaged over valid participants of both cohorts (README). Individual connectivity matrices and raw fMRI are not released ('available from the authors on request'). Second-level T / pFDR matrices and master tables stay in the committed zip only (derived statistics).
+Source defect handled in code: roi_legend.csv has unquoted commas inside conn_name; main.py splits on the first two commas."""
+
+[raw]
+"odor_connectivity_R1.zip" = "The single Zenodo file as downloaded (md5 f5733df36097731f183b867b4257f1aa): README.md, covariates.csv, roi_legend.csv, connectivity_matrices/ (6 mean Fisher-z matrices), statistical_results/, master tables, revision/ (ratings, cohorts, congruence, directionality, ART sensitivity, food vs non-food), scripts/ (MATLAB, Python), figures/"
+
+[processed]
+"stimuli.csv" = "6 odors: Stimulus, name, designed_taste_category (sweet / sour / non-food), connectivity_label, stimulus_type"
+"subjects.csv" = "87 participants: Subject (source ID), cohort (cohort_1_2023 / cohort_2_2025), sex, age_years"
+"behavior_1.csv" = "442 rows, one per participant x odor presented: Stimulus, Subject, taste_association, pleasantness_neg5_pos5, intensity_0_10, edibility_0_10"
+"physiology_1.csv" = "4,680 rows, one per odor x ROI pair: Stimulus, roi_a, roi_b, mean_fisher_z (group-mean ROI-to-ROI connectivity), roi_a_name, roi_b_name (CONN names)"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts, authors' rating summaries reproduced, connectivity spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 6
+n_molecules = 0
+n_rows = 5122
+unresolved_stimuli = 6
+notes = "Odors named only (no composition): no CIDs. qc.py 7/7 pass (authors' summaries reproduced exactly)."
