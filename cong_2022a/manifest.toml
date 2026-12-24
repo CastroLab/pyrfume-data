@@ -1,0 +1,45 @@
+# Manifest for Cong et al., 2022 (supporting-information-only parts, link-only): Table S5 OR EC50s with 95% CIs, 3 extra test pairs, per-row references of the compiled training set
+[source]
+doi = "10.1021/acscentsci.1c01495"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949627/"
+title = "Large-Scale G Protein-Coupled Olfactory Receptor–Ligand Pairing"
+authors = "X Cong, W Ren, J Pacalon, R Xu, L Xu, X Li, CA de March, H Matsunami, H Yu, Y Yu, J Golebiowski"
+year = 2022
+tags = "human;mouse;invitro;receptorResponse;academic"
+license = "CC-BY-NC-ND-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8949627/"
+license_class = "link_only"
+terms = "Article and supporting information (ACS AuthorChoice), PMC JATS <permissions> of PMC8949627.1 (https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/PMC8949627.1.xml): \"© 2022 The Authors. Published by American Chemical Society\"; license https://creativecommons.org/licenses/by-nc-nd/4.0/: \"Permits non-commercial access and re-use, provided that author attribution and integrity are maintained; but does not permit creation of adaptations or other derivative works (https://creativecommons.org/licenses/by-nc-nd/4.0/).\" PMC OA metadata (PMC8949627.1.json): \"license_code\": \"CC BY-NC-ND\". (accessed 2026-12-23)"
+accessed = 2026-12-23
+extra = """LINK-ONLY sibling of cong_2022 (STANDARDS 12.2). The test set and compiled training set of Cong et al. 2022 are committed under the authors' GPL-3.0 license in cong_2022 (from github.com/chemosim-lab/OlfactoryReceptors @9fc50b31fd0da9c496e88a9c11b363dc0a3ee013). The article's supporting information (SI) is CC BY-NC-ND 4.0 (no derivatives), so the parts that exist only in the SI are not committed: only manifest.toml and main.py are. `python main.py` downloads the three SI files from the PMC Open Access S3 bucket (durable; sha256 + size verified; only if absent) to OUT/raw/ and writes the tables to OUT = $PYRFUME_BUILD_DIR/cong_2022a (default ~/.cache/pyrfume-data/cong_2022a) or --out DIR; it refuses to write inside the repository. Needs pypdf (Table S5 exists only in the SI PDF). No PubChem lookups: stimuli/molecules/subjects are the rows of the committed cong_2022 tables used here (same Stimulus = source PubChem CID, same Subject = source receptor name, same CID review), so no cids_cache.json is needed. Tables built locally (2026-12-24; byte-identical on re-run and from a fresh download; validated with a temporary non-link manifest: 0 errors, 0 warnings): molecules 255, stimuli 257 (2 unresolved, as in cong_2022), subjects 741 (470 human, 271 mouse; 172 variants), physiology_1 116, physiology_2 3, physiology_3 15,752 rows.
+CHOICE OF STRUCTURE: a separate link-only archive (rather than remote SI [raw] entries in cong_2022) because the validator on main requires [outputs] (built, uncommitted tables) to be link-only-only and forbids [processed] there, so an open archive cannot also declare locally-built ND tables; the reviewer suggested a link-only sibling for exactly these parts.
+physiology_1 = Table S5 (SI p. S9), newly identified pairs: EC50 in uM with 95% CI for 116 cells, 29 ORs x 7 odorants (63 responsive = the paper's '63 new OR-odorant pairs with EC50 values'; 53 '-' = no significant response up to 1 mM); the Olfr1156 x R-carvone cell is blank in the PDF and has no row. raw_ec50 keeps the printed text. Source oddities kept as printed and flagged in note: two EC50s lie outside their printed CI (Olfr338 x acetophenone 995 (50-190); Olfr285 x 4-chromanone 738 (15-367)); two values printed in molar (hOR52A1 x nonanal '~0.5 M', hOR52B2 x citral '~18 M') are not converted (ec50_uM blank). '~x mM' cells are converted to uM with ec50_approximate True; '?' CI upper bounds are blank. All 117 Table S5 cells are pairs of the cong_2022 test set; Table S5 and the test-set binary label disagree on 4 pairs, both kept as published: Olfr1487 x R-carvone (S5 407 uM; test set non-responsive), Olfr1487 x coumarin, Olfr190 x coumarin, Olfr197 x coumarin (S5 '-'; test set responsive).
+physiology_2 = the 3 test pairs present in SI Data File S2 sheet C but not in the GPL test set: hOR52M1 x nonanoic acid 8158 / nonanal 31289 / citral 638011, all non-responsive, tested_for_models poc60 (sheet C model block). Sheet C lists each pair once per RF model that selected it (1761 non-NA cells over 5 model blocks); collapsed to 441 unique pairs, the in vitro value agrees in every block (asserted); the other 438 pairs and labels equal cong_2022.physiology_1 (asserted). The paper text gives 438 pairs. Sheet C's RF prediction probabilities are model output and are not tabulated.
+physiology_3 = the compiled literature training set as listed in SI Data File S1 sheet A with per-row source_reference and source_doi (not in the GPL file): 15,752 rows (1,318 responsive, 14,434 non-responsive); 25 responsive OR x CID pairs appear twice with different references (kept: one row per literature record). References: Mainland 2015 Sci Data 11,037, Saito 2009 Sci Signal 3,805, Teixeira 2016 Chem Senses review 380, Kida 2018 Nat Commun 163, Yu 2015 PNAS 112, Jiang 2015 103, Jones 2019 Cell Syst 103, Mainland 2014 Nat Neurosci 43, 6 'NA' = blank. Unique pairs and labels equal cong_2022.physiology_2 (asserted). Not new measurements; largely duplicates mainland_2015 / M2OR.
+Also asserted against cong_2022: SI Data File S1 sheet B Orphan/Deorphanized status = trainORs_labeled.csv for all 720 ORs; sheet C odorant CID/CAS/SMILES = odorants_CID_SMILES.csv for all 244 (names differ only in case for CID 246728). Not built: the 125 'query panel' ORs of SI3 sheet C that were predicted but not tested in vitro (model input), and SI3 sheets A/B/D (summaries and model metrics; SI3 sheet A gives test-set responsive counts 12/15/20/14 for acetophenone/R-carvone/coumarin/4-chromanone vs 11/14/18/14 in sheet C and the GPL test set).
+OVERLAP: M2OR (M2OR_20230428.csv) has 117 rows from this DOI, all from Table S5 (EC50 / n.d.; 116 parsed here + the blank Olfr1156 x R-carvone, which M2OR records as non-responsive); this archive adds the 95% CIs and printed values."""
+
+[raw]
+"oc1c01495_si_001.pdf" = { description = "Supporting Information PDF (methods, Tables S1-S9; Table S5 = EC50 of newly identified pairs, p. S9)", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/oc1c01495_si_001.pdf", sha256 = "60ad03b4ffef9ada5f961a4aeccd2751b8da8c9e9000952d04b7cbd5b416c6c9", size_bytes = 1511811 }
+"oc1c01495_si_002.xlsx" = { description = "Data File S1: (A) compiled literature OR-odorant pairs (training set), (B) ORs with Orphan/Deorphanized status, (C) odorants with CID, CAS, SMILES", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/oc1c01495_si_002.xlsx", sha256 = "f831f1272b93a07309da44142f7ba5262c257257ae89be75c147b00605f5114e", size_bytes = 360979 }
+"oc1c01495_si_003.xlsx" = { description = "Data File S2: (A) training/test summary, (B) 5-fold CV, (C) RF predictions vs in vitro test results per model, (D) test-set performance", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/oc1c01495_si_003.xlsx", sha256 = "72e3e81ccde0ab675e53fb3eb987176b7e6995b43bc94ef63646742b7fd627a4", size_bytes = 294105 }
+
+# Link-only: these tables are built locally by main.py and are not committed (STANDARDS 12.2).
+[outputs]
+"molecules.csv" = "255 odorant molecules: rows of cong_2022/molecules.csv for the CIDs used here (CID, MolecularWeight, IsomericSMILES, IUPACName, name)"
+"stimuli.csv" = "257 odorants: rows of cong_2022/stimuli.csv (Stimulus = source PubChem CID, CID, name, CAS, raw_CAS, source_smiles, cid_note)"
+"subjects.csv" = "741 receptors: rows of cong_2022/subjects.csv (Subject, gene_symbol, species, variant, training_status)"
+"physiology_1.csv" = "Table S5 dose-responses, 116 rows: Stimulus, Subject, responsive (True/False), ec50_uM, ec50_ci95_low_uM, ec50_ci95_high_uM (95% CI, uM), ec50_approximate, raw_ec50 (printed text), note"
+"physiology_2.csv" = "3 SI-only luciferase test pairs (hOR52M1): Stimulus, Subject, responsive (True/False), tested_for_models"
+"physiology_3.csv" = "COMPILED literature training set per literature record (SI Data File S1 sheet A), 15,752 rows, not new measurements: Stimulus, Subject, responsive (True/False), source_reference, source_doi"
+
+[code]
+"main.py" = "Link-only workflow: downloads and verifies the SI from the PMC OA bucket to $PYRFUME_BUILD_DIR/cong_2022a/raw (or --out DIR), cross-checks it against the committed cong_2022 tables, builds the six [outputs] tables outside the repository"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 257
+n_molecules = 255
+n_rows = 15871
+unresolved_stimuli = 2
+notes = "link_only: counts are for the locally built tables (not committed). n_rows = 116 + 3 + 15,752. Unresolved stimuli as in cong_2022 (source CIDs 443157 and 76951386)."

@@ -1,39 +1,36 @@
 #!/usr/bin/env python
-"""Link-only workflow for cong_2022 (STANDARDS.md §12.2).
+"""Processing workflow for cong_2022 (committed open archive, GPL-3.0-only).
 
 Cong X, Ren W, Pacalon J, et al. (2022) Large-Scale G Protein-Coupled Olfactory Receptor-Ligand
 Pairing. ACS Cent Sci 8(3):379-387. doi:10.1021/acscentsci.1c01495 (PMC8949627).
 
-The article and its supporting information are CC BY-NC-ND 4.0 (no derivatives), so no data file
-is committed. This script downloads the three SI files from the PMC Open Access S3 bucket (only if
-absent), verifies sha256 + size, and builds the standard tables in BUILD_DIR:
+Source data: the authors' GitHub repository chemosim-lab/OlfactoryReceptors at commit
+9fc50b31fd0da9c496e88a9c11b363dc0a3ee013, licensed GPL-3.0 (LICENSE in this directory, byte-identical
+to the repository's). The raw files in raw/ are exact copies of
+Response_to_odorants/Data/{TestSet_OR-odorant_pairs/*, TrainingSet_OR-odorant_pairs/*,
+odorants_CID_SMILES.csv}; main.py verifies their sha256 and, if one is missing, downloads it from
+raw.githubusercontent.com pinned to that commit.
 
-    $CONG_2022_DIR (default ~/pyrfume_downloads/cong_2022/)   downloaded SI files
-    $CONG_2022_DIR/build/                                      molecules.csv, stimuli.csv,
-                                                               subjects.csv, physiology_1..3.csv
+The article's supporting information (CC BY-NC-ND 4.0) holds a few things the repository does not:
+Table S5 EC50s / 95% CIs, 3 extra hOR52M1 test pairs and the per-row literature references of the
+training set. Those are in the sibling link-only archive cong_2022a (built locally, not committed).
 
-Tables
-  physiology_1.csv  NEW in vitro test set (Data File S2 = SI3, sheet C): every OR-odorant pair
-                    tested by Dual-Glo luciferase in Hana3A cells, binary response. The sheet lists
-                    the same pair once per RF model (poc17, poc20, poc27, poc60, TM191) that
-                    selected it; we collapse to one row per unique pair (the in vitro value is the
-                    same in every model block; the script asserts this) and record the models.
-  physiology_2.csv  NEW EC50 values (SI1 PDF, Table S5): newly identified pairs, EC50 in uM with
-                    95% CI, and "-" (no significant response up to 1 mM) cells, parsed from the PDF.
-  physiology_3.csv  COMPILED training set (Data File S1 = SI2, sheet A): literature OR-odorant
-                    binary responses assembled by the authors from Mainland 2015, Saito 2009, etc.
-                    Not new measurements; the source reference and DOI are kept per row.
+Tables (all in this directory)
+  molecules.csv     PubChem molecules (from cids_cache.json, no network)
+  stimuli.csv       257 odorants, Stimulus = the source's PubChem CID
+  subjects.csv      785 olfactory receptors (human hOR*, mouse Olfr*, incl. variants)
+  physiology_1.csv  NEW in vitro test set (All_OR-odorant_pairs.csv): 438 OR x odorant pairs,
+                    Dual-Glo luciferase in Hana3A cells, binary response; tested_for_models from the
+                    per-model TestSet_<model>.csv files.
+  physiology_2.csv  COMPILED literature training set (OR-odorant_pairs.csv): binary OR x odorant
+                    responses assembled by the authors from earlier studies; not new measurements.
 
-Odorants are identified by the PubChem CIDs the source gives (SI2 sheet C, SI3 sheets A/C);
-cids_cache.json (built by build_cids_cache.py) holds the frozen CID properties and the CAS/SMILES
-cross-checks. With a complete cache this script needs network access only for the SI download.
-
-Deps: pandas, openpyxl, requests (download only), pypdf (to read Table S5, which exists only in
-the SI PDF; pure-Python, no system libraries).
+Deterministic: two runs give byte-identical outputs. Offline with the committed raw files and a
+complete cids_cache.json (built once by build_cids_cache.py with tools/pubchem_bulk.py).
+Deps: pandas (requests only if a raw file has to be re-downloaded).
 """
 import hashlib
 import json
-import os
 import re
 import sys
 from pathlib import Path
@@ -42,22 +39,41 @@ import pandas as pd
 
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cids_cache.json"
-DOWNLOAD_DIR = Path(os.environ.get("CONG_2022_DIR", "~/pyrfume_downloads/cong_2022")).expanduser()
-BUILD_DIR = Path(os.environ.get("CONG_2022_BUILD", DOWNLOAD_DIR / "build")).expanduser()
 CSV_KW = dict(lineterminator="\n", encoding="utf-8")
 
-BUCKET = "https://pmc-oa-opendata.s3.amazonaws.com/PMC8949627.1/"
-RAW = {  # name: (sha256, size_bytes) as downloaded 2026-12-23
-    "oc1c01495_si_001.pdf": ("60ad03b4ffef9ada5f961a4aeccd2751b8da8c9e9000952d04b7cbd5b416c6c9", 1511811),
-    "oc1c01495_si_002.xlsx": ("f831f1272b93a07309da44142f7ba5262c257257ae89be75c147b00605f5114e", 360979),
-    "oc1c01495_si_003.xlsx": ("72e3e81ccde0ab675e53fb3eb987176b7e6995b43bc94ef63646742b7fd627a4", 294105),
+COMMIT = "9fc50b31fd0da9c496e88a9c11b363dc0a3ee013"
+BASE = f"https://raw.githubusercontent.com/chemosim-lab/OlfactoryReceptors/{COMMIT}/"
+DATA = "Response_to_odorants/Data/"
+RAW = {  # committed path: (path in the source repository, sha256, size_bytes), downloaded 2026-12-24
+    "raw/All_OR-odorant_pairs.csv": (DATA + "TestSet_OR-odorant_pairs/All_OR-odorant_pairs.csv",
+                                     "78fe49337dcf784d22ee73c29f6c5badbb97c2b3b312c58cb1ea5b85c85a6066", 6774),
+    "raw/TestSet_poc17.csv": (DATA + "TestSet_OR-odorant_pairs/TestSet_poc17.csv",
+                              "74164564273042a29aff1beaa8f38332609dd47fb08944c475280694fb2b6f39", 5738),
+    "raw/TestSet_poc20.csv": (DATA + "TestSet_OR-odorant_pairs/TestSet_poc20.csv",
+                              "ba6bcf417ecfaba8b97f7b0e0610decf3ebb9555beccf461dbf3afad4248eddf", 5436),
+    "raw/TestSet_poc27.csv": (DATA + "TestSet_OR-odorant_pairs/TestSet_poc27.csv",
+                              "abfcb1db821c6ae9a28f2acc3579e476eca9535c1d8efca73e59f8018014b0d1", 5060),
+    "raw/TestSet_poc60.csv": (DATA + "TestSet_OR-odorant_pairs/TestSet_poc60.csv",
+                              "26838d565435390ee437a2d8c81956c05914cddbb799c66fd38a2cb930faf964", 4940),
+    "raw/TestSet_TM191.csv": (DATA + "TestSet_OR-odorant_pairs/TestSet_TM191.csv",
+                              "57a722965357d2b0bd2db94d2ba88949829afcf8c072f24ffadcd583f52e4325", 5114),
+    "raw/OR-odorant_pairs.csv": (DATA + "TrainingSet_OR-odorant_pairs/OR-odorant_pairs.csv",
+                                 "02b8286a826861276d8a0ade6aae31b2edba254d4cb2d4e9e96524ad02564ff9", 298267),
+    "raw/trainORs_labeled.csv": (DATA + "TrainingSet_OR-odorant_pairs/trainORs_labeled.csv",
+                                 "19b46299231e5b13741dad87a6d9782b124f89ef43c4fdc9abaa196ce5c89343", 14919),
+    "raw/odorants_CID_SMILES.csv": (DATA + "odorants_CID_SMILES.csv",
+                                    "f25a5348e50dcda9db1935274038368ffd19cb1d381a587803cd58179e58157a", 11789),
+    "LICENSE": ("LICENSE", "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986", 35149),
 }
-# Source-CID review (STANDARDS §5). Stimuli are keyed by the source's PubChem CID; SI2 sheet C
-# also gives a name, CAS and SMILES. build_cids_cache.py records CAS/SMILES candidates. Where the
-# source NAME names a different compound than the CID, the CID is kept only if another source
-# identifier (CAS or SMILES, or a second source sheet) confirms it; otherwise the CID is set null.
-# Several sheet-C CAS numbers are Excel-date-mangled (e.g. '06-12-76', '03-05-49').
-CID_NAME_CONFLICT_CONFIRMED = {  # source CID kept; the sheet-C name is wrong for it
+MODELS = ["poc17", "poc20", "poc27", "poc60", "TM191"]  # RF models (paper; TestSet_<model>.csv)
+SPECIES = {"hOR": "Homo sapiens", "Olfr": "Mus musculus"}
+
+# Source-CID review (STANDARDS §5). Stimuli are keyed by the source's PubChem CID;
+# odorants_CID_SMILES.csv (identical in content to SI Data File S1 sheet C) also gives a name, CAS
+# and SMILES. build_cids_cache.py records the CAS/SMILES candidate CIDs. Where the source NAME names
+# a different compound than the CID, the CID is kept only if another source identifier (CAS or
+# SMILES, or a second source table) confirms it; otherwise the CID is set null (stimulus unresolved).
+CID_NAME_CONFLICT_CONFIRMED = {  # source CID kept; the source name is wrong for it
     261: "name '1-octen-3-one' (and SMILES) conflict; CAS 123-72-8 confirms CID 261 (butyraldehyde)",
     2758: "name '14-Cineole' (and SMILES, 1,4-cineole) conflict; CAS 470-82-6 confirms CID 2758 (1,8-cineole)",
     4763: "name 'helional' conflicts; CAS 11097-06-6 and SMILES confirm CID 4763 (phenobarbital)",
@@ -71,14 +87,12 @@ CID_NAME_CONFLICT_CONFIRMED = {  # source CID kept; the sheet-C name is wrong fo
     1268142: "name 'amyl laurate' conflicts; source SMILES confirms CID 1268142 (nootkatone)",
     3354132: "name '3-phenylpropionaldehyde' (and SMILES) conflict; CAS 65416-14-0 confirms CID 3354132 (maltyl isobutyrate)",
     6566020: "name '(+)-menthol' (and unspecified SMILES) conflict; CAS 20747-49-3 confirms CID 6566020 (a neomenthol)",
-    22831540: "sheet-C name 'Limonene' is generic; SI3 sheet A names CID 22831540 'Isolimonene' (CAS garbled)",
+    22831540: "source name 'Limonene' is generic; the article's SI Data File S2 sheet A names CID 22831540 'Isolimonene' (CAS garbled)",
 }
 CID_REJECTED = {  # no source identifier besides the CID supports it -> CID null (stimulus unresolved)
     443157: "name '3-mercapto-2-methyloctan-1-ol' and SMILES conflict with CID 443157 ((S)-citronellal); CAS garbled ('03-05-49')",
     76951386: "name '2-ethyl-1-hexanol' and SMILES (CID 7720) conflict with CID 76951386; CAS 704-76-7 hits another CID",
 }
-MODELS = ["poc17", "poc20", "poc27", "poc60", "TM191"]  # order of the 8-column blocks in SI3 sheet C
-SPECIES = {"hOR": "Homo sapiens", "Olfr": "Mus musculus"}
 
 
 # ---------------------------------------------------------------- raw files
@@ -90,41 +104,44 @@ def sha256(path):
     return h.hexdigest()
 
 
-def fetch_raw():
-    DOWNLOAD_DIR.mkdir(parents=True, exist_ok=True)
-    for name, (digest, size) in RAW.items():
-        p = DOWNLOAD_DIR / name
+def check_raw():
+    """Verify every committed raw file; download a missing one from the pinned commit."""
+    for rel, (src, digest, size) in RAW.items():
+        p = HERE / rel
         if not p.exists():
             import requests
-            print(f"downloading {BUCKET}{name}")
-            r = requests.get(BUCKET + name, timeout=120)
+            print(f"downloading {BASE}{src}")
+            r = requests.get(BASE + src, timeout=120)
             r.raise_for_status()
-            tmp = p.with_suffix(p.suffix + ".part")
-            tmp.write_bytes(r.content)
-            tmp.rename(p)
+            p.parent.mkdir(parents=True, exist_ok=True)
+            p.write_bytes(r.content)
         got = sha256(p)
         if got != digest or p.stat().st_size != size:
             sys.exit(f"{p}: sha256 {got} / {p.stat().st_size} B != expected {digest} / {size} B")
-    return {n: DOWNLOAD_DIR / n for n in RAW}
 
 
-def na_to_blank(v):
-    """The workbooks write missing values as the string 'NA'."""
-    if v is None or (isinstance(v, float) and v != v):  # None / NaN (empty cell)
-        return None
-    if isinstance(v, str):
-        v = v.strip()
-        return None if v in ("", "NA") else v
-    return v
+def read_pairs(rel):
+    """Gene,CID,Responsive (0/1). OR-odorant_pairs.csv has mixed CRLF/LF line ends (pandas handles both)."""
+    df = pd.read_csv(HERE / rel, dtype={"Gene": str, "CID": int, "Responsive": int})
+    assert list(df.columns) == ["Gene", "CID", "Responsive"], df.columns
+    assert set(df["Responsive"]) <= {0, 1}
+    df["Gene"] = df["Gene"].str.strip()
+    return df.rename(columns={"Gene": "Subject", "Responsive": "responsive"})
 
 
-# ---------------------------------------------------------------- readers
-def read_odorants(si2):
-    """SI2 sheet (C): Odorant, PubChem CID, CAS, SMILES for the 244 named odorants."""
-    df = pd.read_excel(si2, sheet_name="(C) odorants", dtype=object)
+def blank(v):
+    """The source writes missing values as the string 'NA'; several names carry stray
+    (incl. non-breaking) spaces, which are stripped."""
+    v = v.strip()
+    return None if v in ("", "NA") else v
+
+
+def read_odorants():
+    df = pd.read_csv(HERE / "raw/odorants_CID_SMILES.csv", dtype=str, keep_default_na=False, encoding="utf-8")
+    assert list(df.columns) == ["Odorant", "CID", "CAS", "SMILES"], df.columns
     df.columns = ["name", "CID", "CAS", "source_smiles"]
     for c in df.columns:
-        df[c] = df[c].map(na_to_blank)  # several names carry trailing spaces; strip
+        df[c] = df[c].map(blank)
     df = df.astype(object).where(df.notna(), None)
     df["CID"] = df["CID"].astype(int)
     assert df["CID"].is_unique
@@ -140,118 +157,6 @@ def cas_ok(cas):
     return sum((i + 1) * int(d) for i, d in enumerate(digits)) % 10 == int(m.group(3))
 
 
-def read_training(si2):
-    """SI2 sheet (A): compiled literature pairs. Responsive 'yes'/'no'."""
-    df = pd.read_excel(si2, sheet_name="(A) OR-odorant pairs", dtype=object)
-    df.columns = ["Subject", "CID", "responsive", "source_reference", "source_doi"]
-    for c in df.columns:
-        df[c] = df[c].map(na_to_blank)
-    df["CID"] = df["CID"].astype(int)
-    assert set(df["responsive"]) == {"yes", "no"}, set(df["responsive"])
-    df["responsive"] = df["responsive"].eq("yes")
-    status = pd.read_excel(si2, sheet_name="(B) ORs", dtype=object)
-    status.columns = ["Subject", "training_status"]
-    return df, status
-
-
-def read_test(si3):
-    """SI3 sheet (C): 5 model blocks x (pair key, 3 replicate RF probabilities, mean, SD, in vitro)."""
-    raw = pd.read_excel(si3, sheet_name="(C) prediction vs in vitro test", header=None, dtype=object)
-    assert [raw.iat[0, 8 * k] for k in range(5)] == MODELS
-    recs = []
-    for k, model in enumerate(MODELS):
-        c = 8 * k
-        assert raw.iat[1, c] == "ORgene-odorantCID" and raw.iat[1, c + 6] == "In vitro response"
-        blk = raw.iloc[2:, [c, c + 6]].dropna(subset=[c])
-        for key, resp in zip(blk[c], blk[c + 6]):
-            gene, cid = str(key).rsplit("_", 1)
-            resp = na_to_blank(resp)
-            recs.append({"Subject": gene, "CID": int(cid), "model": model,
-                         "resp": None if resp is None else int(resp)})
-    df = pd.DataFrame(recs)
-    panel = df[["Subject", "CID"]].drop_duplicates()  # all predicted pairs (360 ORs x 4 or 7 odorants)
-    tested = df.dropna(subset=["resp"])
-    assert set(tested["resp"]) <= {0, 1}
-    # the in vitro value of a pair must be identical in every model block that lists it
-    nvals = tested.groupby(["Subject", "CID"])["resp"].nunique()
-    assert (nvals == 1).all(), nvals[nvals > 1]
-    out = (tested.groupby(["Subject", "CID"])
-           .agg(responsive=("resp", "first"),
-                tested_for_models=("model", lambda s: ";".join(m for m in MODELS if m in set(s))))
-           .reset_index())
-    out["responsive"] = out["responsive"].astype(int).astype(bool)
-    return out, panel
-
-
-# Table S5 header names -> source CIDs (SI3 sheets A/C list CIDs 7410, 439570, 323, 68110 for the
-# first four; citral/nonanal/nonanoic acid are matched to SI2 sheet C names in table_s5()).
-S5_FIRST4 = {"acetophenone": 7410, "R-carvone": 439570, "coumarin": 323, "4-chromanone": 68110}
-NUM = r"(\d+(?:\.\d+)?)"
-
-
-def parse_ec50(cell):
-    """'83 (39–170)' | '~0.4 mM' | '1964 (423–?)' | '-' -> dict. Units uM unless printed."""
-    t = cell.strip()
-    d = {"raw_ec50": t, "responsive": True, "ec50_uM": None, "ec50_ci95_low_uM": None,
-         "ec50_ci95_high_uM": None, "ec50_approximate": False, "note": None}
-    if t == "-":  # footnote: "no significant response up to 1 mM"
-        d["responsive"] = False
-        return d
-    m = re.fullmatch(NUM + r" \(" + NUM + r"\u2013(" + NUM[1:-1] + r"|\?)\)", t)
-    if m:
-        d["ec50_uM"] = float(m.group(1))
-        d["ec50_ci95_low_uM"] = float(m.group(2))
-        d["ec50_ci95_high_uM"] = None if m.group(3) == "?" else float(m.group(3))  # '?' = undetermined
-        lo, hi = d["ec50_ci95_low_uM"], d["ec50_ci95_high_uM"]
-        if hi is not None and not (lo <= d["ec50_uM"] <= hi):
-            d["note"] = "EC50 outside its printed 95% CI in the source; values kept as printed"
-        return d
-    m = re.fullmatch(r"~" + NUM + r" (mM|M)", t)
-    if m:
-        d["ec50_approximate"] = True
-        if m.group(2) == "mM":
-            d["ec50_uM"] = float(m.group(1)) * 1000
-        else:
-            # Printed in molar (~0.5 M, ~18 M): far above the 1 mM top dose stated in the footnote,
-            # so most likely a unit typo; not converted, raw text kept.
-            d["note"] = "printed in M, above the 1 mM top dose; likely unit typo; not converted"
-        return d
-    raise ValueError(f"unparsed Table S5 cell {t!r}")
-
-
-def table_s5(si1, odorants):
-    """Parse Table S5 (SI p. S9) using the column positions of its header lines."""
-    from pypdf import PdfReader
-    pages = [p.extract_text(extraction_mode="layout") for p in PdfReader(si1).pages]
-    page = [t for t in pages if "Table S5. Newly identified" in t and "EC50 (" in t]
-    assert len(page) == 1
-    lines = page[0].splitlines()
-    name_to_cid = {n.lower(): c for n, c in zip(odorants["name"], odorants["CID"])}
-    recs, cols = [], None
-    for line in lines:
-        if line.strip().startswith("EC50 ("):
-            hdr = re.split(r"\s{2,}", line.strip())[1:]
-            starts = [line.index(h) for h in hdr]
-            cids = [S5_FIRST4.get(h) or name_to_cid[h.lower()] for h in hdr]
-            cols = list(zip(hdr, cids, starts))
-            continue
-        if cols is None or not re.match(r"^\s(hOR|Olfr)\w+\s", line):
-            if cols is not None and line.strip().startswith("a in"):
-                break
-            continue
-        gene = line.split()[0]
-        for i, (hdr, cid, s) in enumerate(cols):
-            lo = s - 4  # cells start a few characters left of the header text
-            hi = cols[i + 1][2] - 4 if i + 1 < len(cols) else len(line)
-            cell = line[max(lo, 0):hi].strip()
-            if not cell:
-                # Olfr1156 x R-carvone is blank in the PDF (neither value nor '-'): no row.
-                continue
-            recs.append({"Subject": gene, "CID": cid, **parse_ec50(cell)})
-    return pd.DataFrame(recs)
-
-
-# ---------------------------------------------------------------- tables
 def subject_row(name):
     """Source names: hOR<symbol>[_<variant>] (human) or Olfr<n>[_<variant>] (mouse).
 
@@ -266,72 +171,80 @@ def subject_row(name):
             "species": SPECIES[prefix], "variant": variant or None}
 
 
-def molecules_table(cids, cache):
-    props = cache["properties"]
-    rows = [props[str(c)] for c in sorted(cids)]
-    df = pd.DataFrame(rows, columns=["CID", "MolecularWeight", "IsomericSMILES", "IUPACName", "name"])
-    return df.set_index("CID")
+# ---------------------------------------------------------------- build
+def load_sources():
+    check_raw()
+    test = read_pairs("raw/All_OR-odorant_pairs.csv")
+    assert not test.duplicated(["Subject", "CID"]).any()
+    models = {}
+    for m in MODELS:
+        t = read_pairs(f"raw/TestSet_{m}.csv")
+        # every per-model pair is in the full test set with the same label
+        chk = t.merge(test, on=["Subject", "CID"], how="left", suffixes=("", "_all"))
+        assert chk["responsive_all"].notna().all() and (chk["responsive"] == chk["responsive_all"]).all(), m
+        for key in zip(t["Subject"], t["CID"]):
+            models.setdefault(key, []).append(m)
+    test["tested_for_models"] = [";".join(models[k]) if k in models else None
+                                 for k in zip(test["Subject"], test["CID"])]
+    train = read_pairs("raw/OR-odorant_pairs.csv")
+    # One exact duplicate row in the source (Olfr1465 x CID 7410, 0, rows 15536 and 15722 of the
+    # file): dropped so each pair appears once. No pair has conflicting labels (asserted).
+    assert (train.groupby(["Subject", "CID"])["responsive"].nunique() == 1).all()
+    n0 = len(train)
+    train = train.drop_duplicates(["Subject", "CID"], keep="first")
+    assert n0 - len(train) == 1, n0 - len(train)
+    labels = pd.read_csv(HERE / "raw/trainORs_labeled.csv", dtype=str)
+    assert list(labels.columns) == ["OR", "Label"] and labels["OR"].is_unique
+    assert set(labels["Label"]) == {"Orphan", "Deorphanized"}
+    labels.columns = ["Subject", "training_status"]
+    return test, train, labels, read_odorants()
 
 
 def main():
-    raw = fetch_raw()
+    test, train, labels, odorants = load_sources()
     cache = json.loads(CACHE.read_text())
-    si1, si2, si3 = raw["oc1c01495_si_001.pdf"], raw["oc1c01495_si_002.xlsx"], raw["oc1c01495_si_003.xlsx"]
 
-    odorants = read_odorants(si2)
-    train, status = read_training(si2)
-    test, panel = read_test(si3)
-    s5 = table_s5(si1, odorants)
-
-    # Stimuli: Stimulus = the source's PubChem CID; CID = frozen lookup (null if not in PubChem)
-    used = sorted(set(train["CID"]) | set(test["CID"]) | set(s5["CID"]) | set(panel["CID"]))
-    stim = pd.DataFrame({"Stimulus": used})
-    stim = stim.merge(odorants, how="left", left_on="Stimulus", right_on="CID", suffixes=("", "_src"))
+    # Stimuli: Stimulus = the source's PubChem CID; CID = frozen lookup (null if rejected)
+    used = sorted(set(train["CID"]) | set(test["CID"]))
+    stim = pd.DataFrame({"Stimulus": used}).merge(odorants, how="left", left_on="Stimulus", right_on="CID")
     lk = cache["lookups"]
-    stim["CID"] = [lk[str(s)]["cid"] for s in stim["Stimulus"]]
-    stim["CID"] = stim["CID"].astype("Int64")
+    stim["CID"] = pd.array([lk[str(s)]["cid"] for s in stim["Stimulus"]], dtype="Int64")
     stim["in_test_set"] = stim["Stimulus"].isin(test["CID"])
+    stim["in_training_set"] = stim["Stimulus"].isin(train["CID"])
     stim["cid_note"] = [CID_REJECTED.get(s) or CID_NAME_CONFLICT_CONFIRMED.get(s) for s in stim["Stimulus"]]
-    # Some sheet-C CAS cells are Excel-date-mangled ('06-12-76') or fail the CAS check digit: those
-    # move to raw_CAS and CAS is left blank (never repaired by guessing).
+    # Some CAS cells are Excel-date-mangled ('06-12-76') or fail the CAS check digit: those move to
+    # raw_CAS and CAS is left blank (never repaired by guessing).
     bad = stim["CAS"].notna() & ~stim["CAS"].map(cas_ok)
     stim["raw_CAS"] = stim["CAS"].where(bad, None)
     stim.loc[bad, "CAS"] = None
-    stim = stim[["Stimulus", "CID", "name", "CAS", "raw_CAS", "source_smiles", "in_test_set", "cid_note"]].set_index("Stimulus")
+    stim = stim[["Stimulus", "CID", "name", "CAS", "raw_CAS", "source_smiles", "in_test_set",
+                 "in_training_set", "cid_note"]].set_index("Stimulus")
     assert set(stim.index[stim["CID"].isna()]) == set(CID_REJECTED)
 
-    molecules = molecules_table(stim["CID"].dropna().astype(int), cache)
+    props = cache["properties"]
+    molecules = pd.DataFrame([props[str(c)] for c in sorted(stim["CID"].dropna().astype(int))],
+                             columns=["CID", "MolecularWeight", "IsomericSMILES", "IUPACName", "name"]).set_index("CID")
 
-    # Subjects: every OR in the training set (SI2 B) or the test panel (SI3 C)
-    names = sorted(set(status["Subject"]) | set(panel["Subject"]) | set(train["Subject"]) | set(s5["Subject"]))
-    subjects = pd.DataFrame([subject_row(n) for n in names])
-    subjects = subjects.merge(status, how="left", on="Subject")
-    subjects["in_test_panel"] = subjects["Subject"].isin(panel["Subject"])
-    subjects["tested_in_vitro_here"] = subjects["Subject"].isin(test["Subject"]) | subjects["Subject"].isin(s5["Subject"])
+    names = sorted(set(labels["Subject"]) | set(train["Subject"]) | set(test["Subject"]))
+    subjects = pd.DataFrame([subject_row(n) for n in names]).merge(labels, how="left", on="Subject")
+    subjects["in_training_set"] = subjects["Subject"].isin(train["Subject"])
+    subjects["in_test_set"] = subjects["Subject"].isin(test["Subject"])
     subjects = subjects.set_index("Subject")
+    assert subjects.loc[subjects["in_training_set"], "training_status"].notna().all()
 
-    p1 = (test.rename(columns={"CID": "Stimulus"})
-          [["Stimulus", "Subject", "responsive", "tested_for_models"]]
+    p1 = test.rename(columns={"CID": "Stimulus"})
+    p1["responsive"] = p1["responsive"].astype(bool)
+    p1 = (p1[["Stimulus", "Subject", "responsive", "tested_for_models"]]
           .sort_values(["Stimulus", "Subject"]).set_index("Stimulus"))
-    p2 = (s5.rename(columns={"CID": "Stimulus"})
-          [["Stimulus", "Subject", "responsive", "ec50_uM", "ec50_ci95_low_uM", "ec50_ci95_high_uM",
-            "ec50_approximate", "raw_ec50", "note"]]
-          .sort_values(["Stimulus", "Subject"]).set_index("Stimulus"))
-    p3 = (train.rename(columns={"CID": "Stimulus"})
-          [["Stimulus", "Subject", "responsive", "source_reference", "source_doi"]]
-          .sort_values(["Stimulus", "Subject", "source_reference"], na_position="last", kind="mergesort")
-          .set_index("Stimulus"))
+    p2 = train.rename(columns={"CID": "Stimulus"})
+    p2["responsive"] = p2["responsive"].astype(bool)
+    p2 = p2[["Stimulus", "Subject", "responsive"]].sort_values(["Stimulus", "Subject"]).set_index("Stimulus")
 
-    BUILD_DIR.mkdir(parents=True, exist_ok=True)
-    molecules.to_csv(BUILD_DIR / "molecules.csv", **CSV_KW)
-    stim.to_csv(BUILD_DIR / "stimuli.csv", **CSV_KW)
-    subjects.to_csv(BUILD_DIR / "subjects.csv", **CSV_KW)
-    p1.to_csv(BUILD_DIR / "physiology_1.csv", **CSV_KW)
-    p2.to_csv(BUILD_DIR / "physiology_2.csv", **CSV_KW)
-    p3.to_csv(BUILD_DIR / "physiology_3.csv", **CSV_KW)
-    for n, df in [("molecules", molecules), ("stimuli", stim), ("subjects", subjects),
-                  ("physiology_1", p1), ("physiology_2", p2), ("physiology_3", p3)]:
-        print(f"{n}.csv: {len(df)} rows -> {BUILD_DIR}")
+    out = {"molecules": molecules, "stimuli": stim, "subjects": subjects,
+           "physiology_1": p1, "physiology_2": p2}
+    for n, df in out.items():
+        df.to_csv(HERE / f"{n}.csv", **CSV_KW)
+        print(f"{n}.csv: {len(df)} rows")
 
 
 if __name__ == "__main__":

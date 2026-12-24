@@ -1,17 +1,18 @@
 #!/usr/bin/env python
 """Build cids_cache.json for cong_2022 with the offline PubChem bulk resolver (tools/pubchem_bulk.py).
 
-The source identifies every odorant by its PubChem CID (SI2 sheet C "PubChem CID"; SI2 sheet A and
-SI3 sheet C use the CID as the odorant key). STANDARDS §5: the source CID is taken as given
+The source identifies every odorant by its PubChem CID (raw/odorants_CID_SMILES.csv "CID"; the
+training and test pair files use the CID as the odorant key). STANDARDS §5: the source CID is taken as given
 (via = "source_cid") if PubChem has that record; it is never replaced. As a QC cross-check the
-CAS number and SMILES the source lists (SI2 sheet C) are resolved too, and their candidate CIDs
+CAS number and SMILES the source lists (raw/odorants_CID_SMILES.csv) are resolved too, and their candidate CIDs
 are recorded under "cas_candidates" / "smiles_candidates" with a per-odorant agreement flag.
-Source CIDs whose sheet-C name names another compound were reviewed by hand (main.py
+Source CIDs whose source name names another compound were reviewed by hand (main.py
 CID_NAME_CONFLICT_CONFIRMED / CID_REJECTED): kept when a second source identifier confirms them,
 else set null.
-13 CIDs used in SI2 sheet A have no row in sheet C (no name/CAS/SMILES): source CID only.
+13 CIDs used in the training set have no row in odorants_CID_SMILES.csv (no name/CAS/SMILES):
+source CID only.
 
-Needs the SI files downloaded by main.py ($CONG_2022_DIR). One resolve() and one
+Reads only the committed raw files. One resolve() and one
 cids_to_properties() call (both file-locked and slow; shared between agents).
 
 Run:  PUBCHEM_BULK_DIR=/home/user/pubchem python3 cong_2022/build_cids_cache.py
@@ -31,11 +32,8 @@ PUBCHEM_SNAPSHOT = "2026-12-23"  # download date of the PubChem FTP bulk files
 
 
 def main():
-    raw = M.fetch_raw()
-    od = M.read_odorants(raw["oc1c01495_si_002.xlsx"])
-    train, _ = M.read_training(raw["oc1c01495_si_002.xlsx"])
-    test, panel = M.read_test(raw["oc1c01495_si_003.xlsx"])
-    cids = sorted(set(od["CID"]) | set(train["CID"]) | set(panel["CID"]))
+    test, train, _, od = M.load_sources()
+    cids = sorted(set(od["CID"]) | set(train["CID"]) | set(test["CID"]))
 
     cas = sorted({c for c in od["CAS"] if c})
     smiles = sorted({s for s in od["source_smiles"] if s})

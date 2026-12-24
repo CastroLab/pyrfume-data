@@ -1,0 +1,533 @@
+{
+ "archive": "cong_2022",
+ "generated": "2026-12-24",
+ "validator": "python tools/validate_archive.py cong_2022 -> [PASS] cong_2022: 0 errors, 0 warnings; cong_2022a (link-only) -> [PASS] 0 errors, 0 warnings; cong_2022a locally built tables with a temporary non-link manifest -> [PASS] 0 errors, 0 warnings",
+ "determinism": "main.py run twice (processed CSVs deleted in between): sha256 of all 5 CSVs identical; git status clean. cong_2022a/main.py run twice into the same --out dir and once into the default dir from a fresh SI download: all 6 CSVs byte-identical.",
+ "source_verification": {
+  "repository": "https://github.com/chemosim-lab/OlfactoryReceptors",
+  "commit": "9fc50b31fd0da9c496e88a9c11b363dc0a3ee013",
+  "how": "git ls-remote (master = HEAD = this SHA on 2026-12-24); codeload zip of the full SHA; All_OR-odorant_pairs.csv, OR-odorant_pairs.csv, odorants_CID_SMILES.csv and LICENSE re-downloaded from raw.githubusercontent.com at the SHA: byte-identical",
+  "LICENSE": "unmodified GNU GPL v3 text, sha256 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986; no 'or later' notice in README or files -> GPL-3.0-only"
+ },
+ "overlap_with_SI": {
+  "test_set": "GPL 438 pairs vs SI Data File S2 sheet C 441 unique pairs: 438 matched, 0 label mismatches; 3 SI-only (hOR52M1 x 8158/31289/638011, non-responsive) -> cong_2022a.physiology_2",
+  "training_set": "GPL 15,728 rows / 15,727 unique pairs vs SI Data File S1 sheet A 15,752 rows / 15,727 unique pairs: 15,727 matched, 0 label mismatches; GPL has one exact duplicate row (Olfr1465 x 7410), SI has 25 responsive pairs twice (different references)",
+  "training_status": "720/720 identical (SI sheet B vs trainORs_labeled.csv)",
+  "odorants": "244/244 identical CID/CAS/SMILES (SI sheet C vs odorants_CID_SMILES.csv); names differ only in case for CID 246728"
+ },
+ "counts": {
+  "test_pairs": {
+   "paper": 438,
+   "archive": 438,
+   "evidence": "'The total external test sets in this work contained 111 ORs and 438 OR-odorant pairs.'"
+  },
+  "test_ORs": {
+   "paper": 111,
+   "archive": 111
+  },
+  "test_responsive": {
+   "paper": "63 new pairs with EC50 (Table S5)",
+   "archive": 66,
+   "evidence": "66 responsive in All_OR-odorant_pairs.csv; Table S5 has 63 responsive cells; label differences on 4 pairs documented in cong_2022a extra"
+  },
+  "training_responsive_pairs": {
+   "paper": 1293,
+   "archive": 1293,
+   "evidence": "'1293 responsive OR-odorant pairs (composed of 392 ORs and 244 odorants)'; archive 392 ORs x 244 odorants"
+  },
+  "training_nonresponsive_pairs": {
+   "paper": 14459,
+   "archive": 14434,
+   "evidence": "paper: 14 459 (550 ORs, 127 odorants); archive 550 ORs x 127 odorants; 1293+14459 = 15752 = SI sheet A rows incl. 25 duplicated responsive pairs; unique non-responsive pairs = 14434 in both SI and GPL file"
+  },
+  "training_ORs": {
+   "paper": 720,
+   "archive": 720
+  },
+  "orphan_ORs": {
+   "paper": 318,
+   "archive": 328,
+   "evidence": "trainORs_labeled.csv and SI sheet B both label 328 'Orphan'; kept as given"
+  },
+  "odorants": {
+   "paper": "244 (training responsive)",
+   "archive": 257,
+   "evidence": "257 CIDs over training (257) and test (7) sets; 244 with a row in odorants_CID_SMILES.csv"
+  },
+  "molecules": {
+   "archive": 255,
+   "unresolved_stimuli": 2,
+   "unresolved": "443157, 76951386 (source CID contradicted by source name and SMILES)"
+  },
+  "subjects": {
+   "archive": 785,
+   "evidence": "720 training ORs + 65 test-only ORs"
+  }
+ },
+ "spot_checks_physiology_1": [
+  {
+   "Stimulus": 68110,
+   "Subject": "hOR6C2",
+   "raw_cell": "raw/All_OR-odorant_pairs.csv line 348",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 68110,
+   "Subject": "hOR8H1",
+   "raw_cell": "raw/All_OR-odorant_pairs.csv line 372",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 439570,
+   "Subject": "hOR2L3",
+   "raw_cell": "raw/All_OR-odorant_pairs.csv line 325",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 7410,
+   "Subject": "Olfr967",
+   "raw_cell": "raw/All_OR-odorant_pairs.csv line 251",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 68110,
+   "Subject": "Olfr220",
+   "raw_cell": "raw/All_OR-odorant_pairs.csv line 201",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  }
+ ],
+ "spot_checks_physiology_2": [
+  {
+   "Stimulus": 8130,
+   "Subject": "hOR10V1_Q101L_V117A_Q123W",
+   "raw_cell": "raw/OR-odorant_pairs.csv line 4929",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 2758,
+   "Subject": "hOR11H4",
+   "raw_cell": "raw/OR-odorant_pairs.csv line 5021",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 8164,
+   "Subject": "hOR4F16",
+   "raw_cell": "raw/OR-odorant_pairs.csv line 14226",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 7150,
+   "Subject": "hOR10H1",
+   "raw_cell": "raw/OR-odorant_pairs.csv line 4674",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  },
+  {
+   "Stimulus": 10430,
+   "Subject": "hOR1I1_P139R_Y252S",
+   "raw_cell": "raw/OR-odorant_pairs.csv line 13954",
+   "raw_value": "0",
+   "archive_value": false,
+   "match": true
+  }
+ ],
+ "spot_checks_subjects": [
+  {
+   "Subject": "hOR8B8",
+   "raw_cell": "raw/trainORs_labeled.csv line 644",
+   "raw_value": "Orphan",
+   "archive_value": "Orphan",
+   "match": true
+  },
+  {
+   "Subject": "hOR10J1",
+   "raw_cell": "raw/trainORs_labeled.csv line 410",
+   "raw_value": "Orphan",
+   "archive_value": "Orphan",
+   "match": true
+  },
+  {
+   "Subject": "hOR1N2_W37R_V244G_T301M",
+   "raw_cell": "raw/trainORs_labeled.csv line 51",
+   "raw_value": "Deorphanized",
+   "archive_value": "Deorphanized",
+   "match": true
+  },
+  {
+   "Subject": "hOR2B11",
+   "raw_cell": "raw/trainORs_labeled.csv line 61",
+   "raw_value": "Deorphanized",
+   "archive_value": "Deorphanized",
+   "match": true
+  },
+  {
+   "Subject": "Olfr448",
+   "raw_cell": "raw/trainORs_labeled.csv line 699",
+   "raw_value": "Orphan",
+   "archive_value": "Orphan",
+   "match": true
+  }
+ ],
+ "spot_checks_stimuli": [
+  {
+   "Stimulus": "61809",
+   "raw_cell": "raw/odorants_CID_SMILES.csv line 152",
+   "raw_value": [
+    "2-ethoxythiazole",
+    "61809",
+    "15679-19-3",
+    "CCOC1=NC=CS1"
+   ],
+   "archive_value": [
+    "2-ethoxythiazole",
+    "61809",
+    "15679-19-3",
+    "CCOC1=NC=CS1"
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "18686",
+   "raw_cell": "raw/odorants_CID_SMILES.csv line 127",
+   "raw_value": [
+    "ethyl cyclohexanecarboxylate",
+    "18686",
+    "3289-28-9",
+    "CCOC(=O)C1CCCCC1"
+   ],
+   "archive_value": [
+    "ethyl cyclohexanecarboxylate",
+    "18686",
+    "3289-28-9",
+    "CCOC(=O)C1CCCCC1"
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "12367",
+   "raw_cell": "raw/odorants_CID_SMILES.csv line 110",
+   "raw_value": [
+    "2-nonanol",
+    "12367",
+    "628-99-9",
+    "CCCCCCCC(C)O"
+   ],
+   "archive_value": [
+    "2-nonanol",
+    "12367",
+    "628-99-9",
+    "CCCCCCCC(C)O"
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "8467",
+   "raw_cell": "raw/odorants_CID_SMILES.csv line 86",
+   "raw_value": [
+    "ethylvanillin",
+    "8467",
+    "121-32-4",
+    "CCOc1cc(C=O)ccc1O"
+   ],
+   "archive_value": [
+    "ethylvanillin",
+    "8467",
+    "121-32-4",
+    "CCOc1cc(C=O)ccc1O"
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "19707",
+   "raw_cell": "raw/odorants_CID_SMILES.csv line 130",
+   "raw_value": [
+    "23-Hexanedione",
+    "19707",
+    "NA",
+    "CCCC(=O)C(=O)C"
+   ],
+   "archive_value": [
+    "23-Hexanedione",
+    "19707",
+    "",
+    "CCCC(=O)C(=O)C"
+   ],
+   "match": true
+  }
+ ],
+ "cid_checks": [
+  {
+   "Stimulus": "7410",
+   "source_name": "acetophenone",
+   "source_CAS": "98-86-2",
+   "CID": "7410",
+   "pubchem_name": "acetophenone",
+   "pubchem_iupac": "1-phenylethanone",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "439570",
+   "source_name": "(-)-Carvone",
+   "source_CAS": "",
+   "CID": "439570",
+   "pubchem_name": "(-)-carvone",
+   "pubchem_iupac": "(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "323",
+   "source_name": "coumarin",
+   "source_CAS": "91-64-5",
+   "CID": "323",
+   "pubchem_name": "coumarin",
+   "pubchem_iupac": "chromen-2-one",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "68110",
+   "source_name": "4-chromanone",
+   "source_CAS": "491-37-2",
+   "CID": "68110",
+   "pubchem_name": "4-chromanone",
+   "pubchem_iupac": "2,3-dihydrochromen-4-one",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "31289",
+   "source_name": "nonanal",
+   "source_CAS": "124-19-6",
+   "CID": "31289",
+   "pubchem_name": "nonanal",
+   "pubchem_iupac": "nonanal",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "8158",
+   "source_name": "nonanoic acid",
+   "source_CAS": "112-05-0",
+   "CID": "8158",
+   "pubchem_name": "nonanoic acid",
+   "pubchem_iupac": "nonanoic acid",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "638011",
+   "source_name": "citral",
+   "source_CAS": "141-27-5",
+   "CID": "638011",
+   "pubchem_name": "citral",
+   "pubchem_iupac": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "240",
+   "source_name": "benzaldehyde",
+   "source_CAS": "100-52-7",
+   "CID": "240",
+   "pubchem_name": "benzaldehyde",
+   "pubchem_iupac": "benzaldehyde",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "179",
+   "source_name": "acetoin",
+   "source_CAS": "513-86-0",
+   "CID": "179",
+   "pubchem_name": "acetoin",
+   "pubchem_iupac": "3-hydroxybutan-2-one",
+   "cid_note": ""
+  },
+  {
+   "Stimulus": "2758",
+   "source_name": "14-Cineole",
+   "source_CAS": "470-82-6",
+   "CID": "2758",
+   "pubchem_name": "eucalyptol",
+   "pubchem_iupac": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
+   "cid_note": "name '14-Cineole' (and SMILES, 1,4-cineole) conflict; CAS 470-82-6 confirms CID 2758 (1,8-cineole)"
+  },
+  {
+   "Stimulus": "4763",
+   "source_name": "helional",
+   "source_CAS": "11097-06-6",
+   "CID": "4763",
+   "pubchem_name": "phenobarbital",
+   "pubchem_iupac": "5-ethyl-5-phenyl-1,3-diazinane-2,4,6-trione",
+   "cid_note": "name 'helional' conflicts; CAS 11097-06-6 and SMILES confirm CID 4763 (phenobarbital)"
+  },
+  {
+   "Stimulus": "22831540",
+   "source_name": "Limonene",
+   "source_CAS": "",
+   "CID": "22831540",
+   "pubchem_name": "trans-isolimonene",
+   "pubchem_iupac": "(3S,6S)-3-methyl-6-prop-1-en-2-ylcyclohexene",
+   "cid_note": "source name 'Limonene' is generic; the article's SI Data File S2 sheet A names CID 22831540 'Isolimonene' (CAS garbled)"
+  }
+ ],
+ "cid_crosscheck_summary": {
+  "agree": 218,
+  "partial": 21,
+  "no_source_identifier": 13,
+  "disagree": 4,
+  "no_hit": 1
+ },
+ "ranges": {
+  "physiology_1.responsive": [
+   "False",
+   "True"
+  ],
+  "physiology_2.responsive": [
+   "False",
+   "True"
+  ],
+  "molecules.MolecularWeight": [
+   46.07,
+   294.31
+  ]
+ },
+ "cong_2022a_spot_checks_physiology_1_vs_TableS5_pdf_text": [
+  {
+   "Stimulus": 7410,
+   "Subject": "Olfr205",
+   "pdf_line": "Olfr205 47 (20–106) 45 (19–115) 51 (22–125) 93 (53–165)",
+   "column": "acetophenone",
+   "archive": [
+    47.0,
+    20.0,
+    106.0
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": 638011,
+   "Subject": "hOR51A4",
+   "pdf_line": "hOR51A4 235 (87–823) - -",
+   "column": "citral",
+   "archive": [
+    235.0,
+    87.0,
+    823.0
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": 323,
+   "Subject": "Olfr338",
+   "pdf_line": "Olfr338 995 (50–190) 157 (97–257) 509 (280–1085) 217 (95–528)",
+   "column": "coumarin",
+   "archive": [
+    509.0,
+    280.0,
+    1085.0
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": 7410,
+   "Subject": "hOR5R1",
+   "pdf_line": "hOR5R1 3 (1–137) 12 (3–33) 10 (2–64) 218 (11–4506)",
+   "column": "acetophenone",
+   "archive": [
+    3.0,
+    1.0,
+    137.0
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": 68110,
+   "Subject": "hOR5R1",
+   "pdf_line": "hOR5R1 3 (1–137) 12 (3–33) 10 (2–64) 218 (11–4506)",
+   "column": "4-chromanone",
+   "archive": [
+    218.0,
+    11.0,
+    4506.0
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": 323,
+   "Subject": "Olfr988",
+   "raw_ec50": "-",
+   "ec50_uM": null,
+   "ci": [
+    null,
+    null
+   ],
+   "match": true,
+   "pdf_line": "Olfr988 - ~0.7 mM - - (acetophenone, R-carvone, coumarin, 4-chromanone block)",
+   "column": "coumarin"
+  },
+  {
+   "Stimulus": 68110,
+   "Subject": "Olfr198",
+   "raw_ec50": "-",
+   "ec50_uM": null,
+   "ci": [
+    null,
+    null
+   ],
+   "match": true,
+   "pdf_line": "Olfr198 - ~1 mM - -",
+   "column": "4-chromanone"
+  },
+  {
+   "Stimulus": 323,
+   "Subject": "hOR8B2",
+   "raw_ec50": "-",
+   "ec50_uM": null,
+   "ci": [
+    null,
+    null
+   ],
+   "match": true,
+   "pdf_line": "hOR8B2 - - - 15 (2–101)",
+   "column": "coumarin"
+  },
+  {
+   "Stimulus": 68110,
+   "Subject": "Olfr147",
+   "raw_ec50": "-",
+   "ec50_uM": null,
+   "ci": [
+    null,
+    null
+   ],
+   "match": true,
+   "pdf_line": "Olfr147 - ~0.4 mM 0.6 (0.1–31) -",
+   "column": "4-chromanone"
+  },
+  {
+   "Stimulus": 7410,
+   "Subject": "Olfr198",
+   "raw_ec50": "-",
+   "ec50_uM": null,
+   "ci": [
+    null,
+    null
+   ],
+   "match": true,
+   "pdf_line": "Olfr198 - ~1 mM - -",
+   "column": "acetophenone"
+  }
+ ]
+}

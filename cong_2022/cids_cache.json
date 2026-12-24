@@ -939,7 +939,7 @@
    "cas_candidates": [],
    "cid": 22831540,
    "crosscheck": "disagree",
-   "note": "sheet-C name 'Limonene' is generic; SI3 sheet A names CID 22831540 'Isolimonene' (CAS garbled)",
+   "note": "source name 'Limonene' is generic; the article's SI Data File S2 sheet A names CID 22831540 'Isolimonene' (CAS garbled)",
    "smiles": "CC(=C)C1CCC(=CC1)C",
    "smiles_candidates": [
     22311
@@ -1063,7 +1063,7 @@
    "smiles_candidates": [
     246728
    ],
-   "source_name": "3-Octanone",
+   "source_name": "3-octanone",
    "via": "source_cid"
   },
   "25311": {
