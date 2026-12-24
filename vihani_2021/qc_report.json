@@ -1,0 +1,1238 @@
+{
+ "archive": "vihani_2021",
+ "generated": "2026-12-23",
+ "raw_files": {
+  "raw/Supplementary_table_1_pS6_data.csv": {
+   "sha256": "e1b6150af3bddb721b1e56d351adc06709811affac934827f32b9dbdd64020f0",
+   "size_bytes": 5053814
+  },
+  "raw/cid_odornames.csv": {
+   "sha256": "f383ee158dcc4739f8304971c715da65819ef5feab02996818ccf2be20c68170",
+   "size_bytes": 3497
+  },
+  "raw/filename_cid.csv": {
+   "sha256": "704885730167b3d8396126bc4ac821cb26c1be37c15e79d6f978490a2b5bafbe",
+   "size_bytes": 2217
+  },
+  "raw/olfr_de/pS6_DE_100mM_CPD.csv": {
+   "sha256": "ca3e145a6f3f571bab20617ddbb49b73f095ccf18262531fa59b6e34f4ed7c66",
+   "size_bytes": 179725
+  },
+  "raw/olfr_de/pS6_DE_100p_2m2t.csv": {
+   "sha256": "4d3dc16b10456ded8ffbeaa5e9e501d7e03878ec36cf2f41b1950a9a9db2fd5d",
+   "size_bytes": 188153
+  },
+  "raw/olfr_de/pS6_DE_100p_acetophenone.csv": {
+   "sha256": "8f510eec14a8965e785ef6c45a887c8fe60cb08ccd92459d5e2c4449b5f8f049",
+   "size_bytes": 185992
+  },
+  "raw/olfr_de/pS6_DE_100p_ebFarnesene.csv": {
+   "sha256": "d809bb35179358257d1ccd9bad2f95d1820caa533091caddc229d42e4e67e0eb",
+   "size_bytes": 188852
+  },
+  "raw/olfr_de/pS6_DE_100p_sbt.csv": {
+   "sha256": "8c66d637acdb0a07f87467bae9d1a5d0e7743acf8a3eb1ed3fe60b6aa1e43d35",
+   "size_bytes": 186386
+  },
+  "raw/olfr_de/pS6_DE_100p_tmt.csv": {
+   "sha256": "46fd77faef1bc967925be082dc003c0b828f430cc85091e4abbc854112d31b28",
+   "size_bytes": 187802
+  },
+  "raw/olfr_de/pS6_DE_100uM_MTMT.csv": {
+   "sha256": "9737e446cf0cc0f4de3099008e9c60bbf150dc38419dfdad25b46e282114a095",
+   "size_bytes": 172811
+  },
+  "raw/olfr_de/pS6_DE_10mM_MTMT.csv": {
+   "sha256": "94a6cd2fd04f45c89f33f2c4089679cf25bd1541c4e8852aaacdf1af259654fd",
+   "size_bytes": 185968
+  },
+  "raw/olfr_de/pS6_DE_10p_n2octanol.csv": {
+   "sha256": "2de9ce857804dd99a7c2687f72ecd98f78d1fd1e7707c7dcf9313cf61c715c08",
+   "size_bytes": 181952
+  },
+  "raw/olfr_de/pS6_DE_10p_p2octanol.csv": {
+   "sha256": "596ef0ed59544f1576c80ff473a025dc41bb2f945f9b080c804d1597f7daefee",
+   "size_bytes": 188892
+  },
+  "raw/olfr_de/pS6_DE_10p_tmt.csv": {
+   "sha256": "f4220e68b2af813ea54cd1ec14ec2dfb0ff8a523c77fd9642c4293b6efe7401b",
+   "size_bytes": 188259
+  },
+  "raw/olfr_de/pS6_DE_1M_nMenthol.csv": {
+   "sha256": "7a52d7383a1e55ab9d65a06adc87f8f7dc602d98dd70110dd38e609e38abeb88",
+   "size_bytes": 186909
+  },
+  "raw/olfr_de/pS6_DE_1M_pMenthol.csv": {
+   "sha256": "9b0c5787c174c7d9f7e853d66a5c081e3b9f5cd09a23a6633fcab492bbb06859",
+   "size_bytes": 186763
+  },
+  "raw/olfr_de/pS6_DE_1p_25dmp.csv": {
+   "sha256": "4be9d3573de3ceccb2c0600126315dbe90b54649c1f6bd1fa770d4b608835ee0",
+   "size_bytes": 173410
+  },
+  "raw/olfr_de/pS6_DE_1p_2e3mp.csv": {
+   "sha256": "fe055c8fa0386301a5e21b1b4c8122009f450f6a82f571ca8c0def9dd797642d",
+   "size_bytes": 173605
+  },
+  "raw/olfr_de/pS6_DE_1p_2hac.csv": {
+   "sha256": "cfd5ae0aa649f88ee80b60d5630512e8af932a1215fa2d4aaf950ea175e8553e",
+   "size_bytes": 188731
+  },
+  "raw/olfr_de/pS6_DE_1p_2heptanone.csv": {
+   "sha256": "43bb9dbe3b99fab4431cc38ea5934b841b298793fe343435587396ae2cbe4c7d",
+   "size_bytes": 186944
+  },
+  "raw/olfr_de/pS6_DE_1p_2hexanone.csv": {
+   "sha256": "687db456dd4cc82a678d3962bfef2e832c44366275d8e91f7cb4fa898546367e",
+   "size_bytes": 172643
+  },
+  "raw/olfr_de/pS6_DE_1p_2m2p.csv": {
+   "sha256": "9d21689184c1647acb114a96835afde5c72531a0815b886396d3deac38cfcd2c",
+   "size_bytes": 188387
+  },
+  "raw/olfr_de/pS6_DE_1p_2m2t.csv": {
+   "sha256": "7542d24960f2a88df9698d39b9cbd648f62ec2523c3196564681339a0aaa402e",
+   "size_bytes": 187268
+  },
+  "raw/olfr_de/pS6_DE_1p_2phenylAlcohol.csv": {
+   "sha256": "266ad22243167e3248d3982c9e2abfa19ba72d94bc4f94e247b6f17c1e47312c",
+   "size_bytes": 186466
+  },
+  "raw/olfr_de/pS6_DE_1p_3methyl1butanethiol.csv": {
+   "sha256": "969d22e18fd15b35878ebbce96ca582253920812ac74137fc93808716f577456",
+   "size_bytes": 173188
+  },
+  "raw/olfr_de/pS6_DE_1p_4methylAC.csv": {
+   "sha256": "3ee8feb8caa46e4a60afa14bf3097d03659a2500c837c32a2f8733669080f776",
+   "size_bytes": 180830
+  },
+  "raw/olfr_de/pS6_DE_1p_Benzaldehyde.csv": {
+   "sha256": "703610660f5cda14a7f024b72e2bc2f8e3f562cb1daa670ea4c68468c90df70e",
+   "size_bytes": 172622
+  },
+  "raw/olfr_de/pS6_DE_1p_Octanal.csv": {
+   "sha256": "e3665691d77907fe86be90ff0428d425e9107db36775e9ae0c667b6e2d1c7255",
+   "size_bytes": 186886
+  },
+  "raw/olfr_de/pS6_DE_1p_aPinene.csv": {
+   "sha256": "0f98e6b3a72e7461bbec63cb3e44182ffadfb6922ab9baecc9115180fba935d9",
+   "size_bytes": 174963
+  },
+  "raw/olfr_de/pS6_DE_1p_acetophenone.csv": {
+   "sha256": "869c1165c1071b468be2f04c22a180049d6b89fb8768a6fb7ff0e95a9e31080a",
+   "size_bytes": 188090
+  },
+  "raw/olfr_de/pS6_DE_1p_bCaryophyllene.csv": {
+   "sha256": "89ae930281d571cd69e71ae900bca2136c0fe313733ec6ab2cebf2dfb48edf4a",
+   "size_bytes": 185518
+  },
+  "raw/olfr_de/pS6_DE_1p_bDamascone.csv": {
+   "sha256": "aa979e9853a2b1047424dc2ecee70de1ed50cb32b03489e9d24493ea86c067cd",
+   "size_bytes": 174925
+  },
+  "raw/olfr_de/pS6_DE_1p_bIonone.csv": {
+   "sha256": "73880831088aefaffd5d9d5cabc0ef665461f7ca264595af8d7b31d8324b7a31",
+   "size_bytes": 183965
+  },
+  "raw/olfr_de/pS6_DE_1p_butyricAcid.csv": {
+   "sha256": "0608fe118991d522b91e2d272e2e8bd702e9cf6af3ef07cf95cbe8a15abde533",
+   "size_bytes": 186404
+  },
+  "raw/olfr_de/pS6_DE_1p_citronellol.csv": {
+   "sha256": "1b2abab8ea5bea6c6eb9a63fde3af766146ca0dea614758368d6c1de2faaaf06",
+   "size_bytes": 184353
+  },
+  "raw/olfr_de/pS6_DE_1p_diacetyl.csv": {
+   "sha256": "3b62d17cb629b48c7b87d1893dd8c1c962d96c99c5f849d732e159cc0e75d9f2",
+   "size_bytes": 189057
+  },
+  "raw/olfr_de/pS6_DE_1p_dimethylSulfide.csv": {
+   "sha256": "0491bcb583594b305bfd21c5195e7af49af118de3a8e34b0c0e3a5dc42b0d872",
+   "size_bytes": 171824
+  },
+  "raw/olfr_de/pS6_DE_1p_dimethyltrisulfide.csv": {
+   "sha256": "bffce595a488e04a02f79e795e6f2a630df3b52fca21fdd99e244299a47dcc22",
+   "size_bytes": 173197
+  },
+  "raw/olfr_de/pS6_DE_1p_ethylButyrate.csv": {
+   "sha256": "8115b714e0f3713a3c773ef9de43a6b7f51c3a8e65625c602fec53a272e67686",
+   "size_bytes": 187631
+  },
+  "raw/olfr_de/pS6_DE_1p_ethylTiglate.csv": {
+   "sha256": "ff3d03395a0ce76bd003a7699dd286b144096349aeece2dead3c075c91162205",
+   "size_bytes": 171383
+  },
+  "raw/olfr_de/pS6_DE_1p_geranoil.csv": {
+   "sha256": "6088bb85ed15ae6acdb6c2356ea063fe83d85cc79e5fe6aae03d3f9ea0ee93f7",
+   "size_bytes": 171619
+  },
+  "raw/olfr_de/pS6_DE_1p_guaiacol.csv": {
+   "sha256": "9ac5cb245b41f60a9c1ed55ae1a3dc0ae308723029c4768bf8cfcfcb4802268a",
+   "size_bytes": 188053
+  },
+  "raw/olfr_de/pS6_DE_1p_heptanal.csv": {
+   "sha256": "dbbd997e3be3c9adba656f6c592d7610e1942d828cca45caca9ccb79b7c6b0f9",
+   "size_bytes": 175078
+  },
+  "raw/olfr_de/pS6_DE_1p_heptanoicAcid.csv": {
+   "sha256": "f26b35751f0bd968aa642dc1954580ce359526d5bc4e15f9a25bbfd89e09923e",
+   "size_bytes": 187351
+  },
+  "raw/olfr_de/pS6_DE_1p_hexylTiglate.csv": {
+   "sha256": "187a1806eff85bdcda5cb002a3c0dcd94ddf2671080460a70ddb86802ed21980",
+   "size_bytes": 185930
+  },
+  "raw/olfr_de/pS6_DE_1p_indole.csv": {
+   "sha256": "a1977b3592e5480d1b90825fc1bc235a49b37630571a83d08ef691686cff70ba",
+   "size_bytes": 172667
+  },
+  "raw/olfr_de/pS6_DE_1p_isoamylAcetate.csv": {
+   "sha256": "001768ac00397978e205059969cf7daf6a429bca0467b24c9c1976f6e06d16b4",
+   "size_bytes": 188745
+  },
+  "raw/olfr_de/pS6_DE_1p_isopropylTiglate.csv": {
+   "sha256": "4ed47d1bf17735c022eec5a7425a9ac82fca4851cd8fa01640e5b1ee069480c4",
+   "size_bytes": 173109
+  },
+  "raw/olfr_de/pS6_DE_1p_linalool.csv": {
+   "sha256": "362dce4927bc8e0db5ea85caebfa3f4dc0a14f1beac728d78d8c12fbfe265029",
+   "size_bytes": 183424
+  },
+  "raw/olfr_de/pS6_DE_1p_methylSalicylate.csv": {
+   "sha256": "814c3b20aacb592efd42eade7f67b9a541dcca022e95fe8f798067800a20048e",
+   "size_bytes": 172444
+  },
+  "raw/olfr_de/pS6_DE_1p_nCarvone.csv": {
+   "sha256": "cb82b8a15a7cb82d775c532b90d521fbabab7399dc5081f573a2890894ce00d3",
+   "size_bytes": 172360
+  },
+  "raw/olfr_de/pS6_DE_1p_nDihydrocarveol.csv": {
+   "sha256": "20f4470d225f83c30c7563534c6d6cba4b0ab55a2b098b779155a59c1046bc27",
+   "size_bytes": 187711
+  },
+  "raw/olfr_de/pS6_DE_1p_ntmt.csv": {
+   "sha256": "bbeb41ff397f9fa7e195288205de178f9867fc099a1f3292318c4cc95f3cce7d",
+   "size_bytes": 174016
+  },
+  "raw/olfr_de/pS6_DE_1p_pCarvone.csv": {
+   "sha256": "24612f924207393f38a0f2b4b1aef64077103a8bc7a0059f43418dc0f7042783",
+   "size_bytes": 180805
+  },
+  "raw/olfr_de/pS6_DE_1p_pDihydrocarveol.csv": {
+   "sha256": "09d2fb6bc6eec561f73469196e4d68d93e90930d8c994877bfa866744649ad6d",
+   "size_bytes": 171429
+  },
+  "raw/olfr_de/pS6_DE_1p_pLimonene.csv": {
+   "sha256": "badd7eb09361f0afb16d784c5312a9208dbf5de0485b5f353089d7fa45691b35",
+   "size_bytes": 171691
+  },
+  "raw/olfr_de/pS6_DE_1p_paraCresol.csv": {
+   "sha256": "bd6fc4d49bbb1bfb96c05c62151764b35365f11314a298670aeb875bdcea3c11",
+   "size_bytes": 188731
+  },
+  "raw/olfr_de/pS6_DE_1p_propionicAcid.csv": {
+   "sha256": "1345c9f49f7c87721b1c67eb0f6150baf7b0f4b74c8f28823faf410b1381e7fe",
+   "size_bytes": 171684
+  },
+  "raw/olfr_de/pS6_DE_1p_pyridine.csv": {
+   "sha256": "3927f5a949f86b4cda8425e70e6696ca21ead80b3e316d98258e6f3101e2f14e",
+   "size_bytes": 182963
+  },
+  "raw/olfr_de/pS6_DE_1p_sbt.csv": {
+   "sha256": "867347dbd6efce02d3a1cb42dc1604971ef4c4cea2c051ed00c6baedd6257242",
+   "size_bytes": 184410
+  },
+  "raw/olfr_de/pS6_DE_1p_tbm.csv": {
+   "sha256": "d2fb88dd0e0d4d7dda6a1701631ee56b3818cf9af3be5e94b1722ed2198151b1",
+   "size_bytes": 187839
+  },
+  "raw/olfr_de/pS6_DE_1p_tmt.csv": {
+   "sha256": "8a5c6cea72aedbf70d5701940d1a2c636ca95a7d07d7a9f8137bbd6f3764329b",
+   "size_bytes": 173483
+  },
+  "raw/olfr_de/pS6_DE_1p_transCinnamaldehyde.csv": {
+   "sha256": "739151245d1a830292646c382b6acf3c77d4bcde7990482749e2ce16da1ca55c",
+   "size_bytes": 189058
+  },
+  "raw/olfr_de/pS6_DE_3mM_androstenone.csv": {
+   "sha256": "0d3b0e744d55149825f3428104b4e6861b11434b98e56b1d07d1951227dfa893",
+   "size_bytes": 188008
+  },
+  "raw/olfr_de/pS6_DE_77p_dhb.csv": {
+   "sha256": "d715319b965d75892a5c8b1879a68e44748c426b98abca7dd782c169137f17dd",
+   "size_bytes": 189087
+  },
+  "raw/olfr_de/pS6_DE_p01_acetophenone.csv": {
+   "sha256": "7a13aafec7e0b0f23a03ee863c9be88963d0c2bb9962de2ba0bcacbd3325a053",
+   "size_bytes": 187306
+  },
+  "raw/olfr_de/pS6_DE_p01_anisaldehyde.csv": {
+   "sha256": "edd5b7408ccf812edc2221de6e5be1075e144e8d124a4a192b907d9fc09ef8c3",
+   "size_bytes": 174218
+  },
+  "raw/olfr_de/pS6_DE_p01_citral.csv": {
+   "sha256": "4cc073d18584d90312599fbb20bd0622cc59f7c1f1a141bfa48b8d3e0be3d77a",
+   "size_bytes": 173736
+  },
+  "raw/olfr_de/pS6_DE_p01_cyclopentanethiol.csv": {
+   "sha256": "02f22df42804a830c2c2b7077551fd7a05f470f44e73ec1ac2c3cda8760490f1",
+   "size_bytes": 184983
+  },
+  "raw/olfr_de/pS6_DE_p01_e2butene1thiol.csv": {
+   "sha256": "c0c4487793f4d0464f7517d01091d167ef634f311b2010641ab664e023227600",
+   "size_bytes": 186915
+  },
+  "raw/olfr_de/pS6_DE_p01_sbt.csv": {
+   "sha256": "9f927857da0fcffb7c3ca9ca8b9affcb8fae15f52b605fa2d0c2052fedd084e0",
+   "size_bytes": 178855
+  },
+  "raw/olfr_de/pS6_DE_p01_tmt.csv": {
+   "sha256": "6e0490050ea66e1c11d6a37bf351547771ee607659560233abd6d9d73e8de0d5",
+   "size_bytes": 172545
+  },
+  "raw/olfr_de/pS6_DE_p1_acetophenone.csv": {
+   "sha256": "f80ccbafb54ec7d74346d7159ffea576ecc768e5bf9cbc66d36336f2dfd3cdce",
+   "size_bytes": 176157
+  },
+  "raw/olfr_de/pS6_DE_p1_isovalericAcid.csv": {
+   "sha256": "249b8c4845e6a55ad171ea74f030eb05ba123880688ec31b89affa2cd8a02d42",
+   "size_bytes": 188372
+  },
+  "raw/olfr_de/pS6_DE_p1_tmt.csv": {
+   "sha256": "2c768e223f7afc1c611e909135318c5d1ffabd20ef1ac1a555bd6d4401183aa2",
+   "size_bytes": 172718
+  },
+  "raw/repo_README.md": {
+   "sha256": "f266b3f121fb4d200b3444acde0b3be711a255e1154677a2e90189d5456dd147",
+   "size_bytes": 1240
+  },
+  "LICENSE": {
+   "sha256": "1d1acba047307a0677bb3d6e5254b1ff8ac515717e34d32f34311ca26b61c589",
+   "size_bytes": 1082
+  }
+ },
+ "processed_sha256": {
+  "molecules.csv": "c5b7cabf2726f88cc21edc1186fc4565e319890bb0d370b3fd69616185132a55",
+  "stimuli.csv": "6b16add40874f8938938569ba250e04d676b686228c6d1b4f27a03a97ed8c584",
+  "subjects.csv": "51995511d5fb7006022e8b4f1721313e4a6216ba824827b01abf1c64e8b849a3",
+  "physiology_1.csv": "1358a6181b1605efc40f2601f9a36326fc99cc502f7495507200172d3e08e334",
+  "physiology_2.csv": "3e0bcc979c81cb2cb1d613b2770c8c1c423e765ae95bc502eeb48c4c83f3b259"
+ },
+ "counts": {
+  "stimuli": {
+   "archive": 72,
+   "source": "72 olfr_de files / 72 (concentration, odor) groups in Supp. Table 1",
+   "match": true
+  },
+  "molecules": {
+   "archive": 61,
+   "source_unique_cids_supp_table_1": 61,
+   "match": true
+  },
+  "subjects": {
+   "archive": 1102,
+   "source_unique_Olfr_supp_table_1": 1102,
+   "match": true
+  },
+  "physiology_1_rows": {
+   "archive": 79344,
+   "source_supp_table_1_rows": 79344,
+   "match": true
+  },
+  "physiology_2_rows": {
+   "archive": 476064,
+   "expected": 476064,
+   "match": true
+  },
+  "unresolved_stimuli": 0,
+  "responsive_pairs_FDR_lt_0.05_logFC_gt_0": 1406,
+  "ORs_with_any_response_FDR_lt_0.05_logFC_gt_0": 555,
+  "paper_claim": "Abstract (Europe PMC PPR437056): 'Identified ligands for > 500 mouse ORs'",
+  "paper_claim_consistent": true
+ },
+ "ranges": {
+  "log2FC": [
+   -7.10695198348357,
+   7.18382706486819
+  ],
+  "log2CPM": [
+   -4.34340833162356,
+   7.55534317695933
+  ],
+  "LR": [
+   -3.87820822567164e-07,
+   334.658788523329
+  ],
+  "PValue": [
+   9.29219226816113e-75,
+   1.0
+  ],
+  "FDR": [
+   1.02399958795136e-71,
+   1.0
+  ],
+  "read_count": [
+   0,
+   8911
+  ]
+ },
+ "range_checks": {
+  "PValue_in_0_1": true,
+  "FDR_in_0_1": true,
+  "FDR_ge_PValue": true,
+  "LR_ge_0": false,
+  "LR_negative_rows": 6,
+  "LR_min_negative_ge_minus_1e-6": true,
+  "LR_note": "edgeR glmLRT returns tiny negative LR values (|LR|<1e-6, PValue 1) from floating-point error; kept exactly as in the source",
+  "read_count_nonneg_int": true,
+  "no_missing_values": true
+ },
+ "spot_checks": [
+  {
+   "table": "physiology_1",
+   "Stimulus": "p01_cyclopentanethiol",
+   "Subject": "Olfr1442",
+   "archive_log2FC": -0.255434954162125,
+   "raw_logFC": "-0.255434954162125",
+   "archive_FDR": 0.796489485208691,
+   "raw_FDR": "0.796489485208691",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "3mM_androstenone",
+   "Subject": "Olfr1513",
+   "archive_log2FC": -0.560778025869229,
+   "raw_logFC": "-0.560778025869229",
+   "archive_FDR": 0.626766976852095,
+   "raw_FDR": "0.626766976852095",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "10p_n2octanol",
+   "Subject": "Olfr119",
+   "archive_log2FC": 0.67182626766784,
+   "raw_logFC": "0.67182626766784",
+   "archive_FDR": 0.662203289113526,
+   "raw_FDR": "0.662203289113526",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "p01_e2butene1thiol",
+   "Subject": "Olfr1230",
+   "archive_log2FC": 1.23015858776798,
+   "raw_logFC": "1.23015858776798",
+   "archive_FDR": 0.945814892923447,
+   "raw_FDR": "0.945814892923447",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "1M_pMenthol",
+   "Subject": "Olfr1364",
+   "archive_log2FC": 0.0922255547851073,
+   "raw_logFC": "0.0922255547851073",
+   "archive_FDR": 0.92735865771187,
+   "raw_FDR": "0.92735865771187",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "1M_pMenthol",
+   "Subject": "Olfr1098",
+   "archive_log2FC": -0.131285878188466,
+   "raw_logFC": "-0.131285878188466",
+   "archive_FDR": 0.958054896520502,
+   "raw_FDR": "0.958054896520502",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "1p_25dmp",
+   "Subject": "Olfr985",
+   "archive_log2FC": 1.28562312045057,
+   "raw_logFC": "1.28562312045057",
+   "archive_FDR": 0.765663509816675,
+   "raw_FDR": "0.765663509816675",
+   "match": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "1p_2m2t",
+   "Subject": "Olfr846",
+   "archive_log2FC": -0.262868458926824,
+   "raw_logFC": "-0.262868458926824",
+   "archive_FDR": 0.977258102418653,
+   "raw_FDR": "0.977258102418653",
+   "match": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "1p_isoamylAcetate",
+   "Subject": "Olfr788",
+   "source_column": "ST3",
+   "archive": 200,
+   "raw": "200",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "1p_pDihydrocarveol",
+   "Subject": "Olfr467",
+   "source_column": "ST1",
+   "archive": 17,
+   "raw": "17",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "1p_3methyl1butanethiol",
+   "Subject": "Olfr618",
+   "source_column": "No2",
+   "archive": 13,
+   "raw": "13",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "1p_heptanoicAcid",
+   "Subject": "Olfr589",
+   "source_column": "ST3",
+   "archive": 1,
+   "raw": "1",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "100p_acetophenone",
+   "Subject": "Olfr125",
+   "source_column": "ST1",
+   "archive": 69,
+   "raw": "69",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "1p_sbt",
+   "Subject": "Olfr1182",
+   "source_column": "No3",
+   "archive": 7,
+   "raw": "7",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "1p_bCaryophyllene",
+   "Subject": "Olfr1028",
+   "source_column": "ST2",
+   "archive": 0,
+   "raw": "0",
+   "match": "True"
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "100p_ebFarnesene",
+   "Subject": "Olfr478",
+   "source_column": "No1",
+   "archive": 14,
+   "raw": "14",
+   "match": "True"
+  },
+  {
+   "table": "physiology_1 vs Supp. Table 1",
+   "Stimulus": "10p_p2octanol",
+   "Subject": "Olfr213",
+   "supp_table_logFC": 3.39799291814641,
+   "archive_log2FC": 3.39799291814641,
+   "supp_table_FDR": 1.02399958795136e-71,
+   "archive_FDR": 1.02399958795136e-71,
+   "match": "True"
+  },
+  {
+   "table": "physiology_1 vs Supp. Table 1",
+   "Stimulus": "1p_tbm",
+   "Subject": "Olfr328",
+   "supp_table_logFC": 3.12746482513569,
+   "archive_log2FC": 3.12746482513569,
+   "supp_table_FDR": 3.26607373358348e-69,
+   "archive_FDR": 3.26607373358348e-69,
+   "match": "True"
+  },
+  {
+   "table": "physiology_1 vs Supp. Table 1",
+   "Stimulus": "1p_2phenylAlcohol",
+   "Subject": "Olfr749",
+   "supp_table_logFC": 2.54486400339305,
+   "archive_log2FC": 2.54486400339305,
+   "supp_table_FDR": 6.67662413490399e-65,
+   "archive_FDR": 6.67662413490399e-65,
+   "match": "True"
+  },
+  {
+   "table": "physiology_1 vs Supp. Table 1",
+   "Stimulus": "p01_cyclopentanethiol",
+   "Subject": "Olfr224",
+   "supp_table_logFC": 3.45273781297578,
+   "archive_log2FC": 3.45273781297578,
+   "supp_table_FDR": 7.72547850426344e-61,
+   "archive_FDR": 7.72547850426344e-61,
+   "match": "True"
+  },
+  {
+   "table": "physiology_1 vs Supp. Table 1",
+   "Stimulus": "1p_pyridine",
+   "Subject": "Olfr376",
+   "supp_table_logFC": 3.43292441971164,
+   "archive_log2FC": 3.43292441971164,
+   "supp_table_FDR": 8.43096673789848e-59,
+   "archive_FDR": 8.43096673789848e-59,
+   "match": "True"
+  },
+  {
+   "table": "stimuli",
+   "Stimulus": "1p_2m2t",
+   "CID": 16867,
+   "source_file": "olfr_de/pS6_DE_1p_2m2t.csv",
+   "concentration_pct": 1.0,
+   "concentration_M": NaN,
+   "source_cid": 16867,
+   "match": true
+  },
+  {
+   "table": "stimuli",
+   "Stimulus": "1p_pyridine",
+   "CID": 1049,
+   "source_file": "olfr_de/pS6_DE_1p_pyridine.csv",
+   "concentration_pct": 1.0,
+   "concentration_M": NaN,
+   "source_cid": 1049,
+   "match": true
+  },
+  {
+   "table": "stimuli",
+   "Stimulus": "10p_tmt",
+   "CID": 263626,
+   "source_file": "olfr_de/pS6_DE_10p_tmt.csv",
+   "concentration_pct": 10.0,
+   "concentration_M": NaN,
+   "source_cid": 263626,
+   "match": true
+  },
+  {
+   "table": "stimuli",
+   "Stimulus": "p01_tmt",
+   "CID": 263626,
+   "source_file": "olfr_de/pS6_DE_p01_tmt.csv",
+   "concentration_pct": 0.01,
+   "concentration_M": NaN,
+   "source_cid": 263626,
+   "match": true
+  },
+  {
+   "table": "stimuli",
+   "Stimulus": "1p_paraCresol",
+   "CID": 2879,
+   "source_file": "olfr_de/pS6_DE_1p_paraCresol.csv",
+   "concentration_pct": 1.0,
+   "concentration_M": NaN,
+   "source_cid": 2879,
+   "match": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr1118",
+   "archive_accession": "ENSMUSG00000083706",
+   "raw_ensembl_gene_id": "ENSMUSG00000083706",
+   "match": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr713",
+   "archive_accession": "ENSMUSG00000073898",
+   "raw_ensembl_gene_id": "ENSMUSG00000073898",
+   "match": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr1056",
+   "archive_accession": "ENSMUSG00000075188",
+   "raw_ensembl_gene_id": "ENSMUSG00000075188",
+   "match": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr633",
+   "archive_accession": "ENSMUSG00000073937",
+   "raw_ensembl_gene_id": "ENSMUSG00000073937",
+   "match": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr1106",
+   "archive_accession": "ENSMUSG00000075164",
+   "raw_ensembl_gene_id": "ENSMUSG00000075164",
+   "match": true
+  }
+ ],
+ "spot_checks_all_match": true,
+ "cid_checks": [
+  {
+   "CID": 240,
+   "source_labels": [
+    "Benzaldehyde"
+   ],
+   "source_name": "Benzaldehyde",
+   "pubchem_name": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O"
+  },
+  {
+   "CID": 264,
+   "source_labels": [
+    "butyricAcid"
+   ],
+   "source_name": "Butyric acid",
+   "pubchem_name": "butyric acid",
+   "IsomericSMILES": "CCCC(=O)O"
+  },
+  {
+   "CID": 454,
+   "source_labels": [
+    "Octanal"
+   ],
+   "source_name": "Octanal",
+   "pubchem_name": "octanal",
+   "IsomericSMILES": "CCCCCCCC=O"
+  },
+  {
+   "CID": 460,
+   "source_labels": [
+    "guaiacol"
+   ],
+   "source_name": "Guaiacol",
+   "pubchem_name": "guaiacol",
+   "IsomericSMILES": "COC1=CC=CC=C1O"
+  },
+  {
+   "CID": 650,
+   "source_labels": [
+    "diacetyl"
+   ],
+   "source_name": "Diacetyl",
+   "pubchem_name": "2,3-butanedione",
+   "IsomericSMILES": "CC(=O)C(=O)C"
+  },
+  {
+   "CID": 798,
+   "source_labels": [
+    "indole"
+   ],
+   "source_name": null,
+   "pubchem_name": "indole",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=CN2"
+  },
+  {
+   "CID": 1032,
+   "source_labels": [
+    "propionicAcid"
+   ],
+   "source_name": null,
+   "pubchem_name": "propionic acid",
+   "IsomericSMILES": "CCC(=O)O"
+  },
+  {
+   "CID": 1049,
+   "source_labels": [
+    "pyridine"
+   ],
+   "source_name": "Pyridine",
+   "pubchem_name": "pyridine",
+   "IsomericSMILES": "C1=CC=NC=C1"
+  },
+  {
+   "CID": 1068,
+   "source_labels": [
+    "dimethylSulfide"
+   ],
+   "source_name": null,
+   "pubchem_name": "dimethyl sulfide",
+   "IsomericSMILES": "CSC"
+  },
+  {
+   "CID": 2879,
+   "source_labels": [
+    "paraCresol"
+   ],
+   "source_name": "p-Cresol",
+   "pubchem_name": "p-cresol",
+   "IsomericSMILES": "CC1=CC=C(C=C1)O"
+  },
+  {
+   "CID": 4133,
+   "source_labels": [
+    "methylSalicylate"
+   ],
+   "source_name": "Methyl salicylate",
+   "pubchem_name": "methyl salicylate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O"
+  },
+  {
+   "CID": 6054,
+   "source_labels": [
+    "2phenylAlcohol"
+   ],
+   "source_name": "2-Phenylethanol",
+   "pubchem_name": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO"
+  },
+  {
+   "CID": 6387,
+   "source_labels": [
+    "tbm"
+   ],
+   "source_name": "2-Methyl-2-propanethiol",
+   "pubchem_name": "2-methyl-2-propanethiol",
+   "IsomericSMILES": "CC(C)(C)S"
+  },
+  {
+   "CID": 6549,
+   "source_labels": [
+    "linalool"
+   ],
+   "source_name": "Linalool",
+   "pubchem_name": "linalool",
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C"
+  },
+  {
+   "CID": 6654,
+   "source_labels": [
+    "aPinene"
+   ],
+   "source_name": "α-Pinene",
+   "pubchem_name": "alpha-pinene",
+   "IsomericSMILES": "CC1=CCC2CC1C2(C)C"
+  },
+  {
+   "CID": 7410,
+   "source_labels": [
+    "acetophenone"
+   ],
+   "source_name": "Acetophenone",
+   "pubchem_name": "acetophenone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1"
+  },
+  {
+   "CID": 7762,
+   "source_labels": [
+    "ethylButyrate"
+   ],
+   "source_name": "Ethyl butyrate",
+   "pubchem_name": "ethyl butyrate",
+   "IsomericSMILES": "CCCC(=O)OCC"
+  },
+  {
+   "CID": 8051,
+   "source_labels": [
+    "2heptanone"
+   ],
+   "source_name": "2-Heptanone",
+   "pubchem_name": "2-heptanone",
+   "IsomericSMILES": "CCCCCC(=O)C"
+  },
+  {
+   "CID": 8094,
+   "source_labels": [
+    "heptanoicAcid"
+   ],
+   "source_name": "Heptanoic acid",
+   "pubchem_name": "heptanoic acid",
+   "IsomericSMILES": "CCCCCCC(=O)O"
+  },
+  {
+   "CID": 8130,
+   "source_labels": [
+    "heptanal"
+   ],
+   "source_name": "Heptanal",
+   "pubchem_name": "heptanal",
+   "IsomericSMILES": "CCCCCCC=O"
+  },
+  {
+   "CID": 8375,
+   "source_labels": [
+    "2hac"
+   ],
+   "source_name": null,
+   "pubchem_name": "2'-hydroxyacetophenone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1O"
+  },
+  {
+   "CID": 8500,
+   "source_labels": [
+    "4methylAC"
+   ],
+   "source_name": "4-Methylacetophenone",
+   "pubchem_name": "4'-methylacetophenone",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C(=O)C"
+  },
+  {
+   "CID": 8842,
+   "source_labels": [
+    "citronellol"
+   ],
+   "source_name": "Citronellol",
+   "pubchem_name": "citronellol",
+   "IsomericSMILES": "CC(CCC=C(C)C)CCO"
+  },
+  {
+   "CID": 10409,
+   "source_labels": [
+    "CPD"
+   ],
+   "source_name": "Cyclopentadecanone",
+   "pubchem_name": "cyclopentadecanone",
+   "IsomericSMILES": "C1CCCCCCCC(=O)CCCCCC1"
+  },
+  {
+   "CID": 10430,
+   "source_labels": [
+    "isovalericAcid"
+   ],
+   "source_name": "Isovaleric acid",
+   "pubchem_name": "isovaleric acid",
+   "IsomericSMILES": "CC(C)CC(=O)O"
+  },
+  {
+   "CID": 10925,
+   "source_labels": [
+    "3methyl1butanethiol"
+   ],
+   "source_name": "3-Methyl-1-butanethiol",
+   "pubchem_name": "3-methyl-1-butanethiol",
+   "IsomericSMILES": "CC(C)CCS"
+  },
+  {
+   "CID": 11583,
+   "source_labels": [
+    "2hexanone"
+   ],
+   "source_name": "2-Hexanone",
+   "pubchem_name": "2-hexanone",
+   "IsomericSMILES": "CCCCC(=O)C"
+  },
+  {
+   "CID": 15510,
+   "source_labels": [
+    "cyclopentanethiol"
+   ],
+   "source_name": "Cyclopentanethiol",
+   "pubchem_name": "cyclopentanethiol",
+   "IsomericSMILES": "C1CCC(C1)S"
+  },
+  {
+   "CID": 16666,
+   "source_labels": [
+    "nMenthol"
+   ],
+   "source_name": "(-)-Menthol",
+   "pubchem_name": "l-menthol",
+   "IsomericSMILES": "C[C@@H]1CC[C@H]([C@@H](C1)O)C(C)C"
+  },
+  {
+   "CID": 16724,
+   "source_labels": [
+    "pCarvone"
+   ],
+   "source_name": "(+)-Carvone",
+   "pubchem_name": "d-carvone",
+   "IsomericSMILES": "CC1=CC[C@@H](CC1=O)C(=C)C"
+  },
+  {
+   "CID": 16867,
+   "source_labels": [
+    "2m2t"
+   ],
+   "source_name": "2M2T",
+   "pubchem_name": "2-methyl-2-thiazoline",
+   "IsomericSMILES": "CC1=NCCS1"
+  },
+  {
+   "CID": 19310,
+   "source_labels": [
+    "dimethyltrisulfide"
+   ],
+   "source_name": "Dimethyl trisulfide",
+   "pubchem_name": "dimethyl trisulfide",
+   "IsomericSMILES": "CSSSC"
+  },
+  {
+   "CID": 27457,
+   "source_labels": [
+    "2e3mp"
+   ],
+   "source_name": "2-Ethyl-3-methylpyrazine",
+   "pubchem_name": "2-ethyl-3-methylpyrazine",
+   "IsomericSMILES": "CCC1=NC=CN=C1C"
+  },
+  {
+   "CID": 31244,
+   "source_labels": [
+    "anisaldehyde"
+   ],
+   "source_name": "Anisaldehyde",
+   "pubchem_name": "4-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C=O"
+  },
+  {
+   "CID": 31252,
+   "source_labels": [
+    "25dmp"
+   ],
+   "source_name": "2,5-Dimethylpyrazine",
+   "pubchem_name": "2,5-dimethylpyrazine",
+   "IsomericSMILES": "CC1=CN=C(C=N1)C"
+  },
+  {
+   "CID": 31276,
+   "source_labels": [
+    "isoamylAcetate"
+   ],
+   "source_name": "Isoamyl acetate",
+   "pubchem_name": "isoamyl acetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C"
+  },
+  {
+   "CID": 32052,
+   "source_labels": [
+    "bDamascone"
+   ],
+   "source_name": "β-Damascone",
+   "pubchem_name": "1-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2-buten-1-one",
+   "IsomericSMILES": "CC=CC(=O)C1=C(CCCC1(C)C)C"
+  },
+  {
+   "CID": 61653,
+   "source_labels": [
+    "ntmt"
+   ],
+   "source_name": "nTMT",
+   "pubchem_name": "2,4,5-trimethylthiazole",
+   "IsomericSMILES": "CC1=C(SC(=N1)C)C"
+  },
+  {
+   "CID": 80080,
+   "source_labels": [
+    "n2octanol"
+   ],
+   "source_name": "(-)-2-Octanol",
+   "pubchem_name": "(r)-2-octanol",
+   "IsomericSMILES": "CCCCCC[C@@H](C)O"
+  },
+  {
+   "CID": 89755,
+   "source_labels": [
+    "pDihydrocarveol"
+   ],
+   "source_name": null,
+   "pubchem_name": "cyclohexanol, 2-methyl-5-(1-methylethenyl)-, (1.alpha.,2.beta.,5.alpha.)-",
+   "IsomericSMILES": "C[C@H]1CC[C@@H](C[C@@H]1O)C(=C)C"
+  },
+  {
+   "CID": 122370,
+   "source_labels": [
+    "MTMT"
+   ],
+   "source_name": "(Methylthio)methanethiol",
+   "pubchem_name": "(methylthio)methanethiol",
+   "IsomericSMILES": "CSCS"
+  },
+  {
+   "CID": 162148,
+   "source_labels": [
+    "sbt"
+   ],
+   "source_name": "SBT",
+   "pubchem_name": "2-(sec-butyl)-4,5-dihydrothiazole",
+   "IsomericSMILES": "CCC(C)C1=NCCS1"
+  },
+  {
+   "CID": 165675,
+   "source_labels": [
+    "pMenthol"
+   ],
+   "source_name": "(+)-Menthol",
+   "pubchem_name": "(+)-menthol",
+   "IsomericSMILES": "C[C@H]1CC[C@@H]([C@H](C1)O)C(C)C"
+  },
+  {
+   "CID": 263626,
+   "source_labels": [
+    "tmt"
+   ],
+   "source_name": "TMT",
+   "pubchem_name": "2,5-dihydro-2,4,5-trimethylthiazoline",
+   "IsomericSMILES": "CC1C(SC(=N1)C)C"
+  },
+  {
+   "CID": 439570,
+   "source_labels": [
+    "nCarvone"
+   ],
+   "source_name": "(-)-Carvone",
+   "pubchem_name": "(-)-carvone",
+   "IsomericSMILES": "CC1=CC[C@H](CC1=O)C(=C)C"
+  },
+  {
+   "CID": 440917,
+   "source_labels": [
+    "pLimonene"
+   ],
+   "source_name": "(+)-Limonene",
+   "pubchem_name": "d-limonene",
+   "IsomericSMILES": "CC1=CC[C@@H](CC1)C(=C)C"
+  },
+  {
+   "CID": 443163,
+   "source_labels": [
+    "nDihydrocarveol"
+   ],
+   "source_name": null,
+   "pubchem_name": "cyclohexanol, 2-methyl-5-(1-methylethenyl)-, (1r,2r,5r)-rel-",
+   "IsomericSMILES": "C[C@@H]1CC[C@H](C[C@H]1O)C(=C)C"
+  },
+  {
+   "CID": 536095,
+   "source_labels": [
+    "dhb"
+   ],
+   "source_name": "DHB",
+   "pubchem_name": "3,4-dehydrobrevicomin",
+   "IsomericSMILES": "CCC1C2CC=CC(O2)(O1)C"
+  },
+  {
+   "CID": 637511,
+   "source_labels": [
+    "transCinnamaldehyde"
+   ],
+   "source_name": "Trans-cinnamaldehyde",
+   "pubchem_name": "cinnamaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/C=O"
+  },
+  {
+   "CID": 637523,
+   "source_labels": [
+    "hexylTiglate"
+   ],
+   "source_name": "Hexyl tiglate",
+   "pubchem_name": "hexyl tiglate",
+   "IsomericSMILES": "CCCCCCOC(=O)/C(=C/C)/C"
+  },
+  {
+   "CID": 637566,
+   "source_labels": [
+    "geranoil"
+   ],
+   "source_name": null,
+   "pubchem_name": "geraniol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C"
+  },
+  {
+   "CID": 638011,
+   "source_labels": [
+    "citral"
+   ],
+   "source_name": "Citral",
+   "pubchem_name": "citral",
+   "IsomericSMILES": "CC(=CCC/C(=C/C=O)/C)C"
+  },
+  {
+   "CID": 638014,
+   "source_labels": [
+    "bIonone"
+   ],
+   "source_name": "β-Ionone",
+   "pubchem_name": "beta-ionone",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C"
+  },
+  {
+   "CID": 2723888,
+   "source_labels": [
+    "p2octanol"
+   ],
+   "source_name": "(+)-2-Octanol",
+   "pubchem_name": "2-octanol, (2s)-",
+   "IsomericSMILES": "CCCCCC[C@H](C)O"
+  },
+  {
+   "CID": 5281163,
+   "source_labels": [
+    "ethylTiglate"
+   ],
+   "source_name": "Ethyl tiglate",
+   "pubchem_name": "ethyl tiglate",
+   "IsomericSMILES": "CCOC(=O)/C(=C/C)/C"
+  },
+  {
+   "CID": 5281515,
+   "source_labels": [
+    "bCaryophyllene"
+   ],
+   "source_name": null,
+   "pubchem_name": "beta-caryophyllene",
+   "IsomericSMILES": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C"
+  },
+  {
+   "CID": 5281517,
+   "source_labels": [
+    "ebFarnesene"
+   ],
+   "source_name": "(E)-β-farnesene",
+   "pubchem_name": "trans-beta-farnesene",
+   "IsomericSMILES": "CC(=CCC/C(=C/CCC(=C)C=C)/C)C"
+  },
+  {
+   "CID": 5319754,
+   "source_labels": [
+    "2m2p"
+   ],
+   "source_name": "2-Methyl-2-pentenal",
+   "pubchem_name": "(e)-2-methyl-2-pentenal",
+   "IsomericSMILES": "CC/C=C(\\C)/C=O"
+  },
+  {
+   "CID": 5367745,
+   "source_labels": [
+    "isopropylTiglate"
+   ],
+   "source_name": "Isopropyl tiglate",
+   "pubchem_name": "isopropyl tiglate",
+   "IsomericSMILES": "C/C=C(\\C)/C(=O)OC(C)C"
+  },
+  {
+   "CID": 6433451,
+   "source_labels": [
+    "e2butene1thiol"
+   ],
+   "source_name": "2-Butene-1-thiol",
+   "pubchem_name": "(e)-2-butene-1-thiol",
+   "IsomericSMILES": "C/C=C/CS"
+  },
+  {
+   "CID": 6852393,
+   "source_labels": [
+    "androstenone"
+   ],
+   "source_name": null,
+   "pubchem_name": "androstenone",
+   "IsomericSMILES": "C[C@]12CC[C@H]3[C@H]([C@@H]1CC=C2)CC[C@@H]4[C@@]3(CCC(=O)C4)C"
+  }
+ ],
+ "cid_review": "All 61 source CIDs reviewed by name and structure against the source labels: all consistent. Stereo: (-)-/(+)-carvone -> 439570 (R) / 16724 (S); (-)-/(+)-menthol -> 16666 / 165675; (-)-/(+)-2-octanol -> 80080 (R) / 2723888 (S); (+)-limonene -> 440917 (R). n/p-dihydrocarveol -> 443163 / 89755, PubChem records with relative stereochemistry only (source CIDs kept as given). Citral -> 638011 (PubChem 'citral', E isomer geranial); TMT 263626 and DHB 536095 (3,4-dehydrobrevicomin) without defined stereocentres, as given by the source.",
+ "determinism": "main.py run twice from a clean state (processed CSVs deleted): byte-identical sha256 for all 5 outputs.",
+ "overlap": {
+  "M2OR_20230428_rows_with_doi_or_author": 0,
+  "DoOR": "not present",
+  "hu_2020": "acetophenone 0.01/0.1/1/100% and TMT 0.01/0.1/1/100% conditions match Hu et al. 2020 Extended Data 2-2..2-9 samples (per-sample read-count r=0.985-0.992, ~8% higher here; logFC r=0.85-0.92): same experiments, re-quantified."
+ }
+}

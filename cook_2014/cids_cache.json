@@ -1,0 +1,23 @@
+{
+ "lookups": {
+  "n-butanol": {
+   "candidates": [
+    263
+   ],
+   "cid": 263,
+   "note": "",
+   "via": "name"
+  }
+ },
+ "properties": {
+  "263": {
+   "CID": 263,
+   "IUPACName": "butan-1-ol",
+   "IsomericSMILES": "CCCCO",
+   "MolecularWeight": 74.12,
+   "name": "1-butanol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

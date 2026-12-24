@@ -1,0 +1,32 @@
+{
+ "candidate_properties": {
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  }
+ },
+ "lookups": {
+  "phenylethyl alcohol": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "note": "",
+   "via": "name"
+  }
+ },
+ "properties": {
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

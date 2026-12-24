@@ -1,0 +1,332 @@
+{
+ "archive": "jaen_2024",
+ "date": "2026-12-23",
+ "counts": {
+  "stimuli": 9,
+  "stimuli_paper": 9,
+  "subjects_monell": 1163,
+  "subjects_monell_paper": 1163,
+  "subjects_nih": 845,
+  "subjects_nih_paper": "845 (546 aged 40-64 + 299 aged 65-85, Table 2)",
+  "rows_behavior_1": 10467,
+  "rows_behavior_2": 7605,
+  "table2_group_n_archive": {
+   "self_40_64": 597,
+   "self_65_85": 564,
+   "tester_40_64": 546,
+   "tester_65_85": 299
+  },
+  "table2_group_n_paper": {
+   "self_40_64": 597,
+   "self_65_85": 564,
+   "tester_40_64": 546,
+   "tester_65_85": 299
+  },
+  "monell_sex_archive": {
+   "Female": 876,
+   "Male": 287
+  },
+  "monell_sex_paper_table1": {
+   "Female": 876,
+   "Male": 287
+  }
+ },
+ "paper_table2_percent_correct": {
+  "lemon": {
+   "paper_self_40_64": 86.1,
+   "archive_self_40_64": 86.1,
+   "paper_tester_40_64": 95.2,
+   "archive_tester_40_64": 95.2,
+   "paper_self_65_85": 76.4,
+   "archive_self_65_85": 76.4,
+   "paper_tester_65_85": 87.0,
+   "archive_tester_65_85": 87.0
+  },
+  "play_doh": {
+   "paper_self_40_64": 84.1,
+   "archive_self_40_64": 84.1,
+   "paper_tester_40_64": 61.4,
+   "archive_tester_40_64": 61.4,
+   "paper_self_65_85": 59.2,
+   "archive_self_65_85": 59.2,
+   "paper_tester_65_85": 24.7,
+   "archive_tester_65_85": 24.7
+  },
+  "bubble_gum": {
+   "paper_self_40_64": 88.3,
+   "archive_self_40_64": 88.3,
+   "paper_tester_40_64": 93.4,
+   "archive_tester_40_64": 93.4,
+   "paper_self_65_85": 83.0,
+   "archive_self_65_85": 83.0,
+   "paper_tester_65_85": 77.9,
+   "archive_tester_65_85": 77.9
+  },
+  "chocolate": {
+   "paper_self_40_64": 70.4,
+   "archive_self_40_64": 70.4,
+   "paper_tester_40_64": 71.6,
+   "archive_tester_40_64": 71.6,
+   "paper_self_65_85": 70.2,
+   "archive_self_65_85": 70.2,
+   "paper_tester_65_85": 64.9,
+   "archive_tester_65_85": 64.9
+  },
+  "popcorn": {
+   "paper_self_40_64": 87.4,
+   "archive_self_40_64": 87.4,
+   "paper_tester_40_64": 84.1,
+   "archive_tester_40_64": 84.1,
+   "paper_self_65_85": 84.2,
+   "archive_self_65_85": 84.2,
+   "paper_tester_65_85": 81.9,
+   "archive_tester_65_85": 81.9
+  },
+  "coffee": {
+   "paper_self_40_64": 94.1,
+   "archive_self_40_64": 94.1,
+   "paper_tester_40_64": 94.3,
+   "archive_tester_40_64": 94.3,
+   "paper_self_65_85": 88.7,
+   "archive_self_65_85": 88.7,
+   "paper_tester_65_85": 90.0,
+   "archive_tester_65_85": 90.0
+  },
+  "smoke": {
+   "paper_self_40_64": 84.9,
+   "archive_self_40_64": 84.9,
+   "paper_tester_40_64": 74.2,
+   "archive_tester_40_64": 74.2,
+   "paper_self_65_85": 77.5,
+   "archive_self_65_85": 77.5,
+   "paper_tester_65_85": 66.6,
+   "archive_tester_65_85": 66.6
+  },
+  "natural_gas": {
+   "paper_self_40_64": 97.7,
+   "archive_self_40_64": 97.7,
+   "paper_tester_40_64": 96.9,
+   "archive_tester_40_64": 96.9,
+   "paper_self_65_85": 94.0,
+   "archive_self_65_85": 94.0,
+   "paper_tester_65_85": 88.6,
+   "archive_tester_65_85": 88.6
+  },
+  "flower": {
+   "paper_self_40_64": 96.0,
+   "archive_self_40_64": 96.0,
+   "paper_tester_40_64": 90.5,
+   "archive_tester_40_64": 90.5,
+   "paper_self_65_85": 92.0,
+   "archive_self_65_85": 92.0,
+   "paper_tester_65_85": 78.6,
+   "archive_tester_65_85": 78.6
+  }
+ },
+ "table2_max_abs_diff_pct_points": 0.0,
+ "paper_text_checks": {
+  "natural_gas_correct_self_paper": "96%",
+  "natural_gas_correct_self_archive": 95.9,
+  "chocolate_correct_self_paper": "70%",
+  "chocolate_correct_self_archive": 70.2,
+  "chocolate_as_flower_self_paper": "25%",
+  "chocolate_as_flower_self_archive": 25.2
+ },
+ "spot_checks": [
+  {
+   "table": "behavior_1.csv",
+   "row": 7701,
+   "Stimulus": "smoke",
+   "Subject": "MON0724",
+   "archive_raw_response": "Smoke",
+   "archive_correct": "True",
+   "xlsx": "Smoke",
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 2977,
+   "Stimulus": "bubble_gum",
+   "Subject": "MON0652",
+   "archive_raw_response": "Bubble Gum",
+   "archive_correct": "True",
+   "xlsx": "Bubble Gum",
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 9475,
+   "Stimulus": "flower",
+   "Subject": "MON0172",
+   "archive_raw_response": "Flower",
+   "archive_correct": "True",
+   "xlsx": "Flower",
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 4976,
+   "Stimulus": "popcorn",
+   "Subject": "MON0325",
+   "archive_raw_response": "Popcorn",
+   "archive_correct": "True",
+   "xlsx": "Popcorn",
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 3280,
+   "Stimulus": "bubble_gum",
+   "Subject": "MON0955",
+   "archive_raw_response": "Bubble Gum",
+   "archive_correct": "True",
+   "xlsx": "Bubble Gum",
+   "match": true
+  },
+  {
+   "table": "behavior_1.csv",
+   "row": 6718,
+   "Stimulus": "coffee",
+   "Subject": "MON0904",
+   "archive_raw_response": "Coffee",
+   "archive_correct": "True",
+   "xlsx": "Coffee",
+   "match": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "row": 6203,
+   "Stimulus": "natural_gas",
+   "Subject": "18986",
+   "archive_correct": "True",
+   "xlsx": "Yes",
+   "match": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "row": 5870,
+   "Stimulus": "smoke",
+   "Subject": "71948",
+   "archive_correct": "True",
+   "xlsx": "Yes",
+   "match": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "row": 6214,
+   "Stimulus": "natural_gas",
+   "Subject": "19464",
+   "archive_correct": "True",
+   "xlsx": "Yes",
+   "match": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "row": 2172,
+   "Stimulus": "bubble_gum",
+   "Subject": "32829",
+   "archive_correct": "True",
+   "xlsx": "Yes",
+   "match": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "row": 4367,
+   "Stimulus": "coffee",
+   "Subject": "14862",
+   "archive_correct": "True",
+   "xlsx": "Yes",
+   "match": true
+  },
+  {
+   "table": "behavior_2.csv",
+   "row": 2008,
+   "Stimulus": "bubble_gum",
+   "Subject": "20201",
+   "archive_correct": "True",
+   "xlsx": "Yes",
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "20201",
+   "archive": [
+    "Female",
+    "44"
+   ],
+   "xlsx": [
+    "Female",
+    "44"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "71311",
+   "archive": [
+    "Female",
+    "62"
+   ],
+   "xlsx": [
+    "Female",
+    "62"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "45519",
+   "archive": [
+    "Female",
+    "53"
+   ],
+   "xlsx": [
+    "Female",
+    "53"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "MON1021",
+   "archive": [
+    "Female",
+    "78"
+   ],
+   "xlsx": [
+    "Female",
+    "78"
+   ],
+   "match": true
+  },
+  {
+   "table": "subjects.csv",
+   "Subject": "MON0726",
+   "archive": [
+    "Male",
+    "45"
+   ],
+   "xlsx": [
+    "Male",
+    "45"
+   ],
+   "match": true
+  }
+ ],
+ "all_spot_checks_match": true,
+ "value_checks": {
+  "monell_age_range": [
+   40,
+   90
+  ],
+  "nih_age_range": [
+   40,
+   85
+  ],
+  "nih_total_equals_item_sum": "asserted in main.py for all 845"
+ },
+ "cid_checks": "n/a: no CIDs (proprietary microencapsulated odors)",
+ "notes": [
+  "Card 2 (Play Doh): one Monell answer 'Coffee' is a 5th label not otherwise offered for that card; kept as released (incorrect)."
+ ]
+}

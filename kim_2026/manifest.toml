@@ -1,0 +1,46 @@
+# Manifest for Kim, 2026: human evaluations of 100 text-prompt-generated, physically manufactured perfumes
+[source]
+doi = "10.5281/zenodo.24294398"
+url = "https://zenodo.org/records/24294398"
+title = "Text-to-Scent Perception Dataset"
+authors = "J Kim"
+year = 2026
+tags = "human;odorCharacter;pleasantness;mixtures;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/24294398"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data release (Zenodo, published 2026-11-17, single version) for the manuscript 'Can You Smell the Story? Perceived Correspondence Between Text Prompts and Computationally Generated Scents' (under review; no DOI yet). Zenodo license field: cc-by-4.0; the source README also states 'License: CC BY 4.0'. Study approved by the Myongji University IRB (MJU 2026-03-002) per the source README.
+What is human data and what is not: the perfume RECIPES were generated computationally from four-part Korean text prompts (Persona, Material, Temporal context, Place); the perfumes were then physically manufactured and SMELLED by human participants. All ratings and free texts are human responses to real odor stimuli (104 participants, 1,000 evaluations, 10 per perfume). Nothing in the release is model-generated perceptual data.
+Stimuli: 100 perfumes = 100 mixtures of perfumery notes/accords (e.g. Cedarwood, White Musk, Aldehyde, Bergamot). No note is a defined single molecule, so there is no molecules.csv; mixtures.csv has no CID column and names every component (unresolved: 797 components, 72 distinct note names). Solvent/carrier and absolute concentrations are not given in the release.
+Tasks per evaluation: preference 0-5 (behavior_1, used for the 'pleasantness' tag; the source calls it preference), free-text impression in Korean (behavior_1), and similarity 0-10 between the smelled perfume and each of 16 Korean keywords: the 4 prompt keywords ('input') plus 4 'far_distractor' and 8 'random_distractor' keywords (behavior_2). All text stays in Korean (UTF-8); gender and usage-frequency labels are translated with the Korean originals in raw_* columns.
+Source quirks kept as released: (1) participants 39, 47 and 49 are flagged demographics_inconsistent: usage_freq on one or two of their responses differs from participants.csv (kept per response in behavior_1.usage_freq_1_5_at_response); (2) note_id is not a unique key for note names (31 = Blackberry/Dewberry, 66 = Leather/Praline, 77 = Aldehyde/Cinnamon, 80 = Aldehyde/Spices); (3) recipe fractions sum to 1.0 for 99 perfumes and 0.93 for perfume 40; (4) structurally_complete is False for the 12 perfumes that have no TOP note (7 BASE + 1 MIDDLE); (5) participants contributed 1-10 evaluations (93 of 104 contributed 10); (6) for 8 (perfume, dimension) pairs the 'input' keyword shown to raters differs from the prompt text in perfumes.csv by spacing or shortening (perfumes 11, 15 x2, 22, 25, 61, 88, 99; listed in qc_report.json); both are kept as released. Raw CSVs are UTF-8 with BOM (validator 'bom' warnings refer to these raw files only)."""
+
+[raw]
+"zenodo_README.md" = "Source README.md from Zenodo record 24294398 (renamed from README.md only; content unchanged)"
+"summary.json" = "Source summary counts (n_perfumes, n_participants, n_responses, n_ratings, keyword roles)"
+"perfumes.csv" = "One row per perfume: Korean prompt keywords, far-distractor keywords, n_notes, weight_sum, structurally_complete, created_date"
+"recipe_notes.csv" = "One row per note in a recipe: perfume_id, note_id, note, position (TOP/MIDDLE/BASE), weight"
+"keywords.csv" = "One row per keyword shown for a perfume: perfume_id, dimension, slot, keyword_ko, role"
+"participants.csv" = "One row per participant: age group, gender (Korean), fragrance usage frequency 1-5"
+"responses.csv" = "One row per evaluation: preference 0-5, Korean free text, trial_index, QC flags"
+"ratings.csv" = "One row per keyword similarity rating (0-10)"
+
+[processed]
+"stimuli.csv" = "100 perfumes. Stimulus = Mixture = source perfume_id; Korean prompt keywords (persona_ko, material_ko, temporal_ko, place_ko, scene_description_ko), far-distractor keywords, n_notes, weight_sum, structurally_complete (False = no TOP note), created_date (ISO; raw_created_date as given)"
+"mixtures.csv" = "Long form, one row per note: Mixture, concentration_recipe_fraction (source 'weight', share of the recipe), name (note), note_id, position (TOP/MIDDLE/BASE)"
+"subjects.csv" = "104 participants: Subject (source participant_id), age_group, gender (English; raw_gender Korean), usage_freq_1_5 and usage_freq_label (English; raw_usage_freq_label Korean), n_evaluations, demographics_inconsistent"
+"behavior_1.csv" = "1,000 evaluations, one row per perfume x participant: Stimulus, Subject, response_id, trial_index (presentation order), preference_0_5, free_text_ko, free_text_len, n_similarity_rated, flag_identical_ratings, flag_empty_free_text, usage_freq_1_5_at_response"
+"behavior_2.csv" = "16,000 keyword similarity ratings, long form: Stimulus, Subject, response_id, dimension (persona/material/temporal/place; raw_dimension as given), slot, keyword_ko, keyword_role (input/far_distractor/random_distractor), is_input, similarity_0_10"
+
+[code]
+"main.py" = "Processing workflow (offline; no PubChem lookups needed)"
+"qc.py" = "QC checks against the raw files and the source's stated counts; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 100
+n_molecules = 0
+n_rows = 17000
+unresolved_stimuli = 0
+notes = "All 100 stimuli are mixtures (perfumes). None of the 797 mixture components (72 distinct note names) is a single molecule, so none has a CID. qc.py: 21/21 checks pass (counts equal the source summary.json: 100 perfumes, 104 participants, 1,000 evaluations, 16,000 ratings, 88 structurally complete). Validator warnings: 6 x 'bom' on raw CSVs as released (UTF-8 with BOM, stated in the source README)."

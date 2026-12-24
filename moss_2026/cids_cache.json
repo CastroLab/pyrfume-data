@@ -1,0 +1,179 @@
+{
+ "lookups": {
+  "1,4-cineole": {
+   "candidates": [
+    10106
+   ],
+   "cid": 10106,
+   "source_cid_nwb_herd": 10106,
+   "via": "name"
+  },
+  "2-ethylphenol": {
+   "candidates": [
+    6997
+   ],
+   "cid": 6997,
+   "source_cid_nwb_herd": 6997,
+   "via": "name"
+  },
+  "2-methylpyrazine": {
+   "candidates": [
+    7976
+   ],
+   "cid": 7976,
+   "source_cid_nwb_herd": 7976,
+   "via": "name"
+  },
+  "acetophenone": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "source_cid_nwb_herd": 7410,
+   "via": "name"
+  },
+  "allyl sulfide": {
+   "candidates": [
+    11617
+   ],
+   "cid": 11617,
+   "source_cid_nwb_herd": 11617,
+   "via": "name"
+  },
+  "anisaldehyde": {
+   "candidates": [
+    31244
+   ],
+   "cid": 31244,
+   "source_cid_nwb_herd": 31244,
+   "via": "name"
+  },
+  "anisole": {
+   "candidates": [
+    7519
+   ],
+   "cid": 7519,
+   "source_cid_nwb_herd": 7519,
+   "via": "name"
+  },
+  "eugenol": {
+   "candidates": [
+    3314
+   ],
+   "cid": 3314,
+   "source_cid_nwb_herd": 3314,
+   "via": "name"
+  },
+  "isoeugenol": {
+   "candidates": [
+    853433
+   ],
+   "cid": 853433,
+   "source_cid_nwb_herd": 853433,
+   "via": "name"
+  },
+  "methyl salicylate": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "source_cid_nwb_herd": 4133,
+   "via": "name"
+  },
+  "mineral oil": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "trans-cinnamaldehyde": {
+   "candidates": [
+    637511
+   ],
+   "cid": 637511,
+   "source_cid_nwb_herd": 637511,
+   "via": "name"
+  }
+ },
+ "note": "Names as recorded in the NWB trials table (lower-cased by the conversion). Each name has exactly one PubChem synonym match; every CID equals the PubChem link the data provider wrote into the NWB HERD (general/external_resources), recorded as source_cid_nwb_herd. 'mineral oil' has no compound (mixture): unresolved.",
+ "properties": {
+  "10106": {
+   "CID": 10106,
+   "IUPACName": "1-methyl-4-propan-2-yl-7-oxabicyclo[2.2.1]heptane",
+   "IsomericSMILES": "CC(C)C12CCC(O1)(CC2)C",
+   "MolecularWeight": 154.25,
+   "name": "1,4-cineole"
+  },
+  "11617": {
+   "CID": 11617,
+   "IUPACName": "3-prop-2-enylsulfanylprop-1-ene",
+   "IsomericSMILES": "C=CCSCC=C",
+   "MolecularWeight": 114.21,
+   "name": "diallyl sulfide"
+  },
+  "31244": {
+   "CID": 31244,
+   "IUPACName": "4-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C=O",
+   "MolecularWeight": 136.15,
+   "name": "4-methoxybenzaldehyde"
+  },
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "637511": {
+   "CID": 637511,
+   "IUPACName": "(E)-3-phenylprop-2-enal",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/C=O",
+   "MolecularWeight": 132.16,
+   "name": "cinnamaldehyde"
+  },
+  "6997": {
+   "CID": 6997,
+   "IUPACName": "2-ethylphenol",
+   "IsomericSMILES": "CCC1=CC=CC=C1O",
+   "MolecularWeight": 122.17,
+   "name": "2-ethylphenol"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7519": {
+   "CID": 7519,
+   "IUPACName": "anisole",
+   "IsomericSMILES": "COC1=CC=CC=C1",
+   "MolecularWeight": 108.14,
+   "name": "anisole"
+  },
+  "7976": {
+   "CID": 7976,
+   "IUPACName": "2-methylpyrazine",
+   "IsomericSMILES": "CC1=NC=CN=C1",
+   "MolecularWeight": 94.12,
+   "name": "2-methylpyrazine"
+  },
+  "853433": {
+   "CID": 853433,
+   "IUPACName": "2-methoxy-4-[(E)-prop-1-enyl]phenol",
+   "IsomericSMILES": "C/C=C/C1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 164.2,
+   "name": "isoeugenol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

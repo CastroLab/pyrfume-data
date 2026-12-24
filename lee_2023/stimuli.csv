@@ -1,0 +1,441 @@
+Stimulus,CID,SMILES,name,in_validation_set,in_triplets,in_screening_pretest,solvent,raw_solvent,concentration_fraction,gco_n_beads,gco_incubation_extraction_temperature,gco_incubation_time,gco_extraction_time,gco_result,gco_contaminant_smiles,gco_impact_on_gnn_performance,disqualification_reason,selection_reason,class_sulfur,class_amine,class_phenyl,class_nitrile,class_ester,class_carbonyl,class_carboxylic_acid,class_alkyl_4_carbon_chain,class_8_atoms_or_fewer,class_13_atoms_or_more
+166,16590,C=CCSSCC=C,Diallyl Disulfide,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+180,7765,CCOC(C)OCC,Acetal,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+199,7921,CC1CCC(=O)O1,Gamma-Valerolactone,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+204,7127,C=CCc1ccc(OC)c(OC)c1,"4-allyl-1,2-dimethoxy benzene",False,False,True,,,,,,,,,,,,,,,,,,,,,,
+375,20499,c1coc(CSSCc2ccco2)c1,Furfuryl disulfide,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+410,14286,CC(=O)c1ccccn1,Ortho-acetyl Pyridine,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+412,18635,CSCCC=O,Methional,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+423,10976,CCCCCC(C)O,2-Heptanol,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+479,5362720,CC/C=C\CCCCC=O,Cis-6-nonenal,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+54,11552,CC(C)CC=O,Isovaleraldehyde,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+549,62465,CCc1ccc(O)c(OC)c1,4-Ethylguaiacol,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+588,10947,CC1CCCCCCCCCCCCC(=O)C1,Muscone,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+628,443158,C=C[C@](C)(O)CCC=C(C)C,Linalool,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+715,6501,CCOC(=O)C1OC1(C)c1ccccc1,Ethyl 3-methyl-3-phenylglycidate,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+788,114533,CC(C1CCCCC1)OC(=O)C,Veilex #2,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+902,62444,CCCC(=O)SC,S-Methyl Thiobutyrate,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+909,5366074,C/C=C/C(=O)C1=C(C)C=CCC1(C)C,Beta-Damascenone,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+937,12813,CCCCCCC1CCC(=O)O1,Gamma Decalactone,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+984,439570,C=C(C)[C@@H]1CC=C(C)C(=O)C1,(-)-Carvone,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+992,6989,Cc1ccc(C(C)C)c(O)c1,Thymol,False,False,True,,,,,,,,,,,,,,,,,,,,,,
+ACG,,,,True,False,False,,,1.0,,,,,,,,,rf|not caramellic|prediction threshold=0.164,False,False,False,False,True,False,False,False,False,True
+ACR,117295,CCN1CCCC1CN,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,rf|musk|prediction threshold=0.022,False,True,False,False,False,False,False,False,False,False
+ADL,81437,COc1cccc(CO)c1,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|hay|prediction threshold=0.513,False,False,True,False,False,False,False,False,False,False
+AFB,17045,CC(C)(C)NC=O,,True,False,False,propylene glycol,PG,0.3,,,,,,,,,gnn|tomato|prediction threshold=0.166,False,True,False,False,False,False,False,False,True,False
+AHP,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+AJN,,,,True,False,False,,,1.0,,,,,,,,,rf|not cheesy|prediction threshold=0.060,False,False,False,False,True,True,False,False,False,False
+AJU,,,,True,False,False,,,1.0,10.0,55.0,10.0,10.0,contaminated,CCOC1=CC=CC=C1,unknown,,rf|not vanilla|prediction threshold=0.082,False,False,True,False,True,False,False,False,False,True
+ALM,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+AOH,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|woody|prediction threshold=0.324,False,False,True,False,False,True,False,False,False,True
+AOR,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+AQF,,,,True,False,False,,,1.0,,,,,,,,,gnn|ozone|prediction threshold=0.126,False,False,True,False,False,True,False,False,False,True
+ARL,7067,CCN(CCO)c1cccc(C)c1,,True,False,False,,,1.0,,,,,,,,,gnn|herbal|prediction threshold=0.256,False,True,True,False,False,False,False,False,False,True
+ASY,,,,True,False,False,,,1.0,,,,,,,,,rf|earthy|prediction threshold=0.209,False,False,False,True,False,False,False,False,True,False
+AUC,,,,True,True,False,propylene glycol,PG,0.3,,,,,,,,,gnn|not fatty|prediction threshold=0.400,False,False,True,False,True,False,False,False,False,False
+AXO,,,,True,False,False,,,1.0,,,,,,,,,rf|jasmin|prediction threshold=0.036,False,False,False,False,False,False,False,False,False,False
+AYC,,,,True,False,False,mineral oil,MO,0.5,,,,,,,,,gnn|not spicy|prediction threshold=0.400,True,False,True,False,False,False,False,False,False,False
+BAN,10876,O=C(O)C=Cc1ccco1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not green|prediction threshold=0.850,False,False,False,False,False,False,True,False,False,False
+BCQ,737823,COc1c(C)cnc(CO)c1C,,True,False,False,,,1.0,,,,,,,,,rf|earthy|prediction threshold=0.154,False,False,False,False,False,False,False,False,False,False
+BDW,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not metallic|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+BFD,13616,COC1(OC)CCCCC1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|cooling|prediction threshold=0.219,False,False,False,False,False,False,False,True,False,False
+BGA,66306,CC(C)CN1CCOCC1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,Suspected morpholine impurity,rf|cheesy|prediction threshold=0.086,False,True,False,False,False,False,False,False,False,False
+BGB,2915,NCCSSCCN,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|dairy|prediction threshold=0.038,True,True,False,False,False,False,False,False,True,False
+BGZ,65531,Oc1cc2ccccc2[nH]1,,True,False,False,,,1.0,,,,,,,,,gnn|honey|prediction threshold=0.183,False,False,True,False,False,False,False,False,False,False
+BHW,66289,CSC(=NC#N)SC,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|dairy|prediction threshold=0.042,True,False,False,True,False,False,False,False,True,False
+BIF,,,,True,False,False,propylene glycol,PG,0.015,,,,,,,,,rf|lemon|prediction threshold=0.016,False,False,False,False,False,False,False,True,True,False
+BJH,93363,CN1CCCC1CCO,,True,False,False,propylene glycol,PG,0.2,10.0,45.0,10.0,10.0,mixed,,unknown,,rf|cooling|prediction threshold=0.038,False,True,False,False,False,False,False,False,False,False
+BMF,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+BOB,138440,O=C(O)CC1CC1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|buttery|prediction threshold=0.146,False,False,False,False,False,False,True,False,True,False
+BRF,14057,CC(C)(C)CC(=O)O,,True,False,False,propylene glycol,PG,0.01,10.0,55.0,10.0,10.0,clean,,neutral,,gnn|dairy|prediction threshold=0.194,False,False,False,False,False,False,True,False,True,False
+BXX,,CC(C)(C)/N=C/c1ccccc1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|floral|prediction threshold=0.259,False,False,True,False,False,False,False,False,False,False
+CGJ,13220,CC1(C)CC(=O)CC(C)(C)N1,,True,False,False,water,ddH2O,0.25,,,,,,,,,gnn|musty|prediction threshold=0.390,False,True,False,False,False,True,False,False,False,False
+CIX,88183,CCOC(=O)CCN1CCCCC1,,True,True,False,propylene glycol,PG,0.01,,,,,,,,,gnn|not caramellic|prediction threshold=0.400,False,True,False,False,True,False,False,True,False,True
+CLB,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|camphoreous|prediction threshold=0.259,False,False,False,False,False,True,False,False,True,False
+CLM,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|musk|prediction threshold=0.084,False,False,True,False,False,True,False,False,False,False
+CMA,566097,CCCCCC1CCC(=O)CC1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|citrus|prediction threshold=0.162,False,False,False,False,False,True,False,True,False,False
+CSF,10964510,COC(=O)C(C)(C)C#N,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|tropical|prediction threshold=0.319,False,False,False,True,True,False,False,False,False,False
+CTT,,,,True,False,False,propylene glycol,PG,0.1,5.0,45.0,10.0,10.0,contaminated,CSSSC,good,Confirmed sulfurous impurity,rf|not garlic|prediction threshold=0.078,False,False,False,False,True,True,False,False,False,True
+CVI,6112,O=C(O)CCCC[C@@H]1CCSS1,,True,False,False,,,1.0,,,,,,,,Suspected sulfurous impurity,gnn|meaty|prediction threshold=0.634,True,False,False,False,False,False,True,True,False,False
+CWE,,,,True,True,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,clean,,neutral,,gnn|cooling|prediction threshold=0.400,False,True,False,False,False,False,False,False,False,False
+CYI,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|not jasmin|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,False
+DAO,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|woody|prediction threshold=0.324,False,False,False,False,True,False,False,False,False,True
+DFF,61038,CCCCC(CC)(CO)CO,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|floral|prediction threshold=0.751,False,False,False,False,False,False,False,False,False,False
+DIJ,268471,CC(NC(=O)OC(C)(C)C)C(=O)O,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|sour|prediction threshold=0.400,False,True,False,False,False,False,True,False,False,True
+DIL,7015,Nc1ccccc1-c1ccccc1,,True,False,False,,,1.0,,,,,,,,,rf|waxy|prediction threshold=0.042,False,True,True,False,False,False,False,False,False,True
+DJJ,,,,True,False,False,,,1.0,,,,,,,,,rf|caramellic|prediction threshold=0.170,False,False,False,False,False,False,False,False,False,False
+DOX,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|fatty|prediction threshold=0.096,False,False,True,False,False,False,False,False,False,True
+DQI,21866310,c1cnn(C2CCCCO2)c1,,True,False,False,,,1.0,,,,,,,,,gnn|coffee|prediction threshold=0.362,False,False,False,False,False,False,False,True,False,False
+DRR,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|nutty|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+DRX,81184,C1CCC2=NCCCN2CC1,,True,False,False,,,1.0,,,,,,,,,rf|musk|prediction threshold=0.046,False,True,False,False,False,False,False,True,False,False
+DSF,,,,True,True,False,propylene glycol,PG,0.25,,,,,,,,,gnn|buttery|prediction threshold=0.262,False,False,False,False,False,False,True,False,True,False
+DTB,,,,True,False,False,,,1.0,,,,,,,,,rf|woody|prediction threshold=0.192,False,False,True,False,False,False,False,False,False,True
+DUO,,,,True,False,False,,,1.0,,,,,,,,,rf|orange|prediction threshold=0.044,False,False,True,False,False,False,True,False,False,False
+ECI,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|pine|prediction threshold=0.171,False,False,True,False,False,False,False,True,False,False
+ECM,70744,CC1(C(=O)O)CCCCC1,,True,False,False,,,1.0,,,,,,,,,gnn|pine|prediction threshold=0.171,False,False,False,False,False,False,True,True,False,False
+ECV,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|not sour|prediction threshold=0.046,False,False,False,False,False,True,False,False,False,False
+EGW,,,,True,False,False,,,1.0,,,,,,,,,rf|woody|prediction threshold=0.192,False,False,False,False,False,False,False,False,False,False
+EIS,,,,True,False,False,,,1.0,,,,,,,,,rf|coffee|prediction threshold=0.166,False,False,True,False,False,False,False,False,False,False
+ELC,36219,O=[N+]([O-])c1ccc2c(c1)CCN2,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|fatty|prediction threshold=0.174,False,True,True,False,False,False,False,False,False,False
+EMF,,,,True,False,False,,,1.0,,,,,,,,,rf|spicy|prediction threshold=0.214,False,False,True,True,False,False,False,False,False,False
+EMK,83623,CSC(=C[N+](=O)[O-])SC,,True,False,False,propylene glycol,PG,0.001,,,,,,,,Suspected methanethiol impurity,rf|sulfurous|prediction threshold=0.400,True,False,False,False,False,False,False,False,False,False
+ENR,,,,True,False,False,,,1.0,10.0,45.0,10.0,10.0,mixed,CC(=O)O,neutral,Confirmed acetic acid impurity,gnn|sweet|prediction threshold=0.378,False,False,False,False,True,True,False,False,False,False
+EPW,135966,CCCC(=O)OCCOC(=O)CCC,,True,False,False,propylene glycol,PG,0.1,10.0,45.0,20.0,10.0,mixed,CCCC(=O)O,neutral,,rf|not fishy|prediction threshold=0.094,False,False,False,False,True,False,False,False,False,True
+ESF,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|sweet|prediction threshold=0.350,False,False,False,False,False,False,False,False,True,False
+EST,2724970,Cc1ccc2ocnc2c1,,True,False,False,,,1.0,,,,,,,,,rf|ozone|prediction threshold=0.014,False,False,True,False,False,False,False,False,False,False
+ETK,17727,NCCCCCCCCCCCCN,,True,False,False,,,1.0,,,,,,,,,rf|fatty|prediction threshold=0.096,False,True,False,False,False,False,False,True,False,True
+ETS,,,,True,False,False,propylene glycol,PG,0.05,10.0,55.0,10.0,10.0,contaminated,,unknown,,gnn|not tomato|prediction threshold=0.400,True,False,False,False,False,False,False,True,False,True
+EVV,10975561,C=CC(O)C#CC(C)(C)C,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|cucumber|prediction threshold=0.052,False,False,False,False,False,False,False,False,False,False
+EXX,12992,CC(C)=CC=C(C)C,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|citrus|prediction threshold=0.550,False,False,False,False,False,False,False,False,True,False
+FAC,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+FCD,2794584,Cc1csc(C(=O)O)c1,,True,False,False,,,1.0,,,,,,,,,rf|honey|prediction threshold=0.080,False,False,False,False,False,False,True,False,False,False
+FEI,,,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|winey|prediction threshold=0.469,False,False,False,False,True,True,False,False,False,True
+FEL,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|cheesy|prediction threshold=0.086,False,True,False,False,False,True,False,False,False,False
+FFD,,,,True,False,False,,,1.0,10.0,55.0,10.0,10.0,contaminated,,unknown,Unknown phenolic impurity,rf|not medicinal|prediction threshold=0.094,False,False,True,False,True,False,False,False,False,True
+FGW,4421864,c1scc2c1OCCO2,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|vanilla|prediction threshold=0.361,False,False,False,False,False,False,False,False,False,False
+FKB,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|not sharp|prediction threshold=0.400,False,False,True,True,False,False,False,False,False,False
+FKM,,,,True,False,False,,,1.0,10.0,55.0,10.0,20.0,contaminated,,unknown,,rf|honey|prediction threshold=0.116,False,True,True,False,False,False,False,False,False,True
+FLP,13224,Cc1ccc2cccc(O)c2n1,,True,False,False,,,1.0,10.0,55.0,10.0,10.0,clean,,neutral,,gnn|smoky|prediction threshold=0.206,False,False,True,False,False,False,False,False,False,False
+FQX,6876527,O/N=C/c1cccs1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|coffee|prediction threshold=0.166,False,False,False,False,False,False,False,False,True,False
+FSL,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+FSV,,,,True,True,False,propylene glycol,PG,0.01,,,,,,,,,gnn|not musty|prediction threshold=0.400,False,True,True,False,True,False,False,False,False,True
+GBW,6782,CC(C)COC(=O)c1ccccc1C(=O)OCC(C)C,,True,False,False,,,1.0,,,,,,,,,rf|not citrus|prediction threshold=0.212,False,False,True,False,True,False,False,False,False,True
+GEJ,,,,True,False,False,,,1.0,,,,,,,,,rf|not sharp|prediction threshold=0.060,False,False,False,False,True,False,False,False,False,True
+GFG,31230,CC(=O)Nc1ccc(N)cc1,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|dairy|prediction threshold=0.046,False,True,True,False,False,False,False,False,False,False
+GGG,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|not floral|prediction threshold=0.400,False,False,True,False,False,False,True,False,False,False
+GLI,,,,True,False,False,,,1.0,,,,,,,,,rf|grassy|prediction threshold=0.034,False,False,False,True,False,False,False,False,True,False
+GLM,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|not animal|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+GMU,2735329,N=c1nc(S)ss1,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|roasted|prediction threshold=0.201,True,False,False,False,False,False,False,False,True,False
+GOL,9964277,CN(C)CC[C@H](O)c1cccs1,,True,False,False,,,1.0,,,,,,,,,gnn|tomato|prediction threshold=0.166,False,True,False,False,False,False,False,False,False,False
+GON,,,,True,False,False,propylene glycol,PG,0.001,,,,,,,,,rf|not woody|prediction threshold=0.687,True,False,True,False,False,False,False,False,False,False
+GRO,,,,True,False,False,,,1.0,,,,,,,,,rf|musty|prediction threshold=0.118,False,True,False,False,False,False,False,False,False,False
+GRR,537505,CON(C)C(C)=O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|buttery|prediction threshold=0.223,False,True,False,False,False,False,False,False,True,False
+GSC,15651,NCCOc1ccccc1,,True,False,False,,,1.0,10.0,45.0,10.0,10.0,clean,,neutral,,rf|not ozone|prediction threshold=0.012,False,True,True,False,False,False,False,False,False,False
+GUG,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|citrus|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+GUO,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+GXK,,,,True,False,False,propylene glycol,PG,0.3,,,,,,,,,gnn|not medicinal|prediction threshold=0.400,False,False,True,False,False,True,False,False,False,True
+GYM,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|garlic|prediction threshold=0.078,False,True,False,True,False,False,False,True,False,False
+GZB,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|citrus|prediction threshold=0.072,False,True,False,False,False,False,False,True,False,False
+GZI,,,,True,False,False,propylene glycol,PG,0.05,,,,,,,,,gnn|lemon|prediction threshold=0.162,False,False,True,False,False,False,False,True,False,True
+HAF,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|woody|prediction threshold=0.250,False,False,True,False,False,True,False,False,False,False
+HBY,23435,CN(C)C(C)(C)CO,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|cheesy|prediction threshold=0.216,False,True,False,False,False,False,False,False,True,False
+HDK,248961,CCNCCC#N,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|fatty|prediction threshold=0.174,False,True,False,True,False,False,False,False,True,False
+HFX,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|lemon|prediction threshold=0.138,False,False,False,False,False,False,False,False,False,False
+HIX,75227,C=CN1CCCCCC1=O,,True,False,False,,,1.0,,,,,,,,,gnn|roasted|prediction threshold=0.641,False,True,False,False,False,False,False,True,False,False
+HJH,69185,CC(=NO)c1ccccc1,,True,False,False,,,1.0,,,,,,,,,gnn|green|prediction threshold=0.297,False,False,True,False,False,False,False,False,False,False
+HJL,11564,CC1CCCC(C)C1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|mint|prediction threshold=0.129,False,False,False,False,False,False,False,False,True,False
+HLX,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|sulfurous|prediction threshold=0.400,True,False,False,False,False,False,False,False,False,False
+HMD,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not cheesy|prediction threshold=0.400,False,False,False,False,True,True,False,False,False,False
+HRN,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|waxy|prediction threshold=0.054,False,True,False,False,True,False,False,True,False,True
+HSR,24210,CN(C1CCCCC1)C1CCCCC1,,True,False,False,,,1.0,,,,,,,,,rf|berry|prediction threshold=0.060,False,True,False,False,False,False,False,True,False,True
+HSX,,,,True,True,False,propylene glycol,PG,0.05,,,,,,,,,gnn|not fruity|prediction threshold=0.400,True,False,False,False,False,False,False,True,False,False
+HUN,,,,True,True,False,propylene glycol,PG,0.5,,,,,,,,,gnn|tropical|prediction threshold=0.400,False,False,False,True,True,False,False,False,False,False
+HWA,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+HWH,7219,C1=Cc2ccccc2C1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|medicinal|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+HXO,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|tomato|prediction threshold=0.400,False,True,False,False,False,False,False,False,True,False
+IEZ,,,,True,False,False,propylene glycol,PG,0.02,,,,,,,,,gnn|apple|prediction threshold=0.400,False,False,False,False,True,False,False,False,False,False
+IIO,522777,Cc1cccc(C=O)c1O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not coffee|prediction threshold=0.074,False,False,True,False,False,True,False,False,False,False
+IJD,74231,N#Cc1ccsc1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|spicy|prediction threshold=0.393,False,False,False,True,False,False,False,False,True,False
+IKN,122398,COC(C)CCOC(=O)CCS,,True,False,False,propylene glycol,PG,0.01,,,,,,,,Suspected sulfurous impurity,rf|not coconut|prediction threshold=0.032,True,False,False,False,True,False,False,False,False,False
+IMA,67164,C1CSCCN1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|meaty|prediction threshold=0.641,True,True,False,False,False,False,False,False,True,False
+INC,,,,True,False,False,,,1.0,,,,,,,,,gnn|meaty|prediction threshold=0.512,False,False,False,False,False,False,False,False,True,False
+INK,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not ozone|prediction threshold=0.400,False,False,False,False,False,False,False,True,False,False
+INN,,,,True,False,False,,,1.0,,,,,,,,,rf|waxy|prediction threshold=0.054,False,False,False,False,True,True,False,False,False,True
+IRW,2756810,CC1CN(C(=O)OC(C)(C)C)CCN1,,True,False,False,propylene glycol,PG,0.15,,,,,,,,,rf|rummy|prediction threshold=0.076,False,True,False,False,False,False,False,False,False,True
+ITH,15512,OCC1CC=CCC1,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|grassy|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+IVM,79815,CCCCCOc1ccc(C=O)cc1,,True,False,False,propylene glycol,PG,0.25,,,,,,,,,rf|not pine|prediction threshold=0.030,False,False,True,False,False,True,False,True,False,True
+IXF,7791,CCCCC(CC)CNCC(CC)CCCC,,True,False,False,propylene glycol,PG,0.3,,,,,,,,,rf|not winey|prediction threshold=0.146,False,True,False,False,False,False,False,False,False,True
+IYX,,,,True,False,False,propylene glycol,PG,0.006,10.0,55.0,10.0,10.0,contaminated,CN(C)C=O,unknown,Confirmed DMF impurity,rf|winey|prediction threshold=0.146,False,True,False,False,False,False,False,False,False,False
+IZX,,,,True,True,False,neat,neat,1.0,10.0,55.0,10.0,10.0,mixed,CC(C)(C)O,bad,,gnn|winey|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+JBL,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+JDM,118412,CCOC(=O)CN(C)C,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not tomato|prediction threshold=0.024,False,True,False,False,True,False,False,False,False,False
+JFU,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|mint|prediction threshold=0.400,False,False,False,True,False,True,False,False,False,False
+JGN,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|citrus|prediction threshold=0.162,False,False,False,False,False,False,False,False,True,False
+JHZ,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|orange|prediction threshold=0.060,False,False,True,True,False,False,False,False,False,False
+JIC,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|not citrus|prediction threshold=0.400,False,False,True,False,False,False,False,True,False,True
+JIR,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+JJF,,,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|fatty|prediction threshold=0.174,False,False,False,False,True,False,True,False,False,False
+JJH,233272,CC(C)(C)OC(=O)c1ccc(N)cc1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|orange|prediction threshold=0.400,False,True,True,False,True,False,False,False,False,True
+JJP,,,,True,False,False,propylene glycol,PG,0.5,,,,,,,,,rf|not fermented|prediction threshold=0.104,False,False,False,False,True,False,False,True,False,True
+JKT,,,,True,True,False,propylene glycol,PG,0.3,,,,,,,,,gnn|not rummy|prediction threshold=0.400,False,False,False,False,True,False,False,False,False,True
+JLG,66130,CCc1ncc[nH]1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|earthy|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+JMR,,,,True,False,False,,,1.0,,,,,,,,,rf|cucumber|prediction threshold=0.010,False,False,False,False,True,False,False,False,False,False
+JMX,68258,Oc1cccc2c1CCCC2,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|smoky|prediction threshold=0.400,False,False,True,False,False,False,False,True,False,False
+JOZ,7502,C=Cc1ccncc1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|green|prediction threshold=0.297,False,False,False,False,False,False,False,False,True,False
+JPS,,,,True,False,False,propylene glycol,PG,0.1,10.0,45.0,10.0,10.0,clean,,neutral,,gnn|herbal|prediction threshold=0.400,False,False,False,False,False,True,False,False,False,False
+JQG,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|caramellic|prediction threshold=0.613,False,False,False,False,False,True,False,False,False,False
+JTA,10332,Cc1ccc(N)c(N)c1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|animal|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,False
+JTT,,,,True,False,False,,,1.0,10.0,45.0,10.0,10.0,mixed,CCCC(=O)C1CCCCC1,neutral,,rf|peach|prediction threshold=0.020,False,False,False,False,False,False,False,True,False,False
+JVF,13617,CC1(C)C(=O)C(C)(C)C1=O,,True,False,False,,,1.0,,,,,,,,,gnn|caramellic|prediction threshold=0.613,False,False,False,False,False,True,False,False,False,False
+JVN,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|winey|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+JWQ,7218,N#CC1CC2C=CC1C2,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|ozone|prediction threshold=0.400,False,False,False,True,False,False,False,False,False,False
+JYM,541,O=Cc1ccc([N+](=O)[O-])cc1,,True,False,False,,,1.0,,,,,,,,,gnn|powdery|prediction threshold=0.393,False,False,True,False,False,True,False,False,False,False
+JYS,,,,True,False,False,propylene glycol,PG,0.015,,,,,,,,,gnn|rummy|prediction threshold=0.252,False,False,False,False,True,False,False,True,False,False
+KBP,18232,OCCN1CCCCC1,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,rf|waxy|prediction threshold=0.054,False,True,False,False,False,False,False,True,False,False
+KBU,18298,C=CC(=O)OC1CCCCC1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|not jasmin|prediction threshold=0.036,False,False,False,False,True,False,False,True,False,False
+KDR,,,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,inconclusive,,unknown,,rf|cooling|prediction threshold=0.038,False,True,False,False,False,False,False,False,False,False
+KFA,,,,True,False,False,,,1.0,,,,,,,,,rf|fatty|prediction threshold=0.096,False,False,False,False,False,False,False,False,False,False
+KHQ,87894,Cn1cc(C=O)c2ccccc21,,True,False,False,,,1.0,,,,,,,,,rf|sweet|prediction threshold=0.350,False,False,True,False,False,True,False,False,False,False
+KLS,141785,Cc1ccccc1OC(C)C,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|not meaty|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+KLW,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|floral|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+KLZ,77693,CCOC(=O)C(=O)c1cccs1,,True,False,False,propylene glycol,PG,0.01,10.0,45.0,10.0,10.0,mixed,C1=CSC(=C1)C=O,neutral,Confirmed garlic impurity,gnn|tropical|prediction threshold=0.319,False,False,False,False,True,True,False,False,False,False
+KNA,,,,True,False,False,,,1.0,,,,,,,,,rf|coconut|prediction threshold=0.032,False,False,True,False,False,True,False,False,False,False
+KOP,,,,True,False,False,,,1.0,,,,,,,,,rf|ozone|prediction threshold=0.012,False,False,True,False,False,False,False,False,False,False
+KPZ,230373,Nc1cccnn1,,True,False,False,water,water,0.1,,,,,,,,Low intensity,gnn|roasted|prediction threshold=0.400,False,True,False,False,False,False,False,False,True,False
+KRN,,,,True,False,False,,,1.0,,,,,,,,,gnn|earthy|prediction threshold=0.430,False,False,True,False,False,False,False,False,False,True
+KTQ,,,,True,False,False,propylene glycol,PG,0.65,,,,,,,,,rf|garlic|prediction threshold=0.078,False,True,False,False,False,True,False,False,False,False
+KWA,,,,True,False,False,,,1.0,,,,,,,,Suspected sulfurous impurity,gnn|berry|prediction threshold=0.285,False,True,False,False,True,False,False,False,False,False
+LBR,7350,CC(CCN(C)C)N(C)C,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|cheesy|prediction threshold=0.216,False,True,False,False,False,False,False,False,False,False
+LBZ,,,,True,False,False,propylene glycol,PG,0.0015,,,,,,,,,gnn|sharp|prediction threshold=0.227,False,False,False,False,False,False,False,False,False,False
+LCC,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|powdery|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+LEK,12975,CCCCN(C=O)CCCC,,True,False,False,,,1.0,,,,,,,,,rf|waxy|prediction threshold=0.054,False,True,False,False,False,False,False,False,False,False
+LGI,24153,C=C(C)C(=O)OC1CC2CCC1(C)C2(C)C,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,mixed,C[C@]12CC[C@H](C1(C)C)C[C@H]2O,neutral,,gnn|not pine|prediction_threshold=0.4,False,False,False,False,True,False,False,False,False,True
+LIM,1201418,Cc1csc(S)n1,,True,False,False,,,1.0,,,,,,,,,gnn|garlic|prediction threshold=0.067,True,False,False,False,False,False,False,False,True,False
+LIV,96681,CCNCc1ccncc1,,True,False,False,propylene glycol,PG,0.5,,,,,,,,Suspected garlicky impurity,gnn|nutty|prediction threshold=0.644,False,True,False,False,False,False,False,False,False,False
+LKX,,,,True,False,False,propylene glycol,PG,0.3,10.0,55.0,10.0,10.0,mixed,,neutral,,rf|tomato|prediction threshold=0.048,False,False,False,False,False,False,False,False,True,False
+LMH,89046,Cc1ccc(C#N)c(C)c1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|grassy|prediction threshold=0.157,False,False,True,True,False,False,False,False,False,False
+LMM,23286,NC1CCCCC1O,,True,False,False,,,1.0,,,,,,,,,rf|mint|prediction threshold=0.136,False,True,False,False,False,False,False,True,True,False
+LMV,22754816,Cc1cnc(O)c(N)c1,,True,False,False,,,1.0,,,,,,,,,rf|woody|prediction threshold=0.192,False,True,False,False,False,False,False,False,False,False
+LOL,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|medicinal|prediction threshold=0.261,False,False,False,False,False,False,False,False,False,False
+LPC,,,,True,False,False,neat,neat,1.0,,,,,,,,,rf|nutty|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+LRH,20051,CC1CC(=O)OC1=O,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|hay|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+LRQ,12302,CCCC[N+](=O)[O-],,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|fatty|prediction threshold=0.096,False,False,False,False,False,False,False,False,True,False
+LSB,697607,c1cncc(Cn2cccc2)c1,,True,False,False,,,1.0,,,,,,,,,gnn|coffee|prediction threshold=0.621,False,False,False,False,False,False,False,False,False,False
+LUC,45789216,CC(C)(C)OC(=O)N1CC(=CC#N)C1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|citrus|prediction threshold=0.400,False,True,False,True,False,False,False,False,False,True
+LXW,15112,CN(C)C#N,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,gnn|tomato|prediction threshold=0.131,False,True,False,True,False,False,False,False,True,False
+LXZ,,,,True,True,False,propylene glycol,PG,0.1,,,,,,,,,gnn|honey|prediction threshold=0.400,False,False,True,False,False,False,True,False,False,False
+LZG,67069,CNc1ccccc1C(=O)O,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|hay|prediction threshold=0.166,False,True,True,False,False,False,True,False,False,False
+LZN,16587,CC1=Cc2ccccc2C1,,True,False,False,mineral oil,MO,0.01,,,,,,,,,gnn|woody|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+MAB,,,,True,False,False,,,1.0,,,,,,,,,gnn|vanilla|prediction threshold=0.361,False,False,True,False,False,True,False,False,False,False
+MAR,25918,CC(C)COC(=O)CC#N,,True,True,False,propylene glycol,PG,0.7,,,,,,,,,gnn|not tropical|prediction threshold=0.400,False,False,False,True,True,False,False,False,False,False
+MAV,11815837,N#CC1CCOCC1,,True,False,False,propylene glycol,PG,0.25,,,,,,,,,gnn|grassy|prediction threshold=0.155,False,False,False,True,False,False,False,False,True,False
+MCZ,735901,O=Cc1ccc2c(c1)CCO2,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|hay|prediction threshold=0.513,False,False,True,False,False,True,False,False,False,False
+MDD,2734814,COC(=O)c1ccc(OC)c(N)c1,,True,True,False,neat,neat,1.0,,,,,,,,,gnn|not green|prediction threshold=0.400,False,True,True,False,True,False,False,False,False,True
+MEH,,,,True,False,False,,,1.0,,,,,,,,,gnn|nutty|prediction threshold=0.644,False,False,False,True,False,False,False,False,False,False
+MGC,737420,CN(CCO)c1ccccn1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|grassy|prediction threshold=0.034,False,True,False,False,False,False,False,False,False,False
+MGO,26690,CCCCCCCCCC(=O)N(C)C,,True,False,False,,,1.0,,,,,,,,Suspected dimethylamine impurity,rf|not fatty|prediction threshold=0.660,False,True,False,False,False,False,False,True,False,True
+MHM,12194,CCNC(=O)NCC,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|tomato|prediction threshold=0.105,False,True,False,False,False,False,False,False,True,False
+MIO,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|grassy|prediction threshold=0.157,False,False,False,False,False,False,False,False,False,False
+MJC,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+MLL,,,,True,False,False,propylene glycol,PG,0.1,8.0,45.0,10.0,10.0,clean,,neutral,,rf|not mint|prediction threshold=0.136,False,False,False,False,False,False,False,False,True,False
+MMA,25047,CCOC(=O)C(CC(C)C)C(=O)OCC,,True,True,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not cooling|prediction threshold=0.400,False,False,False,False,True,False,False,False,False,True
+MNR,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|nutty|prediction threshold=0.248,False,False,False,False,False,False,False,False,False,False
+MQG,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|earthy|prediction threshold=0.430,False,False,True,False,False,False,False,False,False,False
+MTJ,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|powdery|prediction threshold=0.400,False,False,True,False,False,True,False,False,False,False
+MUK,13004,CC(=O)C1CC1,,True,False,False,propylene glycol,PG,0.1,10.0,45.0,10.0,10.0,mixed,CC2(C1CC1)OCC(O2)C,neutral,,gnn|sweet|prediction threshold=0.378,False,False,False,False,False,True,False,False,True,False
+MWN,,,,True,False,False,,,1.0,10.0,55.0,10.0,10.0,contaminated,,bad,Confirmed nutty impurity,gnn|not coffee|prediction threshold=0.400,False,True,False,False,False,False,False,False,False,False
+MZZ,101335,C=CCOc1ccccc1C=O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|fruity|prediction threshold=0.318,False,False,True,False,False,True,False,False,False,False
+NCO,17673,CC1=NN(C)C(=O)C1,,True,False,False,,,1.0,,,,,,,,,gnn|nutty|prediction threshold=0.644,False,True,False,False,False,False,False,False,True,False
+NGL,11417,Cc1ccncc1C,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|smoky|prediction threshold=0.419,False,False,False,False,False,False,False,False,True,False
+NLM,70259,Cc1c[nH]c(C)n1,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,contaminated,,unknown,,gnn|green|prediction threshold=0.297,False,False,False,False,False,False,False,False,True,False
+NMR,,,,True,False,False,,,1.0,,,,,,,,,gnn|ozone|prediction threshold=0.095,False,False,False,False,False,False,False,False,False,False
+NMW,,,,True,False,False,,,1.0,,,,,,,,,gnn|herbal|prediction threshold=0.256,False,False,False,False,False,False,False,False,False,False
+NNS,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,Suspected PH3 impurity,gnn|cucumber|prediction threshold=0.043,False,False,False,False,False,False,False,False,True,False
+NPN,69525,CC(C)CCN(CCC(C)C)CCC(C)C,,True,False,False,propylene glycol,PG,0.05,,,,,,,,,rf|cheesy|prediction threshold=0.050,False,True,False,False,False,False,False,False,False,True
+NSO,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+NUJ,6602188,C[C@]12C(=O)OC(=O)[C@H]1[C@H]1C=C[C@@H]2C1,,True,False,False,propylene glycol,PG,0.5,,,,,,,,,rf|mint|prediction threshold=0.136,False,False,False,False,False,False,False,False,False,True
+NUQ,11858898,CC(C)(C)OC(=O)Nc1nccs1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|fruity|prediction threshold=0.400,False,True,False,False,False,False,False,False,False,True
+NXO,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+NXT,285869,CC1(C)Oc2ccccc2O1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|spicy|prediction threshold=0.569,False,False,True,False,False,False,False,False,False,False
+NZX,,,,True,False,False,mineral oil,MO,0.1,,,,,,,,,gnn|woody|prediction threshold=0.324,False,False,True,False,False,False,False,False,False,False
+OAE,,,,True,False,False,,,1.0,,,,,,,,,rf|not meaty|prediction threshold=0.204,False,True,False,False,False,False,False,False,True,False
+OBA,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|caramellic|prediction threshold=0.613,False,False,False,False,True,False,False,False,False,False
+OCC,244030,c1ccc(C2=NCCO2)cc1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|honey|prediction threshold=0.348,False,False,True,False,False,False,False,False,False,False
+ODU,18508,CC(C)(C)C1CCCCC1,,True,False,False,,,1.0,15.0,45.0,10.0,10.0,mixed,,neutral,,rf|pine|prediction threshold=0.038,False,False,False,False,False,False,False,True,False,False
+OFL,853166,COC(=O)[C@H]1COC(C)(C)O1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|buttery|prediction threshold=0.223,False,False,False,False,True,False,False,False,False,False
+OHF,75080,C=C(CC(=O)OCCCC)C(=O)OCCCC,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|not woody|prediction threshold=0.400,False,False,False,False,True,False,False,False,False,True
+OLM,18066,NC1CCCc2ccccc21,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not mint|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,False
+OPG,18391,CSc1ccc(O)cc1C,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|cheesy|prediction threshold=0.060,True,False,True,False,False,False,False,False,False,False
+OPX,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|ozone|prediction threshold=0.014,False,True,False,False,True,False,False,False,False,False
+OQR,1549520,C/C(=C\c1ccccc1)[N+](=O)[O-],,True,False,False,,,1.0,,,,,,,,,rf|sharp|prediction threshold=0.060,False,False,True,False,False,False,False,False,False,False
+OTE,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|fatty|prediction threshold=0.090,False,False,True,False,False,False,False,False,False,False
+OTQ,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+OUY,3015660,CCCCCCn1ccnc1,,True,False,False,neat,neat,1.0,,,,,,,,,rf|green|prediction threshold=0.400,False,False,False,False,False,False,False,True,False,False
+OVF,,,,True,False,False,neat,neat,1.0,,,,,,,,,rf|fruity|prediction threshold=0.400,False,True,False,False,False,False,False,False,False,True
+OWC,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+OXW,854146,CCC1=C(C)CNC1=O,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|caramellic|prediction threshold=0.530,False,True,False,False,False,False,False,False,False,False
+OZP,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,Suspected PH3 impurity,rf|tomato|prediction threshold=0.024,False,False,False,False,False,False,False,False,True,False
+PAW,40895,CCC(O)COC,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|green|prediction threshold=0.297,False,False,False,False,False,False,False,False,True,False
+PBI,,,,True,True,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,mixed,,unknown,,gnn|citrus|prediction threshold=0.550,False,False,False,True,False,False,False,False,False,False
+PCT,,,,True,False,False,,,1.0,,,,,,,,,gnn|ozone|prediction threshold=0.126,False,False,False,False,False,False,False,True,True,False
+PFP,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|cheesy|prediction threshold=0.216,False,True,False,True,False,False,False,False,True,False
+PJK,55282858,O=C1C[C@H]2C[C@@H]1C1CCCC12,,True,False,False,,,1.0,,,,,,,,,gnn|woody|prediction threshold=0.753,False,False,False,False,False,True,False,False,False,False
+PKB,76397,CC(C)Sc1ccccc1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|tropical|prediction threshold=0.319,True,False,True,False,False,False,False,False,False,False
+PKM,67327,CCN(CC)CCOCCO,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,rf|cucumber|prediction threshold=0.014,False,True,False,False,False,False,False,False,False,False
+PKP,78891,N#CCSc1ccccc1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|meaty|prediction threshold=0.182,True,False,True,True,False,False,False,False,False,False
+PLC,,,,True,False,False,neat,neat,1.0,10.0,55.0,10.0,10.0,inconclusive,,unknown,,gnn|sharp|prediction threshold=0.400,False,False,False,False,False,False,True,False,True,False
+PLF,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|floral|prediction threshold=0.259,False,True,True,False,False,True,False,False,False,True
+PLK,,,,True,False,False,propylene glycol,PG,0.1,10.0,45.0,10.0,10.0,mixed,CC1=C(SC=N1)CCO,bad,,rf|berry|prediction threshold=0.060,False,False,False,False,False,False,False,False,False,False
+PNH,,,,True,False,False,propylene glycol,PG,0.5,,,,,,,,,gnn|rummy|prediction threshold=0.252,False,False,False,False,True,False,False,False,False,False
+PQG,,,,True,False,False,,,1.0,,,,,,,,,rf|not fruity|prediction threshold=0.920,False,False,False,False,False,False,False,False,False,False
+PRY,136911,O=C1CC(c2ccccc2)C(=O)O1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|caramellic|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,True
+PSA,64184,O=C1C2CC3CC1CC(O)(C3)C2,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|woody|prediction threshold=0.400,False,False,False,False,False,True,False,False,False,False
+PSK,70965,Cc1ccc2[nH]c(C)cc2c1,,True,False,False,,,1.0,,,,,,,,,gnn|earthy|prediction threshold=0.524,False,False,True,False,False,False,False,False,False,False
+PTB,,,,True,False,False,,,1.0,,,,,,,,,rf|winey|prediction threshold=0.146,False,False,False,True,False,False,False,False,False,False
+PTF,15013,CC(=O)OCCN(C)C,,True,True,False,propylene glycol,PG,0.1,10.0,45.0,10.0,10.0,mixed,CNC,good,Confirmed dimethylamine impurity,gnn|not sulfurous|prediction threshold=0.400,False,True,False,False,True,False,False,False,False,False
+PVA,,,,True,False,False,,,1.0,,,,,,,,,rf|not buttery|prediction threshold=0.062,False,False,True,False,True,False,False,False,False,True
+PXT,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,Garlicky michael acceptor,gnn|cheesy|prediction threshold=0.400,False,True,False,False,False,False,False,False,True,False
+PZC,,,,True,False,False,propylene glycol,PG,0.3,2.0,30.0,10.0,2.0,clean,,neutral,,gnn|not waxy|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+QAK,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|coconut|prediction threshold=0.400,False,False,False,False,True,False,False,False,False,False
+QBM,76652,NC(CO)Cc1ccccc1,,True,True,False,,,1.0,,,,,,,,,gnn|metallic|prediction threshold=0.206,False,True,True,False,False,False,False,False,False,False
+QES,11074,CN1C(=O)c2ccccc2C1=O,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|coconut|prediction threshold=0.032,False,True,True,False,False,False,False,False,False,False
+QFO,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|cucumber|prediction threshold=0.400,False,False,False,True,False,False,False,False,True,False
+QGE,80222,CC(=O)c1cccc(C#N)c1,,True,False,False,,,1.0,,,,,,,,,rf|hay|prediction threshold=0.088,False,False,True,True,False,True,False,False,False,False
+QIQ,,,,True,False,False,,,1.0,10.0,55.0,10.0,20.0,contaminated,,bad,,gnn|cheesy|prediction threshold=0.132,False,False,False,False,False,False,True,False,False,False
+QJU,,CSC(=N)N.OS(=O)(=O)O,,True,False,False,water,water,0.1,,,,,,,,Accidentally included in study - misplaced bottle,,True,True,False,False,False,False,False,False,False,False
+QKU,75200,O=C(O)CCCC1CCCCC1,,True,False,False,,,1.0,,,,,,,,,gnn|dairy|prediction threshold=0.194,False,False,False,False,False,False,True,True,False,False
+QLX,,,,True,False,False,,,1.0,,,,,,,,,gnn|citrus|prediction threshold=0.162,False,False,False,False,False,False,False,False,False,True
+QNI,227328,O=Cc1csc2ccccc12,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|sweet|prediction threshold=0.400,False,False,True,False,False,True,False,False,False,False
+QQE,,,,True,True,False,propylene glycol,PG,0.3,,,,,,,,,gnn|not cucumber|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+QQJ,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|honey|prediction threshold=0.116,False,False,True,False,False,False,True,False,False,False
+QQM,,,,True,False,False,,,1.0,,,,,,,,,rf|coffee|prediction threshold=0.074,False,False,False,False,False,False,False,False,False,False
+QSM,,,,True,False,False,,,1.0,,,,,,,,,rf|earthy|prediction threshold=0.209,False,False,False,False,False,False,False,False,False,False
+QTV,,,,True,False,False,,,1.0,,,,,,,,,gnn|meaty|prediction threshold=0.512,True,True,False,True,False,False,False,False,True,False
+QWB,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|mint|prediction threshold=0.330,False,False,True,False,False,False,False,False,False,False
+QZH,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|not sour|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,False
+RDB,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|spicy|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+RIP,,,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,contaminated,,unknown,Confirmed smoky/camphor impurity,rf|fermented|prediction threshold=0.104,False,False,False,False,False,False,False,True,False,False
+RJI,,,,True,False,False,propylene glycol,PG,0.005,,,,,,,,,rf|hay|prediction threshold=0.088,False,False,True,False,False,False,False,False,False,False
+RLK,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|ozone|prediction threshold=0.014,False,False,False,False,False,False,False,False,False,False
+RMP,139575,Cn1ccnc1C=O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|roasted|prediction threshold=0.641,False,False,False,False,False,True,False,False,True,False
+RNU,74496,CC1=NC(C)(C)CO1,,True,False,False,propylene glycol,PG,0.001,,,,,,,,,gnn|earthy|prediction threshold=0.430,False,False,False,False,False,False,False,False,True,False
+ROC,,,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,mixed,,unknown,,gnn|sweet|prediction threshold=0.378,False,False,False,False,False,False,False,True,False,False
+ROE,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+ROO,139001,Cc1n[nH]c(C)n1,,True,False,False,,,1.0,,,,,,,,,rf|nutty|prediction threshold=0.248,False,False,False,False,False,False,False,False,True,False
+RQY,,,,True,False,False,,,1.0,,,,,,,,,rf|not rummy|prediction threshold=0.076,False,False,False,True,True,False,False,False,False,False
+RSD,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not orange|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+RUC,2733989,CNCCC(O)c1ccccc1,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|fatty|prediction threshold=0.167,False,True,True,False,False,False,False,False,False,False
+RUT,,,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,contaminated,CC(=O)C(=O)C,good,Confirmed diacetyl impurity,rf|meaty|prediction threshold=0.182,False,True,False,False,False,False,False,False,True,False
+RVX,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|coffee|prediction threshold=0.166,False,False,False,True,False,False,False,False,True,False
+RYY,10740,C=C(c1ccccc1)c1ccccc1,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,rf|not rose|prediction threshold=0.199,False,False,True,False,False,False,False,False,False,True
+SEO,88245,COC(=O)c1cc(C)on1,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|fruity|prediction threshold=0.390,False,False,False,False,True,False,False,False,False,False
+SHH,,,,True,False,False,,,1.0,,,,,,,,,gnn|musk|prediction threshold=0.206,False,False,False,False,False,False,False,False,False,True
+SIE,6672,Cc1cccc(C)c1[N+](=O)[O-],,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|herbal|prediction threshold=0.256,False,False,True,False,False,False,False,False,False,False
+SKU,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|buttery|prediction threshold=0.072,False,False,False,False,False,False,False,False,True,False
+SNA,,,,True,False,False,propylene glycol,PG,0.05,,,,,,,,,rf|not cucumber|prediction threshold=0.010,False,False,False,False,True,False,False,False,False,False
+SOE,,,,True,True,False,propylene glycol,PG,0.1,,,,,,,,,gnn|honey|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+SPQ,689056,Cc1cc(C#N)c(N)s1,,True,False,False,,,1.0,,,,,,,,,rf|green|prediction threshold=0.264,False,True,False,True,False,False,False,False,False,False
+SQP,14510,Nc1ccc(S)cc1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,Low intensity,gnn|fatty|prediction threshold=0.174,True,True,True,False,False,False,False,False,True,False
+SRY,,,,True,False,False,,,1.0,,,,,,,,,rf|dairy|prediction threshold=0.046,False,False,False,False,False,False,True,False,False,False
+STF,70126,COc1cc(C)cc(C)c1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not earthy|prediction threshold=0.209,False,False,True,False,False,False,False,False,False,False
+STM,12132796,COC(=O)c1ccnc(C#N)c1,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|not vanilla|prediction threshold=0.400,False,False,False,True,True,False,False,False,False,False
+STR,61201,N#CCCNC1CCCCC1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,Low intensity,gnn|fatty|prediction threshold=0.400,False,True,False,True,False,False,False,True,False,False
+SVD,,,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|rose|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+SVI,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|green|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+SWE,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|not hay|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+SZG,5324275,CC/C(C)=N/O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|sweet|prediction threshold=0.350,False,False,False,False,False,False,False,False,True,False
+TDC,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|floral|prediction threshold=0.513,False,False,False,False,False,False,False,False,False,True
+TDI,66168,N#CC1(c2ccccc2)CCCC1,,True,True,False,propylene glycol,PG,0.3,,,,,,,,,gnn|ozone|prediction threshold=0.400,False,False,True,True,False,False,False,True,False,True
+TEU,,,,True,False,False,,,1.0,,,,,,,,,rf|nutty|prediction threshold=0.298,False,False,False,False,False,False,False,False,True,False
+TGU,,,,True,False,False,,,1.0,,,,,,,,,rf|orange|prediction threshold=0.060,False,False,True,False,False,False,False,False,False,False
+TJU,7647,c1ccc(CCc2ccccc2)cc1,,True,False,False,,,1.0,,,,,,,,,rf|not cooling|prediction threshold=0.026,False,False,True,False,False,False,False,False,False,True
+TKH,304271,O=C(O)c1cscn1,,True,False,False,,,1.0,,,,,,,,Suspected sulfurous impurity,rf|nutty|prediction threshold=0.298,False,False,False,False,False,False,True,False,True,False
+TLT,579491,COc1ccc(OCC#N)cc1,,True,False,False,,,1.0,,,,,,,,,rf|not powdery|prediction threshold=0.104,False,False,True,True,False,False,False,False,False,False
+TOY,,,,True,True,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not nutty|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,True
+TPN,2733170,CC(C)(C)OC(=O)NCCCCCCN,,True,False,False,propylene glycol,PG,0.3,,,,,,,,Low intensity,gnn|fatty|prediction threshold=0.400,False,True,False,False,False,False,False,True,False,True
+TPS,8428,CCNc1cc(O)ccc1C,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,gnn|smoky|prediction threshold=0.419,False,True,True,False,False,False,False,False,False,False
+TRC,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|fruity|prediction threshold=0.390,False,True,False,False,False,False,False,False,False,False
+TRH,87298,C1CCC(N2CCNCC2)CC1,,True,False,False,,,1.0,10.0,55.0,10.0,10.0,contaminated,,unknown,Confirmed fishy impurity,rf|mint|prediction threshold=0.136,False,True,False,False,False,False,False,True,False,False
+TSR,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+TTE,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|floral|prediction threshold=0.400,False,False,True,False,False,False,False,True,False,False
+TUD,14100,N#CCCNc1ccccc1,,True,False,False,,,1.0,,,,,,,,,gnn|grassy|prediction threshold=0.106,False,True,True,True,False,False,False,False,False,False
+TVX,,,,True,False,False,propylene glycol,PG,0.07,,,,,,,,,gnn|peach|prediction threshold=0.183,False,False,False,False,False,True,False,True,False,True
+TWI,7128364,O=C(O)[C@@H]1CC=CCC1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|grassy|prediction threshold=0.157,False,False,False,False,False,False,True,False,False,False
+TYB,16278,CC(=O)CC(=O)N(C)C,,True,False,False,,,1.0,,,,,,,,,rf|caramellic|prediction threshold=0.170,False,True,False,False,False,True,False,False,False,False
+TZN,3219133,CN1C2CCCC1CC(=NO)C2,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|cooling|prediction threshold=0.219,False,True,False,False,False,False,False,False,False,False
+UBS,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not spicy|prediction threshold=0.470,False,False,True,False,False,False,False,False,False,False
+UBT,566339,CCCCc1ccsc1,,True,False,False,propylene glycol,PG,0.015,,,,,,,,,gnn|not dairy|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+UBZ,98203,CCN1CCC(O)C1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|alcoholic|prediction threshold=0.048,False,True,False,False,False,False,False,False,True,False
+UDP,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|garlic|prediction threshold=0.067,True,False,False,False,False,False,False,False,True,False
+UGH,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not musty|prediction threshold=0.118,False,False,False,False,True,False,False,False,False,False
+UGR,,,,True,True,False,propylene glycol,PG,0.1,,,,,,,,,gnn|vanilla|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+ULU,26444,CCc1nnc(N)s1,,True,False,False,,,1.0,,,,,,,,,rf|garlic|prediction threshold=0.026,False,True,False,False,False,False,False,False,True,False
+UMX,,,,True,False,False,propylene glycol,PG,0.001,,,,,,,,,gnn|tropical|prediction threshold=0.400,True,False,False,False,False,False,False,False,False,False
+UNF,24781,Cc1cc(=O)[nH]o1,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|buttery|prediction threshold=0.223,False,False,False,False,False,False,False,False,True,False
+UNS,84474,CNCc1cccc2ccccc12,,True,False,False,propylene glycol,PG,0.5,,,,,,,,,gnn|animal|prediction threshold=0.289,False,True,True,False,False,False,False,False,False,True
+UOS,,,,True,False,False,,,1.0,,,,,,,,,gnn|berry|prediction threshold=0.296,False,False,False,False,False,False,False,False,False,False
+USG,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|metallic|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+UTG,5324978,CC[C@@H](N)c1ccccc1,,True,False,False,propylene glycol,PG,0.3,10.0,55.0,10.0,10.0,clean,,neutral,,gnn|not rose|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,False
+UUA,,,,True,False,False,,,1.0,,,,,,,,,gnn|musk|prediction threshold=0.099,False,False,False,False,False,True,False,False,False,True
+UVM,22601,O=[N+]([O-])c1ccc(C=NO)o1,,True,False,False,,,1.0,10.0,45.0,10.0,10.0,inconclusive,,unknown,,rf|buttery|prediction threshold=0.072,False,False,False,False,False,False,False,False,False,False
+UVW,7211,CCCC(O)C(CC)CO,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|dairy|prediction threshold=0.194,False,False,False,False,False,False,False,False,False,False
+UWO,,,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|caramellic|prediction threshold=0.568,False,False,False,False,True,True,False,False,False,True
+UXK,10197657,CC1(C)C[C@@H]1C(N)=O,,True,False,False,,,1.0,,,,,,,,,rf|woody|prediction threshold=0.192,False,True,False,False,False,False,False,False,True,False
+UXQ,,,,True,False,False,,,1.0,,,,,,,,Low intensity,gnn|powdery|prediction threshold=0.393,False,False,True,False,False,True,False,False,False,True
+UYA,136930,COC(=O)c1ccc[nH]1,,True,False,False,,,1.0,,,,,,,,,gnn|hay|prediction threshold=0.064,False,False,False,False,True,False,False,False,False,False
+VAU,,,,True,False,False,propylene glycol,PG,0.1,8.0,45.0,10.0,10.0,clean,,neutral,,rf|not tropical|prediction threshold=0.232,False,False,False,False,False,True,False,True,False,False
+VFA,,,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|not orange|prediction threshold=0.044,False,False,True,False,False,True,False,False,False,False
+VGG,2724027,CC[C@H](C)[C@H](N)CO,,True,False,False,propylene glycol,PG,0.3,,,,,,,,,gnn|not winey|prediction threshold=0.400,False,True,False,False,False,False,False,False,True,False
+VIT,6951556,CCOC(=O)[C@H](O)c1ccccc1,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|not herbal|prediction threshold=0.618,False,False,True,False,True,False,False,False,False,True
+VOA,,,,True,False,False,,,1.0,,,,,,,,,rf|citrus|prediction threshold=0.072,False,False,True,False,True,False,False,False,False,True
+VRJ,7378,Cc1cc(C)cc(C(C)(C)C)c1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|not musk|prediction threshold=0.400,False,False,True,False,False,False,False,False,False,False
+VSE,,,,True,False,False,,,1.0,,,,,,,,,gnn|coconut|prediction threshold=0.085,False,False,False,False,False,False,False,False,False,False
+VUB,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|fruity|prediction threshold=0.318,False,False,False,False,False,False,False,True,False,False
+VUO,1390,Cn1ccnc1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|musty|prediction threshold=0.400,False,False,False,False,False,False,False,False,True,False
+VWR,,,,True,False,False,,,1.0,,,,,,,,,rf|powdery|prediction threshold=0.104,False,False,True,False,False,False,False,False,False,False
+VZY,12233,CC(C)(C)CCO,,True,False,False,,,1.0,,,,,,,,,gnn|cheesy|prediction threshold=0.216,False,False,False,False,False,False,False,False,True,False
+WAI,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|pine|prediction threshold=0.171,False,False,True,False,False,False,False,False,False,False
+WCF,9815965,C=C(C)C(=O)OC1CC(C)(C)NC(C)(C)C1,,True,False,False,,,1.0,,,,,,,,,gnn|herbal|prediction threshold=0.519,False,True,False,False,True,False,False,False,False,True
+WCH,7021469,COC(=O)C1(C(=O)OC)CCC1,,True,False,False,propylene glycol,PG,0.01,4.0,45.0,10.0,10.0,contaminated,CSCCCSC,good,Confirmed garlicky impurity,gnn|fruity|prediction threshold=0.400,False,False,False,False,True,False,False,False,False,False
+WCQ,64799,N#CCC(=O)c1ccccc1,,True,False,False,,,1.0,,,,,,,,,rf|not camphoreous|prediction threshold=0.064,False,False,True,True,False,True,False,False,False,False
+WGR,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|garlic|prediction threshold=0.086,False,False,False,False,False,False,False,True,True,False
+WHI,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+WHV,5778885,C/C(N)=C\C(=O)OC(C)C,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|buttery|prediction threshold=0.062,False,True,False,False,True,False,False,False,False,False
+WKM,,,,True,False,False,propylene glycol,PG,0.15,,,,,,,,Suspected PH3 impurity,rf|cucumber|prediction threshold=0.010,False,False,False,False,False,False,False,False,True,False
+WTS,10434,O=C1CCCC(=O)C1,,True,True,False,neat,neat,1.0,10.0,55.0,10.0,10.0,inconclusive,,unknown,,gnn|not powdery|prediction threshold=0.400,False,False,False,False,False,True,False,False,True,False
+WUG,,,,True,False,False,,,1.0,,,,,,,,,rf|grassy|prediction threshold=0.028,False,False,False,False,False,False,False,False,False,False
+WXH,,,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,rf|herbal|prediction threshold=0.117,False,False,False,False,False,True,False,False,False,False
+XAY,736500,O=Cc1cc2ccccc2s1,,True,True,False,propylene glycol,PG,0.015,,,,,,,,,gnn|vanilla|prediction threshold=0.400,False,False,True,False,False,True,False,False,False,False
+XBH,10219606,CC1(C)[C@H]2C[C@@H]1[C@](C)(O)[C@H](O)C2,,True,False,False,,,1.0,,,,,,,,Low intensity,rf|lemon|prediction threshold=0.028,False,False,False,False,False,False,False,False,False,False
+XCM,8210,CCCCOCCOCCOCCCC,,True,True,False,neat,neat,1.0,,,,,,,,,gnn|not apple|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,True
+XEN,75551,CSCC(=O)O,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,2.0,mixed,,unknown,,gnn|dairy|prediction threshold=0.222,True,False,False,False,False,False,True,False,True,False
+XEU,,,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,rf|not berry|prediction threshold=0.060,False,False,False,False,True,False,False,False,False,False
+XFN,,,,True,False,False,,,1.0,,,,,,,,,gnn|roasted|prediction threshold=0.641,False,True,False,False,False,False,False,False,False,False
+XGE,,,,True,False,False,propylene glycol,PG,0.4,10.0,45.0,10.0,10.0,mixed,C1CCC2(CC1)OCCO2,bad,,gnn|grassy|prediction threshold=0.400,False,False,False,False,False,False,False,True,False,False
+XHR,69589,C1=C(N2CCOCC2)CCCC1,,True,False,False,,,1.0,,,,,,,,,rf|citrus|prediction threshold=0.072,False,True,False,False,False,False,False,True,False,False
+XKL,66221,CCOC(C)(OCC)OCC,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|fermented|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+XLB,3382465,CC(C)(C)S(N)=O,,True,False,False,water,ddH20,0.01,,,,,,,,Low intensity,gnn|dairy|prediction threshold=0.222,False,True,False,False,False,False,False,False,True,False
+XMP,75657,COC1=NCCCCC1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,Low intensity,gnn|earthy|prediction threshold=0.430,False,False,False,False,False,False,False,True,False,False
+XMX,39539,Cc1c[nH]c(C)c1,,True,False,False,propylene glycol,PG,0.01,,,,,,,,,gnn|smoky|prediction threshold=0.419,False,False,False,False,False,False,False,False,True,False
+XOD,7582,C1CCC(NC2CCCCC2)CC1,,True,False,False,water,ddH2O,0.3,,,,,,,,,gnn|animal|prediction threshold=0.400,False,True,False,False,False,False,False,True,False,True
+XOU,79282,Nc1ccccc1CCO,,True,False,False,,,1.0,,,,,,,,,rf|vanilla|prediction threshold=0.082,False,True,True,False,False,False,False,False,False,False
+XQA,13152,CC(C)(C)C(=O)C(C)(C)C,,True,False,False,propylene glycol,PG,0.015,,,,,,,,,gnn|pine|prediction threshold=0.187,False,False,False,False,False,True,False,False,False,False
+XRT,7098,CCN(Cc1ccccc1)c1ccccc1,,True,True,False,,,1.0,,,,,,,,,rf|metallic|prediction threshold=0.052,False,True,True,False,False,False,False,False,False,True
+XWW,66090,OC(c1ccccc1)C1CC1,,True,False,False,,,1.0,,,,,,,,,gnn|garlic|prediction threshold=0.002,False,False,True,False,False,False,False,False,False,False
+XXL,7884,COC(C)(C)CC(C)=O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|not sulfurous|prediction threshold=0.283,False,False,False,False,False,True,False,False,False,False
+XYD,293353,CCOC(=O)c1csc(C)n1,,True,False,False,,,1.0,,,,,,,,Suspected sulfurous impurity,gnn|tropical|prediction threshold=0.511,False,False,False,False,True,False,False,False,False,False
+YCD,9221,c1ccc2[nH]ncc2c1,,True,False,False,,,1.0,,,,,,,,,rf|cucumber|prediction threshold=0.010,False,False,True,False,False,False,False,False,False,False
+YGD,,,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|coffee|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+YGH,638113,COC(CSC)OC,,True,False,False,propylene glycol,PG,0.001,10.0,55.0,10.0,10.0,mixed,,neutral,,rf|meaty|prediction threshold=0.182,True,False,False,False,False,False,False,False,True,False
+YGY,81278,O=C1CCCN1C1CCCCC1,,True,False,False,propylene glycol,PG,0.8,,,,,,,,,rf|cooling|prediction threshold=0.026,False,True,False,False,False,False,False,True,False,False
+YOI,,,,True,False,False,,,1.0,,,,,,,,,rf|buttery|prediction threshold=0.062,False,False,True,False,True,False,False,False,False,True
+YOP,11098,CN(c1ccccc1)c1ccccc1,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|metallic|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,True
+YOQ,,,,True,False,False,propylene glycol,PG,0.05,10.0,45.0,10.0,10.0,mixed,CC1COC2(O1)CCCCC2,neutral,,rf|not waxy|prediction threshold=0.625,False,False,False,False,True,False,False,True,False,False
+YPH,2903,NC1CCCCCCC1,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|musk|prediction threshold=0.046,False,True,False,False,False,False,False,True,False,False
+YQW,79450,CCOC(C)=C(C#N)C#N,,True,False,False,neat,neat,1.0,,,,,,,,,gnn|green|prediction threshold=0.400,False,False,False,True,False,False,False,False,False,False
+YTH,121699,CCC(=O)CC(=O)OC,,True,False,False,neat,neat,1.0,10.0,55.0,10.0,15.0,mixed,,good,,gnn|not berry|prediction threshold=0.400,False,False,False,False,True,True,False,False,False,False
+YTJ,6810,O=C1OC(=O)C2CC=CCC12,,True,False,False,neat,neat,1.0,,,,,,,,Low intensity,gnn|buttery|prediction threshold=0.400,False,False,False,False,False,False,False,False,False,False
+YWZ,,,,True,False,False,propylene glycol,PG,0.001,,,,,,,,,gnn|garlic|prediction threshold=0.400,True,False,False,False,False,False,False,False,False,False
+YXB,,,,True,False,False,propylene glycol,PG,0.1,10.0,55.0,10.0,10.0,contaminated,,unknown,,rf|green|prediction threshold=0.264,False,False,False,False,False,False,False,False,False,False
+ZBG,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|jasmin|prediction threshold=0.036,False,True,True,False,False,False,False,False,False,True
+ZBL,66038,CSc1ccc(N)cc1,,True,False,False,propylene glycol,PG,0.01,10.0,55.0,10.0,10.0,contaminated,CSSSC,bad,Confirmed garlicky impurity,gnn|fatty|prediction threshold=0.174,True,True,True,False,False,False,False,False,False,False
+ZBS,,,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|herbal|prediction threshold=0.400,False,True,True,False,False,False,False,False,False,True
+ZDX,107311,CC1CN(C)CCC1=O,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,rf|caramellic|prediction threshold=0.164,False,True,False,False,False,True,False,False,False,False
+ZEW,,,,True,False,False,propylene glycol,PG,0.001,10.0,45.0,10.0,10.0,clean,,neutral,,gnn|cucumber|prediction threshold=0.400,False,False,False,True,False,False,False,True,False,False
+ZFC,520878,CCOc1cccnn1,,True,False,False,propylene glycol,PG,0.01,10.0,55.0,10.0,10.0,clean,,neutral,,rf|earthy|prediction threshold=0.154,False,False,False,False,False,False,False,False,False,False
+ZFZ,519272,CC(C)(C)OC(=O)C(C)(C)C,,True,False,False,,,1.0,,,,,,,,,gnn|pine|prediction threshold=0.171,False,False,False,False,True,False,False,False,False,False
+ZHN,74623,CN(C)CCCCCCO,,True,True,False,neat,neat,1.0,10.0,55.0,10.0,10.0,mixed,CNC,good,Confirmed dimethylamine impurity,gnn|not honey|prediction threshold=0.400,False,True,False,False,False,False,False,True,False,False
+ZIH,13705403,O=C(O)C1=COCCC1,,True,False,False,,,1.0,,,,,,,,,rf|caramellic|prediction threshold=0.164,False,False,False,False,False,False,True,False,False,False
+ZIV,9259,c1ccnnc1,,True,False,False,propylene glycol,PG,0.3,,,,,,,,,gnn|coffee|prediction threshold=0.621,False,False,False,False,False,False,False,False,True,False
+ZJR,,,,True,False,False,,,1.0,,,,,,,,,gnn|waxy|prediction threshold=0.112,False,False,False,False,False,False,False,False,False,True
+ZKC,9161,C1=Cc2cccc3cccc1c23,,True,False,False,,,1.0,,,,,,,,,gnn|sweet|prediction threshold=0.378,False,False,True,False,False,False,False,False,False,False
+ZMP,19463,CCN(O)CC,,True,False,False,propylene glycol,PG,0.1,,,,,,,,,gnn|alcoholic|prediction threshold=0.024,False,True,False,False,False,False,False,False,True,False
+ZOY,,,,True,False,False,,,1.0,,,,,,,,,rf|not sweet|prediction threshold=0.806,False,False,True,False,False,True,False,False,False,True
+ZSB,,,,True,False,False,water,H2O,0.1,,,,,,,,,rf|nutty|prediction threshold=0.298,False,False,False,False,False,False,False,False,True,False
+ZTW,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+ZUJ,,,,True,False,False,,,1.0,,,,,,,,,gnn|coconut|prediction threshold=0.170,False,False,False,False,False,True,False,False,True,False
+ZUZ,,,,True,False,False,propylene glycol,PG,0.2,,,,,,,,,gnn|powdery|prediction threshold=0.494,False,False,True,False,False,True,False,False,False,False
+ZWB,,,,False,True,False,,,,,,,,,,,,,,,,,,,,,,
+ZWN,89148,Nc1ccc2c(c1)OCCO2,,True,False,False,propylene glycol,PG,0.25,,,,,,,,,rf|powdery|prediction threshold=0.104,False,True,True,False,False,False,False,False,False,False
+ZZF,66220,CCCC(C)(CO)CO,,True,False,False,,,1.0,,,,,,,,,gnn|rose|prediction threshold=0.282,False,False,False,False,False,False,False,False,False,False
+ZZG,81239,COCc1ccc(COC)cc1,,True,False,False,,,1.0,,,,,,,,,rf|hay|prediction threshold=0.052,False,False,True,False,False,False,False,False,False,False
