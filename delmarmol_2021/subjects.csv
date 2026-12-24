@@ -1,0 +1,45 @@
+Subject,gene_symbol,species,accession,variant,target_type,source_name
+AbOrco,Orco,Apocrypta bakeri,PDB:6C70,Orco wild-type,Orco (homomeric),A. bakeri Orco
+AbOrco+AgOR28,Orco;OR28,Apocrypta bakeri;Anopheles gambiae,PDB:6C70,Orco wild-type;OR28 wild-type,Orco/OR heteromer,A. bakeri Orco / A. gambiae OR28
+AbOrco_Q472A,Orco,Apocrypta bakeri,PDB:6C70,Orco Q472A,Orco (homomeric),A. bakeri Orco Q472A
+AbOrco_Q472A+AgOR28,Orco;OR28,Apocrypta bakeri;Anopheles gambiae,PDB:6C70,Orco Q472A;OR28 wild-type,Orco/OR heteromer,A. bakeri Orco Q472A / A. gambiae OR28
+AgOR28,OR28,Anopheles gambiae,,OR28 wild-type,OR expressed without Orco,A. gambiae OR28
+MhOR1,MhOR1,Machilis hrabei,,wild-type,OR (homomeric),wild-type MhOR1
+MhOR1_C402A,MhOR1,Machilis hrabei,,C402A,OR (homomeric),MhOR1 C402A
+MhOR1_G169A,MhOR1,Machilis hrabei,,G169A,OR (homomeric),MhOR1 G169A
+MhOR1_I107A,MhOR1,Machilis hrabei,,I107A,OR (homomeric),MhOR1 I107A
+MhOR1_L102A,MhOR1,Machilis hrabei,,L102A,OR (homomeric),MhOR1 L102A
+MhOR1_L227A,MhOR1,Machilis hrabei,,L227A,OR (homomeric),MhOR1 L227A
+MhOR1_L398A,MhOR1,Machilis hrabei,,L398A,OR (homomeric),MhOR1 L398A
+MhOR1_M231A,MhOR1,Machilis hrabei,,M231A,OR (homomeric),MhOR1 M231A
+MhOR1_M231I,MhOR1,Machilis hrabei,,M231I,OR (homomeric),MhOR1 M231I
+MhOR1_S166A,MhOR1,Machilis hrabei,,S166A,OR (homomeric),MhOR1 S166A
+MhOR1_T103A,MhOR1,Machilis hrabei,,T103A,OR (homomeric),MhOR1 T103A
+MhOR1_W173A,MhOR1,Machilis hrabei,,W173A,OR (homomeric),MhOR1 W173A
+MhOR1_Y106A,MhOR1,Machilis hrabei,,Y106A,OR (homomeric),MhOR1 Y106A
+MhOR1_Y399A,MhOR1,Machilis hrabei,,Y399A,OR (homomeric),MhOR1 Y399A
+MhOR5,MhOR5,Machilis hrabei,,wild-type,OR (homomeric),wild-type MhOR5
+MhOR5_F92A,MhOR5,Machilis hrabei,,F92A,OR (homomeric),MhOR5 F92A
+MhOR5_G154A,MhOR5,Machilis hrabei,,G154A,OR (homomeric),MhOR5 G154A
+MhOR5_I213A,MhOR5,Machilis hrabei,,I213A,OR (homomeric),MhOR5 I213A
+MhOR5_I213M,MhOR5,Machilis hrabei,,I213M,OR (homomeric),MhOR5 I213M
+MhOR5_L379A,MhOR5,Machilis hrabei,,L379A,OR (homomeric),MhOR5 L379A
+MhOR5_L465A,MhOR5,Machilis hrabei,,L465A,OR (homomeric),MhOR5 L465A
+MhOR5_M209A,MhOR5,Machilis hrabei,,M209A,OR (homomeric),MhOR5 M209A
+MhOR5_M209L,MhOR5,Machilis hrabei,,M209L,OR (homomeric),MhOR5 M209L
+MhOR5_M209V,MhOR5,Machilis hrabei,,M209V,OR (homomeric),MhOR5 M209V
+MhOR5_Q467A,MhOR5,Machilis hrabei,,Q467A,OR (homomeric),MhOR5 Q467A
+MhOR5_Q467E,MhOR5,Machilis hrabei,,Q467E,OR (homomeric),MhOR5 Q467E
+MhOR5_Q467N,MhOR5,Machilis hrabei,,Q467N,OR (homomeric),MhOR5 Q467N
+MhOR5_Q467R,MhOR5,Machilis hrabei,,Q467R,OR (homomeric),MhOR5 Q467R
+MhOR5_S151A,MhOR5,Machilis hrabei,,S151A,OR (homomeric),MhOR5 S151A
+MhOR5_T87A,MhOR5,Machilis hrabei,,T87A,OR (homomeric),MhOR5 T87A
+MhOR5_V468A,MhOR5,Machilis hrabei,,V468A,OR (homomeric),MhOR5 V468A
+MhOR5_V468Q,MhOR5,Machilis hrabei,,V468Q,OR (homomeric),MhOR5 V468Q
+MhOR5_V88A,MhOR5,Machilis hrabei,,V88A,OR (homomeric),MhOR5 V88A
+MhOR5_W158A,MhOR5,Machilis hrabei,,W158A,OR (homomeric),MhOR5 W158A
+MhOR5_Y362A,MhOR5,Machilis hrabei,,Y362A,OR (homomeric),MhOR5 Y362A
+MhOR5_Y362F,MhOR5,Machilis hrabei,,Y362F,OR (homomeric),MhOR5 Y362F
+MhOR5_Y380A,MhOR5,Machilis hrabei,,Y380A,OR (homomeric),MhOR5 Y380A
+MhOR5_Y383A,MhOR5,Machilis hrabei,,Y383A,OR (homomeric),MhOR5 Y383A
+MhOR5_Y91A,MhOR5,Machilis hrabei,,Y91A,OR (homomeric),MhOR5 Y91A

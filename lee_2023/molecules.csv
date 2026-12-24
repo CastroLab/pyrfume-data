@@ -1,0 +1,228 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+541,151.12,C1=CC(=CC=C1C=O)[N+](=O)[O-],4-nitrobenzaldehyde,4-nitrobenzaldehyde
+1390,82.11,CN1C=CN=C1,1-methylimidazole,1-methylimidazole
+2903,127.23,C1CCCC(CCC1)N,cyclooctanamine,cyclooctanamine
+2915,152.29,C(CSSCCN)N,2-(2-aminoethyldisulfanyl)ethanamine,cystamine
+6112,206.33,C1CSS[C@@H]1CCCCC(=O)O,5-[(3R)-dithiolan-3-yl]pentanoic acid,lipoic acid
+6501,206.24,CCOC(=O)C1C(O1)(C)C2=CC=CC=C2,ethyl 3-methyl-3-phenyloxirane-2-carboxylate,ethyl methylphenylglycidate
+6672,151.16,CC1=C(C(=CC=C1)C)[N+](=O)[O-],"1,3-dimethyl-2-nitrobenzene","1,3-dimethyl-2-nitrobenzene"
+6782,278.35,CC(C)COC(=O)C1=CC=CC=C1C(=O)OCC(C)C,"bis(2-methylpropyl) benzene-1,2-dicarboxylate",diisobutyl phthalate
+6810,152.15,C1C=CCC2C1C(=O)OC2=O,"3a,4,7,7a-tetrahydro-2-benzofuran-1,3-dione","1,2,3,6-tetrahydrophthalic anhydride"
+6989,150.22,CC1=CC(=C(C=C1)C(C)C)O,5-methyl-2-propan-2-ylphenol,thymol
+7015,169.23,C1=CC=C(C=C1)C2=CC=CC=C2N,2-phenylaniline,2-aminobiphenyl
+7067,179.26,CCN(CCO)C1=CC=CC(=C1)C,2-(N-ethyl-3-methylanilino)ethanol,2-(n-ethyl-m-toluidino)ethanol
+7098,211.31,CCN(CC1=CC=CC=C1)C2=CC=CC=C2,N-benzyl-N-ethylaniline,n-benzyl-n-ethylaniline
+7127,178.23,COC1=C(C=C(C=C1)CC=C)OC,"1,2-dimethoxy-4-prop-2-enylbenzene",methyl eugenol
+7211,146.23,CCCC(C(CC)CO)O,"2-ethylhexane-1,3-diol","2-ethyl-1,3-hexanediol"
+7218,119.17,C1C2CC(C1C=C2)C#N,bicyclo[2.2.1]hept-5-ene-2-carbonitrile,bicyclo[2.2.1]hept-5-ene-2-carbonitrile
+7219,116.16,C1C=CC2=CC=CC=C21,1H-indene,indene
+7350,144.26,CC(CCN(C)C)N(C)C,"1-N,1-N,3-N,3-N-tetramethylbutane-1,3-diamine","n,n,n',n'-tetramethyl-1,3-butanediamine"
+7378,162.28,CC1=CC(=CC(=C1)C(C)(C)C)C,"1-tert-butyl-3,5-dimethylbenzene",5-tert-butyl-m-xylene
+7502,105.14,C=CC1=CC=NC=C1,4-ethenylpyridine,4-vinylpyridine
+7582,181.32,C1CCC(CC1)NC2CCCCC2,N-cyclohexylcyclohexanamine,dicyclohexylamine
+7647,182.27,C1=CC=C(C=C1)CCC2=CC=CC=C2,2-phenylethylbenzene,"1,2-diphenylethane"
+7765,118.18,CCOC(C)OCC,"1,1-diethoxyethane",acetal
+7791,241.46,CCCCC(CC)CNCC(CC)CCCC,2-ethyl-N-(2-ethylhexyl)hexan-1-amine,bis(2-ethylhexyl)amine
+7884,130.19,CC(=O)CC(C)(C)OC,4-methoxy-4-methylpentan-2-one,4-methoxy-4-methyl-2-pentanone
+7921,100.12,CC1CCC(=O)O1,5-methyloxolan-2-one,gamma-valerolactone
+8210,218.34,CCCCOCCOCCOCCCC,1-[2-(2-butoxyethoxy)ethoxy]butane,diethylene glycol dibutyl ether
+8428,151.21,CCNC1=C(C=CC(=C1)O)C,3-(ethylamino)-4-methylphenol,3-(ethylamino)-4-methylphenol
+9161,152.2,C1=CC2=C3C(=C1)C=CC3=CC=C2,acenaphthylene,acenaphthylene
+9221,118.14,C1=CC=C2C(=C1)C=NN2,1H-indazole,1h-indazole
+9259,80.09,C1=CC=NN=C1,pyridazine,pyridazine
+10332,122.17,CC1=CC(=C(C=C1)N)N,"4-methylbenzene-1,2-diamine","3,4-diaminotoluene"
+10434,112.13,C1CC(=O)CC(=O)C1,"cyclohexane-1,3-dione","1,3-cyclohexanedione"
+10740,180.25,C=C(C1=CC=CC=C1)C2=CC=CC=C2,1-phenylethenylbenzene,"1,1-diphenylethylene"
+10876,138.12,C1=COC(=C1)C=CC(=O)O,3-(furan-2-yl)prop-2-enoic acid,furylacrylic acid
+10947,238.41,CC1CCCCCCCCCCCCC(=O)C1,3-methylcyclopentadecan-1-one,3-methylcyclopentadecanone
+10976,116.2,CCCCCC(C)O,heptan-2-ol,2-heptanol
+11074,161.16,CN1C(=O)C2=CC=CC=C2C1=O,"2-methylisoindole-1,3-dione",n-methylphthalimide
+11098,183.25,CN(C1=CC=CC=C1)C2=CC=CC=C2,N-methyl-N-phenylaniline,n-methyldiphenylamine
+11417,107.16,CC1=C(C=NC=C1)C,"3,4-dimethylpyridine","3,4-lutidine"
+11552,86.13,CC(C)CC=O,3-methylbutanal,3-methylbutanal
+11564,112.22,CC1CCCC(C1)C,"1,3-dimethylcyclohexane","1,3-dimethylcyclohexane"
+12194,116.16,CCNC(=O)NCC,"1,3-diethylurea","1,3-diethylurea"
+12233,102.18,CC(C)(C)CCO,"3,3-dimethylbutan-1-ol","3,3-dimethyl-1-butanol"
+12302,103.12,CCCC[N+](=O)[O-],1-nitrobutane,1-nitrobutane
+12813,170.25,CCCCCCC1CCC(=O)O1,5-hexyloxolan-2-one,gamma-decalactone
+12975,157.26,CCCCN(CCCC)C=O,"N,N-dibutylformamide","n,n-dibutylformamide"
+12992,110.2,CC(=CC=C(C)C)C,"2,5-dimethylhexa-2,4-diene","2,5-dimethyl-2,4-hexadiene"
+13004,84.12,CC(=O)C1CC1,1-cyclopropylethanone,cyclopropyl methyl ketone
+13152,142.24,CC(C)(C)C(=O)C(C)(C)C,"2,2,4,4-tetramethylpentan-3-one","2,2,4,4-tetramethylpentan-3-one"
+13220,155.24,CC1(CC(=O)CC(N1)(C)C)C,"2,2,6,6-tetramethylpiperidin-4-one",triacetonamine
+13224,159.19,CC1=NC2=C(C=CC=C2O)C=C1,2-methylquinolin-8-ol,8-hydroxyquinaldine
+13616,144.21,COC1(CCCCC1)OC,"1,1-dimethoxycyclohexane","1,1-dimethoxycyclohexane"
+13617,140.18,CC1(C(=O)C(C1=O)(C)C)C,"2,2,4,4-tetramethylcyclobutane-1,3-dione","tetramethylcyclobutane-1,3-dione"
+14057,116.16,CC(C)(C)CC(=O)O,"3,3-dimethylbutanoic acid","3,3-dimethylbutyric acid"
+14100,146.19,C1=CC=C(C=C1)NCCC#N,3-anilinopropanenitrile,3-anilinopropionitrile
+14286,121.14,CC(=O)C1=CC=CC=N1,1-pyridin-2-ylethanone,2-acetylpyridine
+14510,125.2,C1=CC(=CC=C1N)S,4-aminobenzenethiol,4-aminothiophenol
+15013,131.18,CC(=O)OCCN(C)C,2-(dimethylamino)ethyl acetate,2-(dimethylamino)ethyl acetate
+15112,70.09,CN(C)C#N,dimethylcyanamide,dimethylcyanamide
+15512,112.17,C1CC(CC=C1)CO,cyclohex-3-en-1-ylmethanol,cyclohex-3-en-1-ylmethanol
+15651,137.18,C1=CC=C(C=C1)OCCN,2-phenoxyethanamine,2-phenoxyethylamine
+16278,129.16,CC(=O)CC(=O)N(C)C,"N,N-dimethyl-3-oxobutanamide","n,n-dimethylacetoacetamide"
+16587,130.19,CC1=CC2=CC=CC=C2C1,2-methyl-1H-indene,2-methyl-1h-indene
+16590,146.28,C=CCSSCC=C,3-(prop-2-enyldisulfanyl)prop-1-ene,diallyl disulfide
+17045,101.15,CC(C)(C)NC=O,N-tert-butylformamide,n-tert-butylformamide
+17673,112.13,CC1=NN(C(=O)C1)C,"2,5-dimethyl-4H-pyrazol-3-one","3h-pyrazol-3-one, 2,4-dihydro-2,5-dimethyl-"
+17727,200.37,C(CCCCCCN)CCCCCN,"dodecane-1,12-diamine","1,12-diaminododecane"
+18066,147.22,C1CC(C2=CC=CC=C2C1)N,"1,2,3,4-tetrahydronaphthalen-1-amine","1,2,3,4-tetrahydro-1-naphthylamine"
+18232,129.2,C1CCN(CC1)CCO,2-piperidin-1-ylethanol,2-piperidinoethanol
+18298,154.21,C=CC(=O)OC1CCCCC1,cyclohexyl prop-2-enoate,cyclohexyl acrylate
+18391,154.23,CC1=C(C=CC(=C1)O)SC,3-methyl-4-methylsulfanylphenol,3-methyl-4-(methylthio)phenol
+18508,140.27,CC(C)(C)C1CCCCC1,tert-butylcyclohexane,tert-butylcyclohexane
+18635,104.17,CSCCC=O,3-methylsulfanylpropanal,3-(methylthio)propionaldehyde
+19463,89.14,CCN(CC)O,"N,N-diethylhydroxylamine","n,n-diethylhydroxylamine"
+20051,114.1,CC1CC(=O)OC1=O,"3-methyloxolane-2,5-dione",methylsuccinic anhydride
+20499,226.32,C1=COC(=C1)CSSCC2=CC=CO2,2-[(furan-2-ylmethyldisulfanyl)methyl]furan,difurfuryl disulfide
+22601,156.1,C1=C(OC(=C1)[N+](=O)[O-])C=NO,N-[(5-nitrofuran-2-yl)methylidene]hydroxylamine,5-nitro-2-furaldehyde oxime
+23286,115.18,C1CCC(C(C1)N)O,2-aminocyclohexan-1-ol,2-aminocyclohexanol
+23435,117.19,CC(C)(CO)N(C)C,2-(dimethylamino)-2-methylpropan-1-ol,2-(dimethylamino)-2-methylpropan-1-ol
+24153,222.33,CC(=C)C(=O)OC1CC2CCC1(C2(C)C)C,"(1,7,7-trimethyl-2-bicyclo[2.2.1]heptanyl) 2-methylprop-2-enoate",2-bornyl methacrylate
+24210,195.35,CN(C1CCCCC1)C2CCCCC2,N-cyclohexyl-N-methylcyclohexanamine,n-cyclohexyl-n-methylcyclohexanamine
+24781,99.09,CC1=CC(=O)NO1,"5-methyl-1,2-oxazol-3-one",hymexazol
+25047,216.28,CCOC(=O)C(CC(C)C)C(=O)OCC,diethyl 2-(2-methylpropyl)propanedioate,diethyl isobutylmalonate
+25918,141.17,CC(C)COC(=O)CC#N,2-methylpropyl 2-cyanoacetate,isobutyl cyanoacetate
+26444,129.19,CCC1=NN=C(S1)N,"5-ethyl-1,3,4-thiadiazol-2-amine","2-amino-5-ethyl-1,3,4-thiadiazole"
+26690,199.34,CCCCCCCCCC(=O)N(C)C,"N,N-dimethyldecanamide","n,n-dimethyldecanamide"
+31230,150.18,CC(=O)NC1=CC=C(C=C1)N,N-(4-aminophenyl)acetamide,4-aminoacetanilide
+36219,164.16,C1CNC2=C1C=C(C=C2)[N+](=O)[O-],"5-nitro-2,3-dihydro-1H-indole",5-nitroindoline
+39539,95.15,CC1=CC(=CN1)C,"2,4-dimethyl-1H-pyrrole","2,4-dimethylpyrrole"
+40895,104.15,CCC(COC)O,1-methoxybutan-2-ol,1-methoxy-2-butanol
+61038,160.26,CCCCC(CC)(CO)CO,"2-butyl-2-ethylpropane-1,3-diol","2-butyl-2-ethyl-1,3-propanediol"
+61201,152.24,C1CCC(CC1)NCCC#N,3-(cyclohexylamino)propanenitrile,3-(cyclohexylamino)propanenitrile
+62444,118.2,CCCC(=O)SC,S-methyl butanethioate,methyl thiobutyrate
+62465,152.19,CCC1=CC(=C(C=C1)O)OC,4-ethyl-2-methoxyphenol,4-ethyl-2-methoxyphenol
+64184,166.22,C1C2CC3CC(C2)(CC1C3=O)O,5-hydroxyadamantan-2-one,idramantone
+64799,145.16,C1=CC=C(C=C1)C(=O)CC#N,3-oxo-3-phenylpropanenitrile,benzoylacetonitrile
+65531,133.15,C1=CC=C2C(=C1)C=C(N2)O,1H-indol-2-ol,1h-indol-2-ol
+66038,139.22,CSC1=CC=C(C=C1)N,4-methylsulfanylaniline,4-(methylthio)aniline
+66090,148.2,C1CC1C(C2=CC=CC=C2)O,cyclopropyl(phenyl)methanol,alpha-cyclopropylbenzyl alcohol
+66130,96.13,CCC1=NC=CN1,2-ethyl-1H-imidazole,2-ethylimidazole
+66168,171.24,C1CCC(C1)(C#N)C2=CC=CC=C2,1-phenylcyclopentane-1-carbonitrile,1-phenylcyclopentanecarbonitrile
+66220,132.2,CCCC(C)(CO)CO,"2-methyl-2-propylpropane-1,3-diol","2-methyl-2-propyl-1,3-propanediol"
+66221,162.23,CCOC(C)(OCC)OCC,"1,1,1-triethoxyethane",triethyl orthoacetate
+66289,146.24,CSC(=NC#N)SC,bis(methylsulfanyl)methylidenecyanamide,dimethyl cyanocarbonimidodithioate
+66306,143.23,CC(C)CN1CCOCC1,4-(2-methylpropyl)morpholine,4-isobutylmorpholine
+67069,151.16,CNC1=CC=CC=C1C(=O)O,2-(methylamino)benzoic acid,2-(methylamino)benzoic acid
+67164,103.19,C1CSCCN1,thiomorpholine,thiomorpholine
+67327,161.24,CCN(CC)CCOCCO,2-[2-(diethylamino)ethoxy]ethanol,2-(2-(diethylamino)ethoxy)ethanol
+68258,148.2,C1CCC2=C(C1)C=CC=C2O,"5,6,7,8-tetrahydronaphthalen-1-ol","5,6,7,8-tetrahydro-1-naphthol"
+69185,135.17,CC(=NO)C1=CC=CC=C1,N-(1-phenylethylidene)hydroxylamine,"ethanone, 1-phenyl-, oxime"
+69525,227.44,CC(C)CCN(CCC(C)C)CCC(C)C,"3-methyl-N,N-bis(3-methylbutyl)butan-1-amine",triisopentylamine
+69589,167.25,C1CCC(=CC1)N2CCOCC2,4-(cyclohexen-1-yl)morpholine,1-morpholinocyclohexene
+70126,136.19,CC1=CC(=CC(=C1)OC)C,"1-methoxy-3,5-dimethylbenzene","3,5-dimethylanisole"
+70259,96.13,CC1=CN=C(N1)C,"2,5-dimethyl-1H-imidazole","2,4-dimethylimidazole"
+70744,142.2,CC1(CCCCC1)C(=O)O,1-methylcyclohexane-1-carboxylic acid,1-methylcyclohexanecarboxylic acid
+70965,145.2,CC1=CC2=C(C=C1)NC(=C2)C,"2,5-dimethyl-1H-indole","2,5-dimethyl-1h-indole"
+74231,109.15,C1=CSC=C1C#N,thiophene-3-carbonitrile,3-thiophenecarbonitrile
+74496,113.16,CC1=NC(CO1)(C)C,"2,4,4-trimethyl-5H-1,3-oxazole","2,4,4-trimethyl-2-oxazoline"
+74623,145.25,CN(C)CCCCCCO,6-(dimethylamino)hexan-1-ol,"1-hexanol, 6-(dimethylamino)-"
+75080,242.32,CCCCOC(=O)CC(=C)C(=O)OCCCC,dibutyl 2-methylidenebutanedioate,dibutyl itaconate
+75200,170.25,C1CCC(CC1)CCCC(=O)O,4-cyclohexylbutanoic acid,4-cyclohexylbutanoic acid
+75227,139.2,C=CN1CCCCCC1=O,1-ethenylazepan-2-one,n-vinylcaprolactam
+75551,106.15,CSCC(=O)O,2-methylsulfanylacetic acid,(methylthio)acetic acid
+75657,127.19,COC1=NCCCCC1,"7-methoxy-3,4,5,6-tetrahydro-2H-azepine","7-methoxy-3,4,5,6-tetrahydro-2h-azepine"
+76397,152.26,CC(C)SC1=CC=CC=C1,propan-2-ylsulfanylbenzene,(isopropylthio)benzene
+76652,151.21,C1=CC=C(C=C1)CC(CO)N,2-amino-3-phenylpropan-1-ol,dl-phenylalaninol
+77693,184.22,CCOC(=O)C(=O)C1=CC=CS1,ethyl 2-oxo-2-thiophen-2-ylacetate,ethyl thiophene-2-glyoxylate
+78891,149.22,C1=CC=C(C=C1)SCC#N,2-phenylsulfanylacetonitrile,(phenylthio)acetonitrile
+79282,137.18,C1=CC=C(C(=C1)CCO)N,2-(2-aminophenyl)ethanol,2-(o-aminophenyl)ethanol
+79450,136.15,CCOC(=C(C#N)C#N)C,2-(1-ethoxyethylidene)propanedinitrile,(1-ethoxyethylidene)malononitrile
+79815,192.26,CCCCCOC1=CC=C(C=C1)C=O,4-pentoxybenzaldehyde,4-(pentyloxy)benzaldehyde
+80222,145.16,CC(=O)C1=CC=CC(=C1)C#N,3-acetylbenzonitrile,3-acetylbenzonitrile
+81184,152.24,C1CCC2=NCCCN2CC1,"2,3,4,6,7,8,9,10-octahydropyrimido[1,2-a]azepine","1,8-diazabicyclo[5.4.0]undec-7-ene"
+81239,166.22,COCC1=CC=C(C=C1)COC,"1,4-bis(methoxymethyl)benzene","1,4-bis(methoxymethyl)benzene"
+81278,167.25,C1CCC(CC1)N2CCCC2=O,1-cyclohexylpyrrolidin-2-one,1-cyclohexylpyrrolidin-2-one
+81437,138.17,COC1=CC=CC(=C1)CO,(3-methoxyphenyl)methanol,3-methoxybenzyl alcohol
+83623,165.24,CSC(=C[N+](=O)[O-])SC,"1,1-bis(methylsulfanyl)-2-nitroethene","1,1-bis(methylthio)-2-nitroethylene"
+84474,171.24,CNCC1=CC=CC2=CC=CC=C21,N-methyl-1-naphthalen-1-ylmethanamine,n-methyl-n-naphthylmethylamine
+87298,168.28,C1CCC(CC1)N2CCNCC2,1-cyclohexylpiperazine,1-cyclohexylpiperazine
+87894,159.19,CN1C=C(C2=CC=CC=C21)C=O,1-methylindole-3-carbaldehyde,1-methyl-1h-indole-3-carbaldehyde
+88183,185.27,CCOC(=O)CCN1CCCCC1,ethyl 3-piperidin-1-ylpropanoate,"1-piperidinepropanoic acid, ethyl ester"
+88245,141.13,CC1=CC(=NO1)C(=O)OC,"methyl 5-methyl-1,2-oxazole-3-carboxylate",methyl 5-methylisoxazole-3-carboxylate
+89046,131.18,CC1=CC(=C(C=C1)C#N)C,"2,4-dimethylbenzonitrile","2,4-dimethylbenzonitrile"
+89148,151.16,C1COC2=C(O1)C=CC(=C2)N,"2,3-dihydro-1,4-benzodioxin-6-amine","1,4-benzodioxan-6-amine"
+93363,129.2,CN1CCCC1CCO,2-(1-methylpyrrolidin-2-yl)ethanol,1-methyl-2-pyrrolidineethanol
+96681,136.2,CCNCC1=CC=NC=C1,N-(pyridin-4-ylmethyl)ethanamine,n-ethylpyridine-4-methylamine
+98203,115.18,CCN1CCC(C1)O,1-ethylpyrrolidin-3-ol,1-ethyl-3-pyrrolidinol
+101335,162.19,C=CCOC1=CC=CC=C1C=O,2-prop-2-enoxybenzaldehyde,2-(allyloxy)benzaldehyde
+107311,127.19,CC1CN(CCC1=O)C,"1,3-dimethylpiperidin-4-one","1,3-dimethyl-4-piperidone"
+114533,170.25,CC(C1CCCCC1)OC(=O)C,1-cyclohexylethyl acetate,1-cyclohexylethyl acetate
+117295,128.22,CCN1CCCC1CN,(1-ethylpyrrolidin-2-yl)methanamine,2-aminomethyl-1-ethylpyrrolidine
+118412,131.18,CCOC(=O)CN(C)C,ethyl 2-(dimethylamino)acetate,"n,n-dimethylglycine ethyl ester"
+121699,130.14,CCC(=O)CC(=O)OC,methyl 3-oxopentanoate,methyl 3-oxovalerate
+122398,192.28,CC(CCOC(=O)CCS)OC,3-methoxybutyl 3-sulfanylpropanoate,3-methoxybutyl 3-mercaptopropionate
+135966,202.25,CCCC(=O)OCCOC(=O)CCC,2-butanoyloxyethyl butanoate,"butanoic acid, 1,2-ethanediyl ester"
+136911,176.17,C1C(C(=O)OC1=O)C2=CC=CC=C2,"3-phenyloxolane-2,5-dione",phenylsuccinic anhydride
+136930,125.13,COC(=O)C1=CC=CN1,methyl 1H-pyrrole-2-carboxylate,methyl 1h-pyrrole-2-carboxylate
+138440,100.12,C1CC1CC(=O)O,2-cyclopropylacetic acid,cyclopropaneacetic acid
+139001,97.12,CC1=NC(=NN1)C,"3,5-dimethyl-1H-1,2,4-triazole","3,5-dimethyl-1h-1,2,4-triazole"
+139575,110.12,CN1C=CN=C1C=O,1-methylimidazole-2-carbaldehyde,1-methyl-2-imidazolecarboxaldehyde
+141785,150.22,CC1=CC=CC=C1OC(C)C,1-methyl-2-propan-2-yloxybenzene,"benzene, 1-methyl-2-(1-methylethoxy)-"
+227328,162.21,C1=CC=C2C(=C1)C(=CS2)C=O,1-benzothiophene-3-carbaldehyde,1-benzothiophene-3-carbaldehyde
+230373,95.1,C1=CC(=NN=C1)N,pyridazin-3-amine,aminopyridazine
+233272,193.25,CC(C)(C)OC(=O)C1=CC=C(C=C1)N,tert-butyl 4-aminobenzoate,"benzoic acid, 4-amino-, 1,1-dimethylethyl ester"
+244030,147.18,C1COC(=N1)C2=CC=CC=C2,"2-phenyl-4,5-dihydro-1,3-oxazole",2-phenyl-2-oxazoline
+248961,98.15,CCNCCC#N,3-(ethylamino)propanenitrile,3-(ethylamino)propionitrile
+268471,189.21,CC(C(=O)O)NC(=O)OC(C)(C)C,2-[(2-methylpropan-2-yl)oxycarbonylamino]propanoic acid,2-n-boc-aminopropionic acid
+285869,150.18,CC1(OC2=CC=CC=C2O1)C,"2,2-dimethyl-1,3-benzodioxole","2,2-dimethyl-2h-1,3-benzodioxole"
+293353,171.22,CCOC(=O)C1=CSC(=N1)C,"ethyl 2-methyl-1,3-thiazole-4-carboxylate","ethyl 2-methyl-1,3-thiazole-4-carboxylate"
+304271,129.14,C1=C(N=CS1)C(=O)O,"1,3-thiazole-4-carboxylic acid",thiazole-4-carboxylic acid
+439570,150.22,CC1=CC[C@H](CC1=O)C(=C)C,(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,(-)-carvone
+443158,154.25,CC(=CCC[C@](C)(C=C)O)C,"(3R)-3,7-dimethylocta-1,6-dien-3-ol",(-)-linalool
+519272,158.24,CC(C)(C)C(=O)OC(C)(C)C,"tert-butyl 2,2-dimethylpropanoate",tert-butyl pivalate
+520878,124.14,CCOC1=NN=CC=C1,3-ethoxypyridazine,3-ethoxypyridazine
+522777,136.15,CC1=C(C(=CC=C1)C=O)O,2-hydroxy-3-methylbenzaldehyde,2-hydroxy-3-methylbenzaldehyde
+537505,103.12,CC(=O)N(C)OC,N-methoxy-N-methylacetamide,n-methoxy-n-methylacetamide
+566097,168.28,CCCCCC1CCC(=O)CC1,4-pentylcyclohexan-1-one,4-pentylcyclohexanone
+566339,140.25,CCCCC1=CSC=C1,3-butylthiophene,3-butylthiophene
+579491,163.18,COC1=CC=C(C=C1)OCC#N,2-(4-methoxyphenoxy)acetonitrile,4-methoxyphenoxyacetonitrile
+638113,136.22,COC(CSC)OC,"1,1-dimethoxy-2-methylsulfanylethane",(methylthio)acetaldehyde dimethyl acetal
+689056,138.19,CC1=CC(=C(S1)N)C#N,2-amino-5-methylthiophene-3-carbonitrile,2-amino-5-methyl-3-thiophenecarbonitrile
+697607,158.2,C1=CN(C=C1)CC2=CN=CC=C2,3-(pyrrol-1-ylmethyl)pyridine,3-(1h-pyrrol-1-ylmethyl)pyridine
+735901,148.16,C1COC2=C1C=C(C=C2)C=O,"2,3-dihydro-1-benzofuran-5-carbaldehyde","2,3-dihydrobenzofuran-5-carboxaldehyde"
+736500,162.21,C1=CC=C2C(=C1)C=C(S2)C=O,1-benzothiophene-2-carbaldehyde,1-benzothiophene-2-carbaldehyde
+737420,152.2,CN(CCO)C1=CC=CC=N1,2-[methyl(pyridin-2-yl)amino]ethanol,2-(n-methyl-n-(2-pyridyl)amino)ethanol
+737823,167.21,CC1=CN=C(C(=C1OC)C)CO,"(4-methoxy-3,5-dimethyl-2-pyridinyl)methanol","4-methoxy-3,5-dimethyl-2-pyridinemethanol"
+853166,160.17,CC1(OC[C@@H](O1)C(=O)OC)C,"methyl (4R)-2,2-dimethyl-1,3-dioxolane-4-carboxylate","methyl (4r)-2,2-dimethyl-1,3-dioxolane-4-carboxylate"
+854146,125.17,CCC1=C(CNC1=O)C,"4-ethyl-3-methyl-1,2-dihydropyrrol-5-one","1,5-dihydro-3-ethyl-4-methyl-2h-pyrrol-2-one"
+1201418,131.22,CC1=CSC(=S)N1,"4-methyl-3H-1,3-thiazole-2-thione",4-methylthiazole-2(3h)-thione
+1549520,163.18,C/C(=C\C1=CC=CC=C1)/[N+](=O)[O-],[(E)-2-nitroprop-1-enyl]benzene,1-phenyl-2-nitropropene
+2724027,117.19,CC[C@H](C)[C@@H](CO)N,"(2S,3S)-2-amino-3-methylpentan-1-ol","(2s,3s)-2-amino-3-methyl-1-pentanol"
+2724970,133.15,CC1=CC2=C(C=C1)OC=N2,"5-methyl-1,3-benzoxazole",5-methylbenzoxazole
+2733170,216.32,CC(C)(C)OC(=O)NCCCCCCN,tert-butyl N-(6-aminohexyl)carbamate,"n-boc-1,6-diaminohexane"
+2733989,165.24,CNCCC(C1=CC=CC=C1)O,3-(methylamino)-1-phenylpropan-1-ol,3-hydroxy-n-methyl-3-phenylpropylamine
+2734814,181.19,COC1=C(C=C(C=C1)C(=O)OC)N,methyl 3-amino-4-methoxybenzoate,methyl 3-amino-4-methoxybenzoate
+2735329,150.25,C1(=NC(=S)SS1)N,"5-amino-1,2,4-dithiazole-3-thione","3-amino-1,2,4-dithiazole-5-thione"
+2756810,200.28,CC1CN(CCN1)C(=O)OC(C)(C)C,tert-butyl 3-methylpiperazine-1-carboxylate,tert-butyl 3-methylpiperazine-1-carboxylate
+2794584,142.18,CC1=CSC(=C1)C(=O)O,4-methylthiophene-2-carboxylic acid,4-methylthiophene-2-carboxylic acid
+3015660,152.24,CCCCCCN1C=CN=C1,1-hexylimidazole,1-hexylimidazole
+3219133,168.24,CN1C2CCCC1CC(=NO)C2,N-(9-methyl-9-azabicyclo[3.3.1]nonan-3-ylidene)hydroxylamine,9-methyl-9-azabicyclo[3.3.1]nonan-3-one oxime
+3382465,121.2,CC(C)(C)S(=O)N,2-methylpropane-2-sulfinamide,tert-butanesulfinamide
+4421864,142.18,C1COC2=CSC=C2O1,"2,3-dihydrothieno[3,4-b][1,4]dioxine","3,4-ethylenedioxythiophene"
+5324275,87.12,CC/C(=N/O)/C,(NE)-N-butan-2-ylidenehydroxylamine,"2-butanone oxime, (e)-"
+5324978,135.21,CC[C@H](C1=CC=CC=C1)N,(1R)-1-phenylpropan-1-amine,(r)-1-phenylpropylamine
+5362720,140.23,CC/C=C\CCCCC=O,(Z)-non-6-enal,cis-6-nonenal
+5366074,190.29,C/C=C/C(=O)C1=C(C=CCC1(C)C)C,"(E)-1-(2,6,6-trimethylcyclohexa-1,3-dien-1-yl)but-2-en-1-one",beta-damascenone
+5778885,143.19,CC(C)OC(=O)/C=C(\C)/N,propan-2-yl (E)-3-aminobut-2-enoate,isopropyl b-aminocrotonate
+6602188,178.19,C[C@@]12[C@H]3C[C@@H]([C@@H]1C(=O)OC2=O)C=C3,"(1S,2R,6S,7R)-2-methyl-4-oxatricyclo[5.2.1.02,6]dec-8-ene-3,5-dione",methylnadic anhydride
+6876527,127.17,C1=CSC(=C1)/C=N/O,(NE)-N-(thiophen-2-ylmethylidene)hydroxylamine,thiophene-2-carbaldehyde oxime
+6951556,180.2,CCOC(=O)[C@@H](C1=CC=CC=C1)O,ethyl (2R)-2-hydroxy-2-phenylacetate,(-)-ethyl mandelate
+7021469,172.18,COC(=O)C1(CCC1)C(=O)OC,"dimethyl cyclobutane-1,1-dicarboxylate","dimethyl cyclobutane-1,1-dicarboxylate"
+7128364,126.16,C1C[C@@H](CC=C1)C(=O)O,(1S)-cyclohex-3-ene-1-carboxylic acid,(s)-(-)-3-cyclohexene-1-carboxylic acid
+9815965,225.33,CC(=C)C(=O)OC1CC(NC(C1)(C)C)(C)C,"(2,2,6,6-tetramethylpiperidin-4-yl) 2-methylprop-2-enoate","2,2,6,6-tetramethyl-4-piperidyl methacrylate"
+9964277,185.29,CN(C)CC[C@@H](C1=CC=CS1)O,(1S)-3-(dimethylamino)-1-thiophen-2-ylpropan-1-ol,(1s)-3-(dimethylamino)-1-(thiophen-2-yl)propan-1-ol
+10197657,113.16,CC1(C[C@@H]1C(=O)N)C,"(1S)-2,2-dimethylcyclopropane-1-carboxamide","(s)-2,2-dimethylcyclopropanecarboxamide"
+10219606,170.25,C[C@@]1([C@H]2C[C@H](C2(C)C)C[C@H]1O)O,"(1S,2S,3R,5S)-2,6,6-trimethylbicyclo[3.1.1]heptane-2,3-diol",(+)-pinanediol
+10964510,127.14,CC(C)(C#N)C(=O)OC,methyl 2-cyano-2-methylpropanoate,"propanoic acid, 2-cyano-2-methyl-, methyl ester"
+10975561,138.21,CC(C)(C)C#CC(C=C)O,"6,6-dimethylhept-1-en-4-yn-3-ol","6,6-dimethylhept-1-en-4-yn-3-ol"
+11815837,111.14,C1COCCC1C#N,oxane-4-carbonitrile,oxane-4-carbonitrile
+11858898,200.26,CC(C)(C)OC(=O)NC1=NC=CS1,"tert-butyl N-(1,3-thiazol-2-yl)carbamate","tert-butyl n-(1,3-thiazol-2-yl)carbamate"
+12132796,162.15,COC(=O)C1=CC(=NC=C1)C#N,methyl 2-cyanopyridine-4-carboxylate,methyl 2-cyanopyridine-4-carboxylate
+13705403,128.13,C1CC(=COC1)C(=O)O,"3,4-dihydro-2H-pyran-5-carboxylic acid","3,4-dihydro-2h-pyran-5-carboxylic acid"
+21866310,152.2,C1CCOC(C1)N2C=CC=N2,1-(oxan-2-yl)pyrazole,1-(2-tetrahydropyranyl)-1h-pyrazole
+22754816,124.14,CC1=CNC(=O)C(=C1)N,3-amino-5-methyl-1H-pyridin-2-one,3-amino-5-methylpyridin-2(1h)-one
+45789216,194.23,CC(C)(C)OC(=O)N1CC(=CC#N)C1,tert-butyl 3-(cyanomethylidene)azetidine-1-carboxylate,1-(tert-butoxycarbonyl)-3-(cyanomethylene)azetidine
+55282858,150.22,C1CC2[C@@H]3C[C@H](C2C1)C(=O)C3,"(1R,7R)-tricyclo[5.2.1.02,6]decan-8-one",tricyclo[5.2.1.0]decan-8-one

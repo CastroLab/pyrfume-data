@@ -1,0 +1,112 @@
+{
+ "archive": "kim_2026",
+ "n_checks": 21,
+ "n_pass": 21,
+ "checks": [
+  {
+   "check": "n_perfumes",
+   "pass": true,
+   "detail": "100 vs summary 100"
+  },
+  {
+   "check": "n_participants",
+   "pass": true,
+   "detail": "104 vs summary 104"
+  },
+  {
+   "check": "n_responses",
+   "pass": true,
+   "detail": "1000 vs summary 1000"
+  },
+  {
+   "check": "n_ratings",
+   "pass": true,
+   "detail": "16000 vs summary 16000"
+  },
+  {
+   "check": "structurally_complete",
+   "pass": true,
+   "detail": "88 vs summary 88"
+  },
+  {
+   "check": "10_evaluations_per_perfume",
+   "pass": true,
+   "detail": "README: 'Each was evaluated by 10 participants'"
+  },
+  {
+   "check": "16_keywords_per_evaluation",
+   "pass": true,
+   "detail": "README: '4 input keywords and 12 distractors'"
+  },
+  {
+   "check": "roles_per_evaluation_4_4_8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "n_mixture_components",
+   "pass": true,
+   "detail": "797 components"
+  },
+  {
+   "check": "unresolved_components_all",
+   "pass": true,
+   "detail": "72 distinct note names, no CIDs"
+  },
+  {
+   "check": "preference_range_0_5",
+   "pass": true,
+   "detail": "{0: 89, 1: 131, 2: 178, 3: 233, 4: 269, 5: 100}"
+  },
+  {
+   "check": "similarity_range_0_10",
+   "pass": true,
+   "detail": "min 0 max 10"
+  },
+  {
+   "check": "usage_freq_range_1_5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "references",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "free_text_len_matches",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "10/10 rows match responses.csv"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "10/10 rows match ratings.csv"
+  },
+  {
+   "check": "spot_mixtures",
+   "pass": true,
+   "detail": "10/10 rows match recipe_notes.csv"
+  },
+  {
+   "check": "spot_subjects",
+   "pass": true,
+   "detail": "10/10 rows match participants.csv"
+  },
+  {
+   "check": "spot_stimuli",
+   "pass": true,
+   "detail": "10/10 rows match perfumes.csv"
+  },
+  {
+   "check": "input_keyword_is_prompt",
+   "pass": true,
+   "detail": "3920/4000 exact; the rest differ only in spacing/truncation for (perfume, dimension) [(11, 'place'), (15, 'material'), (15, 'temporal'), (22, 'persona'), (25, 'material'), (61, 'material'), (88, 'temporal'), (99, 'temporal')]"
+  }
+ ]
+}

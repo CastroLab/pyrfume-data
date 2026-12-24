@@ -1,0 +1,35 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+240,106.12,C1=CC=C(C=C1)C=O,benzaldehyde,benzaldehyde
+1254,156.27,CC1CCC(C(C1)O)C(C)C,5-methyl-2-propan-2-ylcyclohexan-1-ol,menthol
+4133,152.15,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,methyl salicylate
+6054,122.17,C1=CC=C(C=C1)CCO,2-phenylethanol,2-phenylethanol
+6276,88.15,CCCCCO,pentan-1-ol,1-pentanol
+6549,154.25,CC(=CCCC(C)(C=C)O)C,"3,7-dimethylocta-1,6-dien-3-ol",linalool
+7519,108.14,COC1=CC=CC=C1,anisole,anisole
+7520,124.21,CSC1=CC=CC=C1,methylsulfanylbenzene,thioanisole
+7762,116.16,CCCC(=O)OCC,ethyl butanoate,ethyl butyrate
+7765,118.18,CCOC(C)OCC,"1,1-diethoxyethane",acetal
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8141,128.26,CCCCCCCCC,nonane,nonane
+8785,150.18,CC(=O)OCC1=CC=CC=C1,benzyl acetate,benzyl acetate
+8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
+8908,144.21,CCCCCCOC(=O)C,hexyl acetate,hexyl acetate
+11428,88.15,CCC(CC)O,pentan-3-ol,3-pentanol
+11524,114.19,CC1CCC(CC1)O,4-methylcyclohexan-1-ol,4-methylcyclohexanol
+11527,130.23,CCCCCC(CC)O,octan-3-ol,3-octanol
+12348,130.19,CCCCCOC(=O)C,pentyl acetate,amyl acetate
+13187,142.24,CCCCCCCC(=O)C,nonan-2-one,2-nonanone
+14286,121.14,CC(=O)C1=CC=CC=N1,1-pyridin-2-ylethanone,2-acetylpyridine
+15654,125.2,CC1=C(SC=N1)C=C,"5-ethenyl-4-methyl-1,3-thiazole",4-methyl-5-vinylthiazole
+20745,128.22,CC(CCC=C(C)C)O,6-methylhept-5-en-2-ol,6-methyl-5-hepten-2-ol
+31252,108.14,CC1=CN=C(C=N1)C,"2,5-dimethylpyrazine","2,5-dimethylpyrazine"
+31272,116.16,CCCCOC(=O)C,butyl acetate,butyl acetate
+31276,130.19,CC(C)CCOC(=O)C,3-methylbutyl acetate,isoamyl acetate
+61155,166.18,CC(=O)OC1=CC=CC=C1OC,(2-methoxyphenyl) acetate,2-methoxyphenyl acetate
+61302,150.22,CC(CCC1=CC=CC=C1)O,4-phenylbutan-2-ol,4-phenyl-2-butanol
+62510,113.19,CC1=C(SC=N1)C,"4,5-dimethyl-1,3-thiazole","4,5-dimethylthiazole"
+1201529,150.22,CC1([C@H]2CC=C([C@@H]1C2)C=O)C,"(1R,5S)-6,6-dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde",pin-2-ene-1-carbaldehyde
+1549026,196.29,CC(=CCC/C(=C/COC(=O)C)/C)C,"[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",geranyl acetate
+5283339,138.21,CCCC/C=C/C=C/C=O,"(2E,4E)-nona-2,4-dienal","trans,trans-2,4-nonadienal"
+5284503,100.16,CC/C=C/CCO,(E)-hex-3-en-1-ol,trans-3-hexen-1-ol
+5365811,98.14,CCC(=O)/C=C/C,(E)-hex-4-en-3-one,4-hexen-3-one

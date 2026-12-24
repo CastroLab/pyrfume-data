@@ -1,0 +1,798 @@
+Mixture,concentration_recipe_fraction,name,note_id,position
+1,0.3,Spices,80,TOP
+1,0.5,Cedarwood,52,MIDDLE
+1,0.03,Moss,54,BASE
+1,0.04,Leather,60,BASE
+1,0.03,Amber,61,BASE
+1,0.03,Vanilla,67,BASE
+1,0.03,Tonka Bean,70,BASE
+1,0.04,Tobacco,72,BASE
+2,0.3,Aldehyde,76,TOP
+2,0.15,Iris,34,MIDDLE
+2,0.1,Muguet,35,MIDDLE
+2,0.11,Rose,38,MIDDLE
+2,0.14,Violet,43,MIDDLE
+2,0.07,White Musk,58,BASE
+2,0.07,Musk,64,BASE
+2,0.06,Vanilla,67,BASE
+3,0.15,Yuzu,5,TOP
+3,0.15,Lime,6,TOP
+3,0.14,Marine,10,MIDDLE
+3,0.12,Green,12,MIDDLE
+3,0.12,Jasmine,36,MIDDLE
+3,0.12,Orange Blossom,48,MIDDLE
+3,0.11,Coconut,32,BASE
+3,0.09,White Musk,58,BASE
+4,0.3,Green,12,TOP
+4,0.5,White Musk,58,MIDDLE
+4,0.03,Cedarwood,52,BASE
+4,0.04,Sandalwood,55,BASE
+4,0.03,Vetiver,57,BASE
+4,0.03,Amber,61,BASE
+4,0.04,Musk,64,BASE
+4,0.03,Hay,69,BASE
+5,0.3,Spices,80,TOP
+5,0.5,Musk,64,MIDDLE
+5,0.02,Civet Cat,59,BASE
+5,0.04,Amber,61,BASE
+5,0.04,Vanilla,67,BASE
+5,0.03,Tonka Bean,70,BASE
+5,0.03,Tobacco,72,BASE
+5,0.04,Balsam,79,BASE
+6,0.3,Bergamot,4,TOP
+6,0.29,Strawberry,20,MIDDLE
+6,0.21,Peach,29,MIDDLE
+6,0.04,Coconut,32,BASE
+6,0.03,White Musk,58,BASE
+6,0.04,Praline,66,BASE
+6,0.05,Vanilla,67,BASE
+6,0.04,Tonka Bean,70,BASE
+7,0.5,White Musk,58,MIDDLE
+7,0.03,Cedarwood,52,BASE
+7,0.03,Vetiver,57,BASE
+7,0.03,Leather,60,BASE
+7,0.03,Musk,64,BASE
+7,0.04,Coffee,68,BASE
+7,0.31,Hay,69,BASE
+7,0.03,Tobacco,72,BASE
+8,0.3,Orange,8,TOP
+8,0.5,White Musk,58,MIDDLE
+8,0.03,Amber,61,BASE
+8,0.03,Praline,66,BASE
+8,0.04,Vanilla,67,BASE
+8,0.03,Coffee,68,BASE
+8,0.03,Tonka Bean,70,BASE
+8,0.04,Cinnamon,77,BASE
+9,0.09,Bergamot,4,TOP
+9,0.18,Aldehyde,76,TOP
+9,0.28,Marine,10,MIDDLE
+9,0.22,Green,12,MIDDLE
+9,0.03,White Amber,62,MIDDLE
+9,0.07,Cedarwood,52,BASE
+9,0.06,Vetiver,57,BASE
+9,0.07,White Musk,58,BASE
+10,0.3,Green,12,TOP
+10,0.5,White Musk,58,MIDDLE
+10,0.04,Cedarwood,52,BASE
+10,0.04,Moss,54,BASE
+10,0.03,Sandalwood,55,BASE
+10,0.03,Vetiver,57,BASE
+10,0.03,Leather,60,BASE
+10,0.03,Hay,69,BASE
+11,0.5,White Musk,58,MIDDLE
+11,0.02,Patchouli,51,BASE
+11,0.03,Cedarwood,52,BASE
+11,0.03,Sandalwood,55,BASE
+11,0.32,Vetiver,57,BASE
+11,0.03,Amber,61,BASE
+11,0.03,White Amber,62,BASE
+11,0.04,Musk,64,BASE
+12,0.5,Vetiver,57,MIDDLE
+12,0.03,Patchouli,51,BASE
+12,0.03,Cedarwood,52,BASE
+12,0.04,Moss,54,BASE
+12,0.03,Oak,56,BASE
+12,0.02,Leather,60,BASE
+12,0.32,Hay,69,BASE
+12,0.03,Tobacco,72,BASE
+13,0.5,Hinoki,49,MIDDLE
+13,0.03,Cedarwood,52,BASE
+13,0.03,Moss,54,BASE
+13,0.32,Sandalwood,55,BASE
+13,0.03,Vetiver,57,BASE
+13,0.03,Amber,61,BASE
+13,0.03,Tobacco,72,BASE
+13,0.03,Balsam,79,BASE
+14,0.3,Bergamot,4,TOP
+14,0.08,Lily,33,MIDDLE
+14,0.09,Muguet,35,MIDDLE
+14,0.08,Jasmine,36,MIDDLE
+14,0.08,Rose,38,MIDDLE
+14,0.08,Magnolia,45,MIDDLE
+14,0.09,Orange Blossom,48,MIDDLE
+14,0.2,White Musk,58,BASE
+15,0.3,Aldehyde,76,TOP
+15,0.16,Green,12,MIDDLE
+15,0.14,Iris,34,MIDDLE
+15,0.2,Matcha Green Tea,71,MIDDLE
+15,0.05,Cedarwood,52,BASE
+15,0.04,White Musk,58,BASE
+15,0.06,Coffee,68,BASE
+15,0.05,Hay,69,BASE
+16,0.3,Aldehyde,76,TOP
+16,0.5,Spices,80,MIDDLE
+16,0.04,Cedarwood,52,BASE
+16,0.04,Moss,54,BASE
+16,0.04,Vetiver,57,BASE
+16,0.03,White Musk,58,BASE
+16,0.03,Leather,60,BASE
+16,0.02,Tobacco,72,BASE
+17,0.1,Bitter Lemon,1,TOP
+17,0.1,Grapefruit,3,TOP
+17,0.1,Ginger,78,TOP
+17,0.27,Marine,10,MIDDLE
+17,0.23,Spices,80,MIDDLE
+17,0.06,Cedarwood,52,BASE
+17,0.07,Amber,61,BASE
+17,0.07,Musk,64,BASE
+18,0.1,Grapefruit,3,TOP
+18,0.09,Bergamot,4,TOP
+18,0.11,Orange,8,TOP
+18,0.13,Apricot,25,MIDDLE
+18,0.12,Mango,28,MIDDLE
+18,0.14,Peach,29,MIDDLE
+18,0.11,Pear,30,MIDDLE
+18,0.2,Vanilla,67,BASE
+19,0.15,Grapefruit,3,TOP
+19,0.15,Bergamot,4,TOP
+19,0.3,Marine,10,MIDDLE
+19,0.2,Green,12,MIDDLE
+19,0.05,Cedarwood,52,BASE
+19,0.05,Moss,54,BASE
+19,0.05,Vetiver,57,BASE
+19,0.05,White Musk,58,BASE
+20,0.3,Bergamot,4,TOP
+20,0.28,Marine,10,MIDDLE
+20,0.22,Green,12,MIDDLE
+20,0.04,Cedarwood,52,BASE
+20,0.04,Moss,54,BASE
+20,0.04,Sandalwood,55,BASE
+20,0.04,Vetiver,57,BASE
+20,0.04,White Musk,58,BASE
+21,0.16,Bergamot,4,TOP
+21,0.14,Aldehyde,76,TOP
+21,0.5,Green,12,MIDDLE
+21,0.04,Hinoki,49,BASE
+21,0.05,Cedarwood,52,BASE
+21,0.04,Moss,54,BASE
+21,0.04,Vetiver,57,BASE
+21,0.03,White Musk,58,BASE
+22,0.5,White Musk,58,MIDDLE
+22,0.02,Patchouli,51,BASE
+22,0.03,Cedarwood,52,BASE
+22,0.03,Vetiver,57,BASE
+22,0.05,Leather,60,BASE
+22,0.02,Amber,61,BASE
+22,0.04,Musk,64,BASE
+22,0.31,Balsam,79,BASE
+23,0.5,White Musk,58,MIDDLE
+23,0.02,Cedarwood,52,BASE
+23,0.33,Vetiver,57,BASE
+23,0.02,Civet Cat,59,BASE
+23,0.04,Leather,60,BASE
+23,0.03,Amber,61,BASE
+23,0.03,White Amber,62,BASE
+23,0.03,Musk,64,BASE
+24,0.1,Grapefruit,3,TOP
+24,0.11,Bergamot,4,TOP
+24,0.09,Aldehyde,76,TOP
+24,0.26,Green,12,MIDDLE
+24,0.24,Lavender,16,MIDDLE
+24,0.06,Cedarwood,52,BASE
+24,0.07,Vetiver,57,BASE
+24,0.07,White Musk,58,BASE
+25,0.3,Aldehyde,76,TOP
+25,0.22,Marine,10,MIDDLE
+25,0.15,Green,12,MIDDLE
+25,0.13,Iris,34,MIDDLE
+25,0.04,Cedarwood,52,BASE
+25,0.03,Vetiver,57,BASE
+25,0.07,White Musk,58,BASE
+25,0.06,Musk,64,BASE
+26,0.18,Bergamot,4,TOP
+26,0.12,Aldehyde,76,TOP
+26,0.11,Ivy,9,MIDDLE
+26,0.12,Marine,10,MIDDLE
+26,0.14,Green,12,MIDDLE
+26,0.13,Lavender,16,MIDDLE
+26,0.1,Cedarwood,52,BASE
+26,0.1,White Musk,58,BASE
+27,0.17,Bergamot,4,TOP
+27,0.13,Aldehyde,76,TOP
+27,0.5,Rose,38,MIDDLE
+27,0.04,Cedarwood,52,BASE
+27,0.04,Leather,60,BASE
+27,0.04,Amber,61,BASE
+27,0.04,Musk,64,BASE
+27,0.04,Vanilla,67,BASE
+28,0.3,Green,12,TOP
+28,0.24,Apple,17,MIDDLE
+28,0.26,Cassis Fruit,19,MIDDLE
+28,0.04,Cedarwood,52,BASE
+28,0.04,Amber,61,BASE
+28,0.04,Musk,64,BASE
+28,0.04,Vanilla,67,BASE
+28,0.04,Hay,69,BASE
+29,0.16,Grapefruit,3,TOP
+29,0.14,Bergamot,4,TOP
+29,0.11,Green,12,MIDDLE
+29,0.12,Tomato Leaf,13,MIDDLE
+29,0.1,Rosemary,14,MIDDLE
+29,0.11,Herb,15,MIDDLE
+29,0.07,Lavender,16,MIDDLE
+29,0.19,Moss,54,BASE
+30,0.3,Green,12,TOP
+30,0.16,Ivy,9,MIDDLE
+30,0.18,Tomato Leaf,13,MIDDLE
+30,0.15,Herb,15,MIDDLE
+30,0.04,Cedarwood,52,BASE
+30,0.07,Moss,54,BASE
+30,0.06,Vetiver,57,BASE
+30,0.04,White Musk,58,BASE
+31,0.3,Aldehyde,76,TOP
+31,0.08,Iris,34,MIDDLE
+31,0.09,Muguet,35,MIDDLE
+31,0.09,Jasmine,36,MIDDLE
+31,0.08,Freesia,42,MIDDLE
+31,0.08,Magnolia,45,MIDDLE
+31,0.07,Orange Blossom,48,MIDDLE
+31,0.21,White Musk,58,BASE
+32,0.1,Bitter Lemon,1,TOP
+32,0.1,Grapefruit,3,TOP
+32,0.1,Aldehyde,76,TOP
+32,0.18,Marine,10,MIDDLE
+32,0.16,Cucumber,11,MIDDLE
+32,0.16,Green,12,MIDDLE
+32,0.11,Cedarwood,52,BASE
+32,0.09,White Musk,58,BASE
+33,0.3,Green,12,TOP
+33,0.08,Iris,34,MIDDLE
+33,0.09,Muguet,35,MIDDLE
+33,0.08,Jasmine,36,MIDDLE
+33,0.09,Rose,38,MIDDLE
+33,0.09,Freesia,42,MIDDLE
+33,0.07,Violet,43,MIDDLE
+33,0.2,Orange Blossom,48,BASE
+34,0.1,Grapefruit,3,TOP
+34,0.1,Bergamot,4,TOP
+34,0.11,Orange,8,TOP
+34,0.12,Apple,17,MIDDLE
+34,0.13,Peach,29,MIDDLE
+34,0.13,Pear,30,MIDDLE
+34,0.12,Muguet,35,MIDDLE
+34,0.19,White Musk,58,BASE
+35,0.3,Green,12,TOP
+35,0.5,White Musk,58,MIDDLE
+35,0.03,Patchouli,51,BASE
+35,0.03,Cedarwood,52,BASE
+35,0.04,Moss,54,BASE
+35,0.04,Vetiver,57,BASE
+35,0.04,Leather,60,BASE
+35,0.02,Musk,64,BASE
+36,0.5,White Musk,58,MIDDLE
+36,0.04,Hinoki,49,BASE
+36,0.03,Cedarwood,52,BASE
+36,0.02,Moss,54,BASE
+36,0.03,Sandalwood,55,BASE
+36,0.03,Oak,56,BASE
+36,0.03,Vetiver,57,BASE
+36,0.32,Amber,61,BASE
+37,0.3,Bergamot,4,TOP
+37,0.2,Green,12,MIDDLE
+37,0.15,Tomato Leaf,13,MIDDLE
+37,0.16,Herb,15,MIDDLE
+37,0.04,Cedarwood,52,BASE
+37,0.06,Moss,54,BASE
+37,0.06,Vetiver,57,BASE
+37,0.03,Hay,69,BASE
+38,0.2,Aldehyde,80,TOP
+38,0.2,Spices,80,TOP
+38,0.08,Cedarwood,52,MIDDLE
+38,0.1,Leather,60,MIDDLE
+38,0.05,Moss,54,BASE
+38,0.15,Vetiver,57,BASE
+38,0.1,Amber,61,BASE
+38,0.12,Tobacco,72,BASE
+39,0.12,Green,12,TOP
+39,0.18,Aldehyde,80,TOP
+39,0.14,Moss,54,MIDDLE
+39,0.15,Hay,69,MIDDLE
+39,0.1,Cedarwood,52,BASE
+39,0.16,Vetiver,57,BASE
+39,0.15,White Musk,58,BASE
+40,0.18,Aldehyde,76,TOP
+40,0.15,Moss,54,MIDDLE
+40,0.2,Vetiver,57,MIDDLE
+40,0.12,Cedarwood,52,BASE
+40,0.1,Whitewood,53,BASE
+40,0.06,Leather,60,BASE
+40,0.12,Amber,61,BASE
+41,0.3,Orange Blossom,48,TOP
+41,0.11,Jasmine,36,MIDDLE
+41,0.1,Tuberose,37,MIDDLE
+41,0.09,Rose,38,MIDDLE
+41,0.1,Ylang,39,MIDDLE
+41,0.1,Gardenia,40,MIDDLE
+41,0.1,White Musk,58,BASE
+41,0.1,Vanilla,67,BASE
+42,0.3,Aldehyde,76,TOP
+42,0.18,Lavender,16,MIDDLE
+42,0.15,Iris,34,MIDDLE
+42,0.17,Muguet,35,MIDDLE
+42,0.05,Cedarwood,52,BASE
+42,0.05,Whitewood,53,BASE
+42,0.04,Vetiver,57,BASE
+42,0.06,White Musk,58,BASE
+43,0.3,Grapefruit,3,TOP
+43,0.07,Cassis Fruit,19,MIDDLE
+43,0.07,Apricot,25,MIDDLE
+43,0.08,Fig,26,MIDDLE
+43,0.09,Pineapple,27,MIDDLE
+43,0.1,Mango,28,MIDDLE
+43,0.09,Peach,29,MIDDLE
+43,0.2,Vanilla,67,BASE
+44,0.3,Aldehyde,76,TOP
+44,0.5,Green,12,MIDDLE
+44,0.04,Hinoki,49,BASE
+44,0.04,Cedarwood,52,BASE
+44,0.03,Moss,54,BASE
+44,0.03,Sandalwood,55,BASE
+44,0.03,Vetiver,57,BASE
+44,0.03,White Musk,58,BASE
+45,0.5,Vetiver,57,MIDDLE
+45,0.03,Cedarwood,52,BASE
+45,0.03,Moss,54,BASE
+45,0.03,Oak,56,BASE
+45,0.03,Leather,60,BASE
+45,0.03,Amber,61,BASE
+45,0.32,Tobacco,72,BASE
+45,0.03,Balsam,79,BASE
+46,0.3,Spices,80,TOP
+46,0.5,Vetiver,57,MIDDLE
+46,0.03,Patchouli,51,BASE
+46,0.03,Cedarwood,52,BASE
+46,0.03,Moss,54,BASE
+46,0.04,Leather,60,BASE
+46,0.03,Amber,61,BASE
+46,0.04,Tobacco,72,BASE
+47,0.05,Bitter Lemon,1,TOP
+47,0.05,Citron Fruit,2,TOP
+47,0.06,Grapefruit,3,TOP
+47,0.05,Bergamot,4,TOP
+47,0.05,Yuzu,5,TOP
+47,0.04,Lime,6,TOP
+47,0.5,Aldehyde,76,MIDDLE
+47,0.2,Green,12,BASE
+48,0.11,Bergamot,4,TOP
+48,0.16,Aldehyde,76,TOP
+48,0.27,Marine,10,MIDDLE
+48,0.23,Green,12,MIDDLE
+48,0.04,Patchouli,51,BASE
+48,0.06,Cedarwood,52,BASE
+48,0.05,Vetiver,57,BASE
+48,0.08,Musk,64,BASE
+49,0.3,Green,12,TOP
+49,0.5,Cedarwood,52,MIDDLE
+49,0.03,Moss,54,BASE
+49,0.03,Oak,56,BASE
+49,0.03,Amber,61,BASE
+49,0.05,Hay,69,BASE
+49,0.02,Tonka Bean,70,BASE
+49,0.04,Tobacco,72,BASE
+50,0.3,Ginger,78,TOP
+50,0.5,Spices,80,MIDDLE
+50,0.03,Patchouli,51,BASE
+50,0.03,Cedarwood,52,BASE
+50,0.04,Moss,54,BASE
+50,0.04,Vetiver,57,BASE
+50,0.03,Leather,60,BASE
+50,0.03,Amber,61,BASE
+51,0.3,Marine,10,TOP
+51,0.2,Ivy,9,MIDDLE
+51,0.3,Green,12,MIDDLE
+51,0.04,Hinoki,49,BASE
+51,0.04,Cedarwood,52,BASE
+51,0.05,Moss,54,BASE
+51,0.03,Oak,56,BASE
+51,0.04,Vetiver,57,BASE
+52,0.3,Aldehyde,76,TOP
+52,0.19,Marine,10,MIDDLE
+52,0.14,Green,12,MIDDLE
+52,0.16,Iris,34,MIDDLE
+52,0.05,Hinoki,49,BASE
+52,0.05,Cedarwood,52,BASE
+52,0.05,Vetiver,57,BASE
+52,0.06,White Musk,58,BASE
+53,0.3,Grapefruit,3,TOP
+53,0.21,Cassis Fruit,19,MIDDLE
+53,0.29,Riesling,22,MIDDLE
+53,0.05,Moss,54,BASE
+53,0.06,Oak,56,BASE
+53,0.03,Vetiver,57,BASE
+53,0.03,White Musk,58,BASE
+53,0.03,Amber,61,BASE
+54,0.3,Spices,80,TOP
+54,0.5,White Musk,58,MIDDLE
+54,0.03,Civet Cat,59,BASE
+54,0.04,Leather,60,BASE
+54,0.03,Amber,61,BASE
+54,0.04,Musk,64,BASE
+54,0.03,Tobacco,72,BASE
+54,0.03,Balsam,79,BASE
+55,0.24,Lime,6,TOP
+55,0.06,Aldehyde,77,TOP
+55,0.18,Herb,15,MIDDLE
+55,0.34,Spices,80,MIDDLE
+55,0.04,Cedarwood,52,BASE
+55,0.04,Musk,64,BASE
+55,0.1,Leather,66,BASE
+56,0.5,Bitter Lemon,1,MIDDLE
+56,0.03,Cedarwood,52,BASE
+56,0.32,Moss,54,BASE
+56,0.03,Sandalwood,55,BASE
+56,0.03,Amber,61,BASE
+56,0.03,Cacao,65,BASE
+56,0.03,Praline,66,BASE
+56,0.03,Vanilla,67,BASE
+57,0.3,Aldehyde,76,TOP
+57,0.1,Ivy,9,MIDDLE
+57,0.06,Cucumber,11,MIDDLE
+57,0.11,Green,12,MIDDLE
+57,0.09,Tomato Leaf,13,MIDDLE
+57,0.07,Lily,33,MIDDLE
+57,0.08,Muguet,35,MIDDLE
+57,0.19,Moss,54,BASE
+58,0.3,Cassis Fruit,19,TOP
+58,0.13,Raspberry,18,MIDDLE
+58,0.11,Strawberry,20,MIDDLE
+58,0.13,Cherry,21,MIDDLE
+58,0.13,Blackberry,31,MIDDLE
+58,0.07,Amber,61,BASE
+58,0.07,Musk,64,BASE
+58,0.06,Vanilla,67,BASE
+59,0.3,Lily,33,TOP
+59,0.26,Iris,34,MIDDLE
+59,0.24,Violet,43,MIDDLE
+59,0.04,Cedarwood,52,BASE
+59,0.05,Moss,54,BASE
+59,0.04,Sandalwood,55,BASE
+59,0.03,Leather,60,BASE
+59,0.04,Amber,61,BASE
+60,0.3,Rose,38,TOP
+60,0.5,White Musk,58,MIDDLE
+60,0.04,Rosewood,50,BASE
+60,0.03,Patchouli,51,BASE
+60,0.03,Cedarwood,52,BASE
+60,0.04,Sandalwood,55,BASE
+60,0.03,Amber,61,BASE
+60,0.03,Musk,64,BASE
+61,0.3,Spices,80,TOP
+61,0.5,Riesling,22,MIDDLE
+61,0.03,Civet Cat,59,BASE
+61,0.05,Leather,60,BASE
+61,0.03,Amber,61,BASE
+61,0.03,Musk,64,BASE
+61,0.02,Cacao,65,BASE
+61,0.04,Tobacco,72,BASE
+62,0.17,Spices,80,TOP
+62,0.12,Cedarwood,52,MIDDLE
+62,0.06,Moss,54,BASE
+62,0.05,Sandalwood,55,BASE
+62,0.04,Amber,61,BASE
+62,0.48,Hay,69,BASE
+62,0.05,Tonka Bean,70,BASE
+62,0.03,Tobacco,72,BASE
+63,0.3,Aldehyde,76,TOP
+63,0.09,Lily,33,MIDDLE
+63,0.12,Iris,34,MIDDLE
+63,0.1,Muguet,35,MIDDLE
+63,0.08,Rose,38,MIDDLE
+63,0.11,Violet,43,MIDDLE
+63,0.12,White Musk,58,BASE
+63,0.08,Vanilla,67,BASE
+64,0.3,Aldehyde,76,TOP
+64,0.09,Green,12,MIDDLE
+64,0.11,Lily,33,MIDDLE
+64,0.11,Iris,34,MIDDLE
+64,0.12,Muguet,35,MIDDLE
+64,0.07,Orange Blossom,48,MIDDLE
+64,0.07,Cedarwood,52,BASE
+64,0.13,White Musk,58,BASE
+65,0.06,Bitter Lemon,1,TOP
+65,0.07,Grapefruit,3,TOP
+65,0.09,Tangerine,7,TOP
+65,0.08,Orange,8,TOP
+65,0.19,Raspberry,18,MIDDLE
+65,0.15,Strawberry,20,MIDDLE
+65,0.17,Dewberry,31,MIDDLE
+65,0.19,Musk,64,BASE
+66,0.3,Green,12,TOP
+66,0.07,Muguet,35,MIDDLE
+66,0.09,Jasmine,36,MIDDLE
+66,0.09,Tuberose,37,MIDDLE
+66,0.08,Ylang,39,MIDDLE
+66,0.09,Gardenia,40,MIDDLE
+66,0.08,Magnolia,45,MIDDLE
+66,0.2,Moss,54,BASE
+67,0.3,Rose,38,TOP
+67,0.5,Jasmine,36,MIDDLE
+67,0.03,Cedarwood,52,BASE
+67,0.03,Moss,54,BASE
+67,0.04,Oak,56,BASE
+67,0.04,Civet Cat,59,BASE
+67,0.04,Leather,60,BASE
+67,0.02,Amber,61,BASE
+68,0.3,Green,12,TOP
+68,0.29,Ivy,9,MIDDLE
+68,0.21,Lily,33,MIDDLE
+68,0.04,Hinoki,49,BASE
+68,0.04,Cedarwood,52,BASE
+68,0.05,Moss,54,BASE
+68,0.04,Vetiver,57,BASE
+68,0.03,White Musk,58,BASE
+69,0.3,Spices,80,TOP
+69,0.5,Vetiver,57,MIDDLE
+69,0.03,Cedarwood,52,BASE
+69,0.04,Leather,60,BASE
+69,0.03,Amber,61,BASE
+69,0.03,Musk,64,BASE
+69,0.03,Tonka Bean,70,BASE
+69,0.04,Tobacco,72,BASE
+70,0.3,Aldehyde,76,TOP
+70,0.14,Green,12,MIDDLE
+70,0.11,Lily,33,MIDDLE
+70,0.13,Iris,34,MIDDLE
+70,0.13,Muguet,35,MIDDLE
+70,0.06,Cedarwood,52,BASE
+70,0.08,Moss,54,BASE
+70,0.05,White Musk,58,BASE
+71,0.3,Aldehyde,76,TOP
+71,0.2,Marine,10,MIDDLE
+71,0.16,Green,12,MIDDLE
+71,0.14,Iris,34,MIDDLE
+71,0.05,Hinoki,49,BASE
+71,0.05,Cedarwood,52,BASE
+71,0.05,Moss,54,BASE
+71,0.05,White Musk,58,BASE
+72,0.08,Bitter Lemon,1,TOP
+72,0.08,Grapefruit,3,TOP
+72,0.08,Bergamot,4,TOP
+72,0.06,Aldehyde,76,TOP
+72,0.5,Green,12,MIDDLE
+72,0.07,Moss,54,BASE
+72,0.07,Vetiver,57,BASE
+72,0.06,White Musk,58,BASE
+73,0.3,Aldehyde,76,TOP
+73,0.11,Ivy,9,MIDDLE
+73,0.18,Marine,10,MIDDLE
+73,0.12,Green,12,MIDDLE
+73,0.09,Lavender,16,MIDDLE
+73,0.07,Cedarwood,52,BASE
+73,0.05,Vetiver,57,BASE
+73,0.08,White Musk,58,BASE
+74,0.3,Aldehyde,76,TOP
+74,0.5,Spices,80,MIDDLE
+74,0.03,Cedarwood,52,BASE
+74,0.02,White Musk,58,BASE
+74,0.04,Leather,60,BASE
+74,0.03,Amber,61,BASE
+74,0.04,Musk,64,BASE
+74,0.04,Tobacco,72,BASE
+75,0.3,Aldehyde,76,TOP
+75,0.5,Spices,80,MIDDLE
+75,0.03,Cedarwood,52,BASE
+75,0.03,Moss,54,BASE
+75,0.03,White Musk,58,BASE
+75,0.04,Leather,60,BASE
+75,0.03,Hay,69,BASE
+75,0.04,Tobacco,72,BASE
+76,0.3,Aldehyde,76,TOP
+76,0.23,Ivy,9,MIDDLE
+76,0.27,Green,12,MIDDLE
+76,0.04,Hinoki,49,BASE
+76,0.04,Cedarwood,52,BASE
+76,0.04,Moss,54,BASE
+76,0.04,Vetiver,57,BASE
+76,0.04,White Musk,58,BASE
+77,0.3,Bergamot,4,TOP
+77,0.31,Marine,10,MIDDLE
+77,0.19,Green,12,MIDDLE
+77,0.04,Cedarwood,52,BASE
+77,0.05,Moss,54,BASE
+77,0.04,Sandalwood,55,BASE
+77,0.04,White Musk,58,BASE
+77,0.03,White Amber,62,BASE
+78,0.3,Green,12,TOP
+78,0.5,White Musk,58,MIDDLE
+78,0.03,Cedarwood,52,BASE
+78,0.03,Moss,54,BASE
+78,0.03,Vetiver,57,BASE
+78,0.04,Amber,61,BASE
+78,0.04,Hay,69,BASE
+78,0.03,Tobacco,72,BASE
+79,0.5,Hay,69,MIDDLE
+79,0.02,Amber,61,BASE
+79,0.04,Cacao,65,BASE
+79,0.03,Praline,66,BASE
+79,0.03,Vanilla,67,BASE
+79,0.03,Tonka Bean,70,BASE
+79,0.03,Cinnamon,77,BASE
+79,0.32,Balsam,79,BASE
+80,0.3,Green,12,TOP
+80,0.2,Iris,34,MIDDLE
+80,0.3,Matcha Green Tea,71,MIDDLE
+80,0.04,Cedarwood,52,BASE
+80,0.03,Moss,54,BASE
+80,0.05,Sandalwood,55,BASE
+80,0.04,White Musk,58,BASE
+80,0.04,Hay,69,BASE
+81,0.3,Muguet,35,TOP
+81,0.5,Matcha Green Tea,71,MIDDLE
+81,0.04,Hinoki,49,BASE
+81,0.04,Cedarwood,52,BASE
+81,0.03,Whitewood,53,BASE
+81,0.03,Moss,54,BASE
+81,0.03,Vetiver,57,BASE
+81,0.03,White Musk,58,BASE
+82,0.3,Ginger,78,TOP
+82,0.5,Spices,80,MIDDLE
+82,0.03,Patchouli,51,BASE
+82,0.04,Leather,60,BASE
+82,0.03,Amber,61,BASE
+82,0.03,Musk,64,BASE
+82,0.03,Tobacco,72,BASE
+82,0.04,Cinnamon,77,BASE
+83,0.1,Bitter Lemon,1,TOP
+83,0.09,Grapefruit,3,TOP
+83,0.11,Aldehyde,76,TOP
+83,0.15,Ivy,9,MIDDLE
+83,0.2,Green,12,MIDDLE
+83,0.15,Muguet,35,MIDDLE
+83,0.09,Vetiver,57,BASE
+83,0.11,White Musk,58,BASE
+84,0.3,Green,12,TOP
+84,0.23,Ivy,9,MIDDLE
+84,0.27,Tomato Leaf,13,MIDDLE
+84,0.04,Moss,54,BASE
+84,0.04,Vetiver,57,BASE
+84,0.04,Civet Cat,59,BASE
+84,0.04,Leather,60,BASE
+84,0.04,Hay,69,BASE
+85,0.08,Bitter Lemon,1,TOP
+85,0.08,Grapefruit,3,TOP
+85,0.07,Bergamot,4,TOP
+85,0.07,Aldehyde,76,TOP
+85,0.16,Marine,10,MIDDLE
+85,0.19,Green,12,MIDDLE
+85,0.15,Lavender,16,MIDDLE
+85,0.2,White Musk,58,BASE
+86,0.3,Aldehyde,76,TOP
+86,0.18,Iris,34,MIDDLE
+86,0.17,Muguet,35,MIDDLE
+86,0.16,Jasmine,36,MIDDLE
+86,0.04,Sandalwood,55,BASE
+86,0.06,White Musk,58,BASE
+86,0.06,Musk,64,BASE
+86,0.03,Vanilla,67,BASE
+87,0.3,Green,12,TOP
+87,0.5,White Musk,58,MIDDLE
+87,0.02,Cedarwood,52,BASE
+87,0.04,Leather,60,BASE
+87,0.02,Amber,61,BASE
+87,0.04,Musk,64,BASE
+87,0.04,Coffee,68,BASE
+87,0.04,Tobacco,72,BASE
+88,0.3,Marine,10,TOP
+88,0.5,Green,12,MIDDLE
+88,0.03,Patchouli,51,BASE
+88,0.03,Cedarwood,52,BASE
+88,0.04,Moss,54,BASE
+88,0.03,Vetiver,57,BASE
+88,0.03,White Musk,58,BASE
+88,0.04,Hay,69,BASE
+89,0.3,Bitter Lemon,1,TOP
+89,0.5,Green,12,MIDDLE
+89,0.02,White Musk,58,BASE
+89,0.03,Amber,61,BASE
+89,0.03,Cacao,65,BASE
+89,0.03,Vanilla,67,BASE
+89,0.06,Coffee,68,BASE
+89,0.03,Tonka Bean,70,BASE
+90,0.09,Bitter Lemon,1,TOP
+90,0.08,Grapefruit,3,TOP
+90,0.13,Aldehyde,76,TOP
+90,0.27,Marine,10,MIDDLE
+90,0.23,Green,12,MIDDLE
+90,0.05,Hinoki,49,BASE
+90,0.05,Cedarwood,52,BASE
+90,0.1,White Musk,58,BASE
+91,0.14,Orange,8,TOP
+91,0.16,Aldehyde,76,TOP
+91,0.09,Apple,17,MIDDLE
+91,0.14,Raspberry,18,MIDDLE
+91,0.14,Strawberry,20,MIDDLE
+91,0.13,Cherry,21,MIDDLE
+91,0.1,Praline,66,BASE
+91,0.1,Vanilla,67,BASE
+92,0.3,Aldehyde,76,TOP
+92,0.24,Marine,10,MIDDLE
+92,0.26,Green,12,MIDDLE
+92,0.03,Cedarwood,52,BASE
+92,0.04,Moss,54,BASE
+92,0.04,Vetiver,57,BASE
+92,0.04,White Musk,58,BASE
+92,0.05,Leather,60,BASE
+93,0.09,Grapefruit,3,TOP
+93,0.09,Bergamot,4,TOP
+93,0.12,Aldehyde,76,TOP
+93,0.26,Marine,10,MIDDLE
+93,0.24,Green,12,MIDDLE
+93,0.06,White Musk,58,BASE
+93,0.07,Vanilla,67,BASE
+93,0.07,Coffee,68,BASE
+94,0.3,Aldehyde,76,TOP
+94,0.26,Green,12,MIDDLE
+94,0.24,Spices,80,MIDDLE
+94,0.04,Cedarwood,52,BASE
+94,0.04,Moss,54,BASE
+94,0.04,Vetiver,57,BASE
+94,0.03,White Musk,58,BASE
+94,0.05,Leather,60,BASE
+95,0.5,Vetiver,57,MIDDLE
+95,0.02,Cedarwood,52,BASE
+95,0.03,Civet Cat,59,BASE
+95,0.04,Leather,60,BASE
+95,0.31,Amber,61,BASE
+95,0.03,Beaver,63,BASE
+95,0.04,Musk,64,BASE
+95,0.03,Tobacco,72,BASE
+96,0.3,Marine,10,TOP
+96,0.15,Ivy,9,MIDDLE
+96,0.19,Green,12,MIDDLE
+96,0.16,Dewberry,23,MIDDLE
+96,0.03,Cedarwood,52,BASE
+96,0.06,Moss,54,BASE
+96,0.06,Sandalwood,55,BASE
+96,0.05,Vetiver,57,BASE
+97,0.3,Bergamot,4,TOP
+97,0.15,Green,12,MIDDLE
+97,0.12,Herb,15,MIDDLE
+97,0.07,Jasmine,36,MIDDLE
+97,0.17,Matcha Green Tea,71,MIDDLE
+97,0.06,Moss,54,BASE
+97,0.04,Vetiver,57,BASE
+97,0.09,Hay,69,BASE
+98,0.1,Bergamot,4,TOP
+98,0.1,Lime,6,TOP
+98,0.09,Aldehyde,76,TOP
+98,0.12,Marine,10,MIDDLE
+98,0.14,Green,12,MIDDLE
+98,0.13,Muguet,35,MIDDLE
+98,0.11,Orange Blossom,48,MIDDLE
+98,0.21,White Musk,58,BASE
+99,0.3,Marine,10,TOP
+99,0.5,Green,12,MIDDLE
+99,0.03,Patchouli,51,BASE
+99,0.04,Cedarwood,52,BASE
+99,0.04,Moss,54,BASE
+99,0.03,Oak,56,BASE
+99,0.04,Vetiver,57,BASE
+99,0.02,White Musk,58,BASE
+100,0.5,White Musk,58,MIDDLE
+100,0.03,Cedarwood,52,BASE
+100,0.32,Moss,54,BASE
+100,0.03,Sandalwood,55,BASE
+100,0.03,Amber,61,BASE
+100,0.03,Vanilla,67,BASE
+100,0.03,Tonka Bean,70,BASE
+100,0.03,Balsam,79,BASE
