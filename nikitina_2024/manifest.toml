@@ -1,0 +1,36 @@
+# Manifest for Nikitina, 2024: Russian-language olfactory lexicon v2.0 (975 odor words tagged by evaluation, action and odor origin)
+[source]
+doi = "10.5281/zenodo.20797397"
+url = "https://zenodo.org/records/20797397"
+title = "Русскоязычный обонятельный лексикон / Russian-Language Olfactory Lexicon (Version 2.0)"
+authors = "L Nikitina"
+year = 2024
+tags = "human;odorCharacter;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/20797397"
+license_class = "open"
+accessed = 2026-12-24
+extra = """Data: Zenodo record 20797397 (version 2.0, published 2026-06-22, sole creator Larisa Nikitina; Zenodo API metadata.license = {"id": "cc-by-4.0"}). Related publication (isSupplementTo): L Nikitina (2024), "Fragrance lexicon for analysis of consumer-generated perfume reviews in Russian and English", MethodsX 12:102627, doi:10.1016/j.mex.2024.102627 (PMC10912740; the article is CC BY-NC-ND, but the lexicon data are CC-BY-4.0 on Zenodo; no article text is copied). Archive year = the 2024 methods paper (primary publication); the data are version 2.0 of the lexicon.
+NO PHYSICAL ODOR STIMULUS (permissive scope: odor vocabulary). Stimulus = an odor word (Russian lexicon entry; stimulus_type 'odor word (lexicon entry)'). The 'measurements' are the author's manual taxonomy assignments (Zenodo description: a manually built, theory-based lexico-semantic classification of 975 Russian olfactory words, optimized for corpus analysis of perfume reviews, with a three-dimensional taxonomy protocol; v2.0 adds olfactory verbs and overlapping CHARACTER + ACTION_PROCESS tags for evaluative verbs). One annotator; not perception data.
+behavior_1.csv is natively wide (one boolean column per tag). Column names are English translations of the Russian tag names, made for this archive: характер=character_eval, оцен_приятный=eval_pleasant, оцен_неприятный=eval_unpleasant, оцен_нейтральный=eval_neutral, источник=source, действие_процесс=action_process, акт_излучение=action_emission, акт_восприятие=action_perception, акт_динамика=action_dynamics, акт_интенсивность=action_intensity, происх_естественное=origin_natural, происх_искусственное=origin_artificial, происх_пищевое_вкусовое=origin_food_taste, 'происх_цветы, растения'=origin_flowers_plants, 'происх_животный мир'=origin_animal_world, происх_человек=origin_human, происх_природа=origin_nature. Empty source cells = False (non-membership, per the source's 1/empty coding); two cells contain a lone space and are read as False.
+SOURCE DEFECT: the Zenodo CSV/TSV/JSON/NDJSON exports of v2.0 are lossy: they keep only the tags stored as text in the xlsx (характер, акт_излучение) and drop all 2,397 tag cells stored as numbers. The xlsx is therefore the source used; the CSV is committed as evidence (qc.py checks the discrepancy). Worth reporting to the author."""
+
+[raw]
+"Olfactory_lexicon_Version_2_0.xlsx" = "Zenodo file 'Olfactory lexicon_Version 2.0.xlsx' as downloaded (md5 4da8ceb68ad243020ebc40ba1be0b301; renamed without spaces): sheet 'Sheet1', 975 words x 17 tags (1 / empty)"
+"Olfactory_lexicon_Version_2_0.csv" = "Zenodo CSV export as downloaded (md5 e2b691efe71cb6e127c034f2411527c4): lossy (see extra); kept as evidence, not used by main.py"
+
+[processed]
+"stimuli.csv" = "975 odor words: Stimulus (the Russian term), name, language (ru), stimulus_type"
+"behavior_1.csv" = "975 rows, wide: Stimulus + 17 boolean taxonomy tags (character_eval, eval_pleasant/unpleasant/neutral, source, action_process/emission/perception/dynamics/intensity, origin_natural/artificial/food_taste/flowers_plants/animal_world/human/nature)"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts, tag totals, xlsx vs CSV export, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 975
+n_molecules = 0
+n_rows = 975
+unresolved_stimuli = 975
+notes = "Stimuli are words (odor vocabulary), no CIDs by nature. qc.py 7/7 pass. Zenodo CSV/JSON exports are lossy; xlsx used."

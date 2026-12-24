@@ -1,0 +1,67 @@
+{
+ "archive": "nikitina_2024",
+ "n_checks": 7,
+ "n_pass": 7,
+ "checks": [
+  {
+   "check": "n_entries_975",
+   "pass": true,
+   "detail": 975
+  },
+  {
+   "check": "tag_totals",
+   "pass": true,
+   "detail": {
+    "character_eval": 539,
+    "eval_pleasant": 310,
+    "eval_unpleasant": 172,
+    "eval_neutral": 51,
+    "source": 414,
+    "action_process": 36,
+    "action_emission": 12,
+    "action_perception": 9,
+    "action_dynamics": 14,
+    "action_intensity": 9,
+    "origin_natural": 595,
+    "origin_artificial": 76,
+    "origin_food_taste": 378,
+    "origin_flowers_plants": 270,
+    "origin_animal_world": 29,
+    "origin_human": 5,
+    "origin_nature": 29
+   }
+  },
+  {
+   "check": "untagged_entries",
+   "pass": true,
+   "detail": 0
+  },
+  {
+   "check": "csv_export_lossy_documented",
+   "pass": true,
+   "detail": "same 975 words; numeric-stored tag cells: xlsx 2397, csv 0 (CSV drops them)"
+  },
+  {
+   "check": "csv_agrees_on_text_columns",
+   "pass": true,
+   "detail": "характер and акт_излучение agree between xlsx and csv"
+  },
+  {
+   "check": "spot_checks_6_rows_5_tags",
+   "pass": true,
+   "detail": [
+    "тальк: character_eval=False, eval_pleasant=False, source=True, origin_food_taste=False, origin_flowers_plants=False",
+    "водочный: character_eval=True, eval_pleasant=False, source=False, origin_food_taste=True, origin_flowers_plants=False",
+    "смердеть: character_eval=True, eval_pleasant=False, source=False, origin_food_taste=False, origin_flowers_plants=False",
+    "карамельный: character_eval=True, eval_pleasant=True, source=False, origin_food_taste=True, origin_flowers_plants=False",
+    "плюмерия: character_eval=False, eval_pleasant=False, source=True, origin_food_taste=False, origin_flowers_plants=True",
+    "тополиный: character_eval=True, eval_pleasant=True, source=False, origin_food_taste=False, origin_flowers_plants=True"
+   ]
+  },
+  {
+   "check": "example_abrikos",
+   "pass": true,
+   "detail": "абрикос: source + food origin"
+  }
+ ]
+}
