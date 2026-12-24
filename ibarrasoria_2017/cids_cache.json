@@ -1,0 +1,80 @@
+{
+ "lookups": {
+  "(R)-carvone": {
+   "candidates": [
+    439570
+   ],
+   "cas_candidates": [
+    439570
+   ],
+   "cas_checked": "6485-40-1",
+   "cid": 439570,
+   "via": "name"
+  },
+  "acetophenone": {
+   "candidates": [
+    7410
+   ],
+   "cas_candidates": [
+    7410
+   ],
+   "cas_checked": "98-86-2",
+   "cid": 7410,
+   "via": "name"
+  },
+  "eugenol": {
+   "candidates": [
+    3314
+   ],
+   "cas_candidates": [
+    3314
+   ],
+   "cas_checked": "97-53-0",
+   "cid": 3314,
+   "via": "name"
+  },
+  "heptanal": {
+   "candidates": [
+    8130
+   ],
+   "cas_candidates": [
+    8130
+   ],
+   "cas_checked": "111-71-7",
+   "cid": 8130,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "439570": {
+   "CID": 439570,
+   "IUPACName": "(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "(-)-carvone"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "8130": {
+   "CID": 8130,
+   "IUPACName": "heptanal",
+   "IsomericSMILES": "CCCCCCC=O",
+   "MolecularWeight": 114.19,
+   "name": "heptanal"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

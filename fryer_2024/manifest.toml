@@ -1,0 +1,82 @@
+# Manifest for Fryer et al., 2024: C. elegans chemotaxis screen of 90 plant small molecules + 6 references, wild type and tax-4 / osm-9 mutants
+[source]
+doi = "10.1371/journal.pbio.3002672"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11210793/"
+title = "A high-throughput behavioral screening platform for measuring chemotaxis by C. elegans"
+authors = "E Fryer, S Guha, LE Rogel-Hernandez, T Logan-Garbisch, H Farah, E Rezaei, IN Mollhoff, AL Nekimken, A Xu, LS Seyahi, S Fechner, S Druckmann, TR Clandinin, SY Rhee, MB Goodman"
+year = 2024
+tags = "celegans;behavior;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """\
+PLOS Biology 22(6): e3002672 (PMC11210793). Files fetched from the PMC Open Access S3 bucket \
+(https://pmc-oa-opendata.s3.amazonaws.com/PMC11210793.1/). Article license, from <permissions> in \
+PMC11210793.1.xml: 'This is an open access article distributed under the terms of the Creative Commons \
+Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided \
+the original author and source are credited.' (license_ref https://creativecommons.org/licenses/by/4.0/). \
+The Stanford Digital Repository deposit of the same study (doi 10.25740/rh109rs1058) is CC BY-NC and is NOT \
+used; only the CC BY article supplements are. \
+ASSAY: 4-lane gellan-gum arenas; 3.5 uL of test compound at one apex, DMSO at the other; worms imaged after \
+1 h; position = x coordinate in mm along the gradient axis, positive towards the test compound, 0 = arena centre. \
+Library compounds at 20 mM in DMSO; reference set: isoamyl alcohol and diacetyl 1:1,000 in DMSO, 2-nonanone 1:10 \
+in DMSO, 1-octanol and DMSO neat; water is a null condition whose preparation is not stated. Stimulus = the \
+condition at the test apex (always opposite DMSO). Stimulus IDs 1-96 follow S1 Table order. \
+STIMULI: 96 conditions (90 library compounds + 6 reference conditions); 3 CAS numbers appear twice because \
+nominally identical compounds were bought from two vendors (106-22-9 Citronellol/beta-Citronellol, 474-58-8 \
+Daucosterol/Sitogluside, 496-16-2 Coumaran/2,3-Dihydrobenzofuran) and are kept as separate stimuli with the same \
+CID. precipitate_in_assay = the S1 Table '(p)' flag ('Compounds generating visible precipitates in assay arenas'); \
+the source gives no volatility flag, so none is added. Four CAS numbers printed zero-padded in S1 Table \
+(0431-03-08, 0483-04-5, 0491-09-8, 508-02-01) are normalised in main.py (check digits verified); the printed \
+form is kept in CAS_as_printed. Salts (vincristine sulfate, 5-aminolevulinic acid HCl, sinomenine HCl) map to \
+the salt CID given by their CAS. Spinosad (CAS 168316-95-8) maps to PubChem mixture record CID 17754356 (spinosyn A + D). \
+CORRECTION: in S2 Table the Test_n column of the DMSO:water half is shifted by one row from Curcumenol onward \
+(mean differences are not shifted). n_test_worms takes the DMSO:DMSO-half value (verified equal to the worm counts \
+in S4 Data); the printed value is kept in n_test_worms_as_printed. \
+S4 Table caption says |delta-delta| but the printed values are signed, with a subtraction order that differs \
+between strain pairs (Strain 2 = GN1077 pairs are printed as delta(Strain 2) - delta(Strain 1); all other pairs as \
+delta(Strain 1) - delta(Strain 2); verified row by row against S2/S3 Tables). delta_delta_mm is normalised to \
+mean difference(strain_1) - mean difference(strain_2) (CI bounds negated and swapped for the 84 flipped rows); \
+the printed value is kept in delta_delta_mm_as_printed. CI columns are the source's CI_5/CI_95 columns, which \
+the captions describe as the bootstrapped (DABEST) 95% confidence interval. QC: all 315 mean differences \
+reproduce from the per-worm positions to within 0.0005 mm (qc_report.json). Position range is -32.5..+32.5 mm \
+per Methods. Unresolved molecule stimuli (CID blank): Piperonyl Alcohol (S1 CAS 120-57-0 is piperonal in \
+PubChem), L-Mimosine (S1 CAS 16409-43-1 is rose oxide in PubChem), Germacrene D (CAS matches 7 CIDs); Water \
+(no CAS) is a null condition. DISCREPANCY: per-assay total_worms in S2 Data (Fig 3) do not always sum to the per-condition n of S2 Table / S4 Data \
+(e.g. isoamyl alcohol 585 vs 502); both are released as published. \
+NOT PROCESSED: S1 Data (s007: Fig 2 assay-validation positions incl. DMSO:empty and empty:empty conditions), \
+S3 Data (s009: human vs software worm counts, lists experimenter first names), the per-well position sheet of S2 Data \
+(columns truncated at 229 worms while arenas held up to 467 worms), S1/S2 Figs, and reviewer-response docx files.
+"""
+
+[raw]
+"PMC11210793.1.xml" = "JATS full-text XML of the article from the PMC OA S3 bucket (license statement, methods, supplement captions)"
+"pbio.3002672.s003.pdf" = "S1 Table: screening library (CAS, compound name, vendor, catalogue no., (p) precipitate flag)"
+"pbio.3002672.s004.pdf" = "S2 Table: N2 mean difference in position vs DMSO:DMSO and DMSO:water, n, CI, p, BH critical value"
+"pbio.3002672.s005.pdf" = "S3 Table: PR678, CX10, GN1077 mean difference in position vs DMSO:DMSO, n, CI"
+"pbio.3002672.s006.pdf" = "S4 Table: genotype delta-delta of mean differences with CI for 6 strain pairs"
+"pbio.3002672.s008.xlsx" = "S2 Data: per-assay summary (total worms, chemotaxis index, mean position) of the N2 screen, Fig 3"
+"pbio.3002672.s010.xlsx" = "S4 Data: per-worm positions (mm) for N2 (96 conditions) and 3 mutants (43 conditions each); strain key"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "96 conditions: CID, name, CAS, vendor, catalogue no., precipitate_in_assay, role, concentration_mM (library stock in DMSO), dilution_fold (references), solvent, volume_uL dispensed"
+"subjects.csv" = "4 C. elegans strains (N2, PR678 tax-4, CX10 osm-9, GN1077 tax-4;osm-9) with genotype, phenotype, RRID from S4 Data Key sheet"
+"behavior_1.csv" = "S2 + S3 Tables, long form: Stimulus, Subject (strain), reference_stimulus (DMSO or Water stimulus ID), n_test_worms, mean_difference_mm, ci_low_mm, ci_high_mm, p_value, bh_critical_value_fdr_0_05 (N2 only)"
+"behavior_2.csv" = "S4 Table: Stimulus, strain_1, strain_2 (Subject IDs), delta_delta_mm = mean difference(strain_1) - mean difference(strain_2) (sign normalised, see extra), ci_low_mm, ci_high_mm, delta_delta_mm_as_printed"
+"behavior_3.csv" = "S2 Data per-assay summary, N2: Stimulus, Subject, plate_id, image_id, well, total_worms, chemotaxis_index (-1..1), mean_position_mm, arena_width_px"
+"behavior_4.csv" = "S4 Data per-worm positions: Stimulus, Subject (strain), worm (row index within the source column, no plate/replicate ID released), position_mm"
+
+[code]
+"main.py" = "Processing workflow (pandas, openpyxl, pdfplumber for the PDF tables)"
+"build_cids_cache.py" = "Builds cids_cache.json from S1 Table CAS numbers with tools/pubchem_bulk.py"
+"qc.py" = "Reconciles processed tables with the paper and raw supplements; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 96
+n_molecules = 89
+n_rows = 185185
+unresolved_stimuli = 4
+notes = "Piperonyl Alcohol and L-Mimosine: S1 Table CAS conflicts with name; Germacrene D: CAS ambiguous (7 CIDs); Water: no CAS, null condition. See qc_report.json."

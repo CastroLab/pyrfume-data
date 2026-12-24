@@ -1,0 +1,30 @@
+# Manifest for Kumar et al., 2021: smell/taste home self-test, COVID-19, India (link-only, no licence)
+[source]
+doi = "10.1101/2021.10.20.21265247"
+url = "https://github.com/riteshcanfly/homeTestSmellTaste-analysis/tree/e0d5d969ae4f80d27704af598c25dd8b12ddfdd5"
+title = "Leveraging machine learning and self-administered tests to predict COVID-19: An olfactory and gustatory dysfunction assessment through crowd-sourced data in India"
+authors = "R Kumar, M Singh, P Singh, V Parma, K Ohla, SB Olsson, V Saini, J Rani, K Kishore, P Kumari, P Ichhpujani, A Sharma, S Kumar, M Sharma, AP Bhondekar, A Kothari, V Sardana, S Iyengar, D Dash, R Kaur"
+year = 2021
+tags = "human;intensity;academic"
+license = "none (all rights reserved by default)"
+license_url = "https://github.com/riteshcanfly/homeTestSmellTaste-analysis/blob/e0d5d969ae4f80d27704af598c25dd8b12ddfdd5/README.md"
+license_class = "link_only"
+terms = "No licence. The repository (branch main, commit e0d5d969ae4f80d27704af598c25dd8b12ddfdd5; also branch master) has no LICENSE file, and its README states no terms; its only data sentence is: \"The csv file containing the survey data and other derived files is in the dataset folder.\" The associated medRxiv preprint is licensed CC BY-NC-ND (Europe PMC PPR410844: license \"cc by-nc-nd\"), which covers the article, not the data. Without a licence the data cannot be redistributed, so only this code is committed."
+accessed = 2026-12-23
+extra = """Link-only archive: nothing from the source is committed. main.py downloads data/covid19_online_survey_data.csv from riteshcanfly/homeTestSmellTaste-analysis at commit e0d5d969ae4f80d27704af598c25dd8b12ddfdd5, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/kumar_2021). \
+Stimuli are household-item categories (7 smell categories, nasal irritant, 4 tastants, oral irritant; wording from appendix/Quessionare.pdf). The released file does not say which item of each category a participant used, so stimuli are categories, there is no CID column and no molecules.csv. \
+Missing ratings were mean-imputed by the authors: every non-integer value in a rating column is one constant (the column mean). These 180 values are treated as missing and dropped; stimuli.csv n_mean_imputed_dropped gives the count per stimulus. 239 participants x 13 ratings = 3107 cells -> 2927 observations. \
+subjects.csv decodes the source's mutually exclusive one-hot groups (smoker, smell change in the past 14 days, contacts) into single columns and keeps the multi-select comorbidity / symptom / taste-change indicators as True/False. Age (years) and sex are as released; the source has no names, IDs beyond a row id, locations or free text. \
+The preprint reports this data set as 239 participants (105 COVID-19, 134 non-COVID); the counts match. Only one record per participant is released, although the survey invited weekly repeats."""
+
+[raw]
+"covid19_online_survey_data.csv" = { description = "One row per participant (239 x 69): 13 intensity ratings (0-100), one-hot demographics, comorbidities, symptoms, COVID-19 diagnosis, age", url = "https://raw.githubusercontent.com/riteshcanfly/homeTestSmellTaste-analysis/e0d5d969ae4f80d27704af598c25dd8b12ddfdd5/data/covid19_online_survey_data.csv", sha256 = "d6596d04b5a42ac5e6d9938c54ebfb0eb9f58d9a997291075ff62741d0ab6238", size_bytes = 55741 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] file, drops mean-imputed values, builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "13 stimuli: Stimulus (source column), name (category), modality (smell | nasal_irritation | taste | oral_irritation), stimulus_type (household_item_category), n_mean_imputed_dropped"
+"subjects.csv" = "239 participants: Subject (source id), age, sex, covid_diagnosis (COVID | Non-COVID), smoker, smell_change_14d, contacts, then True/False comorbidity, symptom and taste-change indicators"
+"behavior_1.csv" = "Self-test intensity ratings, long form: Stimulus, Subject, intensity_0_100 (0 = no sensation, 100 = very intense)"

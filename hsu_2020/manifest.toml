@@ -1,0 +1,38 @@
+# Manifest for Hsu et al., 2020: Smell Pittsburgh citizen-science reports of ambient odor (1-5 rating, keyword-coded descriptors and symptoms), 116,100 reports 2016-2026
+[source]
+doi = "10.1145/3369397"
+url = "https://github.com/CMU-CREATE-Lab/smell-pittsburgh-prediction/tree/417b289f7db0e3f9ad9359e95b606bf487c91aef/dataset/v2.2"
+title = "Smell Pittsburgh: Engaging Community Citizen Science for Air Quality"
+authors = "YC Hsu, J Cross, P Dille, M Tasota, B Dias, R Sargent, TH Huang, I Nourbakhsh"
+year = 2020
+tags = "human;intensity;odorCharacter;academic"
+license = "CC0-1.0"
+license_url = "https://github.com/CMU-CREATE-Lab/smell-pittsburgh-prediction/blob/417b289f7db0e3f9ad9359e95b606bf487c91aef/dataset/v2.2/README.md"
+license_class = "open"
+accessed = 2026-12-23
+extra = """NO CONTROLLED ODOR STIMULUS. Each row is a citizen report, made in the Smell Pittsburgh app, of the outdoor odor at the reporter's location in the Pittsburgh region (Pennsylvania, USA). Ingested under the round-2 permissive scope rule (odor complaint reports): stimuli.csv has a single pseudo-stimulus, ambient_odor_report (stimulus_type 'ambient odor report'). No molecules, no CIDs.
+License: the dataset folder carries its own LICENSE (CC0 1.0 Universal legal code) and its README says 'This dataset is released under the Creative Commons Zero (CC0) license.' The repository root LICENSE (BSD-3-Clause, CREATE Lab, CMU, 2019) covers the code. The authors ask to cite Hsu et al. 2020.
+Data version: dataset v2.2 (README: 10/31/2016 to 04/15/2026, 146 zipcodes of the Pittsburgh region), the latest at commit 417b289f7db0e3f9ad9359e95b606bf487c91aef (commit id from the codeload zip comment). The paper analysed the smaller v1 release (10,353 reports, 2016-10-31 to 2018-09-30, 14 zipcodes); v2.2 holds 10,357 reports in that window and those zipcodes (QC), so it is a superset up to 4 reports. Because zipcode is dropped here, the paper's v1 subset cannot be re-selected from this archive.
+Raw file dataset/v2.2/smell_raw.csv (116,100 reports x 8 columns) is referenced remotely (url + sha256) and NOT committed, because it contains free text, zipcodes and fine coordinates. GitHub is not one of the durable hosts listed in STANDARDS §3; the URL is pinned to a commit hash. The air-quality sensor tables (dataset/v2.2/esdr_raw/) are not ingested (not olfaction data).
+PRIVACY (all in main.py): the free-text fields smell_description, feelings_symptoms and additional_comments are never written. Instead, boolean keyword flags are released: desc_* (16 odor-character categories) over smell_description and symptom_* (8 categories) over feelings_symptoms, using fixed case-insensitive regular expressions listed in main.py (our vocabulary, built from the most frequent descriptions; a report can match several categories; flags are blank when the text field is empty; has_* columns say whether each text field was filled). zipcode is dropped. skewed_latitude / skewed_longitude (already jittered by the source, 6 decimals) are generalised to a 0.1 degree grid (grid_lat_0p1deg, grid_lon_0p1deg = rounded coordinates, about 11 km x 8.5 km cells, coarser than a zipcode); 9 reports in 2 cells with fewer than 10 reports are blanked. There are no user IDs in the source. Report time is kept to the second (time_utc, ISO 8601 UTC, from EpochTime).
+Scale: smell_value_1_5 as released; labels from the Smell Pittsburgh app (smell-pittsburgh-rails, app/assets/javascripts/CustomMapMarker.js, smell_value_to_text): 1 'Just fine!', 2 'Barely noticeable', 3 'Definitely noticeable', 4 "It's getting pretty bad", 5 'About as bad as it gets!' (smell_value_label).
+File split: one behavior file (22 MB); main.py splits by report year into behavior_1..N if a future version grows past MAX_ROWS_PER_FILE rows."""
+
+[raw]
+"smell_raw.csv" = { description = "Smell Pittsburgh dataset v2.2 smell reports: EpochTime, skewed_latitude, skewed_longitude, smell_value, smell_description, feelings_symptoms, additional_comments, zipcode (116,100 rows; GitHub dataset/v2.2/, commit 417b289). Not committed (free text, zipcode, coordinates)", url = "https://raw.githubusercontent.com/CMU-CREATE-Lab/smell-pittsburgh-prediction/417b289f7db0e3f9ad9359e95b606bf487c91aef/dataset/v2.2/smell_raw.csv", sha256 = "8f805931d176b3e069cf98e442784c495d6ac103b1fa3bde9e7bc5ed54293e81", size_bytes = 9430401 }
+
+[processed]
+"stimuli.csv" = "1 pseudo-stimulus: Stimulus = ambient_odor_report, stimulus_type, description"
+"behavior_1.csv" = "116,100 reports (2016-10-31 to 2026-04-16), one row each: Stimulus, report (sequential, time order), time_utc, smell_value_1_5, smell_value_label, grid_lat_0p1deg, grid_lon_0p1deg, has_smell_description, 16 desc_* odor-character keyword flags, has_symptoms_text, 8 symptom_* keyword flags, has_additional_comments"
+
+[code]
+"main.py" = "Processing workflow: downloads and verifies the remote raw file, derives keyword flags, generalises location, writes processed tables"
+"qc.py" = "QC: counts, ranges, v1/paper reconciliation, spot checks, privacy checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 1
+n_molecules = 0
+n_rows = 116100
+unresolved_stimuli = 0
+notes = "No molecular stimuli by nature (ambient odor reports); stimuli.csv has no CID column."

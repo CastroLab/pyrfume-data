@@ -1,0 +1,50 @@
+{
+ "lookups": {
+  "acrolein": {
+   "candidates": [
+    7847
+   ],
+   "cid": 7847,
+   "via": "name"
+  },
+  "crotonaldehyde": {
+   "candidates": [
+    447466
+   ],
+   "cid": 447466,
+   "via": "name"
+  },
+  "hexanal": {
+   "candidates": [
+    6184
+   ],
+   "cid": 6184,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "447466": {
+   "CID": 447466,
+   "IUPACName": "(E)-but-2-enal",
+   "IsomericSMILES": "C/C=C/C=O",
+   "MolecularWeight": 70.09,
+   "name": "crotonaldehyde"
+  },
+  "6184": {
+   "CID": 6184,
+   "IUPACName": "hexanal",
+   "IsomericSMILES": "CCCCCC=O",
+   "MolecularWeight": 100.16,
+   "name": "hexanal"
+  },
+  "7847": {
+   "CID": 7847,
+   "IUPACName": "prop-2-enal",
+   "IsomericSMILES": "C=CC=O",
+   "MolecularWeight": 56.06,
+   "name": "acrolein"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

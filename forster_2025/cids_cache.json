@@ -1,0 +1,909 @@
+{
+ "lookups": {
+  "100-51-6": {
+   "candidates": [
+    244
+   ],
+   "cid": 244,
+   "name_agrees": true,
+   "source_names": [
+    "Benzenemethanol",
+    "Benzyl alcohol"
+   ],
+   "via": "cas"
+  },
+  "103-26-4": {
+   "candidates": [
+    637520
+   ],
+   "cid": 637520,
+   "name_agrees": true,
+   "source_names": [
+    "Methyl cinnamate",
+    "cinnamic acid methyl ester"
+   ],
+   "via": "cas"
+  },
+  "106-24-1": {
+   "candidates": [
+    637566
+   ],
+   "cid": 637566,
+   "name_agrees": true,
+   "source_names": [
+    "Geraniol",
+    "trans-3,7-Dimethyl-2,6-octadien-1-ol"
+   ],
+   "via": "cas"
+  },
+  "110-43-0": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "name_agrees": true,
+   "source_names": [
+    "2-heptanone",
+    "heptan-2-one; methyl amyl ketone"
+   ],
+   "via": "cas"
+  },
+  "111879-80-2": {
+   "candidates": [
+    9856149
+   ],
+   "cid": 9856149,
+   "name_agrees": true,
+   "source_names": [
+    "(12E)-1-oxacyclohexadec-12-en-2-one",
+    "e- and z- oxacyclohexadec-12(+13)-en-2-one"
+   ],
+   "via": "cas"
+  },
+  "1222-05-5": {
+   "candidates": [
+    91497
+   ],
+   "cid": 91497,
+   "name_agrees": true,
+   "source_names": [
+    "1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylcyclopenta[g]-2-benzopyran",
+    "1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylindeno[5,6-c]pyran, Hexamethylindanopyran",
+    "Galaxolide",
+    "galaxolide 50 DEP",
+    "musk gx 50% in DEP"
+   ],
+   "via": "cas"
+  },
+  "123-35-3": {
+   "candidates": [
+    31253
+   ],
+   "cid": 31253,
+   "name_agrees": true,
+   "source_names": [
+    "7-Methyl-3-methylene-1,6-octadiene",
+    "Myrcene",
+    "β-Myrcene"
+   ],
+   "via": "cas"
+  },
+  "123-68-2": {
+   "candidates": [
+    31266
+   ],
+   "cid": 31266,
+   "name_agrees": true,
+   "source_names": [
+    "Allyl caproate, Allyl hexanoate",
+    "Allyl hexanoate"
+   ],
+   "via": "cas"
+  },
+  "123-92-2": {
+   "candidates": [
+    31276
+   ],
+   "cid": 31276,
+   "name_agrees": true,
+   "source_names": [
+    "isopentyl acetate"
+   ],
+   "via": "cas"
+  },
+  "127-91-3": {
+   "candidates": [
+    14896
+   ],
+   "cid": 14896,
+   "name_agrees": false,
+   "source_names": [
+    "2,2,6-trimethyl bicyclo(3.1.1)hept-2-ene",
+    "β-Pinene"
+   ],
+   "via": "cas"
+  },
+  "138-86-3": {
+   "candidates": [
+    22311
+   ],
+   "cid": 22311,
+   "name_agrees": true,
+   "source_names": [
+    "1-methyl-4-prop-1-en-2-ylcyclohexene",
+    "Dipentene"
+   ],
+   "via": "cas"
+  },
+  "14371-10-9": {
+   "candidates": [
+    637511
+   ],
+   "cid": 637511,
+   "name_agrees": true,
+   "source_names": [
+    "trans cinnamaldehyde",
+    "trans-3-Phenyl-2-propenal"
+   ],
+   "via": "cas"
+  },
+  "165184-98-5": {
+   "candidates": [
+    1550884
+   ],
+   "cid": 1550884,
+   "name_agrees": false,
+   "source_names": [
+    "(E)-alpha-hexyl cinnamaldehyde",
+    "α-Hexylcinnamaldehyde"
+   ],
+   "via": "cas"
+  },
+  "18172-67-3": {
+   "candidates": [
+    440967
+   ],
+   "cid": 440967,
+   "name_agrees": true,
+   "source_names": [
+    "(-)-beta-Pinene",
+    "(1S)-(−)-β-Pinene",
+    "(1S,5S)-2(10)-Pinene",
+    "(1S,5S)-6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane",
+    "L-beta-pinene",
+    "laevo-beta-pinene"
+   ],
+   "via": "cas"
+  },
+  "27939-60-2": {
+   "candidates": [
+    3034463
+   ],
+   "cid": 3034463,
+   "name_agrees": true,
+   "source_names": [
+    "Dimethylcyclohex-3-ene-1-carbaldehyde",
+    "Trivertal",
+    "ivy carbaldehyde"
+   ],
+   "via": "cas"
+  },
+  "32388-55-9": {
+   "candidates": [
+    16220111
+   ],
+   "cid": 16220111,
+   "name_agrees": true,
+   "source_names": [
+    "acetyl cedrene",
+    "methyl cedryl ketone"
+   ],
+   "via": "cas"
+  },
+  "3338-55-4": {
+   "candidates": [
+    5320250
+   ],
+   "cid": 5320250,
+   "name_agrees": true,
+   "source_names": [
+    "(Z)-3,7-Dimethylocta-1,3,6,-triene",
+    "(Z)-beta-ocimene",
+    "cis-3,7-dimethyl-1,3,6-octatriene"
+   ],
+   "via": "cas"
+  },
+  "3658-77-3": {
+   "candidates": [
+    19309
+   ],
+   "cid": 19309,
+   "name_agrees": true,
+   "source_names": [
+    "2,5-Dimethyl-4-hydroxy-3(2H)-furanone",
+    "4-Hydroxy-2,5-dimethyl-3(2H)-furanone",
+    "4-hydroxy-2,5-dimethylfuran-2(3H)-one",
+    "Furaneol",
+    "Strawberry furanone"
+   ],
+   "via": "cas"
+  },
+  "4180-23-8": {
+   "candidates": [
+    637563
+   ],
+   "cid": 637563,
+   "name_agrees": true,
+   "source_names": [
+    "(E)-anethol",
+    "4-Propenylanisole",
+    "Trans anethol",
+    "trans-1-Methoxy-4-(1-propenyl)benzene",
+    "trans-Anethole"
+   ],
+   "via": "cas"
+  },
+  "470-82-6": {
+   "candidates": [
+    2758
+   ],
+   "cid": 2758,
+   "name_agrees": true,
+   "source_names": [
+    "1,8-Cineole",
+    "Eucalyptol"
+   ],
+   "via": "cas"
+  },
+  "4707-47-5": {
+   "candidates": [
+    78435
+   ],
+   "cid": 78435,
+   "name_agrees": true,
+   "source_names": [
+    "Methyl 2,4-dihydroxy-3,6-dimethylbenzoate",
+    "Verymoss",
+    "methyl atrarate"
+   ],
+   "via": "cas"
+  },
+  "4940-11-8": {
+   "candidates": [
+    21059
+   ],
+   "cid": 21059,
+   "name_agrees": true,
+   "source_names": [
+    "2-Ethyl-3-hydroxy-4H-pyran-4-one, Ethyl maltol",
+    "Ethyl maltol"
+   ],
+   "via": "cas"
+  },
+  "499-75-2": {
+   "candidates": [
+    10364
+   ],
+   "cid": 10364,
+   "name_agrees": true,
+   "source_names": [
+    "5-isopropyl-2-methylphenol",
+    "carvacrol"
+   ],
+   "via": "cas"
+  },
+  "5392-40-5": {
+   "candidates": [
+    638011
+   ],
+   "cid": 638011,
+   "name_agrees": true,
+   "source_names": [
+    "3,7-Dimethyl-2,6-octadien-1-al (cis und trans)",
+    "Citral"
+   ],
+   "via": "cas"
+  },
+  "541-85-5": {
+   "candidates": [
+    7822
+   ],
+   "cid": 7822,
+   "name_agrees": true,
+   "source_names": [
+    "5-Methyl-3-heptanone",
+    "5-methylheptan-3-one",
+    "Ethyl isoamyl ketone"
+   ],
+   "via": "cas"
+  },
+  "586-62-9": {
+   "candidates": [
+    11463
+   ],
+   "cid": 11463,
+   "name_agrees": true,
+   "source_names": [
+    "4-isopropilidene-1-metilcicloesene, p-ment-1,4(8)-diene, p-met-1-en-8-il-formato",
+    "Terpinolene"
+   ],
+   "via": "cas"
+  },
+  "60-12-8": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "name_agrees": true,
+   "source_names": [
+    "2-Phenylethanol, β-PEA",
+    "2-Phenylethyl alcohol",
+    "2-feniletanolo",
+    "Benzyl carbinol, PEA",
+    "Phenethyl alcohol"
+   ],
+   "via": "cas"
+  },
+  "624-41-9": {
+   "candidates": [
+    12209
+   ],
+   "cid": 12209,
+   "name_agrees": true,
+   "source_names": [
+    "2-methylbutyl acetat",
+    "Acetic Acid 2-Methylbutyl Ester"
+   ],
+   "via": "cas"
+  },
+  "659-70-1": {
+   "candidates": [
+    12613
+   ],
+   "cid": 12613,
+   "name_agrees": true,
+   "source_names": [
+    "3-Methylbutyl isovalerate",
+    "Isoamyl isovalerate",
+    "Isopentyl 3-methylbutyrate",
+    "Isopentyl isovalerate"
+   ],
+   "via": "cas"
+  },
+  "67633-96-9": {
+   "candidates": [
+    5365699
+   ],
+   "cid": 5365699,
+   "name_agrees": true,
+   "source_names": [
+    "cis-Hex-3-en-1-yl methyl carbonate",
+    "liffarome"
+   ],
+   "via": "cas"
+  },
+  "68526-86-3": {
+   "candidates": [],
+   "cid": null,
+   "name_agrees": false,
+   "source_names": [
+    "11-methyldodecan-1-ol",
+    "Isoalcanoles, C11-14, C13-rich",
+    "alcohols C11-14-iso- C13-rich",
+    "isotridecyl alcohol (mixed)"
+   ],
+   "via": "cas"
+  },
+  "69929-17-5": {
+   "candidates": [
+    112185
+   ],
+   "cid": 112185,
+   "name_agrees": false,
+   "source_names": [
+    "1-(2,4-dimethyl-1-cyclohex-3-enyl)-2,2-dimethylpropan-1-one",
+    "crysanthemum ketone"
+   ],
+   "via": "cas"
+  },
+  "78-70-6": {
+   "candidates": [
+    6549
+   ],
+   "cid": 6549,
+   "name_agrees": true,
+   "source_names": [
+    "(±)-3,7-Dimethyl-1,6-octadien-3-ol",
+    "(±)-3,7-Dimethyl-3-hydroxy-1,6-octadiene",
+    "Linalool"
+   ],
+   "via": "cas"
+  },
+  "80-56-8": {
+   "candidates": [
+    6654
+   ],
+   "cid": 6654,
+   "name_agrees": true,
+   "source_names": [
+    "(±)-2-Pinene, 2,6,6-Trimethylbicyclo[3.1.1]hept-2-ene",
+    "alpha-Pinene"
+   ],
+   "via": "cas"
+  },
+  "8006-90-4": {
+   "candidates": [],
+   "cid": null,
+   "name_agrees": false,
+   "source_names": [
+    "Peppermint oil",
+    "mentha piperita"
+   ],
+   "via": "cas"
+  },
+  "81782-77-6": {
+   "candidates": [
+    163336
+   ],
+   "cid": 163336,
+   "name_agrees": true,
+   "source_names": [
+    "4-Methyl-3-decen-5-ol",
+    "undecavertol",
+    "violet decenol"
+   ],
+   "via": "cas"
+  },
+  "84-66-2": {
+   "candidates": [
+    6781
+   ],
+   "cid": 6781,
+   "name_agrees": true,
+   "source_names": [
+    "Diethyl phthalate",
+    "diethyl benzene-1,2-dicarboxylate",
+    "diethyl ester",
+    "phthalic acid"
+   ],
+   "via": "cas"
+  },
+  "87-44-5": {
+   "candidates": [
+    5281515
+   ],
+   "cid": 5281515,
+   "name_agrees": false,
+   "source_names": [
+    "(−)-trans-Caryophyllene",
+    "caryophelene crude",
+    "trans-(1R,9S)-8-Methylene-4,11,11-trimethylbicyclo[7.2.0]undec-4-ene",
+    "β-Caryophyllene",
+    "β-caryophyllene"
+   ],
+   "via": "cas"
+  },
+  "89-78-1": {
+   "candidates": [
+    1254,
+    16666,
+    19244,
+    165675,
+    439263,
+    1715097,
+    6566020,
+    154825536
+   ],
+   "cid": null,
+   "name_agrees": false,
+   "name_candidates": [
+    1254,
+    16666,
+    165675,
+    11228933
+   ],
+   "source_names": [
+    "2-Isopropyl-5-methylcyclohexanol",
+    "Hexahydrothymol",
+    "Menthol",
+    "dextro,laevo-menthol"
+   ],
+   "via": "cas+name"
+  },
+  "89-80-5": {
+   "candidates": [
+    26447
+   ],
+   "cid": 26447,
+   "name_agrees": true,
+   "source_names": [
+    "Menthon"
+   ],
+   "via": "cas"
+  },
+  "928-96-1": {
+   "candidates": [
+    5281167
+   ],
+   "cid": 5281167,
+   "name_agrees": true,
+   "source_names": [
+    "Alcol delle foglie",
+    "cis-Hex-3-en-1-ol"
+   ],
+   "via": "cas"
+  },
+  "97-53-0": {
+   "candidates": [
+    3314
+   ],
+   "cid": 3314,
+   "name_agrees": true,
+   "source_names": [
+    "2-Methoxy-4-(2-propenyl)phenol",
+    "4-Allyl-2-methoxyphenol",
+    "4-Allylguaiacol",
+    "Eugenol",
+    "phenol, 4allyl-2-methoxy"
+   ],
+   "via": "cas"
+  },
+  "98-52-2": {
+   "candidates": [
+    7391
+   ],
+   "cid": 7391,
+   "name_agrees": true,
+   "source_names": [
+    "4-tert-Butylcyclohexanol, mixture of cis and trans",
+    "4-tert-butylcyclohexanol"
+   ],
+   "via": "cas"
+  },
+  "98-55-5": {
+   "candidates": [
+    17100
+   ],
+   "cid": 17100,
+   "name_agrees": true,
+   "source_names": [
+    "2-(4-methyl-3-cyclohexen-1-yl)-2-propanol",
+    "α-Terpineol"
+   ],
+   "via": "cas"
+  },
+  "99-85-4": {
+   "candidates": [
+    7461
+   ],
+   "cid": 7461,
+   "name_agrees": true,
+   "source_names": [
+    "1-Isopropyl-4-methyl-1,4-cyclohexadiene",
+    "Crithmene",
+    "p-Mentha-1,4-diene",
+    "γ-Terpinene"
+   ],
+   "via": "cas"
+  },
+  "99-87-6": {
+   "candidates": [
+    7463
+   ],
+   "cid": 7463,
+   "name_agrees": true,
+   "source_names": [
+    "1-Isopropyl-4-methylbenzene, 4-Isopropyltoluene",
+    "p-Cymene",
+    "p-cymene",
+    "para-cymene"
+   ],
+   "via": "cas"
+  }
+ },
+ "properties": {
+  "10364": {
+   "CID": 10364,
+   "IUPACName": "2-methyl-5-propan-2-ylphenol",
+   "IsomericSMILES": "CC1=C(C=C(C=C1)C(C)C)O",
+   "MolecularWeight": 150.22,
+   "name": "carvacrol"
+  },
+  "112185": {
+   "CID": 112185,
+   "IUPACName": "1-(2,4-dimethylcyclohex-3-en-1-yl)-2,2-dimethylpropan-1-one",
+   "IsomericSMILES": "CC1C=C(CCC1C(=O)C(C)(C)C)C",
+   "MolecularWeight": 194.32,
+   "name": "1-(2,4-dimethyl-3-cyclohexenyl)-2,2-dimethylpropan-1-one"
+  },
+  "11463": {
+   "CID": 11463,
+   "IUPACName": "1-methyl-4-propan-2-ylidenecyclohexene",
+   "IsomericSMILES": "CC1=CCC(=C(C)C)CC1",
+   "MolecularWeight": 136.24,
+   "name": "terpinolene"
+  },
+  "12209": {
+   "CID": 12209,
+   "IUPACName": "2-methylbutyl acetate",
+   "IsomericSMILES": "CCC(C)COC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "2-methylbutyl acetate"
+  },
+  "12613": {
+   "CID": 12613,
+   "IUPACName": "3-methylbutyl 3-methylbutanoate",
+   "IsomericSMILES": "CC(C)CCOC(=O)CC(C)C",
+   "MolecularWeight": 172.27,
+   "name": "isoamyl isovalerate"
+  },
+  "14896": {
+   "CID": 14896,
+   "IUPACName": "6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane",
+   "IsomericSMILES": "CC1(C2CCC(=C)C1C2)C",
+   "MolecularWeight": 136.24,
+   "name": "beta-pinene"
+  },
+  "1550884": {
+   "CID": 1550884,
+   "IUPACName": "(2E)-2-benzylideneoctanal",
+   "IsomericSMILES": "CCCCCC/C(=C\\C1=CC=CC=C1)/C=O",
+   "MolecularWeight": 216.32,
+   "name": "alpha-hexylcinnamaldehyde"
+  },
+  "16220111": {
+   "CID": 16220111,
+   "IUPACName": "1-[(1R,2R,5S,7R)-2,6,6,8-tetramethyl-9-tricyclo[5.3.1.01,5]undec-8-enyl]ethanone",
+   "IsomericSMILES": "C[C@@H]1CC[C@@H]2[C@@]13C[C@H](C2(C)C)C(=C(C3)C(=O)C)C",
+   "MolecularWeight": 246.39,
+   "name": "acetyl cedrene"
+  },
+  "163336": {
+   "CID": 163336,
+   "IUPACName": "4-methyldec-3-en-5-ol",
+   "IsomericSMILES": "CCCCCC(C(=CCC)C)O",
+   "MolecularWeight": 170.3,
+   "name": "4-methyl-3-decen-5-ol"
+  },
+  "17100": {
+   "CID": 17100,
+   "IUPACName": "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+   "IsomericSMILES": "CC1=CCC(CC1)C(C)(C)O",
+   "MolecularWeight": 154.25,
+   "name": "alpha-terpineol"
+  },
+  "19309": {
+   "CID": 19309,
+   "IUPACName": "4-hydroxy-2,5-dimethylfuran-3-one",
+   "IsomericSMILES": "CC1C(=O)C(=C(O1)C)O",
+   "MolecularWeight": 128.13,
+   "name": "furaneol"
+  },
+  "21059": {
+   "CID": 21059,
+   "IUPACName": "2-ethyl-3-hydroxypyran-4-one",
+   "IsomericSMILES": "CCC1=C(C(=O)C=CO1)O",
+   "MolecularWeight": 140.14,
+   "name": "ethyl maltol"
+  },
+  "22311": {
+   "CID": 22311,
+   "IUPACName": "1-methyl-4-prop-1-en-2-ylcyclohexene",
+   "IsomericSMILES": "CC1=CCC(CC1)C(=C)C",
+   "MolecularWeight": 136.24,
+   "name": "1-methyl-4-prop-1-en-2-ylcyclohexene"
+  },
+  "244": {
+   "CID": 244,
+   "IUPACName": "phenylmethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CO",
+   "MolecularWeight": 108.14,
+   "name": "benzyl alcohol"
+  },
+  "26447": {
+   "CID": 26447,
+   "IUPACName": "trans-(2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-one",
+   "IsomericSMILES": "C[C@@H]1CC[C@H](C(=O)C1)C(C)C",
+   "MolecularWeight": 154.25,
+   "name": "menthone"
+  },
+  "2758": {
+   "CID": 2758,
+   "IUPACName": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
+   "IsomericSMILES": "CC1(C2CCC(O1)(CC2)C)C",
+   "MolecularWeight": 154.25,
+   "name": "eucalyptol"
+  },
+  "3034463": {
+   "CID": 3034463,
+   "IUPACName": "1,2-dimethylcyclohex-3-ene-1-carbaldehyde",
+   "IsomericSMILES": "CC1C=CCCC1(C)C=O",
+   "MolecularWeight": 138.21,
+   "name": "ivy carbaldehyde"
+  },
+  "31253": {
+   "CID": 31253,
+   "IUPACName": "7-methyl-3-methylideneocta-1,6-diene",
+   "IsomericSMILES": "CC(=CCCC(=C)C=C)C",
+   "MolecularWeight": 136.24,
+   "name": "myrcene"
+  },
+  "31266": {
+   "CID": 31266,
+   "IUPACName": "prop-2-enyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OCC=C",
+   "MolecularWeight": 156.22,
+   "name": "allyl hexanoate"
+  },
+  "31276": {
+   "CID": 31276,
+   "IUPACName": "3-methylbutyl acetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "isoamyl acetate"
+  },
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "440967": {
+   "CID": 440967,
+   "IUPACName": "(1S,5S)-6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane",
+   "IsomericSMILES": "CC1([C@H]2CCC(=C)[C@@H]1C2)C",
+   "MolecularWeight": 136.24,
+   "name": "(-)-beta-pinene"
+  },
+  "5281167": {
+   "CID": 5281167,
+   "IUPACName": "(Z)-hex-3-en-1-ol",
+   "IsomericSMILES": "CC/C=C\\CCO",
+   "MolecularWeight": 100.16,
+   "name": "cis-3-hexen-1-ol"
+  },
+  "5281515": {
+   "CID": 5281515,
+   "IUPACName": "(1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene",
+   "IsomericSMILES": "C/C/1=C\\CCC(=C)[C@H]2CC([C@@H]2CC1)(C)C",
+   "MolecularWeight": 204.36,
+   "name": "beta-caryophyllene"
+  },
+  "5320250": {
+   "CID": 5320250,
+   "IUPACName": "(3Z)-3,7-dimethylocta-1,3,6-triene",
+   "IsomericSMILES": "CC(=CC/C=C(/C)\\C=C)C",
+   "MolecularWeight": 136.24,
+   "name": "cis-beta-ocimene"
+  },
+  "5365699": {
+   "CID": 5365699,
+   "IUPACName": "[(Z)-hex-3-enyl] methyl carbonate",
+   "IsomericSMILES": "CC/C=C\\CCOC(=O)OC",
+   "MolecularWeight": 158.2,
+   "name": "(3z)-hex-3-en-1-yl methyl carbonate"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "637511": {
+   "CID": 637511,
+   "IUPACName": "(E)-3-phenylprop-2-enal",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/C=O",
+   "MolecularWeight": 132.16,
+   "name": "cinnamaldehyde"
+  },
+  "637520": {
+   "CID": 637520,
+   "IUPACName": "methyl (E)-3-phenylprop-2-enoate",
+   "IsomericSMILES": "COC(=O)/C=C/C1=CC=CC=C1",
+   "MolecularWeight": 162.19,
+   "name": "methyl cinnamate"
+  },
+  "637563": {
+   "CID": 637563,
+   "IUPACName": "1-methoxy-4-[(E)-prop-1-enyl]benzene",
+   "IsomericSMILES": "C/C=C/C1=CC=C(C=C1)OC",
+   "MolecularWeight": 148.2,
+   "name": "anethole"
+  },
+  "637566": {
+   "CID": 637566,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C",
+   "MolecularWeight": 154.25,
+   "name": "geraniol"
+  },
+  "638011": {
+   "CID": 638011,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "IsomericSMILES": "CC(=CCC/C(=C/C=O)/C)C",
+   "MolecularWeight": 152.24,
+   "name": "citral"
+  },
+  "6549": {
+   "CID": 6549,
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol",
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C",
+   "MolecularWeight": 154.25,
+   "name": "linalool"
+  },
+  "6654": {
+   "CID": 6654,
+   "IUPACName": "2,6,6-trimethylbicyclo[3.1.1]hept-2-ene",
+   "IsomericSMILES": "CC1=CCC2CC1C2(C)C",
+   "MolecularWeight": 136.24,
+   "name": "alpha-pinene"
+  },
+  "6781": {
+   "CID": 6781,
+   "IUPACName": "diethyl benzene-1,2-dicarboxylate",
+   "IsomericSMILES": "CCOC(=O)C1=CC=CC=C1C(=O)OCC",
+   "MolecularWeight": 222.24,
+   "name": "diethyl phthalate"
+  },
+  "7391": {
+   "CID": 7391,
+   "IUPACName": "4-tert-butylcyclohexan-1-ol",
+   "IsomericSMILES": "CC(C)(C)C1CCC(CC1)O",
+   "MolecularWeight": 156.27,
+   "name": "4-tert-butylcyclohexanol"
+  },
+  "7461": {
+   "CID": 7461,
+   "IUPACName": "1-methyl-4-propan-2-ylcyclohexa-1,4-diene",
+   "IsomericSMILES": "CC1=CCC(=CC1)C(C)C",
+   "MolecularWeight": 136.24,
+   "name": "gamma-terpinene"
+  },
+  "7463": {
+   "CID": 7463,
+   "IUPACName": "1-methyl-4-propan-2-ylbenzene",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C(C)C",
+   "MolecularWeight": 134.22,
+   "name": "p-cymene"
+  },
+  "7822": {
+   "CID": 7822,
+   "IUPACName": "5-methylheptan-3-one",
+   "IsomericSMILES": "CCC(C)CC(=O)CC",
+   "MolecularWeight": 128.22,
+   "name": "5-methylheptan-3-one"
+  },
+  "78435": {
+   "CID": 78435,
+   "IUPACName": "methyl 2,4-dihydroxy-3,6-dimethylbenzoate",
+   "IsomericSMILES": "CC1=CC(=C(C(=C1C(=O)OC)O)C)O",
+   "MolecularWeight": 196.2,
+   "name": "atraric acid"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "91497": {
+   "CID": 91497,
+   "IUPACName": "4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",
+   "IsomericSMILES": "CC1COCC2=CC3=C(C=C12)C(C(C3(C)C)C)(C)C",
+   "MolecularWeight": 258.4,
+   "name": "galaxolide"
+  },
+  "9856149": {
+   "CID": 9856149,
+   "IUPACName": "(12E)-1-oxacyclohexadec-12-en-2-one",
+   "IsomericSMILES": "C1CCCC/C=C/CCCOC(=O)CCCC1",
+   "MolecularWeight": 238.37,
+   "name": "oxacyclohexadec-12-en-2-one, (12e)-"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

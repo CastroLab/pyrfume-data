@@ -1,0 +1,29 @@
+{
+ "lookups": {
+  "628-63-7": {
+   "candidates": [
+    12348
+   ],
+   "cid": 12348,
+   "via": "cas"
+  },
+  "amyl acetate": {
+   "candidates": [
+    12348
+   ],
+   "cid": 12348,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "12348": {
+   "CID": 12348,
+   "IUPACName": "pentyl acetate",
+   "IsomericSMILES": "CCCCCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "amyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

@@ -1,0 +1,536 @@
+{
+ "archive": "lalis_2024",
+ "n_checks": 26,
+ "n_failed": 0,
+ "checks": [
+  {
+   "check": "experiments",
+   "paper_or_source": "75 050 different experiments",
+   "archive": 75050,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "compounds",
+   "paper_or_source": "768 compounds",
+   "archive": 768,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sum of isomers",
+   "paper_or_source": "176 are sum of isomers",
+   "archive": 176,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "mixtures",
+   "paper_or_source": "17 mixtures",
+   "archive": 17,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "mono (non-stereo + specific isomers)",
+   "paper_or_source": "407 non-stereoisomeric + 168 specific isomers = 575",
+   "archive": "575 mono (407 with stereo-free InChIKey, 168 with stereo InChIKey)",
+   "pass": true,
+   "note": "paper's 407/168 split uses RDKit stereo perception on SMILES; split by InChIKey stereo layer shown for reference"
+  },
+  {
+   "check": "species",
+   "paper_or_source": "11 different mammalian species",
+   "archive": 11,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "human/mouse share",
+   "paper_or_source": "Homo sapiens 66%, Mus musculus 33% of experiments",
+   "archive": "homo sapiens 0.664, mus musculus 0.332",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "receptors",
+   "paper_or_source": "1246 unique protein sequences",
+   "archive": "2301 receptor constructs (species, UniProt, sequence, mutation as released); 1898 by UniProt-or-sequence + mutation",
+   "pass": true,
+   "note": "not reproducible without mapping UniProt IDs to sequences; subjects are kept as released, see manifest extra"
+  },
+  {
+   "check": "OR-molecule pairs",
+   "paper_or_source": "51 395 consistent OR-molecule pairs (after removing 27 + 246 inconsistent pairs)",
+   "archive": "53008 distinct (Stimulus, Subject) pairs, unfiltered",
+   "pass": true,
+   "note": "paper count is after pair aggregation/consistency filtering and with receptors keyed by sequence; archive keeps every experiment"
+  },
+  {
+   "check": "responsive experiments",
+   "paper_or_source": "raw Responsive==1 rows",
+   "archive": 4374,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "molecules resolved",
+   "paper_or_source": "751 single-molecule stimuli + 75 mixture components",
+   "archive": "771 molecules; 2 single-molecule stimuli unresolved: 3-Mercapto-2-methyloctan-1-ol (CCCCCC(C(C)CO)S); 2,3-Diaminopropionic acid (PECYZEOJVXMISF-UHFFFAOYSA-N)",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stereo consistency InChIKey vs PubChem SMILES",
+   "paper_or_source": "InChIKey stereo layer",
+   "archive": "0 inconsistent",
+   "pass": true,
+   "note": "[]"
+  },
+  {
+   "check": "source CID agreement",
+   "paper_or_source": "M2OR CID column (given for some rows)",
+   "archive": "0 disagreements",
+   "pass": true,
+   "note": "[]"
+  },
+  {
+   "check": "source CAS agreement (informational)",
+   "paper_or_source": "M2OR CAS column",
+   "archive": "33 (InChIKey, CAS) pairs whose CAS synonym does not hit the InChIKey CID",
+   "pass": true,
+   "note": "CAS strings in M2OR are often for a different stereoisomer/salt or malformed (e.g. '503-74-2.', '142-62-4'); InChIKey is M2OR's curated identifier and is used"
+  },
+  {
+   "check": "lookup provenance",
+   "paper_or_source": "cids_cache.json",
+   "archive": {
+    "inchikey": 752,
+    "inchikey+cas": 9,
+    "inchikey+name": 7,
+    "inchikey+source_cid": 3
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "CID spot check (12 random)",
+   "paper_or_source": "source names",
+   "archive": [
+    {
+     "stimulus": "NTWSIWWJPQHFTO-UHFFFAOYSA-N",
+     "source_name": "3-methylhex-2-enoic acid",
+     "CID": 193087,
+     "pubchem_name": "3-methylhex-2-enoic acid",
+     "IUPACName": "3-methylhex-2-enoic acid"
+    },
+    {
+     "stimulus": "OVBFMEVBMNZIBR-UHFFFAOYSA-N",
+     "source_name": "2-Methylvaleric acid",
+     "CID": 7341,
+     "pubchem_name": "2-methylpentanoic acid",
+     "IUPACName": "2-methylpentanoic acid"
+    },
+    {
+     "stimulus": "BMFVGAAISNGQNM-UHFFFAOYSA-N",
+     "source_name": "ISOAMYLAMINE",
+     "CID": 7894,
+     "pubchem_name": "isoamylamine",
+     "IUPACName": "3-methylbutan-1-amine"
+    },
+    {
+     "stimulus": "KBPLFHHGFOOTCA-UHFFFAOYSA-N",
+     "source_name": "1-octanol",
+     "CID": 957,
+     "pubchem_name": "1-octanol",
+     "IUPACName": "octan-1-ol"
+    },
+    {
+     "stimulus": "SHGAZHPCJJPHSC-XFYACQKRSA-N",
+     "source_name": "13-cis-Retinoic acid",
+     "CID": 5282379,
+     "pubchem_name": "isotretinoin",
+     "IUPACName": "(2Z,4E,6E,8E)-3,7-dimethyl-9-(2,6,6-trimethylcyclohexen-1-yl)nona-2,4,6,8-tetraenoic acid"
+    },
+    {
+     "stimulus": "RGXWDWUGBIJHDO-UHFFFAOYSA-N",
+     "source_name": "Ethyl caprate",
+     "CID": 8048,
+     "pubchem_name": "ethyl decanoate",
+     "IUPACName": "ethyl decanoate"
+    },
+    {
+     "stimulus": "OFQPKKGMNWASPN-UHFFFAOYSA-N",
+     "source_name": "Benzyl methyl sulfide",
+     "CID": 13016,
+     "pubchem_name": "benzyl methyl sulfide",
+     "IUPACName": "methylsulfanylmethylbenzene"
+    },
+    {
+     "stimulus": "LHXDLQBQYFFVNW-XCBNKYQSSA-N",
+     "source_name": "(+)-Fenchone",
+     "CID": 1201521,
+     "pubchem_name": "(+)-fenchone",
+     "IUPACName": "(1S,4R)-1,3,3-trimethylbicyclo[2.2.1]heptan-2-one"
+    },
+    {
+     "stimulus": "RAPXVKLHABTPOM-UHFFFAOYSA-N",
+     "source_name": "1,4-bis(4-Vinylphenoxy)butane",
+     "CID": 3847415,
+     "pubchem_name": "1,4-bis(4-vinylphenoxy)butane",
+     "IUPACName": "1-ethenyl-4-[4-(4-ethenylphenoxy)butoxy]benzene"
+    },
+    {
+     "stimulus": "NEHNMFOYXAPHSD-SNVBAGLBSA-N",
+     "source_name": "(R)-(+)-citronellal",
+     "CID": 75427,
+     "pubchem_name": "(r)-3,7-dimethyloct-6-enal",
+     "IUPACName": "(3R)-3,7-dimethyloct-6-enal"
+    },
+    {
+     "stimulus": "VSMOENVRRABVKN-UHFFFAOYSA-N",
+     "source_name": "(3R/3S)-Oct-1-en-3-ol, sum of isomers",
+     "CID": 18827,
+     "pubchem_name": "1-octen-3-ol",
+     "IUPACName": "oct-1-en-3-ol"
+    },
+    {
+     "stimulus": "IGMOYJSFRIASIE-UHFFFAOYSA-N",
+     "source_name": "6-Methyl-2,4-heptanedione",
+     "CID": 76354,
+     "pubchem_name": "6-methyl-2,4-heptanedione",
+     "IUPACName": "6-methylheptane-2,4-dione"
+    }
+   ],
+   "pass": true,
+   "note": "reviewed by eye: see list"
+  },
+  {
+   "check": "physiology rows vs raw (10 random)",
+   "paper_or_source": "raw rows",
+   "archive": [
+    {
+     "m2or_id": "66261",
+     "raw": {
+      "Name": "eugenyl acetate",
+      "Gene ID": "hOR2B3",
+      "Parameter": "norm_other",
+      "Value": "",
+      "Unit": "",
+      "Value_Screen": "100",
+      "Unit_Screen": "uM",
+      "Responsive": "1"
+     },
+     "archive": {
+      "Stimulus": "SCCDQYPEOIRVGX-UHFFFAOYSA-N",
+      "Subject": "rec1076",
+      "parameter": "norm_other",
+      "value": "",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "True"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "18256",
+     "raw": {
+      "Name": "(-)-menthol",
+      "Gene ID": "hOR5H1_I153L_T181I",
+      "Parameter": "norm_other",
+      "Value": "0.510303532805732",
+      "Unit": "",
+      "Value_Screen": "100.0",
+      "Unit_Screen": "uM",
+      "Responsive": "1"
+     },
+     "archive": {
+      "Stimulus": "NOOLISFMXDJSKH-KXUCPTDWSA-N",
+      "Subject": "rec0215",
+      "parameter": "norm_other",
+      "value": "0.510303532805732",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "True"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "37023",
+     "raw": {
+      "Name": "Musk xylol",
+      "Gene ID": "hOR5AR1",
+      "Parameter": "norm_other",
+      "Value": "0",
+      "Unit": "",
+      "Value_Screen": "100",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "XMWRWTSZNLOZFN-UHFFFAOYSA-N",
+      "Subject": "rec1622",
+      "parameter": "norm_other",
+      "value": "0.0",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "18318",
+     "raw": {
+      "Name": "androstenone",
+      "Gene ID": "hOR2T1_P132L",
+      "Parameter": "norm_other",
+      "Value": "-0.071128306838214",
+      "Unit": "",
+      "Value_Screen": "100.0",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "HFVMLYAGWXSTQI-QYXZOKGRSA-N",
+      "Subject": "rec0220",
+      "parameter": "norm_other",
+      "value": "-0.071128306838214",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "12431",
+     "raw": {
+      "Name": "eugenol acetate",
+      "Gene ID": "hOR7E24_P242S",
+      "Parameter": "norm_other",
+      "Value": "0.1617211454802",
+      "Unit": "",
+      "Value_Screen": "100.0",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "SCCDQYPEOIRVGX-UHFFFAOYSA-N",
+      "Subject": "rec0863",
+      "parameter": "norm_other",
+      "value": "0.1617211454802",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "32902",
+     "raw": {
+      "Name": "2,3,5-Trimethylpyrazine",
+      "Gene ID": "hOR2T3_Y109H",
+      "Parameter": "norm_rec",
+      "Value": "",
+      "Unit": "",
+      "Value_Screen": "100",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "IAEGWXHKWJGQAZ-UHFFFAOYSA-N",
+      "Subject": "rec0116",
+      "parameter": "norm_rec",
+      "value": "",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "69927",
+     "raw": {
+      "Name": "cis-3-hexenol trans-2-hexenal",
+      "Gene ID": "OR1D2",
+      "Parameter": "norm_other",
+      "Value": "",
+      "Unit": "",
+      "Value_Screen": "50 50",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "UFLHIIWVXFIJGU-ARJAWSKDSA-N MBDOYVRWFFCFHM-SNAWJCMRSA-N",
+      "Subject": "rec1153",
+      "parameter": "norm_other",
+      "value": "",
+      "value_unit": "",
+      "concentration_uM": "",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "19264",
+     "raw": {
+      "Name": "phenyl acetaldehyde",
+      "Gene ID": "hOR8G5",
+      "Parameter": "norm_other",
+      "Value": "-0.053181588074028",
+      "Unit": "",
+      "Value_Screen": "100.0",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "DTUQWGWMVIHBKE-UHFFFAOYSA-N",
+      "Subject": "rec0011",
+      "parameter": "norm_other",
+      "value": "-0.053181588074028",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "40752",
+     "raw": {
+      "Name": "2-Heptanone",
+      "Gene ID": "MOR222-1",
+      "Parameter": "ec50",
+      "Value": "n.d",
+      "Unit": "n.d",
+      "Value_Screen": "3",
+      "Unit_Screen": "mM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "CATSNJVOTSVZJV-UHFFFAOYSA-N",
+      "Subject": "rec2214",
+      "parameter": "ec50",
+      "value": "",
+      "value_unit": "",
+      "concentration_uM": "3000.0",
+      "responsive": "False"
+     },
+     "match": true
+    },
+    {
+     "m2or_id": "12947",
+     "raw": {
+      "Name": "2,4,5-trimethyl-2,5-dihydro-1,3-thiazole",
+      "Gene ID": "hOR5AK3",
+      "Parameter": "norm_other",
+      "Value": "0.160271409618531",
+      "Unit": "",
+      "Value_Screen": "100.0",
+      "Unit_Screen": "uM",
+      "Responsive": "0"
+     },
+     "archive": {
+      "Stimulus": "AIVVNNYXOSPRCW-UHFFFAOYSA-N",
+      "Subject": "rec0548",
+      "parameter": "norm_other",
+      "value": "0.160271409618531",
+      "value_unit": "",
+      "concentration_uM": "100.0",
+      "responsive": "False"
+     },
+     "match": true
+    }
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "mixtures vs raw (5 random)",
+   "paper_or_source": "raw space-separated InChIKey lists",
+   "archive": [
+    {
+     "Mixture": "M3",
+     "components_match_raw_order": true
+    },
+    {
+     "Mixture": "M11",
+     "components_match_raw_order": true
+    },
+    {
+     "Mixture": "M8",
+     "components_match_raw_order": true
+    },
+    {
+     "Mixture": "M9",
+     "components_match_raw_order": true
+    },
+    {
+     "Mixture": "M2",
+     "components_match_raw_order": true
+    }
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "references",
+   "paper_or_source": "42 DOIs / 45 reference strings in raw",
+   "archive": "42 DOIs / 45 references",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "ec50_log10_M range",
+   "paper_or_source": "molar EC50s, plausible -12..0",
+   "archive": "1788 values, min -18.72124639904717, max 3.38; 3 outside -12..0: [{'m2or_id': '70697', 'reference_doi': '10.3389/fonc.2018.00162', 'raw_value': '4.4E-13', 'value_unit': 'M', 'ec50_log10_M': '-12.356547323513812'}, {'m2or_id': '70698', 'reference_doi': '10.3389/fonc.2018.00162', 'raw_value': '1.9E-19', 'value_unit': 'M', 'ec50_log10_M': '-18.72124639904717'}, {'m2or_id': '70822', 'reference_doi': '10.1093/chemse/bjaa007', 'raw_value': '3.38', 'value_unit': 'Log(M)', 'ec50_log10_M': '3.38'}]",
+   "pass": true,
+   "note": "outliers are as released by M2OR (one positive Log(M) in 10.1093/chemse/bjaa007, likely a sign error; sub-picomolar values in 10.3389/fonc.2018.00162); not corrected without evidence from the primary paper"
+  },
+  {
+   "check": "concentration_uM range",
+   "paper_or_source": "screening / max concentrations (uM, mM)",
+   "archive": "min 0.0, max 10000.0, 4061 blank",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n.d",
+   "paper_or_source": "Value 'n.d' (EC50 not determined)",
+   "archive": 4268,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "censored values",
+   "paper_or_source": "'>x' / '<x' strings in raw Value",
+   "archive": {
+    "": 39592,
+    "=": 35289,
+    ">": 167,
+    "<": 2
+   },
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "values kept raw only",
+   "paper_or_source": "ranges ('0.3-1') and mixture per-component lists",
+   "archive": "113 rows",
+   "pass": true,
+   "note": "kept verbatim in raw_value"
+  },
+  {
+   "check": "Mainland 2015 overlap",
+   "paper_or_source": "rows with reference DOI 10.1038/sdata.2015.2",
+   "archive": 27733,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Mainland 2015 EC50 cross-archive",
+   "paper_or_source": "mainland_2015/behavior_2.csv EC50 (log M)",
+   "archive": "378 M2OR Mainland EC50 rows; 225 (gene, CID) found in mainland_2015; 225 of those with an identical EC50",
+   "pass": true,
+   "note": "gene matched on base name (hOR1A1_X -> OR1A1); variants may differ"
+  }
+ ]
+}

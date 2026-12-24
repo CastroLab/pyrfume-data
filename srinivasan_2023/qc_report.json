@@ -1,0 +1,149 @@
+{
+ "archive": "srinivasan_2023",
+ "validator": {
+  "errors": 0,
+  "warnings": 0,
+  "counts": "rows=98338 measurement_rows=97200 cells=877224 unique_cids=8 stimuli=50 unresolved=42 bytes=11413859"
+ },
+ "determinism": "main.py run twice from deleted outputs: sha256 of all 5 CSVs identical",
+ "raw_integrity": "5 NWB files: size and sha256 equal DANDI 'dandi:sha2-256' digests (checked by main.py on every run); fetch_nwb download path exercised once (sub-8) and verified",
+ "counts_vs_paper": {
+  "mice": [
+   5,
+   5
+  ],
+  "cells_per_mouse_vs_TableE": {
+   "164": [
+    285,
+    285
+   ],
+   "163": [
+    318,
+    318
+   ],
+   "7": [
+    147,
+    147
+   ],
+   "8": [
+    121,
+    121
+   ],
+   "9": [
+    209,
+    209
+   ]
+  },
+  "odors_x_trials": [
+   "10 x 8 per mouse",
+   "10 x 8 (Table E)"
+  ],
+  "physiology_1_rows": 86400,
+  "physiology_2_rows": 10800
+ },
+ "table_E_reproduction_pct_reliable_unreliable_per_trial": {
+  "alpha_0.05": {
+   "164": [
+    3.88,
+    8.18,
+    3.4,
+    8.66
+   ],
+   "163": [
+    1.45,
+    6.85,
+    1.3,
+    7.04
+   ],
+   "7": [
+    1.82,
+    9.8,
+    1.62,
+    9.66
+   ],
+   "8": [
+    2.53,
+    5.73,
+    2.44,
+    6.6
+   ],
+   "9": [
+    2.86,
+    9.56,
+    2.39,
+    10.3
+   ]
+  },
+  "alpha_0.01": {
+   "164": [
+    2.6,
+    4.79
+   ],
+   "163": [
+    0.82,
+    4.02
+   ],
+   "7": [
+    0.71,
+    6.24
+   ],
+   "8": [
+    1.74,
+    3.67
+   ],
+   "9": [
+    1.47,
+    6.27
+   ]
+  },
+  "note": "values: ours_rel, ours_unrel, paper_rel, paper_unrel. alpha 0.05 (authors' code default) is close to the published numbers"
+ },
+ "odor_identity_mouse164": {
+  "method": "minimum-L1 assignment of NWB odor channels 1-10 to the 10 named stimuli of S1 Data fig1d (80 per-trial reliable/unreliable responsive-cell counts)",
+  "assignment": {
+   "1": "Mineral Oil",
+   "2": "benzyl isothiocyanate",
+   "3": "cinnamaldehyde",
+   "4": "(R)-(-)-Carvone",
+   "5": "Dihydrojasmone",
+   "6": "Ethylene brassylate",
+   "7": "Ethyl decanoate",
+   "8": "Galaxolide",
+   "9": "Isoamyl phenylacetate",
+   "10": "Air"
+  },
+  "best_cost_L1": 477,
+  "min_cost_increase_any_forced_swap": 46,
+  "random_permutations_min_cost_of_200000": 605,
+  "variants_tested": 30,
+  "variants_with_same_assignment": 26,
+  "note": "the 4 variants that differ all use neuropil coefficient 1.0 (paper: 0.7); assignment equals the Methods panel-1 listing order; exact counts not reproduced",
+  "mice_163_7_8_9": "panel not stated; channels left unresolved"
+ },
+ "spot_checks": {
+  "script": "independent pynwb reader (not h5py), own trial/frame/odor logic",
+  "physiology_1": "8/8 OK",
+  "physiology_2": "6/6 OK",
+  "subjects": "6/6 OK"
+ },
+ "cid_checks": {
+  "2346": "benzyl isothiocyanate: C1=CC=C(C=C1)CN=C=S OK",
+  "637511": "cinnamaldehyde: (E)-3-phenylprop-2-enal OK (isomer not specified in source; PubChem main record)",
+  "439570": "(R)-(-)-carvone: (5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one OK (stereo-specific)",
+  "62378": "dihydrojasmone: 3-methyl-2-pentylcyclopent-2-en-1-one OK",
+  "61014": "ethylene brassylate: 1,4-dioxacycloheptadecane-5,17-dione OK",
+  "8048": "ethyl decanoate OK",
+  "91497": "galaxolide (HHCB), unspecified stereo OK",
+  "7600": "isoamyl phenylacetate: 3-methylbutyl 2-phenylacetate OK"
+ },
+ "value_ranges": {
+  "baseline_Fcorr_au": "min -25.4 (after neuropil subtraction), median 160; dF/F blank where baseline <= 0 (20 rows)",
+  "response_dF_F": "min -3.93, mean 0.027, max 10.0",
+  "response_z": "min -12.4, max 40.7",
+  "n_responsive_*": "integers 0-8"
+ },
+ "unresolved": {
+  "count": 42,
+  "reasons": "2 controls (mineral oil solvent blank, air) of mouse 164 have no CID; 40 channels of mice 163, 7, 8, 9 have no released identity"
+ }
+}

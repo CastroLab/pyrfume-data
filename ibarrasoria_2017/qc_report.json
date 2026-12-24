@@ -1,0 +1,501 @@
+{
+ "archive": "ibarrasoria_2017",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "n_stimuli (4 odor conditions + 2 controls)",
+   "paper_or_raw": 6,
+   "archive": 6,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_odorants (Methods: heptanal, (R)-carvone, eugenol, acetophenone)",
+   "paper_or_raw": 4,
+   "archive": 4,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "n_subjects = OR gene models in source workbooks",
+   "paper_or_raw": 1249,
+   "archive": 1249,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_1 rows = genes x 4 comparisons",
+   "paper_or_raw": 4996,
+   "archive": 4996,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_2 rows = genes x 36 animals",
+   "paper_or_raw": 44964,
+   "archive": 44964,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "animals per group (paper: n = 6)",
+   "paper_or_raw": 6,
+   "archive": 6,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 5 DE ORs, mix vs control (paper: 36 OR genes, FDR < 5%)",
+   "paper_or_raw": 36,
+   "archive": 36,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 DE ORs, (R)-carvone (paper: 15)",
+   "paper_or_raw": 15,
+   "archive": 15,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 DE ORs, heptanal (paper: 20)",
+   "paper_or_raw": 20,
+   "archive": 20,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 DE ORs, both (paper: 24)",
+   "paper_or_raw": 24,
+   "archive": 24,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 DE ORs in at least one condition (paper: 43)",
+   "paper_or_raw": 43,
+   "archive": 43,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 upregulated among the 43 (paper: 32)",
+   "paper_or_raw": 32,
+   "archive": 32,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 ORs DE with both carvone alone and heptanal alone (paper: only Olfr538)",
+   "paper_or_raw": [
+    "Olfr538"
+   ],
+   "archive": [
+    "Olfr538"
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig 6 'both' DE ORs shared with single-odorant groups (paper: 15)",
+   "paper_or_raw": 15,
+   "archive": 15,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fig5 control_mean recomputed from physiology_2 (max abs diff)",
+   "paper_or_raw": 0.0,
+   "archive": 4.547473508864641e-13,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fig5 exposed_mean recomputed from physiology_2 (max abs diff)",
+   "paper_or_raw": 0.0,
+   "archive": 9.094947017729282e-13,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fig6 control_mean recomputed from physiology_2 (max abs diff)",
+   "paper_or_raw": 0.0,
+   "archive": 4.547473508864641e-13,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fig6 carvone_mean recomputed from physiology_2 (max abs diff)",
+   "paper_or_raw": 0.0,
+   "archive": 4.547473508864641e-13,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fig6 heptanal_mean recomputed from physiology_2 (max abs diff)",
+   "paper_or_raw": 0.0,
+   "archive": 4.547473508864641e-13,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "fig6 both_mean recomputed from physiology_2 (max abs diff)",
+   "paper_or_raw": 0.0,
+   "archive": 4.547473508864641e-13,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "p_value in [0,1]",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "padj_bh in [0,1] and >= p_value",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "normalized_expression >= 0, no blanks",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "|log2_fold_change| < 10",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": "max |log2FC| = 1.730"
+  },
+  {
+   "check": "blank stats only where source has 'NA'",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "random spot checks vs raw (21 rows)",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "all 4 CIDs match expected IUPAC names (stereo for (R)-carvone)",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "mixture components reference molecules.csv",
+   "paper_or_raw": true,
+   "archive": true,
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "spot_checks": [
+  {
+   "table": "physiology_1",
+   "Stimulus": "carvone_10wk",
+   "Subject": "CUFFORG_0682",
+   "raw_log2FC_padj": [
+    0.198439519,
+    0.406449722
+   ],
+   "archive_log2FC_padj": [
+    0.198439519,
+    0.406449722
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "heptanal_10wk",
+   "Subject": "CUFFORG_0634",
+   "raw_log2FC_padj": [
+    -0.158352942,
+    null
+   ],
+   "archive_log2FC_padj": [
+    -0.158352942,
+    null
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "carvone_10wk",
+   "Subject": "CUFFORG_0904",
+   "raw_log2FC_padj": [
+    -0.150554446,
+    0.69824241
+   ],
+   "archive_log2FC_padj": [
+    -0.150554446,
+    0.69824241
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "heptanal_10wk",
+   "Subject": "CUFFORG_0528",
+   "raw_log2FC_padj": [
+    -0.077168086,
+    0.993982855
+   ],
+   "archive_log2FC_padj": [
+    -0.077168086,
+    0.993982855
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "carvone_heptanal_10wk",
+   "Subject": "CUFFORG_1202",
+   "raw_log2FC_padj": [
+    -0.068294876,
+    0.965320453
+   ],
+   "archive_log2FC_padj": [
+    -0.068294876,
+    0.965320453
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "heptanal_10wk",
+   "Subject": "CUFFORG_0612",
+   "raw_log2FC_padj": [
+    -0.150590705,
+    null
+   ],
+   "archive_log2FC_padj": [
+    -0.150590705,
+    null
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "mix4_24wk",
+   "Subject": "CUFFORG_0891",
+   "raw_log2FC_padj": [
+    null,
+    null
+   ],
+   "archive_log2FC_padj": [
+    null,
+    null
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "mix4_24wk",
+   "Subject": "CUFFORG_0656",
+   "raw_log2FC_padj": [
+    -0.143554554,
+    null
+   ],
+   "archive_log2FC_padj": [
+    -0.143554554,
+    null
+   ],
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "mix4_24wk",
+   "Subject": "CUFFORG_0460",
+   "sample": "fig5_exposed5",
+   "raw": 81.94645762,
+   "archive": 81.94645762,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "mix4_24wk",
+   "Subject": "CUFFORG_0959",
+   "sample": "fig5_exposed5",
+   "raw": 175.7296258,
+   "archive": 175.7296258,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "control_24wk",
+   "Subject": "CUFFORG_0455",
+   "sample": "fig5_control2",
+   "raw": 1.705221416,
+   "archive": 1.705221416,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "control_24wk",
+   "Subject": "CUFFORG_1204",
+   "sample": "fig5_control3",
+   "raw": 74.67884644,
+   "archive": 74.67884644,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "mix4_24wk",
+   "Subject": "CUFFORG_0767",
+   "sample": "fig5_exposed2",
+   "raw": 0.0,
+   "archive": 0.0,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "carvone_heptanal_10wk",
+   "Subject": "CUFFORG_0327",
+   "sample": "fig6_both5",
+   "raw": 283.8405418,
+   "archive": 283.8405418,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "carvone_heptanal_10wk",
+   "Subject": "CUFFORG_0509",
+   "sample": "fig6_both1",
+   "raw": 50.98049712,
+   "archive": 50.98049712,
+   "pass": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "heptanal_10wk",
+   "Subject": "CUFFORG_0437",
+   "sample": "fig6_heptanal6",
+   "raw": 118.8691238,
+   "archive": 118.8691238,
+   "pass": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "CUFFORG_0492",
+   "raw": [
+    "Olfr1148",
+    "2",
+    87830776
+   ],
+   "archive": [
+    "Olfr1148",
+    "2",
+    87830776
+   ],
+   "pass": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "CUFFORG_0406",
+   "raw": [
+    "Olfr1459",
+    "19",
+    13138021
+   ],
+   "archive": [
+    "Olfr1459",
+    "19",
+    13138021
+   ],
+   "pass": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "CUFFORG_0506",
+   "raw": [
+    "Olfr1185-ps1",
+    "2",
+    88493313
+   ],
+   "archive": [
+    "Olfr1185-ps1",
+    "2",
+    88493313
+   ],
+   "pass": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "CUFFORG_0608",
+   "raw": [
+    "Olfr1084",
+    "2",
+    86638765
+   ],
+   "archive": [
+    "Olfr1084",
+    "2",
+    86638765
+   ],
+   "pass": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "CUFFORG_1216",
+   "raw": [
+    "Olfr1316",
+    "2",
+    112127653
+   ],
+   "archive": [
+    "Olfr1316",
+    "2",
+    112127653
+   ],
+   "pass": true
+  }
+ ],
+ "cid_checks": [
+  {
+   "source_name": "(R)-carvone",
+   "cid": 439570,
+   "via": "name",
+   "iupac": "(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "smiles": "CC1=CC[C@H](CC1=O)C(=C)C",
+   "pass": true
+  },
+  {
+   "source_name": "acetophenone",
+   "cid": 7410,
+   "via": "name",
+   "iupac": "1-phenylethanone",
+   "smiles": "CC(=O)C1=CC=CC=C1",
+   "pass": true
+  },
+  {
+   "source_name": "eugenol",
+   "cid": 3314,
+   "via": "name",
+   "iupac": "2-methoxy-4-prop-2-enylphenol",
+   "smiles": "COC1=C(C=CC(=C1)CC=C)O",
+   "pass": true
+  },
+  {
+   "source_name": "heptanal",
+   "cid": 8130,
+   "via": "name",
+   "iupac": "heptanal",
+   "smiles": "CCCCCCC=O",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+# Manifest for Ibarra-Soria et al., 2017: mouse OR mRNA changes after chronic odor exposure (RNA-seq)
+[source]
+doi = "10.7554/eLife.21476"
+url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC5404925.1/PMC5404925.1.xml"
+title = "Variation in olfactory neuron repertoires is genetically controlled and environmentally modulated"
+authors = "X Ibarra-Soria, TS Nakahara, J Lilue, Y Jiang, C Trimmer, MAA Souza, PHM Netto, K Ikegami, NR Murphy, M Kusma, A Kirton, LR Saraiva, TM Keane, H Matsunami, J Mainland, F Papes, DW Logan"
+year = 2017
+tags = "mouse;rodent;transcriptomics;receptorResponse;mixtures;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """eLife 6:e21476 (PMC5404925). Article <permissions>: "This article is distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use and redistribution provided that the original author and source are credited." (license href creativecommons.org/licenses/by/4.0/). \
+SCOPE: only the odor-exposure RNA-seq of whole olfactory mucosa (WOM) is included: Figure 5 source data 1 (B6 mice, mixture of (R)-carvone, heptanal, acetophenone and eugenol, 1 mM each, in drinking water, 24 weeks, n = 6 exposed + 6 controls) and Figure 6 source data 1 ((R)-carvone, heptanal, or both, 1 mM each, in drinking water, 10 weeks, n = 6 per group). \
+Left out (no odor stimulus): Figure 2 source data 1/2 (OR expression atlas across B6/129/CAST strains, CAST allele FASTA), Figure 4 source data 1/2 (Olfr2>Olfr1507 line; promoter motif sites). The qPCR time courses (Fig 5C-E) and the pS6-IP data (GEO GSE87695) exist only as figure images or as raw reads and are not included. \
+STIMULI: 4 odor conditions + 2 vehicle controls. Controls are rows of stimuli.csv with is_control = True, no CID and no Mixture (counted as unresolved by the validator, as are the two mixture rows; all 4 odorants resolve). Vehicle per Methods: Fig 5 odorants were diluted in mineral oil before addition to the water and controls got mineral oil only (the Results text says water-exposed controls); Fig 6 odorants went straight into the water and controls had pure water. concentration_mM is the per-odorant concentration stated in Methods. \
+CIDs: the source gives names only; looked up by PubChem synonym (offline bulk resolver). A curator-supplied CAS number is recorded as a second identifier (see cids_cache.json). \
+SUBJECTS: 1249 OR gene models (1248 CUFFORG_* models from the authors' 2014 annotation + 1 Ensembl gene). gene_symbol is as given in the source (pre-2021 MGI 'Olfr' nomenclature, not mapped to the current 'Or' symbols). Olfr247 has two gene models (CUFFORG_0088 and CUFFORG_0089), so Subject is the gene model ID, not the symbol. pseudogene = symbol contains '-ps'. Coordinates are GRCm38. \
+MEASUREMENTS: physiology_1 = DESeq2 results from the source (exposed vs matched control). Source 'NA' is blank: genes filtered for low counts have no statistics, and padj is also blank for genes removed by independent filtering. In Fig 6, base_mean_normalized_count is one value computed across all 24 samples and is repeated for the three comparisons. physiology_2 = per-animal normalized expression: counts normalized for sequencing depth and for OSN abundance in WOM, NOT for gene length (source note). Sample metadata (sex, ENA accession) from Supplementary file 1. Supp1 names the Fig 5 exposed animals odour1-6 while the Fig 5 workbook says exposed1-6; they are matched by replicate number. The Fig 6 control animals (ERS658588-93) are the same B6 samples used in the strain comparison of Fig 2."""
+
+[raw]
+"PMC5404925.1.xml" = "JATS full text of the article from PMC Open Access (license, Methods), https://pmc-oa-opendata.s3.amazonaws.com/PMC5404925.1/PMC5404925.1.xml"
+"elife-21476-fig5-data1.xlsx" = "Figure 5 source data 1: OR normalized expression and DESeq2 results, 4-odorant mixture vs control (24 weeks); https://pmc-oa-opendata.s3.amazonaws.com/PMC5404925.1/elife-21476-fig5-data1.xlsx"
+"elife-21476-fig6-data1.xlsx" = "Figure 6 source data 1: OR normalized expression and DESeq2 results, (R)-carvone / heptanal / both vs control (10 weeks); https://pmc-oa-opendata.s3.amazonaws.com/PMC5404925.1/elife-21476-fig6-data1.xlsx"
+"elife-21476-supp1.xlsx" = "Supplementary file 1: sample sex, age, strain, ENA accessions; https://pmc-oa-opendata.s3.amazonaws.com/PMC5404925.1/elife-21476-supp1.xlsx"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver)"
+"stimuli.csv" = "6 exposure conditions (4 odor, 2 vehicle control): CID or Mixture, concentration_mM per odorant, solvent, exposure_route, exposure_start, age_at_collection_weeks, is_control, source_figure"
+"mixtures.csv" = "Mixture composition, long form: Mixture, CID, name, concentration_mM, solvent"
+"subjects.csv" = "OR gene models: Subject (gene model ID), gene_symbol, species, accession (Ensembl when given), variant, pseudogene, GRCm38 coordinates, transcript_length_bp"
+"physiology_1.csv" = "DESeq2 differential expression per OR gene, long form: Stimulus (exposed condition), Subject, control_stimulus, base_mean_normalized_count, log2_fold_change, log2_fold_change_se, wald_stat, p_value, padj_bh (Benjamini-Hochberg; significant if < 0.05)"
+"physiology_2.csv" = "Per-animal normalized OR expression, long form: Stimulus, Subject, sample, ena_sample_accession, sex, normalized_expression (depth- and OSN-abundance-normalized counts, not length-normalized)"
+
+[code]
+"main.py" = "Processing workflow (offline; reads cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once; not called by main.py)"
+"qc.py" = "QC against the raw workbooks and the paper; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 6
+n_molecules = 4
+n_rows = 49960
+unresolved_stimuli = 4
+notes = "Validator counts 4 stimuli without CID: 2 vehicle controls (no odorant) and 2 mixtures (components in mixtures.csv, all resolved). All 4 odorants resolved. physiology_1 = 4996 rows (1249 ORs x 4 comparisons), physiology_2 = 44964 rows (1249 ORs x 36 animals). DE counts at padj < 0.05 match the paper exactly (36; 15/20/24; 43 union, 32 up). See qc_report.json."

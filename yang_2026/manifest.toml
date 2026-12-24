@@ -1,0 +1,50 @@
+# Manifest for Yang et al., 2026: OdorNet v1.0.0, 12-category SEA odour labels for 8,892 molecules, descriptor-to-category mapping and per-record source provenance
+[source]
+doi = "10.5281/zenodo.19838456"
+url = "https://zenodo.org/records/19838456"
+title = "SEA-Driven OdorNet: A Large-Scale Standardized Molecular Olfactory Dataset Based on a Hybrid Semantic Taxonomy"
+authors = "L Yang, Z Liu, B Shao, F Liu, Z Ma, C Zhao, X Wan, W Wang"
+year = 2026
+tags = "human;odorCharacter;database"
+license = "CC-BY-4.0"
+license_url = "https://raw.githubusercontent.com/NKU-DOIE/OdorNet/main/LICENSE"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data release only (Zenodo v1.0.0, 2026-04-28, Zenodo license field cc-by-4.0; journal paper 'to be confirmed' per CITATION.cff). OdorNet is a relabelling of molecules compiled from nine sources, all of which are already pyrfume archives: the Source column of the Zenodo source_records.csv uses pyrfume archive names (sharma_2021b 5,103 records, goodscents 4,622, sharma_2021a 4,006, leffingwell 3,522, arctander_1960 2,824, ifra_2019 1,060, aromadb 869, flavornet 716, flavordb 525). 8,366 of the 8,374 resolved CIDs already occur in some pyrfume archive.
+INGESTED (OdorNet's own contribution): (1) behavior_1.csv, the 12 SEA primary-category labels per molecule as released (True/False; blank = unresolved, as released; the README warns that all-False rows are not evidence of odourlessness); (2) descriptor_mapping.csv, the SEA descriptor -> category mapping: layer 'expert' (final_specialist_label_mapping.json, 190 list entries over 8 categories, 188 distinct after removing exact repeats of 'gardenia' and 'lily' under floral) and layer 'ai_vote' (olfactory_classification_strong_weak.json: strong = >= 8 of 9 votes, weak = 3-7, not_any_type = < 3, per OdorNet docs/reviewer_revision.md); (3) behavior_2.csv, one row per source record (23,247) giving only which pyrfume archive the record came from, plus OdorNet's source ID and name (docs/source_catalog.md).
+NOT COPIED: the verbatim source descriptors (Original_Labels, Pre_Processed_Labels, Processed_Labels), source names and source SMILES of source_records.csv / full_dataset.csv / the raw .pkl, because 12,028 of the 23,247 records come from restricted compilations (goodscents, leffingwell, arctander_1960, ifra_2019) even though OdorNet declares CC-BY-4.0 on them. These stay in the Zenodo zip, a remote raw file used by main.py only for the SMILES and Source columns. Also not committed: olfactory_data_translated.json (Wikipedia-derived descriptor definitions, used by OdorNet only as AI-vote input) and the raw .pkl.
+Stimuli: Stimulus = 1-based row of the Zenodo full_dataset.csv; SMILES = OdorNet's standardized isomeric SMILES (RDKit canonical, per docs/reviewer_revision.md). split = OdorNet's Zenodo train/test split (7,114 / 1,778). The GitHub release has a different 7:2:1 split (6,224/1,778/890) with byte-for-byte the same labels (verified); the DOI-backed Zenodo split is used. Zenodo spells one column 'pungent&disagreetable'; renamed to 'pungent&disagreeable' as in OdorNet's GitHub README and files.
+CIDs: offline resolver (pubchem_bulk, snapshot in cids_cache.json), SMILES -> RDKit standard InChIKey -> CID, one call for all 8,892 SMILES. 8,374 resolved (one CID each, all distinct; QC: RDKit InChIKey of every PubChem SMILES equals that of the OdorNet SMILES). 518 unresolved: 436 InChIKeys match 2-8 PubChem CIDs (ambiguous, never chosen; many are metal complexes, salts and hydrates, e.g. cobalamins) and 82 match none. stimuli.csv keeps SMILES and n_cid_candidates for these."""
+
+[raw]
+"OdorNet_v1.0.0.zip" = { description = "Zenodo record 19838456, the single release file: README, data dictionary, release notes, checksums, data/processed (full_dataset.csv with JSON Source records, train/test splits), data/provenance/source_records.{csv,jsonl}, data/metadata (SEA mappings, descriptor definitions), data/raw/merged_8892_cleaned_251230.pkl. Not committed because it carries verbatim descriptors from restricted compilations; main.py reads only SMILES+Source of source_records.csv and the labels of full_dataset.csv. Cached at ~/.cache/pyrfume-data/yang_2026/ (or $ODORNET_ZIP).", url = "https://zenodo.org/api/records/19838456/files/OdorNet_v1.0.0.zip/content", sha256 = "56b71debe259001bfbc0f54ddeabe88dae347f319a4f3758318423c4c993e4a4", size_bytes = 4744627 }
+"dataset_train_aligned.csv" = "From the Zenodo zip (data/processed/), unchanged: 7,114 training molecules, SMILES + 12 labels (0/1/blank)"
+"dataset_test_aligned.csv" = "From the Zenodo zip (data/processed/), unchanged: 1,778 test molecules, SMILES + 12 labels (0/1)"
+"final_specialist_label_mapping.json" = "From the Zenodo zip (data/metadata/), unchanged: expert-corrected descriptor -> category lists"
+"olfactory_classification_strong_weak.json" = "From the Zenodo zip (data/metadata/), unchanged: AI-assisted strong/weak descriptor -> category lists and 'not any type'"
+"zenodo_README.md" = "Zenodo zip README.md (renamed only)"
+"zenodo_data_dictionary.md" = "Zenodo zip data_dictionary.md (renamed only): fields, label encoding, positive/blank label counts"
+"zenodo_release_notes.md" = "Zenodo zip release_notes.md (renamed only)"
+"zenodo_checksums_sha256.txt" = "Zenodo zip checksums_sha256.txt (renamed only); all files verified"
+"github_source_catalog.md" = "github.com/NKU-DOIE/OdorNet docs/source_catalog.md (renamed only): the nine sources, record counts, DOIs, URLs"
+"LICENSE_odornet_summary.txt" = "github.com/NKU-DOIE/OdorNet LICENSE (renamed only): MIT for code, CC BY 4.0 for data, citation request; LICENSE in this archive is the repo's LICENSE-CC-BY-4.0"
+
+[processed]
+"molecules.csv" = "8,374 molecules (PubChem, from cids_cache.json)"
+"stimuli.csv" = "8,892 OdorNet molecules: Stimulus (1-based row of Zenodo full_dataset.csv), CID (blank for 518 unresolved), SMILES (OdorNet standardized), split (train/test), n_cid_candidates (PubChem CIDs matching the InChIKey), n_source_records, source_archives (';'-joined pyrfume archive names)"
+"behavior_1.csv" = "Wide (native to the source), 8,892 rows: Stimulus + the 12 OdorNet SEA categories animalic&ambery, sweety&gourmand, floral, fruity&vegetable, pungent&disagreeable, green&herbal, nutty, woody&mossy, resinous&balsamic, cooked, odorless, spice; True/False, blank = unresolved"
+"behavior_2.csv" = "23,247 rows, one per OdorNet source record: Stimulus, record (1-based row of source_records.csv), source_archive (pyrfume archive name, as in the source), odornet_source_id, source_name"
+"descriptor_mapping.csv" = "1,074 rows: descriptor, category (blank for not_any_type), layer (expert | ai_vote), strength (strong | weak | not_any_type; blank for expert)"
+
+[code]
+"main.py" = "Processing workflow (offline once the remote zip is cached; molecules from cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (one resolve, one cids_to_properties call)"
+"qc.py" = "QC: counts vs data dictionary, spot checks vs Zenodo files, InChIKey check of every CID; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 8892
+n_molecules = 8374
+n_rows = 50479
+unresolved_stimuli = 518
+notes = "518 unresolved: 436 ambiguous InChIKey (2-8 CIDs), 82 no PubChem match"

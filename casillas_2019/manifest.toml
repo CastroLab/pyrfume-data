@@ -1,0 +1,33 @@
+# Manifest for Casillas et al., 2019: odour naming and ratings of 16 herbs/spices by Iranian attars, cooks and laypeople (link-only, no licence)
+[source]
+doi = "10.1111/cogs.12763"
+url = "https://github.com/marisacasillas/Attars-OdorNaming/tree/469276db5da6c6a06b2880daffea870da029451a"
+title = "Iranian herbalists, but not cooks, are better at naming odors than laypeople"
+authors = "M Casillas, A Rafiee, A Majid"
+year = 2019
+tags = "human;identification;intensity;pleasantness;familiarity;naturalProducts;academic"
+license = "none (all rights reserved by default)"
+license_url = "https://github.com/marisacasillas/Attars-OdorNaming/blob/469276db5da6c6a06b2880daffea870da029451a/README.md"
+license_class = "link_only"
+terms = "No licence. The repository (branch master, commit 469276db5da6c6a06b2880daffea870da029451a) has no LICENSE file; the README's only terms-relevant text is: \"Data and scripts associated with Casillas, M., Raifee, A., & Majid, A. (in press). Iranian herbalists, but not cooks, are better at naming odors than laypeople. Cognitive Science. While any changes to the scripts will be maintained in this repository, the archived scripts and data used at time of paper acceptance are also available on OSF at: https://osf.io/nyu7h/\". The OSF project's licence could not be checked (api.osf.io returned HTTP 403 through this environment's proxy on 2026-12-23). The article is not open access (Europe PMC: license none). Without a licence the data cannot be redistributed, so only this code is committed."
+accessed = 2026-12-23
+extra = """Link-only archive: nothing from the source is committed. main.py downloads 7 files from marisacasillas/Attars-OdorNaming at commit 469276db5da6c6a06b2880daffea870da029451a, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/casillas_2019). Stimuli: 16 dried, powdered herbs and spices (8 culinary, 8 medicinal), IDs are the source's Farsi transliterations, English names from HerbDictionary.csv ('orange blos.' and 'lemon verb.' expanded in code). Natural products, so no CID column and no molecules.csv. Note: the dictionary maps zire to cumin while the paper's text lists caraway; the source dictionary is kept. Plus OA1-OA10, the adapted short Odor Awareness Scale questions (stimulus_type survey question). Participants: 45 in the data (11 recorded as Expert = attar, 11 cooks, 23 laypeople). The paper reports 44: P09 was excluded by the authors (recruited as an attar, but herb trading was not his main work); he is kept here with excluded_in_paper = True. behavior_1 is natively wide (one row per participant x odour, 720 rows): presentation positions, both naming responses (transliterated Farsi as recorded; blank = no source-term answer, source 'N/A'), correctness (source 999 = no response -> blank; the paper scores those as incorrect), consistency across the two namings (source 'N/A' -> blank), and six 1-7 ratings (intensity, familiarity, pleasantness, edibility, medicinal, frequency). behavior_2 is the questionnaire, long form (45 x 10 = 450 rows, 1-5). Privacy: Education (withheld by the authors in the source) and TestDate are not carried over. The originals/ Excel files in the repository are not used."""
+
+[raw]
+"NamingTaskData.csv" = { description = "Naming and rating task, one row per participant x odour (720 rows)", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/inputData/NamingTaskData.csv", sha256 = "58b421540e21cdf43a3bff066e2c211a63ff20dcd77c23685e1eae09e19bbcd5", size_bytes = 40855 }
+"StimulusInfo.csv" = { description = "16 stimuli with culinary/medicinal type", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/inputData/StimulusInfo.csv", sha256 = "6dc5dd56f62981e94447b5175c713189ec2ee84ad7ddf2b9b8375a1455cd2914", size_bytes = 328 }
+"HerbDictionary.csv" = { description = "Farsi transliteration -> English herb names", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/inputData/HerbDictionary.csv", sha256 = "f7a31fd47216a0d2bcbe4e0c375adc727dea6afa0d17fcfa1ee9473099b7192a", size_bytes = 309 }
+"ParticipantInfo.csv" = { description = "Participant group, age, gender, test date", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/inputData/ParticipantInfo.csv", sha256 = "c3f41ced1dee40d4852e5c65657d2b8446c1eb2a77501eb8429dd528f81ab834", size_bytes = 1367 }
+"DemographicInfo-anon.csv" = { description = "Smoker, cold, other illness (education withheld)", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/inputData/DemographicInfo-anon.csv", sha256 = "44b81a501eed0961401946e024cc7b2275b602d3b157294c787555bf1f3c3b18", size_bytes = 1730 }
+"OdorAwarenessTaskData.csv" = { description = "Odor awareness questionnaire OA1-OA10 per participant", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/inputData/OdorAwarenessTaskData.csv", sha256 = "76d33682417b054f062c3f32472e33f4ad7cbc4f81918080b836dedeb09e60c2", size_bytes = 1128 }
+"OdorAwarenessQuestionIndex.txt" = { description = "Wording of OA1-OA10", url = "https://raw.githubusercontent.com/marisacasillas/Attars-OdorNaming/469276db5da6c6a06b2880daffea870da029451a/analysis/supplementary/OdorAwarenessQuestionIndex.txt", sha256 = "46599b2dfa9f332f9bd2335f80056210840e460ff374c501ad1ae4953041ae8f", size_bytes = 774 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] files and builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "26 stimuli: Stimulus (Farsi transliteration or OA1-OA10), name (English herb name or question), name_farsi_transliterated, stimulus_type, herb_use_type (culinary | medicinal), response_scale"
+"subjects.csv" = "45 participants: Subject (ShortID), group (attar | cook | layperson), age, gender, smoker, has_cold, has_other_illness, excluded_in_paper"
+"behavior_1.csv" = "Wide (native), one row per participant x odour: Stimulus, Subject, trial_order, position_naming_1, position_naming_2, naming_1, naming_2, correct_naming_1, correct_naming_2, consistent (True/False, blank = no response), intensity_1_7, familiarity_1_7, pleasantness_1_7, edibility_1_7, medicinal_1_7, frequency_1_7"
+"behavior_2.csv" = "Odor awareness questionnaire, long form: Stimulus (OA1-OA10), Subject, rating_1_5"

@@ -1,0 +1,12 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+3314,164.2,COC1=C(C=CC(=C1)CC=C)O,2-methoxy-4-prop-2-enylphenol,eugenol
+4133,152.15,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,methyl salicylate
+6997,122.17,CCC1=CC=CC=C1O,2-ethylphenol,2-ethylphenol
+7410,120.15,CC(=O)C1=CC=CC=C1,1-phenylethanone,acetophenone
+7519,108.14,COC1=CC=CC=C1,anisole,anisole
+7976,94.12,CC1=NC=CN=C1,2-methylpyrazine,2-methylpyrazine
+10106,154.25,CC(C)C12CCC(O1)(CC2)C,1-methyl-4-propan-2-yl-7-oxabicyclo[2.2.1]heptane,"1,4-cineole"
+11617,114.21,C=CCSCC=C,3-prop-2-enylsulfanylprop-1-ene,diallyl sulfide
+31244,136.15,COC1=CC=C(C=C1)C=O,4-methoxybenzaldehyde,4-methoxybenzaldehyde
+637511,132.16,C1=CC=C(C=C1)/C=C/C=O,(E)-3-phenylprop-2-enal,cinnamaldehyde
+853433,164.2,C/C=C/C1=CC(=C(C=C1)O)OC,2-methoxy-4-[(E)-prop-1-enyl]phenol,isoeugenol

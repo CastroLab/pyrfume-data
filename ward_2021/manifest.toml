@@ -1,0 +1,40 @@
+# Manifest for Ward et al., 2021: crossmodal correspondences (shape, texture, pleasantness, colour, pitch) of 10 essential oils
+[source]
+doi = "10.2352/j.percept.imaging.2021.4.2.020402"
+url = "https://zenodo.org/records/5512006"
+title = "Smelling Sensations: Olfactory Crossmodal Correspondences"
+authors = "RJ Ward, SM Wuerger, A Marshall"
+year = 2021
+tags = "human;pleasantness;odorCharacter;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/5512006"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data: Zenodo 'Predicting the crossmodal correspondences of odors using an electronic nose' (RJ Ward, S Rahman, S Wuerger, A Marshall), all versions CC-BY-4.0 (Zenodo license field cc-by-4.0): v1 record 5512006 (doi 10.5281/zenodo.5512006; files Perceptual Data.zip, Odour Recordings.zip, README.txt) and v2 record 5601514 (doi 10.5281/zenodo.5601514; one 19.5 MB supplemental zip; cited in the data-availability statement of RJ Ward, S Rahman, SM Wuerger, A Marshall 2022, Heliyon 8:e09284, doi 10.1016/j.heliyon.2022.e09284, PMC9043411). The Zenodo README asks users to cite the perceptual-data paper (Ward, Wuerger & Marshall 2021, J. Percept. Imaging 4:020402), which is this archive's [source] doi; the Heliyon article is CC BY-NC-ND but is not redistributed (only the CC-BY Zenodo data are).
+The 7 perceptual CSVs in v1 'Perceptual Data.zip' are byte-identical (sha256) to v2 'Raw perceptual data/*.csv'; the committed raw file is the v1 zip. v2 is listed as a remote raw file for provenance and for the e-nose recordings (100 x 10-min MQ/BME680 sensor recordings; v1 'Odour Recordings.zip' holds only 99, lacking black pepper_01). The e-nose recordings are NOT processed in this archive (psychophysics slice); they could form a separate chemosensor archive.
+Stimuli: 10 commercial oils, called essential oils by the source: Mystic Moments (caramel, cherry, coffee, freshly cut grass, pine) and Miaroma (black pepper, lavender, lemon, orange, peppermint). Several are fragrance oils rather than botanical essential oils; no composition is given, so there are no molecules and no CIDs. Presentation volume/dilution: 'All odors were presented to the e-nose in the same manner and volume as presented to the participants' (4 mL solutions, Heliyon §2.2).
+Scales (Heliyon 2022 §2.3, describing the JPI 2021 experiment): shape 9-point, rounded shape left, angular shape right, 5 = neutral (column shape_angularity_1_9, assumed 1 = left = rounded; consistent with the data: caramel mean 3.0, peppermint 7.07). Pleasantness 9-point, 'very unpleasant' left, 'very pleasant' right (pleasantness_1_9, assumed 1 = very unpleasant). Texture 9-point with 'rough' right and 'smooth' left; the numeric coding of the ends is NOT stated and the data suggest 9 = smooth (caramel highest 6.69, black pepper lowest 4.78), which would contradict 1 = left; the column is therefore named neutrally texture_1_9 - do not assume a direction without checking the JPI paper. Colour: free choice in CIE L*a*b* space (colour_L_star 0-100, colour_a_star, colour_b_star). Pitch: slider 20 Hz - 20 kHz with 1-s sine tones and a binary search (pitch_Hz).
+Subjects: the source files have no participant IDs. Rows of the six 68-row files are taken to be the same participant (s01..s68 = row number; assumption, the README describes every file as 'sixty-eight different participants (rows)'). The 60 pitch rows have no stated mapping to those 68 participants ('added to the experiment at a later date'), so they get separate IDs p01..p60; subjects.csv therefore lists 128 IDs for 68 people. No demographics are released."""
+
+[raw]
+"perceptual_data_zenodo5512006.zip" = "Zenodo v1 file 'Perceptual Data.zip' (renamed only): shape.csv, texture.csv, pleasentness.csv, L.csv, a.csv, b.csv (68 rows x 10 odours) and pitch.csv (60 x 10), headerless"
+"zenodo5512006_README.txt" = "Zenodo v1 README.txt (renamed only)"
+"zenodo5601514_supplemental_materials.zip" = { description = "Zenodo v2 single file 'Predicting the crossmodal correspondences of odors using an electronic nose (supplemental materials).zip': raw perceptual data (identical CSVs), 100 e-nose recordings, MATLAB regression models, Arduino and Unity code. Provenance only; not used by main.py", url = "https://zenodo.org/api/records/5601514/files/Predicting%20the%20crossmodal%20correspondences%20of%20odors%20using%20an%20electronic%20nose%20(supplemental%20materials).zip/content", sha256 = "71c6e85d57c6282223acc846f7f7ec6ae9848d69a3610746030c98cdb1f8d51d", size_bytes = 19537501 }
+
+[processed]
+"stimuli.csv" = "10 odours: Stimulus (slug), name, brand, product_type, column_order_in_source"
+"subjects.csv" = "128 subject IDs: s01-s68 (rows of the 68-participant files) and p01-p60 (rows of pitch.csv; same people as a subset of s01-s68 but unmapped), source_file_set, source_row"
+"behavior_1.csv" = "680 rows, one per odour x participant: Stimulus, Subject, shape_angularity_1_9, texture_1_9 (direction ambiguous, see extra), pleasantness_1_9, colour_L_star, colour_a_star, colour_b_star"
+"behavior_2.csv" = "600 rows, one per odour x pitch participant: Stimulus, Subject, pitch_Hz"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts, ranges, raw spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 10
+n_molecules = 0
+n_rows = 1280
+unresolved_stimuli = 10
+notes = "All 10 stimuli are commercial essential/fragrance oils without composition (no CID by nature; stimuli.csv has no CID column, so the validator counts unresolved=0)."

@@ -1,0 +1,667 @@
+{
+ "archive": "vergara_2012",
+ "checks": [
+  {
+   "check": "n_measurements (UCI: 13910)",
+   "expected": 13910,
+   "note": "",
+   "observed": 13910,
+   "pass": true
+  },
+  {
+   "check": "n_rows physiology_1 = 13910 x 16",
+   "expected": 222560,
+   "note": "",
+   "observed": 222560,
+   "pass": true
+  },
+  {
+   "check": "n_sensors (UCI: 16)",
+   "expected": 16,
+   "note": "",
+   "observed": 16,
+   "pass": true
+  },
+  {
+   "check": "sensor models 4 of each (Fonollosa 2015)",
+   "expected": {
+    "TGS2600": 4,
+    "TGS2602": 4,
+    "TGS2610": 4,
+    "TGS2620": 4
+   },
+   "note": "",
+   "observed": {
+    "TGS2600": 4,
+    "TGS2602": 4,
+    "TGS2610": 4,
+    "TGS2620": 4
+   },
+   "pass": true
+  },
+  {
+   "check": "n_gases (UCI: 6)",
+   "expected": 6,
+   "note": "",
+   "observed": 6,
+   "pass": true
+  },
+  {
+   "check": "n_molecules",
+   "expected": 6,
+   "note": "",
+   "observed": 6,
+   "pass": true
+  },
+  {
+   "check": "n_stimuli (gas x concentration pairs)",
+   "expected": 233,
+   "note": "not stated by source; derived from distinct (class, ppmv) pairs",
+   "observed": 233,
+   "pass": true
+  },
+  {
+   "check": "features finite / no missing",
+   "expected": 0,
+   "note": "",
+   "observed": 0,
+   "pass": true
+  },
+  {
+   "check": "each measurement has 16 sensors",
+   "expected": true,
+   "note": "",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "n uci_2013_corrected lines (UCI: last 120 lines of batch10)",
+   "expected": 120,
+   "note": "",
+   "observed": 120,
+   "pass": true
+  },
+  {
+   "check": "per-batch gas counts match Table 2 under printed column headers",
+   "expected": {
+    "1": [
+     83,
+     30,
+     70,
+     98,
+     90,
+     74
+    ],
+    "2": [
+     100,
+     109,
+     532,
+     334,
+     164,
+     5
+    ],
+    "3": [
+     216,
+     240,
+     275,
+     490,
+     365,
+     0
+    ],
+    "4": [
+     12,
+     30,
+     12,
+     43,
+     64,
+     0
+    ],
+    "5": [
+     20,
+     46,
+     63,
+     40,
+     28,
+     0
+    ],
+    "6": [
+     110,
+     29,
+     606,
+     574,
+     514,
+     467
+    ],
+    "7": [
+     360,
+     744,
+     630,
+     662,
+     649,
+     568
+    ],
+    "8": [
+     40,
+     33,
+     143,
+     30,
+     30,
+     18
+    ],
+    "9": [
+     100,
+     75,
+     78,
+     55,
+     61,
+     101
+    ],
+    "10": [
+     600,
+     600,
+     600,
+     600,
+     600,
+     600
+    ]
+   },
+   "note": "FAILS as expected: the printed headers are inconsistent with the UCI class-code legend",
+   "observed": {
+    "1": [
+     90,
+     98,
+     83,
+     30,
+     70,
+     74
+    ],
+    "2": [
+     164,
+     334,
+     100,
+     109,
+     532,
+     5
+    ],
+    "3": [
+     365,
+     490,
+     216,
+     240,
+     275,
+     0
+    ],
+    "4": [
+     64,
+     43,
+     12,
+     30,
+     12,
+     0
+    ],
+    "5": [
+     28,
+     40,
+     20,
+     46,
+     63,
+     0
+    ],
+    "6": [
+     514,
+     574,
+     110,
+     29,
+     606,
+     467
+    ],
+    "7": [
+     649,
+     662,
+     360,
+     744,
+     630,
+     568
+    ],
+    "8": [
+     30,
+     30,
+     40,
+     33,
+     143,
+     18
+    ],
+    "9": [
+     61,
+     55,
+     100,
+     75,
+     78,
+     101
+    ],
+    "10": [
+     600,
+     600,
+     600,
+     600,
+     600,
+     600
+    ]
+   },
+   "pass": false
+  },
+  {
+   "check": "per-batch counts match Table 2 if its columns are read as Ammonia, Acetaldehyde, Acetone, Ethylene, Ethanol, Toluene",
+   "expected": {
+    "1": [
+     83,
+     30,
+     70,
+     98,
+     90,
+     74
+    ],
+    "2": [
+     100,
+     109,
+     532,
+     334,
+     164,
+     5
+    ],
+    "3": [
+     216,
+     240,
+     275,
+     490,
+     365,
+     0
+    ],
+    "4": [
+     12,
+     30,
+     12,
+     43,
+     64,
+     0
+    ],
+    "5": [
+     20,
+     46,
+     63,
+     40,
+     28,
+     0
+    ],
+    "6": [
+     110,
+     29,
+     606,
+     574,
+     514,
+     467
+    ],
+    "7": [
+     360,
+     744,
+     630,
+     662,
+     649,
+     568
+    ],
+    "8": [
+     40,
+     33,
+     143,
+     30,
+     30,
+     18
+    ],
+    "9": [
+     100,
+     75,
+     78,
+     55,
+     61,
+     101
+    ],
+    "10": [
+     600,
+     600,
+     600,
+     600,
+     600,
+     600
+    ]
+   },
+   "note": "",
+   "observed": {
+    "1": [
+     83,
+     30,
+     70,
+     98,
+     90,
+     74
+    ],
+    "2": [
+     100,
+     109,
+     532,
+     334,
+     164,
+     5
+    ],
+    "3": [
+     216,
+     240,
+     275,
+     490,
+     365,
+     0
+    ],
+    "4": [
+     12,
+     30,
+     12,
+     43,
+     64,
+     0
+    ],
+    "5": [
+     20,
+     46,
+     63,
+     40,
+     28,
+     0
+    ],
+    "6": [
+     110,
+     29,
+     606,
+     574,
+     514,
+     467
+    ],
+    "7": [
+     360,
+     744,
+     630,
+     662,
+     649,
+     568
+    ],
+    "8": [
+     40,
+     33,
+     143,
+     30,
+     30,
+     18
+    ],
+    "9": [
+     100,
+     75,
+     78,
+     55,
+     61,
+     101
+    ],
+    "10": [
+     600,
+     600,
+     600,
+     600,
+     600,
+     600
+    ]
+   },
+   "pass": true
+  },
+  {
+   "check": "batch totals",
+   "expected": {
+    "1": 445,
+    "2": 1244,
+    "3": 1586,
+    "4": 161,
+    "5": 197,
+    "6": 2300,
+    "7": 3613,
+    "8": 294,
+    "9": 470,
+    "10": 3600
+   },
+   "note": "",
+   "observed": {
+    "1": 445,
+    "2": 1244,
+    "3": 1586,
+    "4": 161,
+    "5": 197,
+    "6": 2300,
+    "7": 3613,
+    "8": 294,
+    "9": 470,
+    "10": 3600
+   },
+   "pass": true
+  },
+  {
+   "check": "legend mapping fits published ppmv ranges better than table-header mapping",
+   "expected": true,
+   "note": "out-of-range measurements: legend 238, table-header reading 793",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "observed ppmv range per gas (informational)",
+   "expected": null,
+   "note": "Fonollosa 2015: 'a few measurements, mainly in batch 7, appear at lower concentration levels'",
+   "observed": {
+    "Acetaldehyde": {
+     "archive_max": 300.0,
+     "archive_min": 2.5,
+     "published": [
+      5,
+      500
+     ]
+    },
+    "Acetone": {
+     "archive_max": 1000.0,
+     "archive_min": 10.0,
+     "published": [
+      12,
+      1000
+     ]
+    },
+    "Ammonia": {
+     "archive_max": 1000.0,
+     "archive_min": 2.5,
+     "published": [
+      50,
+      1000
+     ]
+    },
+    "Ethanol": {
+     "archive_max": 600.0,
+     "archive_min": 2.5,
+     "published": [
+      10,
+      600
+     ]
+    },
+    "Ethylene": {
+     "archive_max": 300.0,
+     "archive_min": 2.5,
+     "published": [
+      10,
+      300
+     ]
+    },
+    "Toluene": {
+     "archive_max": 230.0,
+     "archive_min": 1.0,
+     "published": [
+      10,
+      100
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "check": "10 random cells re-parsed from raw match",
+   "expected": true,
+   "note": "",
+   "observed": "True",
+   "pass": true
+  },
+  {
+   "check": "UCI example line = measurement 1 (ethanol, 10 ppmv, feature1=15596.1621, feature128=-2.654529)",
+   "expected": [
+    "ethanol",
+    10.0,
+    15596.1621,
+    -2.654529
+   ],
+   "note": "",
+   "observed": [
+    "ethanol",
+    10.0,
+    15596.1621,
+    -2.654529
+   ],
+   "pass": true
+  },
+  {
+   "check": "CID spot check (all 6) name/structure",
+   "expected": {
+    "acetaldehyde": 177,
+    "acetone": 180,
+    "ammonia": 222,
+    "ethanol": 702,
+    "ethylene": 6325,
+    "toluene": 1140
+   },
+   "note": "SMILES: N, CC=O, CC(=O)C, C=C, CCO, CC1=CC=CC=C1 verified by eye; CAS cross-check in cids_cache.json",
+   "observed": {
+    "acetaldehyde": 177,
+    "acetone": 180,
+    "ammonia": 222,
+    "ethanol": 702,
+    "ethylene": 6325,
+    "toluene": 1140
+   },
+   "pass": true
+  }
+ ],
+ "expected_failures": [
+  "per-batch gas counts match Table 2 under printed column headers"
+ ],
+ "n_checks": 18,
+ "n_pass": 17,
+ "spot_checks": [
+  {
+   "archive_delta_R": 25696.2266,
+   "archive_gas": "acetaldehyde",
+   "archive_ppmv": 150.0,
+   "match": true,
+   "measurement": 13585,
+   "raw_first_feature": "9:25696.226600",
+   "raw_head": "4;150.000000",
+   "sensor": 2
+  },
+  {
+   "archive_delta_R": 17955.3857,
+   "archive_gas": "acetaldehyde",
+   "archive_ppmv": 200.0,
+   "match": true,
+   "measurement": 9254,
+   "raw_first_feature": "25:17955.385700",
+   "raw_head": "4;200.000000",
+   "sensor": 4
+  },
+  {
+   "archive_delta_R": 11713.4314,
+   "archive_gas": "ammonia",
+   "archive_ppmv": 200.0,
+   "match": true,
+   "measurement": 195,
+   "raw_first_feature": "121:11713.431400",
+   "raw_head": "3;200.000000",
+   "sensor": 16
+  },
+  {
+   "archive_delta_R": 103155.8047,
+   "archive_gas": "acetone",
+   "archive_ppmv": 270.0,
+   "match": true,
+   "measurement": 8608,
+   "raw_first_feature": "65:103155.804700",
+   "raw_head": "5;270.000000",
+   "sensor": 9
+  },
+  {
+   "archive_delta_R": 4317.8672,
+   "archive_gas": "ethylene",
+   "archive_ppmv": 150.0,
+   "match": true,
+   "measurement": 2162,
+   "raw_first_feature": "41:4317.867200",
+   "raw_head": "2;150.000000",
+   "sensor": 6
+  },
+  {
+   "archive_delta_R": 2958.8657,
+   "archive_gas": "ammonia",
+   "archive_ppmv": 600.0,
+   "match": true,
+   "measurement": 13396,
+   "raw_first_feature": "65:2958.865700",
+   "raw_head": "3;600.000000",
+   "sensor": 9
+  },
+  {
+   "archive_delta_R": 2258.7381,
+   "archive_gas": "acetaldehyde",
+   "archive_ppmv": 150.0,
+   "match": true,
+   "measurement": 13605,
+   "raw_first_feature": "105:2258.738100",
+   "raw_head": "4;150.000000",
+   "sensor": 14
+  },
+  {
+   "archive_delta_R": 720.5183,
+   "archive_gas": "acetaldehyde",
+   "archive_ppmv": 10.0,
+   "match": true,
+   "measurement": 8921,
+   "raw_first_feature": "33:720.518300",
+   "raw_head": "4;10.000000",
+   "sensor": 5
+  },
+  {
+   "archive_delta_R": 359.8975,
+   "archive_gas": "ethanol",
+   "archive_ppmv": 2.5,
+   "match": true,
+   "measurement": 11181,
+   "raw_first_feature": "105:359.897500",
+   "raw_head": "1;2.500000",
+   "sensor": 14
+  },
+  {
+   "archive_delta_R": 32957.6904,
+   "archive_gas": "acetone",
+   "archive_ppmv": 175.0,
+   "match": true,
+   "measurement": 4221,
+   "raw_first_feature": "57:32957.690400",
+   "raw_head": "5;175.000000",
+   "sensor": 8
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+# Manifest for Mitchell et al., 2025: per-item UPSIT correct-identification rates, PD hyposmia vs matched non-PD hyposmia (PPMI)
+[source]
+doi = "10.1038/s41531-025-00922-3"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971265/"
+title = "Hyposmia in Parkinson's disease; exploring selective odour loss"
+authors = "E Mitchell, C Mattjie, JP Bestwick, RC Barros, AF Schuh, C Simonet, AJ Noyce"
+year = 2025
+tags = "human;identification;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC11971265/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Content: Supplementary Table 1 of the article only - per UPSIT item, mean and SD of correct identification (0/1) in 'PD hyposmia' (n=194, PPMI Clinical) and age/sex-matched 'non-PD hyposmia' (n=194, PPMI Remote) participants, with chi-squared p and Benjamini-Hochberg adjusted p. \
+The underlying participant-level UPSIT data are PPMI data under the PPMI Data Use Agreement and are NOT part of this archive (article: 'Data used in the preparation of this article were obtained on 2024-06-15 from the Parkinson's Progression Markers Initiative (PPMI) database'). Only the published, CC-BY-4.0 aggregate table is included. \
+Stimuli: the 40 UPSIT items (microencapsulated odorants, scratch-and-sniff), identified by the answer label printed in the table (three printed with combined labels: Menthol/Eucalyptus, Licorice/Anise, Sandalwood/Incense). No CIDs; 40 unresolved stimuli. No item numbers or booklet positions in the source. \
+Source inconsistencies kept as released (see qc_report.json observations): for Pine, Soap and Rubber Tire in the PD group the printed SD is not compatible with a 0/1 score of the printed mean; printed chi-squared p for Pine (0.0000), Soap (0.0055), Rubber Tire (0.1893) and Lemon (0.5847) cannot be reproduced from the printed means. A likely cause for the SDs: the article imputed missing UPSIT responses ('Where <=5% UPSIT responses were absent, we imputed the missing values using the K-Nearest Neighbours method, with four neighbours'), so per-item scores need not be strictly 0/1. Hyposmia = UPSIT score below the 15th percentile for age and sex (article Fig. 1). p printed as 0.0000 is stored as 0.0 (raw string kept); adjusted p printed '<0.0001' is stored as 0.0001 with p_value_adjusted_is_upper_bound=True."""
+
+[raw]
+"41531_2025_922_MOESM1_ESM.pdf" = "Supplementary Information PDF of the article, unchanged (from the Europe PMC supplementaryFiles bundle for PMC11971265; sha256 7080b62e1078be560af752df954172e2d6bda365e697967ff8580e6e85ff1cf3); Supplementary Table 1 on pages 1-2"
+
+[processed]
+"stimuli.csv" = "40 UPSIT items: Stimulus (item label as printed), name (lowercase), stimulus_type, table_row (row order in Supplementary Table 1)"
+"behavior_1.csv" = "Long form, item x group (80 rows): Stimulus, group (pd_hyposmia | non_pd_hyposmia), n_subjects, proportion_correct_0_1 (printed mean), proportion_correct_sd (printed SD)"
+"behavior_2.csv" = "Per item (40 rows): Stimulus, p_value_chi2, raw_p_value_chi2, p_value_adjusted_bh, p_value_adjusted_is_upper_bound, raw_p_value_adjusted"
+
+[code]
+"main.py" = "Processing workflow: parses Supplementary Table 1 from the PDF with pdfplumber (offline, no PubChem)"
+"qc.py" = "QC checks and source-consistency observations; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 40
+n_molecules = 0
+n_rows = 120
+unresolved_stimuli = 40
+notes = "All 40 stimuli are UPSIT odor items without a CID"
