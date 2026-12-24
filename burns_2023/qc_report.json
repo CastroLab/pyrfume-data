@@ -1,0 +1,542 @@
+{
+ "archive": "burns_2023",
+ "checks": [
+  {
+   "check": "zip md5 equals Zenodo API checksum",
+   "pass": true,
+   "md5": "00b8b2346393ea5d11a12a6d731efcbf",
+   "zenodo": "md5:00b8b2346393ea5d11a12a6d731efcbf"
+  },
+  {
+   "check": "quantumscents_womultipoles.hdf5 == .hdf5.bak == unxz(quantumscents.h5.xz)",
+   "pass": true,
+   "sha256": "0413e5ed67eee4811f5bc486a244c393f9e43e0054f8ac5ff96f5fb11bc60403"
+  },
+  {
+   "check": "bundled dataset/leffingwell/molecules.csv byte-identical to pyrfume leffingwell/molecules.csv (not re-ingested)",
+   "pass": true
+  },
+  {
+   "check": "bundled dataset/leffingwell/stimuli.csv byte-identical to pyrfume leffingwell/stimuli.csv (not re-ingested)",
+   "pass": true
+  },
+  {
+   "check": "bundled dataset/leffingwell/behavior.csv byte-identical to pyrfume leffingwell/behavior.csv (not re-ingested)",
+   "pass": true
+  },
+  {
+   "check": "stimulus count: 3522 molecule keys (paper: '3.5k molecules'; = pyrfume leffingwell 3522)",
+   "pass": true,
+   "n_stimuli": 3522
+  },
+  {
+   "check": "not-converged molecules are exactly CIDs 65575 and 3085845 (README: 'could not be simulated')",
+   "pass": true,
+   "not_converged": [
+    65575,
+    3085845
+   ]
+  },
+  {
+   "check": "physiology_1 has one row per converged molecule (3520)",
+   "pass": true,
+   "n": 3520
+  },
+  {
+   "check": "physiology_2 has one row per atom of every xyz geometry",
+   "pass": true,
+   "n": 98793,
+   "sum_n_atoms": 98793
+  },
+  {
+   "check": "elements are C,H,N,O,S only and heavy atoms per molecule span 2..30 (paper abstract: '2 to 30 heavy atoms (CNOS)')",
+   "pass": true,
+   "elements": {
+    "C": 34432,
+    "H": 57344,
+    "N": 441,
+    "O": 5835,
+    "S": 741
+   },
+   "heavy_min": 2,
+   "heavy_max": 30
+  },
+  {
+   "check": "HDF5 atom_coords (Bohr) x 0.529177 equal the xyz Angstrom coordinates (5-decimal xyz rounding)",
+   "pass": true,
+   "max_abs_dev_angstrom": 4.085141114273938e-10
+  },
+  {
+   "check": "5 random physiology_1 rows equal raw HDF5 values exactly",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 75187,
+     "archive_total_energy_hartree": -538.1983743067358,
+     "raw_total_energy": -538.1983743067358,
+     "ok": true
+    },
+    {
+     "Stimulus": 5364949,
+     "archive_total_energy_hartree": -585.5970310436194,
+     "raw_total_energy": -585.5970310436194,
+     "ok": true
+    },
+    {
+     "Stimulus": 94339,
+     "archive_total_energy_hartree": -1045.5044038100018,
+     "raw_total_energy": -1045.5044038100018,
+     "ok": true
+    },
+    {
+     "Stimulus": 91300039,
+     "archive_total_energy_hartree": -620.3124050603603,
+     "raw_total_energy": -620.3124050603603,
+     "ok": true
+    },
+    {
+     "Stimulus": 77153,
+     "archive_total_energy_hartree": -623.6880139885209,
+     "raw_total_energy": -623.6880139885209,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "5 random physiology_2 rows equal raw HDF5 + xyz values exactly",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 79581,
+     "atom_index": 46,
+     "element": "H",
+     "archive_charge": 0.041792300000000004,
+     "raw_charge": 0.041792300000000004,
+     "xyz_line": "H 3.98294 -6.47758 0.29749",
+     "ok": true
+    },
+    {
+     "Stimulus": 5367761,
+     "atom_index": 9,
+     "element": "H",
+     "archive_charge": 0.046330300000000046,
+     "raw_charge": 0.046330300000000046,
+     "xyz_line": "H -1.52922 -2.02001 -4.19318",
+     "ok": true
+    },
+    {
+     "Stimulus": 5352836,
+     "atom_index": 15,
+     "element": "H",
+     "archive_charge": 0.0429176,
+     "raw_charge": 0.0429176,
+     "xyz_line": "H -1.35862 -0.60409 -0.85432",
+     "ok": true
+    },
+    {
+     "Stimulus": 85755,
+     "atom_index": 4,
+     "element": "C",
+     "archive_charge": -0.03036080000000041,
+     "raw_charge": -0.03036080000000041,
+     "xyz_line": "C -0.14349 -0.04629 0.45657",
+     "ok": true
+    },
+    {
+     "Stimulus": 6366077,
+     "atom_index": 29,
+     "element": "H",
+     "archive_charge": 0.03912119999999997,
+     "raw_charge": 0.03912119999999997,
+     "xyz_line": "H -3.12457 2.56194 0.19868",
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "sum of Hirshfeld charges per molecule ~ 0 (all molecules neutral, charge=0 in the driver)",
+   "pass": true,
+   "max_abs_sum_e": 6.000000014605433e-07
+  },
+  {
+   "check": "total energies negative and in a plausible range",
+   "pass": true,
+   "min": -2622.7280949023316,
+   "max": -95.7525187788597
+  },
+  {
+   "check": "dipole norms in 0..20 Debye",
+   "pass": true,
+   "min": 0.0002514911157685993,
+   "max": 10.686883697455976,
+   "median": 1.9539924598783576
+  },
+  {
+   "check": "Hirshfeld charges in -1..1 e and volume ratios in 0..2",
+   "pass": true,
+   "charge_min": -0.4069213000000005,
+   "charge_max": 0.5368306999999994,
+   "ratio_min": 0.5048885334871712,
+   "ratio_max": 1.0453809804408152
+  },
+  {
+   "check": "Hirshfeld atomic dipole norms small (< 0.5 e*Angstrom)",
+   "pass": true,
+   "max": 0.14318656985334097
+  },
+  {
+   "check": "total energy vs per-element linear fit: median |residual| < 0.05 Hartree; every residual > 0.4 Hartree is a molecule the source itself flags (loader.py SKIP 'cannot be built by rdkit from xyz coords', or a manual Open Babel fallback in converttoxyz.sh)",
+   "pass": true,
+   "per_element_hartree": {
+    "C": -38.06227898383995,
+    "H": -0.6014240218603306,
+    "N": -54.70684545704223,
+    "O": -75.16471510229744,
+    "S": -398.05636430893037
+   },
+   "median_abs_residual": 0.016400631091585183,
+   "outliers_gt_0p4_hartree": {
+    "247573": 5.69419111984439,
+    "155724": 2.119580438821913,
+    "11967982": 1.5562960129782937,
+    "442355": 1.0676597907888663,
+    "230921": 0.7183981390692793,
+    "61060": 0.6533240834806406,
+    "244483": 0.4258884089373396
+   },
+   "flagged_in_stimuli": [
+    61060,
+    155724,
+    247573,
+    442355,
+    11967982
+   ]
+  },
+  {
+   "check": "positive keys: source SMILES -> InChIKey -> PubChem candidates include the key CID",
+   "pass": true,
+   "n_positive": 3487,
+   "n_match": 3481,
+   "n_mismatch": 6,
+   "mismatches": [
+    {
+     "key": "12244492",
+     "smiles": "CCCCCC(C=O)SC",
+     "smiles_candidates": []
+    },
+    {
+     "key": "154236401",
+     "smiles": "CCCCOC(=S)C(C)C",
+     "smiles_candidates": []
+    },
+    {
+     "key": "154241350",
+     "smiles": "CCC1CSSSC1(CC)CC",
+     "smiles_candidates": []
+    },
+    {
+     "key": "161504856",
+     "smiles": "CCCCCCCC=COC(=O)CCC",
+     "smiles_candidates": []
+    },
+    {
+     "key": "85431481",
+     "smiles": "CCCCC=COC(=O)C1=CC=C(C=C1)OC",
+     "smiles_candidates": []
+    },
+    {
+     "key": "86194442",
+     "smiles": "CCCCCCC(C(=O)OCC)OC(=O)C",
+     "smiles_candidates": []
+    }
+   ]
+  },
+  {
+   "check": "negative (pyrfume-leffingwell placeholder) keys resolved by source SMILES",
+   "pass": true,
+   "n_negative": 35,
+   "n_resolved": 6,
+   "resolved": {
+    "-259860539641": 173665670,
+    "-389804435463": 173797189,
+    "-521801045481": 168154421,
+    "-616034955208": 171716145,
+    "-769823381108": 173201685,
+    "-86422482515": 176371293
+   },
+   "unresolved": {
+    "-210999474125": {
+     "smiles": "CCCC=CC(OCCCC)OCCCC",
+     "candidates": []
+    },
+    "-266093978319": {
+     "smiles": "CCCCC(C)C(C)(C)OC(=O)CC(C)C",
+     "candidates": []
+    },
+    "-333456693241": {
+     "smiles": "CC(C)C=C(C=O)c1ccco1",
+     "candidates": []
+    },
+    "-364029032463": {
+     "smiles": "CCCSC(O)(CS)CCC",
+     "candidates": []
+    },
+    "-382341259279": {
+     "smiles": "CC=CC1(C)CCOSC1(C)C",
+     "candidates": []
+    },
+    "-411945882527": {
+     "smiles": "CCCCCCCC=COC(=O)CC(C)C",
+     "candidates": []
+    },
+    "-441877084569": {
+     "smiles": "CCCOC(CC)OC(C)CCC",
+     "candidates": []
+    },
+    "-468405094669": {
+     "smiles": "SCC1CC=CS1",
+     "candidates": []
+    },
+    "-491960711349": {
+     "smiles": "CCCCCCCCC=CC(OC)OC",
+     "candidates": []
+    },
+    "-526637194554": {
+     "smiles": "CCCC(=O)CCSCc1ccco1",
+     "candidates": []
+    },
+    "-532443835007": {
+     "smiles": "CCCCCCCCCCC(OC=O)C(=O)OC",
+     "candidates": []
+    },
+    "-536536091492": {
+     "smiles": "Cc1coc(C(=O)c2cccs2)c1C",
+     "candidates": []
+    },
+    "-539027388368": {
+     "smiles": "CC1=C(OC(=O)CO)CC(C(C)C)CC1",
+     "candidates": []
+    },
+    "-555789259302": {
+     "smiles": "CC=CCOC(=O)C(C)CCC",
+     "candidates": []
+    },
+    "-577518874063": {
+     "smiles": "CCCC(CCOC)[SH]=C(O)OCC",
+     "candidates": []
+    },
+    "-589819164142": {
+     "smiles": "CCCCCCCCC(=O)C(=O)OC(=C(C)C)C(O)CO",
+     "candidates": []
+    },
+    "-642230313989": {
+     "smiles": "CCC=CC(=O)OC=CCCCC",
+     "candidates": []
+    },
+    "-70998382595": {
+     "smiles": "CCC(=O)OC1(C)CCCCC1(C)C",
+     "candidates": []
+    },
+    "-715392619320": {
+     "smiles": "CCCCC=COC(=O)c1ccco1",
+     "candidates": []
+    },
+    "-810574975629": {
+     "smiles": "CC(=S)OC1(C)OCCC1C",
+     "candidates": []
+    },
+    "-814358720178": {
+     "smiles": "CC(C)CC(C)(O)C1CCCS1",
+     "candidates": []
+    },
+    "-824509018158": {
+     "smiles": "CCCCC=COC(=O)C=CCCCCC",
+     "candidates": []
+    },
+    "-848964121442": {
+     "smiles": "CCCCCCCC=CC(=O)OC(CCCCCCCC)C(=O)O",
+     "candidates": []
+    },
+    "-862841422647": {
+     "smiles": "CCCC(S)COCC",
+     "candidates": []
+    },
+    "-873963935677": {
+     "smiles": "CCCCC=COC(=O)C(C)CCC",
+     "candidates": []
+    },
+    "-874408321546": {
+     "smiles": "CCCCCCCCC(OC(C)=O)C(=O)OC",
+     "candidates": []
+    },
+    "-923209957509": {
+     "smiles": "CC(=O)OCC1C=CC(C(C)C)CC1",
+     "candidates": []
+    },
+    "-955348933095": {
+     "smiles": "CCCCC=COC(=O)CCCCCCCC",
+     "candidates": []
+    },
+    "-97585500558": {
+     "smiles": "CCC(=O)C(C)SSc1ccco1",
+     "candidates": []
+    }
+   }
+  },
+  {
+   "check": "xyz elemental formula (incl. H) equals the formula of the PubChem SMILES of the assigned CID",
+   "pass": true,
+   "n_checked": 3487,
+   "n_mismatch": 0,
+   "mismatches": []
+  },
+  {
+   "check": "12 random CIDs: source SMILES vs PubChem SMILES (InChIKey skeleton block)",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 8052,
+     "CID": 8052,
+     "source_name": "isopentyl formate",
+     "pubchem_name": "isopentyl formate",
+     "source_inchikey": "XKYICAQFSCFURC-UHFFFAOYSA-N",
+     "pubchem_inchikey": "XKYICAQFSCFURC-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 16205756,
+     "CID": 16205756,
+     "source_name": "dimethylbenzyl carbinyl crotonate",
+     "pubchem_name": "dimethylbenzyl carbinyl crotonate",
+     "source_inchikey": "OKLPIYCKVVLHCP-XBXARRHUSA-N",
+     "pubchem_inchikey": "OKLPIYCKVVLHCP-XBXARRHUSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 8785,
+     "CID": 8785,
+     "source_name": "benzyl acetate",
+     "pubchem_name": "benzyl acetate",
+     "source_inchikey": "QUKGYYKBILRGFE-UHFFFAOYSA-N",
+     "pubchem_inchikey": "QUKGYYKBILRGFE-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 5284503,
+     "CID": 5284503,
+     "source_name": "trans-3-hexen-1-ol",
+     "pubchem_name": "trans-3-hexen-1-ol",
+     "source_inchikey": "UFLHIIWVXFIJGU-ONEGZZNKSA-N",
+     "pubchem_inchikey": "UFLHIIWVXFIJGU-ONEGZZNKSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 61337,
+     "CID": 61337,
+     "source_name": "allyl 2-furoate",
+     "pubchem_name": "allyl 2-furoate",
+     "source_inchikey": "SJRQTHAMRUOPBJ-UHFFFAOYSA-N",
+     "pubchem_inchikey": "SJRQTHAMRUOPBJ-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 101821981,
+     "CID": 101821981,
+     "source_name": "2-acetoxydecanoic acid ethyl ester",
+     "pubchem_name": "ethyl 2-acetyloxydecanoate",
+     "source_inchikey": "YESTVCWLGVGEHK-UHFFFAOYSA-N",
+     "pubchem_inchikey": "YESTVCWLGVGEHK-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 5365587,
+     "CID": 5365587,
+     "source_name": "cis-3-hexenyl formate",
+     "pubchem_name": "cis-3-hexenyl formate",
+     "source_inchikey": "XJHQVZQZUGLZLS-ARJAWSKDSA-N",
+     "pubchem_inchikey": "XJHQVZQZUGLZLS-ARJAWSKDSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 229153,
+     "CID": 229153,
+     "source_name": "2-decyl-4-methyl-1,3-dioxolane",
+     "pubchem_name": "2-decyl-4-methyl-1,3-dioxolane",
+     "source_inchikey": "ZOJCTKZSRSUPTO-UHFFFAOYSA-N",
+     "pubchem_inchikey": "ZOJCTKZSRSUPTO-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 5463905,
+     "CID": 5463905,
+     "source_name": "3-benzyl-4-heptanone",
+     "pubchem_name": "3-benzyl-4-heptanone",
+     "source_inchikey": "CGTCWTIGDNJZOX-UHFFFAOYSA-N",
+     "pubchem_inchikey": "CGTCWTIGDNJZOX-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 221691,
+     "CID": 221691,
+     "source_name": "hexyl phenylacetate",
+     "pubchem_name": "hexyl phenylacetate",
+     "source_inchikey": "MTAHGWGAEGVCLS-UHFFFAOYSA-N",
+     "pubchem_inchikey": "MTAHGWGAEGVCLS-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 61296,
+     "CID": 61296,
+     "source_name": "isoamyl acetoacetate",
+     "pubchem_name": "isoamyl acetoacetate",
+     "source_inchikey": "XHRGPLDMNNGHCX-UHFFFAOYSA-N",
+     "pubchem_inchikey": "XHRGPLDMNNGHCX-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    },
+    {
+     "Stimulus": 12339,
+     "CID": 12339,
+     "source_name": "butyl methyl sulfide",
+     "pubchem_name": "butyl methyl sulfide",
+     "source_inchikey": "WCXXISMIJBRDQK-UHFFFAOYSA-N",
+     "pubchem_inchikey": "WCXXISMIJBRDQK-UHFFFAOYSA-N",
+     "same_skeleton": true,
+     "same_full_inchikey": true
+    }
+   ]
+  },
+  {
+   "check": "overlap with leffingwell/molecules.csv CIDs",
+   "pass": true,
+   "n_molecules": 3487,
+   "n_in_leffingwell": 3481,
+   "not_in_leffingwell": [
+    168154421,
+    171716145,
+    173201685,
+    173665670,
+    173797189,
+    176371293
+   ]
+  }
+ ],
+ "summary": {
+  "n_stimuli": 3522,
+  "n_molecules": 3487,
+  "n_unresolved": 35,
+  "physiology_1_rows": 3520,
+  "physiology_2_rows": 98793,
+  "all_pass": true
+ }
+}
