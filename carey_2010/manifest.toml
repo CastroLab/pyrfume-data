@@ -1,6 +1,7 @@
 # Manifest for Carey et al., 2010: single-unit responses of 50 Anopheles gambiae odourant receptors (Drosophila empty neuron) to 110 odourants and 3 diluents
 # LINK-ONLY archive (STANDARDS §12.2): no data files are committed. main.py downloads the raw files from the
-# PMC Open Access bucket, verifies sha256, and builds the tables listed under [built] next to itself.
+# PMC Open Access bucket, verifies sha256, and builds the tables listed under [outputs] in a build directory outside
+# the repository ($PYRFUME_BUILD_DIR/carey_2010, default ~/.cache/pyrfume-data/carey_2010).
 [source]
 doi = "10.1038/nature08834"
 url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC2833235/"
@@ -17,7 +18,7 @@ extra = """Nature 464:66-71 (2010), PMID 20130575, PMC2833235 (NIHMS171208, auth
 LICENSE: the article <permissions> in the PMC JATS XML (license_url) carry only the Nature author-manuscript terms quoted in `terms`; \
 PMC OA metadata (s3://pmc-oa-opendata/PMC2833235.1/PMC2833235.1.json) gives license_code "TDM" (text and data mining). \
 No open license covers the article or its Supplementary Information, so per STANDARDS §12.2 nothing derived from it is committed; \
-main.py downloads the two SI files from the PMC Open Access bucket (same bytes as PMC's /bin/ links; md5 matches PMC's manifest) and builds the tables locally. \
+main.py downloads the two SI files from the PMC Open Access bucket (same bytes as PMC's /bin/ links; md5 matches PMC's manifest) and builds the tables locally, by default in $PYRFUME_BUILD_DIR/carey_2010 (~/.cache/pyrfume-data/carey_2010; raw files in its raw/), outside the repository; --in-place is refused while license_class = link_only. \
 No openly licensed redistribution exists: DoOR.data (CC BY-SA 4.0) covers Drosophila receptors only and has no Anopheles/Carey 2010 data; M2OR (2023-04-28) has 0 rows from this DOI. \
 ASSAY: each AgOr expressed in the Drosophila ab3A 'empty neuron' (Or22a-GAL4 > UAS-AgOr); extracellular single-unit recording of the ab3A neuron, \
 response = spikes/s over a 0.5 s stimulus minus the spontaneous firing rate; n = 5-6 sensilla (n = 6 for responses >= 100 spikes/s). \
@@ -53,11 +54,10 @@ OVERLAP: none in pyrfume-data; not in M2OR (mammalian) or DoOR (Drosophila). The
 "physiology_1.csv" = "Long form, 5,650 rows = 113 stimuli x 50 receptors: Stimulus, Subject, delta_firing_rate_Hz (Supp. Table 2c: mean response, spontaneous rate subtracted, diluent not subtracted; spikes/s), delta_firing_rate_Hz_sem (Supp. Table 2d), response_category (Supp. Table 2b bin of the diluent-subtracted response; blank for diluents), raw_response_symbol"
 
 [code]
-"main.py" = "Workflow: downloads + sha256-verifies the raw files, builds the [built] tables locally (needs pandas, xlrd, poppler-utils pdftotext)"
+"main.py" = "Workflow: downloads + sha256-verifies the raw files and builds the [outputs] tables in a build directory outside the repo (default $PYRFUME_BUILD_DIR/carey_2010 = ~/.cache/pyrfume-data/carey_2010, raw files in raw/; --out DIR; --in-place refused while link_only). Needs pandas, xlrd, poppler-utils pdftotext"
 "build_cids_cache.py" = "Builds cids_cache.json from the printed CAS numbers with tools/pubchem_bulk.py (one resolve + one properties call); names are a cross-check only"
-"qc.py" = "QC: counts vs paper, cross-table consistency (2a/2b symbols vs 2c minus diluent), spot checks, ranges -> qc_report.json (local, not committed)"
+"qc.py" = "QC: counts vs paper, cross-table consistency (2a/2b symbols vs 2c minus diluent), spot checks, ranges -> qc_report.json in main.py's build directory (outside the repo; --out DIR)"
 
-# Tables main.py writes next to itself (not committed; STANDARDS §12.2). Same schema as [processed] would be.
 [qc]
 validator_version = "1.1"
 n_stimuli = 113

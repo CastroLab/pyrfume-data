@@ -21,12 +21,16 @@ Under STANDARDS.md §12.2 this archive holds only the code and the frozen PubChe
 ```
 sudo apt-get install poppler-utils        # pdftotext, for Supplementary Table 1 (CAS numbers)
 python carey_2010/main.py                 # downloads 2 files (6 MB) from the PMC OA bucket, checks sha256
-python carey_2010/qc.py                   # optional: writes qc_report.json
+python carey_2010/qc.py                   # optional: writes qc_report.json into the same build directory
 ```
 
 `main.py` writes `molecules.csv` (111), `stimuli.csv` (113), `mixtures.csv` (2 rows), `subjects.csv` (50)
-and `physiology_1.csv` (5,650 rows) next to itself. See `manifest.toml` `[built]` and `extra` for the
-columns, corrections and caveats. Do not commit the generated files or the downloaded raw files.
+and `physiology_1.csv` (5,650 rows) to a build directory outside the repository:
+`$PYRFUME_BUILD_DIR/carey_2010/` (default `~/.cache/pyrfume-data/carey_2010/`), with the downloaded raw
+files in its `raw/` subdirectory. `--out DIR` picks another directory (both scripts take it);
+`--in-place` (write into the archive directory) is refused while `manifest.toml` says
+`license_class = "link_only"`. A run therefore leaves `git status` clean. See `manifest.toml`
+`[outputs]` and `extra` for the columns, corrections and caveats.
 
 ## QC summary (qc.py, 20 checks, 0 failed)
 

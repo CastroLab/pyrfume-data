@@ -1,5 +1,7 @@
 #!/usr/bin/env python
-"""QC for carey_2010 (STANDARDS §13). Run after main.py; writes qc_report.json next to this file.
+"""QC for carey_2010 (STANDARDS §13). Run after main.py; reads the tables and raw files from main.py's
+build directory ($PYRFUME_BUILD_DIR/carey_2010, default ~/.cache/pyrfume-data/carey_2010, or --out DIR)
+and writes qc_report.json there, never into the repository.
 
 qc_report.json is a local artifact: link-only archives commit no data-derived files (§12.2); its
 results are pasted into the PR body / README.
@@ -8,7 +10,9 @@ Checks: counts vs the paper; independent re-read of random cells from the xls; c
 Supp. Table 2b symbols with 2c minus the diluent response; receptor kurtosis vs Supp. Table 3a;
 statements in the text; CID spot checks; value ranges.
 """
+import argparse
 import json
+import os
 import random
 import re
 import subprocess
@@ -18,6 +22,7 @@ import pandas as pd
 import xlrd
 
 HERE = Path(__file__).resolve().parent
+B = R = None  # build dir and raw dir, set in main()
 checks = []
 
 
@@ -25,12 +30,19 @@ def check(name, ok, **kw):
     checks.append({"check": name, "pass": bool(ok), **kw})
 
 
-def main():
-    st = pd.read_csv(HERE / "stimuli.csv", index_col=0)
-    ph = pd.read_csv(HERE / "physiology_1.csv", float_precision="round_trip")
-    sub = pd.read_csv(HERE / "subjects.csv", index_col=0)
-    mol = pd.read_csv(HERE / "molecules.csv", index_col=0)
-    mix = pd.read_csv(HERE / "mixtures.csv")
+def main(argv=None):
+    global B, R
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, help="main.py build directory (default $PYRFUME_BUILD_DIR/%s)" % HERE.name)
+    a = ap.parse_args(argv)
+    default = Path(os.environ.get("PYRFUME_BUILD_DIR", Path.home() / ".cache" / "pyrfume-data"))
+    B = (a.out or default / HERE.name).expanduser().resolve()
+    R = B / "raw"
+    st = pd.read_csv(B / "stimuli.csv", index_col=0)
+    ph = pd.read_csv(B / "physiology_1.csv", float_precision="round_trip")
+    sub = pd.read_csv(B / "subjects.csv", index_col=0)
+    mol = pd.read_csv(B / "molecules.csv", index_col=0)
+    mix = pd.read_csv(B / "mixtures.csv")
     od = st[st.stimulus_type == "odourant"]
 
     check("odourants == 110 ('a chemically diverse panel of 110 odourants')", len(od) == 110, archive=len(od), paper=110)
@@ -52,7 +64,7 @@ def main():
     check("molecules.csv == CIDs used", used == set(mol.index), n_molecules=len(mol))
 
     # independent re-read of 20 random cells from the xls (sheets 2c, 2d, 2b)
-    book = xlrd.open_workbook(HERE / "NIHMS171208-supplement-3.xls")
+    book = xlrd.open_workbook(R / "NIHMS171208-supplement-3.xls")
     c, d, b = (book.sheet_by_name(f"Supplementary Table 2{x}") for x in "cdb")
     hdr = {re.sub(r"\s", "", c.cell_value(2, j)): j for j in range(1, c.ncols)}
     rows_c = {str(c.cell_value(i, 0)).replace("\xa0", " ").strip(): i for i in range(3, c.nrows)}
@@ -104,7 +116,7 @@ def main():
                     for s in od.index for r in m.columns if inh.loc[s, r] and corr.loc[s, r] >= 0])
 
     # Supp. Table 3a: receptor kurtosis (diluent-subtracted tuning curves over 110 odourants)
-    txt = subprocess.run(["pdftotext", "-layout", str(HERE / "NIHMS171208-supplement-2.pdf"), "-"],
+    txt = subprocess.run(["pdftotext", "-layout", str(R / "NIHMS171208-supplement-2.pdf"), "-"],
                          capture_output=True, check=True).stdout.decode()
     t3 = txt[re.search(r"^Supplementary Table 3\b", txt, flags=re.M).start():]
     kpaper = {g[0]: float(g[1]) for g in re.findall(r"^\s+(AgOr\d+)\s+(-?\d+\.\d+)", t3, flags=re.M)}
@@ -142,7 +154,7 @@ def main():
     check("unresolved stimuli listed", unres == ["paraffin oil"], unresolved=unres)
 
     rep = {"archive": "carey_2010", "n_checks": len(checks), "n_failed": sum(not c["pass"] for c in checks), "checks": checks}
-    (HERE / "qc_report.json").write_text(json.dumps(rep, indent=1, ensure_ascii=False) + "\n")
+    (B / "qc_report.json").write_text(json.dumps(rep, indent=1, ensure_ascii=False) + "\n")
     print(f"{rep['n_checks']} checks, {rep['n_failed']} failed")
     for c_ in checks:
         print(("PASS " if c_["pass"] else "FAIL ") + c_["check"])

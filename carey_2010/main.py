@@ -6,9 +6,17 @@ Anopheles gambiae. Nature 464:66-71. doi:10.1038/nature08834. PMC2833235 (NIH au
 
 The source files are not openly licensed, so they are NOT committed. This script downloads them
 from the PMC Open Access bucket (if absent), verifies their sha256, and builds the standard tables
-next to this file:
 
     molecules.csv, stimuli.csv, mixtures.csv, subjects.csv, physiology_1.csv
+
+in a build directory OUTSIDE the repository, so a run never leaves data files in the git tree.
+
+Usage
+    python main.py                 # raw files to $PYRFUME_BUILD_DIR/carey_2010/raw/, tables to
+                                   # $PYRFUME_BUILD_DIR/carey_2010/ (default ~/.cache/pyrfume-data)
+    python main.py --out DIR       # same, into DIR (raw files go to DIR/raw/)
+    python main.py --in-place      # committed-archive mode: raw files to ./raw/, tables to ./
+                                   # Refused while manifest.toml says license_class = "link_only".
 
 Inputs
 - NIHMS171208-supplement-3.xls: Supplementary Table 2a-d (50 AgOrs x 110 odourants + 3 diluents).
@@ -19,11 +27,14 @@ Inputs
 Deterministic; runs offline once the raw files and cids_cache.json are present. Requires pandas,
 xlrd and poppler-utils (pdftotext).
 """
+import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
+import tomllib
 import unicodedata
 import urllib.request
 from pathlib import Path
@@ -32,6 +43,8 @@ import pandas as pd
 import xlrd
 
 HERE = Path(__file__).resolve().parent
+ARCHIVE = HERE.name
+MANIFEST = HERE / "manifest.toml"
 CACHE = HERE / "cids_cache.json"
 CSV_KW = dict(lineterminator="\n", encoding="utf-8")
 
@@ -101,9 +114,10 @@ def sha256(path):
     return h.hexdigest()
 
 
-def fetch_raw():
+def fetch_raw(raw_dir):
+    raw_dir.mkdir(parents=True, exist_ok=True)
     for name, (digest, size) in RAW.items():
-        path = HERE / name
+        path = raw_dir / name
         if not path.exists():
             print(f"downloading {name}", file=sys.stderr)
             tmp = path.with_suffix(path.suffix + ".part")
@@ -135,9 +149,9 @@ def cas_ok(cas):
 # ---------------------------------------------------------------------------------------------
 # Supplementary Table 2 (xls)
 
-def read_table2():
+def read_table2(raw_dir):
     """Return (receptors, odourants, means, sems, symbols) from Supp. Table 2a-d."""
-    book = xlrd.open_workbook(HERE / XLS)
+    book = xlrd.open_workbook(raw_dir / XLS)
     sheets = {s.name: s for s in book.sheets()}
     a, b = sheets["Supplementary Table 2a"], sheets["Supplementary Table 2b"]
     c, d = sheets["Supplementary Table 2c"], sheets["Supplementary Table 2d"]
@@ -189,15 +203,15 @@ def read_table2():
 T1_ROW = re.compile(r"^(\S.*?)\s+(\d{2,7}-\d{2}-\d{1,2})(\*?)\s+([a-z]+)\b(.*)$")
 
 
-def pdf_text():
-    out = subprocess.run(["pdftotext", "-layout", str(HERE / PDF), "-"], check=True,
+def pdf_text(raw_dir):
+    out = subprocess.run(["pdftotext", "-layout", str(raw_dir / PDF), "-"], check=True,
                          capture_output=True).stdout.decode("utf-8")
     return out.split("\f")
 
 
-def read_table1():
+def read_table1(raw_dir):
     """Return {name: dict(CAS, chemical_class, flags...)} for the 110 odourants of Supp. Table 1."""
-    pages = pdf_text()
+    pages = pdf_text(raw_dir)
     start = [i for i, p in enumerate(pages) if p.startswith("Supplementary Table 1\n")]
     assert len(start) == 1, start
     # the table spans this page and the next; the next page repeats three rows of the first
@@ -257,10 +271,34 @@ def stimuli_table(stim_names, t1):
     return rows
 
 
-def main():
-    fetch_raw()
-    receptors, stim_names, means, sems, symbols = read_table2()
-    t1 = read_table1()
+def build_dir(argv=None):
+    """Resolve the build directory (castro_2026 convention): outside the repo unless --in-place."""
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--out", type=Path, help="build directory (default $PYRFUME_BUILD_DIR/%s)" % ARCHIVE)
+    g.add_argument("--in-place", action="store_true",
+                   help="write raw/ and the tables into the archive directory (committed-archive mode)")
+    a = ap.parse_args(argv)
+    if a.in_place:
+        with open(MANIFEST, "rb") as fh:
+            cls = tomllib.load(fh)["source"]["license_class"]
+        if cls == "link_only":
+            raise SystemExit("manifest.toml says license_class = 'link_only': the data may not be "
+                             "committed, so --in-place is refused.")
+        return HERE
+    default = Path(os.environ.get("PYRFUME_BUILD_DIR", Path.home() / ".cache" / "pyrfume-data"))
+    out = (a.out or default / ARCHIVE).expanduser().resolve()
+    if out == HERE:
+        raise SystemExit("use --in-place to write into the archive directory")
+    return out
+
+
+def main(argv=None):
+    out = build_dir(argv)
+    raw_dir = out / "raw"
+    fetch_raw(raw_dir)
+    receptors, stim_names, means, sems, symbols = read_table2(raw_dir)
+    t1 = read_table1(raw_dir)
     cache = load_cache()
     look, props = cache["lookups"], cache["properties"]
 
@@ -347,11 +385,13 @@ def main():
 
     # No accession column: the paper gives no sequence accessions or gene IDs, and a fully empty column
     # is not allowed (STANDARDS §8). Mapping AgOr names to VectorBase IDs would need a source table.
-    molecules.to_csv(HERE / "molecules.csv", **CSV_KW)
-    stimuli.to_csv(HERE / "stimuli.csv", **CSV_KW)
-    mixtures.to_csv(HERE / "mixtures.csv", **CSV_KW)
-    subjects.to_csv(HERE / "subjects.csv", **CSV_KW)
-    physiology.to_csv(HERE / "physiology_1.csv", **CSV_KW)
+    molecules.to_csv(out / "molecules.csv", **CSV_KW)
+    stimuli.to_csv(out / "stimuli.csv", **CSV_KW)
+    mixtures.to_csv(out / "mixtures.csv", **CSV_KW)
+    subjects.to_csv(out / "subjects.csv", **CSV_KW)
+    physiology.to_csv(out / "physiology_1.csv", **CSV_KW)
+    print(f"{out}: {len(stimuli)} stimuli, {len(molecules)} molecules, {len(subjects)} subjects, "
+          f"{len(physiology)} physiology_1 rows", file=sys.stderr)
 
 
 if __name__ == "__main__":
