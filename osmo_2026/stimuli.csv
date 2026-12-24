@@ -1,0 +1,637 @@
+Stimulus,name,stimulus_type,grand_family,grand_family_color_hex,source_list,source_order
+gf_animalic,Animalic,grand_family,Animalic,#a62a23,GRAND_FAMILIES,1
+gf_citrus,Citrus,grand_family,Citrus,#ffdb5a,GRAND_FAMILIES,2
+gf_floral,Floral,grand_family,Floral,#f5b9ef,GRAND_FAMILIES,3
+gf_fruity,Fruity,grand_family,Fruity,#fe5247,GRAND_FAMILIES,4
+gf_green,Green,grand_family,Green,#66b865,GRAND_FAMILIES,5
+gf_herbal,Herbal,grand_family,Herbal,#93e496,GRAND_FAMILIES,6
+gf_industrial,Industrial,grand_family,Industrial,#6f819e,GRAND_FAMILIES,7
+gf_mineral,Mineral,grand_family,Mineral,#7fe8db,GRAND_FAMILIES,8
+gf_soulful,Soulful,grand_family,Soulful,#fea451,GRAND_FAMILIES,9
+gf_sweet_balsamic,Sweet/Balsamic,grand_family,Sweet/Balsamic,#9174e1,GRAND_FAMILIES,10
+gf_woody,Woody,grand_family,Woody,#ae7b56,GRAND_FAMILIES,11
+sf_aldehydic,Aldehydic,subfamily,Mineral,#7fe8db,SUBFAMILIES,1
+sf_animalic_others,Animalic Others,subfamily,Animalic,#a62a23,SUBFAMILIES,2
+sf_anisic,Anisic,subfamily,Herbal,#93e496,SUBFAMILIES,3
+sf_appley_peary,Appley/Peary,subfamily,Fruity,#fe5247,SUBFAMILIES,4
+sf_balsamic,Balsamic,subfamily,Sweet/Balsamic,#9174e1,SUBFAMILIES,5
+sf_barny_fecal,Barny/Fecal,subfamily,Animalic,#a62a23,SUBFAMILIES,6
+sf_berries,Berries,subfamily,Fruity,#fe5247,SUBFAMILIES,7
+sf_cassis,Cassis,subfamily,Fruity,#fe5247,SUBFAMILIES,8
+sf_cedarwoody,Cedarwoody,subfamily,Woody,#ae7b56,SUBFAMILIES,9
+sf_chemical_solventy,Chemical/Solventy,subfamily,Industrial,#6f819e,SUBFAMILIES,10
+sf_cherry_almondy,Cherry/Almondy,subfamily,Fruity,#fe5247,SUBFAMILIES,11
+sf_citrus_cologne,Citrus Cologne,subfamily,Citrus,#ffdb5a,SUBFAMILIES,12
+sf_citrus_others,Citrus Others,subfamily,Citrus,#ffdb5a,SUBFAMILIES,13
+sf_coumarinic,Coumarinic,subfamily,Sweet/Balsamic,#9174e1,SUBFAMILIES,14
+sf_cucumbery_violet_leaf,Cucumbery/Violet Leaf,subfamily,Green,#66b865,SUBFAMILIES,15
+sf_driftwoody,Driftwoody,subfamily,Woody,#ae7b56,SUBFAMILIES,16
+sf_earthy,Earthy,subfamily,Woody,#ae7b56,SUBFAMILIES,17
+sf_floral_others,Floral Others,subfamily,Floral,#f5b9ef,SUBFAMILIES,18
+sf_fruity_others,Fruity Others,subfamily,Fruity,#fe5247,SUBFAMILIES,19
+sf_gourmand,Gourmand,subfamily,Sweet/Balsamic,#9174e1,SUBFAMILIES,20
+sf_grapefruity,Grapefruity,subfamily,Citrus,#ffdb5a,SUBFAMILIES,21
+sf_grassy,Grassy,subfamily,Green,#66b865,SUBFAMILIES,22
+sf_greasy,Greasy,subfamily,Soulful,#fea451,SUBFAMILIES,23
+sf_green_others,Green Others,subfamily,Green,#66b865,SUBFAMILIES,24
+sf_green_pineappley,Green Pineappley,subfamily,Green,#66b865,SUBFAMILIES,25
+sf_green_stemmy,Green Stemmy,subfamily,Green,#66b865,SUBFAMILIES,26
+sf_hairy,Hairy,subfamily,Animalic,#a62a23,SUBFAMILIES,27
+sf_herbal_others,Herbal Others,subfamily,Herbal,#93e496,SUBFAMILIES,28
+sf_industrial_mechanical_others,Industrial/Mechanical Others,subfamily,Industrial,#6f819e,SUBFAMILIES,29
+sf_lactonic,Lactonic,subfamily,Sweet/Balsamic,#9174e1,SUBFAMILIES,30
+sf_lavendery,Lavendery,subfamily,Herbal,#93e496,SUBFAMILIES,31
+sf_leathery,Leathery,subfamily,Animalic,#a62a23,SUBFAMILIES,32
+sf_lemony_limey,Lemony/Limey,subfamily,Citrus,#ffdb5a,SUBFAMILIES,33
+sf_liquor_like,Liquor-like,subfamily,Woody,#ae7b56,SUBFAMILIES,34
+sf_marine,Marine,subfamily,Mineral,#7fe8db,SUBFAMILIES,35
+sf_metallic,Metallic,subfamily,Mineral,#7fe8db,SUBFAMILIES,36
+sf_mimosic,Mimosic,subfamily,Floral,#f5b9ef,SUBFAMILIES,37
+sf_mineral_others,Mineral Others,subfamily,Mineral,#7fe8db,SUBFAMILIES,38
+sf_minty,Minty,subfamily,Herbal,#93e496,SUBFAMILIES,39
+sf_muguet,Muguet,subfamily,Floral,#f5b9ef,SUBFAMILIES,40
+sf_musky,Musky,subfamily,Animalic,#a62a23,SUBFAMILIES,41
+sf_nutty,Nutty,subfamily,Woody,#ae7b56,SUBFAMILIES,42
+sf_orange_mandarin,Orange/Mandarin,subfamily,Citrus,#ffdb5a,SUBFAMILIES,43
+sf_oudy,Oudy,subfamily,Woody,#ae7b56,SUBFAMILIES,44
+sf_ozonic_electric,Ozonic/Electric,subfamily,Mineral,#7fe8db,SUBFAMILIES,45
+sf_peachy,Peachy,subfamily,Fruity,#fe5247,SUBFAMILIES,46
+sf_powdery,Powdery,subfamily,Sweet/Balsamic,#9174e1,SUBFAMILIES,47
+sf_resinous_piney,Resinous/Piney,subfamily,Woody,#ae7b56,SUBFAMILIES,48
+sf_roasted,Roasted,subfamily,Woody,#ae7b56,SUBFAMILIES,49
+sf_rosy,Rosy,subfamily,Floral,#f5b9ef,SUBFAMILIES,50
+sf_sandalwoody,Sandalwoody,subfamily,Woody,#ae7b56,SUBFAMILIES,51
+sf_skin_like,Skin-like,subfamily,Animalic,#a62a23,SUBFAMILIES,52
+sf_smoldering,Smoldering,subfamily,Woody,#ae7b56,SUBFAMILIES,53
+sf_soulful_others,Soulful Others,subfamily,Soulful,#fea451,SUBFAMILIES,54
+sf_spicy,Spicy,subfamily,Woody,#ae7b56,SUBFAMILIES,55
+sf_starchy,Starchy,subfamily,Soulful,#fea451,SUBFAMILIES,56
+sf_sulfury,Sulfury,subfamily,Mineral,#7fe8db,SUBFAMILIES,57
+sf_tropical,Tropical,subfamily,Fruity,#fe5247,SUBFAMILIES,58
+sf_violetty_orris,Violetty/Orris,subfamily,Floral,#f5b9ef,SUBFAMILIES,59
+sf_wet,Wet,subfamily,Mineral,#7fe8db,SUBFAMILIES,60
+sf_white_floral,White Floral,subfamily,Floral,#f5b9ef,SUBFAMILIES,61
+sf_woody_others,Woody Others,subfamily,Woody,#ae7b56,SUBFAMILIES,62
+sf_yeasty_fermented,Yeasty/Fermented,subfamily,Fruity,#fe5247,SUBFAMILIES,63
+de_acidic_sour,Acidic/Sour,descriptor,,,DESCRIPTORS,1
+de_alliaceous,Alliaceous,descriptor,,,DESCRIPTORS,2
+de_almondy,Almondy,descriptor,,,DESCRIPTORS,3
+de_ambery_sweet,Ambery Sweet,descriptor,,,DESCRIPTORS,4
+de_appley,Appley,descriptor,,,DESCRIPTORS,5
+de_apricotty,Apricotty,descriptor,,,DESCRIPTORS,6
+de_artichoky,Artichoky,descriptor,,,DESCRIPTORS,7
+de_baby_like,Baby-like,descriptor,,,DESCRIPTORS,8
+de_baked_pastry_like,Baked Pastry-like,descriptor,,,DESCRIPTORS,9
+de_banana_like,Banana-like,descriptor,,,DESCRIPTORS,10
+de_basilic_oreganic,Basilic/Oreganic,descriptor,,,DESCRIPTORS,11
+de_bergamotty,Bergamotty,descriptor,,,DESCRIPTORS,12
+de_bittery,Bittery,descriptor,,,DESCRIPTORS,13
+de_bland_dull,Bland/Dull,descriptor,,,DESCRIPTORS,14
+de_bready,Bready,descriptor,,,DESCRIPTORS,15
+de_butterscotch_caramellic,Butterscotch/Caramellic,descriptor,,,DESCRIPTORS,16
+de_buttery,Buttery,descriptor,,,DESCRIPTORS,17
+de_butyric,Butyric,descriptor,,,DESCRIPTORS,18
+de_camphoraceous,Camphoraceous,descriptor,,,DESCRIPTORS,19
+de_carnation_lily_like,Carnation/Lily-like,descriptor,,,DESCRIPTORS,20
+de_celeric,Celeric,descriptor,,,DESCRIPTORS,21
+de_cheesy,Cheesy,descriptor,,,DESCRIPTORS,22
+de_cherry_like,Cherry-like,descriptor,,,DESCRIPTORS,23
+de_chlorinated_swimming_pool,Chlorinated/Swimming Pool,descriptor,,,DESCRIPTORS,24
+de_chocolaty,Chocolaty,descriptor,,,DESCRIPTORS,25
+de_chypriesque,Chypriesque,descriptor,,,DESCRIPTORS,26
+de_cinnamic,Cinnamic,descriptor,,,DESCRIPTORS,27
+de_civetty,Civetty,descriptor,,,DESCRIPTORS,28
+de_clovy,Clovy,descriptor,,,DESCRIPTORS,29
+de_coconutty,Coconutty,descriptor,,,DESCRIPTORS,30
+de_coffee_like,Coffee-like,descriptor,,,DESCRIPTORS,31
+de_cranberric,Cranberric,descriptor,,,DESCRIPTORS,32
+de_creamy,Creamy,descriptor,,,DESCRIPTORS,33
+de_cucumbery,Cucumbery,descriptor,,,DESCRIPTORS,34
+de_cuminic,Cuminic,descriptor,,,DESCRIPTORS,35
+de_curry_like,Curry-like,descriptor,,,DESCRIPTORS,36
+de_doughy,Doughy,descriptor,,,DESCRIPTORS,37
+de_dried_fruity,Dried Fruity,descriptor,,,DESCRIPTORS,38
+de_eggy,Eggy,descriptor,,,DESCRIPTORS,39
+de_electric,Electric,descriptor,,,DESCRIPTORS,40
+de_figgy_tomato_leaf,Figgy/Tomato Leaf,descriptor,,,DESCRIPTORS,41
+de_fishy_sea_creatures,Fishy/Sea Creatures,descriptor,,,DESCRIPTORS,42
+de_foliaged,Foliaged,descriptor,,,DESCRIPTORS,43
+de_fougery,Fougery,descriptor,,,DESCRIPTORS,44
+de_frankincensy,Frankincensy,descriptor,,,DESCRIPTORS,45
+de_fuel_like,Fuel-like,descriptor,,,DESCRIPTORS,46
+de_gassy,Gassy,descriptor,,,DESCRIPTORS,47
+de_gingery,Gingery,descriptor,,,DESCRIPTORS,48
+de_grapy,Grapy,descriptor,,,DESCRIPTORS,49
+de_green_pea_green_beany,Green Pea/Green Beany,descriptor,,,DESCRIPTORS,50
+de_green_spinachy,Green Spinachy,descriptor,,,DESCRIPTORS,51
+de_hammy,Hammy,descriptor,,,DESCRIPTORS,52
+de_hay_tobacco_like,Hay/Tobacco-like,descriptor,,,DESCRIPTORS,53
+de_honey_like,Honey-like,descriptor,,,DESCRIPTORS,54
+de_horsey,Horsey,descriptor,,,DESCRIPTORS,55
+de_hyacinthy,Hyacinthy,descriptor,,,DESCRIPTORS,56
+de_immortellic,Immortellic,descriptor,,,DESCRIPTORS,57
+de_incense_stick_like,Incense Stick-like,descriptor,,,DESCRIPTORS,58
+de_inky,Inky,descriptor,,,DESCRIPTORS,59
+de_jammy,Jammy,descriptor,,,DESCRIPTORS,60
+de_jasminy,Jasminy,descriptor,,,DESCRIPTORS,61
+de_kashmiry_wooly,Kashmiry/Wooly,descriptor,,,DESCRIPTORS,62
+de_labdanumy,Labdanumy,descriptor,,,DESCRIPTORS,63
+de_lemongrassy,Lemongrassy,descriptor,,,DESCRIPTORS,64
+de_lemony,Lemony,descriptor,,,DESCRIPTORS,65
+de_limey,Limey,descriptor,,,DESCRIPTORS,66
+de_lipsticky,Lipsticky,descriptor,,,DESCRIPTORS,67
+de_malty,Malty,descriptor,,,DESCRIPTORS,68
+de_mandariny,Mandariny,descriptor,,,DESCRIPTORS,69
+de_mango_like,Mango-like,descriptor,,,DESCRIPTORS,70
+de_maply,Maply,descriptor,,,DESCRIPTORS,71
+de_meaty,Meaty,descriptor,,,DESCRIPTORS,72
+de_medicinal,Medicinal,descriptor,,,DESCRIPTORS,73
+de_melony,Melony,descriptor,,,DESCRIPTORS,74
+de_methylic,Methylic,descriptor,,,DESCRIPTORS,75
+de_milky,Milky,descriptor,,,DESCRIPTORS,76
+de_mossy,Mossy,descriptor,,,DESCRIPTORS,77
+de_mukhalaty,Mukhalaty,descriptor,,,DESCRIPTORS,78
+de_mushroomy,Mushroomy,descriptor,,,DESCRIPTORS,79
+de_musty,Musty,descriptor,,,DESCRIPTORS,80
+de_nutmeggy,Nutmeggy,descriptor,,,DESCRIPTORS,81
+de_oaky,Oaky,descriptor,,,DESCRIPTORS,82
+de_orange_blossomy,Orange-Blossomy,descriptor,,,DESCRIPTORS,83
+de_orangey,Orangey,descriptor,,,DESCRIPTORS,84
+de_orrisy,Orrisy,descriptor,,,DESCRIPTORS,85
+de_overripe,Overripe,descriptor,,,DESCRIPTORS,86
+de_ozonic,Ozonic,descriptor,,,DESCRIPTORS,87
+de_papery,Papery,descriptor,,,DESCRIPTORS,88
+de_patchouliesque,Patchouliesque,descriptor,,,DESCRIPTORS,89
+de_peanutty,Peanutty,descriptor,,,DESCRIPTORS,90
+de_peary,Peary,descriptor,,,DESCRIPTORS,91
+de_peonic,Peonic,descriptor,,,DESCRIPTORS,92
+de_peppery,Peppery,descriptor,,,DESCRIPTORS,93
+de_perfumey,Perfumey,descriptor,,,DESCRIPTORS,94
+de_pineappley,Pineappley,descriptor,,,DESCRIPTORS,95
+de_piney,Piney,descriptor,,,DESCRIPTORS,96
+de_plastery_dusty,Plastery/Dusty,descriptor,,,DESCRIPTORS,97
+de_plummy,Plummy,descriptor,,,DESCRIPTORS,98
+de_popcorny,Popcorny,descriptor,,,DESCRIPTORS,99
+de_pyrazinic,Pyrazinic,descriptor,,,DESCRIPTORS,100
+de_raspberric,Raspberric,descriptor,,,DESCRIPTORS,101
+de_resinous,Resinous,descriptor,,,DESCRIPTORS,102
+de_rhubarby,Rhubarby,descriptor,,,DESCRIPTORS,103
+de_ricey,Ricey,descriptor,,,DESCRIPTORS,104
+de_rooty,Rooty,descriptor,,,DESCRIPTORS,105
+de_rotten,Rotten,descriptor,,,DESCRIPTORS,106
+de_rubbery_olivy,Rubbery/Olivy,descriptor,,,DESCRIPTORS,107
+de_saffrony,Saffrony,descriptor,,,DESCRIPTORS,108
+de_salty,Salty,descriptor,,,DESCRIPTORS,109
+de_seediesque,Seediesque,descriptor,,,DESCRIPTORS,110
+de_sesame_like,Sesame-like,descriptor,,,DESCRIPTORS,111
+de_shisoic,Shisoic,descriptor,,,DESCRIPTORS,112
+de_slimy,Slimy,descriptor,,,DESCRIPTORS,113
+de_smoky,Smoky,descriptor,,,DESCRIPTORS,114
+de_soapy,Soapy,descriptor,,,DESCRIPTORS,115
+de_sooty,Sooty,descriptor,,,DESCRIPTORS,116
+de_strawberric,Strawberric,descriptor,,,DESCRIPTORS,117
+de_sugary_brown,Sugary Brown,descriptor,,,DESCRIPTORS,118
+de_sugary_white,Sugary White,descriptor,,,DESCRIPTORS,119
+de_sweaty,Sweaty,descriptor,,,DESCRIPTORS,120
+de_tarmacky,Tarmacky,descriptor,,,DESCRIPTORS,121
+de_tea_like,Tea-like,descriptor,,,DESCRIPTORS,122
+de_thujony,Thujony,descriptor,,,DESCRIPTORS,123
+de_thymey,Thymey,descriptor,,,DESCRIPTORS,124
+de_toasted,Toasted,descriptor,,,DESCRIPTORS,125
+de_tomato_pulpy,Tomato Pulpy,descriptor,,,DESCRIPTORS,126
+de_tuberosy,Tuberosy,descriptor,,,DESCRIPTORS,127
+de_turpentiny,Turpentiny,descriptor,,,DESCRIPTORS,128
+de_tutti_fruity,Tutti Fruity,descriptor,,,DESCRIPTORS,129
+de_ureal,Ureal,descriptor,,,DESCRIPTORS,130
+de_vanillic,Vanillic,descriptor,,,DESCRIPTORS,131
+de_violet_leaf,Violet Leaf,descriptor,,,DESCRIPTORS,132
+de_violetty,Violetty,descriptor,,,DESCRIPTORS,133
+de_walnutty_hazelnutty,Walnutty/Hazelnutty,descriptor,,,DESCRIPTORS,134
+de_waxy,Waxy,descriptor,,,DESCRIPTORS,135
+de_weedy,Weedy,descriptor,,,DESCRIPTORS,136
+de_winey,Winey,descriptor,,,DESCRIPTORS,137
+de_yuzuy,Yuzuy,descriptor,,,DESCRIPTORS,138
+tx_cooling,Cooling,texture,,,TEXTURES,1
+tx_delicate,Delicate,texture,,,TEXTURES,2
+tx_dense_heavy_pesante,Dense/Heavy/Pesante,texture,,,TEXTURES,3
+tx_fatty,Fatty,texture,,,TEXTURES,4
+tx_fibery_textural,Fibery/Textural,texture,,,TEXTURES,5
+tx_fizzy,Fizzy,texture,,,TEXTURES,6
+tx_flat,Flat,texture,,,TEXTURES,7
+tx_fluffy_furry_fuzzy,Fluffy/Furry/Fuzzy,texture,,,TEXTURES,8
+tx_granular,Granular,texture,,,TEXTURES,9
+tx_hard_rough_spiky,Hard/Rough/Spiky,texture,,,TEXTURES,10
+tx_harsh,Harsh,texture,,,TEXTURES,11
+tx_heaty_hot,Heaty/Hot,texture,,,TEXTURES,12
+tx_hollow,Hollow,texture,,,TEXTURES,13
+tx_juicy_pulpy_fleshy,Juicy/Pulpy/Fleshy,texture,,,TEXTURES,14
+tx_lumpy,Lumpy,texture,,,TEXTURES,15
+tx_opaque,Opaque,texture,,,TEXTURES,16
+tx_polished_silky,Polished/Silky,texture,,,TEXTURES,17
+tx_round,Round,texture,,,TEXTURES,18
+tx_sandy,Sandy,texture,,,TEXTURES,19
+tx_scratchy,Scratchy,texture,,,TEXTURES,20
+tx_shiny_bright,Shiny/Bright,texture,,,TEXTURES,21
+tx_smooth,Smooth,texture,,,TEXTURES,22
+tx_soft_velvety,Soft/Velvety,texture,,,TEXTURES,23
+tx_steamy,Steamy,texture,,,TEXTURES,24
+tx_strong_pungent_sharp,Strong/Pungent/Sharp,texture,,,TEXTURES,25
+tx_tart,Tart,texture,,,TEXTURES,26
+tx_transparent_sheer,Transparent/Sheer,texture,,,TEXTURES,27
+se_bitter,Bitter,sensation,,,SENSATIONS,1
+se_clean,Clean,sensation,,,SENSATIONS,2
+se_cold_crisp_fresh,Cold/Crisp/Fresh,sensation,,,SENSATIONS,3
+se_dirty,Dirty,sensation,,,SENSATIONS,4
+se_dry,Dry,sensation,,,SENSATIONS,5
+se_energizing,Energizing,sensation,,,SENSATIONS,6
+se_fluo_neon,Fluo/Neon,sensation,,,SENSATIONS,7
+se_light,Light,sensation,,,SENSATIONS,8
+se_mild,Mild,sensation,,,SENSATIONS,9
+se_narcotic,Narcotic,sensation,,,SENSATIONS,10
+se_old_aged_mature,Old/Aged/Mature,sensation,,,SENSATIONS,11
+se_pastel,Pastel,sensation,,,SENSATIONS,12
+se_sweet,Sweet,sensation,,,SENSATIONS,13
+se_warm_rich,Warm/Rich,sensation,,,SENSATIONS,14
+se_zesty,Zesty,sensation,,,SENSATIONS,15
+obj_fecal,Fecal,object_smell,,,Examples,2
+obj_horsey,Horsey,object_smell,,,Examples,3
+obj_ambergris,Ambergris,object_smell,,,Examples,4
+obj_civetty,Civetty,object_smell,,,Examples,5
+obj_manure,Manure,object_smell,,,Examples,6
+obj_deer_musc,Deer Musc,object_smell,,,Examples,7
+obj_cashmeran_wool,Cashmeran Wool,object_smell,,,Examples,8
+obj_costus,Costus,object_smell,,,Examples,10
+obj_tonalid_galaxolide,"Tonalid, Galaxolide",object_smell,,,Examples,11
+obj_dog_wet,Dog (Wet),object_smell,,,Examples,12
+obj_ammonia,Ammonia,object_smell,,,Examples,13
+obj_urine,Urine,object_smell,,,Examples,14
+obj_game,Game,object_smell,,,Examples,15
+obj_leather,Leather,object_smell,,,Examples,16
+obj_labdanumy_and_ciste,Labdanumy (and Ciste),object_smell,,,Examples,17
+obj_castoreum,Castoreum,object_smell,,,Examples,18
+obj_bacon,Bacon,object_smell,,,Examples,19
+obj_cheese,Cheese,object_smell,,,Examples,20
+obj_garlic_onion,"Garlic, Onion",object_smell,,,Examples,21
+obj_egg_rotten,Egg (Rotten),object_smell,,,Examples,22
+obj_neroli,Neroli,object_smell,,,Examples,23
+obj_petitgrain,Petitgrain,object_smell,,,Examples,24
+obj_bergamotty,Bergamotty,object_smell,,,Examples,25
+obj_citronella,Citronella,object_smell,,,Examples,26
+obj_grapefruit,Grapefruit,object_smell,,,Examples,27
+obj_citral,Citral,object_smell,,,Examples,28
+obj_lemon,Lemon,object_smell,,,Examples,29
+obj_lime,Lime,object_smell,,,Examples,30
+obj_cola,Cola,object_smell,,,Examples,31
+obj_orange,Orange,object_smell,,,Examples,32
+obj_mandarin_tangerin,Mandarin Tangerin,object_smell,,,Examples,33
+obj_geranium,Geranium,object_smell,,,Examples,34
+obj_tangerine,Tangerine,object_smell,,,Examples,35
+obj_hawthorn,Hawthorn,object_smell,,,Examples,36
+obj_ink,Ink,object_smell,,,Examples,37
+obj_salicylates,Salicylates,object_smell,,,Examples,38
+obj_clover,Clover,object_smell,,,Examples,39
+obj_marigold,Marigold,object_smell,,,Examples,40
+obj_rosewood,Rosewood,object_smell,,,Examples,41
+obj_narcissus_absolute,Narcissus (Absolute),object_smell,,,Examples,42
+obj_indole,Indole,object_smell,,,Examples,43
+obj_cyclamen_aldehyde,Cyclamen Aldehyde,object_smell,,,Examples,44
+obj_freesia,Freesia,object_smell,,,Examples,45
+obj_lily_of_the_valley_muguet,Lily of the Valley=Muguet,object_smell,,,Examples,46
+obj_osmanthus,Osmanthus,object_smell,,,Examples,47
+obj_iris_blossom,Iris Blossom,object_smell,,,Examples,48
+obj_mimosa,Mimosa,object_smell,,,Examples,49
+obj_cherry_blossom_apple_blossom_almond_blossom_plum_blossom_waterlilies,"Cherry Blossom, Apple Blossom, Almond Blossom, Plum Blossom, Waterlilies",object_smell,,,Examples,50
+obj_frangipani,Frangipani,object_smell,,,Examples,51
+obj_magnolia,Magnolia,object_smell,,,Examples,52
+obj_carnation,Carnation,object_smell,,,Examples,53
+obj_casablanca_lily,Casablanca Lily,object_smell,,,Examples,54
+obj_hyacinth,Hyacinth,object_smell,,,Examples,57
+obj_lilac,Lilac,object_smell,,,Examples,58
+obj_linden_blossom,Linden Blossom,object_smell,,,Examples,59
+obj_lotus,Lotus,object_smell,,,Examples,60
+obj_peony,Peony,object_smell,,,Examples,61
+obj_roses,Roses,object_smell,,,Examples,62
+obj_cosmetic,Cosmetic,object_smell,,,Examples,63
+obj_candies_violet,Candies (Violet),object_smell,,,Examples,64
+obj_gardenia,Gardenia,object_smell,,,Examples,65
+obj_honeysuckle,Honeysuckle,object_smell,,,Examples,66
+obj_jasmine,Jasmine,object_smell,,,Examples,67
+obj_tiare,Tiare,object_smell,,,Examples,68
+obj_monoi,Monoi,object_smell,,,Examples,69
+obj_orange_flower,Orange Flower,object_smell,,,Examples,70
+obj_tuberose,Tuberose,object_smell,,,Examples,71
+obj_jasmine_sambac,Jasmine (Sambac),object_smell,,,Examples,72
+obj_ylang_ylang,Ylang Ylang,object_smell,,,Examples,73
+obj_osmo_4467,OSMO 4467,object_smell,,,Examples,74
+obj_osmo_780,OSMO 780,object_smell,,,Examples,75
+obj_chrysanthemum,Chrysanthemum,object_smell,,,Examples,76
+obj_chanel_no5,Chanel No5,object_smell,,,Examples,77
+obj_carrot_fresh,Carrot (Fresh),object_smell,,,Examples,78
+obj_apple,Apple,object_smell,,,Examples,79
+obj_apple_green,Apple (Green),object_smell,,,Examples,80
+obj_pear,Pear,object_smell,,,Examples,81
+obj_blackcurrant,Blackcurrant,object_smell,,,Examples,82
+obj_blackberry,Blackberry,object_smell,,,Examples,83
+obj_blueberry,Blueberry,object_smell,,,Examples,84
+obj_cranberry,Cranberry,object_smell,,,Examples,85
+obj_pommegranate,Pommegranate,object_smell,,,Examples,86
+obj_grape,Grape,object_smell,,,Examples,87
+obj_prune,Prune,object_smell,,,Examples,88
+obj_raspberry,Raspberry,object_smell,,,Examples,89
+obj_redcurrant,Redcurrant,object_smell,,,Examples,90
+obj_strawberry,Strawberry,object_smell,,,Examples,91
+obj_tomato_juice_pizza_sauce_umami,"Tomato Juice, Pizza Sauce, Umami",object_smell,,,Examples,92
+obj_cherry,Cherry,object_smell,,,Examples,93
+obj_lychee,Lychee,object_smell,,,Examples,94
+obj_date,Date,object_smell,,,Examples,95
+obj_fruit_candied,Fruit (Candied),object_smell,,,Examples,96
+obj_fig_dry,Fig (Dry),object_smell,,,Examples,97
+obj_jammy,Jammy,object_smell,,,Examples,98
+obj_rhubarb,Rhubarb,object_smell,,,Examples,99
+obj_beetroot,Beetroot,object_smell,,,Examples,100
+obj_coconut,Coconut,object_smell,,,Examples,101
+obj_cognac,Cognac,object_smell,,,Examples,102
+obj_davana,Davana,object_smell,,,Examples,103
+obj_liquor,Liquor,object_smell,,,Examples,104
+obj_apricot,Apricot,object_smell,,,Examples,106
+obj_nectarine,Nectarine,object_smell,,,Examples,107
+obj_peach,Peach,object_smell,,,Examples,108
+obj_plum,Plum,object_smell,,,Examples,109
+obj_banana_skin,Banana (Skin),object_smell,,,Examples,110
+obj_carrot_puree,Carrot Puree,object_smell,,,Examples,111
+obj_eggplant,Eggplant,object_smell,,,Examples,112
+obj_pumpkin_squash_zucchini,"Pumpkin, Squash, Zucchini",object_smell,,,Examples,113
+obj_boxwood,Boxwood,object_smell,,,Examples,115
+obj_sauvignon_blanc,Sauvignon Blanc,object_smell,,,Examples,116
+obj_skunk,Skunk,object_smell,,,Examples,117
+obj_cat_urine,Cat Urine,object_smell,,,Examples,118
+obj_durian,Durian,object_smell,,,Examples,119
+obj_fruit_punch,Fruit Punch,object_smell,,,Examples,120
+obj_guava,Guava,object_smell,,,Examples,121
+obj_mango,Mango,object_smell,,,Examples,122
+obj_papaya,Papaya,object_smell,,,Examples,123
+obj_passion_fruit,Passion Fruit,object_smell,,,Examples,124
+obj_pineapple,Pineapple,object_smell,,,Examples,125
+obj_cantaloupe,Cantaloupe,object_smell,,,Examples,126
+obj_honeydew,Honeydew,object_smell,,,Examples,127
+obj_kiwi,Kiwi,object_smell,,,Examples,128
+obj_starfruit,Starfruit,object_smell,,,Examples,129
+obj_watermelon,Watermelon,object_smell,,,Examples,130
+obj_beer,Beer,object_smell,,,Examples,131
+obj_brandy,Brandy,object_smell,,,Examples,132
+obj_fermented,Fermented,object_smell,,,Examples,133
+obj_wine_red,Wine (Red),object_smell,,,Examples,134
+obj_vinegar,Vinegar,object_smell,,,Examples,135
+obj_chili,Chili,object_smell,,,Examples,136
+obj_osmo_391b,OSMO 391B,object_smell,,,Examples,137
+obj_jackfruit,Jackfruit,object_smell,,,Examples,138
+obj_persimmon,Persimmon,object_smell,,,Examples,139
+obj_pina_colada,Pina Colada,object_smell,,,Examples,140
+obj_cherimoya,Cherimoya,object_smell,,,Examples,141
+obj_red_bull,Red Bull,object_smell,,,Examples,142
+obj_hexenyl_acetate_cis_3,Hexenyl Acetate cis-3,object_smell,,,Examples,143
+obj_olive_oil,Olive Oil,object_smell,,,Examples,144
+obj_cut_grass,Cut Grass,object_smell,,,Examples,145
+obj_garden,Garden,object_smell,,,Examples,146
+obj_shiso_leaf_shisoy,Shiso Leaf (Shisoy),object_smell,,,Examples,147
+obj_green_pea_bean,Green Pea/Bean,object_smell,,,Examples,148
+obj_artichoke,Artichoke,object_smell,,,Examples,149
+obj_asparagus,Asparagus,object_smell,,,Examples,150
+obj_pepper_green,Pepper (Green),object_smell,,,Examples,151
+obj_cabbage,Cabbage,object_smell,,,Examples,152
+obj_watercress,Watercress,object_smell,,,Examples,153
+obj_fig_leaf,Fig leaf,object_smell,,,Examples,154
+obj_galbanum,Galbanum,object_smell,,,Examples,155
+obj_galbanum_another_grade,Galbanum (another grade),object_smell,,,Examples,156
+obj_horseradish,Horseradish,object_smell,,,Examples,157
+obj_parsley,Parsley,object_smell,,,Examples,158
+obj_green_tea,Green Tea,object_smell,,,Examples,159
+obj_vegetable,Vegetable,object_smell,,,Examples,160
+obj_weed,Weed,object_smell,,,Examples,161
+obj_tomato_leaf,Tomato Leaf,object_smell,,,Examples,162
+obj_fir_tree_coniferous,Fir Tree (Coniferous),object_smell,,,Examples,163
+obj_potato_raw,Potato (Raw),object_smell,,,Examples,164
+obj_celery,Celery,object_smell,,,Examples,165
+obj_leaf_violet,Leaf (Violet),object_smell,,,Examples,167
+obj_cucumber,Cucumber,object_smell,,,Examples,168
+obj_lettuce,Lettuce,object_smell,,,Examples,169
+obj_pond,Pond,object_smell,,,Examples,170
+obj_margarita,Margarita,object_smell,,,Examples,171
+obj_turnip_cooked,Turnip (Cooked),object_smell,,,Examples,172
+obj_cilantro,Cilantro,object_smell,,,Examples,173
+obj_labdanum,Labdanum,object_smell,,,Examples,174
+obj_turpentine,Turpentine,object_smell,,,Examples,175
+obj_turpentine_terpenes,Turpentine/Terpenes,object_smell,,,Examples,176
+obj_sage_clary,Sage (Clary),object_smell,,,Examples,177
+obj_hay,Hay,object_smell,,,Examples,178
+obj_fougery,Fougery,object_smell,,,Examples,179
+obj_marjoram_oregano,"Marjoram, Oregano",object_smell,,,Examples,180
+obj_armoise_artemisia_wormwood,Armoise/Artemisia/Wormwood,object_smell,,,Examples,181
+obj_chamomille_blue,Chamomille (Blue),object_smell,,,Examples,182
+obj_chamomile_oil,Chamomile (Oil),object_smell,,,Examples,183
+obj_tagette,Tagette,object_smell,,,Examples,184
+obj_sage_dalmatian_sage_white,"Sage (Dalmatian), Sage (White)",object_smell,,,Examples,185
+obj_camphor_tiger_balm,"Camphor, Tiger Balm",object_smell,,,Examples,186
+obj_eucalyptus_oil,Eucalyptus (Oil),object_smell,,,Examples,187
+obj_methyl_salicylate_methylic,Methyl Salicylate (Methylic),object_smell,,,Examples,188
+obj_cleaning_products,Cleaning Products,object_smell,,,Examples,189
+obj_thyme,Thyme,object_smell,,,Examples,190
+obj_lavandin,Lavandin,object_smell,,,Examples,191
+obj_lavender,Lavender,object_smell,,,Examples,192
+obj_lemongrass,Lemongrass,object_smell,,,Examples,193
+obj_verbena,Verbena,object_smell,,,Examples,194
+obj_menthol,Menthol,object_smell,,,Examples,195
+obj_spearmint,Spearmint,object_smell,,,Examples,196
+obj_rosemary,Rosemary,object_smell,,,Examples,197
+obj_laurel,Laurel,object_smell,,,Examples,198
+obj_basil,Basil,object_smell,,,Examples,199
+obj_chervil,Chervil,object_smell,,,Examples,200
+obj_dill,Dill,object_smell,,,Examples,201
+obj_fennel,Fennel,object_smell,,,Examples,202
+obj_tarragon,Tarragon,object_smell,,,Examples,203
+obj_peppermint,Peppermint,object_smell,,,Examples,204
+obj_wintergreen,Wintergreen,object_smell,,,Examples,205
+obj_caraway,Caraway,object_smell,,,Examples,206
+obj_curry_masala,Curry Masala,object_smell,,,Examples,207
+obj_nutmeg,Nutmeg,object_smell,,,Examples,208
+obj_pepper_pink,Pepper (Pink),object_smell,,,Examples,209
+obj_pepper_black,Pepper (Black),object_smell,,,Examples,210
+obj_mustard,Mustard,object_smell,,,Examples,211
+obj_chives_scallions_leek,"Chives, Scallions, Leek",object_smell,,,Examples,212
+obj_anethole,Anethole,object_smell,,,Examples,214
+obj_immortelle,Immortelle,object_smell,,,Examples,215
+obj_floor_cleaner,Floor Cleaner,object_smell,,,Examples,216
+obj_plastic,Plastic,object_smell,,,Examples,217
+obj_glue,Glue,object_smell,,,Examples,218
+obj_diesel,Diesel,object_smell,,,Examples,219
+obj_ether_medical,Ether (Medical),object_smell,,,Examples,220
+obj_ketones,Ketones,object_smell,,,Examples,221
+obj_paint_thinner,Paint Thinner,object_smell,,,Examples,222
+obj_rubber_synthetic,Rubber (Synthetic),object_smell,,,Examples,223
+obj_cold_wax,Cold Wax,object_smell,,,Examples,224
+obj_bleach_chlorine,Bleach (Chlorine),object_smell,,,Examples,225
+obj_sulfur,Sulfur,object_smell,,,Examples,226
+obj_wax_hot,Wax (Hot),object_smell,,,Examples,227
+obj_terpentine_terpenes,Terpentine/Terpenes,object_smell,,,Examples,228
+obj_mercaptans_tert_butyl_mercaptan_tbm,"Mercaptans, Tert-Butyl Mercaptan (TBM)",object_smell,,,Examples,229
+obj_rubber_burnt,Rubber (Burnt),object_smell,,,Examples,230
+obj_low_tide,Low Tide,object_smell,,,Examples,231
+obj_dragonfruit,Dragonfruit,object_smell,,,Examples,232
+obj_licorice_black,Licorice (Black),object_smell,,,Examples,233
+obj_anis_seeds,Anis Seeds,object_smell,,,Examples,234
+obj_clean_soap,Clean Soap,object_smell,,,Examples,235
+obj_fresh_air,Fresh Air,object_smell,,,Examples,236
+obj_nitriles,Nitriles,object_smell,,,Examples,237
+obj_algae_seaweed_iodine,"Algae, Seaweed, Iodine",object_smell,,,Examples,238
+obj_shrimp,Shrimp,object_smell,,,Examples,239
+obj_fish_low_tide,"Fish, Low Tide",object_smell,,,Examples,240
+obj_seabreeze,Seabreeze,object_smell,,,Examples,241
+obj_salty,Salty,object_smell,,,Examples,242
+obj_ozone,Ozone,object_smell,,,Examples,243
+obj_metal_hot,Metal (Hot),object_smell,,,Examples,244
+obj_blood,Blood,object_smell,,,Examples,245
+obj_metal_cold,Metal (Cold),object_smell,,,Examples,246
+obj_pond_snail,Pond Snail,object_smell,,,Examples,247
+obj_water,Water,object_smell,,,Examples,248
+obj_rain,Rain,object_smell,,,Examples,249
+obj_seashells,Seashells,object_smell,,,Examples,250
+obj_beef_raw_red_meat_raw,"Beef (Raw), Red Meat (Raw)",object_smell,,,Examples,251
+obj_frog,Frog,object_smell,,,Examples,252
+obj_pharmacy_eu,Pharmacy (EU),object_smell,,,Examples,253
+obj_vodka,Vodka,object_smell,,,Examples,254
+obj_garlic,Garlic,object_smell,,,Examples,255
+obj_tequila,Tequila,object_smell,,,Examples,256
+obj_avocado,Avocado,object_smell,,,Examples,257
+obj_chicken_soup,Chicken Soup,object_smell,,,Examples,258
+obj_fat,Fat,object_smell,,,Examples,259
+obj_ham_cooked,Ham (Cooked),object_smell,,,Examples,260
+obj_meat_roasted,Meat (Roasted),object_smell,,,Examples,261
+obj_beef_boiled,Beef (Boiled),object_smell,,,Examples,262
+obj_ham_smoked,Ham (Smoked),object_smell,,,Examples,263
+obj_bread,Bread,object_smell,,,Examples,264
+obj_corn,Corn,object_smell,,,Examples,265
+obj_popcorn,Popcorn,object_smell,,,Examples,266
+obj_cereals,Cereals,object_smell,,,Examples,267
+obj_potato_cooked,Potato (Cooked),object_smell,,,Examples,268
+obj_potato_sweet,Potato (Sweet),object_smell,,,Examples,269
+obj_rice_white,Rice (White),object_smell,,,Examples,270
+obj_dough_raw_potato,Dough (Raw Potato),object_smell,,,Examples,271
+obj_malt,Malt,object_smell,,,Examples,272
+obj_pretzel,Pretzel,object_smell,,,Examples,273
+obj_quinoa,Quinoa,object_smell,,,Examples,274
+obj_yarn,Yarn,object_smell,,,Examples,275
+obj_butter_rancid,Butter (Rancid),object_smell,,,Examples,276
+obj_rice_pasta,"Rice, Pasta",object_smell,,,Examples,277
+obj_almond_milk,Almond Milk,object_smell,,,Examples,278
+obj_tonalid_galaxolide_2,Tonalid/Galaxolide,object_smell,,,Examples,279
+obj_myrrh,Myrrh,object_smell,,,Examples,280
+obj_benzoin,Benzoin,object_smell,,,Examples,281
+obj_bourbon_vanilla,Bourbon (Vanilla),object_smell,,,Examples,282
+obj_elemi,Elemi,object_smell,,,Examples,283
+obj_opoponax,Opoponax,object_smell,,,Examples,285
+obj_balsam_peru,Balsam (Peru),object_smell,,,Examples,286
+obj_styrax,Styrax,object_smell,,,Examples,287
+obj_marzipan,Marzipan,object_smell,,,Examples,288
+obj_tobacco_box,Tobacco Box,object_smell,,,Examples,289
+obj_tonka,Tonka,object_smell,,,Examples,290
+obj_bakery,Bakery,object_smell,,,Examples,291
+obj_osmo_216,OSMO 216,object_smell,,,Examples,292
+obj_toffee,Toffee,object_smell,,,Examples,293
+obj_sugar_burnt,Sugar (Burnt),object_smell,,,Examples,295
+obj_butterscotch_caramel,Butterscotch/Caramel,object_smell,,,Examples,296
+obj_maple_syrup_maple_syrup_glaze,"Maple Syrup, Maple Syrup Glaze",object_smell,,,Examples,297
+obj_cocoa_powder_hot_chocolate,"Cocoa Powder, Hot Chocolate",object_smell,,,Examples,298
+obj_vanilla_beans_black,Vanilla Beans (Black),object_smell,,,Examples,300
+obj_macaron,Macaron,object_smell,,,Examples,301
+obj_vanillin,Vanillin,object_smell,,,Examples,302
+obj_brown_sugar,Brown Sugar,object_smell,,,Examples,303
+obj_cream,Cream,object_smell,,,Examples,304
+obj_butter,Butter,object_smell,,,Examples,306
+obj_yogurt,Yogurt,object_smell,,,Examples,307
+obj_coconut_milk,Coconut Milk,object_smell,,,Examples,309
+obj_milk,Milk,object_smell,,,Examples,310
+obj_whisky,Whisky,object_smell,,,Examples,311
+obj_rum_dark,Rum (Dark),object_smell,,,Examples,312
+obj_praline,Praline,object_smell,,,Examples,313
+obj_heliotrop_flower,Heliotrop Flower,object_smell,,,Examples,314
+obj_coumarin,Coumarin,object_smell,,,Examples,315
+obj_marshmallow,Marshmallow,object_smell,,,Examples,316
+obj_muscenone,Muscenone,object_smell,,,Examples,317
+obj_musk_nitro,Musk (Nitro),object_smell,,,Examples,318
+obj_baby_powder,Baby Powder,object_smell,,,Examples,319
+obj_eggnog,Eggnog,object_smell,,,Examples,321
+obj_macademia,Macademia,object_smell,,,Examples,322
+obj_orris_iris_root,Orris (Iris Root),object_smell,,,Examples,323
+obj_tea_black,Tea (Black),object_smell,,,Examples,324
+obj_smoked,Smoked,object_smell,,,Examples,325
+obj_frankincense,Frankincense,object_smell,,,Examples,326
+obj_turmeric,Turmeric,object_smell,,,Examples,327
+obj_cardamom,Cardamom,object_smell,,,Examples,328
+obj_ginger,Ginger,object_smell,,,Examples,329
+obj_bay,Bay,object_smell,,,Examples,330
+obj_saffron,Saffron,object_smell,,,Examples,331
+obj_cinnamon_ceylon_sri_lanka,Cinnamon (Ceylon/Sri Lanka),object_smell,,,Examples,332
+obj_cinnamon_cassia_usa_china,Cinnamon (Cassia/USA/China),object_smell,,,Examples,333
+obj_clove,Clove,object_smell,,,Examples,334
+obj_cumin,Cumin,object_smell,,,Examples,335
+obj_eugenol,Eugenol,object_smell,,,Examples,336
+obj_osmo_728,OSMO 728,object_smell,,,Examples,337
+obj_licorice_root,Licorice (Root),object_smell,,,Examples,338
+obj_cedar,Cedar,object_smell,,,Examples,339
+obj_straw,Straw,object_smell,,,Examples,340
+obj_wood_soft_ambroxan,"Wood (Soft), Ambroxan",object_smell,,,Examples,341
+obj_chypriesque_chypre,Chypriesque (Chypre),object_smell,,,Examples,342
+obj_dirt,Dirt,object_smell,,,Examples,343
+obj_ginseng,Ginseng,object_smell,,,Examples,344
+obj_mildew_mold,"Mildew, Mold",object_smell,,,Examples,345
+obj_bark_moss,Bark Moss,object_smell,,,Examples,346
+obj_patchouli,Patchouli,object_smell,,,Examples,347
+obj_vetiver,Vetiver,object_smell,,,Examples,348
+obj_coriander_seeds,Coriander (Seeds),object_smell,,,Examples,349
+obj_chocolate,Chocolate,object_smell,,,Examples,350
+obj_fennugreek,Fennugreek,object_smell,,,Examples,351
+obj_sewage,Sewage,object_smell,,,Examples,353
+obj_yerba_mate_paraguay,Yerba Mate (Paraguay),object_smell,,,Examples,354
+obj_sandalwood,Sandalwood,object_smell,,,Examples,355
+obj_oak,Oak,object_smell,,,Examples,356
+obj_rum,Rum,object_smell,,,Examples,357
+obj_smoked_fish_fireplace,"Smoked Fish, Fireplace",object_smell,,,Examples,358
+obj_hazelnut,Hazelnut,object_smell,,,Examples,359
+obj_roasted_peanuts,Roasted Peanuts,object_smell,,,Examples,361
+obj_peanuts_fresh_peanut_shells,"Peanuts (Fresh), Peanut (Shells)",object_smell,,,Examples,362
+obj_pistacchio,Pistacchio,object_smell,,,Examples,363
+obj_sunflower_seeds,Sunflower Seeds,object_smell,,,Examples,364
+obj_sesame,Sesame,object_smell,,,Examples,365
+obj_walnut,Walnut,object_smell,,,Examples,366
+obj_pecan,Pecan,object_smell,,,Examples,367
+obj_cypriol,Cypriol,object_smell,,,Examples,368
+obj_gurjum,Gurjum,object_smell,,,Examples,369
+obj_oud,Oud,object_smell,,,Examples,370
+obj_carrot_seed,Carrot Seed,object_smell,,,Examples,371
+obj_cypress,Cypress,object_smell,,,Examples,372
+obj_hinoki,Hinoki,object_smell,,,Examples,373
+obj_fir_balsam,Fir Balsam,object_smell,,,Examples,374
+obj_gin,Gin,object_smell,,,Examples,375
+obj_juniper_berries,Juniper Berries,object_smell,,,Examples,376
+obj_coffee,Coffee,object_smell,,,Examples,377
+obj_mukhalat,Mukhalat,object_smell,,,Examples,378
+obj_ash,Ash,object_smell,,,Examples,379
+obj_barbeque,Barbeque,object_smell,,,Examples,380
+obj_norlimbanol_amber_xtreme,"Norlimbanol, Amber Xtreme",object_smell,,,Examples,381
+obj_charcoal_soot,Charcoal (Soot),object_smell,,,Examples,382
+obj_gaiacwood,Gaiacwood,object_smell,,,Examples,383
+obj_olive_black,Olive (Black),object_smell,,,Examples,384
+obj_tarmac_asphalt,Tarmac/Asphalt,object_smell,,,Examples,385
+obj_ambrette,Ambrette,object_smell,,,Examples,386
+obj_cardboard,Cardboard,object_smell,,,Examples,387
+obj_chestnut_boiled,Chestnut (Boiled),object_smell,,,Examples,388
+obj_chickpea,Chickpea,object_smell,,,Examples,389
+obj_lentil,Lentil,object_smell,,,Examples,390
+obj_truffle_black,Truffle (Black),object_smell,,,Examples,391
+obj_damp,Damp,object_smell,,,Examples,392
+obj_grain,Grain,object_smell,,,Examples,394
+obj_radish,Radish,object_smell,,,Examples,395
+obj_toasted,Toasted,object_smell,,,Examples,396
+obj_yeast,Yeast,object_smell,,,Examples,397
+obj_incense_sticks,Incense Sticks,object_smell,,,Examples,398
+obj_shamama,Shamama,object_smell,,,Examples,399
