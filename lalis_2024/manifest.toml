@@ -1,0 +1,39 @@
+# Manifest for Lalis et al., 2024: M2OR, curated mammalian olfactory receptor–molecule bioassay database
+[source]
+doi = "10.1093/nar/gkad886"
+url = "https://doi.org/10.5281/zenodo.8385484"
+title = "M2OR: a database of olfactory receptor-odorant pairs for understanding the molecular mechanisms of olfaction"
+authors = "M Lalis, M Hladiš, SA Khalil, L Briand, S Fiorucci, J Topin"
+year = 2024
+tags = "human;mouse;rat;primate;dog;invitro;receptorResponse;mixtures;enantiomers;database"
+license = "Apache-2.0"
+license_url = "https://github.com/chemosim-lab/M2OR/blob/v1.0.0/LICENSE"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data release: chemosim-lab/M2OR v1.0.0 (git d616a44), Zenodo record 8385484 (10.5281/zenodo.8385484), file M2OR_20230428.csv. \
+The release ships an Apache License 2.0 LICENSE file (copied here as LICENSE); Zenodo metadata says 'other-open'; the article is CC BY 4.0 (PMC10767820). \
+One physiology_1.csv row per M2OR experiment (75,050 = paper). Stimuli = 768 M2OR compounds (= paper: 575 mono, 176 sum of isomers, 17 mixtures). \
+'sum of isomers' stimuli carry M2OR's stereo-unspecified InChIKey and map to the stereo-unspecified PubChem CID. \
+Subjects are receptor constructs as released, i.e. distinct (species, Uniprot ID, Sequence, Mutation); the paper's 1,246 'unique protein sequences' requires mapping UniProt IDs to sequences and is not reproduced. \
+The paper's 51,395 OR-molecule pairs are after M2OR's pair-consistency filtering (removing 273 inconsistent pairs); here every experiment row is kept and no aggregation is applied. \
+Overlap: 27,733 rows (reference DOI 10.1038/sdata.2015.2, flag in_mainland_2015) are M2OR's re-curation of Mainland et al. 2015, already in pyrfume as mainland_2015; for those rows the responsive flag was decided by M2OR's workflow, not by the original authors. \
+Molecules: 771 CIDs = 749 resolved single-molecule stimuli (of 751) + 22 CIDs that occur only as mixture components (75 component rows, all resolved); 752 InChIKeys match one PubChem CID, 19 matched two or three CIDs and were disambiguated by the source CID (3), CAS (9) or name (7). Unresolved: 2 stimuli, 3-mercapto-2-methyloctan-1-ol (SMILES only, its InChIKey BKWHDPNQDGBHET-UHFFFAOYSA-N is not in PubChem) and 2,3-diaminopropionic acid (InChIKey matches CIDs 364 and 25201556; the source CAS 4033-39-0 points to neither). \
+Values are as released: 3 EC50s outside -12..0 log M (one positive Log(M) in 10.1093/chemse/bjaa007, two sub-picomolar in 10.3389/fonc.2018.00162) are not corrected. \
+Other species in the data (bos taurus, ovis aries, vulpes vulpes, puma concolor, pan, pongo) have no controlled-vocabulary tag; see subjects.csv species. \
+Mixture component concentrations, when given by M2OR as a space-separated list in Value_Screen (same order as the InChIKey list = mixtures.csv component), stay per experiment in physiology_1.csv raw_concentration."""
+
+[raw]
+"M2OR-v1.0.0.zip" = "Exact file from Zenodo 10.5281/zenodo.8385484 (https://zenodo.org/records/8385484/files/chemosim-lab/M2OR-v1.0.0.zip, sha256 53f9fa246c5ef8d125f36f0cbfa6a66541f24ed28d9005be8436c71f81a324bc, 3,538,458 bytes; GitHub chemosim-lab/M2OR v1.0.0, commit d616a44). Contains M2OR_20230428.csv (';'-separated, one row per experiment, sha256 f1ede010...f740f87), LICENSE (Apache-2.0, copied to LICENSE here), README.md and the curators' Scripts/. Read in place by main.py"
+
+[processed]
+"molecules.csv" = "Molecules used as stimuli or mixture components (PubChem, offline bulk resolver)"
+"stimuli.csv" = "One row per M2OR compound. Stimulus = M2OR InChIKey (or canonical SMILES for the one SMILES-only compound); CID (blank for mixtures/unresolved), Mixture (M1..M17), name (most frequent source name), compound_class (mono | sum of isomers | mixture), InChIKey, SMILES, CAS and source_cid as given (';'-joined), names_as_released, n_experiments"
+"mixtures.csv" = "Mixture composition, long form: Mixture, component (1-based order of M2OR's InChIKey list), CID, InChIKey. Concentrations vary per experiment and are in physiology_1.csv"
+"subjects.csv" = "Receptor constructs: Subject (rec0001..), gene_symbol (most frequent author gene name), species, accession (UniProt as released), accession_db, variant (mutation, AApositionAA), sequence (protein, as released when given), gene_ids_as_released, n_experiments"
+"references.csv" = "Literature sources: reference_id, reference_doi (bare), reference_as_released, raw_doi, n_experiments, in_mainland_2015"
+"physiology_1.csv" = "One row per M2OR experiment, long form. Stimulus, Subject, m2or_id, responsive (True/False, M2OR binary agonist call), parameter (ec50 | raw | norm_other | norm_rec | norm_pair | norm_mol, M2OR's value type), raw_value (Value verbatim, blank where 'n.d'), value_relation ('=', '>' or '<'; censored EC50s such as '>1500'), value (number of raw_value; blank for ranges like '0.3-1' and per-component mixture lists) + value_unit (as released; blank unit = dimensionless normalized response), value_not_determined (True where M2OR gives 'n.d', i.e. EC50 not determined/non-agonist), ec50_log10_M (derived from ec50 rows in Log(M), uM or M; same value_relation applies; 3 out-of-range values kept as released, see qc_report.json), concentration_uM (single screening / max tested concentration, mM converted), raw_concentration + raw_concentration_unit (Value_Screen/Unit_Screen as released), n_measurements, measured_quantity (Luc, SEAP, Ca2+, GFP, I, cAMP, Conductance), cell_line, delivery, assay, g_protein, co_transfection, assay_system, tag, reference_id, reference_doi, reference_position, in_mainland_2015, raw_name, raw_cas, raw_cid, raw_gene_id"
+
+[code]
+"main.py" = "Processing workflow (offline; reads M2OR_20230428.csv and cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json from source InChIKeys/SMILES with tools/pubchem_bulk.py (run once; CAS/CID/name from the source only break InChIKey ambiguities)"
+"qc.py" = "QC: reconciles processed tables with the raw release, the paper's counts and mainland_2015; writes qc_report.json"
