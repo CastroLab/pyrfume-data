@@ -1,0 +1,72 @@
+{
+ "archive": "nikitina_2026",
+ "n_checks": 7,
+ "n_pass": 7,
+ "checks": [
+  {
+   "check": "n_entries_857",
+   "pass": true,
+   "detail": 857
+  },
+  {
+   "check": "csv_equals_xlsx",
+   "pass": true,
+   "detail": "all 857 x 13 cells"
+  },
+  {
+   "check": "tag_totals",
+   "pass": true,
+   "detail": {
+    "character_eval": 426,
+    "eval_positive": 152,
+    "eval_negative": 176,
+    "eval_neutral": 84,
+    "source": 478,
+    "source_natural": 36,
+    "source_artificial": 43,
+    "source_food_taste": 43,
+    "source_drinks": 37,
+    "source_flowers_plants_berries_fruits": 297,
+    "source_animal": 17,
+    "source_human": 8,
+    "source_nature": 56,
+    "valence_unassigned": 14
+   }
+  },
+  {
+   "check": "readme_source_without_subsource",
+   "pass": true,
+   "detail": [
+    "ammoniac",
+    "balm",
+    "church",
+    "garbage",
+    "masculine",
+    "natural",
+    "poison"
+   ]
+  },
+  {
+   "check": "readme_spelling_variants_kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "readme_examples",
+   "pass": true,
+   "detail": "jasmine = botanical source; floral = character, positive"
+  },
+  {
+   "check": "spot_checks_6_rows_5_tags",
+   "pass": true,
+   "detail": [
+    "chloric: char True pos False neg True source False",
+    "tincture: char False pos False neg False source True",
+    "fetid: char True pos False neg True source False",
+    "tulip: char False pos False neg False source True",
+    "wonderful: char True pos True neg False source False",
+    "clichéd: char True pos False neg True source False"
+   ]
+  }
+ ]
+}
