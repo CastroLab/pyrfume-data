@@ -1,0 +1,11 @@
+Stimulus,CID,name,concentration_M,dilution_v_v,solvent,modality,volatile,source_label
+100mM NaCl,5234,NaCl,0.1,,ctx buffer,gustatory,False,100mM NaCl
+10mM CuSO4,24462,CuSO4,0.01,,water with 50 mM nacl,toxic,False,10mM CuSO4
+1uM ascr#3,16066476,ascr#3,1e-06,,ctx buffer,pheromone,False,1uM ascr#3
+450mM NaCl,5234,NaCl,0.45,,ctx buffer,gustatory,False,450mM NaCl
+800mM Sorbitol,5780,sorbitol,0.8,,ctx buffer,osmotic,False,800mM Sorbitol
+Control,,CTX buffer (buffer-to-buffer switch control),,,ctx buffer,control,False,Control
+Fluorescein,16850,fluorescein,1e-05,,ctx buffer,flow_check_dye,False,Fluorescein
+OP50,,E. coli OP50 resuspended in CTX buffer,,,ctx buffer,food,False,OP50
+e-2 IAA,31260,isoamyl alcohol,,0.01,ctx buffer,olfactory,True,e-2 IAA
+e-6 IAA,31260,isoamyl alcohol,,1e-06,ctx buffer,olfactory,True,e-6 IAA

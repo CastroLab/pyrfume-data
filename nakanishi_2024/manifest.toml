@@ -1,0 +1,32 @@
+# Manifest for Nakanishi et al., 2024: MultiScent-20 digital 4-AFC odour identification test, item-level correct/incorrect for 1852 participants x 20 odours
+[source]
+doi = "10.1038/s41598-024-65915-3"
+url = "https://zenodo.org/records/8079860"
+title = "Development and validation of the MultiScent-20 digital odour identification test using item response theory"
+authors = "M Nakanishi, PRP Brandão, GSM Freire, LGA Vinha, MA Fornazieri, WT Anselmo-Lima, D Assis Pereira, GH Campos de Sousa, C Galvão, T Hummel"
+year = 2024
+tags = "human;identification;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/8079860"
+license_class = "open"
+accessed = 2026-12-23
+extra = "Data: Zenodo record 10.5281/zenodo.8079860 (Nakanishi M, Brandão PRP, 2023, 'MultiScent-20 Data - Binary responses (correct vs. incorrect answers) data from full sample, for each odour', CC-BY-4.0), cited in the paper's Data availability statement. Paper: Sci Rep 14:15059 (2024), CC-BY-4.0. Stimuli are 20 proprietary oil-based odour preparations (Givaudan) delivered by the Noar MultiScent-20 device; none is mapped to a CID (the source names target descriptors, not molecules; 'menthol' is an answer label, not a stated pure compound). The deposit releases only binary scores (1 = correct 4-AFC choice): chosen distractors, participant IDs and demographics are not released. Subject IDs 1..1852 are row numbers in the .sav file. Count note: the deposit has 1852 rows; the paper's Table 1 describes 1832 participants and the preliminary normative subsample is 1299 (after 533 exclusions); the 20-row difference is not explained in the paper and the deposit gives no exclusion flags, so all 1852 rows are kept. Mean total score in the deposit is 17.35 (SD 2.29) vs 17.5 (SD 2.1) reported for the 1299-person normative subsample. main.py needs pyreadstat (pandas.read_spss) to read the SPSS file."
+
+[raw]
+"binary_data_irt_analysis.sav" = "SPSS file exactly as downloaded from Zenodo record 8079860 (md5 5d5907339f8331113b39fa40bb515036, sha256 fcce74fae4f15fca97663504e162944f31062c102e157aaef4a31ad8e9557ba9): 1852 participants x 20 items, 1/0 correct"
+
+[processed]
+"stimuli.csv" = "The 20 odour items: Stimulus (lowercased item label), name (label as in source), item_column (column order in the .sav file, not necessarily presentation order), preparation. No CID column: no stimulus is a single molecule"
+"subjects.csv" = "Subject (1..1852, row number in the .sav file) and source_row (0-based row position). No demographics are released"
+"behavior_1.csv" = "Long form: Stimulus, Subject, correct (True = correct 4-AFC identification). 1852 x 20 = 37040 rows"
+
+[code]
+"main.py" = "Processing workflow (needs pandas + pyreadstat)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 20
+n_molecules = 0
+n_rows = 37040
+unresolved_stimuli = 20
+notes = "All 20 stimuli are proprietary odour preparations named by descriptor; no CID assigned"

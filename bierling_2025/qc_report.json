@@ -1,0 +1,1190 @@
+{
+ "archive": "bierling_2025",
+ "n_checks": 38,
+ "n_pass": 38,
+ "checks": [
+  {
+   "check": "distinct molecules tested in main study",
+   "archive": 73,
+   "paper_or_source": 73,
+   "pass": true,
+   "note": "paper: '74 mono-molecular odors' = 9 sets x 8 + 2 anchors as designed, incl. tributyrin and cuminol. Cuminol (4Isoprop) was never tested and was replaced by PEA, which was already in set 9, so 73 distinct molecules were tested"
+  },
+  {
+   "check": "molcodes with a CID",
+   "archive": 73,
+   "paper_or_source": null,
+   "pass": true,
+   "note": "unresolved: "
+  },
+  {
+   "check": "molecules.csv rows == distinct stimulus CIDs",
+   "archive": 73,
+   "paper_or_source": 73,
+   "pass": true
+  },
+  {
+   "check": "CID structure check: source SMILES skeleton (InChIKey block 1) == PubChem",
+   "archive": 71,
+   "paper_or_source": 73,
+   "pass": true,
+   "note": "2 skeleton mismatches are errors in the source SMILES: Menthiso SMILES is a 2-methylbutanoate, but name 'menthyl isovalerate', CAS 16409-46-4 and source CID agree on the 3-methylbutanoate; Triver SMILES is 3,5-dimethyl, but the source IUPAC name and source CID agree on 2,4-dimethylcyclohex-3-ene-1-carbaldehyde. Full-key mismatches: Citral->7794; Citro->8842; Menthiso->565690; Rcamph->159055; Triver->93375",
+   "cid_spot_checks": [
+    {
+     "molcode": "1Hexa",
+     "source_name": "1-hexanol",
+     "CID": 8103,
+     "pubchem_name": "1-hexanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "1Octa",
+     "source_name": "1-octanol",
+     "CID": 957,
+     "pubchem_name": "1-octanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "1Unde",
+     "source_name": "1-undecanol",
+     "CID": 8184,
+     "pubchem_name": "1-undecanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "2Nona",
+     "source_name": "2-nonanone",
+     "CID": 13187,
+     "pubchem_name": "2-nonanone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "2Penta",
+     "source_name": "2-pentanol",
+     "CID": 22386,
+     "pubchem_name": "2-pentanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "2Propa",
+     "source_name": "2-propanol",
+     "CID": 3776,
+     "pubchem_name": "isopropyl alcohol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "3Hexa",
+     "source_name": "3-hexanol",
+     "CID": 12178,
+     "pubchem_name": "3-hexanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "3Hexphen",
+     "source_name": "cis-3-hexenyl phenylacetate",
+     "CID": 5367698,
+     "pubchem_name": "cis-3-hexenyl phenylacetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "4Carvo",
+     "source_name": "4-carvomenthol",
+     "CID": 11230,
+     "pubchem_name": "terpinen-4-ol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Acepyr",
+     "source_name": "2-acetylpyridine",
+     "CID": 14286,
+     "pubchem_name": "2-acetylpyridine",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Aceto",
+     "source_name": "acetophenone",
+     "CID": 7410,
+     "pubchem_name": "acetophenone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Allycap",
+     "source_name": "amyl caproate",
+     "CID": 10886,
+     "pubchem_name": "pentyl hexanoate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Amino",
+     "source_name": "2'-aminoacetophenone",
+     "CID": 11086,
+     "pubchem_name": "2'-aminoacetophenone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Amybut",
+     "source_name": "amyl butyrate",
+     "CID": 10890,
+     "pubchem_name": "amyl butyrate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Anisa",
+     "source_name": "p-anisaldehyde",
+     "CID": 31244,
+     "pubchem_name": "4-methoxybenzaldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Anisol",
+     "source_name": "anisole",
+     "CID": 7519,
+     "pubchem_name": "anisole",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Benzal",
+     "source_name": "benzaldehyde",
+     "CID": 240,
+     "pubchem_name": "benzaldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Benzprop",
+     "source_name": "benzyl propionate",
+     "CID": 31219,
+     "pubchem_name": "benzyl propionate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Benzyl",
+     "source_name": "benzyl acetate",
+     "CID": 8785,
+     "pubchem_name": "benzyl acetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Butald",
+     "source_name": "butyraldehyde",
+     "CID": 261,
+     "pubchem_name": "butyraldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Capron",
+     "source_name": "caproic acid",
+     "CID": 8892,
+     "pubchem_name": "hexanoic acid",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Carvon",
+     "source_name": "(R)-(-)-carvone",
+     "CID": 439570,
+     "pubchem_name": "(-)-carvone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Citral",
+     "source_name": "citronellal",
+     "CID": 7794,
+     "pubchem_name": "citronellal",
+     "skeleton_match": true,
+     "full_inchikey_match": false
+    },
+    {
+     "molcode": "Citro",
+     "source_name": "(±)-beta-citronellol",
+     "CID": 8842,
+     "pubchem_name": "citronellol",
+     "skeleton_match": true,
+     "full_inchikey_match": false
+    },
+    {
+     "molcode": "Cumin",
+     "source_name": "cuminaldehyde",
+     "CID": 326,
+     "pubchem_name": "cuminaldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Decalact",
+     "source_name": "delta-tetradecalactone",
+     "CID": 520296,
+     "pubchem_name": "delta-tetradecalactone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Decan",
+     "source_name": "4-decanolide",
+     "CID": 12813,
+     "pubchem_name": "gamma-decalactone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Decen",
+     "source_name": "3-decen-2-one",
+     "CID": 5363233,
+     "pubchem_name": "3-decen-2-one",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Dibenzy",
+     "source_name": "dibenzyl ether",
+     "CID": 7657,
+     "pubchem_name": "benzyl ether",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Dihydro",
+     "source_name": "dihydrocoumarin",
+     "CID": 660,
+     "pubchem_name": "dihydrocoumarin",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Dimethoxy",
+     "source_name": "m-dimethoxybenzene",
+     "CID": 9025,
+     "pubchem_name": "1,3-dimethoxybenzene",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Diphenpro",
+     "source_name": "dibenzyl ketone",
+     "CID": 7593,
+     "pubchem_name": "1,3-diphenylacetone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "E2Hex",
+     "source_name": "E-hex-2-enylacetat",
+     "CID": 2733294,
+     "pubchem_name": "trans-2-hexenyl acetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Ethoxy",
+     "source_name": "p-ethoxybenzaldehyde",
+     "CID": 24834,
+     "pubchem_name": "4-ethoxybenzaldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Ethprop",
+     "source_name": "ethyl propionate",
+     "CID": 7749,
+     "pubchem_name": "ethyl propionate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Ethsorb",
+     "source_name": "ethyl sorbate",
+     "CID": 1550470,
+     "pubchem_name": "ethyl sorbate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Ethval",
+     "source_name": "ethyl valerate",
+     "CID": 10882,
+     "pubchem_name": "ethyl valerate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Ethylfuroat",
+     "source_name": "ethyl 2-furoate",
+     "CID": 11980,
+     "pubchem_name": "ethyl 2-furoate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Euca",
+     "source_name": "eucalyptol",
+     "CID": 2758,
+     "pubchem_name": "eucalyptol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Euge",
+     "source_name": "eugenol",
+     "CID": 3314,
+     "pubchem_name": "eugenol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Fench",
+     "source_name": "(1S)-(+)-fenchone",
+     "CID": 1201521,
+     "pubchem_name": "(+)-fenchone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "GUA",
+     "source_name": "o-methoxyphenol",
+     "CID": 460,
+     "pubchem_name": "guaiacol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Gera",
+     "source_name": "geraniol",
+     "CID": 637566,
+     "pubchem_name": "geraniol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Guaphen",
+     "source_name": "guaiacyl phenylacetate",
+     "CID": 61331,
+     "pubchem_name": "guaiacyl phenylacetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Heptanal",
+     "source_name": "heptanal",
+     "CID": 8130,
+     "pubchem_name": "heptanal",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Heptanol",
+     "source_name": "heptyl alcohol",
+     "CID": 8129,
+     "pubchem_name": "1-heptanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Hexameth",
+     "source_name": "tonalide",
+     "CID": 89440,
+     "pubchem_name": "tonalide",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Hydrohex",
+     "source_name": "ethyl-3-hydroxyhexanoat",
+     "CID": 61293,
+     "pubchem_name": "ethyl 3-hydroxyhexanoate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Isobut",
+     "source_name": "isobutyraldehyde",
+     "CID": 6561,
+     "pubchem_name": "isobutyraldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Isocinna",
+     "source_name": "isobutyl cinnamate",
+     "CID": 778574,
+     "pubchem_name": "isobutyl cinnamate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Isoeuge",
+     "source_name": "methyl isoeugenol",
+     "CID": 637776,
+     "pubchem_name": "methylisoeugenol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Isometh",
+     "source_name": "2-isopropyl-5-methylanisole",
+     "CID": 14104,
+     "pubchem_name": "thymyl methyl ether",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Jasmon",
+     "source_name": "dihydrojasmone",
+     "CID": 62378,
+     "pubchem_name": "dihydrojasmone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Maltol",
+     "source_name": "maltol",
+     "CID": 8369,
+     "pubchem_name": "maltol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Menthiso",
+     "source_name": "menthyl isovalerate",
+     "CID": 565690,
+     "pubchem_name": "butanoic acid, 3-methyl-, 5-methyl-2-(1-methylethyl)cyclohexyl ester",
+     "skeleton_match": false,
+     "full_inchikey_match": false
+    },
+    {
+     "molcode": "Methamin",
+     "source_name": "methyl anthranilate",
+     "CID": 8635,
+     "pubchem_name": "methyl anthranilate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Methyl",
+     "source_name": "methyl salicylate",
+     "CID": 4133,
+     "pubchem_name": "methyl salicylate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Nonyla",
+     "source_name": "nonyl acetate",
+     "CID": 8918,
+     "pubchem_name": "nonyl acetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Octenol",
+     "source_name": "(±)-1-vinylhexanol",
+     "CID": 18827,
+     "pubchem_name": "1-octen-3-ol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "OmePenta",
+     "source_name": "cyclopentadecanolide",
+     "CID": 235414,
+     "pubchem_name": "oxacyclohexadecan-2-one",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "PEA",
+     "source_name": "2-phenylethanol",
+     "CID": 6054,
+     "pubchem_name": "2-phenylethanol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Phenbenz",
+     "source_name": "2-phenylethyl benzoate",
+     "CID": 7194,
+     "pubchem_name": "phenethyl benzoate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Phenethyl",
+     "source_name": "phenethyl phenylacetate",
+     "CID": 7601,
+     "pubchem_name": "phenethyl phenylacetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Propbut",
+     "source_name": "propyl butyrate",
+     "CID": 7770,
+     "pubchem_name": "propyl butyrate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Pyrazin",
+     "source_name": "2-ethylpyrazine",
+     "CID": 26331,
+     "pubchem_name": "2-ethylpyrazine",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Rcamph",
+     "source_name": "(R)-(+)-camphor",
+     "CID": 159055,
+     "pubchem_name": "d-camphor",
+     "skeleton_match": true,
+     "full_inchikey_match": false
+    },
+    {
+     "molcode": "Rlina",
+     "source_name": "(R)-(-)-Linalool",
+     "CID": 443158,
+     "pubchem_name": "(-)-linalool",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Scitron",
+     "source_name": "(S)-(-)-beta-citronellol",
+     "CID": 7793,
+     "pubchem_name": "l-citronellol",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Tolual",
+     "source_name": "o-tolualdehyde",
+     "CID": 10722,
+     "pubchem_name": "2-methylbenzaldehyde",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Tolyl",
+     "source_name": "p-tolyl acetate",
+     "CID": 8797,
+     "pubchem_name": "p-tolyl acetate",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Tribut",
+     "source_name": "tributyrin",
+     "CID": 6050,
+     "pubchem_name": "tributyrin",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    },
+    {
+     "molcode": "Triver",
+     "source_name": "trivertal",
+     "CID": 93375,
+     "pubchem_name": "ligustral",
+     "skeleton_match": false,
+     "full_inchikey_match": false
+    },
+    {
+     "molcode": "Vanillon",
+     "source_name": "acetovanillone",
+     "CID": 2214,
+     "pubchem_name": "acetovanillone",
+     "skeleton_match": true,
+     "full_inchikey_match": true
+    }
+   ]
+  },
+  {
+   "check": "included participants",
+   "archive": 1227,
+   "paper_or_source": 1227,
+   "pass": true
+  },
+  {
+   "check": "excluded participants (@home)",
+   "archive": 87,
+   "paper_or_source": 87,
+   "pass": true
+  },
+  {
+   "check": "included participants sampling_group=home",
+   "archive": 875,
+   "paper_or_source": 875,
+   "pass": true
+  },
+  {
+   "check": "included participants sampling_group=lab",
+   "archive": 244,
+   "paper_or_source": 244,
+   "pass": true
+  },
+  {
+   "check": "included participants sampling_group=pat",
+   "archive": 48,
+   "paper_or_source": 48,
+   "pass": true
+  },
+  {
+   "check": "included participants sampling_group=retest",
+   "archive": 60,
+   "paper_or_source": 60,
+   "pass": true
+  },
+  {
+   "check": "pilot participants",
+   "archive": 100,
+   "paper_or_source": 100,
+   "pass": true,
+   "note": "intensity_piloting.xlsx codes 1..100; paper gives n=18 for anchor piloting and >=10 per group"
+  },
+  {
+   "check": "anchor piloting participants (Benzyl, pilot group 1)",
+   "archive": 18,
+   "paper_or_source": 18,
+   "pass": true
+  },
+  {
+   "check": "mean age, included main-study participants",
+   "archive": 26.18,
+   "paper_or_source": 26.18,
+   "pass": true,
+   "note": "paper: 'Across all study groups, the mean age was 26.18 years (SD = 7.61)'; matches when the 60 retest participants are left out (with them: 26.23 / 7.52)"
+  },
+  {
+   "check": "SD age, included main-study participants",
+   "archive": 7.61,
+   "paper_or_source": 7.61,
+   "pass": true
+  },
+  {
+   "check": "% female, included (of non-missing)",
+   "archive": 68.27,
+   "paper_or_source": 68.27,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 1",
+   "archive": 26.99,
+   "paper_or_source": 26.99,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 2",
+   "archive": 26.77,
+   "paper_or_source": 26.77,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 3",
+   "archive": 23.99,
+   "paper_or_source": 23.99,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 4",
+   "archive": 24.78,
+   "paper_or_source": 24.78,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 5",
+   "archive": 25.38,
+   "paper_or_source": 25.38,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 6",
+   "archive": 25.99,
+   "paper_or_source": 25.99,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 7",
+   "archive": 22.95,
+   "paper_or_source": 22.95,
+   "pass": true
+  },
+  {
+   "check": "Table 1 mean age odor set 8",
+   "archive": 27.74,
+   "paper_or_source": 27.74,
+   "pass": true
+  },
+  {
+   "check": "behavior_1 rows (subject x odor x occasion with >=1 rating)",
+   "archive": 12862,
+   "paper_or_source": 12862,
+   "pass": true
+  },
+  {
+   "check": "data.xlsx rows (10 per main participant, 12 per retest participant)",
+   "archive": 13260,
+   "paper_or_source": 13260,
+   "pass": true
+  },
+  {
+   "check": "behavior_2 rows == terms in data.xlsx free_description lists",
+   "archive": 37691,
+   "paper_or_source": 37691,
+   "pass": true
+  },
+  {
+   "check": "free-description terms, included participants",
+   "archive": 37691,
+   "paper_or_source": 37041,
+   "pass": true,
+   "note": "paper: 'covers 26,115 out of the original 37,041 free descriptions'. The deposit has 37,691 terms (650 more, 1.8%); excluded participants have no free descriptions"
+  },
+  {
+   "check": "free_descriptions_translated.xlsx occurrences are a sub-multiset of behavior_2",
+   "archive": 0,
+   "paper_or_source": 0,
+   "pass": true,
+   "note": "26115 source rows; description_en is applied by term to all 26664 occurrences of the 120 translated terms (the source file lists fewer occurrences, e.g. retest occasions merged)"
+  },
+  {
+   "check": "tributyrin rows of included participants (paper: '83 of the 115 participants still gave descriptions')",
+   "archive": 83,
+   "paper_or_source": 83,
+   "pass": true,
+   "note": "of these 83, 70 have a free description and 69 ratings in the deposit"
+  },
+  {
+   "check": "behavior_3 rows == intensity_piloting.xlsx rows",
+   "archive": 966,
+   "paper_or_source": 966,
+   "pass": true
+  },
+  {
+   "check": "VAS range within 1..100",
+   "archive": [
+    1.0,
+    100.0
+   ],
+   "paper_or_source": [
+    1,
+    100
+   ],
+   "pass": true
+  },
+  {
+   "check": "pilot intensity range",
+   "archive": [
+    0,
+    100
+   ],
+   "paper_or_source": [
+    1,
+    100
+   ],
+   "pass": true,
+   "note": "12 pilot ratings are 0 although the scale is described as 1-100; kept verbatim"
+  },
+  {
+   "check": "thr range 0..16",
+   "archive": [
+    1.0,
+    15.25
+   ],
+   "paper_or_source": [
+    0,
+    16
+   ],
+   "pass": true
+  },
+  {
+   "check": "discr range 0..16",
+   "archive": [
+    5.0,
+    16.0
+   ],
+   "paper_or_source": [
+    0,
+    16
+   ],
+   "pass": true
+  },
+  {
+   "check": "ident range 0..16",
+   "archive": [
+    2.0,
+    16.0
+   ],
+   "paper_or_source": [
+    0,
+    16
+   ],
+   "pass": true
+  },
+  {
+   "check": "tdi range 0..48",
+   "archive": [
+    8.0,
+    45.75
+   ],
+   "paper_or_source": [
+    0,
+    48
+   ],
+   "pass": true
+  },
+  {
+   "check": "patients' TDI within hyposmia range 16..30 (informational)",
+   "archive": [
+    8.0,
+    39.5
+   ],
+   "paper_or_source": [
+    16,
+    30
+   ],
+   "pass": true,
+   "note": "19 of 48 patients have TDI outside 16-30 in the deposit although the paper says patients outside the hyposmia range were excluded; kept as published"
+  },
+  {
+   "check": "random row spot checks (all tables) match raw",
+   "archive": 39,
+   "paper_or_source": 39,
+   "pass": true,
+   "spot_checks": [
+    {
+     "table": "behavior_1",
+     "Stimulus": "Decan",
+     "Subject": "home842",
+     "session": "main",
+     "pleasant_archive": 50,
+     "pleasant_raw": 50.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Benzyl",
+     "Subject": "home481",
+     "session": "main",
+     "pleasant_archive": 91,
+     "pleasant_raw": 91.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Anisa",
+     "Subject": "home027",
+     "session": "main",
+     "pleasant_archive": 50,
+     "pleasant_raw": 50.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Citro",
+     "Subject": "home315",
+     "session": "main",
+     "pleasant_archive": 100,
+     "pleasant_raw": 100.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Euca",
+     "Subject": "home073",
+     "session": "main",
+     "pleasant_archive": 83,
+     "pleasant_raw": 83.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Ethprop",
+     "Subject": "home457",
+     "session": "main",
+     "pleasant_archive": 51,
+     "pleasant_raw": 51.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Amybut",
+     "Subject": "home681",
+     "session": "main",
+     "pleasant_archive": 1,
+     "pleasant_raw": 1.0,
+     "match": true
+    },
+    {
+     "table": "behavior_1",
+     "Stimulus": "Isobut",
+     "Subject": "lab226",
+     "session": "main",
+     "pleasant_archive": 32,
+     "pleasant_raw": 32.0,
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Benzprop",
+     "Subject": "home488",
+     "archive": "süß",
+     "raw": "süß",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Benzyl",
+     "Subject": "home768",
+     "archive": "Apfel",
+     "raw": "Apfel",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Cumin",
+     "Subject": "home659",
+     "archive": "Zitrone",
+     "raw": "Zitrone",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Ethprop",
+     "Subject": "home436",
+     "archive": "Wandfarbe",
+     "raw": "Wandfarbe",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Gera",
+     "Subject": "lab160",
+     "archive": "ätherisches Öl",
+     "raw": "ätherisches Öl",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Decan",
+     "Subject": "home590",
+     "archive": "Handcreme",
+     "raw": "Handcreme",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Dimethoxy",
+     "Subject": "home337",
+     "archive": "scharf",
+     "raw": "scharf",
+     "match": true
+    },
+    {
+     "table": "behavior_2",
+     "Stimulus": "Decen",
+     "Subject": "home838",
+     "archive": "stark",
+     "raw": "stark",
+     "match": true
+    },
+    {
+     "table": "behavior_3",
+     "Stimulus": "Benzyl",
+     "Subject": "pilot036",
+     "archive": 40,
+     "raw": [
+      40
+     ],
+     "match": true
+    },
+    {
+     "table": "behavior_3",
+     "Stimulus": "Isometh_1-100_0.5ml",
+     "Subject": "pilot037",
+     "archive": 15,
+     "raw": [
+      15
+     ],
+     "match": true
+    },
+    {
+     "table": "behavior_3",
+     "Stimulus": "Benzyl",
+     "Subject": "pilot043",
+     "archive": 90,
+     "raw": [
+      90
+     ],
+     "match": true
+    },
+    {
+     "table": "behavior_3",
+     "Stimulus": "Anisa",
+     "Subject": "pilot009",
+     "archive": 35,
+     "raw": [
+      35
+     ],
+     "match": true
+    },
+    {
+     "table": "behavior_3",
+     "Stimulus": "Triver",
+     "Subject": "pilot075",
+     "archive": 80,
+     "raw": [
+      80
+     ],
+     "match": true
+    },
+    {
+     "table": "behavior_3",
+     "Stimulus": "Guaphen_1-10_0.5ml",
+     "Subject": "pilot067",
+     "archive": 60,
+     "raw": [
+      60
+     ],
+     "match": true
+    },
+    {
+     "table": "subjects",
+     "Subject": "retest38",
+     "age_archive": 27.0,
+     "age_raw": 27.0,
+     "match": true
+    },
+    {
+     "table": "subjects",
+     "Subject": "home228",
+     "age_archive": 32.0,
+     "age_raw": 32.0,
+     "match": true
+    },
+    {
+     "table": "subjects",
+     "Subject": "home475",
+     "age_archive": 31.0,
+     "age_raw": 31.0,
+     "match": true
+    },
+    {
+     "table": "subjects",
+     "Subject": "home148",
+     "age_archive": 27.0,
+     "age_raw": 27.0,
+     "match": true
+    },
+    {
+     "table": "subjects",
+     "Subject": "retest18",
+     "age_archive": 23.0,
+     "age_raw": 23.0,
+     "match": true
+    },
+    {
+     "table": "subjects",
+     "Subject": "lab172",
+     "age_archive": 44.0,
+     "age_raw": 44.0,
+     "match": true
+    },
+    {
+     "table": "subjects_retest_session",
+     "Subject": "retest16",
+     "subj_olfperf_archive": 60.0,
+     "raw": 60.0,
+     "match": true
+    },
+    {
+     "table": "subjects_retest_session",
+     "Subject": "retest11",
+     "subj_olfperf_archive": 47.0,
+     "raw": 47.0,
+     "match": true
+    },
+    {
+     "table": "subjects_retest_session",
+     "Subject": "retest19",
+     "subj_olfperf_archive": 71.0,
+     "raw": 71.0,
+     "match": true
+    },
+    {
+     "table": "subjects_retest_session",
+     "Subject": "retest15",
+     "subj_olfperf_archive": 44.0,
+     "raw": 44.0,
+     "match": true
+    },
+    {
+     "table": "subjects_retest_session",
+     "Subject": "retest01",
+     "subj_olfperf_archive": 75.0,
+     "raw": 75.0,
+     "match": true
+    },
+    {
+     "table": "stimuli",
+     "Stimulus": "Heptanol",
+     "CAS_archive": "111-70-6",
+     "CAS_raw": "111-70-6",
+     "match": true
+    },
+    {
+     "table": "stimuli",
+     "Stimulus": "Isobut",
+     "CAS_archive": "78-84-2",
+     "CAS_raw": "78-84-2",
+     "match": true
+    },
+    {
+     "table": "stimuli",
+     "Stimulus": "2Propa",
+     "CAS_archive": "67-63-0",
+     "CAS_raw": "67-63-0",
+     "match": true
+    },
+    {
+     "table": "stimuli",
+     "Stimulus": "4Carvo",
+     "CAS_archive": "562-74-3",
+     "CAS_raw": "562-74-3",
+     "match": true
+    },
+    {
+     "table": "stimuli",
+     "Stimulus": "Guaphen_1-10_0.5ml",
+     "CAS_archive": "4112-89-4",
+     "CAS_raw": "4112-89-4",
+     "match": true
+    },
+    {
+     "table": "stimuli",
+     "Stimulus": "Capron",
+     "CAS_archive": "142-62-1",
+     "CAS_raw": "142-62-1",
+     "match": true
+    }
+   ]
+  }
+ ]
+}

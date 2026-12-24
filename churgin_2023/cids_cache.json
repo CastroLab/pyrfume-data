@@ -1,0 +1,239 @@
+{
+ "lookups": {
+  "1-butanol": {
+   "candidates": [
+    263
+   ],
+   "cid": 263,
+   "via": "name"
+  },
+  "1-hexanol": {
+   "candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "via": "name"
+  },
+  "1-pentanol": {
+   "candidates": [
+    6276
+   ],
+   "cid": 6276,
+   "via": "name"
+  },
+  "105-87-3": {
+   "candidates": [
+    1549026
+   ],
+   "cid": 1549026,
+   "via": "cas"
+  },
+  "110-43-0": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "via": "cas"
+  },
+  "111-27-3": {
+   "candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "note": "paper prints '111-27-34' (invalid check digit); corrected in main.py CAS_FIX",
+   "via": "cas"
+  },
+  "142-92-7": {
+   "candidates": [
+    8908
+   ],
+   "cid": 8908,
+   "via": "cas"
+  },
+  "2-heptanone": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "via": "name"
+  },
+  "3-octanol": {
+   "candidates": [
+    11527
+   ],
+   "cid": 11527,
+   "via": "name"
+  },
+  "4-methylcyclohexanol": {
+   "candidates": [
+    11524
+   ],
+   "cid": 11524,
+   "via": "name"
+  },
+  "589-91-3": {
+   "candidates": [
+    11524
+   ],
+   "cid": 11524,
+   "via": "cas"
+  },
+  "589-98-0": {
+   "candidates": [
+    11527
+   ],
+   "cid": 11527,
+   "via": "cas"
+  },
+  "628-63-7": {
+   "candidates": [
+    12348
+   ],
+   "cid": 12348,
+   "via": "cas"
+  },
+  "71-36-3": {
+   "candidates": [
+    263
+   ],
+   "cid": 263,
+   "via": "cas"
+  },
+  "71-41-0": {
+   "candidates": [
+    6276
+   ],
+   "cid": 6276,
+   "via": "cas"
+  },
+  "97-64-3": {
+   "candidates": [
+    7344
+   ],
+   "cid": 7344,
+   "via": "cas"
+  },
+  "citronella": {
+   "candidates": [],
+   "cid": null,
+   "note": "citronella java essential oil (Aura Cacia 191112): natural mixture, no single CID; synonyms 'citronella java oil' and 'citronella oil' also have no exact PubChem synonym match",
+   "via": "name"
+  },
+  "ethanol": {
+   "candidates": [
+    702
+   ],
+   "cid": 702,
+   "via": "name"
+  },
+  "ethyl lactate": {
+   "candidates": [
+    7344
+   ],
+   "cid": 7344,
+   "via": "name"
+  },
+  "geranyl acetate": {
+   "candidates": [
+    1549026
+   ],
+   "cid": 1549026,
+   "via": "name"
+  },
+  "hexyl acetate": {
+   "candidates": [
+    8908
+   ],
+   "cid": 8908,
+   "via": "name"
+  },
+  "pentyl acetate": {
+   "candidates": [
+    12348
+   ],
+   "cid": 12348,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "11524": {
+   "CID": 11524,
+   "IUPACName": "4-methylcyclohexan-1-ol",
+   "IsomericSMILES": "CC1CCC(CC1)O",
+   "MolecularWeight": 114.19,
+   "name": "4-methylcyclohexanol"
+  },
+  "11527": {
+   "CID": 11527,
+   "IUPACName": "octan-3-ol",
+   "IsomericSMILES": "CCCCCC(CC)O",
+   "MolecularWeight": 130.23,
+   "name": "3-octanol"
+  },
+  "12348": {
+   "CID": 12348,
+   "IUPACName": "pentyl acetate",
+   "IsomericSMILES": "CCCCCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "amyl acetate"
+  },
+  "1549026": {
+   "CID": 1549026,
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "IsomericSMILES": "CC(=CCC/C(=C/COC(=O)C)/C)C",
+   "MolecularWeight": 196.29,
+   "name": "geranyl acetate"
+  },
+  "263": {
+   "CID": 263,
+   "IUPACName": "butan-1-ol",
+   "IsomericSMILES": "CCCCO",
+   "MolecularWeight": 74.12,
+   "name": "1-butanol"
+  },
+  "6276": {
+   "CID": 6276,
+   "IUPACName": "pentan-1-ol",
+   "IsomericSMILES": "CCCCCO",
+   "MolecularWeight": 88.15,
+   "name": "1-pentanol"
+  },
+  "702": {
+   "CID": 702,
+   "IUPACName": "ethanol",
+   "IsomericSMILES": "CCO",
+   "MolecularWeight": 46.07,
+   "name": "ethanol"
+  },
+  "7344": {
+   "CID": 7344,
+   "IUPACName": "ethyl 2-hydroxypropanoate",
+   "IsomericSMILES": "CCOC(=O)C(C)O",
+   "MolecularWeight": 118.13,
+   "name": "ethyl lactate"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "8103": {
+   "CID": 8103,
+   "IUPACName": "hexan-1-ol",
+   "IsomericSMILES": "CCCCCCO",
+   "MolecularWeight": 102.18,
+   "name": "1-hexanol"
+  },
+  "8908": {
+   "CID": 8908,
+   "IUPACName": "hexyl acetate",
+   "IsomericSMILES": "CCCCCCOC(=O)C",
+   "MolecularWeight": 144.21,
+   "name": "hexyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

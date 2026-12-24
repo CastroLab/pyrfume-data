@@ -1,0 +1,33 @@
+# Manifest for Jaén et al., 2024: NIH Toolbox Odor Identification Test, item-level answers, remote self-administered (n=1163) vs tester-administered norming sample (n=845)
+[source]
+doi = "10.1371/journal.pone.0301264"
+url = "https://doi.org/10.1371/journal.pone.0301264.s001"
+title = "Remote olfactory assessment using the NIH Toolbox Odor Identification test and the brain health registry"
+authors = "C Jaén, C Maute, S Mackin, MR Camacho, D Truran, R Nosheny, MW Weiner, P Dalton"
+year = 2024
+tags = "human;identification;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = "S1 Data of PLOS ONE 19(4):e0301264 (article CC-BY-4.0, PMC11025917: 'This is an open access article distributed under the terms of the Creative Commons Attribution License'); downloaded from the PLOS figshare mirror (figshare article 25645920, DOI 10.1371/journal.pone.0301264.s001, license CC BY 4.0). Stimuli are the 9 microencapsulated scratch-and-sniff cards of the adult NIH Toolbox Odor Identification Test (proprietary odors; named by target, no CID). behavior_1 = Monell/Brain Health Registry participants who self-administered the mailed cards at home and chose 1 of 4 pictured labels online (chosen label kept: confusion data). behavior_2 = the NIH Toolbox norming sample (tester-administered), which the paper uses as comparison group and redistributes in S1 Data; only correct/incorrect is released. The scores sheet of the workbook (total score per NIH participant) equals the item-sum for all 845 and is not exported separately. Answer labels are trimmed and lowercased (original kept in raw_response; e.g. 'Lemon ', 'bubble Gum'). Card 2 (Play Doh) has one answer 'Coffee', a 5th label not otherwise seen for that card; kept as released. For one NIH participant the race string differs between the item sheet and the scores sheet; the item-sheet value is used. Demographic strings are as released (incl. concatenated multi-race strings such as 'Asian0'). Subject IDs are the source's study codes (MONxxxx; NIH Toolbox login numbers). Archive reproduces every cell of the paper's Table 2 (percent correct per card x age group x administration) exactly."
+
+[raw]
+"pone.0301264.s001.xlsx" = "S1 Data workbook exactly as downloaded (md5 58bbe5065bfce684aaff16e7883dc7e5, sha256 0166a98324f8adf188d8d9dfe96188458398cc2c8997c52e560f11a5fdd78bcf): sheets 'Monell Data', 'NIH Toolbox ODOR ID scores', 'NIH Tolbox Sensory items'"
+
+[processed]
+"stimuli.csv" = "The 9 odor cards: Stimulus, name (target label), card_number, correct_response, response_options_observed (distinct normalised answers in behavior_1, ';'-joined), format"
+"subjects.csv" = "Subject, cohort (monell_bhr_self_administered | nih_toolbox_norming_tester_administered), sex, age_years, race, ethnicity, all as released"
+"behavior_1.csv" = "Self-administered (Monell/BHR), long form: Stimulus, Subject, response (chosen label, trimmed+lowercased), raw_response (as released), correct (True/False). 1163 x 9 = 10467 rows"
+"behavior_2.csv" = "Tester-administered NIH Toolbox norming sample, long form: Stimulus, Subject, correct (True/False from Yes/No). 845 x 9 = 7605 rows"
+
+[code]
+"main.py" = "Processing workflow"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 9
+n_molecules = 0
+n_rows = 18072
+unresolved_stimuli = 9
+notes = "All 9 stimuli are proprietary microencapsulated odors named by target; no CID assigned"

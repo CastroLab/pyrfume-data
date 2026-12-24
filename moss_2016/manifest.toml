@@ -1,0 +1,35 @@
+# Manifest for Moss et al., 2016: normative ratings of 200 commercial odours (Dale Air) on 11 dimensions
+[source]
+doi = "10.3389/fpsyg.2016.01267"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC4995200/"
+title = "Odorant Normative Data for Use in Olfactory Memory Experiments: Dimension Selection and Analysis of Individual Differences"
+authors = "AG Moss, C Miles, JV Elsley, AJ Johnson"
+year = 2016
+tags = "human;familiarity;intensity;pleasantness;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Supplementary Material SM1 (DataSheet1.docx, 'Appendix 1. Normative data') of an article published under CC BY 4.0. PMC/Europe PMC article XML (PMC4995200) permissions: 'This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY).' with license_ref https://creativecommons.org/licenses/by/4.0/. The file was downloaded from the Europe PMC supplementaryFiles service. Its md5 010b00a453e7746734acc76c5de4800f equals the suppdata-md5 in the article XML.
+Design: 103 non-smoking students (18 male, 85 female, mean age 19.4, range 18-34) each rated 100 of the 200 odours (2 of 4 batches of 50; each batch 25 food + 25 non-food) in two sessions. Odours: commercial odorants from Dale Air Ltd in test tubes (about 5 ml liquid on gauze). Paper caution: odour 17 (cabbage) was removed after 29 ratings because of contamination; it is flagged in stimuli.csv (caution_contaminated).
+behavior_1.csv is natively wide: one row per odour, one column per dimension, each value the mean across raters as published (2 decimals). Scales (paper, Scoring protocol): familiarity, intensity, pleasantness, complexity, irritability, frequency, describe-ability and context availability are 7-point Likert means (1-7). hedonic_strength_0_3 is pleasantness recoded as distance from the neutral midpoint (0-3). age_of_acquisition_years is the mean of free numeric 'at what age did you first experience this odor?' answers. verbalisability_0_3 is the label-specificity score (0-3; 'Lab'/'Verb.' in the paper). Per-rater data are not released.
+Stimulus = odour number 1-200 in appendix row order. The paper numbers the odours 1-200, and its odorant 17 (cabbage) is row 17. The appendix does not mark food vs non-food, so no category column is added. No odour maps to a PubChem CID (named commercial products), so there is no molecules.csv and no CID column. All 200 stimuli are unresolved by design."""
+
+[raw]
+"DataSheet1.docx" = "Supplementary Material SM1 as downloaded (Europe PMC supplementaryFiles for PMC4995200), 47,828 bytes, md5 010b00a453e7746734acc76c5de4800f"
+
+[processed]
+"stimuli.csv" = "200 odours: Stimulus (odour number 1-200), name (as printed), supplier, caution_contaminated"
+"behavior_1.csv" = "Wide (native): Stimulus + 11 mean ratings: familiarity_1_7, intensity_1_7, pleasantness_1_7, irritability_1_7, context_availability_1_7, hedonic_strength_0_3, complexity_1_7, age_of_acquisition_years, frequency_1_7, describability_1_7, verbalisability_0_3"
+
+[code]
+"main.py" = "Processing workflow (docx table parsed with zipfile + xml.etree; no extra dependency)"
+"qc.py" = "QC checks against the paper (Table 2 correlations, R2 values, scales) and the raw docx; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 200
+n_molecules = 0
+n_rows = 400
+unresolved_stimuli = 200
+notes = "All 200 stimuli are named commercial odours (Dale Air) without CIDs, by design"

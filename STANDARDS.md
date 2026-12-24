@@ -222,6 +222,8 @@ that forbid redistribution, but with a real olfaction link and a public or gated
 - `[source] terms` = the exact quoted terms of use, with `license_url` pointing at them. [V]
 - `[raw]` entries are inline tables with `url`, `sha256`, `size_bytes` (sha256 may be omitted only for
   gated sources; say so in `extra`). [V]
+- `[outputs]` (instead of `[processed]`, which a link-only manifest MUST NOT have) lists every
+  table `main.py` builds locally: `"behavior_1.csv" = "description with units"`. Names follow §§4-9. [V]
 - `main.py` downloads from the source (or, for login/agreement-gated sources, expects files the user
   obtained themselves at a documented path; never work around a gate) and builds the standard
   tables locally, following §§4-10 exactly as if they were committed.

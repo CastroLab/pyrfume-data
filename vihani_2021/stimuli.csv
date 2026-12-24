@@ -1,0 +1,73 @@
+Stimulus,CID,name,source_label,source_name,odor_category,concentration_pct,concentration_M,concentration_label,control_group_derived,source_file
+100mM_CPD,10409,cyclopentadecanone,CPD,Cyclopentadecanone,Ketones,,0.1,100mM,C01,olfr_de/pS6_DE_100mM_CPD.csv
+100p_2m2t,16867,2-methyl-2-thiazoline,2m2t,2M2T,Thiazole/thiazolines,100.0,,100p,C02,olfr_de/pS6_DE_100p_2m2t.csv
+100p_acetophenone,7410,acetophenone,acetophenone,Acetophenone,Ketones,100.0,,100p,C03,olfr_de/pS6_DE_100p_acetophenone.csv
+100p_ebFarnesene,5281517,trans-beta-farnesene,ebFarnesene,(E)-β-farnesene,Others,100.0,,100p,C04,olfr_de/pS6_DE_100p_ebFarnesene.csv
+100p_sbt,162148,"2-(sec-butyl)-4,5-dihydrothiazole",sbt,SBT,Thiazole/thiazolines,100.0,,100p,C05,olfr_de/pS6_DE_100p_sbt.csv
+100p_tmt,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",tmt,TMT,Thiazole/thiazolines,100.0,,100p,C06,olfr_de/pS6_DE_100p_tmt.csv
+100uM_MTMT,122370,(methylthio)methanethiol,MTMT,(Methylthio)methanethiol,Sulfurous,,0.0001,100uM,C04,olfr_de/pS6_DE_100uM_MTMT.csv
+10mM_MTMT,122370,(methylthio)methanethiol,MTMT,(Methylthio)methanethiol,Sulfurous,,0.01,10mM,C07,olfr_de/pS6_DE_10mM_MTMT.csv
+10p_n2octanol,80080,(r)-2-octanol,n2octanol,(-)-2-Octanol,Alcohols,10.0,,10p,C08,olfr_de/pS6_DE_10p_n2octanol.csv
+10p_p2octanol,2723888,"2-octanol, (2s)-",p2octanol,(+)-2-Octanol,Alcohols,10.0,,10p,C08,olfr_de/pS6_DE_10p_p2octanol.csv
+10p_tmt,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",tmt,TMT,Thiazole/thiazolines,10.0,,10p,C09,olfr_de/pS6_DE_10p_tmt.csv
+1M_nMenthol,16666,l-menthol,nMenthol,(-)-Menthol,Alcohols,,1.0,1M,C10,olfr_de/pS6_DE_1M_nMenthol.csv
+1M_pMenthol,165675,(+)-menthol,pMenthol,(+)-Menthol,Alcohols,,1.0,1M,C10,olfr_de/pS6_DE_1M_pMenthol.csv
+1p_25dmp,31252,"2,5-dimethylpyrazine",25dmp,"2,5-Dimethylpyrazine",Pyridine/pyrazines,1.0,,1p,C04,olfr_de/pS6_DE_1p_25dmp.csv
+1p_2e3mp,27457,2-ethyl-3-methylpyrazine,2e3mp,2-Ethyl-3-methylpyrazine,Pyridine/pyrazines,1.0,,1p,C11,olfr_de/pS6_DE_1p_2e3mp.csv
+1p_2hac,8375,2'-hydroxyacetophenone,2hac,,,1.0,,1p,C12,olfr_de/pS6_DE_1p_2hac.csv
+1p_2heptanone,8051,2-heptanone,2heptanone,2-Heptanone,Ketones,1.0,,1p,C13,olfr_de/pS6_DE_1p_2heptanone.csv
+1p_2hexanone,11583,2-hexanone,2hexanone,2-Hexanone,Ketones,1.0,,1p,C14,olfr_de/pS6_DE_1p_2hexanone.csv
+1p_2m2p,5319754,(e)-2-methyl-2-pentenal,2m2p,2-Methyl-2-pentenal,Aldehydes,1.0,,1p,C15,olfr_de/pS6_DE_1p_2m2p.csv
+1p_2m2t,16867,2-methyl-2-thiazoline,2m2t,2M2T,Thiazole/thiazolines,1.0,,1p,C02,olfr_de/pS6_DE_1p_2m2t.csv
+1p_2phenylAlcohol,6054,2-phenylethanol,2phenylAlcohol,2-Phenylethanol,Alcohols,1.0,,1p,C14,olfr_de/pS6_DE_1p_2phenylAlcohol.csv
+1p_3methyl1butanethiol,10925,3-methyl-1-butanethiol,3methyl1butanethiol,3-Methyl-1-butanethiol,Sulfurous,1.0,,1p,C16,olfr_de/pS6_DE_1p_3methyl1butanethiol.csv
+1p_4methylAC,8500,4'-methylacetophenone,4methylAC,4-Methylacetophenone,Ketones,1.0,,1p,C17,olfr_de/pS6_DE_1p_4methylAC.csv
+1p_Benzaldehyde,240,benzaldehyde,Benzaldehyde,Benzaldehyde,Aldehydes,1.0,,1p,C18,olfr_de/pS6_DE_1p_Benzaldehyde.csv
+1p_Octanal,454,octanal,Octanal,Octanal,Aldehydes,1.0,,1p,C19,olfr_de/pS6_DE_1p_Octanal.csv
+1p_aPinene,6654,alpha-pinene,aPinene,α-Pinene,Others,1.0,,1p,C20,olfr_de/pS6_DE_1p_aPinene.csv
+1p_acetophenone,7410,acetophenone,acetophenone,Acetophenone,Ketones,1.0,,1p,C03,olfr_de/pS6_DE_1p_acetophenone.csv
+1p_bCaryophyllene,5281515,beta-caryophyllene,bCaryophyllene,,,1.0,,1p,C21,olfr_de/pS6_DE_1p_bCaryophyllene.csv
+1p_bDamascone,32052,"1-(2,6,6-trimethyl-1-cyclohexen-1-yl)-2-buten-1-one",bDamascone,β-Damascone,Ketones,1.0,,1p,C20,olfr_de/pS6_DE_1p_bDamascone.csv
+1p_bIonone,638014,beta-ionone,bIonone,β-Ionone,Ketones,1.0,,1p,C22,olfr_de/pS6_DE_1p_bIonone.csv
+1p_butyricAcid,264,butyric acid,butyricAcid,Butyric acid,Carboxylic acids,1.0,,1p,C23,olfr_de/pS6_DE_1p_butyricAcid.csv
+1p_citronellol,8842,citronellol,citronellol,Citronellol,Alcohols,1.0,,1p,C24,olfr_de/pS6_DE_1p_citronellol.csv
+1p_diacetyl,650,"2,3-butanedione",diacetyl,Diacetyl,Ketones,1.0,,1p,C25,olfr_de/pS6_DE_1p_diacetyl.csv
+1p_dimethylSulfide,1068,dimethyl sulfide,dimethylSulfide,,,1.0,,1p,C22,olfr_de/pS6_DE_1p_dimethylSulfide.csv
+1p_dimethyltrisulfide,19310,dimethyl trisulfide,dimethyltrisulfide,Dimethyl trisulfide,Sulfurous,1.0,,1p,C26,olfr_de/pS6_DE_1p_dimethyltrisulfide.csv
+1p_ethylButyrate,7762,ethyl butyrate,ethylButyrate,Ethyl butyrate,Esters,1.0,,1p,C27,olfr_de/pS6_DE_1p_ethylButyrate.csv
+1p_ethylTiglate,5281163,ethyl tiglate,ethylTiglate,Ethyl tiglate,Tiglates,1.0,,1p,C28,olfr_de/pS6_DE_1p_ethylTiglate.csv
+1p_geranoil,637566,geraniol,geranoil,,,1.0,,1p,C22,olfr_de/pS6_DE_1p_geranoil.csv
+1p_guaiacol,460,guaiacol,guaiacol,Guaiacol,Alcohols,1.0,,1p,C24,olfr_de/pS6_DE_1p_guaiacol.csv
+1p_heptanal,8130,heptanal,heptanal,Heptanal,Aldehydes,1.0,,1p,C29,olfr_de/pS6_DE_1p_heptanal.csv
+1p_heptanoicAcid,8094,heptanoic acid,heptanoicAcid,Heptanoic acid,Carboxylic acids,1.0,,1p,C28,olfr_de/pS6_DE_1p_heptanoicAcid.csv
+1p_hexylTiglate,637523,hexyl tiglate,hexylTiglate,Hexyl tiglate,Tiglates,1.0,,1p,C11,olfr_de/pS6_DE_1p_hexylTiglate.csv
+1p_indole,798,indole,indole,,,1.0,,1p,C23,olfr_de/pS6_DE_1p_indole.csv
+1p_isoamylAcetate,31276,isoamyl acetate,isoamylAcetate,Isoamyl acetate,Esters,1.0,,1p,C30,olfr_de/pS6_DE_1p_isoamylAcetate.csv
+1p_isopropylTiglate,5367745,isopropyl tiglate,isopropylTiglate,Isopropyl tiglate,Tiglates,1.0,,1p,C11,olfr_de/pS6_DE_1p_isopropylTiglate.csv
+1p_linalool,6549,linalool,linalool,Linalool,Alcohols,1.0,,1p,C27,olfr_de/pS6_DE_1p_linalool.csv
+1p_methylSalicylate,4133,methyl salicylate,methylSalicylate,Methyl salicylate,Esters,1.0,,1p,C31,olfr_de/pS6_DE_1p_methylSalicylate.csv
+1p_nCarvone,439570,(-)-carvone,nCarvone,(-)-Carvone,Ketones,1.0,,1p,C32,olfr_de/pS6_DE_1p_nCarvone.csv
+1p_nDihydrocarveol,443163,"cyclohexanol, 2-methyl-5-(1-methylethenyl)-, (1r,2r,5r)-rel-",nDihydrocarveol,,,1.0,,1p,C33,olfr_de/pS6_DE_1p_nDihydrocarveol.csv
+1p_ntmt,61653,"2,4,5-trimethylthiazole",ntmt,nTMT,Thiazole/thiazolines,1.0,,1p,C34,olfr_de/pS6_DE_1p_ntmt.csv
+1p_pCarvone,16724,d-carvone,pCarvone,(+)-Carvone,Ketones,1.0,,1p,C32,olfr_de/pS6_DE_1p_pCarvone.csv
+1p_pDihydrocarveol,89755,"cyclohexanol, 2-methyl-5-(1-methylethenyl)-, (1.alpha.,2.beta.,5.alpha.)-",pDihydrocarveol,,,1.0,,1p,C33,olfr_de/pS6_DE_1p_pDihydrocarveol.csv
+1p_pLimonene,440917,d-limonene,pLimonene,(+)-Limonene,Others,1.0,,1p,C35,olfr_de/pS6_DE_1p_pLimonene.csv
+1p_paraCresol,2879,p-cresol,paraCresol,p-Cresol,Alcohols,1.0,,1p,C26,olfr_de/pS6_DE_1p_paraCresol.csv
+1p_propionicAcid,1032,propionic acid,propionicAcid,,,1.0,,1p,C35,olfr_de/pS6_DE_1p_propionicAcid.csv
+1p_pyridine,1049,pyridine,pyridine,Pyridine,Pyridine/pyrazines,1.0,,1p,C36,olfr_de/pS6_DE_1p_pyridine.csv
+1p_sbt,162148,"2-(sec-butyl)-4,5-dihydrothiazole",sbt,SBT,Thiazole/thiazolines,1.0,,1p,C05,olfr_de/pS6_DE_1p_sbt.csv
+1p_tbm,6387,2-methyl-2-propanethiol,tbm,2-Methyl-2-propanethiol,Sulfurous,1.0,,1p,C25,olfr_de/pS6_DE_1p_tbm.csv
+1p_tmt,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",tmt,TMT,Thiazole/thiazolines,1.0,,1p,C06,olfr_de/pS6_DE_1p_tmt.csv
+1p_transCinnamaldehyde,637511,cinnamaldehyde,transCinnamaldehyde,Trans-cinnamaldehyde,Aldehydes,1.0,,1p,C15,olfr_de/pS6_DE_1p_transCinnamaldehyde.csv
+3mM_androstenone,6852393,androstenone,androstenone,,,,0.003,3mM,C30,olfr_de/pS6_DE_3mM_androstenone.csv
+77p_dhb,536095,"3,4-dehydrobrevicomin",dhb,DHB,Others,77.0,,77p,C08,olfr_de/pS6_DE_77p_dhb.csv
+p01_acetophenone,7410,acetophenone,acetophenone,Acetophenone,Ketones,0.01,,p01,C37,olfr_de/pS6_DE_p01_acetophenone.csv
+p01_anisaldehyde,31244,4-methoxybenzaldehyde,anisaldehyde,Anisaldehyde,Aldehydes,0.01,,p01,C38,olfr_de/pS6_DE_p01_anisaldehyde.csv
+p01_citral,638011,citral,citral,Citral,Aldehydes,0.01,,p01,C38,olfr_de/pS6_DE_p01_citral.csv
+p01_cyclopentanethiol,15510,cyclopentanethiol,cyclopentanethiol,Cyclopentanethiol,Sulfurous,0.01,,p01,C39,olfr_de/pS6_DE_p01_cyclopentanethiol.csv
+p01_e2butene1thiol,6433451,(e)-2-butene-1-thiol,e2butene1thiol,2-Butene-1-thiol,Sulfurous,0.01,,p01,C39,olfr_de/pS6_DE_p01_e2butene1thiol.csv
+p01_sbt,162148,"2-(sec-butyl)-4,5-dihydrothiazole",sbt,SBT,Thiazole/thiazolines,0.01,,p01,C20,olfr_de/pS6_DE_p01_sbt.csv
+p01_tmt,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",tmt,TMT,Thiazole/thiazolines,0.01,,p01,C09,olfr_de/pS6_DE_p01_tmt.csv
+p1_acetophenone,7410,acetophenone,acetophenone,Acetophenone,Ketones,0.1,,p1,C37,olfr_de/pS6_DE_p1_acetophenone.csv
+p1_isovalericAcid,10430,isovaleric acid,isovalericAcid,Isovaleric acid,Carboxylic acids,0.1,,p1,C30,olfr_de/pS6_DE_p1_isovalericAcid.csv
+p1_tmt,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",tmt,TMT,Thiazole/thiazolines,0.1,,p1,C09,olfr_de/pS6_DE_p1_tmt.csv
