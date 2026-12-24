@@ -15,6 +15,7 @@ terms = """Conflicting statements; the more restrictive (CC BY-NC 4.0, the autho
 (3) LICENSE inside quantumscents.zip (copied verbatim to LICENSE here): "Attribution-NonCommercial 4.0 International" ... "Attribution-NonCommercial 4.0 International Public License". \
 Non-commercial use only; attribution to Burns & Rogers 2023 (J Chem Inf Model 63(23):7330-7337) and the Zenodo deposit is required. NC data approved for inclusion by the maintainer."""
 accessed = 2026-12-24
+related = "Overlap: 92 of the 102 CIDs in chen_2025 (MORE-Q-G1, PBE/def2-TZVPP+D3 on GFN2-xTB geometries) are in this archive too, computed at a different level of theory on different geometries."
 extra = """Data release: Zenodo 10.5281/zenodo.8239854 (concept 10.5281/zenodo.8239853, version 1.0.0, the only version), authors J Burns, D Rogers, published 2023-08-11. Paper: JW Burns, DM Rogers, J Chem Inf Model 2023, 63(23):7330-7337, PMID 37988325. \
 Computational chemistry, not a perception experiment: one stimulus per molecule, no subjects. The 3,522 molecules are exactly the pyrfume-data leffingwell/molecules.csv set (the authors built it from that file); Stimulus is the source's molecule key (HDF5 group / xyz file name), which is the pyrfume leffingwell Stimulus ID: a PubChem CID when positive (3,487) and a pyrfume placeholder ID when negative (35). \
 Method (source dataset/main.py and converttoxyz.sh): SMILES -> 3D with Open Babel --gen3d best (a few geometries were taken from PubChem; listed in converttoxyz.sh), then a single-point PySCF RKS PBE0/aug-cc-pVDZ calculation (no geometry optimisation), neutral singlet, with Hirshfeld analysis. \
@@ -40,7 +41,7 @@ Molecules: positive keys are source CIDs (via source_cid); negative keys were re
 "qc.py" = "QC checks against the raw zip, the paper and PubChem; writes qc_report.json (needs RDKit)"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 3522
 n_molecules = 3487
 n_rows = 109322

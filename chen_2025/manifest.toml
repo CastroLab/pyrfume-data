@@ -14,7 +14,7 @@ license_url = "https://zenodo.org/records/13741197"
 license_class = "open"
 terms = "Zenodo record 13741197 metadata license: cc-by-4.0 (Creative Commons Attribution 4.0 International). Article (Sci Data 12:324): \"This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made.\""
 accessed = 2026-12-24
-related = "Code / user guide: https://github.com/LiC1117/MORE-Q (MIT license per its LICENSE file; not used by main.py). Molecule selection: Keller & Vosshall 2016 (pyrfume archive keller_2016) intersected with Drabinska et al. 2021 J Breath Res 15:034001 (skin volatilome)."
+related = "Code / user guide: https://github.com/LiC1117/MORE-Q (MIT license per its LICENSE file; not used by main.py). Molecule selection: Keller & Vosshall 2016 (pyrfume archive keller_2016) intersected with Drabinska et al. 2021 J Breath Res 15:034001 (skin volatilome). Overlap: 92 of these 102 CIDs are also in burns_2023 (PBE0/aug-cc-pVDZ single points on the leffingwell set), a different level of theory on different geometries."
 extra = """
 WHAT THIS IS. Computed (not measured) data. MORE-Q-G1 'OM' group: 102 body-odour-volatilome (BOV) molecules, each one geometry optimised with GFN2-xTB+D4 (xTB 6.6.0), then a single-point PBE/def2-TZVPP+D3 calculation (ORCA 5.0.3) giving 37 properties (paper Table 2). One geometry (conformer) per molecule; no conformer ensemble is released for G1. Tag 'nonbiological' (pure computational chemistry, STANDARDS section 4) + 'physicochemical'. There are no subjects, so no subjects.csv. Stimulus = source molecule key ('01_om'..'102_om'; bov_index = the number used in SI Fig. S1).
 
@@ -46,7 +46,7 @@ NOT INCLUDED. (1) MORE_Q_G1.hdf5 'REC' group: 18 synthetic mucin-derived glycan 
 "build_cids_cache.py" = "One-off identity reconstruction (RDKit xyz -> InChIKey) and PubChem bulk lookup that writes cids_cache.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 102
 n_molecules = 102
 n_rows = 4861

@@ -55,7 +55,7 @@ DATA NOTES. Raw header says Date[yyyy-mm-dd] but values are yy-mm-dd (e.g. 24-02
 "qc.py" = "QC against the raw zip, the authors' extracted_features.csv and the paper; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 5
 n_molecules = 3
 n_rows = 43400
