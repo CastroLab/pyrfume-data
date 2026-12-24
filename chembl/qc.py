@@ -13,6 +13,7 @@ import glob
 import json
 import random
 import re
+from urllib.parse import unquote
 from collections import Counter
 from pathlib import Path
 
@@ -31,7 +32,7 @@ def load(prefix, key):
 def norm_doi(s):
     if not s:
         return None
-    return re.sub(r"^https?://(dx\.)?doi\.org/", "", s.strip().lower()) or None
+    return re.sub(r"^https?://(dx\.)?doi\.org/", "", unquote(s.strip()).lower()) or None
 
 
 def main():
@@ -135,15 +136,36 @@ def main():
         rows = list(csv.DictReader(m2.open(encoding="utf-8"), delimiter=";"))
         m2doi = Counter(norm_doi(r["DOI"]) for r in rows)
         shared = {d: m2doi[norm_doi(docs[d]["doi"])] for d in dd if norm_doi(docs[d]["doi"]) in m2doi}
-        genes = {"OR51E2", "OR5K1", "OR10J3"}
-        m2pairs = {(r["Gene ID"], r["InChI Key"]) for r in rows if r["Gene ID"] in genes and r["InChI Key"]}
-        stk = dict(zip(st["Stimulus"], st["standard_inchi_key"]))
+        # M2OR writes receptors as bare symbols (OR5K1) or with a lowercase species prefix and an
+        # optional variant suffix (hOR5K1, btOR5K1, hOR10J3_Q235R_ E319G). Normalise to the bare,
+        # upper-case symbol and keep Homo sapiens rows only; a row also counts when its UniProt
+        # accession is one of the three human targets (the accession is blank on many M2OR rows).
         sg = dict(zip(sb["Subject"], sb["gene_symbol"]))
+        hs = sb[(sb["species"] == "Homo sapiens") & (sb["target_type"] == "olfactory receptor")]
+        acc = dict(zip(hs["accession"], hs["gene_symbol"]))  # Q8NHB7 OR5K1, Q9H255 OR51E2, Q5JRS4 OR10J3
+        genes = set(acc.values())
+
+        def m2sym(r):
+            s = re.sub(r"^[a-z]+", "", r["Gene ID"].strip()).split("_")[0].upper()
+            return s if s in genes else acc.get(r["Uniprot ID"].strip())
+
+        hum = [(m2sym(r), r) for r in rows if r["species"].strip().lower() == "homo sapiens"]
+        hum = [(g, r) for g, r in hum if g]
+        m2pairs = {(g, r["InChI Key"].strip()) for g, r in hum if r["InChI Key"].strip()}
+        stk = dict(zip(st["Stimulus"], st["standard_inchi_key"]))
         ors = p1[p1["Subject"].map(sg).isin(genes)]
-        pairs = {(sg[s], stk[x]) for s, x in zip(ors["Subject"], ors["Stimulus"]) if stk[x]}
+        rs_pairs = {(sg[s], x) for s, x in zip(ors["Subject"], ors["Stimulus"])}
+        pairs = {(g, stk[x]) for g, x in rs_pairs if stk[x]}
         ov["m2or"] = {"file": m2.name, "documents_shared_by_doi": len(shared), "m2or_rows_from_shared_documents": sum(shared.values()),
-                      "m2or_rows_for_OR51E2_OR5K1_OR10J3": sum(1 for r in rows if r["Gene ID"] in genes),
+                      "receptor_matching": "Homo sapiens rows; Gene ID with lowercase species prefix and variant suffix stripped, case-insensitive, or UniProt accession",
+                      "m2or_human_rows_for_OR51E2_OR5K1_OR10J3": len(hum),
+                      "m2or_human_rows_by_receptor": dict(sorted(Counter(g for g, _ in hum).items())),
+                      "m2or_human_rows_variant_receptors": sum(1 for _, r in hum if r["Mutation"].strip()),
+                      "m2or_references_for_OR51E2_OR5K1_OR10J3": len({norm_doi(r["DOI"]) for _, r in hum}),
+                      "m2or_nonhuman_rows_for_these_symbols": sum(1 for r in rows if r["species"].strip().lower() != "homo sapiens"
+                                                                   and re.sub(r"^[a-z]+", "", r["Gene ID"].strip()).split("_")[0].upper() in genes),
                       "m2or_rows_taar_any": sum(1 for r in rows if "taar" in r["Gene ID"].lower()),
+                      "or_receptor_stimulus_pairs_archive": len(rs_pairs),
                       "or_receptor_molecule_pairs_archive": len(pairs),
                       "or_receptor_molecule_pairs_also_in_m2or": len(pairs & m2pairs)}
     else:

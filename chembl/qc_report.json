@@ -585,10 +585,20 @@
     "file": "M2OR_20230428.csv",
     "documents_shared_by_doi": 0,
     "m2or_rows_from_shared_documents": 0,
-    "m2or_rows_for_OR51E2_OR5K1_OR10J3": 127,
+    "receptor_matching": "Homo sapiens rows; Gene ID with lowercase species prefix and variant suffix stripped, case-insensitive, or UniProt accession",
+    "m2or_human_rows_for_OR51E2_OR5K1_OR10J3": 662,
+    "m2or_human_rows_by_receptor": {
+     "OR10J3": 102,
+     "OR51E2": 253,
+     "OR5K1": 307
+    },
+    "m2or_human_rows_variant_receptors": 10,
+    "m2or_references_for_OR51E2_OR5K1_OR10J3": 18,
+    "m2or_nonhuman_rows_for_these_symbols": 175,
     "m2or_rows_taar_any": 0,
+    "or_receptor_stimulus_pairs_archive": 83,
     "or_receptor_molecule_pairs_archive": 82,
-    "or_receptor_molecule_pairs_also_in_m2or": 25
+    "or_receptor_molecule_pairs_also_in_m2or": 33
    },
    "iobpdb": {
     "file": "OBP_info.csv",
