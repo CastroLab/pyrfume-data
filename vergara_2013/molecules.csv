@@ -1,0 +1,11 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+177,44.05,CC=O,acetaldehyde,acetaldehyde
+180,58.08,CC(=O)C,propan-2-one,acetone
+222,17.03,N,azane,ammonia
+241,78.11,C1=CC=CC=C1,benzene,benzene
+263,74.12,CCCCO,butan-1-ol,1-butanol
+281,28.01,[C-]#[O+],carbon monoxide,carbon monoxide
+297,16.04,C,methane,methane
+887,32.04,CO,methanol,methanol
+1140,92.14,CC1=CC=CC=C1,toluene,toluene
+6325,28.05,C=C,ethene,ethylene
