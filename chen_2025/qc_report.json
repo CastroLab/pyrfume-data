@@ -1,0 +1,478 @@
+{
+ "archive": "chen_2025",
+ "date": "2026-12-24",
+ "counts": {
+  "paper": {
+   "bov_molecules": 102,
+   "receptors": 18,
+   "atoms_per_bov": "7 to 53",
+   "properties": "39 in Table 2 (37 computed + atNUM, atXYZ)"
+  },
+  "archive": {
+   "stimuli": 102,
+   "molecules": 102,
+   "unresolved": 0,
+   "n_atoms_min": 7,
+   "n_atoms_max": 53,
+   "physiology_1_rows": 102,
+   "physiology_1_property_columns": 69,
+   "physiology_2_rows": 2311,
+   "physiology_3_rows": 2244,
+   "hdf5_om_groups": 102,
+   "hdf5_keys_per_om": 39
+  },
+  "match": true
+ },
+ "spot_checks": {
+  "seed": 20261224,
+  "exact_match": true,
+  "rows": [
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "102_om",
+    "hdf5_key": "ePBE+D3",
+    "source": -5284.069312,
+    "archive": -5284.069312
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "102_om",
+    "hdf5_key": "HLgap",
+    "source": 6.2657,
+    "archive": 6.2657
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "102_om",
+    "hdf5_key": "DIP",
+    "source": 1.47557,
+    "archive": 1.47557
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "102_om",
+    "hdf5_key": "mPOL",
+    "source": 44.92371,
+    "archive": 44.92371
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "63_om",
+    "hdf5_key": "ePBE+D3",
+    "source": -9428.441509,
+    "archive": -9428.441509
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "63_om",
+    "hdf5_key": "HLgap",
+    "source": 4.1358,
+    "archive": 4.1358
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "63_om",
+    "hdf5_key": "DIP",
+    "source": 1.21333,
+    "archive": 1.21333
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "63_om",
+    "hdf5_key": "mPOL",
+    "source": 85.76103,
+    "archive": 85.76103
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "10_om",
+    "hdf5_key": "ePBE+D3",
+    "source": -10464.434639,
+    "archive": -10464.434639
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "10_om",
+    "hdf5_key": "HLgap",
+    "source": 3.1111,
+    "archive": 3.1111
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "10_om",
+    "hdf5_key": "DIP",
+    "source": 3.00332,
+    "archive": 3.00332
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "10_om",
+    "hdf5_key": "mPOL",
+    "source": 95.60751,
+    "archive": 95.60751
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "70_om",
+    "hdf5_key": "ePBE+D3",
+    "source": -10594.491922,
+    "archive": -10594.491922
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "70_om",
+    "hdf5_key": "HLgap",
+    "source": 4.0069,
+    "archive": 4.0069
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "70_om",
+    "hdf5_key": "DIP",
+    "source": 2.47748,
+    "archive": 2.47748
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "70_om",
+    "hdf5_key": "mPOL",
+    "source": 104.62928,
+    "archive": 104.62928
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "02_om",
+    "hdf5_key": "ePBE+D3",
+    "source": -16849.34311,
+    "archive": -16849.34311
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "02_om",
+    "hdf5_key": "HLgap",
+    "source": 4.6269,
+    "archive": 4.6269
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "02_om",
+    "hdf5_key": "DIP",
+    "source": 1.09397,
+    "archive": 1.09397
+   },
+   {
+    "table": "physiology_1.csv",
+    "Stimulus": "02_om",
+    "hdf5_key": "mPOL",
+    "source": 159.96796,
+    "archive": 159.96796
+   },
+   {
+    "table": "physiology_2.csv",
+    "Stimulus": "72_om",
+    "atom": 23,
+    "source": [
+     1,
+     5.59444,
+     -3.908174,
+     0.986051,
+     0.061704,
+     -0.001788
+    ],
+    "archive": [
+     1,
+     5.59444,
+     -3.908174,
+     0.986051,
+     0.061704,
+     -0.001788
+    ]
+   },
+   {
+    "table": "physiology_2.csv",
+    "Stimulus": "18_om",
+    "atom": 8,
+    "source": [
+     1,
+     0.207278,
+     -0.625038,
+     0.509873,
+     0.07394,
+     -0.001868
+    ],
+    "archive": [
+     1,
+     0.207278,
+     -0.625038,
+     0.509873,
+     0.07394,
+     -0.001868
+    ]
+   },
+   {
+    "table": "physiology_2.csv",
+    "Stimulus": "75_om",
+    "atom": 15,
+    "source": [
+     1,
+     2.312253,
+     -0.304259,
+     -1.742361,
+     0.052263,
+     -0.004979
+    ],
+    "archive": [
+     1,
+     2.312253,
+     -0.304259,
+     -1.742361,
+     0.052263,
+     -0.004979
+    ]
+   },
+   {
+    "table": "physiology_2.csv",
+    "Stimulus": "34_om",
+    "atom": 3,
+    "source": [
+     6,
+     -1.033288,
+     -2.358864,
+     0.025692,
+     -0.207593,
+     -0.00416
+    ],
+    "archive": [
+     6,
+     -1.033288,
+     -2.358864,
+     0.025692,
+     -0.207593,
+     -0.00416
+    ]
+   },
+   {
+    "table": "physiology_2.csv",
+    "Stimulus": "36_om",
+    "atom": 31,
+    "source": [
+     1,
+     9.797558,
+     3.113536,
+     3.430355,
+     0.058658,
+     -0.003312
+    ],
+    "archive": [
+     1,
+     9.797558,
+     3.113536,
+     3.430355,
+     0.058658,
+     -0.003312
+    ]
+   },
+   {
+    "table": "physiology_3.csv",
+    "Stimulus": "46_om",
+    "orbital": 1,
+    "source": -10.1455,
+    "archive": -10.1455
+   },
+   {
+    "table": "physiology_3.csv",
+    "Stimulus": "07_om",
+    "orbital": 3,
+    "source": -10.5677,
+    "archive": -10.5677
+   },
+   {
+    "table": "physiology_3.csv",
+    "Stimulus": "68_om",
+    "orbital": 15,
+    "source": 1.0218,
+    "archive": 1.0218
+   },
+   {
+    "table": "physiology_3.csv",
+    "Stimulus": "81_om",
+    "orbital": 4,
+    "source": -9.2618,
+    "archive": -9.2618
+   },
+   {
+    "table": "physiology_3.csv",
+    "Stimulus": "84_om",
+    "orbital": 7,
+    "source": -9.4705,
+    "archive": -9.4705
+   }
+  ]
+ },
+ "full_value_equality_hdf5_vs_csv": true,
+ "cid_checks": {
+  "n": 12,
+  "all_102_in_keller_2016": true,
+  "rows": [
+   {
+    "Stimulus": "23_om",
+    "bov_index": 23,
+    "smiles_from_xyz": "CCCCCC[C@H]1CCC(=O)O1",
+    "CID": 12813,
+    "pubchem_name": "gamma-decalactone",
+    "pubchem_smiles": "CCCCCCC1CCC(=O)O1",
+    "keller_2016_name": "gamma-decalactone",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "91_om",
+    "bov_index": 91,
+    "smiles_from_xyz": "CCCCCCCCCCCCCC(=O)OC(C)C",
+    "CID": 8042,
+    "pubchem_name": "isopropyl myristate",
+    "pubchem_smiles": "CCCCCCCCCCCCCC(=O)OC(C)C",
+    "keller_2016_name": "Isopropyl myristate",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "67_om",
+    "bov_index": 67,
+    "smiles_from_xyz": "CCCCCCCCC(=O)OC",
+    "CID": 15606,
+    "pubchem_name": "methyl nonanoate",
+    "pubchem_smiles": "CCCCCCCCC(=O)OC",
+    "keller_2016_name": "Methyl nonanoate",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "44_om",
+    "bov_index": 44,
+    "smiles_from_xyz": "CCCCCCC(=O)O",
+    "CID": 8094,
+    "pubchem_name": "heptanoic acid",
+    "pubchem_smiles": "CCCCCCC(=O)O",
+    "keller_2016_name": "Heptanoic Acid",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "21_om",
+    "bov_index": 21,
+    "smiles_from_xyz": "CCC(C)=O",
+    "CID": 6569,
+    "pubchem_name": "2-butanone",
+    "pubchem_smiles": "CCC(=O)C",
+    "keller_2016_name": "2-butanone",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "26_om",
+    "bov_index": 26,
+    "smiles_from_xyz": "CCCCCCCCC(C)=O",
+    "CID": 12741,
+    "pubchem_name": "2-decanone",
+    "pubchem_smiles": "CCCCCCCCC(=O)C",
+    "keller_2016_name": "2-decanone",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "20_om",
+    "bov_index": 20,
+    "smiles_from_xyz": "CCCCO",
+    "CID": 263,
+    "pubchem_name": "1-butanol",
+    "pubchem_smiles": "CCCCO",
+    "keller_2016_name": "butanol",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "83_om",
+    "bov_index": 83,
+    "smiles_from_xyz": "OCC(O)CO",
+    "CID": 753,
+    "pubchem_name": "glycerol",
+    "pubchem_smiles": "C(C(CO)O)O",
+    "keller_2016_name": "glycerol",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "72_om",
+    "bov_index": 72,
+    "smiles_from_xyz": "CCCCCCCC(=O)O",
+    "CID": 379,
+    "pubchem_name": "octanoic acid",
+    "pubchem_smiles": "CCCCCCCC(=O)O",
+    "keller_2016_name": "Octanoic acid",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "99_om",
+    "bov_index": 99,
+    "smiles_from_xyz": "CC(=O)O",
+    "CID": 176,
+    "pubchem_name": "acetic acid",
+    "pubchem_smiles": "CC(=O)O",
+    "keller_2016_name": "acetic acid",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "71_om",
+    "bov_index": 71,
+    "smiles_from_xyz": "CCCCCCCC",
+    "CID": 356,
+    "pubchem_name": "octane",
+    "pubchem_smiles": "CCCCCCCC",
+    "keller_2016_name": "Octane",
+    "si_fig_s1": "structure consistent (visual)"
+   },
+   {
+    "Stimulus": "46_om",
+    "bov_index": 46,
+    "smiles_from_xyz": "C=C[C@@H](O)CCCC",
+    "CID": 21057,
+    "pubchem_name": "1-hepten-3-ol",
+    "pubchem_smiles": "CCCCC(C=C)O",
+    "keller_2016_name": "1-Hepten-3-ol",
+    "si_fig_s1": "structure consistent (visual)"
+   }
+  ],
+  "visual_check_vs_si_fig_s1": "all 102 structures compared by eye with SI Fig. S1 (numbers 1-102 = bov_index): consistent",
+  "pubchem_smiles_connectivity_matches_geometry": "102/102 (stereo-stripped InChIKey of the CID's PubChem SMILES equals that of the geometry)",
+  "pubchem_smiles_full_inchikey_matches_geometry": "94/102 (rest: geometry is one stereoisomer of a stereo-unspecified record)"
+ },
+ "ranges": {
+  "homo_lumo_gap_eV": [
+   2.7866,
+   7.575
+  ],
+  "dipole_total_D": [
+   1e-05,
+   4.76617
+  ],
+  "polarizability_isotropic_bohr3": [
+   29.03743,
+   221.83977
+  ],
+  "radius_of_gyration_A": [
+   1.133174,
+   5.347926
+  ],
+  "max_abs_force_eV_per_A": 0.028024,
+  "sum_mulliken_charge_per_molecule_max_abs": 4.0000000000595115e-06,
+  "missing_values": 0
+ },
+ "internal_consistency": {
+  "HLgap_eq_eL_minus_eH_max_abs_dev": 8.9e-16,
+  "mPOL_eq_mean_diag_mTPOL_max_abs_dev": 6.7e-06,
+  "RG_recomputed_from_xyz_max_abs_dev_A": 5.9e-07,
+  "rot_const_from_IM_eigenvalues_rel_dev": [
+   -9.9e-07,
+   -9.3e-07
+  ],
+  "vEDIP_plus_vNDIP_eq_vDIP_max_abs_dev": 1e-05,
+  "unit_finding_dipole_vectors": "|vDIP|*2.541746/DIP in [0.99988, 1.00016] -> vEDIP/vNDIP/vDIP are e*a0, not D as in Table 2",
+  "unit_finding_mQP": "mQP = mean(diag(NQP+EQP)) to 6.7e-6; TQP/(NQP+EQP) in [1.345025, 1.345047] -> mQP is e*a0^2, TQP Buckingham",
+  "vRSDIP": "|vRSDIP|/DIP in [0.99996, 1.00001] -> Debye as stated"
+ },
+ "determinism": "main.py run twice from clean: byte-identical sha256 for all 5 CSVs",
+ "validator": "[PASS] chen_2025: 0 errors, 0 warnings"
+}

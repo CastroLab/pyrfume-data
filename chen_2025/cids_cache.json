@@ -1,0 +1,3455 @@
+{
+ "assignments": {
+  "01_om": {
+   "candidates": [
+    177
+   ],
+   "candidates_in_keller_2016": [
+    177
+   ],
+   "cid": 177,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "02_om": {
+   "candidates": [
+    7780,
+    1549026
+   ],
+   "candidates_in_keller_2016": [
+    1549026
+   ],
+   "cid": 1549026,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "03_om": {
+   "candidates": [
+    7780,
+    1549025
+   ],
+   "candidates_in_keller_2016": [
+    1549025
+   ],
+   "cid": 1549025,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "04_om": {
+   "candidates": [
+    7654
+   ],
+   "candidates_in_keller_2016": [
+    7654
+   ],
+   "cid": 7654,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "05_om": {
+   "candidates": [
+    8785
+   ],
+   "candidates_in_keller_2016": [
+    8785
+   ],
+   "cid": 8785,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "06_om": {
+   "candidates": [
+    31272
+   ],
+   "candidates_in_keller_2016": [
+    31272
+   ],
+   "cid": 31272,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "07_om": {
+   "candidates": [
+    8857
+   ],
+   "candidates_in_keller_2016": [
+    8857
+   ],
+   "cid": 8857,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "08_om": {
+   "candidates": [
+    7915
+   ],
+   "candidates_in_keller_2016": [
+    7915
+   ],
+   "cid": 7915,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "09_om": {
+   "candidates": [
+    180
+   ],
+   "candidates_in_keller_2016": [
+    180
+   ],
+   "cid": 180,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "100_om": {
+   "candidates": [
+    241
+   ],
+   "candidates_in_keller_2016": [
+    241
+   ],
+   "cid": 241,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "101_om": {
+   "candidates": [
+    243,
+    20144841
+   ],
+   "candidates_in_keller_2016": [
+    243
+   ],
+   "cid": 243,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "102_om": {
+   "candidates": [
+    3776
+   ],
+   "candidates_in_keller_2016": [
+    3776
+   ],
+   "cid": 3776,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "10_om": {
+   "candidates": [
+    7410
+   ],
+   "candidates_in_keller_2016": [
+    7410
+   ],
+   "cid": 7410,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "11_om": {
+   "candidates": [
+    89440,
+    1427577
+   ],
+   "candidates_in_keller_2016": [
+    89440
+   ],
+   "cid": 89440,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "12_om": {
+   "candidates": [
+    240
+   ],
+   "candidates_in_keller_2016": [
+    240
+   ],
+   "cid": 240,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "13_om": {
+   "candidates": [
+    2345
+   ],
+   "candidates_in_keller_2016": [
+    2345
+   ],
+   "cid": 2345,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "14_om": {
+   "candidates": [
+    3102
+   ],
+   "candidates_in_keller_2016": [
+    3102
+   ],
+   "cid": 3102,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "15_om": {
+   "candidates": [
+    323
+   ],
+   "candidates_in_keller_2016": [
+    323
+   ],
+   "cid": 323,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "16_om": {
+   "candidates": [
+    244
+   ],
+   "candidates_in_keller_2016": [
+    244
+   ],
+   "cid": 244,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "17_om": {
+   "candidates": [
+    261
+   ],
+   "candidates_in_keller_2016": [
+    261
+   ],
+   "cid": 261,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "18_om": {
+   "candidates": [
+    264
+   ],
+   "candidates_in_keller_2016": [
+    264
+   ],
+   "cid": 264,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "19_om": {
+   "candidates": [
+    12180
+   ],
+   "candidates_in_keller_2016": [
+    12180
+   ],
+   "cid": 12180,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "20_om": {
+   "candidates": [
+    263
+   ],
+   "candidates_in_keller_2016": [
+    263
+   ],
+   "cid": 263,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "21_om": {
+   "candidates": [
+    6569
+   ],
+   "candidates_in_keller_2016": [
+    6569
+   ],
+   "cid": 6569,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "22_om": {
+   "candidates": [
+    325
+   ],
+   "candidates_in_keller_2016": [
+    325
+   ],
+   "cid": 325,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "23_om": {
+   "candidates": [
+    12813,
+    7057904
+   ],
+   "candidates_in_keller_2016": [
+    12813
+   ],
+   "cid": 12813,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "24_om": {
+   "candidates": [
+    2969,
+    135373094
+   ],
+   "candidates_in_keller_2016": [
+    2969
+   ],
+   "cid": 2969,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "25_om": {
+   "candidates": [
+    8048
+   ],
+   "candidates_in_keller_2016": [
+    8048
+   ],
+   "cid": 8048,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "26_om": {
+   "candidates": [
+    12741
+   ],
+   "candidates_in_keller_2016": [
+    12741
+   ],
+   "cid": 12741,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "27_om": {
+   "candidates": [
+    7765
+   ],
+   "candidates_in_keller_2016": [
+    7765
+   ],
+   "cid": 7765,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "28_om": {
+   "candidates": [
+    9609
+   ],
+   "candidates_in_keller_2016": [
+    9609
+   ],
+   "cid": 9609,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "29_om": {
+   "candidates": [
+    7302
+   ],
+   "candidates_in_keller_2016": [
+    7302
+   ],
+   "cid": 7302,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "30_om": {
+   "candidates": [
+    4458,
+    637566
+   ],
+   "candidates_in_keller_2016": [
+    637566
+   ],
+   "cid": 637566,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "31_om": {
+   "candidates": [
+    6549,
+    67179
+   ],
+   "candidates_in_keller_2016": [
+    6549
+   ],
+   "cid": 6549,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "32_om": {
+   "candidates": [
+    1068
+   ],
+   "candidates_in_keller_2016": [
+    1068
+   ],
+   "cid": 1068,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "33_om": {
+   "candidates": [
+    6213
+   ],
+   "candidates_in_keller_2016": [
+    6213
+   ],
+   "cid": 6213,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "34_om": {
+   "candidates": [
+    7583
+   ],
+   "candidates_in_keller_2016": [
+    7583
+   ],
+   "cid": 7583,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "35_om": {
+   "candidates": [
+    3893
+   ],
+   "candidates_in_keller_2016": [
+    3893
+   ],
+   "cid": 3893,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "36_om": {
+   "candidates": [
+    8193
+   ],
+   "candidates_in_keller_2016": [
+    8193
+   ],
+   "cid": 8193,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "37_om": {
+   "candidates": [
+    7288
+   ],
+   "candidates_in_keller_2016": [
+    7288
+   ],
+   "cid": 7288,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "38_om": {
+   "candidates": [
+    702
+   ],
+   "candidates_in_keller_2016": [
+    702
+   ],
+   "cid": 702,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "39_om": {
+   "candidates": [
+    7500
+   ],
+   "candidates_in_keller_2016": [
+    7500
+   ],
+   "cid": 7500,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "40_om": {
+   "candidates": [
+    8697,
+    78052
+   ],
+   "candidates_in_keller_2016": [
+    8697
+   ],
+   "cid": 8697,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "41_om": {
+   "candidates": [
+    7720,
+    6991979
+   ],
+   "candidates_in_keller_2016": [
+    7720
+   ],
+   "cid": 7720,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "42_om": {
+   "candidates": [
+    3314
+   ],
+   "candidates_in_keller_2016": [
+    3314
+   ],
+   "cid": 3314,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "43_om": {
+   "candidates": [
+    7361
+   ],
+   "candidates_in_keller_2016": [
+    7361
+   ],
+   "cid": 7361,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "44_om": {
+   "candidates": [
+    8094,
+    135372455
+   ],
+   "candidates_in_keller_2016": [
+    8094
+   ],
+   "cid": 8094,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "45_om": {
+   "candidates": [
+    8051
+   ],
+   "candidates_in_keller_2016": [
+    8051
+   ],
+   "cid": 8051,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "46_om": {
+   "candidates": [
+    21057,
+    6999852
+   ],
+   "candidates_in_keller_2016": [
+    21057
+   ],
+   "cid": 21057,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "47_om": {
+   "candidates": [
+    2682
+   ],
+   "candidates_in_keller_2016": [
+    2682
+   ],
+   "cid": 2682,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "48_om": {
+   "candidates": [
+    6184
+   ],
+   "candidates_in_keller_2016": [
+    6184
+   ],
+   "cid": 6184,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "49_om": {
+   "candidates": [
+    196,
+    22494954
+   ],
+   "candidates_in_keller_2016": [
+    196
+   ],
+   "cid": 196,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "50_om": {
+   "candidates": [
+    8892
+   ],
+   "candidates_in_keller_2016": [
+    8892
+   ],
+   "cid": 8892,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "51_om": {
+   "candidates": [
+    7824
+   ],
+   "candidates_in_keller_2016": [
+    7824
+   ],
+   "cid": 7824,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "52_om": {
+   "candidates": [
+    8103
+   ],
+   "candidates_in_keller_2016": [
+    8103
+   ],
+   "cid": 8103,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "53_om": {
+   "candidates": [
+    11583
+   ],
+   "candidates_in_keller_2016": [
+    11583
+   ],
+   "cid": 11583,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "54_om": {
+   "candidates": [
+    10460,
+    5281168
+   ],
+   "candidates_in_keller_2016": [
+    5281168
+   ],
+   "cid": 5281168,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "55_om": {
+   "candidates": [
+    8468
+   ],
+   "candidates_in_keller_2016": [
+    8468
+   ],
+   "cid": 8468,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "56_om": {
+   "candidates": [
+    26955,
+    638014
+   ],
+   "candidates_in_keller_2016": [
+    638014
+   ],
+   "cid": 638014,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "57_om": {
+   "candidates": [
+    7338,
+    853433
+   ],
+   "candidates_in_keller_2016": [
+    853433
+   ],
+   "cid": 853433,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "58_om": {
+   "candidates": [
+    8025
+   ],
+   "candidates_in_keller_2016": [
+    8025
+   ],
+   "cid": 8025,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "59_om": {
+   "candidates": [
+    31244
+   ],
+   "candidates_in_keller_2016": [
+    31244
+   ],
+   "cid": 31244,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "60_om": {
+   "candidates": [
+    8091
+   ],
+   "candidates_in_keller_2016": [
+    8091
+   ],
+   "cid": 8091,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "61_om": {
+   "candidates": [
+    6826
+   ],
+   "candidates_in_keller_2016": [
+    6826
+   ],
+   "cid": 6826,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "62_om": {
+   "candidates": [
+    10797
+   ],
+   "candidates_in_keller_2016": [
+    10797
+   ],
+   "cid": 10797,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "63_om": {
+   "candidates": [
+    2879
+   ],
+   "candidates_in_keller_2016": [
+    2879
+   ],
+   "cid": 2879,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "64_om": {
+   "candidates": [
+    6561
+   ],
+   "candidates_in_keller_2016": [
+    6561
+   ],
+   "cid": 6561,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "65_om": {
+   "candidates": [
+    6560
+   ],
+   "candidates_in_keller_2016": [
+    6560
+   ],
+   "cid": 6560,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "66_om": {
+   "candidates": [
+    6658
+   ],
+   "candidates_in_keller_2016": [
+    6658
+   ],
+   "cid": 6658,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "67_om": {
+   "candidates": [
+    15606
+   ],
+   "candidates_in_keller_2016": [
+    15606
+   ],
+   "cid": 15606,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "68_om": {
+   "candidates": [
+    8914
+   ],
+   "candidates_in_keller_2016": [
+    8914
+   ],
+   "cid": 8914,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "69_om": {
+   "candidates": [
+    13187
+   ],
+   "candidates_in_keller_2016": [
+    13187
+   ],
+   "cid": 13187,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "70_om": {
+   "candidates": [
+    454
+   ],
+   "candidates_in_keller_2016": [
+    454
+   ],
+   "cid": 454,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "71_om": {
+   "candidates": [
+    356
+   ],
+   "candidates_in_keller_2016": [
+    356
+   ],
+   "cid": 356,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "72_om": {
+   "candidates": [
+    379,
+    135372298
+   ],
+   "candidates_in_keller_2016": [
+    379
+   ],
+   "cid": 379,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "73_om": {
+   "candidates": [
+    7799
+   ],
+   "candidates_in_keller_2016": [
+    7799
+   ],
+   "cid": 7799,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "74_om": {
+   "candidates": [
+    957
+   ],
+   "candidates_in_keller_2016": [
+    957
+   ],
+   "cid": 957,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "75_om": {
+   "candidates": [
+    8093
+   ],
+   "candidates_in_keller_2016": [
+    8093
+   ],
+   "cid": 8093,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "76_om": {
+   "candidates": [
+    8125
+   ],
+   "candidates_in_keller_2016": [
+    8125
+   ],
+   "cid": 8125,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "77_om": {
+   "candidates": [
+    18827,
+    2724898
+   ],
+   "candidates_in_keller_2016": [
+    18827
+   ],
+   "cid": 18827,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "78_om": {
+   "candidates": [
+    29060,
+    5318599
+   ],
+   "candidates_in_keller_2016": [
+    5318599
+   ],
+   "cid": 5318599,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "79_om": {
+   "candidates": [
+    8063
+   ],
+   "candidates_in_keller_2016": [
+    8063
+   ],
+   "cid": 8063,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "80_om": {
+   "candidates": [
+    6276
+   ],
+   "candidates_in_keller_2016": [
+    6276
+   ],
+   "cid": 6276,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "81_om": {
+   "candidates": [
+    6054
+   ],
+   "candidates_in_keller_2016": [
+    6054
+   ],
+   "cid": 6054,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "82_om": {
+   "candidates": [
+    7601
+   ],
+   "candidates_in_keller_2016": [
+    7601
+   ],
+   "cid": 7601,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "83_om": {
+   "candidates": [
+    753
+   ],
+   "candidates_in_keller_2016": [
+    753
+   ],
+   "cid": 753,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "84_om": {
+   "candidates": [
+    1032
+   ],
+   "candidates_in_keller_2016": [
+    1032
+   ],
+   "cid": 1032,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "85_om": {
+   "candidates": [
+    7749
+   ],
+   "candidates_in_keller_2016": [
+    7749
+   ],
+   "cid": 7749,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "86_om": {
+   "candidates": [
+    9261
+   ],
+   "candidates_in_keller_2016": [
+    9261
+   ],
+   "cid": 9261,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "87_om": {
+   "candidates": [
+    1049
+   ],
+   "candidates_in_keller_2016": [
+    1049
+   ],
+   "cid": 1049,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "88_om": {
+   "candidates": [
+    31268
+   ],
+   "candidates_in_keller_2016": [
+    31268
+   ],
+   "cid": 31268,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "89_om": {
+   "candidates": [
+    103379,
+    5371102
+   ],
+   "candidates_in_keller_2016": [
+    5371102
+   ],
+   "cid": 5371102,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "90_om": {
+   "candidates": [
+    8363
+   ],
+   "candidates_in_keller_2016": [
+    8363
+   ],
+   "cid": 8363,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "91_om": {
+   "candidates": [
+    8042
+   ],
+   "candidates_in_keller_2016": [
+    8042
+   ],
+   "cid": 8042,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "92_om": {
+   "candidates": [
+    31283
+   ],
+   "candidates_in_keller_2016": [
+    31283
+   ],
+   "cid": 31283,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "93_om": {
+   "candidates": [
+    5541
+   ],
+   "candidates_in_keller_2016": [
+    5541
+   ],
+   "cid": 5541,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "94_om": {
+   "candidates": [
+    2537,
+    444294
+   ],
+   "candidates_in_keller_2016": [
+    2537
+   ],
+   "cid": 2537,
+   "rule": "inchikey_nostereo+keller_2016"
+  },
+  "95_om": {
+   "candidates": [
+    8186
+   ],
+   "candidates_in_keller_2016": [
+    8186
+   ],
+   "cid": 8186,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "96_om": {
+   "candidates": [
+    14257
+   ],
+   "candidates_in_keller_2016": [
+    14257
+   ],
+   "cid": 14257,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "97_om": {
+   "candidates": [
+    8180
+   ],
+   "candidates_in_keller_2016": [
+    8180
+   ],
+   "cid": 8180,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "98_om": {
+   "candidates": [
+    8163
+   ],
+   "candidates_in_keller_2016": [
+    8163
+   ],
+   "cid": 8163,
+   "rule": "inchikey_3d+keller_2016"
+  },
+  "99_om": {
+   "candidates": [
+    176,
+    21980959
+   ],
+   "candidates_in_keller_2016": [
+    176
+   ],
+   "cid": 176,
+   "rule": "inchikey_3d+keller_2016"
+  }
+ },
+ "derived_identifiers": {
+  "01_om": {
+   "formula": "C2H4O",
+   "inchikey_3d": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+   "inchikey_nostereo": "IKHGUXGNUITLKF-UHFFFAOYSA-N",
+   "smiles_3d": "CC=O",
+   "smiles_nostereo": "CC=O"
+  },
+  "02_om": {
+   "formula": "C12H20O2",
+   "inchikey_3d": "HIGQPQRQIQDZMP-DHZHZOJOSA-N",
+   "inchikey_nostereo": "HIGQPQRQIQDZMP-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)OC/C=C(\\C)CCC=C(C)C",
+   "smiles_nostereo": "CC(=O)OCC=C(C)CCC=C(C)C"
+  },
+  "03_om": {
+   "formula": "C12H20O2",
+   "inchikey_3d": "HIGQPQRQIQDZMP-FLIBITNWSA-N",
+   "inchikey_nostereo": "HIGQPQRQIQDZMP-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)OC/C=C(/C)CCC=C(C)C",
+   "smiles_nostereo": "CC(=O)OCC=C(C)CCC=C(C)C"
+  },
+  "04_om": {
+   "formula": "C10H12O2",
+   "inchikey_3d": "MDHYEMXUFSJLGV-UHFFFAOYSA-N",
+   "inchikey_nostereo": "MDHYEMXUFSJLGV-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)OCCc1ccccc1",
+   "smiles_nostereo": "CC(=O)OCCc1ccccc1"
+  },
+  "05_om": {
+   "formula": "C9H10O2",
+   "inchikey_3d": "QUKGYYKBILRGFE-UHFFFAOYSA-N",
+   "inchikey_nostereo": "QUKGYYKBILRGFE-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)OCc1ccccc1",
+   "smiles_nostereo": "CC(=O)OCc1ccccc1"
+  },
+  "06_om": {
+   "formula": "C6H12O2",
+   "inchikey_3d": "DKPFZGUDAPQIHT-UHFFFAOYSA-N",
+   "inchikey_nostereo": "DKPFZGUDAPQIHT-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCOC(C)=O",
+   "smiles_nostereo": "CCCCOC(C)=O"
+  },
+  "07_om": {
+   "formula": "C4H8O2",
+   "inchikey_3d": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "XEKOWRVHYACXOJ-UHFFFAOYSA-N",
+   "smiles_3d": "CCOC(C)=O",
+   "smiles_nostereo": "CCOC(C)=O"
+  },
+  "08_om": {
+   "formula": "C5H10O2",
+   "inchikey_3d": "JMMWKPVZQRWMSS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "JMMWKPVZQRWMSS-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)OC(C)C",
+   "smiles_nostereo": "CC(=O)OC(C)C"
+  },
+  "09_om": {
+   "formula": "C3H6O",
+   "inchikey_3d": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+   "inchikey_nostereo": "CSCPPACGZOOCGX-UHFFFAOYSA-N",
+   "smiles_3d": "CC(C)=O",
+   "smiles_nostereo": "CC(C)=O"
+  },
+  "100_om": {
+   "formula": "C6H6",
+   "inchikey_3d": "UHOVQNZJYSORNB-UHFFFAOYSA-N",
+   "inchikey_nostereo": "UHOVQNZJYSORNB-UHFFFAOYSA-N",
+   "smiles_3d": "c1ccccc1",
+   "smiles_nostereo": "c1ccccc1"
+  },
+  "101_om": {
+   "formula": "C7H6O2",
+   "inchikey_3d": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WPYMKLBDIGXBTP-UHFFFAOYSA-N",
+   "smiles_3d": "O=C(O)c1ccccc1",
+   "smiles_nostereo": "O=C(O)c1ccccc1"
+  },
+  "102_om": {
+   "formula": "C3H8O",
+   "inchikey_3d": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+   "smiles_3d": "CC(C)O",
+   "smiles_nostereo": "CC(C)O"
+  },
+  "10_om": {
+   "formula": "C8H8O",
+   "inchikey_3d": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)c1ccccc1",
+   "smiles_nostereo": "CC(=O)c1ccccc1"
+  },
+  "11_om": {
+   "formula": "C18H26O",
+   "inchikey_3d": "DNRJTBAOUJJKDY-GFCCVEGCSA-N",
+   "inchikey_nostereo": "DNRJTBAOUJJKDY-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)c1cc2c(cc1C)C(C)(C)[C@H](C)CC2(C)C",
+   "smiles_nostereo": "CC(=O)c1cc2c(cc1C)C(C)(C)C(C)CC2(C)C"
+  },
+  "12_om": {
+   "formula": "C7H6O",
+   "inchikey_3d": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+   "inchikey_nostereo": "HUMNYLRZRPPJDN-UHFFFAOYSA-N",
+   "smiles_3d": "O=Cc1ccccc1",
+   "smiles_nostereo": "O=Cc1ccccc1"
+  },
+  "13_om": {
+   "formula": "C14H12O2",
+   "inchikey_3d": "SESFRYSPDFLNCH-UHFFFAOYSA-N",
+   "inchikey_nostereo": "SESFRYSPDFLNCH-UHFFFAOYSA-N",
+   "smiles_3d": "O=C(OCc1ccccc1)c1ccccc1",
+   "smiles_nostereo": "O=C(OCc1ccccc1)c1ccccc1"
+  },
+  "14_om": {
+   "formula": "C13H10O",
+   "inchikey_3d": "RWCCWEUUXYIKHB-UHFFFAOYSA-N",
+   "inchikey_nostereo": "RWCCWEUUXYIKHB-UHFFFAOYSA-N",
+   "smiles_3d": "O=C(c1ccccc1)c1ccccc1",
+   "smiles_nostereo": "O=C(c1ccccc1)c1ccccc1"
+  },
+  "15_om": {
+   "formula": "C9H6O2",
+   "inchikey_3d": "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N",
+   "smiles_3d": "O=c1ccc2ccccc2o1",
+   "smiles_nostereo": "O=c1ccc2ccccc2o1"
+  },
+  "16_om": {
+   "formula": "C7H8O",
+   "inchikey_3d": "WVDDGKGOMKODPV-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WVDDGKGOMKODPV-UHFFFAOYSA-N",
+   "smiles_3d": "OCc1ccccc1",
+   "smiles_nostereo": "OCc1ccccc1"
+  },
+  "17_om": {
+   "formula": "C4H8O",
+   "inchikey_3d": "ZTQSAGDEMFDKMZ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZTQSAGDEMFDKMZ-UHFFFAOYSA-N",
+   "smiles_3d": "CCCC=O",
+   "smiles_nostereo": "CCCC=O"
+  },
+  "18_om": {
+   "formula": "C4H8O2",
+   "inchikey_3d": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+   "inchikey_nostereo": "FERIUCNNQQJTOY-UHFFFAOYSA-N",
+   "smiles_3d": "CCCC(=O)O",
+   "smiles_nostereo": "CCCC(=O)O"
+  },
+  "19_om": {
+   "formula": "C5H10O2",
+   "inchikey_3d": "UUIQMZJEGPQKFD-UHFFFAOYSA-N",
+   "inchikey_nostereo": "UUIQMZJEGPQKFD-UHFFFAOYSA-N",
+   "smiles_3d": "CCCC(=O)OC",
+   "smiles_nostereo": "CCCC(=O)OC"
+  },
+  "20_om": {
+   "formula": "C4H10O",
+   "inchikey_3d": "LRHPLDYGYMQRHN-UHFFFAOYSA-N",
+   "inchikey_nostereo": "LRHPLDYGYMQRHN-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCO",
+   "smiles_nostereo": "CCCCO"
+  },
+  "21_om": {
+   "formula": "C4H8O",
+   "inchikey_3d": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZWEHNKRNPOVVGH-UHFFFAOYSA-N",
+   "smiles_3d": "CCC(C)=O",
+   "smiles_nostereo": "CCC(C)=O"
+  },
+  "22_om": {
+   "formula": "C10H14O",
+   "inchikey_3d": "OIGWAXDAPKFNCQ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "OIGWAXDAPKFNCQ-UHFFFAOYSA-N",
+   "smiles_3d": "CC(C)c1ccc(CO)cc1",
+   "smiles_nostereo": "CC(C)c1ccc(CO)cc1"
+  },
+  "23_om": {
+   "formula": "C10H18O2",
+   "inchikey_3d": "IFYYFLINQYPWGJ-VIFPVBQESA-N",
+   "inchikey_nostereo": "IFYYFLINQYPWGJ-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCC[C@H]1CCC(=O)O1",
+   "smiles_nostereo": "CCCCCCC1CCC(=O)O1"
+  },
+  "24_om": {
+   "formula": "C10H20O2",
+   "inchikey_3d": "GHVNFZFCNZKVNT-UHFFFAOYSA-N",
+   "inchikey_nostereo": "GHVNFZFCNZKVNT-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCC(=O)O",
+   "smiles_nostereo": "CCCCCCCCCC(=O)O"
+  },
+  "25_om": {
+   "formula": "C12H24O2",
+   "inchikey_3d": "RGXWDWUGBIJHDO-UHFFFAOYSA-N",
+   "inchikey_nostereo": "RGXWDWUGBIJHDO-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCC(=O)OCC",
+   "smiles_nostereo": "CCCCCCCCCC(=O)OCC"
+  },
+  "26_om": {
+   "formula": "C10H20O",
+   "inchikey_3d": "ZAJNGDIORYACQU-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZAJNGDIORYACQU-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCC(C)=O",
+   "smiles_nostereo": "CCCCCCCCC(C)=O"
+  },
+  "27_om": {
+   "formula": "C6H14O2",
+   "inchikey_3d": "DHKHKXVYLBGOIT-UHFFFAOYSA-N",
+   "inchikey_nostereo": "DHKHKXVYLBGOIT-UHFFFAOYSA-N",
+   "smiles_3d": "CCOC(C)OCC",
+   "smiles_nostereo": "CCOC(C)OCC"
+  },
+  "28_om": {
+   "formula": "C4H10S",
+   "inchikey_3d": "LJSQFQKUNVCTIA-UHFFFAOYSA-N",
+   "inchikey_nostereo": "LJSQFQKUNVCTIA-UHFFFAOYSA-N",
+   "smiles_3d": "CCSCC",
+   "smiles_nostereo": "CCSCC"
+  },
+  "29_om": {
+   "formula": "C4H6O2",
+   "inchikey_3d": "YEJRWHAVMIAJKC-UHFFFAOYSA-N",
+   "inchikey_nostereo": "YEJRWHAVMIAJKC-UHFFFAOYSA-N",
+   "smiles_3d": "O=C1CCCO1",
+   "smiles_nostereo": "O=C1CCCO1"
+  },
+  "30_om": {
+   "formula": "C10H18O",
+   "inchikey_3d": "GLZPCOQZEFWAFX-JXMROGBWSA-N",
+   "inchikey_nostereo": "GLZPCOQZEFWAFX-UHFFFAOYSA-N",
+   "smiles_3d": "CC(C)=CCC/C(C)=C/CO",
+   "smiles_nostereo": "CC(C)=CCCC(C)=CCO"
+  },
+  "31_om": {
+   "formula": "C10H18O",
+   "inchikey_3d": "CDOSHBSSFJOMGT-SNVBAGLBSA-N",
+   "inchikey_nostereo": "CDOSHBSSFJOMGT-UHFFFAOYSA-N",
+   "smiles_3d": "C=C[C@@](C)(O)CCC=C(C)C",
+   "smiles_nostereo": "C=CC(C)(O)CCC=C(C)C"
+  },
+  "32_om": {
+   "formula": "C2H6S",
+   "inchikey_3d": "QMMFVYPAHWMCMS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "QMMFVYPAHWMCMS-UHFFFAOYSA-N",
+   "smiles_3d": "CSC",
+   "smiles_nostereo": "CSC"
+  },
+  "33_om": {
+   "formula": "C2H6O2S",
+   "inchikey_3d": "HHVIBTZHLRERCL-UHFFFAOYSA-N",
+   "inchikey_nostereo": "HHVIBTZHLRERCL-UHFFFAOYSA-N",
+   "smiles_3d": "CS(C)(=O)=O",
+   "smiles_nostereo": "CS(C)(=O)=O"
+  },
+  "34_om": {
+   "formula": "C12H10O",
+   "inchikey_3d": "USIUVYZYUHIAEV-UHFFFAOYSA-N",
+   "inchikey_nostereo": "USIUVYZYUHIAEV-UHFFFAOYSA-N",
+   "smiles_3d": "c1ccc(Oc2ccccc2)cc1",
+   "smiles_nostereo": "c1ccc(Oc2ccccc2)cc1"
+  },
+  "35_om": {
+   "formula": "C12H24O2",
+   "inchikey_3d": "POULHZVOKOAJMA-UHFFFAOYSA-N",
+   "inchikey_nostereo": "POULHZVOKOAJMA-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCCC(=O)O",
+   "smiles_nostereo": "CCCCCCCCCCCC(=O)O"
+  },
+  "36_om": {
+   "formula": "C12H26O",
+   "inchikey_3d": "LQZZUXJYWNFBMV-UHFFFAOYSA-N",
+   "inchikey_nostereo": "LQZZUXJYWNFBMV-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCCCO",
+   "smiles_nostereo": "CCCCCCCCCCCCO"
+  },
+  "37_om": {
+   "formula": "C5H10O",
+   "inchikey_3d": "FDPIMTJIUBPUKL-UHFFFAOYSA-N",
+   "inchikey_nostereo": "FDPIMTJIUBPUKL-UHFFFAOYSA-N",
+   "smiles_3d": "CCC(=O)CC",
+   "smiles_nostereo": "CCC(=O)CC"
+  },
+  "38_om": {
+   "formula": "C2H6O",
+   "inchikey_3d": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "LFQSCWFLJHTTHZ-UHFFFAOYSA-N",
+   "smiles_3d": "CCO",
+   "smiles_nostereo": "CCO"
+  },
+  "39_om": {
+   "formula": "C8H10",
+   "inchikey_3d": "YNQLUTRBYVCPMQ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "YNQLUTRBYVCPMQ-UHFFFAOYSA-N",
+   "smiles_3d": "CCc1ccccc1",
+   "smiles_nostereo": "CCc1ccccc1"
+  },
+  "40_om": {
+   "formula": "C8H16O2",
+   "inchikey_3d": "OBETXYAYXDNJHR-SSDOTTSWSA-N",
+   "inchikey_nostereo": "OBETXYAYXDNJHR-UHFFFAOYSA-N",
+   "smiles_3d": "CCCC[C@@H](CC)C(=O)O",
+   "smiles_nostereo": "CCCCC(CC)C(=O)O"
+  },
+  "41_om": {
+   "formula": "C8H18O",
+   "inchikey_3d": "YIWUKEYIRIRTPP-MRVPVSSYSA-N",
+   "inchikey_nostereo": "YIWUKEYIRIRTPP-UHFFFAOYSA-N",
+   "smiles_3d": "CCCC[C@@H](CC)CO",
+   "smiles_nostereo": "CCCCC(CC)CO"
+  },
+  "42_om": {
+   "formula": "C10H12O2",
+   "inchikey_3d": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+   "inchikey_nostereo": "RRAFCDWBNXTKKO-UHFFFAOYSA-N",
+   "smiles_3d": "C=CCc1ccc(O)c(OC)c1",
+   "smiles_nostereo": "C=CCc1ccc(O)c(OC)c1"
+  },
+  "43_om": {
+   "formula": "C5H6O2",
+   "inchikey_3d": "XPFVYQJUAUNWIW-UHFFFAOYSA-N",
+   "inchikey_nostereo": "XPFVYQJUAUNWIW-UHFFFAOYSA-N",
+   "smiles_3d": "OCc1ccco1",
+   "smiles_nostereo": "OCc1ccco1"
+  },
+  "44_om": {
+   "formula": "C7H14O2",
+   "inchikey_3d": "MNWFXJYAOYHMED-UHFFFAOYSA-N",
+   "inchikey_nostereo": "MNWFXJYAOYHMED-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCC(=O)O",
+   "smiles_nostereo": "CCCCCCC(=O)O"
+  },
+  "45_om": {
+   "formula": "C7H14O",
+   "inchikey_3d": "CATSNJVOTSVZJV-UHFFFAOYSA-N",
+   "inchikey_nostereo": "CATSNJVOTSVZJV-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCC(C)=O",
+   "smiles_nostereo": "CCCCCC(C)=O"
+  },
+  "46_om": {
+   "formula": "C7H14O",
+   "inchikey_3d": "PZKFYTOLVRCMOA-SSDOTTSWSA-N",
+   "inchikey_nostereo": "PZKFYTOLVRCMOA-UHFFFAOYSA-N",
+   "smiles_3d": "C=C[C@@H](O)CCCC",
+   "smiles_nostereo": "C=CC(O)CCCC"
+  },
+  "47_om": {
+   "formula": "C16H34O",
+   "inchikey_3d": "BXWNKGSJHAJOGX-UHFFFAOYSA-N",
+   "inchikey_nostereo": "BXWNKGSJHAJOGX-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCCCCCCCO",
+   "smiles_nostereo": "CCCCCCCCCCCCCCCCO"
+  },
+  "48_om": {
+   "formula": "C6H12O",
+   "inchikey_3d": "JARKCYVAAOWBJS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "JARKCYVAAOWBJS-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCC=O",
+   "smiles_nostereo": "CCCCCC=O"
+  },
+  "49_om": {
+   "formula": "C6H10O4",
+   "inchikey_3d": "WNLRTRBMVRJNCN-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WNLRTRBMVRJNCN-UHFFFAOYSA-N",
+   "smiles_3d": "O=C(O)CCCCC(=O)O",
+   "smiles_nostereo": "O=C(O)CCCCC(=O)O"
+  },
+  "50_om": {
+   "formula": "C6H12O2",
+   "inchikey_3d": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+   "inchikey_nostereo": "FUZZWVXGSFPDMH-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCC(=O)O",
+   "smiles_nostereo": "CCCCCC(=O)O"
+  },
+  "51_om": {
+   "formula": "C7H14O2",
+   "inchikey_3d": "NUKZAGXMHTUAFE-UHFFFAOYSA-N",
+   "inchikey_nostereo": "NUKZAGXMHTUAFE-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCC(=O)OC",
+   "smiles_nostereo": "CCCCCC(=O)OC"
+  },
+  "52_om": {
+   "formula": "C6H14O",
+   "inchikey_3d": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZSIAUFGUXNUGDI-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCO",
+   "smiles_nostereo": "CCCCCCO"
+  },
+  "53_om": {
+   "formula": "C6H12O",
+   "inchikey_3d": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+   "inchikey_nostereo": "QQZOPKMRPOGIEB-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCC(C)=O",
+   "smiles_nostereo": "CCCCC(C)=O"
+  },
+  "54_om": {
+   "formula": "C6H10O",
+   "inchikey_3d": "MBDOYVRWFFCFHM-SNAWJCMRSA-N",
+   "inchikey_nostereo": "MBDOYVRWFFCFHM-UHFFFAOYSA-N",
+   "smiles_3d": "CCC/C=C/C=O",
+   "smiles_nostereo": "CCCC=CC=O"
+  },
+  "55_om": {
+   "formula": "C8H8O4",
+   "inchikey_3d": "WKOLLVMJNQIZCI-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WKOLLVMJNQIZCI-UHFFFAOYSA-N",
+   "smiles_3d": "COc1cc(C(=O)O)ccc1O",
+   "smiles_nostereo": "COc1cc(C(=O)O)ccc1O"
+  },
+  "56_om": {
+   "formula": "C13H20O",
+   "inchikey_3d": "PSQYTAPXSHCGMF-BQYQJAHWSA-N",
+   "inchikey_nostereo": "PSQYTAPXSHCGMF-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)/C=C/C1=C(C)CCCC1(C)C",
+   "smiles_nostereo": "CC(=O)C=CC1=C(C)CCCC1(C)C"
+  },
+  "57_om": {
+   "formula": "C10H12O2",
+   "inchikey_3d": "BJIOGJUNALELMI-ONEGZZNKSA-N",
+   "inchikey_nostereo": "BJIOGJUNALELMI-UHFFFAOYSA-N",
+   "smiles_3d": "C/C=C/c1ccc(O)c(OC)c1",
+   "smiles_nostereo": "CC=Cc1ccc(O)c(OC)c1"
+  },
+  "58_om": {
+   "formula": "C3H6O2",
+   "inchikey_3d": "WBJINCZRORDGAQ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WBJINCZRORDGAQ-UHFFFAOYSA-N",
+   "smiles_3d": "CCOC=O",
+   "smiles_nostereo": "CCOC=O"
+  },
+  "59_om": {
+   "formula": "C8H8O2",
+   "inchikey_3d": "ZRSNZINYAWTAHE-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZRSNZINYAWTAHE-UHFFFAOYSA-N",
+   "smiles_3d": "COc1ccc(C=O)cc1",
+   "smiles_nostereo": "COc1ccc(C=O)cc1"
+  },
+  "60_om": {
+   "formula": "C9H18O2",
+   "inchikey_3d": "JGHZJRVDZXSNKQ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "JGHZJRVDZXSNKQ-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCC(=O)OC",
+   "smiles_nostereo": "CCCCCCCC(=O)OC"
+  },
+  "61_om": {
+   "formula": "C9H11NO2",
+   "inchikey_3d": "GVOWHGSUZUUUDR-UHFFFAOYSA-N",
+   "inchikey_nostereo": "GVOWHGSUZUUUDR-UHFFFAOYSA-N",
+   "smiles_3d": "CNc1ccccc1C(=O)OC",
+   "smiles_nostereo": "CNc1ccccc1C(=O)OC"
+  },
+  "62_om": {
+   "formula": "C5H6O",
+   "inchikey_3d": "VQKFNUFAXTZWDK-UHFFFAOYSA-N",
+   "inchikey_nostereo": "VQKFNUFAXTZWDK-UHFFFAOYSA-N",
+   "smiles_3d": "Cc1ccco1",
+   "smiles_nostereo": "Cc1ccco1"
+  },
+  "63_om": {
+   "formula": "C7H8O",
+   "inchikey_3d": "IWDCLRJOBJJRNH-UHFFFAOYSA-N",
+   "inchikey_nostereo": "IWDCLRJOBJJRNH-UHFFFAOYSA-N",
+   "smiles_3d": "Cc1ccc(O)cc1",
+   "smiles_nostereo": "Cc1ccc(O)cc1"
+  },
+  "64_om": {
+   "formula": "C4H8O",
+   "inchikey_3d": "AMIMRNSIRUDHCM-UHFFFAOYSA-N",
+   "inchikey_nostereo": "AMIMRNSIRUDHCM-UHFFFAOYSA-N",
+   "smiles_3d": "CC(C)C=O",
+   "smiles_nostereo": "CC(C)C=O"
+  },
+  "65_om": {
+   "formula": "C4H10O",
+   "inchikey_3d": "ZXEKIIBDNHEJCQ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZXEKIIBDNHEJCQ-UHFFFAOYSA-N",
+   "smiles_3d": "CC(C)CO",
+   "smiles_nostereo": "CC(C)CO"
+  },
+  "66_om": {
+   "formula": "C5H8O2",
+   "inchikey_3d": "VVQNEPGJFQJSBK-UHFFFAOYSA-N",
+   "inchikey_nostereo": "VVQNEPGJFQJSBK-UHFFFAOYSA-N",
+   "smiles_3d": "C=C(C)C(=O)OC",
+   "smiles_nostereo": "C=C(C)C(=O)OC"
+  },
+  "67_om": {
+   "formula": "C10H20O2",
+   "inchikey_3d": "IJXHLVMUNBOGRR-UHFFFAOYSA-N",
+   "inchikey_nostereo": "IJXHLVMUNBOGRR-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCC(=O)OC",
+   "smiles_nostereo": "CCCCCCCCC(=O)OC"
+  },
+  "68_om": {
+   "formula": "C9H20O",
+   "inchikey_3d": "ZWRUINPWMLAQRD-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZWRUINPWMLAQRD-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCO",
+   "smiles_nostereo": "CCCCCCCCCO"
+  },
+  "69_om": {
+   "formula": "C9H18O",
+   "inchikey_3d": "VKCYHJWLYTUGCC-UHFFFAOYSA-N",
+   "inchikey_nostereo": "VKCYHJWLYTUGCC-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCC(C)=O",
+   "smiles_nostereo": "CCCCCCCC(C)=O"
+  },
+  "70_om": {
+   "formula": "C8H16O",
+   "inchikey_3d": "NUJGJRNETVAIRJ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "NUJGJRNETVAIRJ-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCC=O",
+   "smiles_nostereo": "CCCCCCCC=O"
+  },
+  "71_om": {
+   "formula": "C8H18",
+   "inchikey_3d": "TVMXDCGIABBOFY-UHFFFAOYSA-N",
+   "inchikey_nostereo": "TVMXDCGIABBOFY-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCC",
+   "smiles_nostereo": "CCCCCCCC"
+  },
+  "72_om": {
+   "formula": "C8H16O2",
+   "inchikey_3d": "WWZKQHOCKIZLMA-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WWZKQHOCKIZLMA-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCC(=O)O",
+   "smiles_nostereo": "CCCCCCCC(=O)O"
+  },
+  "73_om": {
+   "formula": "C10H20O2",
+   "inchikey_3d": "YYZUSRORWSJGET-UHFFFAOYSA-N",
+   "inchikey_nostereo": "YYZUSRORWSJGET-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCC(=O)OCC",
+   "smiles_nostereo": "CCCCCCCC(=O)OCC"
+  },
+  "74_om": {
+   "formula": "C8H18O",
+   "inchikey_3d": "KBPLFHHGFOOTCA-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KBPLFHHGFOOTCA-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCO",
+   "smiles_nostereo": "CCCCCCCCO"
+  },
+  "75_om": {
+   "formula": "C8H16O",
+   "inchikey_3d": "ZPVFWPFBNIEHGJ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZPVFWPFBNIEHGJ-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCC(C)=O",
+   "smiles_nostereo": "CCCCCCC(C)=O"
+  },
+  "76_om": {
+   "formula": "C8H16",
+   "inchikey_3d": "KWKAKUADMBZCLK-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KWKAKUADMBZCLK-UHFFFAOYSA-N",
+   "smiles_3d": "C=CCCCCCC",
+   "smiles_nostereo": "C=CCCCCCC"
+  },
+  "77_om": {
+   "formula": "C8H16O",
+   "inchikey_3d": "VSMOENVRRABVKN-MRVPVSSYSA-N",
+   "inchikey_nostereo": "VSMOENVRRABVKN-UHFFFAOYSA-N",
+   "smiles_3d": "C=C[C@@H](O)CCCCC",
+   "smiles_nostereo": "C=CC(O)CCCCC"
+  },
+  "78_om": {
+   "formula": "C8H16O",
+   "inchikey_3d": "AYQPVPFZWIQERS-VOTSOKGWSA-N",
+   "inchikey_nostereo": "AYQPVPFZWIQERS-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCC/C=C/CO",
+   "smiles_nostereo": "CCCCCC=CCO"
+  },
+  "79_om": {
+   "formula": "C5H10O",
+   "inchikey_3d": "HGBOYTHUEUWSSQ-UHFFFAOYSA-N",
+   "inchikey_nostereo": "HGBOYTHUEUWSSQ-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCC=O",
+   "smiles_nostereo": "CCCCC=O"
+  },
+  "80_om": {
+   "formula": "C5H12O",
+   "inchikey_3d": "AMQJEAYHLZJPGS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "AMQJEAYHLZJPGS-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCO",
+   "smiles_nostereo": "CCCCCO"
+  },
+  "81_om": {
+   "formula": "C8H10O",
+   "inchikey_3d": "WRMNZCZEMHIOCP-UHFFFAOYSA-N",
+   "inchikey_nostereo": "WRMNZCZEMHIOCP-UHFFFAOYSA-N",
+   "smiles_3d": "OCCc1ccccc1",
+   "smiles_nostereo": "OCCc1ccccc1"
+  },
+  "82_om": {
+   "formula": "C16H16O2",
+   "inchikey_3d": "ZOZIRNMDEZKZHM-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZOZIRNMDEZKZHM-UHFFFAOYSA-N",
+   "smiles_3d": "O=C(Cc1ccccc1)OCCc1ccccc1",
+   "smiles_nostereo": "O=C(Cc1ccccc1)OCCc1ccccc1"
+  },
+  "83_om": {
+   "formula": "C3H8O3",
+   "inchikey_3d": "PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+   "inchikey_nostereo": "PEDCQBHIVMGVHV-UHFFFAOYSA-N",
+   "smiles_3d": "OCC(O)CO",
+   "smiles_nostereo": "OCC(O)CO"
+  },
+  "84_om": {
+   "formula": "C3H6O2",
+   "inchikey_3d": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+   "inchikey_nostereo": "XBDQKXXYIPTUBI-UHFFFAOYSA-N",
+   "smiles_3d": "CCC(=O)O",
+   "smiles_nostereo": "CCC(=O)O"
+  },
+  "85_om": {
+   "formula": "C5H10O2",
+   "inchikey_3d": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+   "inchikey_nostereo": "FKRCODPIKNYEAC-UHFFFAOYSA-N",
+   "smiles_3d": "CCOC(=O)CC",
+   "smiles_nostereo": "CCOC(=O)CC"
+  },
+  "86_om": {
+   "formula": "C4H4N2",
+   "inchikey_3d": "KYQCOXFCLRTKLS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KYQCOXFCLRTKLS-UHFFFAOYSA-N",
+   "smiles_3d": "c1cnccn1",
+   "smiles_nostereo": "c1cnccn1"
+  },
+  "87_om": {
+   "formula": "C5H5N",
+   "inchikey_3d": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+   "inchikey_nostereo": "JUJWROOIHBZHMG-UHFFFAOYSA-N",
+   "smiles_3d": "c1ccncc1",
+   "smiles_nostereo": "c1ccncc1"
+  },
+  "88_om": {
+   "formula": "C4H9N",
+   "inchikey_3d": "RWRDLPDLKQPQOW-UHFFFAOYSA-N",
+   "inchikey_nostereo": "RWRDLPDLKQPQOW-UHFFFAOYSA-N",
+   "smiles_3d": "C1CCNC1",
+   "smiles_nostereo": "C1CCNC1"
+  },
+  "89_om": {
+   "formula": "C13H16O3",
+   "inchikey_3d": "IEPWIPZLLIOZLU-ARJAWSKDSA-N",
+   "inchikey_nostereo": "IEPWIPZLLIOZLU-UHFFFAOYSA-N",
+   "smiles_3d": "CC/C=C\\CCOC(=O)c1ccccc1O",
+   "smiles_nostereo": "CCC=CCCOC(=O)c1ccccc1O"
+  },
+  "90_om": {
+   "formula": "C14H12O3",
+   "inchikey_3d": "ZCTQGTTXIYCGGC-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZCTQGTTXIYCGGC-UHFFFAOYSA-N",
+   "smiles_3d": "O=C(OCc1ccccc1)c1ccccc1O",
+   "smiles_nostereo": "O=C(OCc1ccccc1)c1ccccc1O"
+  },
+  "91_om": {
+   "formula": "C17H34O2",
+   "inchikey_3d": "AXISYYRBXTVTFY-UHFFFAOYSA-N",
+   "inchikey_nostereo": "AXISYYRBXTVTFY-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCCCCC(=O)OC(C)C",
+   "smiles_nostereo": "CCCCCCCCCCCCCC(=O)OC(C)C"
+  },
+  "92_om": {
+   "formula": "C16H32O2",
+   "inchikey_3d": "MMKRHZKQPFCLLS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "MMKRHZKQPFCLLS-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCCCCC(=O)OCC",
+   "smiles_nostereo": "CCCCCCCCCCCCCC(=O)OCC"
+  },
+  "93_om": {
+   "formula": "C9H14O6",
+   "inchikey_3d": "URAYPUMNDPQOKB-UHFFFAOYSA-N",
+   "inchikey_nostereo": "URAYPUMNDPQOKB-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)OCC(COC(C)=O)OC(C)=O",
+   "smiles_nostereo": "CC(=O)OCC(COC(C)=O)OC(C)=O"
+  },
+  "94_om": {
+   "formula": "C10H16O",
+   "inchikey_3d": "DSSYKIVIOFKYAU-OIBJUYFYSA-N",
+   "inchikey_nostereo": "DSSYKIVIOFKYAU-UHFFFAOYSA-N",
+   "smiles_3d": "CC1(C)[C@H]2CC[C@]1(C)C(=O)C2",
+   "smiles_nostereo": "CC12CCC(CC1=O)C2(C)C"
+  },
+  "95_om": {
+   "formula": "C11H22O",
+   "inchikey_3d": "KMPQYAYAQWNLME-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KMPQYAYAQWNLME-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCC=O",
+   "smiles_nostereo": "CCCCCCCCCCC=O"
+  },
+  "96_om": {
+   "formula": "C11H24",
+   "inchikey_3d": "RSJKGSCJYJTIGS-UHFFFAOYSA-N",
+   "inchikey_nostereo": "RSJKGSCJYJTIGS-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCC",
+   "smiles_nostereo": "CCCCCCCCCCC"
+  },
+  "97_om": {
+   "formula": "C11H22O2",
+   "inchikey_3d": "ZDPHROOEEOARMN-UHFFFAOYSA-N",
+   "inchikey_nostereo": "ZDPHROOEEOARMN-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCCC(=O)O",
+   "smiles_nostereo": "CCCCCCCCCCC(=O)O"
+  },
+  "98_om": {
+   "formula": "C11H22O",
+   "inchikey_3d": "KYWIYKKSMDLRDC-UHFFFAOYSA-N",
+   "inchikey_nostereo": "KYWIYKKSMDLRDC-UHFFFAOYSA-N",
+   "smiles_3d": "CCCCCCCCCC(C)=O",
+   "smiles_nostereo": "CCCCCCCCCC(C)=O"
+  },
+  "99_om": {
+   "formula": "C2H4O2",
+   "inchikey_3d": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "inchikey_nostereo": "QTBSBXVTEAMEQO-UHFFFAOYSA-N",
+   "smiles_3d": "CC(=O)O",
+   "smiles_nostereo": "CC(=O)O"
+  }
+ },
+ "identifier_note": "Source gives geometries only; identifiers are standard InChIKeys computed with RDKit 2026.09.3 from atNUM/atXYZ (see build_cids_cache.py).",
+ "lookups": {
+  "AMIMRNSIRUDHCM-UHFFFAOYSA-N": {
+   "candidates": [
+    6561
+   ],
+   "cid": 6561,
+   "via": "inchikey"
+  },
+  "AMQJEAYHLZJPGS-UHFFFAOYSA-N": {
+   "candidates": [
+    6276
+   ],
+   "cid": 6276,
+   "via": "inchikey"
+  },
+  "AXISYYRBXTVTFY-UHFFFAOYSA-N": {
+   "candidates": [
+    8042
+   ],
+   "cid": 8042,
+   "via": "inchikey"
+  },
+  "AYQPVPFZWIQERS-UHFFFAOYSA-N": {
+   "candidates": [
+    29060
+   ],
+   "cid": 29060,
+   "via": "inchikey"
+  },
+  "AYQPVPFZWIQERS-VOTSOKGWSA-N": {
+   "candidates": [
+    5318599
+   ],
+   "cid": 5318599,
+   "via": "inchikey"
+  },
+  "BJIOGJUNALELMI-ONEGZZNKSA-N": {
+   "candidates": [
+    853433
+   ],
+   "cid": 853433,
+   "via": "inchikey"
+  },
+  "BJIOGJUNALELMI-UHFFFAOYSA-N": {
+   "candidates": [
+    7338
+   ],
+   "cid": 7338,
+   "via": "inchikey"
+  },
+  "BXWNKGSJHAJOGX-UHFFFAOYSA-N": {
+   "candidates": [
+    2682
+   ],
+   "cid": 2682,
+   "via": "inchikey"
+  },
+  "CATSNJVOTSVZJV-UHFFFAOYSA-N": {
+   "candidates": [
+    8051
+   ],
+   "cid": 8051,
+   "via": "inchikey"
+  },
+  "CDOSHBSSFJOMGT-SNVBAGLBSA-N": {
+   "candidates": [
+    67179
+   ],
+   "cid": 67179,
+   "via": "inchikey"
+  },
+  "CDOSHBSSFJOMGT-UHFFFAOYSA-N": {
+   "candidates": [
+    6549
+   ],
+   "cid": 6549,
+   "via": "inchikey"
+  },
+  "CSCPPACGZOOCGX-UHFFFAOYSA-N": {
+   "candidates": [
+    180
+   ],
+   "cid": 180,
+   "via": "inchikey"
+  },
+  "DHKHKXVYLBGOIT-UHFFFAOYSA-N": {
+   "candidates": [
+    7765
+   ],
+   "cid": 7765,
+   "via": "inchikey"
+  },
+  "DKPFZGUDAPQIHT-UHFFFAOYSA-N": {
+   "candidates": [
+    31272
+   ],
+   "cid": 31272,
+   "via": "inchikey"
+  },
+  "DNRJTBAOUJJKDY-GFCCVEGCSA-N": {
+   "candidates": [
+    1427577
+   ],
+   "cid": 1427577,
+   "via": "inchikey"
+  },
+  "DNRJTBAOUJJKDY-UHFFFAOYSA-N": {
+   "candidates": [
+    89440
+   ],
+   "cid": 89440,
+   "via": "inchikey"
+  },
+  "DSSYKIVIOFKYAU-OIBJUYFYSA-N": {
+   "candidates": [
+    444294
+   ],
+   "cid": 444294,
+   "via": "inchikey"
+  },
+  "DSSYKIVIOFKYAU-UHFFFAOYSA-N": {
+   "candidates": [
+    2537
+   ],
+   "cid": 2537,
+   "via": "inchikey"
+  },
+  "FDPIMTJIUBPUKL-UHFFFAOYSA-N": {
+   "candidates": [
+    7288
+   ],
+   "cid": 7288,
+   "via": "inchikey"
+  },
+  "FERIUCNNQQJTOY-UHFFFAOYSA-N": {
+   "candidates": [
+    264
+   ],
+   "cid": 264,
+   "via": "inchikey"
+  },
+  "FKRCODPIKNYEAC-UHFFFAOYSA-N": {
+   "candidates": [
+    7749
+   ],
+   "cid": 7749,
+   "via": "inchikey"
+  },
+  "FUZZWVXGSFPDMH-UHFFFAOYSA-N": {
+   "candidates": [
+    8892
+   ],
+   "cid": 8892,
+   "via": "inchikey"
+  },
+  "GHVNFZFCNZKVNT-UHFFFAOYSA-N": {
+   "candidates": [
+    2969,
+    135373094
+   ],
+   "cid": null,
+   "via": "inchikey"
+  },
+  "GLZPCOQZEFWAFX-JXMROGBWSA-N": {
+   "candidates": [
+    637566
+   ],
+   "cid": 637566,
+   "via": "inchikey"
+  },
+  "GLZPCOQZEFWAFX-UHFFFAOYSA-N": {
+   "candidates": [
+    4458
+   ],
+   "cid": 4458,
+   "via": "inchikey"
+  },
+  "GVOWHGSUZUUUDR-UHFFFAOYSA-N": {
+   "candidates": [
+    6826
+   ],
+   "cid": 6826,
+   "via": "inchikey"
+  },
+  "HGBOYTHUEUWSSQ-UHFFFAOYSA-N": {
+   "candidates": [
+    8063
+   ],
+   "cid": 8063,
+   "via": "inchikey"
+  },
+  "HHVIBTZHLRERCL-UHFFFAOYSA-N": {
+   "candidates": [
+    6213
+   ],
+   "cid": 6213,
+   "via": "inchikey"
+  },
+  "HIGQPQRQIQDZMP-DHZHZOJOSA-N": {
+   "candidates": [
+    1549026
+   ],
+   "cid": 1549026,
+   "via": "inchikey"
+  },
+  "HIGQPQRQIQDZMP-FLIBITNWSA-N": {
+   "candidates": [
+    1549025
+   ],
+   "cid": 1549025,
+   "via": "inchikey"
+  },
+  "HIGQPQRQIQDZMP-UHFFFAOYSA-N": {
+   "candidates": [
+    7780
+   ],
+   "cid": 7780,
+   "via": "inchikey"
+  },
+  "HUMNYLRZRPPJDN-UHFFFAOYSA-N": {
+   "candidates": [
+    240
+   ],
+   "cid": 240,
+   "via": "inchikey"
+  },
+  "IEPWIPZLLIOZLU-ARJAWSKDSA-N": {
+   "candidates": [
+    5371102
+   ],
+   "cid": 5371102,
+   "via": "inchikey"
+  },
+  "IEPWIPZLLIOZLU-UHFFFAOYSA-N": {
+   "candidates": [
+    103379
+   ],
+   "cid": 103379,
+   "via": "inchikey"
+  },
+  "IFYYFLINQYPWGJ-UHFFFAOYSA-N": {
+   "candidates": [
+    12813
+   ],
+   "cid": 12813,
+   "via": "inchikey"
+  },
+  "IFYYFLINQYPWGJ-VIFPVBQESA-N": {
+   "candidates": [
+    7057904
+   ],
+   "cid": 7057904,
+   "via": "inchikey"
+  },
+  "IJXHLVMUNBOGRR-UHFFFAOYSA-N": {
+   "candidates": [
+    15606
+   ],
+   "cid": 15606,
+   "via": "inchikey"
+  },
+  "IKHGUXGNUITLKF-UHFFFAOYSA-N": {
+   "candidates": [
+    177
+   ],
+   "cid": 177,
+   "via": "inchikey"
+  },
+  "IWDCLRJOBJJRNH-UHFFFAOYSA-N": {
+   "candidates": [
+    2879
+   ],
+   "cid": 2879,
+   "via": "inchikey"
+  },
+  "JARKCYVAAOWBJS-UHFFFAOYSA-N": {
+   "candidates": [
+    6184
+   ],
+   "cid": 6184,
+   "via": "inchikey"
+  },
+  "JGHZJRVDZXSNKQ-UHFFFAOYSA-N": {
+   "candidates": [
+    8091
+   ],
+   "cid": 8091,
+   "via": "inchikey"
+  },
+  "JMMWKPVZQRWMSS-UHFFFAOYSA-N": {
+   "candidates": [
+    7915
+   ],
+   "cid": 7915,
+   "via": "inchikey"
+  },
+  "JUJWROOIHBZHMG-UHFFFAOYSA-N": {
+   "candidates": [
+    1049
+   ],
+   "cid": 1049,
+   "via": "inchikey"
+  },
+  "KBPLFHHGFOOTCA-UHFFFAOYSA-N": {
+   "candidates": [
+    957
+   ],
+   "cid": 957,
+   "via": "inchikey"
+  },
+  "KFZMGEQAYNKOFK-UHFFFAOYSA-N": {
+   "candidates": [
+    3776
+   ],
+   "cid": 3776,
+   "via": "inchikey"
+  },
+  "KMPQYAYAQWNLME-UHFFFAOYSA-N": {
+   "candidates": [
+    8186
+   ],
+   "cid": 8186,
+   "via": "inchikey"
+  },
+  "KWKAKUADMBZCLK-UHFFFAOYSA-N": {
+   "candidates": [
+    8125
+   ],
+   "cid": 8125,
+   "via": "inchikey"
+  },
+  "KWOLFJPFCHCOCG-UHFFFAOYSA-N": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "via": "inchikey"
+  },
+  "KYQCOXFCLRTKLS-UHFFFAOYSA-N": {
+   "candidates": [
+    9261
+   ],
+   "cid": 9261,
+   "via": "inchikey"
+  },
+  "KYWIYKKSMDLRDC-UHFFFAOYSA-N": {
+   "candidates": [
+    8163
+   ],
+   "cid": 8163,
+   "via": "inchikey"
+  },
+  "LFQSCWFLJHTTHZ-UHFFFAOYSA-N": {
+   "candidates": [
+    702
+   ],
+   "cid": 702,
+   "via": "inchikey"
+  },
+  "LJSQFQKUNVCTIA-UHFFFAOYSA-N": {
+   "candidates": [
+    9609
+   ],
+   "cid": 9609,
+   "via": "inchikey"
+  },
+  "LQZZUXJYWNFBMV-UHFFFAOYSA-N": {
+   "candidates": [
+    8193
+   ],
+   "cid": 8193,
+   "via": "inchikey"
+  },
+  "LRHPLDYGYMQRHN-UHFFFAOYSA-N": {
+   "candidates": [
+    263
+   ],
+   "cid": 263,
+   "via": "inchikey"
+  },
+  "MBDOYVRWFFCFHM-SNAWJCMRSA-N": {
+   "candidates": [
+    5281168
+   ],
+   "cid": 5281168,
+   "via": "inchikey"
+  },
+  "MBDOYVRWFFCFHM-UHFFFAOYSA-N": {
+   "candidates": [
+    10460
+   ],
+   "cid": 10460,
+   "via": "inchikey"
+  },
+  "MDHYEMXUFSJLGV-UHFFFAOYSA-N": {
+   "candidates": [
+    7654
+   ],
+   "cid": 7654,
+   "via": "inchikey"
+  },
+  "MMKRHZKQPFCLLS-UHFFFAOYSA-N": {
+   "candidates": [
+    31283
+   ],
+   "cid": 31283,
+   "via": "inchikey"
+  },
+  "MNWFXJYAOYHMED-UHFFFAOYSA-N": {
+   "candidates": [
+    8094,
+    135372455
+   ],
+   "cid": null,
+   "via": "inchikey"
+  },
+  "NUJGJRNETVAIRJ-UHFFFAOYSA-N": {
+   "candidates": [
+    454
+   ],
+   "cid": 454,
+   "via": "inchikey"
+  },
+  "NUKZAGXMHTUAFE-UHFFFAOYSA-N": {
+   "candidates": [
+    7824
+   ],
+   "cid": 7824,
+   "via": "inchikey"
+  },
+  "OBETXYAYXDNJHR-SSDOTTSWSA-N": {
+   "candidates": [
+    78052
+   ],
+   "cid": 78052,
+   "via": "inchikey"
+  },
+  "OBETXYAYXDNJHR-UHFFFAOYSA-N": {
+   "candidates": [
+    8697
+   ],
+   "cid": 8697,
+   "via": "inchikey"
+  },
+  "OIGWAXDAPKFNCQ-UHFFFAOYSA-N": {
+   "candidates": [
+    325
+   ],
+   "cid": 325,
+   "via": "inchikey"
+  },
+  "PEDCQBHIVMGVHV-UHFFFAOYSA-N": {
+   "candidates": [
+    753
+   ],
+   "cid": 753,
+   "via": "inchikey"
+  },
+  "POULHZVOKOAJMA-UHFFFAOYSA-N": {
+   "candidates": [
+    3893
+   ],
+   "cid": 3893,
+   "via": "inchikey"
+  },
+  "PSQYTAPXSHCGMF-BQYQJAHWSA-N": {
+   "candidates": [
+    638014
+   ],
+   "cid": 638014,
+   "via": "inchikey"
+  },
+  "PSQYTAPXSHCGMF-UHFFFAOYSA-N": {
+   "candidates": [
+    26955
+   ],
+   "cid": 26955,
+   "via": "inchikey"
+  },
+  "PZKFYTOLVRCMOA-SSDOTTSWSA-N": {
+   "candidates": [
+    6999852
+   ],
+   "cid": 6999852,
+   "via": "inchikey"
+  },
+  "PZKFYTOLVRCMOA-UHFFFAOYSA-N": {
+   "candidates": [
+    21057
+   ],
+   "cid": 21057,
+   "via": "inchikey"
+  },
+  "QMMFVYPAHWMCMS-UHFFFAOYSA-N": {
+   "candidates": [
+    1068
+   ],
+   "cid": 1068,
+   "via": "inchikey"
+  },
+  "QQZOPKMRPOGIEB-UHFFFAOYSA-N": {
+   "candidates": [
+    11583
+   ],
+   "cid": 11583,
+   "via": "inchikey"
+  },
+  "QTBSBXVTEAMEQO-UHFFFAOYSA-N": {
+   "candidates": [
+    176,
+    21980959
+   ],
+   "cid": null,
+   "via": "inchikey"
+  },
+  "QUKGYYKBILRGFE-UHFFFAOYSA-N": {
+   "candidates": [
+    8785
+   ],
+   "cid": 8785,
+   "via": "inchikey"
+  },
+  "RGXWDWUGBIJHDO-UHFFFAOYSA-N": {
+   "candidates": [
+    8048
+   ],
+   "cid": 8048,
+   "via": "inchikey"
+  },
+  "RRAFCDWBNXTKKO-UHFFFAOYSA-N": {
+   "candidates": [
+    3314
+   ],
+   "cid": 3314,
+   "via": "inchikey"
+  },
+  "RSJKGSCJYJTIGS-UHFFFAOYSA-N": {
+   "candidates": [
+    14257
+   ],
+   "cid": 14257,
+   "via": "inchikey"
+  },
+  "RWCCWEUUXYIKHB-UHFFFAOYSA-N": {
+   "candidates": [
+    3102
+   ],
+   "cid": 3102,
+   "via": "inchikey"
+  },
+  "RWRDLPDLKQPQOW-UHFFFAOYSA-N": {
+   "candidates": [
+    31268
+   ],
+   "cid": 31268,
+   "via": "inchikey"
+  },
+  "SESFRYSPDFLNCH-UHFFFAOYSA-N": {
+   "candidates": [
+    2345
+   ],
+   "cid": 2345,
+   "via": "inchikey"
+  },
+  "TVMXDCGIABBOFY-UHFFFAOYSA-N": {
+   "candidates": [
+    356
+   ],
+   "cid": 356,
+   "via": "inchikey"
+  },
+  "UHOVQNZJYSORNB-UHFFFAOYSA-N": {
+   "candidates": [
+    241
+   ],
+   "cid": 241,
+   "via": "inchikey"
+  },
+  "URAYPUMNDPQOKB-UHFFFAOYSA-N": {
+   "candidates": [
+    5541
+   ],
+   "cid": 5541,
+   "via": "inchikey"
+  },
+  "USIUVYZYUHIAEV-UHFFFAOYSA-N": {
+   "candidates": [
+    7583
+   ],
+   "cid": 7583,
+   "via": "inchikey"
+  },
+  "UUIQMZJEGPQKFD-UHFFFAOYSA-N": {
+   "candidates": [
+    12180
+   ],
+   "cid": 12180,
+   "via": "inchikey"
+  },
+  "VKCYHJWLYTUGCC-UHFFFAOYSA-N": {
+   "candidates": [
+    13187
+   ],
+   "cid": 13187,
+   "via": "inchikey"
+  },
+  "VQKFNUFAXTZWDK-UHFFFAOYSA-N": {
+   "candidates": [
+    10797
+   ],
+   "cid": 10797,
+   "via": "inchikey"
+  },
+  "VSMOENVRRABVKN-MRVPVSSYSA-N": {
+   "candidates": [
+    2724898
+   ],
+   "cid": 2724898,
+   "via": "inchikey"
+  },
+  "VSMOENVRRABVKN-UHFFFAOYSA-N": {
+   "candidates": [
+    18827
+   ],
+   "cid": 18827,
+   "via": "inchikey"
+  },
+  "VVQNEPGJFQJSBK-UHFFFAOYSA-N": {
+   "candidates": [
+    6658
+   ],
+   "cid": 6658,
+   "via": "inchikey"
+  },
+  "WBJINCZRORDGAQ-UHFFFAOYSA-N": {
+   "candidates": [
+    8025
+   ],
+   "cid": 8025,
+   "via": "inchikey"
+  },
+  "WKOLLVMJNQIZCI-UHFFFAOYSA-N": {
+   "candidates": [
+    8468
+   ],
+   "cid": 8468,
+   "via": "inchikey"
+  },
+  "WNLRTRBMVRJNCN-UHFFFAOYSA-N": {
+   "candidates": [
+    196,
+    22494954
+   ],
+   "cid": null,
+   "via": "inchikey"
+  },
+  "WPYMKLBDIGXBTP-UHFFFAOYSA-N": {
+   "candidates": [
+    243,
+    20144841
+   ],
+   "cid": null,
+   "via": "inchikey"
+  },
+  "WRMNZCZEMHIOCP-UHFFFAOYSA-N": {
+   "candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "via": "inchikey"
+  },
+  "WVDDGKGOMKODPV-UHFFFAOYSA-N": {
+   "candidates": [
+    244
+   ],
+   "cid": 244,
+   "via": "inchikey"
+  },
+  "WWZKQHOCKIZLMA-UHFFFAOYSA-N": {
+   "candidates": [
+    379,
+    135372298
+   ],
+   "cid": null,
+   "via": "inchikey"
+  },
+  "XBDQKXXYIPTUBI-UHFFFAOYSA-N": {
+   "candidates": [
+    1032
+   ],
+   "cid": 1032,
+   "via": "inchikey"
+  },
+  "XEKOWRVHYACXOJ-UHFFFAOYSA-N": {
+   "candidates": [
+    8857
+   ],
+   "cid": 8857,
+   "via": "inchikey"
+  },
+  "XPFVYQJUAUNWIW-UHFFFAOYSA-N": {
+   "candidates": [
+    7361
+   ],
+   "cid": 7361,
+   "via": "inchikey"
+  },
+  "YEJRWHAVMIAJKC-UHFFFAOYSA-N": {
+   "candidates": [
+    7302
+   ],
+   "cid": 7302,
+   "via": "inchikey"
+  },
+  "YIWUKEYIRIRTPP-MRVPVSSYSA-N": {
+   "candidates": [
+    6991979
+   ],
+   "cid": 6991979,
+   "via": "inchikey"
+  },
+  "YIWUKEYIRIRTPP-UHFFFAOYSA-N": {
+   "candidates": [
+    7720
+   ],
+   "cid": 7720,
+   "via": "inchikey"
+  },
+  "YNQLUTRBYVCPMQ-UHFFFAOYSA-N": {
+   "candidates": [
+    7500
+   ],
+   "cid": 7500,
+   "via": "inchikey"
+  },
+  "YYZUSRORWSJGET-UHFFFAOYSA-N": {
+   "candidates": [
+    7799
+   ],
+   "cid": 7799,
+   "via": "inchikey"
+  },
+  "ZAJNGDIORYACQU-UHFFFAOYSA-N": {
+   "candidates": [
+    12741
+   ],
+   "cid": 12741,
+   "via": "inchikey"
+  },
+  "ZCTQGTTXIYCGGC-UHFFFAOYSA-N": {
+   "candidates": [
+    8363
+   ],
+   "cid": 8363,
+   "via": "inchikey"
+  },
+  "ZDPHROOEEOARMN-UHFFFAOYSA-N": {
+   "candidates": [
+    8180
+   ],
+   "cid": 8180,
+   "via": "inchikey"
+  },
+  "ZOZIRNMDEZKZHM-UHFFFAOYSA-N": {
+   "candidates": [
+    7601
+   ],
+   "cid": 7601,
+   "via": "inchikey"
+  },
+  "ZPVFWPFBNIEHGJ-UHFFFAOYSA-N": {
+   "candidates": [
+    8093
+   ],
+   "cid": 8093,
+   "via": "inchikey"
+  },
+  "ZRSNZINYAWTAHE-UHFFFAOYSA-N": {
+   "candidates": [
+    31244
+   ],
+   "cid": 31244,
+   "via": "inchikey"
+  },
+  "ZSIAUFGUXNUGDI-UHFFFAOYSA-N": {
+   "candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "via": "inchikey"
+  },
+  "ZTQSAGDEMFDKMZ-UHFFFAOYSA-N": {
+   "candidates": [
+    261
+   ],
+   "cid": 261,
+   "via": "inchikey"
+  },
+  "ZWEHNKRNPOVVGH-UHFFFAOYSA-N": {
+   "candidates": [
+    6569
+   ],
+   "cid": 6569,
+   "via": "inchikey"
+  },
+  "ZWRUINPWMLAQRD-UHFFFAOYSA-N": {
+   "candidates": [
+    8914
+   ],
+   "cid": 8914,
+   "via": "inchikey"
+  },
+  "ZXEKIIBDNHEJCQ-UHFFFAOYSA-N": {
+   "candidates": [
+    6560
+   ],
+   "cid": 6560,
+   "via": "inchikey"
+  },
+  "ZYGHJZDHTFUPRJ-UHFFFAOYSA-N": {
+   "candidates": [
+    323
+   ],
+   "cid": 323,
+   "via": "inchikey"
+  }
+ },
+ "properties": {
+  "1032": {
+   "CID": 1032,
+   "IUPACName": "propanoic acid",
+   "IsomericSMILES": "CCC(=O)O",
+   "MolecularWeight": 74.08,
+   "name": "propionic acid"
+  },
+  "103379": {
+   "CID": 103379,
+   "IUPACName": "hex-3-enyl 2-hydroxybenzoate",
+   "IsomericSMILES": "CCC=CCCOC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 220.27,
+   "name": "hex-3-enyl 2-hydroxybenzoate"
+  },
+  "10460": {
+   "CID": 10460,
+   "IUPACName": "hex-2-enal",
+   "IsomericSMILES": "CCCC=CC=O",
+   "MolecularWeight": 98.14,
+   "name": "hexenal"
+  },
+  "1049": {
+   "CID": 1049,
+   "IUPACName": "pyridine",
+   "IsomericSMILES": "C1=CC=NC=C1",
+   "MolecularWeight": 79.1,
+   "name": "pyridine"
+  },
+  "1068": {
+   "CID": 1068,
+   "IUPACName": "methylsulfanylmethane",
+   "IsomericSMILES": "CSC",
+   "MolecularWeight": 62.14,
+   "name": "dimethyl sulfide"
+  },
+  "10797": {
+   "CID": 10797,
+   "IUPACName": "2-methylfuran",
+   "IsomericSMILES": "CC1=CC=CO1",
+   "MolecularWeight": 82.1,
+   "name": "2-methylfuran"
+  },
+  "11583": {
+   "CID": 11583,
+   "IUPACName": "hexan-2-one",
+   "IsomericSMILES": "CCCCC(=O)C",
+   "MolecularWeight": 100.16,
+   "name": "2-hexanone"
+  },
+  "12180": {
+   "CID": 12180,
+   "IUPACName": "methyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OC",
+   "MolecularWeight": 102.13,
+   "name": "methyl butyrate"
+  },
+  "12741": {
+   "CID": 12741,
+   "IUPACName": "decan-2-one",
+   "IsomericSMILES": "CCCCCCCCC(=O)C",
+   "MolecularWeight": 156.27,
+   "name": "2-decanone"
+  },
+  "12813": {
+   "CID": 12813,
+   "IUPACName": "5-hexyloxolan-2-one",
+   "IsomericSMILES": "CCCCCCC1CCC(=O)O1",
+   "MolecularWeight": 170.25,
+   "name": "gamma-decalactone"
+  },
+  "13187": {
+   "CID": 13187,
+   "IUPACName": "nonan-2-one",
+   "IsomericSMILES": "CCCCCCCC(=O)C",
+   "MolecularWeight": 142.24,
+   "name": "2-nonanone"
+  },
+  "135372298": {
+   "CID": 135372298,
+   "IUPACName": "hydron;octanoate",
+   "IsomericSMILES": "[H+].CCCCCCCC(=O)[O-]",
+   "MolecularWeight": 144.21,
+   "name": "hydron;octanoate"
+  },
+  "135372455": {
+   "CID": 135372455,
+   "IUPACName": "heptanoate;hydron",
+   "IsomericSMILES": "[H+].CCCCCCC(=O)[O-]",
+   "MolecularWeight": 130.19,
+   "name": "heptanoate;hydron"
+  },
+  "135373094": {
+   "CID": 135373094,
+   "IUPACName": "decanoate;hydron",
+   "IsomericSMILES": "[H+].CCCCCCCCCC(=O)[O-]",
+   "MolecularWeight": 172.27,
+   "name": "decanoate;hydron"
+  },
+  "14257": {
+   "CID": 14257,
+   "IUPACName": "undecane",
+   "IsomericSMILES": "CCCCCCCCCCC",
+   "MolecularWeight": 156.31,
+   "name": "undecane"
+  },
+  "1427577": {
+   "CID": 1427577,
+   "IUPACName": "1-[(6R)-3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl]ethanone",
+   "IsomericSMILES": "C[C@@H]1CC(C2=C(C1(C)C)C=C(C(=C2)C(=O)C)C)(C)C",
+   "MolecularWeight": 258.4,
+   "name": "1-[(6r)-3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl]ethanone"
+  },
+  "1549025": {
+   "CID": 1549025,
+   "IUPACName": "[(2Z)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "IsomericSMILES": "CC(=CCC/C(=C\\COC(=O)C)/C)C",
+   "MolecularWeight": 196.29,
+   "name": "neryl acetate"
+  },
+  "1549026": {
+   "CID": 1549026,
+   "IUPACName": "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+   "IsomericSMILES": "CC(=CCC/C(=C/COC(=O)C)/C)C",
+   "MolecularWeight": 196.29,
+   "name": "geranyl acetate"
+  },
+  "15606": {
+   "CID": 15606,
+   "IUPACName": "methyl nonanoate",
+   "IsomericSMILES": "CCCCCCCCC(=O)OC",
+   "MolecularWeight": 172.27,
+   "name": "methyl nonanoate"
+  },
+  "176": {
+   "CID": 176,
+   "IUPACName": "acetic acid",
+   "IsomericSMILES": "CC(=O)O",
+   "MolecularWeight": 60.05,
+   "name": "acetic acid"
+  },
+  "177": {
+   "CID": 177,
+   "IUPACName": "acetaldehyde",
+   "IsomericSMILES": "CC=O",
+   "MolecularWeight": 44.05,
+   "name": "acetaldehyde"
+  },
+  "180": {
+   "CID": 180,
+   "IUPACName": "propan-2-one",
+   "IsomericSMILES": "CC(=O)C",
+   "MolecularWeight": 58.08,
+   "name": "acetone"
+  },
+  "18827": {
+   "CID": 18827,
+   "IUPACName": "oct-1-en-3-ol",
+   "IsomericSMILES": "CCCCCC(C=C)O",
+   "MolecularWeight": 128.22,
+   "name": "1-octen-3-ol"
+  },
+  "196": {
+   "CID": 196,
+   "IUPACName": "hexanedioic acid",
+   "IsomericSMILES": "C(CCC(=O)O)CC(=O)O",
+   "MolecularWeight": 146.14,
+   "name": "adipic acid"
+  },
+  "20144841": {
+   "CID": 20144841,
+   "IUPACName": "hydron benzoate",
+   "IsomericSMILES": "[H+].C1=CC=C(C=C1)C(=O)[O-]",
+   "MolecularWeight": 122.12,
+   "name": "hydron benzoate"
+  },
+  "21057": {
+   "CID": 21057,
+   "IUPACName": "hept-1-en-3-ol",
+   "IsomericSMILES": "CCCCC(C=C)O",
+   "MolecularWeight": 114.19,
+   "name": "1-hepten-3-ol"
+  },
+  "21980959": {
+   "CID": 21980959,
+   "IUPACName": "hydron acetate",
+   "IsomericSMILES": "[H+].CC(=O)[O-]",
+   "MolecularWeight": 60.05,
+   "name": "solventvellow146"
+  },
+  "22494954": {
+   "CID": 22494954,
+   "IUPACName": "hexanedioate;hydron",
+   "IsomericSMILES": "[H+].[H+].C(CCC(=O)[O-])CC(=O)[O-]",
+   "MolecularWeight": 146.14,
+   "name": "hexanedioate;hydron"
+  },
+  "2345": {
+   "CID": 2345,
+   "IUPACName": "benzyl benzoate",
+   "IsomericSMILES": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+   "MolecularWeight": 212.25,
+   "name": "benzyl benzoate"
+  },
+  "240": {
+   "CID": 240,
+   "IUPACName": "benzaldehyde",
+   "IsomericSMILES": "C1=CC=C(C=C1)C=O",
+   "MolecularWeight": 106.12,
+   "name": "benzaldehyde"
+  },
+  "241": {
+   "CID": 241,
+   "IUPACName": "benzene",
+   "IsomericSMILES": "C1=CC=CC=C1",
+   "MolecularWeight": 78.11,
+   "name": "benzene"
+  },
+  "243": {
+   "CID": 243,
+   "IUPACName": "benzoic acid",
+   "IsomericSMILES": "C1=CC=C(C=C1)C(=O)O",
+   "MolecularWeight": 122.12,
+   "name": "benzoic acid"
+  },
+  "244": {
+   "CID": 244,
+   "IUPACName": "phenylmethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CO",
+   "MolecularWeight": 108.14,
+   "name": "benzyl alcohol"
+  },
+  "2537": {
+   "CID": 2537,
+   "IUPACName": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+   "IsomericSMILES": "CC1(C2CCC1(C(=O)C2)C)C",
+   "MolecularWeight": 152.24,
+   "name": "camphor"
+  },
+  "261": {
+   "CID": 261,
+   "IUPACName": "butanal",
+   "IsomericSMILES": "CCCC=O",
+   "MolecularWeight": 72.11,
+   "name": "butyraldehyde"
+  },
+  "263": {
+   "CID": 263,
+   "IUPACName": "butan-1-ol",
+   "IsomericSMILES": "CCCCO",
+   "MolecularWeight": 74.12,
+   "name": "1-butanol"
+  },
+  "264": {
+   "CID": 264,
+   "IUPACName": "butanoic acid",
+   "IsomericSMILES": "CCCC(=O)O",
+   "MolecularWeight": 88.11,
+   "name": "butyric acid"
+  },
+  "2682": {
+   "CID": 2682,
+   "IUPACName": "hexadecan-1-ol",
+   "IsomericSMILES": "CCCCCCCCCCCCCCCCO",
+   "MolecularWeight": 242.45,
+   "name": "1-hexadecanol"
+  },
+  "26955": {
+   "CID": 26955,
+   "IUPACName": "4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)C=CC(=O)C",
+   "MolecularWeight": 192.3,
+   "name": "3-buten-2-one, 4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-"
+  },
+  "2724898": {
+   "CID": 2724898,
+   "IUPACName": "(3S)-oct-1-en-3-ol",
+   "IsomericSMILES": "CCCCC[C@@H](C=C)O",
+   "MolecularWeight": 128.22,
+   "name": "(s)-1-octen-3-ol"
+  },
+  "2879": {
+   "CID": 2879,
+   "IUPACName": "4-methylphenol",
+   "IsomericSMILES": "CC1=CC=C(C=C1)O",
+   "MolecularWeight": 108.14,
+   "name": "p-cresol"
+  },
+  "29060": {
+   "CID": 29060,
+   "IUPACName": "oct-2-en-1-ol",
+   "IsomericSMILES": "CCCCCC=CCO",
+   "MolecularWeight": 128.22,
+   "name": "oct-2-en-1-ol"
+  },
+  "2969": {
+   "CID": 2969,
+   "IUPACName": "decanoic acid",
+   "IsomericSMILES": "CCCCCCCCCC(=O)O",
+   "MolecularWeight": 172.27,
+   "name": "decanoic acid"
+  },
+  "3102": {
+   "CID": 3102,
+   "IUPACName": "diphenylmethanone",
+   "IsomericSMILES": "C1=CC=C(C=C1)C(=O)C2=CC=CC=C2",
+   "MolecularWeight": 182.22,
+   "name": "benzophenone"
+  },
+  "31244": {
+   "CID": 31244,
+   "IUPACName": "4-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C=O",
+   "MolecularWeight": 136.15,
+   "name": "4-methoxybenzaldehyde"
+  },
+  "31268": {
+   "CID": 31268,
+   "IUPACName": "pyrrolidine",
+   "IsomericSMILES": "C1CCNC1",
+   "MolecularWeight": 71.12,
+   "name": "pyrrolidine"
+  },
+  "31272": {
+   "CID": 31272,
+   "IUPACName": "butyl acetate",
+   "IsomericSMILES": "CCCCOC(=O)C",
+   "MolecularWeight": 116.16,
+   "name": "butyl acetate"
+  },
+  "31283": {
+   "CID": 31283,
+   "IUPACName": "ethyl tetradecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCCCC(=O)OCC",
+   "MolecularWeight": 256.43,
+   "name": "ethyl myristate"
+  },
+  "323": {
+   "CID": 323,
+   "IUPACName": "chromen-2-one",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "MolecularWeight": 146.14,
+   "name": "coumarin"
+  },
+  "325": {
+   "CID": 325,
+   "IUPACName": "(4-propan-2-ylphenyl)methanol",
+   "IsomericSMILES": "CC(C)C1=CC=C(C=C1)CO",
+   "MolecularWeight": 150.22,
+   "name": "cuminol"
+  },
+  "3314": {
+   "CID": 3314,
+   "IUPACName": "2-methoxy-4-prop-2-enylphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O",
+   "MolecularWeight": 164.2,
+   "name": "eugenol"
+  },
+  "356": {
+   "CID": 356,
+   "IUPACName": "octane",
+   "IsomericSMILES": "CCCCCCCC",
+   "MolecularWeight": 114.23,
+   "name": "octane"
+  },
+  "3776": {
+   "CID": 3776,
+   "IUPACName": "propan-2-ol",
+   "IsomericSMILES": "CC(C)O",
+   "MolecularWeight": 60.1,
+   "name": "isopropyl alcohol"
+  },
+  "379": {
+   "CID": 379,
+   "IUPACName": "octanoic acid",
+   "IsomericSMILES": "CCCCCCCC(=O)O",
+   "MolecularWeight": 144.21,
+   "name": "octanoic acid"
+  },
+  "3893": {
+   "CID": 3893,
+   "IUPACName": "dodecanoic acid",
+   "IsomericSMILES": "CCCCCCCCCCCC(=O)O",
+   "MolecularWeight": 200.32,
+   "name": "lauric acid"
+  },
+  "444294": {
+   "CID": 444294,
+   "IUPACName": "(1S,4S)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",
+   "IsomericSMILES": "C[C@]12CC[C@H](C1(C)C)CC2=O",
+   "MolecularWeight": 152.24,
+   "name": "(-)-camphor"
+  },
+  "4458": {
+   "CID": 4458,
+   "IUPACName": "3,7-dimethylocta-2,6-dien-1-ol",
+   "IsomericSMILES": "CC(=CCCC(=CCO)C)C",
+   "MolecularWeight": 154.25,
+   "name": "3,7-dimethyl-2,6-octadienol"
+  },
+  "454": {
+   "CID": 454,
+   "IUPACName": "octanal",
+   "IsomericSMILES": "CCCCCCCC=O",
+   "MolecularWeight": 128.22,
+   "name": "octanal"
+  },
+  "5281168": {
+   "CID": 5281168,
+   "IUPACName": "(E)-hex-2-enal",
+   "IsomericSMILES": "CCC/C=C/C=O",
+   "MolecularWeight": 98.14,
+   "name": "trans-2-hexenal"
+  },
+  "5318599": {
+   "CID": 5318599,
+   "IUPACName": "(E)-oct-2-en-1-ol",
+   "IsomericSMILES": "CCCCC/C=C/CO",
+   "MolecularWeight": 128.22,
+   "name": "trans-2-octen-1-ol"
+  },
+  "5371102": {
+   "CID": 5371102,
+   "IUPACName": "[(Z)-hex-3-enyl] 2-hydroxybenzoate",
+   "IsomericSMILES": "CC/C=C\\CCOC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 220.27,
+   "name": "[(z)-hex-3-enyl] 2-hydroxybenzoate"
+  },
+  "5541": {
+   "CID": 5541,
+   "IUPACName": "2,3-diacetyloxypropyl acetate",
+   "IsomericSMILES": "CC(=O)OCC(COC(=O)C)OC(=O)C",
+   "MolecularWeight": 218.2,
+   "name": "triacetin"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "6184": {
+   "CID": 6184,
+   "IUPACName": "hexanal",
+   "IsomericSMILES": "CCCCCC=O",
+   "MolecularWeight": 100.16,
+   "name": "hexanal"
+  },
+  "6213": {
+   "CID": 6213,
+   "IUPACName": "methylsulfonylmethane",
+   "IsomericSMILES": "CS(=O)(=O)C",
+   "MolecularWeight": 94.13,
+   "name": "dimethyl sulfone"
+  },
+  "6276": {
+   "CID": 6276,
+   "IUPACName": "pentan-1-ol",
+   "IsomericSMILES": "CCCCCO",
+   "MolecularWeight": 88.15,
+   "name": "1-pentanol"
+  },
+  "637566": {
+   "CID": 637566,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C",
+   "MolecularWeight": 154.25,
+   "name": "geraniol"
+  },
+  "638014": {
+   "CID": 638014,
+   "IUPACName": "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "MolecularWeight": 192.3,
+   "name": "beta-ionone"
+  },
+  "6549": {
+   "CID": 6549,
+   "IUPACName": "3,7-dimethylocta-1,6-dien-3-ol",
+   "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C",
+   "MolecularWeight": 154.25,
+   "name": "linalool"
+  },
+  "6560": {
+   "CID": 6560,
+   "IUPACName": "2-methylpropan-1-ol",
+   "IsomericSMILES": "CC(C)CO",
+   "MolecularWeight": 74.12,
+   "name": "isobutanol"
+  },
+  "6561": {
+   "CID": 6561,
+   "IUPACName": "2-methylpropanal",
+   "IsomericSMILES": "CC(C)C=O",
+   "MolecularWeight": 72.11,
+   "name": "isobutyraldehyde"
+  },
+  "6569": {
+   "CID": 6569,
+   "IUPACName": "butan-2-one",
+   "IsomericSMILES": "CCC(=O)C",
+   "MolecularWeight": 72.11,
+   "name": "2-butanone"
+  },
+  "6658": {
+   "CID": 6658,
+   "IUPACName": "methyl 2-methylprop-2-enoate",
+   "IsomericSMILES": "CC(=C)C(=O)OC",
+   "MolecularWeight": 100.12,
+   "name": "methyl methacrylate"
+  },
+  "67179": {
+   "CID": 67179,
+   "IUPACName": "(3S)-3,7-dimethylocta-1,6-dien-3-ol",
+   "IsomericSMILES": "CC(=CCC[C@@](C)(C=C)O)C",
+   "MolecularWeight": 154.25,
+   "name": "(+)-linalool"
+  },
+  "6826": {
+   "CID": 6826,
+   "IUPACName": "methyl 2-(methylamino)benzoate",
+   "IsomericSMILES": "CNC1=CC=CC=C1C(=O)OC",
+   "MolecularWeight": 165.19,
+   "name": "methyl 2-(methylamino)benzoate"
+  },
+  "6991979": {
+   "CID": 6991979,
+   "IUPACName": "(2R)-2-ethylhexan-1-ol",
+   "IsomericSMILES": "CCCC[C@@H](CC)CO",
+   "MolecularWeight": 130.23,
+   "name": "(r)-2-ethylhexanol"
+  },
+  "6999852": {
+   "CID": 6999852,
+   "IUPACName": "(3S)-hept-1-en-3-ol",
+   "IsomericSMILES": "CCCC[C@@H](C=C)O",
+   "MolecularWeight": 114.19,
+   "name": "pzkfytolvrcmoa-ssdottswsa-n"
+  },
+  "702": {
+   "CID": 702,
+   "IUPACName": "ethanol",
+   "IsomericSMILES": "CCO",
+   "MolecularWeight": 46.07,
+   "name": "ethanol"
+  },
+  "7057904": {
+   "CID": 7057904,
+   "IUPACName": "(5S)-5-hexyloxolan-2-one",
+   "IsomericSMILES": "CCCCCC[C@H]1CCC(=O)O1",
+   "MolecularWeight": 170.25,
+   "name": "(5s)-5-hexyloxolan-2-one"
+  },
+  "7288": {
+   "CID": 7288,
+   "IUPACName": "pentan-3-one",
+   "IsomericSMILES": "CCC(=O)CC",
+   "MolecularWeight": 86.13,
+   "name": "3-pentanone"
+  },
+  "7302": {
+   "CID": 7302,
+   "IUPACName": "oxolan-2-one",
+   "IsomericSMILES": "C1CC(=O)OC1",
+   "MolecularWeight": 86.09,
+   "name": "gamma-butyrolactone"
+  },
+  "7338": {
+   "CID": 7338,
+   "IUPACName": "2-methoxy-4-prop-1-enylphenol",
+   "IsomericSMILES": "CC=CC1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 164.2,
+   "name": "propenylguaiacol"
+  },
+  "7361": {
+   "CID": 7361,
+   "IUPACName": "furan-2-ylmethanol",
+   "IsomericSMILES": "C1=COC(=C1)CO",
+   "MolecularWeight": 98.1,
+   "name": "furfuryl alcohol"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7500": {
+   "CID": 7500,
+   "IUPACName": "ethylbenzene",
+   "IsomericSMILES": "CCC1=CC=CC=C1",
+   "MolecularWeight": 106.17,
+   "name": "ethylbenzene"
+  },
+  "753": {
+   "CID": 753,
+   "IUPACName": "propane-1,2,3-triol",
+   "IsomericSMILES": "C(C(CO)O)O",
+   "MolecularWeight": 92.09,
+   "name": "glycerol"
+  },
+  "7583": {
+   "CID": 7583,
+   "IUPACName": "phenoxybenzene",
+   "IsomericSMILES": "C1=CC=C(C=C1)OC2=CC=CC=C2",
+   "MolecularWeight": 170.21,
+   "name": "diphenyl ether"
+  },
+  "7601": {
+   "CID": 7601,
+   "IUPACName": "2-phenylethyl 2-phenylacetate",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCOC(=O)CC2=CC=CC=C2",
+   "MolecularWeight": 240.3,
+   "name": "phenethyl phenylacetate"
+  },
+  "7654": {
+   "CID": 7654,
+   "IUPACName": "2-phenylethyl acetate",
+   "IsomericSMILES": "CC(=O)OCCC1=CC=CC=C1",
+   "MolecularWeight": 164.2,
+   "name": "phenethyl acetate"
+  },
+  "7720": {
+   "CID": 7720,
+   "IUPACName": "2-ethylhexan-1-ol",
+   "IsomericSMILES": "CCCCC(CC)CO",
+   "MolecularWeight": 130.23,
+   "name": "2-ethylhexan-1-ol"
+  },
+  "7749": {
+   "CID": 7749,
+   "IUPACName": "ethyl propanoate",
+   "IsomericSMILES": "CCC(=O)OCC",
+   "MolecularWeight": 102.13,
+   "name": "ethyl propionate"
+  },
+  "7765": {
+   "CID": 7765,
+   "IUPACName": "1,1-diethoxyethane",
+   "IsomericSMILES": "CCOC(C)OCC",
+   "MolecularWeight": 118.18,
+   "name": "acetal"
+  },
+  "7780": {
+   "CID": 7780,
+   "IUPACName": "3,7-dimethylocta-2,6-dienyl acetate",
+   "IsomericSMILES": "CC(=CCCC(=CCOC(=O)C)C)C",
+   "MolecularWeight": 196.29,
+   "name": "3,7-dimethylocta-2,6-dienyl acetate"
+  },
+  "7799": {
+   "CID": 7799,
+   "IUPACName": "ethyl octanoate",
+   "IsomericSMILES": "CCCCCCCC(=O)OCC",
+   "MolecularWeight": 172.27,
+   "name": "ethyl octanoate"
+  },
+  "78052": {
+   "CID": 78052,
+   "IUPACName": "(2R)-2-ethylhexanoic acid",
+   "IsomericSMILES": "CCCC[C@@H](CC)C(=O)O",
+   "MolecularWeight": 144.21,
+   "name": "(-)-2-ethylhexanoic acid"
+  },
+  "7824": {
+   "CID": 7824,
+   "IUPACName": "methyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OC",
+   "MolecularWeight": 130.19,
+   "name": "methyl hexanoate"
+  },
+  "7915": {
+   "CID": 7915,
+   "IUPACName": "propan-2-yl acetate",
+   "IsomericSMILES": "CC(C)OC(=O)C",
+   "MolecularWeight": 102.13,
+   "name": "isopropyl acetate"
+  },
+  "8025": {
+   "CID": 8025,
+   "IUPACName": "ethyl formate",
+   "IsomericSMILES": "CCOC=O",
+   "MolecularWeight": 74.08,
+   "name": "ethyl formate"
+  },
+  "8042": {
+   "CID": 8042,
+   "IUPACName": "propan-2-yl tetradecanoate",
+   "IsomericSMILES": "CCCCCCCCCCCCCC(=O)OC(C)C",
+   "MolecularWeight": 270.46,
+   "name": "isopropyl myristate"
+  },
+  "8048": {
+   "CID": 8048,
+   "IUPACName": "ethyl decanoate",
+   "IsomericSMILES": "CCCCCCCCCC(=O)OCC",
+   "MolecularWeight": 200.32,
+   "name": "ethyl decanoate"
+  },
+  "8051": {
+   "CID": 8051,
+   "IUPACName": "heptan-2-one",
+   "IsomericSMILES": "CCCCCC(=O)C",
+   "MolecularWeight": 114.19,
+   "name": "2-heptanone"
+  },
+  "8063": {
+   "CID": 8063,
+   "IUPACName": "pentanal",
+   "IsomericSMILES": "CCCCC=O",
+   "MolecularWeight": 86.13,
+   "name": "valeraldehyde"
+  },
+  "8091": {
+   "CID": 8091,
+   "IUPACName": "methyl octanoate",
+   "IsomericSMILES": "CCCCCCCC(=O)OC",
+   "MolecularWeight": 158.24,
+   "name": "methyl octanoate"
+  },
+  "8093": {
+   "CID": 8093,
+   "IUPACName": "octan-2-one",
+   "IsomericSMILES": "CCCCCCC(=O)C",
+   "MolecularWeight": 128.22,
+   "name": "2-octanone"
+  },
+  "8094": {
+   "CID": 8094,
+   "IUPACName": "heptanoic acid",
+   "IsomericSMILES": "CCCCCCC(=O)O",
+   "MolecularWeight": 130.19,
+   "name": "heptanoic acid"
+  },
+  "8103": {
+   "CID": 8103,
+   "IUPACName": "hexan-1-ol",
+   "IsomericSMILES": "CCCCCCO",
+   "MolecularWeight": 102.18,
+   "name": "1-hexanol"
+  },
+  "8125": {
+   "CID": 8125,
+   "IUPACName": "oct-1-ene",
+   "IsomericSMILES": "CCCCCCC=C",
+   "MolecularWeight": 112.22,
+   "name": "1-octene"
+  },
+  "8163": {
+   "CID": 8163,
+   "IUPACName": "undecan-2-one",
+   "IsomericSMILES": "CCCCCCCCCC(=O)C",
+   "MolecularWeight": 170.3,
+   "name": "2-undecanone"
+  },
+  "8180": {
+   "CID": 8180,
+   "IUPACName": "undecanoic acid",
+   "IsomericSMILES": "CCCCCCCCCCC(=O)O",
+   "MolecularWeight": 186.29,
+   "name": "undecanoic acid"
+  },
+  "8186": {
+   "CID": 8186,
+   "IUPACName": "undecanal",
+   "IsomericSMILES": "CCCCCCCCCCC=O",
+   "MolecularWeight": 170.3,
+   "name": "undecanal"
+  },
+  "8193": {
+   "CID": 8193,
+   "IUPACName": "dodecan-1-ol",
+   "IsomericSMILES": "CCCCCCCCCCCCO",
+   "MolecularWeight": 186.34,
+   "name": "1-dodecanol"
+  },
+  "8363": {
+   "CID": 8363,
+   "IUPACName": "benzyl 2-hydroxybenzoate",
+   "IsomericSMILES": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2O",
+   "MolecularWeight": 228.25,
+   "name": "benzyl salicylate"
+  },
+  "8468": {
+   "CID": 8468,
+   "IUPACName": "4-hydroxy-3-methoxybenzoic acid",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)C(=O)O)O",
+   "MolecularWeight": 168.15,
+   "name": "vanillic acid"
+  },
+  "853433": {
+   "CID": 853433,
+   "IUPACName": "2-methoxy-4-[(E)-prop-1-enyl]phenol",
+   "IsomericSMILES": "C/C=C/C1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 164.2,
+   "name": "isoeugenol"
+  },
+  "8697": {
+   "CID": 8697,
+   "IUPACName": "2-ethylhexanoic acid",
+   "IsomericSMILES": "CCCCC(CC)C(=O)O",
+   "MolecularWeight": 144.21,
+   "name": "2-ethylhexanoic acid"
+  },
+  "8785": {
+   "CID": 8785,
+   "IUPACName": "benzyl acetate",
+   "IsomericSMILES": "CC(=O)OCC1=CC=CC=C1",
+   "MolecularWeight": 150.18,
+   "name": "benzyl acetate"
+  },
+  "8857": {
+   "CID": 8857,
+   "IUPACName": "ethyl acetate",
+   "IsomericSMILES": "CCOC(=O)C",
+   "MolecularWeight": 88.11,
+   "name": "ethyl acetate"
+  },
+  "8892": {
+   "CID": 8892,
+   "IUPACName": "hexanoic acid",
+   "IsomericSMILES": "CCCCCC(=O)O",
+   "MolecularWeight": 116.16,
+   "name": "hexanoic acid"
+  },
+  "8914": {
+   "CID": 8914,
+   "IUPACName": "nonan-1-ol",
+   "IsomericSMILES": "CCCCCCCCCO",
+   "MolecularWeight": 144.26,
+   "name": "1-nonanol"
+  },
+  "89440": {
+   "CID": 89440,
+   "IUPACName": "1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone",
+   "IsomericSMILES": "CC1CC(C2=C(C1(C)C)C=C(C(=C2)C(=O)C)C)(C)C",
+   "MolecularWeight": 258.4,
+   "name": "tonalide"
+  },
+  "9261": {
+   "CID": 9261,
+   "IUPACName": "pyrazine",
+   "IsomericSMILES": "C1=CN=CC=N1",
+   "MolecularWeight": 80.09,
+   "name": "pyrazine"
+  },
+  "957": {
+   "CID": 957,
+   "IUPACName": "octan-1-ol",
+   "IsomericSMILES": "CCCCCCCCO",
+   "MolecularWeight": 130.23,
+   "name": "1-octanol"
+  },
+  "9609": {
+   "CID": 9609,
+   "IUPACName": "ethylsulfanylethane",
+   "IsomericSMILES": "CCSCC",
+   "MolecularWeight": 90.19,
+   "name": "diethyl sulfide"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
