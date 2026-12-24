@@ -1,0 +1,160 @@
+{
+ "lookups": {
+  "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one": {
+   "candidates": [
+    638014
+   ],
+   "cid": 638014,
+   "smiles_candidates": [
+    26955
+   ],
+   "source_cid": 638014,
+   "source_smiles": "CC1=C(C(CCC1)(C)C)C=CC(=O)C",
+   "via": "name"
+  },
+  "1-phenylethanone": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "smiles_candidates": [
+    7410
+   ],
+   "source_cid": 7410,
+   "source_smiles": "CC(=O)C1=CC=CC=C1",
+   "via": "name"
+  },
+  "2-methoxy-3-(2-methylpropyl)pyrazine": {
+   "candidates": [
+    32594
+   ],
+   "cid": 32594,
+   "smiles_candidates": [
+    32594
+   ],
+   "source_cid": 32594,
+   "source_smiles": "CC(C)CC1=NC=CN=C1OC",
+   "via": "name"
+  },
+  "butyl acetate": {
+   "candidates": [
+    31272
+   ],
+   "cid": 31272,
+   "smiles_candidates": [
+    31272
+   ],
+   "source_cid": 31272,
+   "source_smiles": "CCCCOC(=O)C",
+   "via": "name"
+  },
+  "ethyl hexanoate": {
+   "candidates": [
+    31265
+   ],
+   "cid": 31265,
+   "smiles_candidates": [
+    31265
+   ],
+   "source_cid": 31265,
+   "source_smiles": "CCCCCC(=O)OCC",
+   "via": "name"
+  },
+  "pentan-1-amine": {
+   "candidates": [
+    8060
+   ],
+   "cid": 8060,
+   "smiles_candidates": [
+    8060
+   ],
+   "source_cid": 8060,
+   "source_smiles": "CCCCCN",
+   "via": "name"
+  },
+  "pentane-2,3-dione": {
+   "candidates": [
+    11747
+   ],
+   "cid": 11747,
+   "smiles_candidates": [
+    11747
+   ],
+   "source_cid": 11747,
+   "source_smiles": "CCC(=O)C(=O)C",
+   "via": "name"
+  },
+  "pentanoic acid": {
+   "candidates": [
+    7991
+   ],
+   "cid": 7991,
+   "smiles_candidates": [
+    7991
+   ],
+   "source_cid": 7991,
+   "source_smiles": "CCCCC(=O)O",
+   "via": "name"
+  }
+ },
+ "properties": {
+  "11747": {
+   "CID": 11747,
+   "IUPACName": "pentane-2,3-dione",
+   "IsomericSMILES": "CCC(=O)C(=O)C",
+   "MolecularWeight": 100.12,
+   "name": "2,3-pentanedione"
+  },
+  "31265": {
+   "CID": 31265,
+   "IUPACName": "ethyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OCC",
+   "MolecularWeight": 144.21,
+   "name": "ethyl hexanoate"
+  },
+  "31272": {
+   "CID": 31272,
+   "IUPACName": "butyl acetate",
+   "IsomericSMILES": "CCCCOC(=O)C",
+   "MolecularWeight": 116.16,
+   "name": "butyl acetate"
+  },
+  "32594": {
+   "CID": 32594,
+   "IUPACName": "2-methoxy-3-(2-methylpropyl)pyrazine",
+   "IsomericSMILES": "CC(C)CC1=NC=CN=C1OC",
+   "MolecularWeight": 166.22,
+   "name": "2-isobutyl-3-methoxypyrazine"
+  },
+  "638014": {
+   "CID": 638014,
+   "IUPACName": "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)/C=C/C(=O)C",
+   "MolecularWeight": 192.3,
+   "name": "beta-ionone"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  },
+  "7991": {
+   "CID": 7991,
+   "IUPACName": "pentanoic acid",
+   "IsomericSMILES": "CCCCC(=O)O",
+   "MolecularWeight": 102.13,
+   "name": "valeric acid"
+  },
+  "8060": {
+   "CID": 8060,
+   "IUPACName": "pentan-1-amine",
+   "IsomericSMILES": "CCCCCN",
+   "MolecularWeight": 87.17,
+   "name": "amylamine"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

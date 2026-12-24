@@ -1,0 +1,1050 @@
+{
+ "archive": "daste_2026",
+ "date": "2026-12-23",
+ "validator": "python3 tools/validate_archive.py daste_2026 -> [PASS] 0 errors, 0 warnings",
+ "license": {
+  "license": "CC-BY-4.0",
+  "evidence": "https://api.dandiarchive.org/api/dandisets/000785/versions/0.260520.1603/ (metadata field license: ['spdx:CC-BY-4.0'])"
+ },
+ "counts": {
+  "source": {
+   "dandi_files": 61,
+   "dandi_subjects": 18,
+   "dandi_bytes": 7015466935,
+   "authors_readme_identity": "8 odorants and 2 controls",
+   "authors_readme_concentration": "3 odorants across 3 concentrations, and 1 control",
+   "authors_readme_GNG": "2 GO (CS+1, CS+2) and 2 NOGO stimuli (CS-1, CS-2); GNG_2021 1 passive + 3 GNG sessions, GNG_2023b 1 passive + 4 GNG sessions"
+  },
+  "archive": {
+   "nwb_files_used": 56,
+   "nwb_files_excluded": 5,
+   "excluded_reason": "fast_hz_sniff_trig_dataset: authors' README 'this may need revisiting, don't use for now'",
+   "animals": 18,
+   "sessions": 56,
+   "roi_sessions": 12986,
+   "labelled_rois": 1291,
+   "labelled_OB": 660,
+   "labelled_mPFC": 631,
+   "suite2p_rois_total": 30425,
+   "iscell_rois": 13432,
+   "iscell_rois_dropped_no_tagged_plane": 446,
+   "trials": 5540,
+   "bad_trials": 19,
+   "stimuli": 16,
+   "odor_stimuli": 14,
+   "control_stimuli": 2,
+   "molecules": 8,
+   "per_trial_rows": 1286745,
+   "trial_mean_rows": 82633
+  },
+  "reconciliation": "identity panel 8 odors + mineral oil + air, concentration panel 3x3 + mineral oil, GNG 4 CS odors (+US1/US2 and mineral oil on the 2023b passive day): all match the authors' README. 18 animals = DANDI numberOfSubjects. Paper text not accessible here, so neuron counts could not be reconciled with the paper's figures."
+ },
+ "spot_checks": {
+  "n": 36,
+  "n_ok": 36,
+  "method": "scripts/qc_spot.py (scratch): random rows (seed 20261223), 6 per table; recomputed from NWB via pynwb (independent of main.py's h5py reader): response values, stimulus name+concentration, is_bad_trial, labelled/projection, outcome/trial_type; trial means recomputed from per-trial values",
+  "rows": [
+   {
+    "table": "physiology_1.csv",
+    "row": 17931,
+    "Subject": "163_20200227_p1_r0136",
+    "trial": 11,
+    "Stimulus": 12,
+    "archive_r2": 0.0068385024,
+    "recomputed_r2": 0.006838502315720061,
+    "archive_r5": -0.0040044314,
+    "recomputed_r5": -0.004004431329981773,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_1.csv",
+    "row": 133094,
+    "Subject": "644_20210511_p0_r0012",
+    "trial": 74,
+    "Stimulus": 15,
+    "archive_r2": 0.0027293537,
+    "recomputed_r2": 0.0027293536850660958,
+    "archive_r5": 0.018006999,
+    "recomputed_r5": 0.01800699914130495,
+    "nwb_stim_name": "Air",
+    "nwb_conc": null,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_1.csv",
+    "row": 144000,
+    "Subject": "644_20210511_p1_r0043",
+    "trial": 80,
+    "Stimulus": 4,
+    "archive_r2": -0.003542316,
+    "recomputed_r2": -0.003542316018840085,
+    "archive_r5": 0.0066752215,
+    "recomputed_r5": 0.006675221500765647,
+    "nwb_stim_name": "Acetophenone",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_1.csv",
+    "row": 145837,
+    "Subject": "644_20210511_p1_r0065",
+    "trial": 17,
+    "Stimulus": 1,
+    "archive_r2": -0.015631812,
+    "recomputed_r2": -0.015631812308587806,
+    "archive_r5": -0.022963328,
+    "recomputed_r5": -0.022963328815899128,
+    "nwb_stim_name": "2,3-Pentanedione",
+    "nwb_conc": 0.001,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_1.csv",
+    "row": 174175,
+    "Subject": "644_20210511_p2_r0265",
+    "trial": 55,
+    "Stimulus": 16,
+    "archive_r2": -0.007355434,
+    "recomputed_r2": -0.007355433825829472,
+    "archive_r5": 0.007910336,
+    "recomputed_r5": 0.007910336813029004,
+    "nwb_stim_name": "Mineral Oil",
+    "nwb_conc": null,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_1.csv",
+    "row": 175027,
+    "Subject": "644_20210511_p2_r0329",
+    "trial": 7,
+    "Stimulus": 1,
+    "archive_r2": 0.055229623,
+    "recomputed_r2": 0.05522962278275936,
+    "archive_r5": 0.058343522,
+    "recomputed_r5": 0.05834352185757116,
+    "nwb_stim_name": "2,3-Pentanedione",
+    "nwb_conc": 0.001,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_2.csv",
+    "row": 26591,
+    "Subject": "2400_20230816_p2_r0111",
+    "trial": 91,
+    "Stimulus": 13,
+    "archive_r2": 0.022258252,
+    "recomputed_r2": 0.02225825248569583,
+    "archive_r5": 0.018636443,
+    "recomputed_r5": 0.018636442908988346,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.1,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_2.csv",
+    "row": 27068,
+    "Subject": "2400_20230816_p2_r0117",
+    "trial": 68,
+    "Stimulus": 12,
+    "archive_r2": 0.0707114,
+    "recomputed_r2": 0.07071139716558962,
+    "archive_r5": 0.29122835,
+    "recomputed_r5": 0.291228339618412,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_2.csv",
+    "row": 30834,
+    "Subject": "2400_20230816_p2_r0191",
+    "trial": 34,
+    "Stimulus": 4,
+    "archive_r2": -0.014889081,
+    "recomputed_r2": -0.0148890806749744,
+    "archive_r5": -0.014732868,
+    "recomputed_r5": -0.014732868021992097,
+    "nwb_stim_name": "Acetophenone",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_2.csv",
+    "row": 43842,
+    "Subject": "2401_20230816_p2_r0044",
+    "trial": 42,
+    "Stimulus": 8,
+    "archive_r2": 0.007499061,
+    "recomputed_r2": 0.007499060960289006,
+    "archive_r5": -0.005826837,
+    "recomputed_r5": -0.005826836848638127,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.001,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_2.csv",
+    "row": 191770,
+    "Subject": "644_20210427_p0_r0032",
+    "trial": 70,
+    "Stimulus": 9,
+    "archive_r2": 0.03774682,
+    "recomputed_r2": 0.037746821588168264,
+    "archive_r5": 0.0716254,
+    "recomputed_r5": 0.0716254000038955,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_2.csv",
+    "row": 206655,
+    "Subject": "644_20210427_p1_r0128",
+    "trial": 55,
+    "Stimulus": 8,
+    "archive_r2": 0.11702091,
+    "recomputed_r2": 0.11702091541906852,
+    "archive_r5": 0.12627636,
+    "recomputed_r5": 0.12627635454133312,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.001,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_3.csv",
+    "row": 7222,
+    "Subject": "2400_20230822_p1_r0015",
+    "trial": 82,
+    "Stimulus": 2,
+    "archive_r2": 0.11046176,
+    "recomputed_r2": 0.11046175732165109,
+    "archive_r5": 0.10008784,
+    "recomputed_r5": 0.10008783591737533,
+    "nwb_stim_name": "2-Isobutyl-3-methoxypyrazine",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_3.csv",
+    "row": 71802,
+    "Subject": "2456_20230822_p2_r0024",
+    "trial": 87,
+    "Stimulus": 16,
+    "archive_r2": 0.022068894,
+    "recomputed_r2": 0.022068894248742147,
+    "archive_r5": 0.025822198,
+    "recomputed_r5": 0.02582219758495877,
+    "nwb_stim_name": "Mineral Oil",
+    "nwb_conc": null,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_3.csv",
+    "row": 134534,
+    "Subject": "644_20210816_p1_r0022",
+    "trial": 9,
+    "Stimulus": 7,
+    "archive_r2": 0.027032005,
+    "recomputed_r2": 0.02703200559614531,
+    "archive_r5": 0.018116277,
+    "recomputed_r5": 0.018116276172289426,
+    "nwb_stim_name": "β-Ionone",
+    "nwb_conc": 0.1,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_3.csv",
+    "row": 144968,
+    "Subject": "644_20210816_p1_r0177",
+    "trial": 43,
+    "Stimulus": 7,
+    "archive_r2": -0.015735893,
+    "recomputed_r2": -0.015735893000303335,
+    "archive_r5": -0.01439242,
+    "recomputed_r5": -0.01439242013346586,
+    "nwb_stim_name": "β-Ionone",
+    "nwb_conc": 0.1,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_3.csv",
+    "row": 170584,
+    "Subject": "664_20210816_p0_r0028",
+    "trial": 59,
+    "Stimulus": 6,
+    "archive_r2": 0.024595488,
+    "recomputed_r2": 0.02459548788316662,
+    "archive_r5": 0.022475472,
+    "recomputed_r5": 0.022475472335671254,
+    "nwb_stim_name": "Amylamine (Pentylamine)",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_3.csv",
+    "row": 185566,
+    "Subject": "664_20210816_p2_r0024",
+    "trial": 41,
+    "Stimulus": 6,
+    "archive_r2": -0.05564301,
+    "recomputed_r2": -0.055643011598381246,
+    "archive_r5": 0.0015443093,
+    "recomputed_r5": 0.001544309323333769,
+    "nwb_stim_name": "Amylamine (Pentylamine)",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true
+    }
+   },
+   {
+    "table": "physiology_4.csv",
+    "row": 10318,
+    "Subject": "513_20210818_p0_r0008",
+    "trial": 18,
+    "Stimulus": 9,
+    "archive_r2": -0.016821735,
+    "recomputed_r2": -0.01682173412832707,
+    "archive_r5": 0.14626895,
+    "recomputed_r5": 0.14626895258032532,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_4.csv",
+    "row": 11922,
+    "Subject": "513_20210818_p0_r0036",
+    "trial": 22,
+    "Stimulus": 12,
+    "archive_r2": 0.17578195,
+    "recomputed_r2": 0.17578194840620046,
+    "archive_r5": 0.29280105,
+    "recomputed_r5": 0.2928010606819473,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_4.csv",
+    "row": 78585,
+    "Subject": "644_20210818_p1_r0037",
+    "trial": 85,
+    "Stimulus": 12,
+    "archive_r2": 0.028344324,
+    "recomputed_r2": 0.028344324011786392,
+    "archive_r5": 0.03036581,
+    "recomputed_r5": 0.030365809102470876,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_4.csv",
+    "row": 89330,
+    "Subject": "644_20210818_p2_r0030",
+    "trial": 30,
+    "Stimulus": 12,
+    "archive_r2": -0.06557951,
+    "recomputed_r2": -0.06557950812830271,
+    "archive_r5": -0.06203956,
+    "recomputed_r5": -0.0620395615866747,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_4.csv",
+    "row": 133142,
+    "Subject": "664_20210817_p0_r0017",
+    "trial": 42,
+    "Stimulus": 7,
+    "archive_r2": -0.01267455,
+    "recomputed_r2": -0.012674549249590971,
+    "archive_r5": -0.001997654,
+    "recomputed_r5": -0.0019976542023110904,
+    "nwb_stim_name": "β-Ionone",
+    "nwb_conc": 0.1,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_4.csv",
+    "row": 169381,
+    "Subject": "664_20210818_p0_r0019",
+    "trial": 81,
+    "Stimulus": 12,
+    "archive_r2": -0.014079224,
+    "recomputed_r2": -0.014079224003938708,
+    "archive_r5": -0.014229581,
+    "recomputed_r5": -0.01422958112120893,
+    "nwb_stim_name": "Ethyl Hexanoate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_5.csv",
+    "row": 16627,
+    "Subject": "2400_20230823_p2_r0042",
+    "trial": 27,
+    "Stimulus": 9,
+    "archive_r2": 0.0035908034,
+    "recomputed_r2": 0.003590803394230493,
+    "archive_r5": 0.00836743,
+    "recomputed_r5": 0.008367430459971905,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_5.csv",
+    "row": 39875,
+    "Subject": "2400_20230824_p2_r0049",
+    "trial": 75,
+    "Stimulus": 6,
+    "archive_r2": 0.056643877,
+    "recomputed_r2": 0.05664387878975939,
+    "archive_r5": 0.07387833,
+    "recomputed_r5": 0.07387833117312373,
+    "nwb_stim_name": "Amylamine (Pentylamine)",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_5.csv",
+    "row": 258031,
+    "Subject": "2456_20230825_p1_r0097",
+    "trial": 31,
+    "Stimulus": 7,
+    "archive_r2": -0.0037803024,
+    "recomputed_r2": -0.0037803022601938002,
+    "archive_r5": -0.0025874882,
+    "recomputed_r5": -0.0025874881832735255,
+    "nwb_stim_name": "β-Ionone",
+    "nwb_conc": 0.1,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_5.csv",
+    "row": 270313,
+    "Subject": "2456_20230825_p2_r0127",
+    "trial": 13,
+    "Stimulus": 9,
+    "archive_r2": -0.04780958,
+    "recomputed_r2": -0.047809579235678405,
+    "archive_r5": -0.036560234,
+    "recomputed_r5": -0.03656023196978102,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_5.csv",
+    "row": 272192,
+    "Subject": "2456_20230825_p2_r0150",
+    "trial": 92,
+    "Stimulus": 7,
+    "archive_r2": -0.039922506,
+    "recomputed_r2": -0.03992250536434169,
+    "archive_r5": -0.034555577,
+    "recomputed_r5": -0.03455557837391697,
+    "nwb_stim_name": "β-Ionone",
+    "nwb_conc": 0.1,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_5.csv",
+    "row": 279842,
+    "Subject": "2456_20230826_p1_r0014",
+    "trial": 42,
+    "Stimulus": 9,
+    "archive_r2": 0.022501154,
+    "recomputed_r2": 0.022501153218080668,
+    "archive_r5": 0.022970269,
+    "recomputed_r5": 0.022970267578091303,
+    "nwb_stim_name": "Butyl Acetate",
+    "nwb_conc": 0.01,
+    "all_ok": true,
+    "checks": {
+     "r2": true,
+     "r5": true,
+     "stim": true,
+     "bad": true,
+     "red": true,
+     "proj": true,
+     "outcome": true
+    }
+   },
+   {
+    "table": "physiology_6.csv",
+    "row": 9747,
+    "Subject": "2400_20230822_p0_r0039",
+    "Stimulus": 2,
+    "n_trials": 15,
+    "archive_mean": -0.01856515,
+    "recomputed_mean": -0.01856514976410193,
+    "all_ok": true
+   },
+   {
+    "table": "physiology_6.csv",
+    "row": 23301,
+    "Subject": "2456_20230816_p1_r0064",
+    "Stimulus": 12,
+    "n_trials": 10,
+    "archive_mean": -0.008716352,
+    "recomputed_mean": -0.008716351643435132,
+    "all_ok": true
+   },
+   {
+    "table": "physiology_6.csv",
+    "row": 33081,
+    "Subject": "2457_20230822_p0_r0007",
+    "Stimulus": 4,
+    "n_trials": 15,
+    "archive_mean": -0.0035297843,
+    "recomputed_mean": -0.0035297835922260845,
+    "all_ok": true
+   },
+   {
+    "table": "physiology_6.csv",
+    "row": 38056,
+    "Subject": "2457_20230825_p2_r0067",
+    "Stimulus": 7,
+    "n_trials": 28,
+    "archive_mean": -0.0070074885,
+    "recomputed_mean": -0.007007488857504818,
+    "all_ok": true
+   },
+   {
+    "table": "physiology_6.csv",
+    "row": 44925,
+    "Subject": "512_20210427_p1_r0026",
+    "Stimulus": 13,
+    "n_trials": 10,
+    "archive_mean": 0.006071221,
+    "recomputed_mean": 0.006071220939169504,
+    "all_ok": true
+   },
+   {
+    "table": "physiology_6.csv",
+    "row": 55428,
+    "Subject": "513_20210818_p2_r0000",
+    "Stimulus": 9,
+    "n_trials": 26,
+    "archive_mean": 0.0317891,
+    "recomputed_mean": 0.03178910341363548,
+    "all_ok": true
+   }
+  ]
+ },
+ "cid_checks": [
+  {
+   "CID": 7410,
+   "source_names": [
+    "Acetophenone",
+    "acetophenone"
+   ],
+   "source_iupac": "1-phenylethanone",
+   "pubchem_iupac": "1-phenylethanone",
+   "pubchem_name": "acetophenone",
+   "source_pubchem_cid": 7410,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 7991,
+   "source_names": [
+    "Valeric Acid"
+   ],
+   "source_iupac": "pentanoic acid",
+   "pubchem_iupac": "pentanoic acid",
+   "pubchem_name": "valeric acid",
+   "source_pubchem_cid": 7991,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 8060,
+   "source_names": [
+    "Amylamine",
+    "Amylamine (Pentylamine)",
+    "amylamine (pentylamine)"
+   ],
+   "source_iupac": "pentan-1-amine",
+   "pubchem_iupac": "pentan-1-amine",
+   "pubchem_name": "amylamine",
+   "source_pubchem_cid": 8060,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 11747,
+   "source_names": [
+    "2,3-Pentanedione"
+   ],
+   "source_iupac": "pentane-2,3-dione",
+   "pubchem_iupac": "pentane-2,3-dione",
+   "pubchem_name": "2,3-pentanedione",
+   "source_pubchem_cid": 11747,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 31265,
+   "source_names": [
+    "Ethyl Hexanoate",
+    "Ethyl hexanoate"
+   ],
+   "source_iupac": "ethyl hexanoate",
+   "pubchem_iupac": "ethyl hexanoate",
+   "pubchem_name": "ethyl hexanoate",
+   "source_pubchem_cid": 31265,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 31272,
+   "source_names": [
+    "Butyl Acetate",
+    "butyl acetate"
+   ],
+   "source_iupac": "butyl acetate",
+   "pubchem_iupac": "butyl acetate",
+   "pubchem_name": "butyl acetate",
+   "source_pubchem_cid": 31272,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 32594,
+   "source_names": [
+    "2-Isobutyl-3-methoxypyrazine",
+    "2-isobutyl-3-methoxypyrazine"
+   ],
+   "source_iupac": "2-methoxy-3-(2-methylpropyl)pyrazine",
+   "pubchem_iupac": "2-methoxy-3-(2-methylpropyl)pyrazine",
+   "pubchem_name": "2-isobutyl-3-methoxypyrazine",
+   "source_pubchem_cid": 32594,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": ""
+  },
+  {
+   "CID": 638014,
+   "source_names": [
+    "β-Ionone"
+   ],
+   "source_iupac": "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "pubchem_iupac": "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "pubchem_name": "beta-ionone",
+   "source_pubchem_cid": 638014,
+   "iupac_match": true,
+   "source_cid_match": true,
+   "note": "source SMILES lacks E/Z stereo; source IUPAC name and source CID specify (E)"
+  }
+ ],
+ "value_ranges": {
+  "physiology_1.csv": {
+   "rows": 193020,
+   "response_dF_F_0_2s": {
+    "min": -0.5569982,
+    "p01": -0.1234006176,
+    "median": 0.0008227739,
+    "p99": 0.2745548191,
+    "max": 182.24713,
+    "n_blank": 0
+   },
+   "response_dF_F_0_5s": {
+    "min": -0.5363953,
+    "p01": -0.1632142336,
+    "median": 0.0064218468,
+    "p99": 0.41129680259999923,
+    "max": 159.0284,
+    "n_blank": 0
+   },
+   "abs_gt3_not_bad_trial": 0
+  },
+  "physiology_2.csv": {
+   "rows": 232100,
+   "response_dF_F_0_2s": {
+    "min": -0.7843754,
+    "p01": -0.13328371139999998,
+    "median": -0.0024296578,
+    "p99": 0.24157768100000007,
+    "max": 5.699555,
+    "n_blank": 0
+   },
+   "response_dF_F_0_5s": {
+    "min": -0.70935977,
+    "p01": -0.1736853182,
+    "median": 0.002192362,
+    "p99": 0.35100472660000037,
+    "max": 3.9512892,
+    "n_blank": 0
+   },
+   "abs_gt3_not_bad_trial": 4
+  },
+  "physiology_3.csv": {
+   "rows": 207425,
+   "response_dF_F_0_2s": {
+    "min": -0.5245988,
+    "p01": -0.097975322,
+    "median": -2.1817417e-05,
+    "p99": 0.21610754000000015,
+    "max": 1.739611,
+    "n_blank": 0
+   },
+   "response_dF_F_0_5s": {
+    "min": -0.59029764,
+    "p01": -0.1300208728,
+    "median": 0.003709742,
+    "p99": 0.3355517556000002,
+    "max": 1.8280966,
+    "n_blank": 0
+   },
+   "abs_gt3_not_bad_trial": 0
+  },
+  "physiology_4.csv": {
+   "rows": 243900,
+   "response_dF_F_0_2s": {
+    "min": -0.8819704,
+    "p01": -0.11078273448999999,
+    "median": 0.0032977069499999997,
+    "p99": 0.2718752011000013,
+    "max": 1.7050232,
+    "n_blank": 0
+   },
+   "response_dF_F_0_5s": {
+    "min": -0.7052128,
+    "p01": -0.1462744394,
+    "median": 0.008601804,
+    "p99": 0.4056281307000008,
+    "max": 1.8521748,
+    "n_blank": 0
+   },
+   "abs_gt3_not_bad_trial": 0
+  },
+  "physiology_5.csv": {
+   "rows": 410300,
+   "response_dF_F_0_2s": {
+    "min": -0.38962772,
+    "p01": -0.08675694374000001,
+    "median": 0.0016858914999999999,
+    "p99": 0.18742197870000016,
+    "max": 1.0642384,
+    "n_blank": 0
+   },
+   "response_dF_F_0_5s": {
+    "min": -0.39714986,
+    "p01": -0.11471870674000001,
+    "median": 0.0010622704999999999,
+    "p99": 0.26308634240000034,
+    "max": 1.2644309,
+    "n_blank": 0
+   },
+   "abs_gt3_not_bad_trial": 0
+  },
+  "physiology_6.csv": {
+   "rows": 82633,
+   "response_dF_F_0_2s_mean": {
+    "min": -0.25015163,
+    "p01": -0.0480610604,
+    "median": 0.0028533754,
+    "p99": 0.10895022391999998,
+    "max": 0.7291562,
+    "n_blank": 0
+   },
+   "response_dF_F_0_2s_sd": {
+    "min": 0.0040257745,
+    "p01": 0.01302063044,
+    "median": 0.036860943,
+    "p99": 0.1615347731999997,
+    "max": 1.8088212,
+    "n_blank": 0
+   },
+   "response_dF_F_0_5s_mean": {
+    "min": -0.3302729,
+    "p01": -0.06124282036,
+    "median": 0.006378154,
+    "p99": 0.1935526459999997,
+    "max": 1.1737502,
+    "n_blank": 0
+   }
+  }
+ },
+ "units": "response_dF_F_* are dimensionless fractions (0.1 = 10% dF/F), not percent. concentration_as_released verbatim from NWB odor_table (unit '%', volume/volume); values look like fractions, 100x below Srinivasan 2023's 1%/0.1% for the same panel.",
+ "determinism": {
+  "identical": true,
+  "sha256": {
+   "molecules.csv": "0b563ece166603552da0feff60ce6f0d39b4ed91f1ae7cc3830b876d062d46d3",
+   "physiology_1.csv": "f271a476358e8efc5e583f1bea2f305bae0576657683be605d57238174c2d342",
+   "physiology_2.csv": "4107d2a7e77560716840cd14cec30fb58fa103c4c81de3422c8f2a790888582a",
+   "physiology_3.csv": "69af3e532448cc53890e73ebfb9252ff63ae3844f854a2b8bb40dc2254fc2f01",
+   "physiology_4.csv": "35b9b2b93350ee822d089d596bbd865713d8171260d19187e53f1a67c9943832",
+   "physiology_5.csv": "9b36bd0b3a5ea4c19120d619bee1dd683e89f3712940a60b2e7584e955e713aa",
+   "physiology_6.csv": "b505435c7c4fd8a31eff954d40884ecbb596dbc9121793fc90e840f6827d508a",
+   "stimuli.csv": "d8328a2c0c6b4d51fce474833ebafcb6405e70885587aee9b379eee71e2adb29",
+   "subjects.csv": "1371bf2f9fc3bdc338750b23554a3a87a3aec13341d6d5f70266f08eed7f7092",
+   "cids_cache.json": "045555ae18354519d92360ebec8cc4ddf691bb2b9488717bbbdc09eed791b88f"
+  }
+ },
+ "unresolved_stimuli": [
+  {
+   "Stimulus": 15,
+   "name": "air",
+   "reason": "control (no molecule)"
+  },
+  {
+   "Stimulus": 16,
+   "name": "mineral oil",
+   "reason": "control (no molecule)"
+  }
+ ]
+}

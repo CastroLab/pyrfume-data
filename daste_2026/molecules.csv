@@ -1,0 +1,9 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+7410,120.15,CC(=O)C1=CC=CC=C1,1-phenylethanone,acetophenone
+7991,102.13,CCCCC(=O)O,pentanoic acid,valeric acid
+8060,87.17,CCCCCN,pentan-1-amine,amylamine
+11747,100.12,CCC(=O)C(=O)C,"pentane-2,3-dione","2,3-pentanedione"
+31265,144.21,CCCCCC(=O)OCC,ethyl hexanoate,ethyl hexanoate
+31272,116.16,CCCCOC(=O)C,butyl acetate,butyl acetate
+32594,166.22,CC(C)CC1=NC=CN=C1OC,2-methoxy-3-(2-methylpropyl)pyrazine,2-isobutyl-3-methoxypyrazine
+638014,192.3,CC1=C(C(CCC1)(C)C)/C=C/C(=O)C,"(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",beta-ionone
