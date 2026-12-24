@@ -46,9 +46,9 @@ Stimulus,CID,source_cid,name,odor_sets,concentration_ppm_vapor,solvent
 26808,26808,26808,"2,3,5-trimethylpyrazine",global,100,dipropylene glycol
 31272,31272,31272,butyl acetate,tiled,100,dipropylene glycol
 62089,62089,62089,4-methyl-octanoic-acid,clustered,100,dipropylene glycol
-62842,,62842,linalool,global,100,dipropylene glycol
+src62842_linalool,,62842,linalool,global,100,dipropylene glycol
 69201,69201,69201,ethyl-3-furoate,clustered,100,dipropylene glycol
-98781,,98781,allyl-sulfide,clustered,100,dipropylene glycol
+src98781_allyl-sulfide,,98781,allyl-sulfide,clustered,100,dipropylene glycol
 106441,106441,106441,2-methoxy-6-isopropylpyrazine,global,100,dipropylene glycol
 109332,109332,109332,isothiocineole,global,100,dipropylene glycol
 159055,159055,159055,R-camphor,clustered;global,100,dipropylene glycol

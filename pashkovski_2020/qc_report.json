@@ -83,49 +83,49 @@
    "rows": [
     {
      "Subject": "boutons_0314",
-     "Stimulus": 6569,
+     "Stimulus": "6569",
      "archive": 0.02783373476638301,
      "raw_h5_trial_mean": 0.02783373476638301
     },
     {
      "Subject": "clustered_l2_0278",
-     "Stimulus": 519793,
+     "Stimulus": "519793",
      "archive": 0.2110417545215577,
      "raw_h5_trial_mean": 0.2110417545215577
     },
     {
      "Subject": "boutons_0152",
-     "Stimulus": 8857,
+     "Stimulus": "8857",
      "archive": -0.3576244128069134,
      "raw_h5_trial_mean": -0.3576244128069134
     },
     {
      "Subject": "telc_l2_0257",
-     "Stimulus": 8051,
+     "Stimulus": "8051",
      "archive": -0.6010813219708171,
      "raw_h5_trial_mean": -0.6010813219708171
     },
     {
      "Subject": "global_l2_0506",
-     "Stimulus": 26808,
+     "Stimulus": "26808",
      "archive": 0.3830806815446078,
      "raw_h5_trial_mean": 0.3830806815446077
     },
     {
      "Subject": "telc_l2_0113",
-     "Stimulus": 8892,
+     "Stimulus": "8892",
      "archive": -1.5964153132756804,
      "raw_h5_trial_mean": -1.5964153132756804
     },
     {
      "Subject": "global_l3_0577",
-     "Stimulus": 1127,
+     "Stimulus": "1127",
      "archive": -0.8377550567391527,
      "raw_h5_trial_mean": -0.8377550567391525
     },
     {
      "Subject": "clustered_l2_0815",
-     "Stimulus": 576240,
+     "Stimulus": "576240",
      "archive": -0.07729108821744284,
      "raw_h5_trial_mean": -0.07729108821744284
     }
