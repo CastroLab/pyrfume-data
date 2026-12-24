@@ -1,0 +1,61 @@
+Stimulus,test,item_number,stimulus_type,score_min,score_max
+UPSIT_01,UPSIT,1,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_02,UPSIT,2,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_03,UPSIT,3,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_04,UPSIT,4,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_05,UPSIT,5,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_06,UPSIT,6,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_07,UPSIT,7,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_08,UPSIT,8,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_09,UPSIT,9,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_10,UPSIT,10,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_11,UPSIT,11,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_12,UPSIT,12,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_13,UPSIT,13,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_14,UPSIT,14,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_15,UPSIT,15,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_16,UPSIT,16,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_17,UPSIT,17,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_18,UPSIT,18,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_19,UPSIT,19,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_20,UPSIT,20,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_21,UPSIT,21,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_22,UPSIT,22,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_23,UPSIT,23,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_24,UPSIT,24,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_25,UPSIT,25,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_26,UPSIT,26,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_27,UPSIT,27,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_28,UPSIT,28,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_29,UPSIT,29,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_30,UPSIT,30,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_31,UPSIT,31,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_32,UPSIT,32,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_33,UPSIT,33,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_34,UPSIT,34,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_35,UPSIT,35,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_36,UPSIT,36,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_37,UPSIT,37,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_38,UPSIT,38,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_39,UPSIT,39,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+UPSIT_40,UPSIT,40,"UPSIT item (microencapsulated odorant, scratch-and-sniff)",0,1
+SST_ID_01,Sniffin' Sticks identification,1,Sniffin' Sticks identification pen,0,1
+SST_ID_02,Sniffin' Sticks identification,2,Sniffin' Sticks identification pen,0,1
+SST_ID_03,Sniffin' Sticks identification,3,Sniffin' Sticks identification pen,0,1
+SST_ID_04,Sniffin' Sticks identification,4,Sniffin' Sticks identification pen,0,1
+SST_ID_05,Sniffin' Sticks identification,5,Sniffin' Sticks identification pen,0,1
+SST_ID_06,Sniffin' Sticks identification,6,Sniffin' Sticks identification pen,0,1
+SST_ID_07,Sniffin' Sticks identification,7,Sniffin' Sticks identification pen,0,1
+SST_ID_08,Sniffin' Sticks identification,8,Sniffin' Sticks identification pen,0,1
+SST_ID_09,Sniffin' Sticks identification,9,Sniffin' Sticks identification pen,0,1
+SST_ID_10,Sniffin' Sticks identification,10,Sniffin' Sticks identification pen,0,1
+SST_ID_11,Sniffin' Sticks identification,11,Sniffin' Sticks identification pen,0,1
+SST_ID_12,Sniffin' Sticks identification,12,Sniffin' Sticks identification pen,0,1
+SST_ID_13,Sniffin' Sticks identification,13,Sniffin' Sticks identification pen,0,1
+SST_ID_14,Sniffin' Sticks identification,14,Sniffin' Sticks identification pen,0,1
+SST_ID_15,Sniffin' Sticks identification,15,Sniffin' Sticks identification pen,0,1
+SST_ID_16,Sniffin' Sticks identification,16,Sniffin' Sticks identification pen,0,1
+UPSIT_total,UPSIT,,UPSIT total score,0,40
+SST_ID_total,Sniffin' Sticks identification,,Sniffin' Sticks identification total score,0,16
+SST_TH,Sniffin' Sticks threshold,,Sniffin' Sticks threshold score,0,16
+SST_DS,Sniffin' Sticks discrimination,,Sniffin' Sticks discrimination score,0,16

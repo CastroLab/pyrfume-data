@@ -1,0 +1,40 @@
+# Manifest for Li et al., 2024: item-level UPSIT (Ottawa, PROBE) and Sniffin' Sticks identification (DeNoPa, 3 visits) responses in Parkinson's disease, atypical parkinsonism and controls
+[source]
+doi = "10.5281/zenodo.13323913"
+url = "https://zenodo.org/records/13323913"
+title = "Dataset for Li et al 2024: Development of a Simplified Smell Test to Identify Patients with Typical Parkinson's as Informed by Multiple Cohorts, Machine Learning and External Validation"
+authors = "J Li, K Grimes, J Saade, JJ Tomlinson, TA Mestre, S Schade, S Weber, M Dakna, T Wicke, E Lang, C Trenkwalder, N Salmaso, A Frank, T Ramsay, D Manuel, aSCENT-PD Investigators, B Mollenhauer, MG Schlossmacher"
+year = 2024
+tags = "human;identification;threshold;discrimination;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/13323913"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Zenodo data release (2024-12-04; record creators J Li, B Mollenhauer, MG Schlossmacher) for the preprint medRxiv 10.1101/2024.08.09.24311696 (author list above is the preprint's, as given in the Zenodo description). License on the Zenodo record: Creative Commons Attribution 4.0 International. \
+Cohorts: Ottawa (194 participants, baseline, UPSIT 40 items with correct flag and selected option), PROBE (209 participants, baseline, UPSIT 40 items, correct flag only), DeNoPa (247 participants, 668 visits: baseline, 48-month and 72-month follow-up; Sniffin' Sticks 16-item identification with correct flag; selected option recorded only sparsely; threshold and discrimination scores at some visits). Subject IDs are the source's mock IDs. \
+Stimuli: the source identifies items only by number ('UPSIT scent 1'...'scent 40', 'SST-ID scent 1'...'16') and does not name the odors or list the answer options, so stimuli.csv carries item numbers only and there is no molecules.csv (all 60 stimuli unresolved by design). The four *_total / SST_TH / SST_DS rows are test-score pseudo-stimuli for behavior_2.csv. \
+Deviations/corrections (all in main.py): visit 'BL' (Ottawa, PROBE) and 'baseline' (DeNoPa) harmonised to 'baseline'; 15 DeNoPa follow-up visits with nMissing = 16 (all items coded 0, SST.ID blank: test not done) are dropped from behavior_1 because their 0s mean 'missing', not 'incorrect'; they stay in behavior_2 with blank score. For 5 DeNoPa visits with 1-8 missing items the source codes missing items as 0 and does not say which; kept as released (n_missing_items in behavior_2). Source quirks kept as released: Ottawa selected_option takes the value 5 in 83 responses (UPSIT has 4 options; the dictionary does not explain 5); DeNoPa selected_option has one 0 (dictionary says 1-4). Removed by the source before release (data dictionary): exact age (age bands only), race/ethnicity, disease duration. Nothing further dropped. SST.TH = 0 in 48 DeNoPa baseline visits (46 PD, 1 DLB, 1 PSP, 0 HC); this is below the 1-16 scale, presumably 'not detected at the highest concentration', and is kept as released (score_min for SST_TH is therefore 0)."""
+
+[raw]
+"Ottawa_cut.csv" = "Ottawa cohort, exact file from Zenodo 13323913 (first column is an unnamed row number)"
+"PROBE_cut.csv" = "PROBE cohort, exact file from Zenodo 13323913 (first column is an unnamed row number)"
+"DeNoPa_cut.csv" = "DeNoPa cohort, exact file from Zenodo 13323913 (first column is an unnamed row number)"
+"Data dictionary.xlsx" = "Data dictionary for the three files, exact file from Zenodo 13323913"
+
+[processed]
+"stimuli.csv" = "60 stimuli: UPSIT_01..40 and SST_ID_01..16 (item number only; names not given by source) plus 4 test-score pseudo-stimuli (UPSIT_total, SST_ID_total, SST_TH, SST_DS). Columns: Stimulus, test, item_number, stimulus_type, score_min, score_max"
+"subjects.csv" = "650 participants: Subject (source mock ID), cohort, diagnosis_group (HC, PD/DLB, MSA/PSP), diagnosis (HC, PD, DLB, MSA, PSP), diagnosis_final (Ottawa only, MSA subtypes), sex, followup_time_months (DeNoPa only; source 'last_month', constant per subject)"
+"behavior_1.csv" = "Item-level identification responses, long form, one row per item x subject x visit (26,568): Stimulus, Subject, visit (baseline, followup_48_months, followup_72_months), correct (True/False), selected_option (index of the chosen answer option as released; Ottawa all items, DeNoPa sparse, PROBE none)"
+"behavior_2.csv" = "Per-visit test scores (1,565): Stimulus (UPSIT_total, SST_ID_total, SST_TH, SST_DS), Subject, visit, age_group_years (source age band at that visit), score (test points), percentile (normative percentile as released, totals only), olfaction_category (normal/reduced: <= 15th percentile for UPSIT, <= 10th for SST-ID, per dictionary), n_missing_items (SST-ID only)"
+
+[code]
+"main.py" = "Processing workflow: raw CSVs -> processed tables (offline, no PubChem)"
+"qc.py" = "QC checks against the raw files; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 60
+n_molecules = 0
+n_rows = 28133
+unresolved_stimuli = 60
+notes = "All stimuli are test items identified only by number in the source (no odor names), so no CIDs."
