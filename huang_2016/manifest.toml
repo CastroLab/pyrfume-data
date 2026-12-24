@@ -1,0 +1,29 @@
+# Manifest for Huang et al., 2016: Sniffin' Sticks 12 item-level odor identification in iRBD, PD and controls (link-only, no licence)
+[source]
+doi = "10.1371/journal.pone.0160199"
+url = "https://doi.org/10.6084/m9.figshare.3493145.v1"
+title = "Odor Identification Test in Idiopathic REM-Behavior Disorder and Parkinson's Disease in China"
+authors = "SF Huang, K Chen, JJ Wu, FT Liu, J Zhao, W Lin, SS Guo, YX Wang, Y Wang, SS Luo, YM Sun, ZT Ding, H Yu, J Wang"
+year = 2016
+tags = "human;identification;naturalProducts;academic"
+license = "none (no licence stated on the Figshare record)"
+license_url = "https://api.figshare.com/v2/articles/3493145"
+license_class = "link_only"
+terms = "No licence. The Figshare record 10.6084/m9.figshare.3493145.v1 ('DATA (Olfactory Test in iRBD and PD).xlsx', published 2016-07-20) has no licence: the Figshare API returns \"license\": {\"value\": null, \"name\": null, \"url\": null}. The article's Data Availability statement (PLoS ONE 11(8): e0160199, PMC4970766): \"The data has been uploaded to Figshare. The DOI is 10.6084/m9.figshare.3493145.\" The article itself is CC BY (\"This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\"); that licence covers the article, not the separately deposited data file, so the data are treated as all rights reserved and not redistributed."
+accessed = 2026-12-24
+extra = """Link-only archive: nothing from the source is committed. main.py downloads the Figshare xlsx, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/huang_2016). \
+Design: test 1 (sheet 'the first test'): 54 matched triplets (healthy control, iRBD, PD; matched for age +-5 y, sex, education) x the 12 Sniffin' Sticks Screening 12 pens. Test 2 (sheet 'the second test (validation)'): a new sample of 35 matched triplets (age, sex) x the 5-item brief test derived from test 1 (orange, mint, coffee, pineapple, fish). Responses are 1 = correct, 0 = incorrect (stored as correct True/False). The released SCORE equals the item sum except for 4 test-1 subjects, asserted in code and kept as released: ss12_HC_25 (SCORE 8, items sum to 9), ss12_iRBD_50 (7 vs 5), and ss12_iRBD_40 / ss12_iRBD_43, which each have one blank item cell (no behavior row for that item). 2,467 item rows = 162 x 12 - 2 + 105 x 5. \
+Stimuli: 12 Sniffin' Sticks pens named as in the source (orange, leather, cinnamon, mint (peppermint), banana, lemon, liquorice, coffee, clove, pineapple, rose, fish); pens are natural-product/proprietary odor mixtures, so there is no CID column and no molecules.csv. \
+Subjects: Subject = <test>_<group>_<matched set> (e.g. ss12_PD_07). The source ID column (hospital or study record numbers such as 'RBD418_29') is dropped for privacy. Clinical fields kept as released and renamed with units from the article's Table 1: age_years, sex, education (H/L recoded to >=9 / <9 years), disease_duration_months, MMSE, UPDRS, Hoehn-Yahr, and for iRBD in test 1 PLMI, AHI and tonic/phasic chin/leg EMG activity indices ('/' = not available -> blank). identification_score is the released SCORE (12 items in test 1, 5 in test 2). Group codes 0/1/2 = HC/iRBD/PD (block order and article)."""
+
+[raw]
+"DATA (SS-12 and the brief test).xlsx" = { description = "Figshare xlsx: sheet 'the first test' (54 HC|iRBD|PD triplets x 12 items + clinical), 'the second test' (35 triplets x 5 items)", url = "https://ndownloader.figshare.com/files/5521121", sha256 = "f98b074f4e45a8c0e211d2ab5b7c04860d53d33adb168aad64ccba42a4883e4c", size_bytes = 39925 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] file, drops record IDs, builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "12 Sniffin' Sticks Screening 12 pens: Stimulus, name, kit, in_brief_test, stimulus_type"
+"subjects.csv" = "267 subjects (162 test 1, 105 test 2): Subject, test, group (HC/iRBD/PD), matched_set, age_years, sex, education, disease_duration_months, mmse, updrs, hoehn_yahr, plmi, ahi, EMG indices, identification_score"
+"behavior_1.csv" = "Item-level identification, long form: Stimulus, Subject, test (ss12 | brief), correct (True/False)"
