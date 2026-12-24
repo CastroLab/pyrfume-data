@@ -1,0 +1,17 @@
+Subject,file_column,model,manufacturer,technology,heater_voltage_V
+CH0,4,TGS2602,Figaro,metal oxide (MOX),5.0
+CH1,5,TGS2602,Figaro,metal oxide (MOX),5.0
+CH2,6,TGS2600,Figaro,metal oxide (MOX),5.0
+CH3,7,TGS2600,Figaro,metal oxide (MOX),5.0
+CH4,8,TGS2610,Figaro,metal oxide (MOX),5.0
+CH5,9,TGS2610,Figaro,metal oxide (MOX),5.0
+CH6,10,TGS2620,Figaro,metal oxide (MOX),5.0
+CH7,11,TGS2620,Figaro,metal oxide (MOX),5.0
+CH8,12,TGS2602,Figaro,metal oxide (MOX),5.0
+CH9,13,TGS2602,Figaro,metal oxide (MOX),5.0
+CH10,14,TGS2600,Figaro,metal oxide (MOX),5.0
+CH11,15,TGS2600,Figaro,metal oxide (MOX),5.0
+CH12,16,TGS2610,Figaro,metal oxide (MOX),5.0
+CH13,17,TGS2610,Figaro,metal oxide (MOX),5.0
+CH14,18,TGS2620,Figaro,metal oxide (MOX),5.0
+CH15,19,TGS2620,Figaro,metal oxide (MOX),5.0
