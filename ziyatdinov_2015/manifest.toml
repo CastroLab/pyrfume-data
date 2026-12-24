@@ -1,0 +1,68 @@
+# Manifest for Ziyatdinov et al., 2015: 16-sensor MOX array under respiration-like flow modulation, acetone/ethanol binary mixtures (UCI #308)
+[source]
+doi = "10.1016/j.snb.2014.09.001"
+url = "https://archive.ics.uci.edu/dataset/308/gas+sensor+array+under+flow+modulation"
+title = "Bioinspired early detection through gas flow modulation in chemo-sensory systems"
+authors = "A Ziyatdinov, J Fonollosa, L Fernandez, A Gutierrez-Galvez, S Marco, A Perera"
+year = 2015
+tags = "nonbiological;chemosensor;mixtures;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/308/gas+sensor+array+under+flow+modulation"
+license_class = "open"
+accessed = 2026-12-23
+extra = """\
+Data: UCI Machine Learning Repository #308, A Ziyatdinov & J Fonollosa (2015), "Gas sensor array under flow modulation" [Dataset], doi 10.24432/C5BG7G (donated 2014-09-09). \
+Paper: Sensors and Actuators B: Chemical (in press 2014; issue year 2015). The DOI was verified through the doi.org handle API: 10.1016/j.snb.2014.09.001 -> Elsevier PII S0925400514010703, \
+the same PII the authors link from github.com/variani/pulmon. (A DOI seen elsewhere, 10.1016/j.snb.2014.11.001, resolves to a different PII, S0925400514013550, and is wrong for this dataset.) \
+The paper full text was not reachable from this environment, so title/authors are taken from the authors' repository citation and the counts are reconciled against the UCI page. \
+License: UCI page states "This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license"; no further usage restriction appears on the page. \
+DESIGN: 58 measurements (samples) of a 16-sensor Figaro MOX array in a 70 ml chamber connected to a mechanical ventilator (5 breaths/min, ~0.08 Hz). \
+For each sample, 10 uL of a water dilution was delivered by micropipette to a vessel on the ventilator's 'Source' outlet; 3 min exposure, then 2 min recovery sampling room air; \
+25 Hz for 5 min = 7500 points per sensor. 12 gas classes = 12 stimuli: acetone or ethanol at 0.1, 0.3, 1 vol.% in water, 5 binary acetone+ethanol mixtures, and 'air' (water blank, no analyte). \
+Concentrations are the vol.% of each analyte in the liquid water dilution as labelled by the source (ace_conc/eth_conc), not gas-phase concentrations. \
+UCI says "The same dilutions were used to generate gas mixtures"; how the two dilutions were combined is not stated, so mixture component concentrations are the nominal class labels. \
+5 batches over 4 days (samples.csv). \
+STIMULI: stimuli.csv Stimulus = the source class label ('lab'). Pure stimuli carry CID + concentration_pct_v_v; mixtures carry Mixture (= Stimulus) referencing mixtures.csv; \
+'air' is the solvent blank (is_blank=True, CID blank by design; it is not an unresolved molecule). acetone_pct_v_v/ethanol_pct_v_v repeat the source's per-analyte concentrations for every stimulus (0 = absent); \
+gas_class is the source 'gas' label (acetone/ethanol/mixture/air); source_plot_color is the source 'col' plotting color. The validator's 'unresolved' count (6) = 5 mixtures + 1 blank; 0 molecules are unresolved. \
+CIDs: the source names the analytes only ("acetone", "ethanol"); CIDs from exact PubChem synonym lookup (pubchem_bulk), each unambiguous and cross-checked against CAS and SMILES that are not in the source (build_cids_cache.py). \
+SUBJECTS = 16 sensors, Subject = the source sensor number (rawdata 'sensor', features 'S<j>'). Sensor metadata is NOT in the UCI files: it is transcribed in main.py from the authors' repository \
+github.com/variani/pulmon (commit 365c19a2ec5ee83d198cdabf1bbc6aedf494bf36, examples/R/03-group-sensors/03-group-sensors.md, printout of pulmon.sensors.RData; the repository has no license file, so only these factual values are used and no file from it is redistributed). \
+Columns: board_channel (pulmon 'ch'; 'act' is identical and omitted), type_code (pulmon 'type': 0, 2, 10, 11, 20), voltage_V (pulmon 'volt': 5.0 or 3.3; UCI says the 10 conditioning profiles combine 5 TGS models and 2 operating temperatures, so this is presumably the heater voltage, but the source does not say so), \
+load_resistor_unit_unstated (pulmon 'Rload': 21 or 82, unit not given), conditioning_class (pulmon 'class' = type_volt). model_inferred (TGS2600/2602/2610/2611/2620) is INFERRED by reading type_code as the last two digits of a Figaro TGS26xx model; UCI states only '5 different TGS models from Figaro Inc.'; reviewer please confirm against the paper Section 2.1. \
+MEASUREMENTS (units: dR_over_R0 = (R(t) - R0)/R0, R0 = R(t1), dimensionless, as released): \
+physiology_1.csv = all 432 features of features.csv (the features of Ziyatdinov et al.), long form: Stimulus, sample, Subject, feature, respiration_cycle, value_dR_over_R0, raw_column (original column name). \
+feature 'max' = maximum of the low-pass (Butterworth 3rd order, 0.01 Hz) filtered signal over the measurement (respiration_cycle blank); 'low_freq_magnitude' (source *_Alf) = magnitude of the low-pass signal at respiration cycle k; \
+'high_freq_amplitude' (source *_Ahf) = amplitude of the high-pass (0.07 Hz) signal oscillation at cycle k, k = 1..13 (signals median-filtered first; definitions from the UCI page). Values exactly as released (<= 5 decimals). \
+physiology_2.csv = documented downsampling of rawdata.csv.gz: mean of each non-overlapping 1 s window (25 consecutive points, t_start_s = 0..299; window k covers dR_t(25k+1)..dR_t(25k+25)), computed exactly in decimal arithmetic and written without rounding (<= 7 decimals). \
+Exposure is t = 0-180 s, recovery 180-300 s. The breathing modulation (~12 s period) is preserved at 1 Hz; higher-frequency content is not. \
+COMMITTED vs REMOTE: the exact UCI zip (4.8 MB, both files at full 25 Hz resolution) is committed, so nothing is remote. physiology_2 is a convenience table; the full time series is only in the raw zip. \
+samples.csv = per-sample metadata: sample (1-58, source), exp (laboratory experiment number), batch, Stimulus, gas_class. \
+OVERLAPS: none known. UCI #308 is not re-released in the other UCI gas sets in the candidate list (#224/#270, #251, #309, #322, #361, #362). \
+Relevance: acetone and ethanol are odorous volatiles. \
+"""
+
+[raw]
+"uci308_gas_sensor_array_under_flow_modulation.zip" = "Exact zip from https://archive.ics.uci.edu/static/public/308/gas+sensor+array+under+flow+modulation.zip (renamed only), downloaded 2026-12-23, 4790478 bytes, sha256 7b062960dbef1a9e8aefc62bc7dbac09bdadb8cbb40793cf2b8e122da1862f90; contains features.csv (206294 B, sha256 2bb992ad...f7a7) and rawdata.csv.gz (4759977 B, sha256 ed2aae12...925d)"
+
+[processed]
+"molecules.csv" = "2 analytes (acetone, ethanol), PubChem properties from pubchem_bulk"
+"stimuli.csv" = "12 stimuli = source gas classes: Stimulus, CID (pure), Mixture, name, concentration_pct_v_v (in water), solvent, volume_uL, acetone_pct_v_v, ethanol_pct_v_v, gas_class, is_blank, source_plot_color"
+"mixtures.csv" = "5 binary mixtures, long form: Mixture, CID, concentration_pct_v_v (nominal, in water), solvent, name"
+"subjects.csv" = "16 Figaro MOX sensors: Subject (source sensor number), manufacturer, technology, model_inferred, board_channel, type_code, voltage_V, load_resistor_unit_unstated, conditioning_class (see extra)"
+"samples.csv" = "58 samples: sample, exp, batch, Stimulus, gas_class"
+"physiology_1.csv" = "Source features, long form (58 samples x 16 sensors x 27 features = 25056 rows): Stimulus, sample, Subject, feature (max|low_freq_magnitude|high_freq_amplitude), respiration_cycle (1-13, blank for max), value_dR_over_R0, raw_column"
+"physiology_2.csv" = "Time series downsampled to 1 Hz by exact 1-s window means (58 x 16 x 300 = 278400 rows): Stimulus, sample, Subject, t_start_s, dR_over_R0_mean_1s"
+
+[code]
+"main.py" = "Processing workflow: raw zip + cids_cache.json -> processed tables (offline, deterministic)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (one resolve and one properties call)"
+"qc.py" = "QC against the raw zip and the UCI page; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 12
+n_molecules = 2
+n_rows = 303554
+unresolved_stimuli = 0
+notes = "Validator reports unresolved=6 because it counts every blank CID: 5 mixtures (in mixtures.csv) + 1 water blank ('air'). No molecule is unresolved."

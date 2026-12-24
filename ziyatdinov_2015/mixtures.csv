@@ -1,0 +1,11 @@
+Mixture,CID,concentration_pct_v_v,solvent,name
+ace-0.1-eth-0.1,180,0.1,water,acetone
+ace-0.1-eth-0.1,702,0.1,water,ethanol
+ace-0.1-eth-0.3,180,0.1,water,acetone
+ace-0.1-eth-0.3,702,0.3,water,ethanol
+ace-0.1-eth-1,180,0.1,water,acetone
+ace-0.1-eth-1,702,1.0,water,ethanol
+ace-0.3-eth-0.1,180,0.3,water,acetone
+ace-0.3-eth-0.1,702,0.1,water,ethanol
+ace-1-eth-0.1,180,1.0,water,acetone
+ace-1-eth-0.1,702,0.1,water,ethanol
