@@ -1,0 +1,18 @@
+Stimulus,name,source_name,product,odorless_control,source_odorID
+1,orange,Orange,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,1
+2,neutral,Neutral,blank odourless pen (replaces the leather pen),True,2
+3,cinnamon,Cinnamon,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,3
+4,peppermint,Peppermint,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,4
+5,banana,Banana,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,5
+6,lemon,Lemon,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,6
+7,liquorice,Liquorice,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,7
+8,turpentine,Turpentine,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,8
+9,garlic,Garlic,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,9
+10,coffee,Coffee,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,10
+11,apple,Apple,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,11
+12,clove,Clove,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,12
+13,pineapple,Pineapple,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,13
+14,rose,Rose,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,14
+15,anise,Anise,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,15
+16,fish,Fish,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,16
+17,leather,,Sniffin' Sticks Identification-16 pen (Burghart Messtechnik),False,2

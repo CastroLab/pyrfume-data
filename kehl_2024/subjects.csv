@@ -1,0 +1,2434 @@
+Subject,subject_type,region,region_abbr,source_region_idx,source_unit_index,trial_sequence_id,session,participant
+P01,participant,,,,,,,
+P02,participant,,,,,,,
+P03,participant,,,,,,,
+P04,participant,,,,,,,
+P05,participant,,,,,,,
+P06,participant,,,,,,,
+P07,participant,,,,,,,
+P08,participant,,,,,,,
+P09,participant,,,,,,,
+P10,participant,,,,,,,
+P11,participant,,,,,,,
+P12,participant,,,,,,,
+P13,participant,,,,,,,
+P14,participant,,,,,,,
+P15,participant,,,,,,,
+P16,participant,,,,,,,
+P17,participant,,,,,,,
+PC_0001,unit,piriform cortex,PC,1,1,seq04,11,P09
+PC_0002,unit,piriform cortex,PC,1,2,seq18,12,P10
+PC_0003,unit,piriform cortex,PC,1,3,seq01,15,P12
+PC_0004,unit,piriform cortex,PC,1,4,seq01,15,P12
+PC_0005,unit,piriform cortex,PC,1,5,seq01,15,P12
+PC_0006,unit,piriform cortex,PC,1,6,seq01,15,P12
+PC_0007,unit,piriform cortex,PC,1,7,seq01,15,P12
+PC_0008,unit,piriform cortex,PC,1,8,seq01,15,P12
+PC_0009,unit,piriform cortex,PC,1,9,seq01,15,P12
+PC_0010,unit,piriform cortex,PC,1,10,seq01,15,P12
+PC_0011,unit,piriform cortex,PC,1,11,seq01,15,P12
+PC_0012,unit,piriform cortex,PC,1,12,seq22,16,P12
+PC_0013,unit,piriform cortex,PC,1,13,seq18,12,P10
+PC_0014,unit,piriform cortex,PC,1,14,seq22,16,P12
+PC_0015,unit,piriform cortex,PC,1,15,seq22,16,P12
+PC_0016,unit,piriform cortex,PC,1,16,seq22,16,P12
+PC_0017,unit,piriform cortex,PC,1,17,seq22,16,P12
+PC_0018,unit,piriform cortex,PC,1,18,seq22,16,P12
+PC_0019,unit,piriform cortex,PC,1,19,seq22,16,P12
+PC_0020,unit,piriform cortex,PC,1,20,seq22,16,P12
+PC_0021,unit,piriform cortex,PC,1,21,seq22,16,P12
+PC_0022,unit,piriform cortex,PC,1,22,seq22,16,P12
+PC_0023,unit,piriform cortex,PC,1,23,seq22,16,P12
+PC_0024,unit,piriform cortex,PC,1,24,seq18,12,P10
+PC_0025,unit,piriform cortex,PC,1,25,seq22,16,P12
+PC_0026,unit,piriform cortex,PC,1,26,seq22,16,P12
+PC_0027,unit,piriform cortex,PC,1,27,seq22,16,P12
+PC_0028,unit,piriform cortex,PC,1,28,seq22,16,P12
+PC_0029,unit,piriform cortex,PC,1,29,seq22,16,P12
+PC_0030,unit,piriform cortex,PC,1,30,seq22,16,P12
+PC_0031,unit,piriform cortex,PC,1,31,seq22,16,P12
+PC_0032,unit,piriform cortex,PC,1,32,seq22,16,P12
+PC_0033,unit,piriform cortex,PC,1,33,seq22,16,P12
+PC_0034,unit,piriform cortex,PC,1,34,seq22,16,P12
+PC_0035,unit,piriform cortex,PC,1,35,seq18,12,P10
+PC_0036,unit,piriform cortex,PC,1,36,seq22,16,P12
+PC_0037,unit,piriform cortex,PC,1,37,seq22,16,P12
+PC_0038,unit,piriform cortex,PC,1,38,seq22,16,P12
+PC_0039,unit,piriform cortex,PC,1,39,seq22,16,P12
+PC_0040,unit,piriform cortex,PC,1,40,seq22,16,P12
+PC_0041,unit,piriform cortex,PC,1,41,seq22,16,P12
+PC_0042,unit,piriform cortex,PC,1,42,seq22,16,P12
+PC_0043,unit,piriform cortex,PC,1,43,seq22,16,P12
+PC_0044,unit,piriform cortex,PC,1,44,seq22,16,P12
+PC_0045,unit,piriform cortex,PC,1,45,seq22,16,P12
+PC_0046,unit,piriform cortex,PC,1,46,seq18,12,P10
+PC_0047,unit,piriform cortex,PC,1,47,seq22,16,P12
+PC_0048,unit,piriform cortex,PC,1,48,seq22,16,P12
+PC_0049,unit,piriform cortex,PC,1,49,seq22,16,P12
+PC_0050,unit,piriform cortex,PC,1,50,seq22,16,P12
+PC_0051,unit,piriform cortex,PC,1,51,seq06,17,P13
+PC_0052,unit,piriform cortex,PC,1,52,seq06,17,P13
+PC_0053,unit,piriform cortex,PC,1,53,seq06,17,P13
+PC_0054,unit,piriform cortex,PC,1,54,seq06,17,P13
+PC_0055,unit,piriform cortex,PC,1,55,seq06,17,P13
+PC_0056,unit,piriform cortex,PC,1,56,seq06,17,P13
+PC_0057,unit,piriform cortex,PC,1,57,seq18,12,P10
+PC_0058,unit,piriform cortex,PC,1,58,seq06,17,P13
+PC_0059,unit,piriform cortex,PC,1,59,seq06,17,P13
+PC_0060,unit,piriform cortex,PC,1,60,seq06,17,P13
+PC_0061,unit,piriform cortex,PC,1,61,seq12,18,P13
+PC_0062,unit,piriform cortex,PC,1,62,seq12,18,P13
+PC_0063,unit,piriform cortex,PC,1,63,seq12,18,P13
+PC_0064,unit,piriform cortex,PC,1,64,seq12,18,P13
+PC_0065,unit,piriform cortex,PC,1,65,seq12,18,P13
+PC_0066,unit,piriform cortex,PC,1,66,seq12,18,P13
+PC_0067,unit,piriform cortex,PC,1,67,seq12,18,P13
+PC_0068,unit,piriform cortex,PC,1,68,seq18,12,P10
+PC_0069,unit,piriform cortex,PC,1,69,seq03,19,P13
+PC_0070,unit,piriform cortex,PC,1,70,seq03,19,P13
+PC_0071,unit,piriform cortex,PC,1,71,seq03,19,P13
+PC_0072,unit,piriform cortex,PC,1,72,seq03,19,P13
+PC_0073,unit,piriform cortex,PC,1,73,seq03,19,P13
+PC_0074,unit,piriform cortex,PC,1,74,seq03,19,P13
+PC_0075,unit,piriform cortex,PC,1,75,seq03,19,P13
+PC_0076,unit,piriform cortex,PC,1,76,seq03,19,P13
+PC_0077,unit,piriform cortex,PC,1,77,seq03,19,P13
+PC_0078,unit,piriform cortex,PC,1,78,seq03,19,P13
+PC_0079,unit,piriform cortex,PC,1,79,seq18,12,P10
+PC_0080,unit,piriform cortex,PC,1,80,seq03,19,P13
+PC_0081,unit,piriform cortex,PC,1,81,seq03,19,P13
+PC_0082,unit,piriform cortex,PC,1,82,seq03,19,P13
+PC_0083,unit,piriform cortex,PC,1,83,seq03,19,P13
+PC_0084,unit,piriform cortex,PC,1,84,seq03,19,P13
+PC_0085,unit,piriform cortex,PC,1,85,seq03,19,P13
+PC_0086,unit,piriform cortex,PC,1,86,seq03,19,P13
+PC_0087,unit,piriform cortex,PC,1,87,seq02,20,P14
+PC_0088,unit,piriform cortex,PC,1,88,seq02,20,P14
+PC_0089,unit,piriform cortex,PC,1,89,seq02,20,P14
+PC_0090,unit,piriform cortex,PC,1,90,seq18,12,P10
+PC_0091,unit,piriform cortex,PC,1,91,seq02,20,P14
+PC_0092,unit,piriform cortex,PC,1,92,seq02,20,P14
+PC_0093,unit,piriform cortex,PC,1,93,seq02,20,P14
+PC_0094,unit,piriform cortex,PC,1,94,seq02,20,P14
+PC_0095,unit,piriform cortex,PC,1,95,seq02,20,P14
+PC_0096,unit,piriform cortex,PC,1,96,seq02,20,P14
+PC_0097,unit,piriform cortex,PC,1,97,seq02,20,P14
+PC_0098,unit,piriform cortex,PC,1,98,seq02,20,P14
+PC_0099,unit,piriform cortex,PC,1,99,seq02,20,P14
+PC_0100,unit,piriform cortex,PC,1,100,seq02,20,P14
+PC_0101,unit,piriform cortex,PC,1,101,seq18,12,P10
+PC_0102,unit,piriform cortex,PC,1,102,seq02,20,P14
+PC_0103,unit,piriform cortex,PC,1,103,seq02,20,P14
+PC_0104,unit,piriform cortex,PC,1,104,seq02,20,P14
+PC_0105,unit,piriform cortex,PC,1,105,seq02,20,P14
+PC_0106,unit,piriform cortex,PC,1,106,seq02,20,P14
+PC_0107,unit,piriform cortex,PC,1,107,seq02,20,P14
+PC_0108,unit,piriform cortex,PC,1,108,seq02,20,P14
+PC_0109,unit,piriform cortex,PC,1,109,seq02,20,P14
+PC_0110,unit,piriform cortex,PC,1,110,seq02,20,P14
+PC_0111,unit,piriform cortex,PC,1,111,seq02,20,P14
+PC_0112,unit,piriform cortex,PC,1,112,seq04,11,P09
+PC_0113,unit,piriform cortex,PC,1,113,seq18,12,P10
+PC_0114,unit,piriform cortex,PC,1,114,seq02,20,P14
+PC_0115,unit,piriform cortex,PC,1,115,seq02,20,P14
+PC_0116,unit,piriform cortex,PC,1,116,seq02,20,P14
+PC_0117,unit,piriform cortex,PC,1,117,seq07,21,P14
+PC_0118,unit,piriform cortex,PC,1,118,seq07,21,P14
+PC_0119,unit,piriform cortex,PC,1,119,seq07,21,P14
+PC_0120,unit,piriform cortex,PC,1,120,seq07,21,P14
+PC_0121,unit,piriform cortex,PC,1,121,seq07,21,P14
+PC_0122,unit,piriform cortex,PC,1,122,seq07,21,P14
+PC_0123,unit,piriform cortex,PC,1,123,seq07,21,P14
+PC_0124,unit,piriform cortex,PC,1,124,seq18,12,P10
+PC_0125,unit,piriform cortex,PC,1,125,seq15,22,P15
+PC_0126,unit,piriform cortex,PC,1,126,seq15,22,P15
+PC_0127,unit,piriform cortex,PC,1,127,seq15,22,P15
+PC_0128,unit,piriform cortex,PC,1,128,seq15,22,P15
+PC_0129,unit,piriform cortex,PC,1,129,seq15,22,P15
+PC_0130,unit,piriform cortex,PC,1,130,seq15,22,P15
+PC_0131,unit,piriform cortex,PC,1,131,seq23,23,P16
+PC_0132,unit,piriform cortex,PC,1,132,seq23,23,P16
+PC_0133,unit,piriform cortex,PC,1,133,seq23,23,P16
+PC_0134,unit,piriform cortex,PC,1,134,seq23,23,P16
+PC_0135,unit,piriform cortex,PC,1,135,seq18,12,P10
+PC_0136,unit,piriform cortex,PC,1,136,seq23,23,P16
+PC_0137,unit,piriform cortex,PC,1,137,seq23,23,P16
+PC_0138,unit,piriform cortex,PC,1,138,seq23,23,P16
+PC_0139,unit,piriform cortex,PC,1,139,seq23,23,P16
+PC_0140,unit,piriform cortex,PC,1,140,seq23,23,P16
+PC_0141,unit,piriform cortex,PC,1,141,seq23,23,P16
+PC_0142,unit,piriform cortex,PC,1,142,seq23,23,P16
+PC_0143,unit,piriform cortex,PC,1,143,seq23,23,P16
+PC_0144,unit,piriform cortex,PC,1,144,seq24,24,P16
+PC_0145,unit,piriform cortex,PC,1,145,seq24,24,P16
+PC_0146,unit,piriform cortex,PC,1,146,seq18,12,P10
+PC_0147,unit,piriform cortex,PC,1,147,seq24,24,P16
+PC_0148,unit,piriform cortex,PC,1,148,seq24,24,P16
+PC_0149,unit,piriform cortex,PC,1,149,seq24,24,P16
+PC_0150,unit,piriform cortex,PC,1,150,seq24,24,P16
+PC_0151,unit,piriform cortex,PC,1,151,seq24,24,P16
+PC_0152,unit,piriform cortex,PC,1,152,seq24,24,P16
+PC_0153,unit,piriform cortex,PC,1,153,seq21,25,P16
+PC_0154,unit,piriform cortex,PC,1,154,seq21,25,P16
+PC_0155,unit,piriform cortex,PC,1,155,seq21,25,P16
+PC_0156,unit,piriform cortex,PC,1,156,seq21,25,P16
+PC_0157,unit,piriform cortex,PC,1,157,seq18,12,P10
+PC_0158,unit,piriform cortex,PC,1,158,seq21,25,P16
+PC_0159,unit,piriform cortex,PC,1,159,seq21,25,P16
+PC_0160,unit,piriform cortex,PC,1,160,seq21,25,P16
+PC_0161,unit,piriform cortex,PC,1,161,seq21,25,P16
+PC_0162,unit,piriform cortex,PC,1,162,seq21,25,P16
+PC_0163,unit,piriform cortex,PC,1,163,seq21,25,P16
+PC_0164,unit,piriform cortex,PC,1,164,seq21,25,P16
+PC_0165,unit,piriform cortex,PC,1,165,seq21,25,P16
+PC_0166,unit,piriform cortex,PC,1,166,seq21,25,P16
+PC_0167,unit,piriform cortex,PC,1,167,seq21,25,P16
+PC_0168,unit,piriform cortex,PC,1,168,seq18,12,P10
+PC_0169,unit,piriform cortex,PC,1,169,seq21,25,P16
+PC_0170,unit,piriform cortex,PC,1,170,seq21,25,P16
+PC_0171,unit,piriform cortex,PC,1,171,seq21,25,P16
+PC_0172,unit,piriform cortex,PC,1,172,seq21,25,P16
+PC_0173,unit,piriform cortex,PC,1,173,seq14,26,P17
+PC_0174,unit,piriform cortex,PC,1,174,seq14,26,P17
+PC_0175,unit,piriform cortex,PC,1,175,seq14,26,P17
+PC_0176,unit,piriform cortex,PC,1,176,seq14,26,P17
+PC_0177,unit,piriform cortex,PC,1,177,seq14,26,P17
+PC_0178,unit,piriform cortex,PC,1,178,seq14,26,P17
+PC_0179,unit,piriform cortex,PC,1,179,seq18,12,P10
+PC_0180,unit,piriform cortex,PC,1,180,seq14,26,P17
+PC_0181,unit,piriform cortex,PC,1,181,seq14,26,P17
+PC_0182,unit,piriform cortex,PC,1,182,seq14,26,P17
+PC_0183,unit,piriform cortex,PC,1,183,seq14,26,P17
+PC_0184,unit,piriform cortex,PC,1,184,seq14,26,P17
+PC_0185,unit,piriform cortex,PC,1,185,seq14,26,P17
+PC_0186,unit,piriform cortex,PC,1,186,seq14,26,P17
+PC_0187,unit,piriform cortex,PC,1,187,seq14,26,P17
+PC_0188,unit,piriform cortex,PC,1,188,seq14,26,P17
+PC_0189,unit,piriform cortex,PC,1,189,seq14,26,P17
+PC_0190,unit,piriform cortex,PC,1,190,seq18,12,P10
+PC_0191,unit,piriform cortex,PC,1,191,seq14,26,P17
+PC_0192,unit,piriform cortex,PC,1,192,seq14,26,P17
+PC_0193,unit,piriform cortex,PC,1,193,seq14,26,P17
+PC_0194,unit,piriform cortex,PC,1,194,seq14,26,P17
+PC_0195,unit,piriform cortex,PC,1,195,seq14,26,P17
+PC_0196,unit,piriform cortex,PC,1,196,seq25,27,P17
+PC_0197,unit,piriform cortex,PC,1,197,seq25,27,P17
+PC_0198,unit,piriform cortex,PC,1,198,seq25,27,P17
+PC_0199,unit,piriform cortex,PC,1,199,seq18,12,P10
+PC_0200,unit,piriform cortex,PC,1,200,seq18,12,P10
+PC_0201,unit,piriform cortex,PC,1,201,seq04,11,P09
+PC_0202,unit,piriform cortex,PC,1,202,seq18,12,P10
+PC_0203,unit,piriform cortex,PC,1,203,seq18,12,P10
+PC_0204,unit,piriform cortex,PC,1,204,seq18,12,P10
+PC_0205,unit,piriform cortex,PC,1,205,seq18,12,P10
+PC_0206,unit,piriform cortex,PC,1,206,seq18,12,P10
+PC_0207,unit,piriform cortex,PC,1,207,seq18,12,P10
+PC_0208,unit,piriform cortex,PC,1,208,seq18,12,P10
+PC_0209,unit,piriform cortex,PC,1,209,seq18,12,P10
+PC_0210,unit,piriform cortex,PC,1,210,seq18,12,P10
+PC_0211,unit,piriform cortex,PC,1,211,seq19,13,P10
+PC_0212,unit,piriform cortex,PC,1,212,seq04,11,P09
+PC_0213,unit,piriform cortex,PC,1,213,seq19,13,P10
+PC_0214,unit,piriform cortex,PC,1,214,seq19,13,P10
+PC_0215,unit,piriform cortex,PC,1,215,seq19,13,P10
+PC_0216,unit,piriform cortex,PC,1,216,seq19,13,P10
+PC_0217,unit,piriform cortex,PC,1,217,seq19,13,P10
+PC_0218,unit,piriform cortex,PC,1,218,seq19,13,P10
+PC_0219,unit,piriform cortex,PC,1,219,seq19,13,P10
+PC_0220,unit,piriform cortex,PC,1,220,seq19,13,P10
+PC_0221,unit,piriform cortex,PC,1,221,seq19,13,P10
+PC_0222,unit,piriform cortex,PC,1,222,seq19,13,P10
+PC_0223,unit,piriform cortex,PC,1,223,seq04,11,P09
+PC_0224,unit,piriform cortex,PC,1,224,seq19,13,P10
+PC_0225,unit,piriform cortex,PC,1,225,seq19,13,P10
+PC_0226,unit,piriform cortex,PC,1,226,seq19,13,P10
+PC_0227,unit,piriform cortex,PC,1,227,seq19,13,P10
+PC_0228,unit,piriform cortex,PC,1,228,seq19,13,P10
+PC_0229,unit,piriform cortex,PC,1,229,seq16,14,P11
+PC_0230,unit,piriform cortex,PC,1,230,seq16,14,P11
+PC_0231,unit,piriform cortex,PC,1,231,seq16,14,P11
+PC_0232,unit,piriform cortex,PC,1,232,seq16,14,P11
+PC_0233,unit,piriform cortex,PC,1,233,seq16,14,P11
+PC_0234,unit,piriform cortex,PC,1,234,seq04,11,P09
+PC_0235,unit,piriform cortex,PC,1,235,seq16,14,P11
+PC_0236,unit,piriform cortex,PC,1,236,seq16,14,P11
+PC_0237,unit,piriform cortex,PC,1,237,seq16,14,P11
+PC_0238,unit,piriform cortex,PC,1,238,seq16,14,P11
+PC_0239,unit,piriform cortex,PC,1,239,seq16,14,P11
+PC_0240,unit,piriform cortex,PC,1,240,seq16,14,P11
+PC_0241,unit,piriform cortex,PC,1,241,seq16,14,P11
+PC_0242,unit,piriform cortex,PC,1,242,seq16,14,P11
+PC_0243,unit,piriform cortex,PC,1,243,seq16,14,P11
+PC_0244,unit,piriform cortex,PC,1,244,seq16,14,P11
+PC_0245,unit,piriform cortex,PC,1,245,seq04,11,P09
+PC_0246,unit,piriform cortex,PC,1,246,seq16,14,P11
+PC_0247,unit,piriform cortex,PC,1,247,seq16,14,P11
+PC_0248,unit,piriform cortex,PC,1,248,seq16,14,P11
+PC_0249,unit,piriform cortex,PC,1,249,seq16,14,P11
+PC_0250,unit,piriform cortex,PC,1,250,seq16,14,P11
+PC_0251,unit,piriform cortex,PC,1,251,seq16,14,P11
+PC_0252,unit,piriform cortex,PC,1,252,seq16,14,P11
+PC_0253,unit,piriform cortex,PC,1,253,seq16,14,P11
+PC_0254,unit,piriform cortex,PC,1,254,seq16,14,P11
+PC_0255,unit,piriform cortex,PC,1,255,seq16,14,P11
+PC_0256,unit,piriform cortex,PC,1,256,seq18,12,P10
+PC_0257,unit,piriform cortex,PC,1,257,seq16,14,P11
+PC_0258,unit,piriform cortex,PC,1,258,seq16,14,P11
+PC_0259,unit,piriform cortex,PC,1,259,seq01,15,P12
+PC_0260,unit,piriform cortex,PC,1,260,seq01,15,P12
+PC_0261,unit,piriform cortex,PC,1,261,seq01,15,P12
+PC_0262,unit,piriform cortex,PC,1,262,seq01,15,P12
+PC_0263,unit,piriform cortex,PC,1,263,seq01,15,P12
+PC_0264,unit,piriform cortex,PC,1,264,seq01,15,P12
+PC_0265,unit,piriform cortex,PC,1,265,seq01,15,P12
+PC_0266,unit,piriform cortex,PC,1,266,seq01,15,P12
+PC_0267,unit,piriform cortex,PC,1,267,seq18,12,P10
+PC_0268,unit,piriform cortex,PC,1,268,seq01,15,P12
+PC_0269,unit,piriform cortex,PC,1,269,seq01,15,P12
+PC_0270,unit,piriform cortex,PC,1,270,seq01,15,P12
+PC_0271,unit,piriform cortex,PC,1,271,seq01,15,P12
+PC_0272,unit,piriform cortex,PC,1,272,seq01,15,P12
+PC_0273,unit,piriform cortex,PC,1,273,seq01,15,P12
+PC_0274,unit,piriform cortex,PC,1,274,seq01,15,P12
+PC_0275,unit,piriform cortex,PC,1,275,seq01,15,P12
+PC_0276,unit,piriform cortex,PC,1,276,seq01,15,P12
+PC_0277,unit,piriform cortex,PC,1,277,seq01,15,P12
+Am_0001,unit,amygdala,Am,2,1,seq08,1,P01
+Am_0002,unit,amygdala,Am,2,2,seq08,1,P01
+Am_0003,unit,amygdala,Am,2,3,seq20,5,P05
+Am_0004,unit,amygdala,Am,2,4,seq20,5,P05
+Am_0005,unit,amygdala,Am,2,5,seq20,5,P05
+Am_0006,unit,amygdala,Am,2,6,seq20,5,P05
+Am_0007,unit,amygdala,Am,2,7,seq20,5,P05
+Am_0008,unit,amygdala,Am,2,8,seq20,5,P05
+Am_0009,unit,amygdala,Am,2,9,seq20,5,P05
+Am_0010,unit,amygdala,Am,2,10,seq20,5,P05
+Am_0011,unit,amygdala,Am,2,11,seq20,5,P05
+Am_0012,unit,amygdala,Am,2,12,seq20,5,P05
+Am_0013,unit,amygdala,Am,2,13,seq08,1,P01
+Am_0014,unit,amygdala,Am,2,14,seq20,5,P05
+Am_0015,unit,amygdala,Am,2,15,seq09,6,P05
+Am_0016,unit,amygdala,Am,2,16,seq09,6,P05
+Am_0017,unit,amygdala,Am,2,17,seq09,6,P05
+Am_0018,unit,amygdala,Am,2,18,seq09,6,P05
+Am_0019,unit,amygdala,Am,2,19,seq09,6,P05
+Am_0020,unit,amygdala,Am,2,20,seq09,6,P05
+Am_0021,unit,amygdala,Am,2,21,seq09,6,P05
+Am_0022,unit,amygdala,Am,2,22,seq09,6,P05
+Am_0023,unit,amygdala,Am,2,23,seq09,6,P05
+Am_0024,unit,amygdala,Am,2,24,seq08,1,P01
+Am_0025,unit,amygdala,Am,2,25,seq09,6,P05
+Am_0026,unit,amygdala,Am,2,26,seq09,6,P05
+Am_0027,unit,amygdala,Am,2,27,seq09,6,P05
+Am_0028,unit,amygdala,Am,2,28,seq09,6,P05
+Am_0029,unit,amygdala,Am,2,29,seq09,6,P05
+Am_0030,unit,amygdala,Am,2,30,seq09,6,P05
+Am_0031,unit,amygdala,Am,2,31,seq09,6,P05
+Am_0032,unit,amygdala,Am,2,32,seq09,6,P05
+Am_0033,unit,amygdala,Am,2,33,seq09,6,P05
+Am_0034,unit,amygdala,Am,2,34,seq09,6,P05
+Am_0035,unit,amygdala,Am,2,35,seq08,1,P01
+Am_0036,unit,amygdala,Am,2,36,seq09,6,P05
+Am_0037,unit,amygdala,Am,2,37,seq09,6,P05
+Am_0038,unit,amygdala,Am,2,38,seq09,6,P05
+Am_0039,unit,amygdala,Am,2,39,seq09,6,P05
+Am_0040,unit,amygdala,Am,2,40,seq09,6,P05
+Am_0041,unit,amygdala,Am,2,41,seq09,6,P05
+Am_0042,unit,amygdala,Am,2,42,seq09,6,P05
+Am_0043,unit,amygdala,Am,2,43,seq05,7,P06
+Am_0044,unit,amygdala,Am,2,44,seq05,7,P06
+Am_0045,unit,amygdala,Am,2,45,seq05,7,P06
+Am_0046,unit,amygdala,Am,2,46,seq08,1,P01
+Am_0047,unit,amygdala,Am,2,47,seq05,7,P06
+Am_0048,unit,amygdala,Am,2,48,seq05,7,P06
+Am_0049,unit,amygdala,Am,2,49,seq05,7,P06
+Am_0050,unit,amygdala,Am,2,50,seq05,7,P06
+Am_0051,unit,amygdala,Am,2,51,seq27,8,P07
+Am_0052,unit,amygdala,Am,2,52,seq27,8,P07
+Am_0053,unit,amygdala,Am,2,53,seq27,8,P07
+Am_0054,unit,amygdala,Am,2,54,seq27,8,P07
+Am_0055,unit,amygdala,Am,2,55,seq27,8,P07
+Am_0056,unit,amygdala,Am,2,56,seq27,8,P07
+Am_0057,unit,amygdala,Am,2,57,seq26,2,P02
+Am_0058,unit,amygdala,Am,2,58,seq27,8,P07
+Am_0059,unit,amygdala,Am,2,59,seq27,8,P07
+Am_0060,unit,amygdala,Am,2,60,seq27,8,P07
+Am_0061,unit,amygdala,Am,2,61,seq27,8,P07
+Am_0062,unit,amygdala,Am,2,62,seq27,8,P07
+Am_0063,unit,amygdala,Am,2,63,seq27,8,P07
+Am_0064,unit,amygdala,Am,2,64,seq27,8,P07
+Am_0065,unit,amygdala,Am,2,65,seq27,8,P07
+Am_0066,unit,amygdala,Am,2,66,seq27,8,P07
+Am_0067,unit,amygdala,Am,2,67,seq27,8,P07
+Am_0068,unit,amygdala,Am,2,68,seq26,2,P02
+Am_0069,unit,amygdala,Am,2,69,seq27,8,P07
+Am_0070,unit,amygdala,Am,2,70,seq27,8,P07
+Am_0071,unit,amygdala,Am,2,71,seq27,8,P07
+Am_0072,unit,amygdala,Am,2,72,seq27,8,P07
+Am_0073,unit,amygdala,Am,2,73,seq27,8,P07
+Am_0074,unit,amygdala,Am,2,74,seq27,8,P07
+Am_0075,unit,amygdala,Am,2,75,seq27,8,P07
+Am_0076,unit,amygdala,Am,2,76,seq27,8,P07
+Am_0077,unit,amygdala,Am,2,77,seq27,8,P07
+Am_0078,unit,amygdala,Am,2,78,seq27,8,P07
+Am_0079,unit,amygdala,Am,2,79,seq26,2,P02
+Am_0080,unit,amygdala,Am,2,80,seq27,8,P07
+Am_0081,unit,amygdala,Am,2,81,seq27,8,P07
+Am_0082,unit,amygdala,Am,2,82,seq27,8,P07
+Am_0083,unit,amygdala,Am,2,83,seq11,9,P07
+Am_0084,unit,amygdala,Am,2,84,seq11,9,P07
+Am_0085,unit,amygdala,Am,2,85,seq11,9,P07
+Am_0086,unit,amygdala,Am,2,86,seq11,9,P07
+Am_0087,unit,amygdala,Am,2,87,seq11,9,P07
+Am_0088,unit,amygdala,Am,2,88,seq11,9,P07
+Am_0089,unit,amygdala,Am,2,89,seq11,9,P07
+Am_0090,unit,amygdala,Am,2,90,seq26,2,P02
+Am_0091,unit,amygdala,Am,2,91,seq11,9,P07
+Am_0092,unit,amygdala,Am,2,92,seq11,9,P07
+Am_0093,unit,amygdala,Am,2,93,seq11,9,P07
+Am_0094,unit,amygdala,Am,2,94,seq11,9,P07
+Am_0095,unit,amygdala,Am,2,95,seq11,9,P07
+Am_0096,unit,amygdala,Am,2,96,seq11,9,P07
+Am_0097,unit,amygdala,Am,2,97,seq11,9,P07
+Am_0098,unit,amygdala,Am,2,98,seq11,9,P07
+Am_0099,unit,amygdala,Am,2,99,seq11,9,P07
+Am_0100,unit,amygdala,Am,2,100,seq11,9,P07
+Am_0101,unit,amygdala,Am,2,101,seq26,2,P02
+Am_0102,unit,amygdala,Am,2,102,seq11,9,P07
+Am_0103,unit,amygdala,Am,2,103,seq11,9,P07
+Am_0104,unit,amygdala,Am,2,104,seq11,9,P07
+Am_0105,unit,amygdala,Am,2,105,seq17,10,P08
+Am_0106,unit,amygdala,Am,2,106,seq17,10,P08
+Am_0107,unit,amygdala,Am,2,107,seq17,10,P08
+Am_0108,unit,amygdala,Am,2,108,seq17,10,P08
+Am_0109,unit,amygdala,Am,2,109,seq17,10,P08
+Am_0110,unit,amygdala,Am,2,110,seq17,10,P08
+Am_0111,unit,amygdala,Am,2,111,seq17,10,P08
+Am_0112,unit,amygdala,Am,2,112,seq08,1,P01
+Am_0113,unit,amygdala,Am,2,113,seq26,2,P02
+Am_0114,unit,amygdala,Am,2,114,seq17,10,P08
+Am_0115,unit,amygdala,Am,2,115,seq17,10,P08
+Am_0116,unit,amygdala,Am,2,116,seq17,10,P08
+Am_0117,unit,amygdala,Am,2,117,seq17,10,P08
+Am_0118,unit,amygdala,Am,2,118,seq17,10,P08
+Am_0119,unit,amygdala,Am,2,119,seq17,10,P08
+Am_0120,unit,amygdala,Am,2,120,seq17,10,P08
+Am_0121,unit,amygdala,Am,2,121,seq17,10,P08
+Am_0122,unit,amygdala,Am,2,122,seq17,10,P08
+Am_0123,unit,amygdala,Am,2,123,seq17,10,P08
+Am_0124,unit,amygdala,Am,2,124,seq10,3,P03
+Am_0125,unit,amygdala,Am,2,125,seq17,10,P08
+Am_0126,unit,amygdala,Am,2,126,seq17,10,P08
+Am_0127,unit,amygdala,Am,2,127,seq17,10,P08
+Am_0128,unit,amygdala,Am,2,128,seq04,11,P09
+Am_0129,unit,amygdala,Am,2,129,seq04,11,P09
+Am_0130,unit,amygdala,Am,2,130,seq04,11,P09
+Am_0131,unit,amygdala,Am,2,131,seq04,11,P09
+Am_0132,unit,amygdala,Am,2,132,seq04,11,P09
+Am_0133,unit,amygdala,Am,2,133,seq04,11,P09
+Am_0134,unit,amygdala,Am,2,134,seq04,11,P09
+Am_0135,unit,amygdala,Am,2,135,seq10,3,P03
+Am_0136,unit,amygdala,Am,2,136,seq04,11,P09
+Am_0137,unit,amygdala,Am,2,137,seq04,11,P09
+Am_0138,unit,amygdala,Am,2,138,seq04,11,P09
+Am_0139,unit,amygdala,Am,2,139,seq04,11,P09
+Am_0140,unit,amygdala,Am,2,140,seq04,11,P09
+Am_0141,unit,amygdala,Am,2,141,seq04,11,P09
+Am_0142,unit,amygdala,Am,2,142,seq04,11,P09
+Am_0143,unit,amygdala,Am,2,143,seq04,11,P09
+Am_0144,unit,amygdala,Am,2,144,seq04,11,P09
+Am_0145,unit,amygdala,Am,2,145,seq04,11,P09
+Am_0146,unit,amygdala,Am,2,146,seq10,3,P03
+Am_0147,unit,amygdala,Am,2,147,seq04,11,P09
+Am_0148,unit,amygdala,Am,2,148,seq04,11,P09
+Am_0149,unit,amygdala,Am,2,149,seq04,11,P09
+Am_0150,unit,amygdala,Am,2,150,seq04,11,P09
+Am_0151,unit,amygdala,Am,2,151,seq04,11,P09
+Am_0152,unit,amygdala,Am,2,152,seq04,11,P09
+Am_0153,unit,amygdala,Am,2,153,seq04,11,P09
+Am_0154,unit,amygdala,Am,2,154,seq04,11,P09
+Am_0155,unit,amygdala,Am,2,155,seq04,11,P09
+Am_0156,unit,amygdala,Am,2,156,seq04,11,P09
+Am_0157,unit,amygdala,Am,2,157,seq10,3,P03
+Am_0158,unit,amygdala,Am,2,158,seq04,11,P09
+Am_0159,unit,amygdala,Am,2,159,seq18,12,P10
+Am_0160,unit,amygdala,Am,2,160,seq18,12,P10
+Am_0161,unit,amygdala,Am,2,161,seq18,12,P10
+Am_0162,unit,amygdala,Am,2,162,seq18,12,P10
+Am_0163,unit,amygdala,Am,2,163,seq18,12,P10
+Am_0164,unit,amygdala,Am,2,164,seq18,12,P10
+Am_0165,unit,amygdala,Am,2,165,seq18,12,P10
+Am_0166,unit,amygdala,Am,2,166,seq18,12,P10
+Am_0167,unit,amygdala,Am,2,167,seq18,12,P10
+Am_0168,unit,amygdala,Am,2,168,seq13,4,P04
+Am_0169,unit,amygdala,Am,2,169,seq18,12,P10
+Am_0170,unit,amygdala,Am,2,170,seq18,12,P10
+Am_0171,unit,amygdala,Am,2,171,seq18,12,P10
+Am_0172,unit,amygdala,Am,2,172,seq18,12,P10
+Am_0173,unit,amygdala,Am,2,173,seq18,12,P10
+Am_0174,unit,amygdala,Am,2,174,seq18,12,P10
+Am_0175,unit,amygdala,Am,2,175,seq18,12,P10
+Am_0176,unit,amygdala,Am,2,176,seq18,12,P10
+Am_0177,unit,amygdala,Am,2,177,seq18,12,P10
+Am_0178,unit,amygdala,Am,2,178,seq18,12,P10
+Am_0179,unit,amygdala,Am,2,179,seq13,4,P04
+Am_0180,unit,amygdala,Am,2,180,seq18,12,P10
+Am_0181,unit,amygdala,Am,2,181,seq18,12,P10
+Am_0182,unit,amygdala,Am,2,182,seq18,12,P10
+Am_0183,unit,amygdala,Am,2,183,seq19,13,P10
+Am_0184,unit,amygdala,Am,2,184,seq19,13,P10
+Am_0185,unit,amygdala,Am,2,185,seq19,13,P10
+Am_0186,unit,amygdala,Am,2,186,seq19,13,P10
+Am_0187,unit,amygdala,Am,2,187,seq19,13,P10
+Am_0188,unit,amygdala,Am,2,188,seq19,13,P10
+Am_0189,unit,amygdala,Am,2,189,seq19,13,P10
+Am_0190,unit,amygdala,Am,2,190,seq13,4,P04
+Am_0191,unit,amygdala,Am,2,191,seq19,13,P10
+Am_0192,unit,amygdala,Am,2,192,seq19,13,P10
+Am_0193,unit,amygdala,Am,2,193,seq19,13,P10
+Am_0194,unit,amygdala,Am,2,194,seq16,14,P11
+Am_0195,unit,amygdala,Am,2,195,seq16,14,P11
+Am_0196,unit,amygdala,Am,2,196,seq16,14,P11
+Am_0197,unit,amygdala,Am,2,197,seq16,14,P11
+Am_0198,unit,amygdala,Am,2,198,seq16,14,P11
+Am_0199,unit,amygdala,Am,2,199,seq16,14,P11
+Am_0200,unit,amygdala,Am,2,200,seq16,14,P11
+Am_0201,unit,amygdala,Am,2,201,seq13,4,P04
+Am_0202,unit,amygdala,Am,2,202,seq16,14,P11
+Am_0203,unit,amygdala,Am,2,203,seq16,14,P11
+Am_0204,unit,amygdala,Am,2,204,seq16,14,P11
+Am_0205,unit,amygdala,Am,2,205,seq16,14,P11
+Am_0206,unit,amygdala,Am,2,206,seq16,14,P11
+Am_0207,unit,amygdala,Am,2,207,seq16,14,P11
+Am_0208,unit,amygdala,Am,2,208,seq16,14,P11
+Am_0209,unit,amygdala,Am,2,209,seq16,14,P11
+Am_0210,unit,amygdala,Am,2,210,seq16,14,P11
+Am_0211,unit,amygdala,Am,2,211,seq16,14,P11
+Am_0212,unit,amygdala,Am,2,212,seq13,4,P04
+Am_0213,unit,amygdala,Am,2,213,seq16,14,P11
+Am_0214,unit,amygdala,Am,2,214,seq01,15,P12
+Am_0215,unit,amygdala,Am,2,215,seq01,15,P12
+Am_0216,unit,amygdala,Am,2,216,seq01,15,P12
+Am_0217,unit,amygdala,Am,2,217,seq01,15,P12
+Am_0218,unit,amygdala,Am,2,218,seq01,15,P12
+Am_0219,unit,amygdala,Am,2,219,seq01,15,P12
+Am_0220,unit,amygdala,Am,2,220,seq01,15,P12
+Am_0221,unit,amygdala,Am,2,221,seq01,15,P12
+Am_0222,unit,amygdala,Am,2,222,seq22,16,P12
+Am_0223,unit,amygdala,Am,2,223,seq08,1,P01
+Am_0224,unit,amygdala,Am,2,224,seq13,4,P04
+Am_0225,unit,amygdala,Am,2,225,seq22,16,P12
+Am_0226,unit,amygdala,Am,2,226,seq22,16,P12
+Am_0227,unit,amygdala,Am,2,227,seq22,16,P12
+Am_0228,unit,amygdala,Am,2,228,seq22,16,P12
+Am_0229,unit,amygdala,Am,2,229,seq22,16,P12
+Am_0230,unit,amygdala,Am,2,230,seq22,16,P12
+Am_0231,unit,amygdala,Am,2,231,seq22,16,P12
+Am_0232,unit,amygdala,Am,2,232,seq22,16,P12
+Am_0233,unit,amygdala,Am,2,233,seq22,16,P12
+Am_0234,unit,amygdala,Am,2,234,seq22,16,P12
+Am_0235,unit,amygdala,Am,2,235,seq13,4,P04
+Am_0236,unit,amygdala,Am,2,236,seq06,17,P13
+Am_0237,unit,amygdala,Am,2,237,seq06,17,P13
+Am_0238,unit,amygdala,Am,2,238,seq06,17,P13
+Am_0239,unit,amygdala,Am,2,239,seq06,17,P13
+Am_0240,unit,amygdala,Am,2,240,seq06,17,P13
+Am_0241,unit,amygdala,Am,2,241,seq06,17,P13
+Am_0242,unit,amygdala,Am,2,242,seq06,17,P13
+Am_0243,unit,amygdala,Am,2,243,seq06,17,P13
+Am_0244,unit,amygdala,Am,2,244,seq06,17,P13
+Am_0245,unit,amygdala,Am,2,245,seq06,17,P13
+Am_0246,unit,amygdala,Am,2,246,seq13,4,P04
+Am_0247,unit,amygdala,Am,2,247,seq06,17,P13
+Am_0248,unit,amygdala,Am,2,248,seq06,17,P13
+Am_0249,unit,amygdala,Am,2,249,seq06,17,P13
+Am_0250,unit,amygdala,Am,2,250,seq06,17,P13
+Am_0251,unit,amygdala,Am,2,251,seq06,17,P13
+Am_0252,unit,amygdala,Am,2,252,seq06,17,P13
+Am_0253,unit,amygdala,Am,2,253,seq06,17,P13
+Am_0254,unit,amygdala,Am,2,254,seq06,17,P13
+Am_0255,unit,amygdala,Am,2,255,seq06,17,P13
+Am_0256,unit,amygdala,Am,2,256,seq06,17,P13
+Am_0257,unit,amygdala,Am,2,257,seq13,4,P04
+Am_0258,unit,amygdala,Am,2,258,seq06,17,P13
+Am_0259,unit,amygdala,Am,2,259,seq06,17,P13
+Am_0260,unit,amygdala,Am,2,260,seq06,17,P13
+Am_0261,unit,amygdala,Am,2,261,seq06,17,P13
+Am_0262,unit,amygdala,Am,2,262,seq06,17,P13
+Am_0263,unit,amygdala,Am,2,263,seq06,17,P13
+Am_0264,unit,amygdala,Am,2,264,seq06,17,P13
+Am_0265,unit,amygdala,Am,2,265,seq06,17,P13
+Am_0266,unit,amygdala,Am,2,266,seq06,17,P13
+Am_0267,unit,amygdala,Am,2,267,seq06,17,P13
+Am_0268,unit,amygdala,Am,2,268,seq13,4,P04
+Am_0269,unit,amygdala,Am,2,269,seq06,17,P13
+Am_0270,unit,amygdala,Am,2,270,seq06,17,P13
+Am_0271,unit,amygdala,Am,2,271,seq06,17,P13
+Am_0272,unit,amygdala,Am,2,272,seq06,17,P13
+Am_0273,unit,amygdala,Am,2,273,seq06,17,P13
+Am_0274,unit,amygdala,Am,2,274,seq06,17,P13
+Am_0275,unit,amygdala,Am,2,275,seq12,18,P13
+Am_0276,unit,amygdala,Am,2,276,seq12,18,P13
+Am_0277,unit,amygdala,Am,2,277,seq12,18,P13
+Am_0278,unit,amygdala,Am,2,278,seq12,18,P13
+Am_0279,unit,amygdala,Am,2,279,seq13,4,P04
+Am_0280,unit,amygdala,Am,2,280,seq12,18,P13
+Am_0281,unit,amygdala,Am,2,281,seq12,18,P13
+Am_0282,unit,amygdala,Am,2,282,seq12,18,P13
+Am_0283,unit,amygdala,Am,2,283,seq12,18,P13
+Am_0284,unit,amygdala,Am,2,284,seq12,18,P13
+Am_0285,unit,amygdala,Am,2,285,seq12,18,P13
+Am_0286,unit,amygdala,Am,2,286,seq12,18,P13
+Am_0287,unit,amygdala,Am,2,287,seq12,18,P13
+Am_0288,unit,amygdala,Am,2,288,seq12,18,P13
+Am_0289,unit,amygdala,Am,2,289,seq12,18,P13
+Am_0290,unit,amygdala,Am,2,290,seq13,4,P04
+Am_0291,unit,amygdala,Am,2,291,seq12,18,P13
+Am_0292,unit,amygdala,Am,2,292,seq12,18,P13
+Am_0293,unit,amygdala,Am,2,293,seq12,18,P13
+Am_0294,unit,amygdala,Am,2,294,seq12,18,P13
+Am_0295,unit,amygdala,Am,2,295,seq12,18,P13
+Am_0296,unit,amygdala,Am,2,296,seq12,18,P13
+Am_0297,unit,amygdala,Am,2,297,seq12,18,P13
+Am_0298,unit,amygdala,Am,2,298,seq12,18,P13
+Am_0299,unit,amygdala,Am,2,299,seq12,18,P13
+Am_0300,unit,amygdala,Am,2,300,seq12,18,P13
+Am_0301,unit,amygdala,Am,2,301,seq13,4,P04
+Am_0302,unit,amygdala,Am,2,302,seq12,18,P13
+Am_0303,unit,amygdala,Am,2,303,seq12,18,P13
+Am_0304,unit,amygdala,Am,2,304,seq12,18,P13
+Am_0305,unit,amygdala,Am,2,305,seq12,18,P13
+Am_0306,unit,amygdala,Am,2,306,seq12,18,P13
+Am_0307,unit,amygdala,Am,2,307,seq12,18,P13
+Am_0308,unit,amygdala,Am,2,308,seq12,18,P13
+Am_0309,unit,amygdala,Am,2,309,seq12,18,P13
+Am_0310,unit,amygdala,Am,2,310,seq12,18,P13
+Am_0311,unit,amygdala,Am,2,311,seq12,18,P13
+Am_0312,unit,amygdala,Am,2,312,seq13,4,P04
+Am_0313,unit,amygdala,Am,2,313,seq12,18,P13
+Am_0314,unit,amygdala,Am,2,314,seq12,18,P13
+Am_0315,unit,amygdala,Am,2,315,seq12,18,P13
+Am_0316,unit,amygdala,Am,2,316,seq12,18,P13
+Am_0317,unit,amygdala,Am,2,317,seq12,18,P13
+Am_0318,unit,amygdala,Am,2,318,seq12,18,P13
+Am_0319,unit,amygdala,Am,2,319,seq03,19,P13
+Am_0320,unit,amygdala,Am,2,320,seq03,19,P13
+Am_0321,unit,amygdala,Am,2,321,seq03,19,P13
+Am_0322,unit,amygdala,Am,2,322,seq03,19,P13
+Am_0323,unit,amygdala,Am,2,323,seq13,4,P04
+Am_0324,unit,amygdala,Am,2,324,seq03,19,P13
+Am_0325,unit,amygdala,Am,2,325,seq03,19,P13
+Am_0326,unit,amygdala,Am,2,326,seq03,19,P13
+Am_0327,unit,amygdala,Am,2,327,seq03,19,P13
+Am_0328,unit,amygdala,Am,2,328,seq03,19,P13
+Am_0329,unit,amygdala,Am,2,329,seq03,19,P13
+Am_0330,unit,amygdala,Am,2,330,seq03,19,P13
+Am_0331,unit,amygdala,Am,2,331,seq03,19,P13
+Am_0332,unit,amygdala,Am,2,332,seq03,19,P13
+Am_0333,unit,amygdala,Am,2,333,seq03,19,P13
+Am_0334,unit,amygdala,Am,2,334,seq08,1,P01
+Am_0335,unit,amygdala,Am,2,335,seq13,4,P04
+Am_0336,unit,amygdala,Am,2,336,seq03,19,P13
+Am_0337,unit,amygdala,Am,2,337,seq03,19,P13
+Am_0338,unit,amygdala,Am,2,338,seq03,19,P13
+Am_0339,unit,amygdala,Am,2,339,seq03,19,P13
+Am_0340,unit,amygdala,Am,2,340,seq03,19,P13
+Am_0341,unit,amygdala,Am,2,341,seq03,19,P13
+Am_0342,unit,amygdala,Am,2,342,seq03,19,P13
+Am_0343,unit,amygdala,Am,2,343,seq03,19,P13
+Am_0344,unit,amygdala,Am,2,344,seq03,19,P13
+Am_0345,unit,amygdala,Am,2,345,seq03,19,P13
+Am_0346,unit,amygdala,Am,2,346,seq13,4,P04
+Am_0347,unit,amygdala,Am,2,347,seq03,19,P13
+Am_0348,unit,amygdala,Am,2,348,seq03,19,P13
+Am_0349,unit,amygdala,Am,2,349,seq03,19,P13
+Am_0350,unit,amygdala,Am,2,350,seq03,19,P13
+Am_0351,unit,amygdala,Am,2,351,seq03,19,P13
+Am_0352,unit,amygdala,Am,2,352,seq03,19,P13
+Am_0353,unit,amygdala,Am,2,353,seq03,19,P13
+Am_0354,unit,amygdala,Am,2,354,seq03,19,P13
+Am_0355,unit,amygdala,Am,2,355,seq03,19,P13
+Am_0356,unit,amygdala,Am,2,356,seq03,19,P13
+Am_0357,unit,amygdala,Am,2,357,seq13,4,P04
+Am_0358,unit,amygdala,Am,2,358,seq02,20,P14
+Am_0359,unit,amygdala,Am,2,359,seq02,20,P14
+Am_0360,unit,amygdala,Am,2,360,seq02,20,P14
+Am_0361,unit,amygdala,Am,2,361,seq02,20,P14
+Am_0362,unit,amygdala,Am,2,362,seq02,20,P14
+Am_0363,unit,amygdala,Am,2,363,seq02,20,P14
+Am_0364,unit,amygdala,Am,2,364,seq02,20,P14
+Am_0365,unit,amygdala,Am,2,365,seq02,20,P14
+Am_0366,unit,amygdala,Am,2,366,seq02,20,P14
+Am_0367,unit,amygdala,Am,2,367,seq02,20,P14
+Am_0368,unit,amygdala,Am,2,368,seq13,4,P04
+Am_0369,unit,amygdala,Am,2,369,seq02,20,P14
+Am_0370,unit,amygdala,Am,2,370,seq02,20,P14
+Am_0371,unit,amygdala,Am,2,371,seq02,20,P14
+Am_0372,unit,amygdala,Am,2,372,seq02,20,P14
+Am_0373,unit,amygdala,Am,2,373,seq02,20,P14
+Am_0374,unit,amygdala,Am,2,374,seq02,20,P14
+Am_0375,unit,amygdala,Am,2,375,seq02,20,P14
+Am_0376,unit,amygdala,Am,2,376,seq02,20,P14
+Am_0377,unit,amygdala,Am,2,377,seq02,20,P14
+Am_0378,unit,amygdala,Am,2,378,seq02,20,P14
+Am_0379,unit,amygdala,Am,2,379,seq13,4,P04
+Am_0380,unit,amygdala,Am,2,380,seq02,20,P14
+Am_0381,unit,amygdala,Am,2,381,seq02,20,P14
+Am_0382,unit,amygdala,Am,2,382,seq02,20,P14
+Am_0383,unit,amygdala,Am,2,383,seq02,20,P14
+Am_0384,unit,amygdala,Am,2,384,seq02,20,P14
+Am_0385,unit,amygdala,Am,2,385,seq02,20,P14
+Am_0386,unit,amygdala,Am,2,386,seq02,20,P14
+Am_0387,unit,amygdala,Am,2,387,seq02,20,P14
+Am_0388,unit,amygdala,Am,2,388,seq02,20,P14
+Am_0389,unit,amygdala,Am,2,389,seq02,20,P14
+Am_0390,unit,amygdala,Am,2,390,seq13,4,P04
+Am_0391,unit,amygdala,Am,2,391,seq02,20,P14
+Am_0392,unit,amygdala,Am,2,392,seq07,21,P14
+Am_0393,unit,amygdala,Am,2,393,seq07,21,P14
+Am_0394,unit,amygdala,Am,2,394,seq07,21,P14
+Am_0395,unit,amygdala,Am,2,395,seq07,21,P14
+Am_0396,unit,amygdala,Am,2,396,seq07,21,P14
+Am_0397,unit,amygdala,Am,2,397,seq07,21,P14
+Am_0398,unit,amygdala,Am,2,398,seq07,21,P14
+Am_0399,unit,amygdala,Am,2,399,seq07,21,P14
+Am_0400,unit,amygdala,Am,2,400,seq07,21,P14
+Am_0401,unit,amygdala,Am,2,401,seq13,4,P04
+Am_0402,unit,amygdala,Am,2,402,seq07,21,P14
+Am_0403,unit,amygdala,Am,2,403,seq15,22,P15
+Am_0404,unit,amygdala,Am,2,404,seq15,22,P15
+Am_0405,unit,amygdala,Am,2,405,seq15,22,P15
+Am_0406,unit,amygdala,Am,2,406,seq15,22,P15
+Am_0407,unit,amygdala,Am,2,407,seq15,22,P15
+Am_0408,unit,amygdala,Am,2,408,seq15,22,P15
+Am_0409,unit,amygdala,Am,2,409,seq15,22,P15
+Am_0410,unit,amygdala,Am,2,410,seq15,22,P15
+Am_0411,unit,amygdala,Am,2,411,seq15,22,P15
+Am_0412,unit,amygdala,Am,2,412,seq13,4,P04
+Am_0413,unit,amygdala,Am,2,413,seq15,22,P15
+Am_0414,unit,amygdala,Am,2,414,seq15,22,P15
+Am_0415,unit,amygdala,Am,2,415,seq15,22,P15
+Am_0416,unit,amygdala,Am,2,416,seq15,22,P15
+Am_0417,unit,amygdala,Am,2,417,seq15,22,P15
+Am_0418,unit,amygdala,Am,2,418,seq15,22,P15
+Am_0419,unit,amygdala,Am,2,419,seq15,22,P15
+Am_0420,unit,amygdala,Am,2,420,seq15,22,P15
+Am_0421,unit,amygdala,Am,2,421,seq15,22,P15
+Am_0422,unit,amygdala,Am,2,422,seq15,22,P15
+Am_0423,unit,amygdala,Am,2,423,seq13,4,P04
+Am_0424,unit,amygdala,Am,2,424,seq15,22,P15
+Am_0425,unit,amygdala,Am,2,425,seq15,22,P15
+Am_0426,unit,amygdala,Am,2,426,seq15,22,P15
+Am_0427,unit,amygdala,Am,2,427,seq15,22,P15
+Am_0428,unit,amygdala,Am,2,428,seq15,22,P15
+Am_0429,unit,amygdala,Am,2,429,seq15,22,P15
+Am_0430,unit,amygdala,Am,2,430,seq15,22,P15
+Am_0431,unit,amygdala,Am,2,431,seq15,22,P15
+Am_0432,unit,amygdala,Am,2,432,seq15,22,P15
+Am_0433,unit,amygdala,Am,2,433,seq15,22,P15
+Am_0434,unit,amygdala,Am,2,434,seq13,4,P04
+Am_0435,unit,amygdala,Am,2,435,seq23,23,P16
+Am_0436,unit,amygdala,Am,2,436,seq23,23,P16
+Am_0437,unit,amygdala,Am,2,437,seq23,23,P16
+Am_0438,unit,amygdala,Am,2,438,seq23,23,P16
+Am_0439,unit,amygdala,Am,2,439,seq23,23,P16
+Am_0440,unit,amygdala,Am,2,440,seq23,23,P16
+Am_0441,unit,amygdala,Am,2,441,seq23,23,P16
+Am_0442,unit,amygdala,Am,2,442,seq23,23,P16
+Am_0443,unit,amygdala,Am,2,443,seq23,23,P16
+Am_0444,unit,amygdala,Am,2,444,seq23,23,P16
+Am_0445,unit,amygdala,Am,2,445,seq08,1,P01
+Am_0446,unit,amygdala,Am,2,446,seq13,4,P04
+Am_0447,unit,amygdala,Am,2,447,seq23,23,P16
+Am_0448,unit,amygdala,Am,2,448,seq23,23,P16
+Am_0449,unit,amygdala,Am,2,449,seq23,23,P16
+Am_0450,unit,amygdala,Am,2,450,seq23,23,P16
+Am_0451,unit,amygdala,Am,2,451,seq23,23,P16
+Am_0452,unit,amygdala,Am,2,452,seq23,23,P16
+Am_0453,unit,amygdala,Am,2,453,seq23,23,P16
+Am_0454,unit,amygdala,Am,2,454,seq23,23,P16
+Am_0455,unit,amygdala,Am,2,455,seq23,23,P16
+Am_0456,unit,amygdala,Am,2,456,seq23,23,P16
+Am_0457,unit,amygdala,Am,2,457,seq13,4,P04
+Am_0458,unit,amygdala,Am,2,458,seq23,23,P16
+Am_0459,unit,amygdala,Am,2,459,seq23,23,P16
+Am_0460,unit,amygdala,Am,2,460,seq23,23,P16
+Am_0461,unit,amygdala,Am,2,461,seq23,23,P16
+Am_0462,unit,amygdala,Am,2,462,seq23,23,P16
+Am_0463,unit,amygdala,Am,2,463,seq24,24,P16
+Am_0464,unit,amygdala,Am,2,464,seq24,24,P16
+Am_0465,unit,amygdala,Am,2,465,seq24,24,P16
+Am_0466,unit,amygdala,Am,2,466,seq24,24,P16
+Am_0467,unit,amygdala,Am,2,467,seq24,24,P16
+Am_0468,unit,amygdala,Am,2,468,seq13,4,P04
+Am_0469,unit,amygdala,Am,2,469,seq24,24,P16
+Am_0470,unit,amygdala,Am,2,470,seq24,24,P16
+Am_0471,unit,amygdala,Am,2,471,seq24,24,P16
+Am_0472,unit,amygdala,Am,2,472,seq24,24,P16
+Am_0473,unit,amygdala,Am,2,473,seq24,24,P16
+Am_0474,unit,amygdala,Am,2,474,seq21,25,P16
+Am_0475,unit,amygdala,Am,2,475,seq21,25,P16
+Am_0476,unit,amygdala,Am,2,476,seq21,25,P16
+Am_0477,unit,amygdala,Am,2,477,seq21,25,P16
+Am_0478,unit,amygdala,Am,2,478,seq21,25,P16
+Am_0479,unit,amygdala,Am,2,479,seq13,4,P04
+Am_0480,unit,amygdala,Am,2,480,seq21,25,P16
+Am_0481,unit,amygdala,Am,2,481,seq21,25,P16
+Am_0482,unit,amygdala,Am,2,482,seq21,25,P16
+Am_0483,unit,amygdala,Am,2,483,seq21,25,P16
+Am_0484,unit,amygdala,Am,2,484,seq21,25,P16
+Am_0485,unit,amygdala,Am,2,485,seq21,25,P16
+Am_0486,unit,amygdala,Am,2,486,seq21,25,P16
+Am_0487,unit,amygdala,Am,2,487,seq21,25,P16
+Am_0488,unit,amygdala,Am,2,488,seq21,25,P16
+Am_0489,unit,amygdala,Am,2,489,seq21,25,P16
+Am_0490,unit,amygdala,Am,2,490,seq13,4,P04
+Am_0491,unit,amygdala,Am,2,491,seq21,25,P16
+Am_0492,unit,amygdala,Am,2,492,seq21,25,P16
+Am_0493,unit,amygdala,Am,2,493,seq21,25,P16
+Am_0494,unit,amygdala,Am,2,494,seq21,25,P16
+Am_0495,unit,amygdala,Am,2,495,seq21,25,P16
+Am_0496,unit,amygdala,Am,2,496,seq21,25,P16
+Am_0497,unit,amygdala,Am,2,497,seq21,25,P16
+Am_0498,unit,amygdala,Am,2,498,seq21,25,P16
+Am_0499,unit,amygdala,Am,2,499,seq21,25,P16
+Am_0500,unit,amygdala,Am,2,500,seq21,25,P16
+Am_0501,unit,amygdala,Am,2,501,seq13,4,P04
+Am_0502,unit,amygdala,Am,2,502,seq21,25,P16
+Am_0503,unit,amygdala,Am,2,503,seq14,26,P17
+Am_0504,unit,amygdala,Am,2,504,seq14,26,P17
+Am_0505,unit,amygdala,Am,2,505,seq14,26,P17
+Am_0506,unit,amygdala,Am,2,506,seq14,26,P17
+Am_0507,unit,amygdala,Am,2,507,seq14,26,P17
+Am_0508,unit,amygdala,Am,2,508,seq14,26,P17
+Am_0509,unit,amygdala,Am,2,509,seq14,26,P17
+Am_0510,unit,amygdala,Am,2,510,seq14,26,P17
+Am_0511,unit,amygdala,Am,2,511,seq14,26,P17
+Am_0512,unit,amygdala,Am,2,512,seq13,4,P04
+Am_0513,unit,amygdala,Am,2,513,seq14,26,P17
+Am_0514,unit,amygdala,Am,2,514,seq14,26,P17
+Am_0515,unit,amygdala,Am,2,515,seq14,26,P17
+Am_0516,unit,amygdala,Am,2,516,seq14,26,P17
+Am_0517,unit,amygdala,Am,2,517,seq14,26,P17
+Am_0518,unit,amygdala,Am,2,518,seq14,26,P17
+Am_0519,unit,amygdala,Am,2,519,seq14,26,P17
+Am_0520,unit,amygdala,Am,2,520,seq14,26,P17
+Am_0521,unit,amygdala,Am,2,521,seq14,26,P17
+Am_0522,unit,amygdala,Am,2,522,seq14,26,P17
+Am_0523,unit,amygdala,Am,2,523,seq13,4,P04
+Am_0524,unit,amygdala,Am,2,524,seq14,26,P17
+Am_0525,unit,amygdala,Am,2,525,seq14,26,P17
+Am_0526,unit,amygdala,Am,2,526,seq14,26,P17
+Am_0527,unit,amygdala,Am,2,527,seq14,26,P17
+Am_0528,unit,amygdala,Am,2,528,seq14,26,P17
+Am_0529,unit,amygdala,Am,2,529,seq14,26,P17
+Am_0530,unit,amygdala,Am,2,530,seq14,26,P17
+Am_0531,unit,amygdala,Am,2,531,seq14,26,P17
+Am_0532,unit,amygdala,Am,2,532,seq14,26,P17
+Am_0533,unit,amygdala,Am,2,533,seq14,26,P17
+Am_0534,unit,amygdala,Am,2,534,seq13,4,P04
+Am_0535,unit,amygdala,Am,2,535,seq14,26,P17
+Am_0536,unit,amygdala,Am,2,536,seq14,26,P17
+Am_0537,unit,amygdala,Am,2,537,seq14,26,P17
+Am_0538,unit,amygdala,Am,2,538,seq14,26,P17
+Am_0539,unit,amygdala,Am,2,539,seq14,26,P17
+Am_0540,unit,amygdala,Am,2,540,seq14,26,P17
+Am_0541,unit,amygdala,Am,2,541,seq14,26,P17
+Am_0542,unit,amygdala,Am,2,542,seq25,27,P17
+Am_0543,unit,amygdala,Am,2,543,seq25,27,P17
+Am_0544,unit,amygdala,Am,2,544,seq25,27,P17
+Am_0545,unit,amygdala,Am,2,545,seq13,4,P04
+Am_0546,unit,amygdala,Am,2,546,seq25,27,P17
+Am_0547,unit,amygdala,Am,2,547,seq25,27,P17
+Am_0548,unit,amygdala,Am,2,548,seq25,27,P17
+Am_0549,unit,amygdala,Am,2,549,seq25,27,P17
+Am_0550,unit,amygdala,Am,2,550,seq25,27,P17
+Am_0551,unit,amygdala,Am,2,551,seq25,27,P17
+Am_0552,unit,amygdala,Am,2,552,seq25,27,P17
+Am_0553,unit,amygdala,Am,2,553,seq25,27,P17
+Am_0554,unit,amygdala,Am,2,554,seq25,27,P17
+Am_0555,unit,amygdala,Am,2,555,seq25,27,P17
+Am_0556,unit,amygdala,Am,2,556,seq08,1,P01
+Am_0557,unit,amygdala,Am,2,557,seq13,4,P04
+Am_0558,unit,amygdala,Am,2,558,seq25,27,P17
+Am_0559,unit,amygdala,Am,2,559,seq25,27,P17
+Am_0560,unit,amygdala,Am,2,560,seq25,27,P17
+Am_0561,unit,amygdala,Am,2,561,seq25,27,P17
+Am_0562,unit,amygdala,Am,2,562,seq25,27,P17
+Am_0563,unit,amygdala,Am,2,563,seq25,27,P17
+Am_0564,unit,amygdala,Am,2,564,seq25,27,P17
+Am_0565,unit,amygdala,Am,2,565,seq25,27,P17
+Am_0566,unit,amygdala,Am,2,566,seq25,27,P17
+Am_0567,unit,amygdala,Am,2,567,seq25,27,P17
+Am_0568,unit,amygdala,Am,2,568,seq13,4,P04
+Am_0569,unit,amygdala,Am,2,569,seq25,27,P17
+Am_0570,unit,amygdala,Am,2,570,seq25,27,P17
+Am_0571,unit,amygdala,Am,2,571,seq25,27,P17
+Am_0572,unit,amygdala,Am,2,572,seq25,27,P17
+Am_0573,unit,amygdala,Am,2,573,seq25,27,P17
+Am_0574,unit,amygdala,Am,2,574,seq25,27,P17
+Am_0575,unit,amygdala,Am,2,575,seq25,27,P17
+Am_0576,unit,amygdala,Am,2,576,seq25,27,P17
+Am_0577,unit,amygdala,Am,2,577,seq25,27,P17
+Am_0578,unit,amygdala,Am,2,578,seq25,27,P17
+Am_0579,unit,amygdala,Am,2,579,seq13,4,P04
+Am_0580,unit,amygdala,Am,2,580,seq25,27,P17
+Am_0581,unit,amygdala,Am,2,581,seq25,27,P17
+Am_0582,unit,amygdala,Am,2,582,seq25,27,P17
+Am_0583,unit,amygdala,Am,2,583,seq20,5,P05
+Am_0584,unit,amygdala,Am,2,584,seq20,5,P05
+Am_0585,unit,amygdala,Am,2,585,seq20,5,P05
+Am_0586,unit,amygdala,Am,2,586,seq20,5,P05
+Am_0587,unit,amygdala,Am,2,587,seq20,5,P05
+Am_0588,unit,amygdala,Am,2,588,seq20,5,P05
+Am_0589,unit,amygdala,Am,2,589,seq20,5,P05
+Am_0590,unit,amygdala,Am,2,590,seq08,1,P01
+Am_0591,unit,amygdala,Am,2,591,seq20,5,P05
+Am_0592,unit,amygdala,Am,2,592,seq20,5,P05
+Am_0593,unit,amygdala,Am,2,593,seq20,5,P05
+Am_0594,unit,amygdala,Am,2,594,seq20,5,P05
+Am_0595,unit,amygdala,Am,2,595,seq20,5,P05
+Am_0596,unit,amygdala,Am,2,596,seq20,5,P05
+Am_0597,unit,amygdala,Am,2,597,seq20,5,P05
+Am_0598,unit,amygdala,Am,2,598,seq20,5,P05
+Am_0599,unit,amygdala,Am,2,599,seq20,5,P05
+Am_0600,unit,amygdala,Am,2,600,seq20,5,P05
+Am_0601,unit,amygdala,Am,2,601,seq08,1,P01
+Am_0602,unit,amygdala,Am,2,602,seq20,5,P05
+Am_0603,unit,amygdala,Am,2,603,seq20,5,P05
+Am_0604,unit,amygdala,Am,2,604,seq20,5,P05
+Am_0605,unit,amygdala,Am,2,605,seq20,5,P05
+Am_0606,unit,amygdala,Am,2,606,seq20,5,P05
+Am_0607,unit,amygdala,Am,2,607,seq20,5,P05
+Am_0608,unit,amygdala,Am,2,608,seq20,5,P05
+Am_0609,unit,amygdala,Am,2,609,seq20,5,P05
+Am_0610,unit,amygdala,Am,2,610,seq20,5,P05
+Am_0611,unit,amygdala,Am,2,611,seq20,5,P05
+Am_0612,unit,amygdala,Am,2,612,seq08,1,P01
+Am_0613,unit,amygdala,Am,2,613,seq20,5,P05
+Am_0614,unit,amygdala,Am,2,614,seq20,5,P05
+Am_0615,unit,amygdala,Am,2,615,seq20,5,P05
+Am_0616,unit,amygdala,Am,2,616,seq20,5,P05
+Am_0617,unit,amygdala,Am,2,617,seq20,5,P05
+Am_0618,unit,amygdala,Am,2,618,seq20,5,P05
+Am_0619,unit,amygdala,Am,2,619,seq20,5,P05
+Am_0620,unit,amygdala,Am,2,620,seq20,5,P05
+Am_0621,unit,amygdala,Am,2,621,seq20,5,P05
+Am_0622,unit,amygdala,Am,2,622,seq20,5,P05
+EC_0001,unit,entorhinal cortex,EC,3,1,seq08,1,P01
+EC_0002,unit,entorhinal cortex,EC,3,2,seq13,4,P04
+EC_0003,unit,entorhinal cortex,EC,3,3,seq09,6,P05
+EC_0004,unit,entorhinal cortex,EC,3,4,seq09,6,P05
+EC_0005,unit,entorhinal cortex,EC,3,5,seq09,6,P05
+EC_0006,unit,entorhinal cortex,EC,3,6,seq05,7,P06
+EC_0007,unit,entorhinal cortex,EC,3,7,seq05,7,P06
+EC_0008,unit,entorhinal cortex,EC,3,8,seq05,7,P06
+EC_0009,unit,entorhinal cortex,EC,3,9,seq05,7,P06
+EC_0010,unit,entorhinal cortex,EC,3,10,seq05,7,P06
+EC_0011,unit,entorhinal cortex,EC,3,11,seq05,7,P06
+EC_0012,unit,entorhinal cortex,EC,3,12,seq05,7,P06
+EC_0013,unit,entorhinal cortex,EC,3,13,seq13,4,P04
+EC_0014,unit,entorhinal cortex,EC,3,14,seq05,7,P06
+EC_0015,unit,entorhinal cortex,EC,3,15,seq05,7,P06
+EC_0016,unit,entorhinal cortex,EC,3,16,seq05,7,P06
+EC_0017,unit,entorhinal cortex,EC,3,17,seq05,7,P06
+EC_0018,unit,entorhinal cortex,EC,3,18,seq05,7,P06
+EC_0019,unit,entorhinal cortex,EC,3,19,seq05,7,P06
+EC_0020,unit,entorhinal cortex,EC,3,20,seq05,7,P06
+EC_0021,unit,entorhinal cortex,EC,3,21,seq05,7,P06
+EC_0022,unit,entorhinal cortex,EC,3,22,seq05,7,P06
+EC_0023,unit,entorhinal cortex,EC,3,23,seq05,7,P06
+EC_0024,unit,entorhinal cortex,EC,3,24,seq13,4,P04
+EC_0025,unit,entorhinal cortex,EC,3,25,seq05,7,P06
+EC_0026,unit,entorhinal cortex,EC,3,26,seq05,7,P06
+EC_0027,unit,entorhinal cortex,EC,3,27,seq05,7,P06
+EC_0028,unit,entorhinal cortex,EC,3,28,seq05,7,P06
+EC_0029,unit,entorhinal cortex,EC,3,29,seq05,7,P06
+EC_0030,unit,entorhinal cortex,EC,3,30,seq05,7,P06
+EC_0031,unit,entorhinal cortex,EC,3,31,seq05,7,P06
+EC_0032,unit,entorhinal cortex,EC,3,32,seq05,7,P06
+EC_0033,unit,entorhinal cortex,EC,3,33,seq05,7,P06
+EC_0034,unit,entorhinal cortex,EC,3,34,seq05,7,P06
+EC_0035,unit,entorhinal cortex,EC,3,35,seq13,4,P04
+EC_0036,unit,entorhinal cortex,EC,3,36,seq05,7,P06
+EC_0037,unit,entorhinal cortex,EC,3,37,seq05,7,P06
+EC_0038,unit,entorhinal cortex,EC,3,38,seq05,7,P06
+EC_0039,unit,entorhinal cortex,EC,3,39,seq05,7,P06
+EC_0040,unit,entorhinal cortex,EC,3,40,seq05,7,P06
+EC_0041,unit,entorhinal cortex,EC,3,41,seq05,7,P06
+EC_0042,unit,entorhinal cortex,EC,3,42,seq05,7,P06
+EC_0043,unit,entorhinal cortex,EC,3,43,seq05,7,P06
+EC_0044,unit,entorhinal cortex,EC,3,44,seq05,7,P06
+EC_0045,unit,entorhinal cortex,EC,3,45,seq05,7,P06
+EC_0046,unit,entorhinal cortex,EC,3,46,seq13,4,P04
+EC_0047,unit,entorhinal cortex,EC,3,47,seq05,7,P06
+EC_0048,unit,entorhinal cortex,EC,3,48,seq05,7,P06
+EC_0049,unit,entorhinal cortex,EC,3,49,seq05,7,P06
+EC_0050,unit,entorhinal cortex,EC,3,50,seq05,7,P06
+EC_0051,unit,entorhinal cortex,EC,3,51,seq05,7,P06
+EC_0052,unit,entorhinal cortex,EC,3,52,seq05,7,P06
+EC_0053,unit,entorhinal cortex,EC,3,53,seq05,7,P06
+EC_0054,unit,entorhinal cortex,EC,3,54,seq05,7,P06
+EC_0055,unit,entorhinal cortex,EC,3,55,seq05,7,P06
+EC_0056,unit,entorhinal cortex,EC,3,56,seq05,7,P06
+EC_0057,unit,entorhinal cortex,EC,3,57,seq13,4,P04
+EC_0058,unit,entorhinal cortex,EC,3,58,seq05,7,P06
+EC_0059,unit,entorhinal cortex,EC,3,59,seq05,7,P06
+EC_0060,unit,entorhinal cortex,EC,3,60,seq05,7,P06
+EC_0061,unit,entorhinal cortex,EC,3,61,seq05,7,P06
+EC_0062,unit,entorhinal cortex,EC,3,62,seq05,7,P06
+EC_0063,unit,entorhinal cortex,EC,3,63,seq05,7,P06
+EC_0064,unit,entorhinal cortex,EC,3,64,seq05,7,P06
+EC_0065,unit,entorhinal cortex,EC,3,65,seq05,7,P06
+EC_0066,unit,entorhinal cortex,EC,3,66,seq05,7,P06
+EC_0067,unit,entorhinal cortex,EC,3,67,seq05,7,P06
+EC_0068,unit,entorhinal cortex,EC,3,68,seq13,4,P04
+EC_0069,unit,entorhinal cortex,EC,3,69,seq05,7,P06
+EC_0070,unit,entorhinal cortex,EC,3,70,seq05,7,P06
+EC_0071,unit,entorhinal cortex,EC,3,71,seq05,7,P06
+EC_0072,unit,entorhinal cortex,EC,3,72,seq05,7,P06
+EC_0073,unit,entorhinal cortex,EC,3,73,seq27,8,P07
+EC_0074,unit,entorhinal cortex,EC,3,74,seq27,8,P07
+EC_0075,unit,entorhinal cortex,EC,3,75,seq27,8,P07
+EC_0076,unit,entorhinal cortex,EC,3,76,seq27,8,P07
+EC_0077,unit,entorhinal cortex,EC,3,77,seq27,8,P07
+EC_0078,unit,entorhinal cortex,EC,3,78,seq27,8,P07
+EC_0079,unit,entorhinal cortex,EC,3,79,seq13,4,P04
+EC_0080,unit,entorhinal cortex,EC,3,80,seq27,8,P07
+EC_0081,unit,entorhinal cortex,EC,3,81,seq27,8,P07
+EC_0082,unit,entorhinal cortex,EC,3,82,seq27,8,P07
+EC_0083,unit,entorhinal cortex,EC,3,83,seq27,8,P07
+EC_0084,unit,entorhinal cortex,EC,3,84,seq27,8,P07
+EC_0085,unit,entorhinal cortex,EC,3,85,seq27,8,P07
+EC_0086,unit,entorhinal cortex,EC,3,86,seq27,8,P07
+EC_0087,unit,entorhinal cortex,EC,3,87,seq27,8,P07
+EC_0088,unit,entorhinal cortex,EC,3,88,seq27,8,P07
+EC_0089,unit,entorhinal cortex,EC,3,89,seq27,8,P07
+EC_0090,unit,entorhinal cortex,EC,3,90,seq13,4,P04
+EC_0091,unit,entorhinal cortex,EC,3,91,seq27,8,P07
+EC_0092,unit,entorhinal cortex,EC,3,92,seq27,8,P07
+EC_0093,unit,entorhinal cortex,EC,3,93,seq27,8,P07
+EC_0094,unit,entorhinal cortex,EC,3,94,seq27,8,P07
+EC_0095,unit,entorhinal cortex,EC,3,95,seq27,8,P07
+EC_0096,unit,entorhinal cortex,EC,3,96,seq27,8,P07
+EC_0097,unit,entorhinal cortex,EC,3,97,seq27,8,P07
+EC_0098,unit,entorhinal cortex,EC,3,98,seq27,8,P07
+EC_0099,unit,entorhinal cortex,EC,3,99,seq27,8,P07
+EC_0100,unit,entorhinal cortex,EC,3,100,seq27,8,P07
+EC_0101,unit,entorhinal cortex,EC,3,101,seq13,4,P04
+EC_0102,unit,entorhinal cortex,EC,3,102,seq27,8,P07
+EC_0103,unit,entorhinal cortex,EC,3,103,seq27,8,P07
+EC_0104,unit,entorhinal cortex,EC,3,104,seq27,8,P07
+EC_0105,unit,entorhinal cortex,EC,3,105,seq27,8,P07
+EC_0106,unit,entorhinal cortex,EC,3,106,seq27,8,P07
+EC_0107,unit,entorhinal cortex,EC,3,107,seq27,8,P07
+EC_0108,unit,entorhinal cortex,EC,3,108,seq27,8,P07
+EC_0109,unit,entorhinal cortex,EC,3,109,seq27,8,P07
+EC_0110,unit,entorhinal cortex,EC,3,110,seq27,8,P07
+EC_0111,unit,entorhinal cortex,EC,3,111,seq27,8,P07
+EC_0112,unit,entorhinal cortex,EC,3,112,seq08,1,P01
+EC_0113,unit,entorhinal cortex,EC,3,113,seq13,4,P04
+EC_0114,unit,entorhinal cortex,EC,3,114,seq27,8,P07
+EC_0115,unit,entorhinal cortex,EC,3,115,seq27,8,P07
+EC_0116,unit,entorhinal cortex,EC,3,116,seq27,8,P07
+EC_0117,unit,entorhinal cortex,EC,3,117,seq27,8,P07
+EC_0118,unit,entorhinal cortex,EC,3,118,seq27,8,P07
+EC_0119,unit,entorhinal cortex,EC,3,119,seq27,8,P07
+EC_0120,unit,entorhinal cortex,EC,3,120,seq27,8,P07
+EC_0121,unit,entorhinal cortex,EC,3,121,seq27,8,P07
+EC_0122,unit,entorhinal cortex,EC,3,122,seq27,8,P07
+EC_0123,unit,entorhinal cortex,EC,3,123,seq27,8,P07
+EC_0124,unit,entorhinal cortex,EC,3,124,seq13,4,P04
+EC_0125,unit,entorhinal cortex,EC,3,125,seq27,8,P07
+EC_0126,unit,entorhinal cortex,EC,3,126,seq27,8,P07
+EC_0127,unit,entorhinal cortex,EC,3,127,seq27,8,P07
+EC_0128,unit,entorhinal cortex,EC,3,128,seq27,8,P07
+EC_0129,unit,entorhinal cortex,EC,3,129,seq27,8,P07
+EC_0130,unit,entorhinal cortex,EC,3,130,seq27,8,P07
+EC_0131,unit,entorhinal cortex,EC,3,131,seq11,9,P07
+EC_0132,unit,entorhinal cortex,EC,3,132,seq11,9,P07
+EC_0133,unit,entorhinal cortex,EC,3,133,seq11,9,P07
+EC_0134,unit,entorhinal cortex,EC,3,134,seq11,9,P07
+EC_0135,unit,entorhinal cortex,EC,3,135,seq13,4,P04
+EC_0136,unit,entorhinal cortex,EC,3,136,seq11,9,P07
+EC_0137,unit,entorhinal cortex,EC,3,137,seq11,9,P07
+EC_0138,unit,entorhinal cortex,EC,3,138,seq11,9,P07
+EC_0139,unit,entorhinal cortex,EC,3,139,seq11,9,P07
+EC_0140,unit,entorhinal cortex,EC,3,140,seq11,9,P07
+EC_0141,unit,entorhinal cortex,EC,3,141,seq11,9,P07
+EC_0142,unit,entorhinal cortex,EC,3,142,seq11,9,P07
+EC_0143,unit,entorhinal cortex,EC,3,143,seq11,9,P07
+EC_0144,unit,entorhinal cortex,EC,3,144,seq11,9,P07
+EC_0145,unit,entorhinal cortex,EC,3,145,seq11,9,P07
+EC_0146,unit,entorhinal cortex,EC,3,146,seq13,4,P04
+EC_0147,unit,entorhinal cortex,EC,3,147,seq11,9,P07
+EC_0148,unit,entorhinal cortex,EC,3,148,seq11,9,P07
+EC_0149,unit,entorhinal cortex,EC,3,149,seq11,9,P07
+EC_0150,unit,entorhinal cortex,EC,3,150,seq11,9,P07
+EC_0151,unit,entorhinal cortex,EC,3,151,seq11,9,P07
+EC_0152,unit,entorhinal cortex,EC,3,152,seq11,9,P07
+EC_0153,unit,entorhinal cortex,EC,3,153,seq11,9,P07
+EC_0154,unit,entorhinal cortex,EC,3,154,seq11,9,P07
+EC_0155,unit,entorhinal cortex,EC,3,155,seq11,9,P07
+EC_0156,unit,entorhinal cortex,EC,3,156,seq11,9,P07
+EC_0157,unit,entorhinal cortex,EC,3,157,seq13,4,P04
+EC_0158,unit,entorhinal cortex,EC,3,158,seq11,9,P07
+EC_0159,unit,entorhinal cortex,EC,3,159,seq11,9,P07
+EC_0160,unit,entorhinal cortex,EC,3,160,seq11,9,P07
+EC_0161,unit,entorhinal cortex,EC,3,161,seq11,9,P07
+EC_0162,unit,entorhinal cortex,EC,3,162,seq11,9,P07
+EC_0163,unit,entorhinal cortex,EC,3,163,seq11,9,P07
+EC_0164,unit,entorhinal cortex,EC,3,164,seq11,9,P07
+EC_0165,unit,entorhinal cortex,EC,3,165,seq11,9,P07
+EC_0166,unit,entorhinal cortex,EC,3,166,seq11,9,P07
+EC_0167,unit,entorhinal cortex,EC,3,167,seq11,9,P07
+EC_0168,unit,entorhinal cortex,EC,3,168,seq13,4,P04
+EC_0169,unit,entorhinal cortex,EC,3,169,seq11,9,P07
+EC_0170,unit,entorhinal cortex,EC,3,170,seq11,9,P07
+EC_0171,unit,entorhinal cortex,EC,3,171,seq11,9,P07
+EC_0172,unit,entorhinal cortex,EC,3,172,seq11,9,P07
+EC_0173,unit,entorhinal cortex,EC,3,173,seq17,10,P08
+EC_0174,unit,entorhinal cortex,EC,3,174,seq17,10,P08
+EC_0175,unit,entorhinal cortex,EC,3,175,seq17,10,P08
+EC_0176,unit,entorhinal cortex,EC,3,176,seq17,10,P08
+EC_0177,unit,entorhinal cortex,EC,3,177,seq17,10,P08
+EC_0178,unit,entorhinal cortex,EC,3,178,seq17,10,P08
+EC_0179,unit,entorhinal cortex,EC,3,179,seq13,4,P04
+EC_0180,unit,entorhinal cortex,EC,3,180,seq17,10,P08
+EC_0181,unit,entorhinal cortex,EC,3,181,seq17,10,P08
+EC_0182,unit,entorhinal cortex,EC,3,182,seq17,10,P08
+EC_0183,unit,entorhinal cortex,EC,3,183,seq17,10,P08
+EC_0184,unit,entorhinal cortex,EC,3,184,seq17,10,P08
+EC_0185,unit,entorhinal cortex,EC,3,185,seq17,10,P08
+EC_0186,unit,entorhinal cortex,EC,3,186,seq17,10,P08
+EC_0187,unit,entorhinal cortex,EC,3,187,seq17,10,P08
+EC_0188,unit,entorhinal cortex,EC,3,188,seq17,10,P08
+EC_0189,unit,entorhinal cortex,EC,3,189,seq17,10,P08
+EC_0190,unit,entorhinal cortex,EC,3,190,seq13,4,P04
+EC_0191,unit,entorhinal cortex,EC,3,191,seq17,10,P08
+EC_0192,unit,entorhinal cortex,EC,3,192,seq17,10,P08
+EC_0193,unit,entorhinal cortex,EC,3,193,seq17,10,P08
+EC_0194,unit,entorhinal cortex,EC,3,194,seq17,10,P08
+EC_0195,unit,entorhinal cortex,EC,3,195,seq17,10,P08
+EC_0196,unit,entorhinal cortex,EC,3,196,seq17,10,P08
+EC_0197,unit,entorhinal cortex,EC,3,197,seq17,10,P08
+EC_0198,unit,entorhinal cortex,EC,3,198,seq04,11,P09
+EC_0199,unit,entorhinal cortex,EC,3,199,seq04,11,P09
+EC_0200,unit,entorhinal cortex,EC,3,200,seq04,11,P09
+EC_0201,unit,entorhinal cortex,EC,3,201,seq13,4,P04
+EC_0202,unit,entorhinal cortex,EC,3,202,seq04,11,P09
+EC_0203,unit,entorhinal cortex,EC,3,203,seq04,11,P09
+EC_0204,unit,entorhinal cortex,EC,3,204,seq04,11,P09
+EC_0205,unit,entorhinal cortex,EC,3,205,seq04,11,P09
+EC_0206,unit,entorhinal cortex,EC,3,206,seq04,11,P09
+EC_0207,unit,entorhinal cortex,EC,3,207,seq04,11,P09
+EC_0208,unit,entorhinal cortex,EC,3,208,seq04,11,P09
+EC_0209,unit,entorhinal cortex,EC,3,209,seq04,11,P09
+EC_0210,unit,entorhinal cortex,EC,3,210,seq04,11,P09
+EC_0211,unit,entorhinal cortex,EC,3,211,seq04,11,P09
+EC_0212,unit,entorhinal cortex,EC,3,212,seq13,4,P04
+EC_0213,unit,entorhinal cortex,EC,3,213,seq04,11,P09
+EC_0214,unit,entorhinal cortex,EC,3,214,seq04,11,P09
+EC_0215,unit,entorhinal cortex,EC,3,215,seq04,11,P09
+EC_0216,unit,entorhinal cortex,EC,3,216,seq04,11,P09
+EC_0217,unit,entorhinal cortex,EC,3,217,seq04,11,P09
+EC_0218,unit,entorhinal cortex,EC,3,218,seq04,11,P09
+EC_0219,unit,entorhinal cortex,EC,3,219,seq04,11,P09
+EC_0220,unit,entorhinal cortex,EC,3,220,seq04,11,P09
+EC_0221,unit,entorhinal cortex,EC,3,221,seq04,11,P09
+EC_0222,unit,entorhinal cortex,EC,3,222,seq04,11,P09
+EC_0223,unit,entorhinal cortex,EC,3,223,seq08,1,P01
+EC_0224,unit,entorhinal cortex,EC,3,224,seq13,4,P04
+EC_0225,unit,entorhinal cortex,EC,3,225,seq18,12,P10
+EC_0226,unit,entorhinal cortex,EC,3,226,seq18,12,P10
+EC_0227,unit,entorhinal cortex,EC,3,227,seq18,12,P10
+EC_0228,unit,entorhinal cortex,EC,3,228,seq01,15,P12
+EC_0229,unit,entorhinal cortex,EC,3,229,seq01,15,P12
+EC_0230,unit,entorhinal cortex,EC,3,230,seq01,15,P12
+EC_0231,unit,entorhinal cortex,EC,3,231,seq01,15,P12
+EC_0232,unit,entorhinal cortex,EC,3,232,seq01,15,P12
+EC_0233,unit,entorhinal cortex,EC,3,233,seq01,15,P12
+EC_0234,unit,entorhinal cortex,EC,3,234,seq01,15,P12
+EC_0235,unit,entorhinal cortex,EC,3,235,seq20,5,P05
+EC_0236,unit,entorhinal cortex,EC,3,236,seq01,15,P12
+EC_0237,unit,entorhinal cortex,EC,3,237,seq01,15,P12
+EC_0238,unit,entorhinal cortex,EC,3,238,seq01,15,P12
+EC_0239,unit,entorhinal cortex,EC,3,239,seq01,15,P12
+EC_0240,unit,entorhinal cortex,EC,3,240,seq01,15,P12
+EC_0241,unit,entorhinal cortex,EC,3,241,seq01,15,P12
+EC_0242,unit,entorhinal cortex,EC,3,242,seq01,15,P12
+EC_0243,unit,entorhinal cortex,EC,3,243,seq22,16,P12
+EC_0244,unit,entorhinal cortex,EC,3,244,seq22,16,P12
+EC_0245,unit,entorhinal cortex,EC,3,245,seq22,16,P12
+EC_0246,unit,entorhinal cortex,EC,3,246,seq20,5,P05
+EC_0247,unit,entorhinal cortex,EC,3,247,seq22,16,P12
+EC_0248,unit,entorhinal cortex,EC,3,248,seq22,16,P12
+EC_0249,unit,entorhinal cortex,EC,3,249,seq22,16,P12
+EC_0250,unit,entorhinal cortex,EC,3,250,seq22,16,P12
+EC_0251,unit,entorhinal cortex,EC,3,251,seq22,16,P12
+EC_0252,unit,entorhinal cortex,EC,3,252,seq22,16,P12
+EC_0253,unit,entorhinal cortex,EC,3,253,seq22,16,P12
+EC_0254,unit,entorhinal cortex,EC,3,254,seq22,16,P12
+EC_0255,unit,entorhinal cortex,EC,3,255,seq22,16,P12
+EC_0256,unit,entorhinal cortex,EC,3,256,seq22,16,P12
+EC_0257,unit,entorhinal cortex,EC,3,257,seq20,5,P05
+EC_0258,unit,entorhinal cortex,EC,3,258,seq22,16,P12
+EC_0259,unit,entorhinal cortex,EC,3,259,seq06,17,P13
+EC_0260,unit,entorhinal cortex,EC,3,260,seq06,17,P13
+EC_0261,unit,entorhinal cortex,EC,3,261,seq06,17,P13
+EC_0262,unit,entorhinal cortex,EC,3,262,seq06,17,P13
+EC_0263,unit,entorhinal cortex,EC,3,263,seq06,17,P13
+EC_0264,unit,entorhinal cortex,EC,3,264,seq06,17,P13
+EC_0265,unit,entorhinal cortex,EC,3,265,seq06,17,P13
+EC_0266,unit,entorhinal cortex,EC,3,266,seq06,17,P13
+EC_0267,unit,entorhinal cortex,EC,3,267,seq06,17,P13
+EC_0268,unit,entorhinal cortex,EC,3,268,seq20,5,P05
+EC_0269,unit,entorhinal cortex,EC,3,269,seq06,17,P13
+EC_0270,unit,entorhinal cortex,EC,3,270,seq06,17,P13
+EC_0271,unit,entorhinal cortex,EC,3,271,seq12,18,P13
+EC_0272,unit,entorhinal cortex,EC,3,272,seq12,18,P13
+EC_0273,unit,entorhinal cortex,EC,3,273,seq12,18,P13
+EC_0274,unit,entorhinal cortex,EC,3,274,seq12,18,P13
+EC_0275,unit,entorhinal cortex,EC,3,275,seq12,18,P13
+EC_0276,unit,entorhinal cortex,EC,3,276,seq12,18,P13
+EC_0277,unit,entorhinal cortex,EC,3,277,seq12,18,P13
+EC_0278,unit,entorhinal cortex,EC,3,278,seq12,18,P13
+EC_0279,unit,entorhinal cortex,EC,3,279,seq20,5,P05
+EC_0280,unit,entorhinal cortex,EC,3,280,seq12,18,P13
+EC_0281,unit,entorhinal cortex,EC,3,281,seq12,18,P13
+EC_0282,unit,entorhinal cortex,EC,3,282,seq12,18,P13
+EC_0283,unit,entorhinal cortex,EC,3,283,seq12,18,P13
+EC_0284,unit,entorhinal cortex,EC,3,284,seq12,18,P13
+EC_0285,unit,entorhinal cortex,EC,3,285,seq12,18,P13
+EC_0286,unit,entorhinal cortex,EC,3,286,seq03,19,P13
+EC_0287,unit,entorhinal cortex,EC,3,287,seq03,19,P13
+EC_0288,unit,entorhinal cortex,EC,3,288,seq03,19,P13
+EC_0289,unit,entorhinal cortex,EC,3,289,seq03,19,P13
+EC_0290,unit,entorhinal cortex,EC,3,290,seq20,5,P05
+EC_0291,unit,entorhinal cortex,EC,3,291,seq03,19,P13
+EC_0292,unit,entorhinal cortex,EC,3,292,seq03,19,P13
+EC_0293,unit,entorhinal cortex,EC,3,293,seq03,19,P13
+EC_0294,unit,entorhinal cortex,EC,3,294,seq03,19,P13
+EC_0295,unit,entorhinal cortex,EC,3,295,seq03,19,P13
+EC_0296,unit,entorhinal cortex,EC,3,296,seq03,19,P13
+EC_0297,unit,entorhinal cortex,EC,3,297,seq03,19,P13
+EC_0298,unit,entorhinal cortex,EC,3,298,seq03,19,P13
+EC_0299,unit,entorhinal cortex,EC,3,299,seq03,19,P13
+EC_0300,unit,entorhinal cortex,EC,3,300,seq03,19,P13
+EC_0301,unit,entorhinal cortex,EC,3,301,seq20,5,P05
+EC_0302,unit,entorhinal cortex,EC,3,302,seq03,19,P13
+EC_0303,unit,entorhinal cortex,EC,3,303,seq03,19,P13
+EC_0304,unit,entorhinal cortex,EC,3,304,seq03,19,P13
+EC_0305,unit,entorhinal cortex,EC,3,305,seq03,19,P13
+EC_0306,unit,entorhinal cortex,EC,3,306,seq03,19,P13
+EC_0307,unit,entorhinal cortex,EC,3,307,seq03,19,P13
+EC_0308,unit,entorhinal cortex,EC,3,308,seq03,19,P13
+EC_0309,unit,entorhinal cortex,EC,3,309,seq03,19,P13
+EC_0310,unit,entorhinal cortex,EC,3,310,seq03,19,P13
+EC_0311,unit,entorhinal cortex,EC,3,311,seq03,19,P13
+EC_0312,unit,entorhinal cortex,EC,3,312,seq20,5,P05
+EC_0313,unit,entorhinal cortex,EC,3,313,seq03,19,P13
+EC_0314,unit,entorhinal cortex,EC,3,314,seq03,19,P13
+EC_0315,unit,entorhinal cortex,EC,3,315,seq03,19,P13
+EC_0316,unit,entorhinal cortex,EC,3,316,seq03,19,P13
+EC_0317,unit,entorhinal cortex,EC,3,317,seq03,19,P13
+EC_0318,unit,entorhinal cortex,EC,3,318,seq03,19,P13
+EC_0319,unit,entorhinal cortex,EC,3,319,seq03,19,P13
+EC_0320,unit,entorhinal cortex,EC,3,320,seq03,19,P13
+EC_0321,unit,entorhinal cortex,EC,3,321,seq03,19,P13
+EC_0322,unit,entorhinal cortex,EC,3,322,seq03,19,P13
+EC_0323,unit,entorhinal cortex,EC,3,323,seq20,5,P05
+EC_0324,unit,entorhinal cortex,EC,3,324,seq03,19,P13
+EC_0325,unit,entorhinal cortex,EC,3,325,seq03,19,P13
+EC_0326,unit,entorhinal cortex,EC,3,326,seq03,19,P13
+EC_0327,unit,entorhinal cortex,EC,3,327,seq02,20,P14
+EC_0328,unit,entorhinal cortex,EC,3,328,seq02,20,P14
+EC_0329,unit,entorhinal cortex,EC,3,329,seq02,20,P14
+EC_0330,unit,entorhinal cortex,EC,3,330,seq07,21,P14
+EC_0331,unit,entorhinal cortex,EC,3,331,seq15,22,P15
+EC_0332,unit,entorhinal cortex,EC,3,332,seq15,22,P15
+EC_0333,unit,entorhinal cortex,EC,3,333,seq15,22,P15
+EC_0334,unit,entorhinal cortex,EC,3,334,seq10,3,P03
+EC_0335,unit,entorhinal cortex,EC,3,335,seq20,5,P05
+EC_0336,unit,entorhinal cortex,EC,3,336,seq15,22,P15
+EC_0337,unit,entorhinal cortex,EC,3,337,seq15,22,P15
+EC_0338,unit,entorhinal cortex,EC,3,338,seq15,22,P15
+EC_0339,unit,entorhinal cortex,EC,3,339,seq15,22,P15
+EC_0340,unit,entorhinal cortex,EC,3,340,seq15,22,P15
+EC_0341,unit,entorhinal cortex,EC,3,341,seq15,22,P15
+EC_0342,unit,entorhinal cortex,EC,3,342,seq15,22,P15
+EC_0343,unit,entorhinal cortex,EC,3,343,seq15,22,P15
+EC_0344,unit,entorhinal cortex,EC,3,344,seq15,22,P15
+EC_0345,unit,entorhinal cortex,EC,3,345,seq15,22,P15
+EC_0346,unit,entorhinal cortex,EC,3,346,seq20,5,P05
+EC_0347,unit,entorhinal cortex,EC,3,347,seq15,22,P15
+EC_0348,unit,entorhinal cortex,EC,3,348,seq15,22,P15
+EC_0349,unit,entorhinal cortex,EC,3,349,seq15,22,P15
+EC_0350,unit,entorhinal cortex,EC,3,350,seq15,22,P15
+EC_0351,unit,entorhinal cortex,EC,3,351,seq15,22,P15
+EC_0352,unit,entorhinal cortex,EC,3,352,seq15,22,P15
+EC_0353,unit,entorhinal cortex,EC,3,353,seq15,22,P15
+EC_0354,unit,entorhinal cortex,EC,3,354,seq15,22,P15
+EC_0355,unit,entorhinal cortex,EC,3,355,seq15,22,P15
+EC_0356,unit,entorhinal cortex,EC,3,356,seq15,22,P15
+EC_0357,unit,entorhinal cortex,EC,3,357,seq20,5,P05
+EC_0358,unit,entorhinal cortex,EC,3,358,seq15,22,P15
+EC_0359,unit,entorhinal cortex,EC,3,359,seq15,22,P15
+EC_0360,unit,entorhinal cortex,EC,3,360,seq15,22,P15
+EC_0361,unit,entorhinal cortex,EC,3,361,seq15,22,P15
+EC_0362,unit,entorhinal cortex,EC,3,362,seq21,25,P16
+EC_0363,unit,entorhinal cortex,EC,3,363,seq21,25,P16
+EC_0364,unit,entorhinal cortex,EC,3,364,seq21,25,P16
+EC_0365,unit,entorhinal cortex,EC,3,365,seq21,25,P16
+EC_0366,unit,entorhinal cortex,EC,3,366,seq21,25,P16
+EC_0367,unit,entorhinal cortex,EC,3,367,seq21,25,P16
+EC_0368,unit,entorhinal cortex,EC,3,368,seq20,5,P05
+EC_0369,unit,entorhinal cortex,EC,3,369,seq21,25,P16
+EC_0370,unit,entorhinal cortex,EC,3,370,seq21,25,P16
+EC_0371,unit,entorhinal cortex,EC,3,371,seq14,26,P17
+EC_0372,unit,entorhinal cortex,EC,3,372,seq14,26,P17
+EC_0373,unit,entorhinal cortex,EC,3,373,seq14,26,P17
+EC_0374,unit,entorhinal cortex,EC,3,374,seq14,26,P17
+EC_0375,unit,entorhinal cortex,EC,3,375,seq14,26,P17
+EC_0376,unit,entorhinal cortex,EC,3,376,seq14,26,P17
+EC_0377,unit,entorhinal cortex,EC,3,377,seq14,26,P17
+EC_0378,unit,entorhinal cortex,EC,3,378,seq14,26,P17
+EC_0379,unit,entorhinal cortex,EC,3,379,seq20,5,P05
+EC_0380,unit,entorhinal cortex,EC,3,380,seq25,27,P17
+EC_0381,unit,entorhinal cortex,EC,3,381,seq25,27,P17
+EC_0382,unit,entorhinal cortex,EC,3,382,seq25,27,P17
+EC_0383,unit,entorhinal cortex,EC,3,383,seq25,27,P17
+EC_0384,unit,entorhinal cortex,EC,3,384,seq25,27,P17
+EC_0385,unit,entorhinal cortex,EC,3,385,seq25,27,P17
+EC_0386,unit,entorhinal cortex,EC,3,386,seq25,27,P17
+EC_0387,unit,entorhinal cortex,EC,3,387,seq25,27,P17
+EC_0388,unit,entorhinal cortex,EC,3,388,seq25,27,P17
+EC_0389,unit,entorhinal cortex,EC,3,389,seq25,27,P17
+EC_0390,unit,entorhinal cortex,EC,3,390,seq20,5,P05
+EC_0391,unit,entorhinal cortex,EC,3,391,seq25,27,P17
+EC_0392,unit,entorhinal cortex,EC,3,392,seq25,27,P17
+EC_0393,unit,entorhinal cortex,EC,3,393,seq25,27,P17
+EC_0394,unit,entorhinal cortex,EC,3,394,seq25,27,P17
+EC_0395,unit,entorhinal cortex,EC,3,395,seq25,27,P17
+EC_0396,unit,entorhinal cortex,EC,3,396,seq25,27,P17
+EC_0397,unit,entorhinal cortex,EC,3,397,seq25,27,P17
+EC_0398,unit,entorhinal cortex,EC,3,398,seq25,27,P17
+EC_0399,unit,entorhinal cortex,EC,3,399,seq25,27,P17
+EC_0400,unit,entorhinal cortex,EC,3,400,seq25,27,P17
+EC_0401,unit,entorhinal cortex,EC,3,401,seq20,5,P05
+EC_0402,unit,entorhinal cortex,EC,3,402,seq25,27,P17
+EC_0403,unit,entorhinal cortex,EC,3,403,seq25,27,P17
+EC_0404,unit,entorhinal cortex,EC,3,404,seq25,27,P17
+EC_0405,unit,entorhinal cortex,EC,3,405,seq25,27,P17
+EC_0406,unit,entorhinal cortex,EC,3,406,seq25,27,P17
+EC_0407,unit,entorhinal cortex,EC,3,407,seq20,5,P05
+EC_0408,unit,entorhinal cortex,EC,3,408,seq20,5,P05
+EC_0409,unit,entorhinal cortex,EC,3,409,seq20,5,P05
+EC_0410,unit,entorhinal cortex,EC,3,410,seq10,3,P03
+EC_0411,unit,entorhinal cortex,EC,3,411,seq20,5,P05
+EC_0412,unit,entorhinal cortex,EC,3,412,seq20,5,P05
+EC_0413,unit,entorhinal cortex,EC,3,413,seq20,5,P05
+EC_0414,unit,entorhinal cortex,EC,3,414,seq20,5,P05
+EC_0415,unit,entorhinal cortex,EC,3,415,seq20,5,P05
+EC_0416,unit,entorhinal cortex,EC,3,416,seq20,5,P05
+EC_0417,unit,entorhinal cortex,EC,3,417,seq20,5,P05
+EC_0418,unit,entorhinal cortex,EC,3,418,seq20,5,P05
+EC_0419,unit,entorhinal cortex,EC,3,419,seq20,5,P05
+EC_0420,unit,entorhinal cortex,EC,3,420,seq20,5,P05
+EC_0421,unit,entorhinal cortex,EC,3,421,seq10,3,P03
+EC_0422,unit,entorhinal cortex,EC,3,422,seq20,5,P05
+EC_0423,unit,entorhinal cortex,EC,3,423,seq20,5,P05
+EC_0424,unit,entorhinal cortex,EC,3,424,seq20,5,P05
+EC_0425,unit,entorhinal cortex,EC,3,425,seq20,5,P05
+EC_0426,unit,entorhinal cortex,EC,3,426,seq20,5,P05
+EC_0427,unit,entorhinal cortex,EC,3,427,seq20,5,P05
+EC_0428,unit,entorhinal cortex,EC,3,428,seq20,5,P05
+EC_0429,unit,entorhinal cortex,EC,3,429,seq20,5,P05
+EC_0430,unit,entorhinal cortex,EC,3,430,seq20,5,P05
+EC_0431,unit,entorhinal cortex,EC,3,431,seq20,5,P05
+EC_0432,unit,entorhinal cortex,EC,3,432,seq10,3,P03
+EC_0433,unit,entorhinal cortex,EC,3,433,seq20,5,P05
+EC_0434,unit,entorhinal cortex,EC,3,434,seq20,5,P05
+EC_0435,unit,entorhinal cortex,EC,3,435,seq20,5,P05
+EC_0436,unit,entorhinal cortex,EC,3,436,seq09,6,P05
+EC_0437,unit,entorhinal cortex,EC,3,437,seq09,6,P05
+EC_0438,unit,entorhinal cortex,EC,3,438,seq09,6,P05
+EC_0439,unit,entorhinal cortex,EC,3,439,seq09,6,P05
+EC_0440,unit,entorhinal cortex,EC,3,440,seq09,6,P05
+EC_0441,unit,entorhinal cortex,EC,3,441,seq09,6,P05
+EC_0442,unit,entorhinal cortex,EC,3,442,seq09,6,P05
+EC_0443,unit,entorhinal cortex,EC,3,443,seq10,3,P03
+EC_0444,unit,entorhinal cortex,EC,3,444,seq09,6,P05
+EC_0445,unit,entorhinal cortex,EC,3,445,seq09,6,P05
+EC_0446,unit,entorhinal cortex,EC,3,446,seq09,6,P05
+EC_0447,unit,entorhinal cortex,EC,3,447,seq09,6,P05
+EC_0448,unit,entorhinal cortex,EC,3,448,seq09,6,P05
+EC_0449,unit,entorhinal cortex,EC,3,449,seq09,6,P05
+EC_0450,unit,entorhinal cortex,EC,3,450,seq09,6,P05
+EC_0451,unit,entorhinal cortex,EC,3,451,seq09,6,P05
+EC_0452,unit,entorhinal cortex,EC,3,452,seq09,6,P05
+EC_0453,unit,entorhinal cortex,EC,3,453,seq09,6,P05
+EC_0454,unit,entorhinal cortex,EC,3,454,seq10,3,P03
+EC_0455,unit,entorhinal cortex,EC,3,455,seq09,6,P05
+EC_0456,unit,entorhinal cortex,EC,3,456,seq09,6,P05
+EC_0457,unit,entorhinal cortex,EC,3,457,seq09,6,P05
+EC_0458,unit,entorhinal cortex,EC,3,458,seq09,6,P05
+EC_0459,unit,entorhinal cortex,EC,3,459,seq09,6,P05
+EC_0460,unit,entorhinal cortex,EC,3,460,seq09,6,P05
+EC_0461,unit,entorhinal cortex,EC,3,461,seq09,6,P05
+EC_0462,unit,entorhinal cortex,EC,3,462,seq09,6,P05
+EC_0463,unit,entorhinal cortex,EC,3,463,seq09,6,P05
+EC_0464,unit,entorhinal cortex,EC,3,464,seq09,6,P05
+Hp_0001,unit,hippocampus,Hp,4,1,seq08,1,P01
+Hp_0002,unit,hippocampus,Hp,4,2,seq08,1,P01
+Hp_0003,unit,hippocampus,Hp,4,3,seq13,4,P04
+Hp_0004,unit,hippocampus,Hp,4,4,seq13,4,P04
+Hp_0005,unit,hippocampus,Hp,4,5,seq13,4,P04
+Hp_0006,unit,hippocampus,Hp,4,6,seq13,4,P04
+Hp_0007,unit,hippocampus,Hp,4,7,seq13,4,P04
+Hp_0008,unit,hippocampus,Hp,4,8,seq13,4,P04
+Hp_0009,unit,hippocampus,Hp,4,9,seq13,4,P04
+Hp_0010,unit,hippocampus,Hp,4,10,seq13,4,P04
+Hp_0011,unit,hippocampus,Hp,4,11,seq13,4,P04
+Hp_0012,unit,hippocampus,Hp,4,12,seq20,5,P05
+Hp_0013,unit,hippocampus,Hp,4,13,seq08,1,P01
+Hp_0014,unit,hippocampus,Hp,4,14,seq20,5,P05
+Hp_0015,unit,hippocampus,Hp,4,15,seq20,5,P05
+Hp_0016,unit,hippocampus,Hp,4,16,seq20,5,P05
+Hp_0017,unit,hippocampus,Hp,4,17,seq20,5,P05
+Hp_0018,unit,hippocampus,Hp,4,18,seq20,5,P05
+Hp_0019,unit,hippocampus,Hp,4,19,seq20,5,P05
+Hp_0020,unit,hippocampus,Hp,4,20,seq20,5,P05
+Hp_0021,unit,hippocampus,Hp,4,21,seq20,5,P05
+Hp_0022,unit,hippocampus,Hp,4,22,seq20,5,P05
+Hp_0023,unit,hippocampus,Hp,4,23,seq20,5,P05
+Hp_0024,unit,hippocampus,Hp,4,24,seq08,1,P01
+Hp_0025,unit,hippocampus,Hp,4,25,seq20,5,P05
+Hp_0026,unit,hippocampus,Hp,4,26,seq20,5,P05
+Hp_0027,unit,hippocampus,Hp,4,27,seq20,5,P05
+Hp_0028,unit,hippocampus,Hp,4,28,seq20,5,P05
+Hp_0029,unit,hippocampus,Hp,4,29,seq20,5,P05
+Hp_0030,unit,hippocampus,Hp,4,30,seq20,5,P05
+Hp_0031,unit,hippocampus,Hp,4,31,seq20,5,P05
+Hp_0032,unit,hippocampus,Hp,4,32,seq20,5,P05
+Hp_0033,unit,hippocampus,Hp,4,33,seq20,5,P05
+Hp_0034,unit,hippocampus,Hp,4,34,seq20,5,P05
+Hp_0035,unit,hippocampus,Hp,4,35,seq08,1,P01
+Hp_0036,unit,hippocampus,Hp,4,36,seq20,5,P05
+Hp_0037,unit,hippocampus,Hp,4,37,seq20,5,P05
+Hp_0038,unit,hippocampus,Hp,4,38,seq20,5,P05
+Hp_0039,unit,hippocampus,Hp,4,39,seq20,5,P05
+Hp_0040,unit,hippocampus,Hp,4,40,seq20,5,P05
+Hp_0041,unit,hippocampus,Hp,4,41,seq20,5,P05
+Hp_0042,unit,hippocampus,Hp,4,42,seq20,5,P05
+Hp_0043,unit,hippocampus,Hp,4,43,seq20,5,P05
+Hp_0044,unit,hippocampus,Hp,4,44,seq20,5,P05
+Hp_0045,unit,hippocampus,Hp,4,45,seq20,5,P05
+Hp_0046,unit,hippocampus,Hp,4,46,seq08,1,P01
+Hp_0047,unit,hippocampus,Hp,4,47,seq20,5,P05
+Hp_0048,unit,hippocampus,Hp,4,48,seq20,5,P05
+Hp_0049,unit,hippocampus,Hp,4,49,seq20,5,P05
+Hp_0050,unit,hippocampus,Hp,4,50,seq20,5,P05
+Hp_0051,unit,hippocampus,Hp,4,51,seq20,5,P05
+Hp_0052,unit,hippocampus,Hp,4,52,seq20,5,P05
+Hp_0053,unit,hippocampus,Hp,4,53,seq20,5,P05
+Hp_0054,unit,hippocampus,Hp,4,54,seq09,6,P05
+Hp_0055,unit,hippocampus,Hp,4,55,seq09,6,P05
+Hp_0056,unit,hippocampus,Hp,4,56,seq09,6,P05
+Hp_0057,unit,hippocampus,Hp,4,57,seq08,1,P01
+Hp_0058,unit,hippocampus,Hp,4,58,seq09,6,P05
+Hp_0059,unit,hippocampus,Hp,4,59,seq09,6,P05
+Hp_0060,unit,hippocampus,Hp,4,60,seq09,6,P05
+Hp_0061,unit,hippocampus,Hp,4,61,seq09,6,P05
+Hp_0062,unit,hippocampus,Hp,4,62,seq05,7,P06
+Hp_0063,unit,hippocampus,Hp,4,63,seq05,7,P06
+Hp_0064,unit,hippocampus,Hp,4,64,seq05,7,P06
+Hp_0065,unit,hippocampus,Hp,4,65,seq05,7,P06
+Hp_0066,unit,hippocampus,Hp,4,66,seq05,7,P06
+Hp_0067,unit,hippocampus,Hp,4,67,seq05,7,P06
+Hp_0068,unit,hippocampus,Hp,4,68,seq08,1,P01
+Hp_0069,unit,hippocampus,Hp,4,69,seq05,7,P06
+Hp_0070,unit,hippocampus,Hp,4,70,seq05,7,P06
+Hp_0071,unit,hippocampus,Hp,4,71,seq05,7,P06
+Hp_0072,unit,hippocampus,Hp,4,72,seq05,7,P06
+Hp_0073,unit,hippocampus,Hp,4,73,seq05,7,P06
+Hp_0074,unit,hippocampus,Hp,4,74,seq05,7,P06
+Hp_0075,unit,hippocampus,Hp,4,75,seq27,8,P07
+Hp_0076,unit,hippocampus,Hp,4,76,seq27,8,P07
+Hp_0077,unit,hippocampus,Hp,4,77,seq27,8,P07
+Hp_0078,unit,hippocampus,Hp,4,78,seq27,8,P07
+Hp_0079,unit,hippocampus,Hp,4,79,seq08,1,P01
+Hp_0080,unit,hippocampus,Hp,4,80,seq27,8,P07
+Hp_0081,unit,hippocampus,Hp,4,81,seq27,8,P07
+Hp_0082,unit,hippocampus,Hp,4,82,seq27,8,P07
+Hp_0083,unit,hippocampus,Hp,4,83,seq27,8,P07
+Hp_0084,unit,hippocampus,Hp,4,84,seq27,8,P07
+Hp_0085,unit,hippocampus,Hp,4,85,seq27,8,P07
+Hp_0086,unit,hippocampus,Hp,4,86,seq27,8,P07
+Hp_0087,unit,hippocampus,Hp,4,87,seq27,8,P07
+Hp_0088,unit,hippocampus,Hp,4,88,seq27,8,P07
+Hp_0089,unit,hippocampus,Hp,4,89,seq27,8,P07
+Hp_0090,unit,hippocampus,Hp,4,90,seq08,1,P01
+Hp_0091,unit,hippocampus,Hp,4,91,seq27,8,P07
+Hp_0092,unit,hippocampus,Hp,4,92,seq27,8,P07
+Hp_0093,unit,hippocampus,Hp,4,93,seq27,8,P07
+Hp_0094,unit,hippocampus,Hp,4,94,seq27,8,P07
+Hp_0095,unit,hippocampus,Hp,4,95,seq27,8,P07
+Hp_0096,unit,hippocampus,Hp,4,96,seq27,8,P07
+Hp_0097,unit,hippocampus,Hp,4,97,seq27,8,P07
+Hp_0098,unit,hippocampus,Hp,4,98,seq27,8,P07
+Hp_0099,unit,hippocampus,Hp,4,99,seq27,8,P07
+Hp_0100,unit,hippocampus,Hp,4,100,seq27,8,P07
+Hp_0101,unit,hippocampus,Hp,4,101,seq08,1,P01
+Hp_0102,unit,hippocampus,Hp,4,102,seq27,8,P07
+Hp_0103,unit,hippocampus,Hp,4,103,seq27,8,P07
+Hp_0104,unit,hippocampus,Hp,4,104,seq27,8,P07
+Hp_0105,unit,hippocampus,Hp,4,105,seq27,8,P07
+Hp_0106,unit,hippocampus,Hp,4,106,seq27,8,P07
+Hp_0107,unit,hippocampus,Hp,4,107,seq27,8,P07
+Hp_0108,unit,hippocampus,Hp,4,108,seq27,8,P07
+Hp_0109,unit,hippocampus,Hp,4,109,seq11,9,P07
+Hp_0110,unit,hippocampus,Hp,4,110,seq11,9,P07
+Hp_0111,unit,hippocampus,Hp,4,111,seq11,9,P07
+Hp_0112,unit,hippocampus,Hp,4,112,seq08,1,P01
+Hp_0113,unit,hippocampus,Hp,4,113,seq08,1,P01
+Hp_0114,unit,hippocampus,Hp,4,114,seq11,9,P07
+Hp_0115,unit,hippocampus,Hp,4,115,seq11,9,P07
+Hp_0116,unit,hippocampus,Hp,4,116,seq11,9,P07
+Hp_0117,unit,hippocampus,Hp,4,117,seq11,9,P07
+Hp_0118,unit,hippocampus,Hp,4,118,seq11,9,P07
+Hp_0119,unit,hippocampus,Hp,4,119,seq11,9,P07
+Hp_0120,unit,hippocampus,Hp,4,120,seq11,9,P07
+Hp_0121,unit,hippocampus,Hp,4,121,seq11,9,P07
+Hp_0122,unit,hippocampus,Hp,4,122,seq11,9,P07
+Hp_0123,unit,hippocampus,Hp,4,123,seq11,9,P07
+Hp_0124,unit,hippocampus,Hp,4,124,seq08,1,P01
+Hp_0125,unit,hippocampus,Hp,4,125,seq11,9,P07
+Hp_0126,unit,hippocampus,Hp,4,126,seq11,9,P07
+Hp_0127,unit,hippocampus,Hp,4,127,seq11,9,P07
+Hp_0128,unit,hippocampus,Hp,4,128,seq11,9,P07
+Hp_0129,unit,hippocampus,Hp,4,129,seq11,9,P07
+Hp_0130,unit,hippocampus,Hp,4,130,seq11,9,P07
+Hp_0131,unit,hippocampus,Hp,4,131,seq11,9,P07
+Hp_0132,unit,hippocampus,Hp,4,132,seq11,9,P07
+Hp_0133,unit,hippocampus,Hp,4,133,seq11,9,P07
+Hp_0134,unit,hippocampus,Hp,4,134,seq11,9,P07
+Hp_0135,unit,hippocampus,Hp,4,135,seq08,1,P01
+Hp_0136,unit,hippocampus,Hp,4,136,seq17,10,P08
+Hp_0137,unit,hippocampus,Hp,4,137,seq17,10,P08
+Hp_0138,unit,hippocampus,Hp,4,138,seq17,10,P08
+Hp_0139,unit,hippocampus,Hp,4,139,seq17,10,P08
+Hp_0140,unit,hippocampus,Hp,4,140,seq17,10,P08
+Hp_0141,unit,hippocampus,Hp,4,141,seq17,10,P08
+Hp_0142,unit,hippocampus,Hp,4,142,seq17,10,P08
+Hp_0143,unit,hippocampus,Hp,4,143,seq17,10,P08
+Hp_0144,unit,hippocampus,Hp,4,144,seq17,10,P08
+Hp_0145,unit,hippocampus,Hp,4,145,seq17,10,P08
+Hp_0146,unit,hippocampus,Hp,4,146,seq08,1,P01
+Hp_0147,unit,hippocampus,Hp,4,147,seq17,10,P08
+Hp_0148,unit,hippocampus,Hp,4,148,seq17,10,P08
+Hp_0149,unit,hippocampus,Hp,4,149,seq17,10,P08
+Hp_0150,unit,hippocampus,Hp,4,150,seq17,10,P08
+Hp_0151,unit,hippocampus,Hp,4,151,seq17,10,P08
+Hp_0152,unit,hippocampus,Hp,4,152,seq17,10,P08
+Hp_0153,unit,hippocampus,Hp,4,153,seq17,10,P08
+Hp_0154,unit,hippocampus,Hp,4,154,seq17,10,P08
+Hp_0155,unit,hippocampus,Hp,4,155,seq17,10,P08
+Hp_0156,unit,hippocampus,Hp,4,156,seq17,10,P08
+Hp_0157,unit,hippocampus,Hp,4,157,seq08,1,P01
+Hp_0158,unit,hippocampus,Hp,4,158,seq17,10,P08
+Hp_0159,unit,hippocampus,Hp,4,159,seq17,10,P08
+Hp_0160,unit,hippocampus,Hp,4,160,seq17,10,P08
+Hp_0161,unit,hippocampus,Hp,4,161,seq17,10,P08
+Hp_0162,unit,hippocampus,Hp,4,162,seq17,10,P08
+Hp_0163,unit,hippocampus,Hp,4,163,seq17,10,P08
+Hp_0164,unit,hippocampus,Hp,4,164,seq17,10,P08
+Hp_0165,unit,hippocampus,Hp,4,165,seq17,10,P08
+Hp_0166,unit,hippocampus,Hp,4,166,seq17,10,P08
+Hp_0167,unit,hippocampus,Hp,4,167,seq17,10,P08
+Hp_0168,unit,hippocampus,Hp,4,168,seq26,2,P02
+Hp_0169,unit,hippocampus,Hp,4,169,seq17,10,P08
+Hp_0170,unit,hippocampus,Hp,4,170,seq17,10,P08
+Hp_0171,unit,hippocampus,Hp,4,171,seq17,10,P08
+Hp_0172,unit,hippocampus,Hp,4,172,seq17,10,P08
+Hp_0173,unit,hippocampus,Hp,4,173,seq17,10,P08
+Hp_0174,unit,hippocampus,Hp,4,174,seq17,10,P08
+Hp_0175,unit,hippocampus,Hp,4,175,seq17,10,P08
+Hp_0176,unit,hippocampus,Hp,4,176,seq17,10,P08
+Hp_0177,unit,hippocampus,Hp,4,177,seq04,11,P09
+Hp_0178,unit,hippocampus,Hp,4,178,seq04,11,P09
+Hp_0179,unit,hippocampus,Hp,4,179,seq26,2,P02
+Hp_0180,unit,hippocampus,Hp,4,180,seq04,11,P09
+Hp_0181,unit,hippocampus,Hp,4,181,seq04,11,P09
+Hp_0182,unit,hippocampus,Hp,4,182,seq04,11,P09
+Hp_0183,unit,hippocampus,Hp,4,183,seq04,11,P09
+Hp_0184,unit,hippocampus,Hp,4,184,seq04,11,P09
+Hp_0185,unit,hippocampus,Hp,4,185,seq04,11,P09
+Hp_0186,unit,hippocampus,Hp,4,186,seq04,11,P09
+Hp_0187,unit,hippocampus,Hp,4,187,seq04,11,P09
+Hp_0188,unit,hippocampus,Hp,4,188,seq18,12,P10
+Hp_0189,unit,hippocampus,Hp,4,189,seq18,12,P10
+Hp_0190,unit,hippocampus,Hp,4,190,seq26,2,P02
+Hp_0191,unit,hippocampus,Hp,4,191,seq18,12,P10
+Hp_0192,unit,hippocampus,Hp,4,192,seq18,12,P10
+Hp_0193,unit,hippocampus,Hp,4,193,seq18,12,P10
+Hp_0194,unit,hippocampus,Hp,4,194,seq18,12,P10
+Hp_0195,unit,hippocampus,Hp,4,195,seq18,12,P10
+Hp_0196,unit,hippocampus,Hp,4,196,seq18,12,P10
+Hp_0197,unit,hippocampus,Hp,4,197,seq18,12,P10
+Hp_0198,unit,hippocampus,Hp,4,198,seq18,12,P10
+Hp_0199,unit,hippocampus,Hp,4,199,seq18,12,P10
+Hp_0200,unit,hippocampus,Hp,4,200,seq18,12,P10
+Hp_0201,unit,hippocampus,Hp,4,201,seq26,2,P02
+Hp_0202,unit,hippocampus,Hp,4,202,seq18,12,P10
+Hp_0203,unit,hippocampus,Hp,4,203,seq18,12,P10
+Hp_0204,unit,hippocampus,Hp,4,204,seq18,12,P10
+Hp_0205,unit,hippocampus,Hp,4,205,seq18,12,P10
+Hp_0206,unit,hippocampus,Hp,4,206,seq18,12,P10
+Hp_0207,unit,hippocampus,Hp,4,207,seq18,12,P10
+Hp_0208,unit,hippocampus,Hp,4,208,seq18,12,P10
+Hp_0209,unit,hippocampus,Hp,4,209,seq18,12,P10
+Hp_0210,unit,hippocampus,Hp,4,210,seq19,13,P10
+Hp_0211,unit,hippocampus,Hp,4,211,seq19,13,P10
+Hp_0212,unit,hippocampus,Hp,4,212,seq26,2,P02
+Hp_0213,unit,hippocampus,Hp,4,213,seq19,13,P10
+Hp_0214,unit,hippocampus,Hp,4,214,seq19,13,P10
+Hp_0215,unit,hippocampus,Hp,4,215,seq19,13,P10
+Hp_0216,unit,hippocampus,Hp,4,216,seq19,13,P10
+Hp_0217,unit,hippocampus,Hp,4,217,seq19,13,P10
+Hp_0218,unit,hippocampus,Hp,4,218,seq19,13,P10
+Hp_0219,unit,hippocampus,Hp,4,219,seq19,13,P10
+Hp_0220,unit,hippocampus,Hp,4,220,seq19,13,P10
+Hp_0221,unit,hippocampus,Hp,4,221,seq19,13,P10
+Hp_0222,unit,hippocampus,Hp,4,222,seq19,13,P10
+Hp_0223,unit,hippocampus,Hp,4,223,seq08,1,P01
+Hp_0224,unit,hippocampus,Hp,4,224,seq26,2,P02
+Hp_0225,unit,hippocampus,Hp,4,225,seq19,13,P10
+Hp_0226,unit,hippocampus,Hp,4,226,seq19,13,P10
+Hp_0227,unit,hippocampus,Hp,4,227,seq19,13,P10
+Hp_0228,unit,hippocampus,Hp,4,228,seq19,13,P10
+Hp_0229,unit,hippocampus,Hp,4,229,seq19,13,P10
+Hp_0230,unit,hippocampus,Hp,4,230,seq19,13,P10
+Hp_0231,unit,hippocampus,Hp,4,231,seq19,13,P10
+Hp_0232,unit,hippocampus,Hp,4,232,seq19,13,P10
+Hp_0233,unit,hippocampus,Hp,4,233,seq19,13,P10
+Hp_0234,unit,hippocampus,Hp,4,234,seq19,13,P10
+Hp_0235,unit,hippocampus,Hp,4,235,seq26,2,P02
+Hp_0236,unit,hippocampus,Hp,4,236,seq16,14,P11
+Hp_0237,unit,hippocampus,Hp,4,237,seq16,14,P11
+Hp_0238,unit,hippocampus,Hp,4,238,seq16,14,P11
+Hp_0239,unit,hippocampus,Hp,4,239,seq16,14,P11
+Hp_0240,unit,hippocampus,Hp,4,240,seq16,14,P11
+Hp_0241,unit,hippocampus,Hp,4,241,seq01,15,P12
+Hp_0242,unit,hippocampus,Hp,4,242,seq01,15,P12
+Hp_0243,unit,hippocampus,Hp,4,243,seq01,15,P12
+Hp_0244,unit,hippocampus,Hp,4,244,seq01,15,P12
+Hp_0245,unit,hippocampus,Hp,4,245,seq01,15,P12
+Hp_0246,unit,hippocampus,Hp,4,246,seq26,2,P02
+Hp_0247,unit,hippocampus,Hp,4,247,seq01,15,P12
+Hp_0248,unit,hippocampus,Hp,4,248,seq01,15,P12
+Hp_0249,unit,hippocampus,Hp,4,249,seq01,15,P12
+Hp_0250,unit,hippocampus,Hp,4,250,seq01,15,P12
+Hp_0251,unit,hippocampus,Hp,4,251,seq01,15,P12
+Hp_0252,unit,hippocampus,Hp,4,252,seq01,15,P12
+Hp_0253,unit,hippocampus,Hp,4,253,seq01,15,P12
+Hp_0254,unit,hippocampus,Hp,4,254,seq01,15,P12
+Hp_0255,unit,hippocampus,Hp,4,255,seq01,15,P12
+Hp_0256,unit,hippocampus,Hp,4,256,seq01,15,P12
+Hp_0257,unit,hippocampus,Hp,4,257,seq26,2,P02
+Hp_0258,unit,hippocampus,Hp,4,258,seq01,15,P12
+Hp_0259,unit,hippocampus,Hp,4,259,seq01,15,P12
+Hp_0260,unit,hippocampus,Hp,4,260,seq01,15,P12
+Hp_0261,unit,hippocampus,Hp,4,261,seq01,15,P12
+Hp_0262,unit,hippocampus,Hp,4,262,seq01,15,P12
+Hp_0263,unit,hippocampus,Hp,4,263,seq01,15,P12
+Hp_0264,unit,hippocampus,Hp,4,264,seq01,15,P12
+Hp_0265,unit,hippocampus,Hp,4,265,seq01,15,P12
+Hp_0266,unit,hippocampus,Hp,4,266,seq01,15,P12
+Hp_0267,unit,hippocampus,Hp,4,267,seq01,15,P12
+Hp_0268,unit,hippocampus,Hp,4,268,seq26,2,P02
+Hp_0269,unit,hippocampus,Hp,4,269,seq22,16,P12
+Hp_0270,unit,hippocampus,Hp,4,270,seq22,16,P12
+Hp_0271,unit,hippocampus,Hp,4,271,seq22,16,P12
+Hp_0272,unit,hippocampus,Hp,4,272,seq22,16,P12
+Hp_0273,unit,hippocampus,Hp,4,273,seq22,16,P12
+Hp_0274,unit,hippocampus,Hp,4,274,seq22,16,P12
+Hp_0275,unit,hippocampus,Hp,4,275,seq22,16,P12
+Hp_0276,unit,hippocampus,Hp,4,276,seq22,16,P12
+Hp_0277,unit,hippocampus,Hp,4,277,seq22,16,P12
+Hp_0278,unit,hippocampus,Hp,4,278,seq22,16,P12
+Hp_0279,unit,hippocampus,Hp,4,279,seq26,2,P02
+Hp_0280,unit,hippocampus,Hp,4,280,seq22,16,P12
+Hp_0281,unit,hippocampus,Hp,4,281,seq22,16,P12
+Hp_0282,unit,hippocampus,Hp,4,282,seq22,16,P12
+Hp_0283,unit,hippocampus,Hp,4,283,seq22,16,P12
+Hp_0284,unit,hippocampus,Hp,4,284,seq22,16,P12
+Hp_0285,unit,hippocampus,Hp,4,285,seq22,16,P12
+Hp_0286,unit,hippocampus,Hp,4,286,seq22,16,P12
+Hp_0287,unit,hippocampus,Hp,4,287,seq22,16,P12
+Hp_0288,unit,hippocampus,Hp,4,288,seq22,16,P12
+Hp_0289,unit,hippocampus,Hp,4,289,seq06,17,P13
+Hp_0290,unit,hippocampus,Hp,4,290,seq26,2,P02
+Hp_0291,unit,hippocampus,Hp,4,291,seq06,17,P13
+Hp_0292,unit,hippocampus,Hp,4,292,seq06,17,P13
+Hp_0293,unit,hippocampus,Hp,4,293,seq06,17,P13
+Hp_0294,unit,hippocampus,Hp,4,294,seq06,17,P13
+Hp_0295,unit,hippocampus,Hp,4,295,seq06,17,P13
+Hp_0296,unit,hippocampus,Hp,4,296,seq06,17,P13
+Hp_0297,unit,hippocampus,Hp,4,297,seq06,17,P13
+Hp_0298,unit,hippocampus,Hp,4,298,seq06,17,P13
+Hp_0299,unit,hippocampus,Hp,4,299,seq06,17,P13
+Hp_0300,unit,hippocampus,Hp,4,300,seq06,17,P13
+Hp_0301,unit,hippocampus,Hp,4,301,seq26,2,P02
+Hp_0302,unit,hippocampus,Hp,4,302,seq06,17,P13
+Hp_0303,unit,hippocampus,Hp,4,303,seq06,17,P13
+Hp_0304,unit,hippocampus,Hp,4,304,seq06,17,P13
+Hp_0305,unit,hippocampus,Hp,4,305,seq06,17,P13
+Hp_0306,unit,hippocampus,Hp,4,306,seq06,17,P13
+Hp_0307,unit,hippocampus,Hp,4,307,seq06,17,P13
+Hp_0308,unit,hippocampus,Hp,4,308,seq06,17,P13
+Hp_0309,unit,hippocampus,Hp,4,309,seq06,17,P13
+Hp_0310,unit,hippocampus,Hp,4,310,seq06,17,P13
+Hp_0311,unit,hippocampus,Hp,4,311,seq06,17,P13
+Hp_0312,unit,hippocampus,Hp,4,312,seq26,2,P02
+Hp_0313,unit,hippocampus,Hp,4,313,seq12,18,P13
+Hp_0314,unit,hippocampus,Hp,4,314,seq12,18,P13
+Hp_0315,unit,hippocampus,Hp,4,315,seq12,18,P13
+Hp_0316,unit,hippocampus,Hp,4,316,seq12,18,P13
+Hp_0317,unit,hippocampus,Hp,4,317,seq12,18,P13
+Hp_0318,unit,hippocampus,Hp,4,318,seq12,18,P13
+Hp_0319,unit,hippocampus,Hp,4,319,seq12,18,P13
+Hp_0320,unit,hippocampus,Hp,4,320,seq12,18,P13
+Hp_0321,unit,hippocampus,Hp,4,321,seq12,18,P13
+Hp_0322,unit,hippocampus,Hp,4,322,seq12,18,P13
+Hp_0323,unit,hippocampus,Hp,4,323,seq26,2,P02
+Hp_0324,unit,hippocampus,Hp,4,324,seq12,18,P13
+Hp_0325,unit,hippocampus,Hp,4,325,seq12,18,P13
+Hp_0326,unit,hippocampus,Hp,4,326,seq12,18,P13
+Hp_0327,unit,hippocampus,Hp,4,327,seq12,18,P13
+Hp_0328,unit,hippocampus,Hp,4,328,seq12,18,P13
+Hp_0329,unit,hippocampus,Hp,4,329,seq12,18,P13
+Hp_0330,unit,hippocampus,Hp,4,330,seq12,18,P13
+Hp_0331,unit,hippocampus,Hp,4,331,seq12,18,P13
+Hp_0332,unit,hippocampus,Hp,4,332,seq12,18,P13
+Hp_0333,unit,hippocampus,Hp,4,333,seq12,18,P13
+Hp_0334,unit,hippocampus,Hp,4,334,seq08,1,P01
+Hp_0335,unit,hippocampus,Hp,4,335,seq26,2,P02
+Hp_0336,unit,hippocampus,Hp,4,336,seq12,18,P13
+Hp_0337,unit,hippocampus,Hp,4,337,seq12,18,P13
+Hp_0338,unit,hippocampus,Hp,4,338,seq12,18,P13
+Hp_0339,unit,hippocampus,Hp,4,339,seq12,18,P13
+Hp_0340,unit,hippocampus,Hp,4,340,seq03,19,P13
+Hp_0341,unit,hippocampus,Hp,4,341,seq03,19,P13
+Hp_0342,unit,hippocampus,Hp,4,342,seq03,19,P13
+Hp_0343,unit,hippocampus,Hp,4,343,seq03,19,P13
+Hp_0344,unit,hippocampus,Hp,4,344,seq03,19,P13
+Hp_0345,unit,hippocampus,Hp,4,345,seq03,19,P13
+Hp_0346,unit,hippocampus,Hp,4,346,seq26,2,P02
+Hp_0347,unit,hippocampus,Hp,4,347,seq03,19,P13
+Hp_0348,unit,hippocampus,Hp,4,348,seq03,19,P13
+Hp_0349,unit,hippocampus,Hp,4,349,seq03,19,P13
+Hp_0350,unit,hippocampus,Hp,4,350,seq03,19,P13
+Hp_0351,unit,hippocampus,Hp,4,351,seq03,19,P13
+Hp_0352,unit,hippocampus,Hp,4,352,seq03,19,P13
+Hp_0353,unit,hippocampus,Hp,4,353,seq03,19,P13
+Hp_0354,unit,hippocampus,Hp,4,354,seq03,19,P13
+Hp_0355,unit,hippocampus,Hp,4,355,seq03,19,P13
+Hp_0356,unit,hippocampus,Hp,4,356,seq03,19,P13
+Hp_0357,unit,hippocampus,Hp,4,357,seq26,2,P02
+Hp_0358,unit,hippocampus,Hp,4,358,seq03,19,P13
+Hp_0359,unit,hippocampus,Hp,4,359,seq03,19,P13
+Hp_0360,unit,hippocampus,Hp,4,360,seq03,19,P13
+Hp_0361,unit,hippocampus,Hp,4,361,seq03,19,P13
+Hp_0362,unit,hippocampus,Hp,4,362,seq03,19,P13
+Hp_0363,unit,hippocampus,Hp,4,363,seq03,19,P13
+Hp_0364,unit,hippocampus,Hp,4,364,seq03,19,P13
+Hp_0365,unit,hippocampus,Hp,4,365,seq03,19,P13
+Hp_0366,unit,hippocampus,Hp,4,366,seq03,19,P13
+Hp_0367,unit,hippocampus,Hp,4,367,seq03,19,P13
+Hp_0368,unit,hippocampus,Hp,4,368,seq26,2,P02
+Hp_0369,unit,hippocampus,Hp,4,369,seq03,19,P13
+Hp_0370,unit,hippocampus,Hp,4,370,seq03,19,P13
+Hp_0371,unit,hippocampus,Hp,4,371,seq03,19,P13
+Hp_0372,unit,hippocampus,Hp,4,372,seq02,20,P14
+Hp_0373,unit,hippocampus,Hp,4,373,seq02,20,P14
+Hp_0374,unit,hippocampus,Hp,4,374,seq02,20,P14
+Hp_0375,unit,hippocampus,Hp,4,375,seq02,20,P14
+Hp_0376,unit,hippocampus,Hp,4,376,seq02,20,P14
+Hp_0377,unit,hippocampus,Hp,4,377,seq02,20,P14
+Hp_0378,unit,hippocampus,Hp,4,378,seq02,20,P14
+Hp_0379,unit,hippocampus,Hp,4,379,seq26,2,P02
+Hp_0380,unit,hippocampus,Hp,4,380,seq02,20,P14
+Hp_0381,unit,hippocampus,Hp,4,381,seq02,20,P14
+Hp_0382,unit,hippocampus,Hp,4,382,seq02,20,P14
+Hp_0383,unit,hippocampus,Hp,4,383,seq02,20,P14
+Hp_0384,unit,hippocampus,Hp,4,384,seq02,20,P14
+Hp_0385,unit,hippocampus,Hp,4,385,seq02,20,P14
+Hp_0386,unit,hippocampus,Hp,4,386,seq02,20,P14
+Hp_0387,unit,hippocampus,Hp,4,387,seq02,20,P14
+Hp_0388,unit,hippocampus,Hp,4,388,seq02,20,P14
+Hp_0389,unit,hippocampus,Hp,4,389,seq02,20,P14
+Hp_0390,unit,hippocampus,Hp,4,390,seq26,2,P02
+Hp_0391,unit,hippocampus,Hp,4,391,seq02,20,P14
+Hp_0392,unit,hippocampus,Hp,4,392,seq02,20,P14
+Hp_0393,unit,hippocampus,Hp,4,393,seq02,20,P14
+Hp_0394,unit,hippocampus,Hp,4,394,seq02,20,P14
+Hp_0395,unit,hippocampus,Hp,4,395,seq02,20,P14
+Hp_0396,unit,hippocampus,Hp,4,396,seq02,20,P14
+Hp_0397,unit,hippocampus,Hp,4,397,seq02,20,P14
+Hp_0398,unit,hippocampus,Hp,4,398,seq02,20,P14
+Hp_0399,unit,hippocampus,Hp,4,399,seq02,20,P14
+Hp_0400,unit,hippocampus,Hp,4,400,seq02,20,P14
+Hp_0401,unit,hippocampus,Hp,4,401,seq26,2,P02
+Hp_0402,unit,hippocampus,Hp,4,402,seq02,20,P14
+Hp_0403,unit,hippocampus,Hp,4,403,seq02,20,P14
+Hp_0404,unit,hippocampus,Hp,4,404,seq02,20,P14
+Hp_0405,unit,hippocampus,Hp,4,405,seq07,21,P14
+Hp_0406,unit,hippocampus,Hp,4,406,seq07,21,P14
+Hp_0407,unit,hippocampus,Hp,4,407,seq07,21,P14
+Hp_0408,unit,hippocampus,Hp,4,408,seq07,21,P14
+Hp_0409,unit,hippocampus,Hp,4,409,seq07,21,P14
+Hp_0410,unit,hippocampus,Hp,4,410,seq07,21,P14
+Hp_0411,unit,hippocampus,Hp,4,411,seq07,21,P14
+Hp_0412,unit,hippocampus,Hp,4,412,seq10,3,P03
+Hp_0413,unit,hippocampus,Hp,4,413,seq07,21,P14
+Hp_0414,unit,hippocampus,Hp,4,414,seq15,22,P15
+Hp_0415,unit,hippocampus,Hp,4,415,seq15,22,P15
+Hp_0416,unit,hippocampus,Hp,4,416,seq15,22,P15
+Hp_0417,unit,hippocampus,Hp,4,417,seq15,22,P15
+Hp_0418,unit,hippocampus,Hp,4,418,seq15,22,P15
+Hp_0419,unit,hippocampus,Hp,4,419,seq15,22,P15
+Hp_0420,unit,hippocampus,Hp,4,420,seq15,22,P15
+Hp_0421,unit,hippocampus,Hp,4,421,seq15,22,P15
+Hp_0422,unit,hippocampus,Hp,4,422,seq15,22,P15
+Hp_0423,unit,hippocampus,Hp,4,423,seq10,3,P03
+Hp_0424,unit,hippocampus,Hp,4,424,seq15,22,P15
+Hp_0425,unit,hippocampus,Hp,4,425,seq15,22,P15
+Hp_0426,unit,hippocampus,Hp,4,426,seq15,22,P15
+Hp_0427,unit,hippocampus,Hp,4,427,seq15,22,P15
+Hp_0428,unit,hippocampus,Hp,4,428,seq15,22,P15
+Hp_0429,unit,hippocampus,Hp,4,429,seq15,22,P15
+Hp_0430,unit,hippocampus,Hp,4,430,seq15,22,P15
+Hp_0431,unit,hippocampus,Hp,4,431,seq15,22,P15
+Hp_0432,unit,hippocampus,Hp,4,432,seq15,22,P15
+Hp_0433,unit,hippocampus,Hp,4,433,seq15,22,P15
+Hp_0434,unit,hippocampus,Hp,4,434,seq10,3,P03
+Hp_0435,unit,hippocampus,Hp,4,435,seq15,22,P15
+Hp_0436,unit,hippocampus,Hp,4,436,seq15,22,P15
+Hp_0437,unit,hippocampus,Hp,4,437,seq15,22,P15
+Hp_0438,unit,hippocampus,Hp,4,438,seq15,22,P15
+Hp_0439,unit,hippocampus,Hp,4,439,seq15,22,P15
+Hp_0440,unit,hippocampus,Hp,4,440,seq15,22,P15
+Hp_0441,unit,hippocampus,Hp,4,441,seq15,22,P15
+Hp_0442,unit,hippocampus,Hp,4,442,seq15,22,P15
+Hp_0443,unit,hippocampus,Hp,4,443,seq15,22,P15
+Hp_0444,unit,hippocampus,Hp,4,444,seq23,23,P16
+Hp_0445,unit,hippocampus,Hp,4,445,seq08,1,P01
+Hp_0446,unit,hippocampus,Hp,4,446,seq10,3,P03
+Hp_0447,unit,hippocampus,Hp,4,447,seq23,23,P16
+Hp_0448,unit,hippocampus,Hp,4,448,seq23,23,P16
+Hp_0449,unit,hippocampus,Hp,4,449,seq23,23,P16
+Hp_0450,unit,hippocampus,Hp,4,450,seq23,23,P16
+Hp_0451,unit,hippocampus,Hp,4,451,seq23,23,P16
+Hp_0452,unit,hippocampus,Hp,4,452,seq23,23,P16
+Hp_0453,unit,hippocampus,Hp,4,453,seq23,23,P16
+Hp_0454,unit,hippocampus,Hp,4,454,seq23,23,P16
+Hp_0455,unit,hippocampus,Hp,4,455,seq23,23,P16
+Hp_0456,unit,hippocampus,Hp,4,456,seq23,23,P16
+Hp_0457,unit,hippocampus,Hp,4,457,seq10,3,P03
+Hp_0458,unit,hippocampus,Hp,4,458,seq23,23,P16
+Hp_0459,unit,hippocampus,Hp,4,459,seq23,23,P16
+Hp_0460,unit,hippocampus,Hp,4,460,seq23,23,P16
+Hp_0461,unit,hippocampus,Hp,4,461,seq23,23,P16
+Hp_0462,unit,hippocampus,Hp,4,462,seq23,23,P16
+Hp_0463,unit,hippocampus,Hp,4,463,seq23,23,P16
+Hp_0464,unit,hippocampus,Hp,4,464,seq23,23,P16
+Hp_0465,unit,hippocampus,Hp,4,465,seq23,23,P16
+Hp_0466,unit,hippocampus,Hp,4,466,seq23,23,P16
+Hp_0467,unit,hippocampus,Hp,4,467,seq23,23,P16
+Hp_0468,unit,hippocampus,Hp,4,468,seq10,3,P03
+Hp_0469,unit,hippocampus,Hp,4,469,seq23,23,P16
+Hp_0470,unit,hippocampus,Hp,4,470,seq23,23,P16
+Hp_0471,unit,hippocampus,Hp,4,471,seq23,23,P16
+Hp_0472,unit,hippocampus,Hp,4,472,seq23,23,P16
+Hp_0473,unit,hippocampus,Hp,4,473,seq23,23,P16
+Hp_0474,unit,hippocampus,Hp,4,474,seq23,23,P16
+Hp_0475,unit,hippocampus,Hp,4,475,seq23,23,P16
+Hp_0476,unit,hippocampus,Hp,4,476,seq23,23,P16
+Hp_0477,unit,hippocampus,Hp,4,477,seq23,23,P16
+Hp_0478,unit,hippocampus,Hp,4,478,seq23,23,P16
+Hp_0479,unit,hippocampus,Hp,4,479,seq10,3,P03
+Hp_0480,unit,hippocampus,Hp,4,480,seq23,23,P16
+Hp_0481,unit,hippocampus,Hp,4,481,seq23,23,P16
+Hp_0482,unit,hippocampus,Hp,4,482,seq23,23,P16
+Hp_0483,unit,hippocampus,Hp,4,483,seq23,23,P16
+Hp_0484,unit,hippocampus,Hp,4,484,seq23,23,P16
+Hp_0485,unit,hippocampus,Hp,4,485,seq23,23,P16
+Hp_0486,unit,hippocampus,Hp,4,486,seq23,23,P16
+Hp_0487,unit,hippocampus,Hp,4,487,seq23,23,P16
+Hp_0488,unit,hippocampus,Hp,4,488,seq23,23,P16
+Hp_0489,unit,hippocampus,Hp,4,489,seq23,23,P16
+Hp_0490,unit,hippocampus,Hp,4,490,seq10,3,P03
+Hp_0491,unit,hippocampus,Hp,4,491,seq23,23,P16
+Hp_0492,unit,hippocampus,Hp,4,492,seq23,23,P16
+Hp_0493,unit,hippocampus,Hp,4,493,seq23,23,P16
+Hp_0494,unit,hippocampus,Hp,4,494,seq23,23,P16
+Hp_0495,unit,hippocampus,Hp,4,495,seq23,23,P16
+Hp_0496,unit,hippocampus,Hp,4,496,seq23,23,P16
+Hp_0497,unit,hippocampus,Hp,4,497,seq23,23,P16
+Hp_0498,unit,hippocampus,Hp,4,498,seq23,23,P16
+Hp_0499,unit,hippocampus,Hp,4,499,seq23,23,P16
+Hp_0500,unit,hippocampus,Hp,4,500,seq23,23,P16
+Hp_0501,unit,hippocampus,Hp,4,501,seq13,4,P04
+Hp_0502,unit,hippocampus,Hp,4,502,seq23,23,P16
+Hp_0503,unit,hippocampus,Hp,4,503,seq24,24,P16
+Hp_0504,unit,hippocampus,Hp,4,504,seq24,24,P16
+Hp_0505,unit,hippocampus,Hp,4,505,seq24,24,P16
+Hp_0506,unit,hippocampus,Hp,4,506,seq24,24,P16
+Hp_0507,unit,hippocampus,Hp,4,507,seq24,24,P16
+Hp_0508,unit,hippocampus,Hp,4,508,seq24,24,P16
+Hp_0509,unit,hippocampus,Hp,4,509,seq24,24,P16
+Hp_0510,unit,hippocampus,Hp,4,510,seq24,24,P16
+Hp_0511,unit,hippocampus,Hp,4,511,seq24,24,P16
+Hp_0512,unit,hippocampus,Hp,4,512,seq13,4,P04
+Hp_0513,unit,hippocampus,Hp,4,513,seq24,24,P16
+Hp_0514,unit,hippocampus,Hp,4,514,seq24,24,P16
+Hp_0515,unit,hippocampus,Hp,4,515,seq24,24,P16
+Hp_0516,unit,hippocampus,Hp,4,516,seq24,24,P16
+Hp_0517,unit,hippocampus,Hp,4,517,seq24,24,P16
+Hp_0518,unit,hippocampus,Hp,4,518,seq24,24,P16
+Hp_0519,unit,hippocampus,Hp,4,519,seq24,24,P16
+Hp_0520,unit,hippocampus,Hp,4,520,seq24,24,P16
+Hp_0521,unit,hippocampus,Hp,4,521,seq24,24,P16
+Hp_0522,unit,hippocampus,Hp,4,522,seq24,24,P16
+Hp_0523,unit,hippocampus,Hp,4,523,seq13,4,P04
+Hp_0524,unit,hippocampus,Hp,4,524,seq24,24,P16
+Hp_0525,unit,hippocampus,Hp,4,525,seq24,24,P16
+Hp_0526,unit,hippocampus,Hp,4,526,seq21,25,P16
+Hp_0527,unit,hippocampus,Hp,4,527,seq21,25,P16
+Hp_0528,unit,hippocampus,Hp,4,528,seq21,25,P16
+Hp_0529,unit,hippocampus,Hp,4,529,seq21,25,P16
+Hp_0530,unit,hippocampus,Hp,4,530,seq21,25,P16
+Hp_0531,unit,hippocampus,Hp,4,531,seq21,25,P16
+Hp_0532,unit,hippocampus,Hp,4,532,seq21,25,P16
+Hp_0533,unit,hippocampus,Hp,4,533,seq21,25,P16
+Hp_0534,unit,hippocampus,Hp,4,534,seq13,4,P04
+Hp_0535,unit,hippocampus,Hp,4,535,seq21,25,P16
+Hp_0536,unit,hippocampus,Hp,4,536,seq21,25,P16
+Hp_0537,unit,hippocampus,Hp,4,537,seq21,25,P16
+Hp_0538,unit,hippocampus,Hp,4,538,seq21,25,P16
+Hp_0539,unit,hippocampus,Hp,4,539,seq21,25,P16
+Hp_0540,unit,hippocampus,Hp,4,540,seq21,25,P16
+Hp_0541,unit,hippocampus,Hp,4,541,seq21,25,P16
+Hp_0542,unit,hippocampus,Hp,4,542,seq21,25,P16
+Hp_0543,unit,hippocampus,Hp,4,543,seq21,25,P16
+Hp_0544,unit,hippocampus,Hp,4,544,seq21,25,P16
+Hp_0545,unit,hippocampus,Hp,4,545,seq13,4,P04
+Hp_0546,unit,hippocampus,Hp,4,546,seq21,25,P16
+Hp_0547,unit,hippocampus,Hp,4,547,seq21,25,P16
+Hp_0548,unit,hippocampus,Hp,4,548,seq21,25,P16
+Hp_0549,unit,hippocampus,Hp,4,549,seq21,25,P16
+Hp_0550,unit,hippocampus,Hp,4,550,seq21,25,P16
+Hp_0551,unit,hippocampus,Hp,4,551,seq21,25,P16
+Hp_0552,unit,hippocampus,Hp,4,552,seq21,25,P16
+Hp_0553,unit,hippocampus,Hp,4,553,seq21,25,P16
+Hp_0554,unit,hippocampus,Hp,4,554,seq21,25,P16
+Hp_0555,unit,hippocampus,Hp,4,555,seq21,25,P16
+Hp_0556,unit,hippocampus,Hp,4,556,seq08,1,P01
+Hp_0557,unit,hippocampus,Hp,4,557,seq13,4,P04
+Hp_0558,unit,hippocampus,Hp,4,558,seq21,25,P16
+Hp_0559,unit,hippocampus,Hp,4,559,seq21,25,P16
+Hp_0560,unit,hippocampus,Hp,4,560,seq21,25,P16
+Hp_0561,unit,hippocampus,Hp,4,561,seq14,26,P17
+Hp_0562,unit,hippocampus,Hp,4,562,seq14,26,P17
+Hp_0563,unit,hippocampus,Hp,4,563,seq14,26,P17
+Hp_0564,unit,hippocampus,Hp,4,564,seq14,26,P17
+Hp_0565,unit,hippocampus,Hp,4,565,seq14,26,P17
+Hp_0566,unit,hippocampus,Hp,4,566,seq14,26,P17
+Hp_0567,unit,hippocampus,Hp,4,567,seq14,26,P17
+Hp_0568,unit,hippocampus,Hp,4,568,seq13,4,P04
+Hp_0569,unit,hippocampus,Hp,4,569,seq14,26,P17
+Hp_0570,unit,hippocampus,Hp,4,570,seq14,26,P17
+Hp_0571,unit,hippocampus,Hp,4,571,seq14,26,P17
+Hp_0572,unit,hippocampus,Hp,4,572,seq14,26,P17
+Hp_0573,unit,hippocampus,Hp,4,573,seq14,26,P17
+Hp_0574,unit,hippocampus,Hp,4,574,seq14,26,P17
+Hp_0575,unit,hippocampus,Hp,4,575,seq14,26,P17
+Hp_0576,unit,hippocampus,Hp,4,576,seq14,26,P17
+Hp_0577,unit,hippocampus,Hp,4,577,seq14,26,P17
+Hp_0578,unit,hippocampus,Hp,4,578,seq14,26,P17
+Hp_0579,unit,hippocampus,Hp,4,579,seq13,4,P04
+Hp_0580,unit,hippocampus,Hp,4,580,seq14,26,P17
+Hp_0581,unit,hippocampus,Hp,4,581,seq14,26,P17
+Hp_0582,unit,hippocampus,Hp,4,582,seq14,26,P17
+Hp_0583,unit,hippocampus,Hp,4,583,seq14,26,P17
+Hp_0584,unit,hippocampus,Hp,4,584,seq14,26,P17
+Hp_0585,unit,hippocampus,Hp,4,585,seq25,27,P17
+Hp_0586,unit,hippocampus,Hp,4,586,seq25,27,P17
+Hp_0587,unit,hippocampus,Hp,4,587,seq25,27,P17
+Hp_0588,unit,hippocampus,Hp,4,588,seq25,27,P17
+Hp_0589,unit,hippocampus,Hp,4,589,seq25,27,P17
+Hp_0590,unit,hippocampus,Hp,4,590,seq13,4,P04
+Hp_0591,unit,hippocampus,Hp,4,591,seq25,27,P17
+Hp_0592,unit,hippocampus,Hp,4,592,seq25,27,P17
+Hp_0593,unit,hippocampus,Hp,4,593,seq25,27,P17
+Hp_0594,unit,hippocampus,Hp,4,594,seq25,27,P17
+Hp_0595,unit,hippocampus,Hp,4,595,seq25,27,P17
+Hp_0596,unit,hippocampus,Hp,4,596,seq13,4,P04
+Hp_0597,unit,hippocampus,Hp,4,597,seq13,4,P04
+Hp_0598,unit,hippocampus,Hp,4,598,seq13,4,P04
+Hp_0599,unit,hippocampus,Hp,4,599,seq13,4,P04
+Hp_0600,unit,hippocampus,Hp,4,600,seq13,4,P04
+Hp_0601,unit,hippocampus,Hp,4,601,seq13,4,P04
+Hp_0602,unit,hippocampus,Hp,4,602,seq08,1,P01
+Hp_0603,unit,hippocampus,Hp,4,603,seq13,4,P04
+Hp_0604,unit,hippocampus,Hp,4,604,seq13,4,P04
+Hp_0605,unit,hippocampus,Hp,4,605,seq13,4,P04
+Hp_0606,unit,hippocampus,Hp,4,606,seq13,4,P04
+Hp_0607,unit,hippocampus,Hp,4,607,seq13,4,P04
+Hp_0608,unit,hippocampus,Hp,4,608,seq13,4,P04
+Hp_0609,unit,hippocampus,Hp,4,609,seq13,4,P04
+Hp_0610,unit,hippocampus,Hp,4,610,seq13,4,P04
+Hp_0611,unit,hippocampus,Hp,4,611,seq13,4,P04
+Hp_0612,unit,hippocampus,Hp,4,612,seq13,4,P04
+Hp_0613,unit,hippocampus,Hp,4,613,seq08,1,P01
+Hp_0614,unit,hippocampus,Hp,4,614,seq13,4,P04
+Hp_0615,unit,hippocampus,Hp,4,615,seq13,4,P04
+Hp_0616,unit,hippocampus,Hp,4,616,seq13,4,P04
+Hp_0617,unit,hippocampus,Hp,4,617,seq13,4,P04
+Hp_0618,unit,hippocampus,Hp,4,618,seq13,4,P04
+Hp_0619,unit,hippocampus,Hp,4,619,seq13,4,P04
+Hp_0620,unit,hippocampus,Hp,4,620,seq13,4,P04
+Hp_0621,unit,hippocampus,Hp,4,621,seq13,4,P04
+Hp_0622,unit,hippocampus,Hp,4,622,seq13,4,P04
+Hp_0623,unit,hippocampus,Hp,4,623,seq13,4,P04
+Hp_0624,unit,hippocampus,Hp,4,624,seq08,1,P01
+Hp_0625,unit,hippocampus,Hp,4,625,seq13,4,P04
+Hp_0626,unit,hippocampus,Hp,4,626,seq13,4,P04
+Hp_0627,unit,hippocampus,Hp,4,627,seq13,4,P04
+Hp_0628,unit,hippocampus,Hp,4,628,seq13,4,P04
+Hp_0629,unit,hippocampus,Hp,4,629,seq13,4,P04
+Hp_0630,unit,hippocampus,Hp,4,630,seq13,4,P04
+Hp_0631,unit,hippocampus,Hp,4,631,seq13,4,P04
+Hp_0632,unit,hippocampus,Hp,4,632,seq13,4,P04
+Hp_0633,unit,hippocampus,Hp,4,633,seq13,4,P04
+Hp_0634,unit,hippocampus,Hp,4,634,seq13,4,P04
+PHC_0001,unit,parahippocampal cortex,PHC,5,1,seq08,1,P01
+PHC_0002,unit,parahippocampal cortex,PHC,5,2,seq10,3,P03
+PHC_0003,unit,parahippocampal cortex,PHC,5,3,seq17,10,P08
+PHC_0004,unit,parahippocampal cortex,PHC,5,4,seq17,10,P08
+PHC_0005,unit,parahippocampal cortex,PHC,5,5,seq17,10,P08
+PHC_0006,unit,parahippocampal cortex,PHC,5,6,seq04,11,P09
+PHC_0007,unit,parahippocampal cortex,PHC,5,7,seq04,11,P09
+PHC_0008,unit,parahippocampal cortex,PHC,5,8,seq04,11,P09
+PHC_0009,unit,parahippocampal cortex,PHC,5,9,seq04,11,P09
+PHC_0010,unit,parahippocampal cortex,PHC,5,10,seq04,11,P09
+PHC_0011,unit,parahippocampal cortex,PHC,5,11,seq04,11,P09
+PHC_0012,unit,parahippocampal cortex,PHC,5,12,seq04,11,P09
+PHC_0013,unit,parahippocampal cortex,PHC,5,13,seq10,3,P03
+PHC_0014,unit,parahippocampal cortex,PHC,5,14,seq04,11,P09
+PHC_0015,unit,parahippocampal cortex,PHC,5,15,seq04,11,P09
+PHC_0016,unit,parahippocampal cortex,PHC,5,16,seq04,11,P09
+PHC_0017,unit,parahippocampal cortex,PHC,5,17,seq04,11,P09
+PHC_0018,unit,parahippocampal cortex,PHC,5,18,seq04,11,P09
+PHC_0019,unit,parahippocampal cortex,PHC,5,19,seq18,12,P10
+PHC_0020,unit,parahippocampal cortex,PHC,5,20,seq19,13,P10
+PHC_0021,unit,parahippocampal cortex,PHC,5,21,seq16,14,P11
+PHC_0022,unit,parahippocampal cortex,PHC,5,22,seq16,14,P11
+PHC_0023,unit,parahippocampal cortex,PHC,5,23,seq16,14,P11
+PHC_0024,unit,parahippocampal cortex,PHC,5,24,seq10,3,P03
+PHC_0025,unit,parahippocampal cortex,PHC,5,25,seq16,14,P11
+PHC_0026,unit,parahippocampal cortex,PHC,5,26,seq16,14,P11
+PHC_0027,unit,parahippocampal cortex,PHC,5,27,seq16,14,P11
+PHC_0028,unit,parahippocampal cortex,PHC,5,28,seq16,14,P11
+PHC_0029,unit,parahippocampal cortex,PHC,5,29,seq16,14,P11
+PHC_0030,unit,parahippocampal cortex,PHC,5,30,seq16,14,P11
+PHC_0031,unit,parahippocampal cortex,PHC,5,31,seq16,14,P11
+PHC_0032,unit,parahippocampal cortex,PHC,5,32,seq16,14,P11
+PHC_0033,unit,parahippocampal cortex,PHC,5,33,seq16,14,P11
+PHC_0034,unit,parahippocampal cortex,PHC,5,34,seq16,14,P11
+PHC_0035,unit,parahippocampal cortex,PHC,5,35,seq10,3,P03
+PHC_0036,unit,parahippocampal cortex,PHC,5,36,seq16,14,P11
+PHC_0037,unit,parahippocampal cortex,PHC,5,37,seq01,15,P12
+PHC_0038,unit,parahippocampal cortex,PHC,5,38,seq01,15,P12
+PHC_0039,unit,parahippocampal cortex,PHC,5,39,seq01,15,P12
+PHC_0040,unit,parahippocampal cortex,PHC,5,40,seq01,15,P12
+PHC_0041,unit,parahippocampal cortex,PHC,5,41,seq01,15,P12
+PHC_0042,unit,parahippocampal cortex,PHC,5,42,seq01,15,P12
+PHC_0043,unit,parahippocampal cortex,PHC,5,43,seq01,15,P12
+PHC_0044,unit,parahippocampal cortex,PHC,5,44,seq01,15,P12
+PHC_0045,unit,parahippocampal cortex,PHC,5,45,seq01,15,P12
+PHC_0046,unit,parahippocampal cortex,PHC,5,46,seq10,3,P03
+PHC_0047,unit,parahippocampal cortex,PHC,5,47,seq01,15,P12
+PHC_0048,unit,parahippocampal cortex,PHC,5,48,seq01,15,P12
+PHC_0049,unit,parahippocampal cortex,PHC,5,49,seq01,15,P12
+PHC_0050,unit,parahippocampal cortex,PHC,5,50,seq01,15,P12
+PHC_0051,unit,parahippocampal cortex,PHC,5,51,seq01,15,P12
+PHC_0052,unit,parahippocampal cortex,PHC,5,52,seq01,15,P12
+PHC_0053,unit,parahippocampal cortex,PHC,5,53,seq01,15,P12
+PHC_0054,unit,parahippocampal cortex,PHC,5,54,seq01,15,P12
+PHC_0055,unit,parahippocampal cortex,PHC,5,55,seq01,15,P12
+PHC_0056,unit,parahippocampal cortex,PHC,5,56,seq01,15,P12
+PHC_0057,unit,parahippocampal cortex,PHC,5,57,seq10,3,P03
+PHC_0058,unit,parahippocampal cortex,PHC,5,58,seq01,15,P12
+PHC_0059,unit,parahippocampal cortex,PHC,5,59,seq01,15,P12
+PHC_0060,unit,parahippocampal cortex,PHC,5,60,seq01,15,P12
+PHC_0061,unit,parahippocampal cortex,PHC,5,61,seq01,15,P12
+PHC_0062,unit,parahippocampal cortex,PHC,5,62,seq01,15,P12
+PHC_0063,unit,parahippocampal cortex,PHC,5,63,seq01,15,P12
+PHC_0064,unit,parahippocampal cortex,PHC,5,64,seq01,15,P12
+PHC_0065,unit,parahippocampal cortex,PHC,5,65,seq22,16,P12
+PHC_0066,unit,parahippocampal cortex,PHC,5,66,seq22,16,P12
+PHC_0067,unit,parahippocampal cortex,PHC,5,67,seq22,16,P12
+PHC_0068,unit,parahippocampal cortex,PHC,5,68,seq10,3,P03
+PHC_0069,unit,parahippocampal cortex,PHC,5,69,seq22,16,P12
+PHC_0070,unit,parahippocampal cortex,PHC,5,70,seq22,16,P12
+PHC_0071,unit,parahippocampal cortex,PHC,5,71,seq22,16,P12
+PHC_0072,unit,parahippocampal cortex,PHC,5,72,seq22,16,P12
+PHC_0073,unit,parahippocampal cortex,PHC,5,73,seq22,16,P12
+PHC_0074,unit,parahippocampal cortex,PHC,5,74,seq22,16,P12
+PHC_0075,unit,parahippocampal cortex,PHC,5,75,seq22,16,P12
+PHC_0076,unit,parahippocampal cortex,PHC,5,76,seq22,16,P12
+PHC_0077,unit,parahippocampal cortex,PHC,5,77,seq22,16,P12
+PHC_0078,unit,parahippocampal cortex,PHC,5,78,seq22,16,P12
+PHC_0079,unit,parahippocampal cortex,PHC,5,79,seq10,3,P03
+PHC_0080,unit,parahippocampal cortex,PHC,5,80,seq22,16,P12
+PHC_0081,unit,parahippocampal cortex,PHC,5,81,seq22,16,P12
+PHC_0082,unit,parahippocampal cortex,PHC,5,82,seq22,16,P12
+PHC_0083,unit,parahippocampal cortex,PHC,5,83,seq22,16,P12
+PHC_0084,unit,parahippocampal cortex,PHC,5,84,seq22,16,P12
+PHC_0085,unit,parahippocampal cortex,PHC,5,85,seq22,16,P12
+PHC_0086,unit,parahippocampal cortex,PHC,5,86,seq22,16,P12
+PHC_0087,unit,parahippocampal cortex,PHC,5,87,seq22,16,P12
+PHC_0088,unit,parahippocampal cortex,PHC,5,88,seq22,16,P12
+PHC_0089,unit,parahippocampal cortex,PHC,5,89,seq22,16,P12
+PHC_0090,unit,parahippocampal cortex,PHC,5,90,seq10,3,P03
+PHC_0091,unit,parahippocampal cortex,PHC,5,91,seq22,16,P12
+PHC_0092,unit,parahippocampal cortex,PHC,5,92,seq22,16,P12
+PHC_0093,unit,parahippocampal cortex,PHC,5,93,seq22,16,P12
+PHC_0094,unit,parahippocampal cortex,PHC,5,94,seq22,16,P12
+PHC_0095,unit,parahippocampal cortex,PHC,5,95,seq22,16,P12
+PHC_0096,unit,parahippocampal cortex,PHC,5,96,seq22,16,P12
+PHC_0097,unit,parahippocampal cortex,PHC,5,97,seq22,16,P12
+PHC_0098,unit,parahippocampal cortex,PHC,5,98,seq22,16,P12
+PHC_0099,unit,parahippocampal cortex,PHC,5,99,seq22,16,P12
+PHC_0100,unit,parahippocampal cortex,PHC,5,100,seq22,16,P12
+PHC_0101,unit,parahippocampal cortex,PHC,5,101,seq10,3,P03
+PHC_0102,unit,parahippocampal cortex,PHC,5,102,seq06,17,P13
+PHC_0103,unit,parahippocampal cortex,PHC,5,103,seq06,17,P13
+PHC_0104,unit,parahippocampal cortex,PHC,5,104,seq06,17,P13
+PHC_0105,unit,parahippocampal cortex,PHC,5,105,seq06,17,P13
+PHC_0106,unit,parahippocampal cortex,PHC,5,106,seq06,17,P13
+PHC_0107,unit,parahippocampal cortex,PHC,5,107,seq06,17,P13
+PHC_0108,unit,parahippocampal cortex,PHC,5,108,seq06,17,P13
+PHC_0109,unit,parahippocampal cortex,PHC,5,109,seq06,17,P13
+PHC_0110,unit,parahippocampal cortex,PHC,5,110,seq06,17,P13
+PHC_0111,unit,parahippocampal cortex,PHC,5,111,seq06,17,P13
+PHC_0112,unit,parahippocampal cortex,PHC,5,112,seq08,1,P01
+PHC_0113,unit,parahippocampal cortex,PHC,5,113,seq10,3,P03
+PHC_0114,unit,parahippocampal cortex,PHC,5,114,seq06,17,P13
+PHC_0115,unit,parahippocampal cortex,PHC,5,115,seq06,17,P13
+PHC_0116,unit,parahippocampal cortex,PHC,5,116,seq06,17,P13
+PHC_0117,unit,parahippocampal cortex,PHC,5,117,seq06,17,P13
+PHC_0118,unit,parahippocampal cortex,PHC,5,118,seq06,17,P13
+PHC_0119,unit,parahippocampal cortex,PHC,5,119,seq06,17,P13
+PHC_0120,unit,parahippocampal cortex,PHC,5,120,seq06,17,P13
+PHC_0121,unit,parahippocampal cortex,PHC,5,121,seq06,17,P13
+PHC_0122,unit,parahippocampal cortex,PHC,5,122,seq06,17,P13
+PHC_0123,unit,parahippocampal cortex,PHC,5,123,seq06,17,P13
+PHC_0124,unit,parahippocampal cortex,PHC,5,124,seq10,3,P03
+PHC_0125,unit,parahippocampal cortex,PHC,5,125,seq06,17,P13
+PHC_0126,unit,parahippocampal cortex,PHC,5,126,seq06,17,P13
+PHC_0127,unit,parahippocampal cortex,PHC,5,127,seq06,17,P13
+PHC_0128,unit,parahippocampal cortex,PHC,5,128,seq06,17,P13
+PHC_0129,unit,parahippocampal cortex,PHC,5,129,seq06,17,P13
+PHC_0130,unit,parahippocampal cortex,PHC,5,130,seq06,17,P13
+PHC_0131,unit,parahippocampal cortex,PHC,5,131,seq06,17,P13
+PHC_0132,unit,parahippocampal cortex,PHC,5,132,seq06,17,P13
+PHC_0133,unit,parahippocampal cortex,PHC,5,133,seq12,18,P13
+PHC_0134,unit,parahippocampal cortex,PHC,5,134,seq12,18,P13
+PHC_0135,unit,parahippocampal cortex,PHC,5,135,seq10,3,P03
+PHC_0136,unit,parahippocampal cortex,PHC,5,136,seq12,18,P13
+PHC_0137,unit,parahippocampal cortex,PHC,5,137,seq12,18,P13
+PHC_0138,unit,parahippocampal cortex,PHC,5,138,seq12,18,P13
+PHC_0139,unit,parahippocampal cortex,PHC,5,139,seq12,18,P13
+PHC_0140,unit,parahippocampal cortex,PHC,5,140,seq12,18,P13
+PHC_0141,unit,parahippocampal cortex,PHC,5,141,seq12,18,P13
+PHC_0142,unit,parahippocampal cortex,PHC,5,142,seq12,18,P13
+PHC_0143,unit,parahippocampal cortex,PHC,5,143,seq12,18,P13
+PHC_0144,unit,parahippocampal cortex,PHC,5,144,seq12,18,P13
+PHC_0145,unit,parahippocampal cortex,PHC,5,145,seq12,18,P13
+PHC_0146,unit,parahippocampal cortex,PHC,5,146,seq13,4,P04
+PHC_0147,unit,parahippocampal cortex,PHC,5,147,seq12,18,P13
+PHC_0148,unit,parahippocampal cortex,PHC,5,148,seq12,18,P13
+PHC_0149,unit,parahippocampal cortex,PHC,5,149,seq12,18,P13
+PHC_0150,unit,parahippocampal cortex,PHC,5,150,seq12,18,P13
+PHC_0151,unit,parahippocampal cortex,PHC,5,151,seq12,18,P13
+PHC_0152,unit,parahippocampal cortex,PHC,5,152,seq12,18,P13
+PHC_0153,unit,parahippocampal cortex,PHC,5,153,seq12,18,P13
+PHC_0154,unit,parahippocampal cortex,PHC,5,154,seq12,18,P13
+PHC_0155,unit,parahippocampal cortex,PHC,5,155,seq12,18,P13
+PHC_0156,unit,parahippocampal cortex,PHC,5,156,seq12,18,P13
+PHC_0157,unit,parahippocampal cortex,PHC,5,157,seq13,4,P04
+PHC_0158,unit,parahippocampal cortex,PHC,5,158,seq12,18,P13
+PHC_0159,unit,parahippocampal cortex,PHC,5,159,seq03,19,P13
+PHC_0160,unit,parahippocampal cortex,PHC,5,160,seq03,19,P13
+PHC_0161,unit,parahippocampal cortex,PHC,5,161,seq03,19,P13
+PHC_0162,unit,parahippocampal cortex,PHC,5,162,seq03,19,P13
+PHC_0163,unit,parahippocampal cortex,PHC,5,163,seq03,19,P13
+PHC_0164,unit,parahippocampal cortex,PHC,5,164,seq03,19,P13
+PHC_0165,unit,parahippocampal cortex,PHC,5,165,seq03,19,P13
+PHC_0166,unit,parahippocampal cortex,PHC,5,166,seq03,19,P13
+PHC_0167,unit,parahippocampal cortex,PHC,5,167,seq03,19,P13
+PHC_0168,unit,parahippocampal cortex,PHC,5,168,seq13,4,P04
+PHC_0169,unit,parahippocampal cortex,PHC,5,169,seq03,19,P13
+PHC_0170,unit,parahippocampal cortex,PHC,5,170,seq03,19,P13
+PHC_0171,unit,parahippocampal cortex,PHC,5,171,seq03,19,P13
+PHC_0172,unit,parahippocampal cortex,PHC,5,172,seq03,19,P13
+PHC_0173,unit,parahippocampal cortex,PHC,5,173,seq03,19,P13
+PHC_0174,unit,parahippocampal cortex,PHC,5,174,seq03,19,P13
+PHC_0175,unit,parahippocampal cortex,PHC,5,175,seq03,19,P13
+PHC_0176,unit,parahippocampal cortex,PHC,5,176,seq03,19,P13
+PHC_0177,unit,parahippocampal cortex,PHC,5,177,seq03,19,P13
+PHC_0178,unit,parahippocampal cortex,PHC,5,178,seq03,19,P13
+PHC_0179,unit,parahippocampal cortex,PHC,5,179,seq13,4,P04
+PHC_0180,unit,parahippocampal cortex,PHC,5,180,seq03,19,P13
+PHC_0181,unit,parahippocampal cortex,PHC,5,181,seq03,19,P13
+PHC_0182,unit,parahippocampal cortex,PHC,5,182,seq02,20,P14
+PHC_0183,unit,parahippocampal cortex,PHC,5,183,seq02,20,P14
+PHC_0184,unit,parahippocampal cortex,PHC,5,184,seq02,20,P14
+PHC_0185,unit,parahippocampal cortex,PHC,5,185,seq02,20,P14
+PHC_0186,unit,parahippocampal cortex,PHC,5,186,seq02,20,P14
+PHC_0187,unit,parahippocampal cortex,PHC,5,187,seq02,20,P14
+PHC_0188,unit,parahippocampal cortex,PHC,5,188,seq02,20,P14
+PHC_0189,unit,parahippocampal cortex,PHC,5,189,seq02,20,P14
+PHC_0190,unit,parahippocampal cortex,PHC,5,190,seq13,4,P04
+PHC_0191,unit,parahippocampal cortex,PHC,5,191,seq02,20,P14
+PHC_0192,unit,parahippocampal cortex,PHC,5,192,seq02,20,P14
+PHC_0193,unit,parahippocampal cortex,PHC,5,193,seq02,20,P14
+PHC_0194,unit,parahippocampal cortex,PHC,5,194,seq02,20,P14
+PHC_0195,unit,parahippocampal cortex,PHC,5,195,seq02,20,P14
+PHC_0196,unit,parahippocampal cortex,PHC,5,196,seq02,20,P14
+PHC_0197,unit,parahippocampal cortex,PHC,5,197,seq02,20,P14
+PHC_0198,unit,parahippocampal cortex,PHC,5,198,seq02,20,P14
+PHC_0199,unit,parahippocampal cortex,PHC,5,199,seq02,20,P14
+PHC_0200,unit,parahippocampal cortex,PHC,5,200,seq02,20,P14
+PHC_0201,unit,parahippocampal cortex,PHC,5,201,seq13,4,P04
+PHC_0202,unit,parahippocampal cortex,PHC,5,202,seq02,20,P14
+PHC_0203,unit,parahippocampal cortex,PHC,5,203,seq02,20,P14
+PHC_0204,unit,parahippocampal cortex,PHC,5,204,seq02,20,P14
+PHC_0205,unit,parahippocampal cortex,PHC,5,205,seq02,20,P14
+PHC_0206,unit,parahippocampal cortex,PHC,5,206,seq02,20,P14
+PHC_0207,unit,parahippocampal cortex,PHC,5,207,seq02,20,P14
+PHC_0208,unit,parahippocampal cortex,PHC,5,208,seq02,20,P14
+PHC_0209,unit,parahippocampal cortex,PHC,5,209,seq02,20,P14
+PHC_0210,unit,parahippocampal cortex,PHC,5,210,seq02,20,P14
+PHC_0211,unit,parahippocampal cortex,PHC,5,211,seq02,20,P14
+PHC_0212,unit,parahippocampal cortex,PHC,5,212,seq13,4,P04
+PHC_0213,unit,parahippocampal cortex,PHC,5,213,seq02,20,P14
+PHC_0214,unit,parahippocampal cortex,PHC,5,214,seq02,20,P14
+PHC_0215,unit,parahippocampal cortex,PHC,5,215,seq02,20,P14
+PHC_0216,unit,parahippocampal cortex,PHC,5,216,seq07,21,P14
+PHC_0217,unit,parahippocampal cortex,PHC,5,217,seq07,21,P14
+PHC_0218,unit,parahippocampal cortex,PHC,5,218,seq07,21,P14
+PHC_0219,unit,parahippocampal cortex,PHC,5,219,seq07,21,P14
+PHC_0220,unit,parahippocampal cortex,PHC,5,220,seq07,21,P14
+PHC_0221,unit,parahippocampal cortex,PHC,5,221,seq15,22,P15
+PHC_0222,unit,parahippocampal cortex,PHC,5,222,seq15,22,P15
+PHC_0223,unit,parahippocampal cortex,PHC,5,223,seq08,1,P01
+PHC_0224,unit,parahippocampal cortex,PHC,5,224,seq13,4,P04
+PHC_0225,unit,parahippocampal cortex,PHC,5,225,seq15,22,P15
+PHC_0226,unit,parahippocampal cortex,PHC,5,226,seq15,22,P15
+PHC_0227,unit,parahippocampal cortex,PHC,5,227,seq15,22,P15
+PHC_0228,unit,parahippocampal cortex,PHC,5,228,seq15,22,P15
+PHC_0229,unit,parahippocampal cortex,PHC,5,229,seq15,22,P15
+PHC_0230,unit,parahippocampal cortex,PHC,5,230,seq15,22,P15
+PHC_0231,unit,parahippocampal cortex,PHC,5,231,seq15,22,P15
+PHC_0232,unit,parahippocampal cortex,PHC,5,232,seq15,22,P15
+PHC_0233,unit,parahippocampal cortex,PHC,5,233,seq15,22,P15
+PHC_0234,unit,parahippocampal cortex,PHC,5,234,seq15,22,P15
+PHC_0235,unit,parahippocampal cortex,PHC,5,235,seq13,4,P04
+PHC_0236,unit,parahippocampal cortex,PHC,5,236,seq15,22,P15
+PHC_0237,unit,parahippocampal cortex,PHC,5,237,seq23,23,P16
+PHC_0238,unit,parahippocampal cortex,PHC,5,238,seq23,23,P16
+PHC_0239,unit,parahippocampal cortex,PHC,5,239,seq23,23,P16
+PHC_0240,unit,parahippocampal cortex,PHC,5,240,seq23,23,P16
+PHC_0241,unit,parahippocampal cortex,PHC,5,241,seq23,23,P16
+PHC_0242,unit,parahippocampal cortex,PHC,5,242,seq23,23,P16
+PHC_0243,unit,parahippocampal cortex,PHC,5,243,seq23,23,P16
+PHC_0244,unit,parahippocampal cortex,PHC,5,244,seq23,23,P16
+PHC_0245,unit,parahippocampal cortex,PHC,5,245,seq23,23,P16
+PHC_0246,unit,parahippocampal cortex,PHC,5,246,seq13,4,P04
+PHC_0247,unit,parahippocampal cortex,PHC,5,247,seq23,23,P16
+PHC_0248,unit,parahippocampal cortex,PHC,5,248,seq23,23,P16
+PHC_0249,unit,parahippocampal cortex,PHC,5,249,seq23,23,P16
+PHC_0250,unit,parahippocampal cortex,PHC,5,250,seq23,23,P16
+PHC_0251,unit,parahippocampal cortex,PHC,5,251,seq23,23,P16
+PHC_0252,unit,parahippocampal cortex,PHC,5,252,seq23,23,P16
+PHC_0253,unit,parahippocampal cortex,PHC,5,253,seq23,23,P16
+PHC_0254,unit,parahippocampal cortex,PHC,5,254,seq23,23,P16
+PHC_0255,unit,parahippocampal cortex,PHC,5,255,seq23,23,P16
+PHC_0256,unit,parahippocampal cortex,PHC,5,256,seq23,23,P16
+PHC_0257,unit,parahippocampal cortex,PHC,5,257,seq13,4,P04
+PHC_0258,unit,parahippocampal cortex,PHC,5,258,seq23,23,P16
+PHC_0259,unit,parahippocampal cortex,PHC,5,259,seq24,24,P16
+PHC_0260,unit,parahippocampal cortex,PHC,5,260,seq24,24,P16
+PHC_0261,unit,parahippocampal cortex,PHC,5,261,seq24,24,P16
+PHC_0262,unit,parahippocampal cortex,PHC,5,262,seq24,24,P16
+PHC_0263,unit,parahippocampal cortex,PHC,5,263,seq24,24,P16
+PHC_0264,unit,parahippocampal cortex,PHC,5,264,seq24,24,P16
+PHC_0265,unit,parahippocampal cortex,PHC,5,265,seq24,24,P16
+PHC_0266,unit,parahippocampal cortex,PHC,5,266,seq24,24,P16
+PHC_0267,unit,parahippocampal cortex,PHC,5,267,seq24,24,P16
+PHC_0268,unit,parahippocampal cortex,PHC,5,268,seq13,4,P04
+PHC_0269,unit,parahippocampal cortex,PHC,5,269,seq24,24,P16
+PHC_0270,unit,parahippocampal cortex,PHC,5,270,seq24,24,P16
+PHC_0271,unit,parahippocampal cortex,PHC,5,271,seq24,24,P16
+PHC_0272,unit,parahippocampal cortex,PHC,5,272,seq24,24,P16
+PHC_0273,unit,parahippocampal cortex,PHC,5,273,seq24,24,P16
+PHC_0274,unit,parahippocampal cortex,PHC,5,274,seq24,24,P16
+PHC_0275,unit,parahippocampal cortex,PHC,5,275,seq24,24,P16
+PHC_0276,unit,parahippocampal cortex,PHC,5,276,seq21,25,P16
+PHC_0277,unit,parahippocampal cortex,PHC,5,277,seq21,25,P16
+PHC_0278,unit,parahippocampal cortex,PHC,5,278,seq21,25,P16
+PHC_0279,unit,parahippocampal cortex,PHC,5,279,seq13,4,P04
+PHC_0280,unit,parahippocampal cortex,PHC,5,280,seq21,25,P16
+PHC_0281,unit,parahippocampal cortex,PHC,5,281,seq21,25,P16
+PHC_0282,unit,parahippocampal cortex,PHC,5,282,seq21,25,P16
+PHC_0283,unit,parahippocampal cortex,PHC,5,283,seq21,25,P16
+PHC_0284,unit,parahippocampal cortex,PHC,5,284,seq21,25,P16
+PHC_0285,unit,parahippocampal cortex,PHC,5,285,seq21,25,P16
+PHC_0286,unit,parahippocampal cortex,PHC,5,286,seq21,25,P16
+PHC_0287,unit,parahippocampal cortex,PHC,5,287,seq21,25,P16
+PHC_0288,unit,parahippocampal cortex,PHC,5,288,seq21,25,P16
+PHC_0289,unit,parahippocampal cortex,PHC,5,289,seq21,25,P16
+PHC_0290,unit,parahippocampal cortex,PHC,5,290,seq13,4,P04
+PHC_0291,unit,parahippocampal cortex,PHC,5,291,seq21,25,P16
+PHC_0292,unit,parahippocampal cortex,PHC,5,292,seq21,25,P16
+PHC_0293,unit,parahippocampal cortex,PHC,5,293,seq21,25,P16
+PHC_0294,unit,parahippocampal cortex,PHC,5,294,seq21,25,P16
+PHC_0295,unit,parahippocampal cortex,PHC,5,295,seq21,25,P16
+PHC_0296,unit,parahippocampal cortex,PHC,5,296,seq21,25,P16
+PHC_0297,unit,parahippocampal cortex,PHC,5,297,seq21,25,P16
+PHC_0298,unit,parahippocampal cortex,PHC,5,298,seq21,25,P16
+PHC_0299,unit,parahippocampal cortex,PHC,5,299,seq21,25,P16
+PHC_0300,unit,parahippocampal cortex,PHC,5,300,seq21,25,P16
+PHC_0301,unit,parahippocampal cortex,PHC,5,301,seq13,4,P04
+PHC_0302,unit,parahippocampal cortex,PHC,5,302,seq21,25,P16
+PHC_0303,unit,parahippocampal cortex,PHC,5,303,seq21,25,P16
+PHC_0304,unit,parahippocampal cortex,PHC,5,304,seq21,25,P16
+PHC_0305,unit,parahippocampal cortex,PHC,5,305,seq14,26,P17
+PHC_0306,unit,parahippocampal cortex,PHC,5,306,seq14,26,P17
+PHC_0307,unit,parahippocampal cortex,PHC,5,307,seq14,26,P17
+PHC_0308,unit,parahippocampal cortex,PHC,5,308,seq14,26,P17
+PHC_0309,unit,parahippocampal cortex,PHC,5,309,seq14,26,P17
+PHC_0310,unit,parahippocampal cortex,PHC,5,310,seq14,26,P17
+PHC_0311,unit,parahippocampal cortex,PHC,5,311,seq14,26,P17
+PHC_0312,unit,parahippocampal cortex,PHC,5,312,seq13,4,P04
+PHC_0313,unit,parahippocampal cortex,PHC,5,313,seq14,26,P17
+PHC_0314,unit,parahippocampal cortex,PHC,5,314,seq14,26,P17
+PHC_0315,unit,parahippocampal cortex,PHC,5,315,seq14,26,P17
+PHC_0316,unit,parahippocampal cortex,PHC,5,316,seq14,26,P17
+PHC_0317,unit,parahippocampal cortex,PHC,5,317,seq14,26,P17
+PHC_0318,unit,parahippocampal cortex,PHC,5,318,seq14,26,P17
+PHC_0319,unit,parahippocampal cortex,PHC,5,319,seq14,26,P17
+PHC_0320,unit,parahippocampal cortex,PHC,5,320,seq14,26,P17
+PHC_0321,unit,parahippocampal cortex,PHC,5,321,seq14,26,P17
+PHC_0322,unit,parahippocampal cortex,PHC,5,322,seq14,26,P17
+PHC_0323,unit,parahippocampal cortex,PHC,5,323,seq13,4,P04
+PHC_0324,unit,parahippocampal cortex,PHC,5,324,seq14,26,P17
+PHC_0325,unit,parahippocampal cortex,PHC,5,325,seq14,26,P17
+PHC_0326,unit,parahippocampal cortex,PHC,5,326,seq14,26,P17
+PHC_0327,unit,parahippocampal cortex,PHC,5,327,seq14,26,P17
+PHC_0328,unit,parahippocampal cortex,PHC,5,328,seq14,26,P17
+PHC_0329,unit,parahippocampal cortex,PHC,5,329,seq14,26,P17
+PHC_0330,unit,parahippocampal cortex,PHC,5,330,seq14,26,P17
+PHC_0331,unit,parahippocampal cortex,PHC,5,331,seq14,26,P17
+PHC_0332,unit,parahippocampal cortex,PHC,5,332,seq14,26,P17
+PHC_0333,unit,parahippocampal cortex,PHC,5,333,seq14,26,P17
+PHC_0334,unit,parahippocampal cortex,PHC,5,334,seq08,1,P01
+PHC_0335,unit,parahippocampal cortex,PHC,5,335,seq13,4,P04
+PHC_0336,unit,parahippocampal cortex,PHC,5,336,seq25,27,P17
+PHC_0337,unit,parahippocampal cortex,PHC,5,337,seq25,27,P17
+PHC_0338,unit,parahippocampal cortex,PHC,5,338,seq25,27,P17
+PHC_0339,unit,parahippocampal cortex,PHC,5,339,seq25,27,P17
+PHC_0340,unit,parahippocampal cortex,PHC,5,340,seq25,27,P17
+PHC_0341,unit,parahippocampal cortex,PHC,5,341,seq25,27,P17
+PHC_0342,unit,parahippocampal cortex,PHC,5,342,seq25,27,P17
+PHC_0343,unit,parahippocampal cortex,PHC,5,343,seq25,27,P17
+PHC_0344,unit,parahippocampal cortex,PHC,5,344,seq25,27,P17
+PHC_0345,unit,parahippocampal cortex,PHC,5,345,seq25,27,P17
+PHC_0346,unit,parahippocampal cortex,PHC,5,346,seq13,4,P04
+PHC_0347,unit,parahippocampal cortex,PHC,5,347,seq25,27,P17
+PHC_0348,unit,parahippocampal cortex,PHC,5,348,seq25,27,P17
+PHC_0349,unit,parahippocampal cortex,PHC,5,349,seq25,27,P17
+PHC_0350,unit,parahippocampal cortex,PHC,5,350,seq25,27,P17
+PHC_0351,unit,parahippocampal cortex,PHC,5,351,seq25,27,P17
+PHC_0352,unit,parahippocampal cortex,PHC,5,352,seq25,27,P17
+PHC_0353,unit,parahippocampal cortex,PHC,5,353,seq25,27,P17
+PHC_0354,unit,parahippocampal cortex,PHC,5,354,seq25,27,P17
+PHC_0355,unit,parahippocampal cortex,PHC,5,355,seq25,27,P17
+PHC_0356,unit,parahippocampal cortex,PHC,5,356,seq25,27,P17
+PHC_0357,unit,parahippocampal cortex,PHC,5,357,seq13,4,P04
+PHC_0358,unit,parahippocampal cortex,PHC,5,358,seq13,4,P04
+PHC_0359,unit,parahippocampal cortex,PHC,5,359,seq13,4,P04
+PHC_0360,unit,parahippocampal cortex,PHC,5,360,seq13,4,P04
+PHC_0361,unit,parahippocampal cortex,PHC,5,361,seq13,4,P04
+PHC_0362,unit,parahippocampal cortex,PHC,5,362,seq13,4,P04
+PHC_0363,unit,parahippocampal cortex,PHC,5,363,seq20,5,P05
+PHC_0364,unit,parahippocampal cortex,PHC,5,364,seq20,5,P05
+PHC_0365,unit,parahippocampal cortex,PHC,5,365,seq08,1,P01
+PHC_0366,unit,parahippocampal cortex,PHC,5,366,seq20,5,P05
+PHC_0367,unit,parahippocampal cortex,PHC,5,367,seq20,5,P05
+PHC_0368,unit,parahippocampal cortex,PHC,5,368,seq20,5,P05
+PHC_0369,unit,parahippocampal cortex,PHC,5,369,seq20,5,P05
+PHC_0370,unit,parahippocampal cortex,PHC,5,370,seq20,5,P05
+PHC_0371,unit,parahippocampal cortex,PHC,5,371,seq20,5,P05
+PHC_0372,unit,parahippocampal cortex,PHC,5,372,seq20,5,P05
+PHC_0373,unit,parahippocampal cortex,PHC,5,373,seq20,5,P05
+PHC_0374,unit,parahippocampal cortex,PHC,5,374,seq20,5,P05
+PHC_0375,unit,parahippocampal cortex,PHC,5,375,seq20,5,P05
+PHC_0376,unit,parahippocampal cortex,PHC,5,376,seq08,1,P01
+PHC_0377,unit,parahippocampal cortex,PHC,5,377,seq20,5,P05
+PHC_0378,unit,parahippocampal cortex,PHC,5,378,seq20,5,P05
+PHC_0379,unit,parahippocampal cortex,PHC,5,379,seq20,5,P05
+PHC_0380,unit,parahippocampal cortex,PHC,5,380,seq20,5,P05
+PHC_0381,unit,parahippocampal cortex,PHC,5,381,seq20,5,P05
+PHC_0382,unit,parahippocampal cortex,PHC,5,382,seq09,6,P05
+PHC_0383,unit,parahippocampal cortex,PHC,5,383,seq09,6,P05
+PHC_0384,unit,parahippocampal cortex,PHC,5,384,seq09,6,P05
+PHC_0385,unit,parahippocampal cortex,PHC,5,385,seq09,6,P05
+PHC_0386,unit,parahippocampal cortex,PHC,5,386,seq09,6,P05
+PHC_0387,unit,parahippocampal cortex,PHC,5,387,seq26,2,P02
+PHC_0388,unit,parahippocampal cortex,PHC,5,388,seq09,6,P05
+PHC_0389,unit,parahippocampal cortex,PHC,5,389,seq09,6,P05
+PHC_0390,unit,parahippocampal cortex,PHC,5,390,seq05,7,P06
+PHC_0391,unit,parahippocampal cortex,PHC,5,391,seq05,7,P06
+PHC_0392,unit,parahippocampal cortex,PHC,5,392,seq05,7,P06
+PHC_0393,unit,parahippocampal cortex,PHC,5,393,seq05,7,P06
+PHC_0394,unit,parahippocampal cortex,PHC,5,394,seq05,7,P06
+PHC_0395,unit,parahippocampal cortex,PHC,5,395,seq05,7,P06
+PHC_0396,unit,parahippocampal cortex,PHC,5,396,seq05,7,P06
+PHC_0397,unit,parahippocampal cortex,PHC,5,397,seq05,7,P06
+PHC_0398,unit,parahippocampal cortex,PHC,5,398,seq26,2,P02
+PHC_0399,unit,parahippocampal cortex,PHC,5,399,seq05,7,P06
+PHC_0400,unit,parahippocampal cortex,PHC,5,400,seq05,7,P06
+PHC_0401,unit,parahippocampal cortex,PHC,5,401,seq05,7,P06
+PHC_0402,unit,parahippocampal cortex,PHC,5,402,seq05,7,P06
+PHC_0403,unit,parahippocampal cortex,PHC,5,403,seq05,7,P06
+PHC_0404,unit,parahippocampal cortex,PHC,5,404,seq05,7,P06
+PHC_0405,unit,parahippocampal cortex,PHC,5,405,seq05,7,P06
+PHC_0406,unit,parahippocampal cortex,PHC,5,406,seq05,7,P06
+PHC_0407,unit,parahippocampal cortex,PHC,5,407,seq05,7,P06
+PHC_0408,unit,parahippocampal cortex,PHC,5,408,seq05,7,P06
+PHC_0409,unit,parahippocampal cortex,PHC,5,409,seq26,2,P02
+PHC_0410,unit,parahippocampal cortex,PHC,5,410,seq11,9,P07
+PHC_0411,unit,parahippocampal cortex,PHC,5,411,seq11,9,P07
+PHC_0412,unit,parahippocampal cortex,PHC,5,412,seq11,9,P07
+PHC_0413,unit,parahippocampal cortex,PHC,5,413,seq11,9,P07
+PHC_0414,unit,parahippocampal cortex,PHC,5,414,seq11,9,P07
+PHC_0415,unit,parahippocampal cortex,PHC,5,415,seq11,9,P07
+PHC_0416,unit,parahippocampal cortex,PHC,5,416,seq11,9,P07
+PHC_0417,unit,parahippocampal cortex,PHC,5,417,seq11,9,P07
+PHC_0418,unit,parahippocampal cortex,PHC,5,418,seq11,9,P07
+PHC_0419,unit,parahippocampal cortex,PHC,5,419,seq17,10,P08
