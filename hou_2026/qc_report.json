@@ -1,0 +1,352 @@
+{
+ "archive": "hou_2026",
+ "checked_on": "2026-12-23",
+ "counts": {
+  "paper_external_validation": 177,
+  "paper_screening_verification": 12,
+  "archive_behavior_rows": 189,
+  "archive_by_type": {
+   "external_validation": 177,
+   "screening_verification": 12
+  },
+  "stimuli": 189,
+  "molecules": 182,
+  "unresolved": 7,
+  "panelists_paper": 30,
+  "panelists_per_row_released": "aggregate only"
+ },
+ "spot_behavior": [
+  {
+   "Stimulus": "92-52-4",
+   "archive_threshold_mg_L": 0.5056,
+   "raw_Experimental_ODT_mg_L": 0.5056,
+   "archive_sd": 0.536494754584154,
+   "raw_sd": 0.536494754584154,
+   "archive_ci": [
+    0.318761032974336,
+    0.8019108561443
+   ],
+   "raw_ci": [
+    0.318761032974336,
+    0.8019108561443
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "628-99-9",
+   "archive_threshold_mg_L": 0.4041,
+   "raw_Experimental_ODT_mg_L": 0.4041,
+   "archive_sd": 0.331507824918427,
+   "raw_sd": 0.331507824918427,
+   "archive_ci": [
+    0.303895631121481,
+    0.537401122230945
+   ],
+   "raw_ci": [
+    0.303895631121481,
+    0.537401122230945
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "589-82-2",
+   "archive_threshold_mg_L": 0.7172,
+   "raw_Experimental_ODT_mg_L": 0.7172,
+   "archive_sd": 0.228384336429945,
+   "raw_sd": 0.228384336429945,
+   "archive_ci": [
+    0.282535756728428,
+    0.41844043406573
+   ],
+   "raw_ci": [
+    0.282535756728428,
+    0.41844043406573
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "108-70-3",
+   "archive_threshold_mg_L": 0.497,
+   "raw_Experimental_ODT_mg_L": 0.497,
+   "archive_sd": 0.228762131996738,
+   "raw_sd": 0.228762131996738,
+   "archive_ci": [
+    0.408281286311931,
+    0.605064735813291
+   ],
+   "raw_ci": [
+    0.408281286311931,
+    0.605064735813291
+   ],
+   "match": true
+  },
+  {
+   "Stimulus": "630-19-3",
+   "archive_threshold_mg_L": 1.5168,
+   "raw_Experimental_ODT_mg_L": 1.5168,
+   "archive_sd": 0.382792262852766,
+   "raw_sd": 0.382792262852766,
+   "archive_ci": [
+    1.09140660975962,
+    2.10795113777477
+   ],
+   "raw_ci": [
+    1.09140660975962,
+    2.10795113777477
+   ],
+   "match": true
+  }
+ ],
+ "spot_stimuli": [
+  {
+   "Stimulus": "99-86-5",
+   "name": "α-Terpinene",
+   "raw_name": "α-Terpinene",
+   "start_mg_L": 2.3921,
+   "raw_start": 2.3921,
+   "purity_pct": 95.0,
+   "purity_raw": "0.95",
+   "match": true
+  },
+  {
+   "Stimulus": "111-66-0",
+   "name": "1-Octene",
+   "raw_name": "1-Octene",
+   "start_mg_L": 2.075,
+   "raw_start": 2.075,
+   "purity_pct": 99.5,
+   "purity_raw": "≥99.5%",
+   "match": true
+  },
+  {
+   "Stimulus": "111-11-5",
+   "name": "Methyl octanoate",
+   "raw_name": "Methyl octanoate",
+   "start_mg_L": 0.0957,
+   "raw_start": 0.0957,
+   "purity_pct": 99.0,
+   "purity_raw": "0.99",
+   "match": true
+  },
+  {
+   "Stimulus": "1124-11-4",
+   "name": "Tetramethylpyrazine",
+   "raw_name": "Tetramethylpyrazine",
+   "start_mg_L": 0.905,
+   "raw_start": 0.905,
+   "purity_pct": 98.0,
+   "purity_raw": "0.98",
+   "match": true
+  },
+  {
+   "Stimulus": "122-84-9",
+   "name": "1-(4-Methoxyphenyl)-2-propanone",
+   "raw_name": "1-(4-Methoxyphenyl)-2-propanone",
+   "start_mg_L": 0.141,
+   "raw_start": 0.141,
+   "purity_pct": 98.0,
+   "purity_raw": "0.98",
+   "match": true
+  }
+ ],
+ "spot_cids": [
+  {
+   "Stimulus": "66576-71-4",
+   "source_name": "Isopropyl 2-methylbutanoate",
+   "CID": 522214,
+   "pubchem_name": "isopropyl 2-methylbutyrate",
+   "pubchem_iupac": "propan-2-yl 2-methylbutanoate"
+  },
+  {
+   "Stimulus": "94-13-3",
+   "source_name": "Propyl 4-hydroxybenzoate",
+   "CID": 7175,
+   "pubchem_name": "propylparaben",
+   "pubchem_iupac": "propyl 4-hydroxybenzoate"
+  },
+  {
+   "Stimulus": "21662-13-5",
+   "source_name": "2,6-Dodecadienal",
+   "CID": 6430759,
+   "pubchem_name": "2-trans-6-cis-dodecadienal",
+   "pubchem_iupac": "(2E,6Z)-dodeca-2,6-dienal"
+  },
+  {
+   "Stimulus": "62415-74-1",
+   "source_name": "3,4-Dibromoanisole",
+   "CID": 11391461,
+   "pubchem_name": "3,4-dibromoanisole",
+   "pubchem_iupac": "1,2-dibromo-4-methoxybenzene"
+  },
+  {
+   "Stimulus": "104-62-1",
+   "source_name": "2-Phenylethyl formate",
+   "CID": 7711,
+   "pubchem_name": "2-phenylethyl formate",
+   "pubchem_iupac": "2-phenylethyl formate"
+  },
+  {
+   "Stimulus": "99-92-3",
+   "source_name": "4'-Aminoacetophenone",
+   "CID": 7468,
+   "pubchem_name": "4'-aminoacetophenone",
+   "pubchem_iupac": "1-(4-aminophenyl)ethanone"
+  },
+  {
+   "Stimulus": "27538-09-6",
+   "source_name": "5-Ethyl-4-hydroxy-2-methyl-3(2H)-furanone",
+   "CID": 93111,
+   "pubchem_name": "5-ethyl-4-hydroxy-2-methyl-3(2h)-furanone",
+   "pubchem_iupac": "5-ethyl-4-hydroxy-2-methylfuran-3-one"
+  },
+  {
+   "Stimulus": "105-57-7",
+   "source_name": "1,1-Diethoxyethane",
+   "CID": 7765,
+   "pubchem_name": "acetal",
+   "pubchem_iupac": "1,1-diethoxyethane"
+  },
+  {
+   "Stimulus": "93-89-0",
+   "source_name": "Ethyl benzoate",
+   "CID": 7165,
+   "pubchem_name": "ethyl benzoate",
+   "pubchem_iupac": "ethyl benzoate"
+  },
+  {
+   "Stimulus": "2396-80-7",
+   "source_name": "Methyl 5-hexenoate",
+   "CID": 520082,
+   "pubchem_name": "methyl 5-hexenoate",
+   "pubchem_iupac": "methyl hex-5-enoate"
+  },
+  {
+   "Stimulus": "624-95-3",
+   "source_name": "3,3-Dimethyl-1-butanol",
+   "CID": 12233,
+   "pubchem_name": "3,3-dimethyl-1-butanol",
+   "pubchem_iupac": "3,3-dimethylbutan-1-ol"
+  },
+  {
+   "Stimulus": "105-43-1",
+   "source_name": "3-Methylpentanoic acid",
+   "CID": 7755,
+   "pubchem_name": "3-methylvaleric acid",
+   "pubchem_iupac": "3-methylpentanoic acid"
+  }
+ ],
+ "ranges": {
+  "threshold_mg_L": [
+   6.5860697374224e-07,
+   84.4214
+  ],
+  "threshold_pT": [
+   1.07354745001112,
+   9.18137367501837
+  ],
+  "pT_consistency_max_abs_diff": 0.0010299956639814312,
+  "sd_range": [
+   0.203112637933975,
+   0.605247710652301
+  ],
+  "purity_pct_range": [
+   85.0,
+   99.9
+  ],
+  "dilution_fold_unique": [
+   3
+  ]
+ },
+ "ci_not_containing_estimate": [
+  "21662-13-5",
+  "2179-60-4",
+  "24168-70-5",
+  "24683-00-9",
+  "589-82-2"
+ ],
+ "ci_formula_check": "CI95 lower = 10^(log10 ODT - t(0.975,29) * SD / sqrt(30)) for 177/189 rows (rel. tol 1e-2)",
+ "unresolved": [
+  {
+   "Stimulus": "103-09-3",
+   "name": "2-Octyl acetate",
+   "unresolved_reason": "name '2-Octyl acetate' (CAS 2051-50-5) but CAS 103-09-3 is 2-ethylhexyl acetate"
+  },
+  {
+   "Stimulus": "105-30-6",
+   "name": "2-Methyl-1-propanol",
+   "unresolved_reason": "name '2-Methyl-1-propanol' (CAS 78-83-1) but CAS 105-30-6 is 2-methyl-1-pentanol"
+  },
+  {
+   "Stimulus": "123-54-6",
+   "name": "Pentane-2,3-dione",
+   "unresolved_reason": "name 'Pentane-2,3-dione' (CAS 600-14-6, also a separate row) but CAS 123-54-6 is pentane-2,4-dione"
+  },
+  {
+   "Stimulus": "21948-70-9",
+   "name": "2-Ethyl-3-(methylthio)pyrazine",
+   "unresolved_reason": "name '2-Ethyl-3-(methylthio)pyrazine' but CAS 21948-70-9 is 2-(methylthio)pyrazine"
+  },
+  {
+   "Stimulus": "28588-75-2",
+   "name": "(1R,2R)-(-)-Methyl 3-oxo-2-(2-(Z)-pentenyl)cyclopentane-1-acetate",
+   "unresolved_reason": "name is methyl jasmonate isomer '(1R,2R)-(-)-Methyl 3-oxo-2-(2-(Z)-pentenyl)cyclopentaneacetate' but CAS 28588-75-2 is bis(2-methyl-3-furyl) disulfide"
+  },
+  {
+   "Stimulus": "3658-77-3",
+   "name": "2,5-Dimethyl-4-methoxy-3(2H)-furanone",
+   "unresolved_reason": "name '2,5-Dimethyl-4-methoxy-3(2H)-furanone' (mesifurane, CAS 4077-47-8) but CAS 3658-77-3 is 4-hydroxy-2,5-dimethyl-3(2H)-furanone (furaneol)"
+  },
+  {
+   "Stimulus": "58632-95-4",
+   "name": "Phenylacetonitrile",
+   "unresolved_reason": "name 'Phenylacetonitrile' (CAS 140-29-4) but CAS 58632-95-4 is BOC-ON (tert-butyl cyano(phenyl)methylideneamino carbonate)"
+  }
+ ],
+ "cid_overlap_with_archives": {
+  "molecules": 151,
+  "sharma_2021a": 132,
+  "sharma_2021b": 132,
+  "foodb": 126,
+  "goodscents": 126,
+  "leffingwell": 125,
+  "flavordb": 123,
+  "superscent": 92,
+  "arctander_1960": 80,
+  "sigma_2014": 77,
+  "snitz_2013": 77,
+  "mayhew_2022": 67,
+  "flavornet": 62,
+  "aromadb": 47,
+  "ifra_2019": 46,
+  "keller_2016": 44,
+  "wakayama_2019": 30,
+  "leon": 28,
+  "freesolve": 26,
+  "burton_2022": 25,
+  "t3db": 22,
+  "abraham_2012": 21,
+  "ma_2012": 21,
+  "ravia_2020": 18,
+  "weiss_2012": 15,
+  "bushdid_2014": 14,
+  "ma_2021": 13,
+  "foodcomex": 11,
+  "dravnieks_1985": 10,
+  "chae_2019": 9,
+  "haddad_2008": 9,
+  "mainland_2015": 9,
+  "keller_2012": 8,
+  "slone_2017": 7,
+  "iurilli_2017": 6,
+  "jones_2019": 5,
+  "scott_2014": 5,
+  "ahmed_2018": 3,
+  "manoel_2021": 3,
+  "soh_2013": 3,
+  "nakayama_2022": 2,
+  "optical_rotation": 2,
+  "snitz_2019": 2,
+  "arshamian_2022": 1,
+  "nagappan_2021": 1
+ }
+}
