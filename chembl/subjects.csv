@@ -1,0 +1,36 @@
+Subject,target_chembl_id,pref_name,gene_symbol,species,tax_id,accession,variant,variant_accession,target_type
+CHEMBL1926495,CHEMBL1926495,Trace amine-associated receptor 1,TAAR1,Macaca mulatta,9544,Q8HZ64,,,trace amine-associated receptor
+CHEMBL2176792,CHEMBL2176792,Trace amine-associated receptor 7b,Taar7b,Mus musculus,10090,Q5QD11,,,trace amine-associated receptor
+CHEMBL2176813,CHEMBL2176813,Trace amine-associated receptor 7b,Taar7b,Rattus norvegicus,10116,Q923X8,,,trace amine-associated receptor
+CHEMBL2366416,CHEMBL2366416,Odorant-binding protein 1,obp1,Acyrthosiphon pisum,7029,C1KUY1,,,odorant-binding protein
+CHEMBL2366417,CHEMBL2366417,Odorant-binding protein 2,obp2,Acyrthosiphon pisum,7029,C1KUY2,,,odorant-binding protein
+CHEMBL2366418,CHEMBL2366418,Odorant-binding protein 3,obp3,Acyrthosiphon pisum,7029,C1KUY3,,,odorant-binding protein
+CHEMBL3714046,CHEMBL3714046,Trace amine-associated receptor 5,TAAR5,Homo sapiens,9606,O14804,,,trace amine-associated receptor
+CHEMBL3721312,CHEMBL3721312,Olfactory receptor 5K1,OR5K1,Homo sapiens,9606,Q8NHB7,,,olfactory receptor
+CHEMBL3784908,CHEMBL3784908,Trace amine-associated receptor 5,Taar5,Mus musculus,10090,Q5QD14,,,trace amine-associated receptor
+CHEMBL3833,CHEMBL3833,Trace amine-associated receptor 1,Taar1,Rattus norvegicus,10116,Q923Y9,,,trace amine-associated receptor
+CHEMBL3833_D102A,CHEMBL3833,Trace amine-associated receptor 1,Taar1,Rattus norvegicus,10116,Q923Y9,D102A,Q923Y9,trace amine-associated receptor
+CHEMBL3833_M268T,CHEMBL3833,Trace amine-associated receptor 1,Taar1,Rattus norvegicus,10116,Q923Y9,M268T,Q923Y9,trace amine-associated receptor
+CHEMBL3833_N287Y,CHEMBL3833,Trace amine-associated receptor 1,Taar1,Rattus norvegicus,10116,Q923Y9,N287Y,Q923Y9,trace amine-associated receptor
+CHEMBL4523454,CHEMBL4523454,Olfactory receptor 51E2,OR51E2,Homo sapiens,9606,Q9H255,,,olfactory receptor
+CHEMBL4523902,CHEMBL4523902,Trace amine-associated receptor 8,TAAR8,Homo sapiens,9606,Q969N4,,,trace amine-associated receptor
+CHEMBL4523910,CHEMBL4523910,Trace amine-associated receptor 6,TAAR6,Homo sapiens,9606,Q96RI8,,,trace amine-associated receptor
+CHEMBL4523911,CHEMBL4523911,Trace amine-associated receptor 9,TAAR9,Homo sapiens,9606,Q96RI9,,,trace amine-associated receptor
+CHEMBL4523927,CHEMBL4523927,Trace amine-associated receptor 2,TAAR2,Homo sapiens,9606,Q9P1P5,,,trace amine-associated receptor
+CHEMBL4908,CHEMBL4908,Trace amine-associated receptor 1,Taar1,Mus musculus,10090,Q923Y8,,,trace amine-associated receptor
+CHEMBL4908_D102A,CHEMBL4908,Trace amine-associated receptor 1,Taar1,Mus musculus,10090,Q923Y8,D102A,Q923Y8,trace amine-associated receptor
+CHEMBL4908_T268M,CHEMBL4908,Trace amine-associated receptor 1,Taar1,Mus musculus,10090,Q923Y8,T268M,Q923Y8,trace amine-associated receptor
+CHEMBL4908_Y287N,CHEMBL4908,Trace amine-associated receptor 1,Taar1,Mus musculus,10090,Q923Y8,Y287N,Q923Y8,trace amine-associated receptor
+CHEMBL5857,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,,,trace amine-associated receptor
+CHEMBL5857_D103A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,D103A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_F186A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,F186A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_F195A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,F195A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_F267A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,F267A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_F268A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,F268A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_G293A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,G293A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_I104A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,I104A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_I290A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,I290A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_V184A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,V184A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_W264A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,W264A,Q96RJ0,trace amine-associated receptor
+CHEMBL5857_Y294A,CHEMBL5857,Trace amine-associated receptor 1,TAAR1,Homo sapiens,9606,Q96RJ0,Y294A,Q96RJ0,trace amine-associated receptor
+CHEMBL6067080,CHEMBL6067080,Olfactory receptor 10J3,OR10J3,Homo sapiens,9606,Q5JRS4,,,olfactory receptor
