@@ -1,0 +1,347 @@
+{
+ "archive": "villiere_2019",
+ "all_pass": true,
+ "n_checks": 68,
+ "checks": [
+  {
+   "check": "n_wines",
+   "pass": true,
+   "detail": "archive 16 vs article 16 (8 PN + 8 CF)"
+  },
+  {
+   "check": "n_grape_varieties",
+   "pass": true,
+   "detail": "{'Pinot Noir': 8, 'Cabernet Franc': 8}"
+  },
+  {
+   "check": "n_sensory_descriptors",
+   "pass": true,
+   "detail": "archive 33 vs article Table 2: 33"
+  },
+  {
+   "check": "n_panelists",
+   "pass": true,
+   "detail": "archive 16 vs article: 16 trained panelists"
+  },
+  {
+   "check": "repetitions",
+   "pass": true,
+   "detail": "archive {'orthonasal': 3, 'retronasal': 2} vs article: 3 ortho, 2 retro"
+  },
+  {
+   "check": "sensory_columns",
+   "pass": true,
+   "detail": "archive conditions {'orthonasal': 1584, 'retronasal': 1056} vs Zenodo description {'orthonasal': 1584, 'retronasal': 1056} (2640 total)"
+  },
+  {
+   "check": "n_behavior_1_rows",
+   "pass": true,
+   "detail": "42240 = 16 wines x 2640 conditions"
+  },
+  {
+   "check": "n_gco_judges",
+   "pass": true,
+   "detail": "archive 8 vs article: 8 experienced judges"
+  },
+  {
+   "check": "n_gco_zones",
+   "pass": true,
+   "detail": "archive 81 vs Zenodo description: 81 odor-active compounds (729 columns = 81 x 9)"
+  },
+  {
+   "check": "gco_zone_kinds",
+   "pass": true,
+   "detail": "{'identified': 40, 'unidentified': 34, 'coelution': 5, 'ambiguous_isomer': 2}; article/Zenodo: 34 zones named by apex index; List_GC-MS-O names 49 CAS-identified compounds"
+  },
+  {
+   "check": "n_behavior_2_rows",
+   "pass": true,
+   "detail": "10368 = 81 zones x 16 wines x 8 judges"
+  },
+  {
+   "check": "n_vocs",
+   "pass": true,
+   "detail": "45 VOCs (article Table 3: 45), 720 rows"
+  },
+  {
+   "check": "gco_total_detections",
+   "pass": true,
+   "detail": "archive 2778 vs source sum of Number_of_detection 2778"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "PN2 Senso_ortho_Panelist13_BellPepper_r1: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "CF8 Senso_ortho_Panelist10_CherryStone_r1: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "PN8 Senso_ortho_Panelist8_BlackberryFresh_r2: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "CF2 Senso_ortho_Panelist4_Smoky_r1: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "CF2 Senso_retro_Panelist12_Toasty_r1: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "PN6 Senso_ortho_Panelist1_Hay_r1: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "CF7 Senso_retro_Panelist11_Butter_r2: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "CF6 Senso_ortho_Panelist13_Musk_r1: raw 0 vs archive 0.0"
+  },
+  {
+   "check": "spot_behavior_1_nonzero",
+   "pass": true,
+   "detail": "PN7 Senso_ortho_Panelist15_Artichoke_r2: raw 3.6 vs archive 3.6"
+  },
+  {
+   "check": "spot_behavior_1_nonzero",
+   "pass": true,
+   "detail": "PN3 Senso_ortho_Panelist2_Pepper_r2: raw 0.1 vs archive 0.1"
+  },
+  {
+   "check": "spot_behavior_1_nonzero",
+   "pass": true,
+   "detail": "CF7 Senso_ortho_Panelist8_Hay_r2: raw 1.2 vs archive 1.2"
+  },
+  {
+   "check": "spot_behavior_1_nonzero",
+   "pass": true,
+   "detail": "PN6 Senso_retro_Panelist3_BlackcurrantFresh_r2: raw 0.7 vs archive 0.7"
+  },
+  {
+   "check": "spot_behavior_1_nonzero",
+   "pass": true,
+   "detail": "PN4 Senso_ortho_Panelist7_Brioche_r1: raw 0.1 vs archive 0.1"
+  },
+  {
+   "check": "spot_behavior_1_nonzero",
+   "pass": true,
+   "detail": "CF4 Senso_retro_Panelist13_Woody_r1: raw 4.7 vs archive 4.7"
+  },
+  {
+   "check": "share_zero_ratings",
+   "pass": true,
+   "detail": "0.621 of ratings are 0 (descriptor not perceived)"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "PN2 ApexI1696_Odor_descriptor_Judge6: raw None vs archive detected=False nan"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "CF7 7446-09-5_Odor_descriptor_Judge2: raw None vs archive detected=False nan"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "CF3 123-07-9 and 620-17-7_Odor_descriptor_Judge8: raw 'Dry vegetable' vs archive detected=True 'Dry vegetable'"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "PN1 600-14-6_Odor_descriptor_Judge7: raw None vs archive detected=False nan"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "CF5 25773-40-4_Odor_descriptor_Judge8: raw None vs archive detected=False nan"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "CF1 123-51-3_Odor_descriptor_Judge5: raw 'Other' vs archive detected=True 'Other'"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "CF8 110-19-0_Odor_descriptor_Judge8: raw None vs archive detected=False nan"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "PN2 123-07-9 and 620-17-7_Odor_descriptor_Judge4: raw None vs archive detected=False nan"
+  },
+  {
+   "check": "spot_behavior_2_detected",
+   "pass": true,
+   "detail": "CF2 7452-79-1_Odor_descriptor_Judge3: raw 'Vanilla, soft' vs archive 'Vanilla, soft'"
+  },
+  {
+   "check": "spot_behavior_2_detected",
+   "pass": true,
+   "detail": "CF8 123-92-2_Odor_descriptor_Judge4: raw 'Floral' vs archive 'Floral'"
+  },
+  {
+   "check": "spot_behavior_2_detected",
+   "pass": true,
+   "detail": "CF2 503-74-2_Odor_descriptor_Judge6: raw 'Feet' vs archive 'Feet'"
+  },
+  {
+   "check": "spot_behavior_2_detected",
+   "pass": true,
+   "detail": "CF2 ApexI2149_Odor_descriptor_Judge4: raw 'Leather' vs archive 'Leather'"
+  },
+  {
+   "check": "spot_behavior_2_detected",
+   "pass": true,
+   "detail": "CF8 97-62-1_Odor_descriptor_Judge5: raw 'Woody' vs archive 'Woody'"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "PN3 105-68-0 (Isoamyl propionate): raw 0.601 ug/L, ion 57 vs archive 0.601, ion 57"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "CF8 64-19-7 (Acetic acid): raw 633000 ug/L, ion 60 vs archive 633000.0, ion 60"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "CF2 431-03-8 (2,3-Butanedione): raw 1420 ug/L, ion 86 vs archive 1420.0, ion 86"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "CF2 23726-93-4 (Damascenone): raw 3.09 ug/L, ion 121 vs archive 3.09, ion 121"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "PN1 79-77-6 (beta-Ionone): raw 0.49 ug/L, ion 177 vs archive 0.49, ion 177"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "PN7 106-32-1 (Ethyl octanoate): raw 541 ug/L, ion 172 vs archive 541.0, ion 172"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "PN4 503-74-2 (Isovaleric acid): raw 1250 ug/L, ion 60 vs archive 1250.0, ion 60"
+  },
+  {
+   "check": "spot_physicochemical_1",
+   "pass": true,
+   "detail": "CF2 75-18-3 (Dimethyl Sulfide): raw 109 ug/L, ion 62 vs archive 109.0, ion 62"
+  },
+  {
+   "check": "spot_stimuli_wine",
+   "pass": true,
+   "detail": "PN8: raw ('Pinot Noir', 2009, 'Ladoix') vs archive ('Pinot Noir', 2009, 'Ladoix')"
+  },
+  {
+   "check": "spot_stimuli_wine",
+   "pass": true,
+   "detail": "CF8: raw ('Cabernet Franc', 2010, 'Saumur Rouge') vs archive ('Cabernet Franc', 2010, 'Saumur Rouge')"
+  },
+  {
+   "check": "spot_stimuli_wine",
+   "pass": true,
+   "detail": "PN1: raw ('Pinot Noir', 2010, 'Bourgogne') vs archive ('Pinot Noir', 2010, 'Bourgogne')"
+  },
+  {
+   "check": "spot_stimuli_wine",
+   "pass": true,
+   "detail": "PN4: raw ('Pinot Noir', 2009, 'Bourgogne Hautes Côtes de Beaune') vs archive ('Pinot Noir', 2009, 'Bourgogne Hautes Côtes de Beaune')"
+  },
+  {
+   "check": "spot_stimuli_wine",
+   "pass": true,
+   "detail": "PN3: raw ('Pinot Noir', 2009, 'Bourgogne') vs archive ('Pinot Noir', 2009, 'Bourgogne')"
+  },
+  {
+   "check": "lri_vs_article_table4",
+   "pass": true,
+   "detail": "GCO_431-03-8: article 979 vs archive 979.0"
+  },
+  {
+   "check": "lri_vs_article_table4",
+   "pass": true,
+   "detail": "GCO_24683-00-9: article 1540 vs archive 1540.0"
+  },
+  {
+   "check": "lri_vs_article_table4",
+   "pass": true,
+   "detail": "GCO_3268-49-3: article 1470 vs archive 1470.0"
+  },
+  {
+   "check": "lri_vs_article_table4",
+   "pass": true,
+   "detail": "GCO_108-39-4|106-44-5: article 2080 vs archive 2080.0"
+  },
+  {
+   "check": "lri_vs_article_table4",
+   "pass": true,
+   "detail": "GCO_123-07-9|620-17-7: article 2179 vs archive 2179.0"
+  },
+  {
+   "check": "lri_vs_article_table4",
+   "pass": true,
+   "detail": "GCO_74-93-1: article 700 vs archive 700.0"
+  },
+  {
+   "check": "intensity_range",
+   "pass": true,
+   "detail": "min 0.0, max 10.0 (article: 14 cm line scale -> 0-10)"
+  },
+  {
+   "check": "concentration_positive",
+   "pass": true,
+   "detail": "min 0.000908, max 641000.0 ug/L headspace"
+  },
+  {
+   "check": "no_missing_values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "descriptor_blank_iff_not_detected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "molecules_equal_used",
+   "pass": true,
+   "detail": "68 molecules; used by stimuli/mixtures/VOC table 68"
+  },
+  {
+   "check": "all_voc_resolved",
+   "pass": true,
+   "detail": "0 VOC rows without CID"
+  },
+  {
+   "check": "cid_name_table",
+   "pass": true,
+   "detail": "176 Acetic acid -> acetic acid; 177 Acetaldehyde -> acetaldehyde; 240 Benzaldehyde -> benzaldehyde; 244 Benzene methanol -> benzyl alcohol; 264 Butyric acid -> butyric acid; 460 2-Methoxyphenol -> guaiacol; 650 2,3-Butanedione -> 2,3-butanedione; 702 Ethanol -> ethanol; 878 Methanethiol -> methanethiol; 957 1-Octanol -> 1-octanol; 996 Phenol -> phenol; 998 Benzene acetaldehyde -> phenylacetaldehyde; 998 Phenylacetaldehyde -> phenylacetaldehyde; 999 Phenylacetic acid -> phenylacetic acid; 1032 Propionic acid -> propionic acid; 1068 Dimethyl Sulfide -> dimethyl sulfide; 1068 Dimethyl sulfide -> dimethyl sulfide; 1119 Sulphur dioxide -> sulfur dioxide; 2879 p-Cresol -> p-cresol; 2969 Decanoic acid -> decanoic acid; 6054 2-Phenylethanol -> 2-phenylethanol; 6054 Benzene ethanol -> 2-phenylethanol; 6658 Methyl-2-methylpropenoate -> methyl methacrylate; 7041 2,6-Dimethoxyphenol -> 2,6-dimethoxyphenol; 7302 Butyrolactone -> gamma-butyrolactone; 7342 Ethyl isobutyrate -> ethyl isobutyrate; 7342 Ethyl-2-methylpropanoate -> ethyl isobutyrate; 7344 Ethyl lactate -> ethyl lactate; 7654 Phenethyl acetate -> phenethyl acetate; 7720 2-Ethylhexan-1-ol -> 2-ethylhexan-1-ol; 7749 Ethyl propanoate -> ethyl propionate; 7749 Ethyl propionate -> ethyl propionate; 7762 Ethyl butanoate -> ethyl butyrate; 7762 Ethyl butyrate -> ethyl butyrate; 7772 Isoamyl propionate -> isoamyl propionate; 7799 Ethyl octanoate -> ethyl octanoate; 7800 Ethyl dodecanoate -> ethyl laurate; 7945 Ethyl isovalerate -> ethyl isovalerate; 7945 Ethyl-3-methylbutanoate -> ethyl isovalerate; 8038 2-Methylpropyl acetate -> isobutyl acetate; 8048 Ethyl decanoate -> ethyl decanoate; 8103 1-Hexanol -> 1-hexanol; 8723 2-Methyl-1-butanol -> 2-methyl-1-butanol; 8857 Ethyl acetate -> ethyl acetate; 8892 Hexanoic acid -> hexanoic acid; 8908 Hexyl acetate -> hexyl acetate; 10430 Isovaleric acid -> isovaleric acid; 10448 Methionol -> methionol; 10993 trans-3-Hexen-1-ol -> hex-3-en-1-ol; 11552 3-Methylbutanal -> 3-methylbutanal; 11747 2,3-Pentanedione -> 2,3-pentanedione; 12209 2-Methylbutyl acetate -> 2-methylbutyl acetate; 12217 Pentyl propionate -> pentyl propionate; 12296 4-Methyl-1-pentanol -> 4-methyl-1-pentanol; 18635 Methional -> 3-(methylthio)propionaldehyde; 19309 Furaneol -> furaneol; 24020 Ethyl 2-methylbutyrate -> ethyl 2-methylbutyrate; 24020 Ethyl-2-methylbutanoate -> ethyl 2-methylbutyrate; 31242 4-Ethylphenol -> 4-ethylphenol; 31260 3-Methyl-1-butanol -> isoamyl alcohol; 31265 Ethyl caproate -> ethyl hexanoate; 31265 Ethyl hexanoate -> ethyl hexanoate; 31272 Butyl acetate -> butyl acetate; 31276 3-Methylbutyl acetate -> isoamyl acetate; 31276 Isoamyl acetate -> isoamyl acetate; 32594 2-Isobutyl-3-methoxypyrazine -> 2-isobutyl-3-methoxypyrazine; 32594 3-Isobutyl-2-methoxypyrazine -> 2-isobutyl-3-methoxypyrazine; 33166 3-Isopropyl-2-methoxypyrazine -> 2-isopropyl-3-methoxypyrazine; 33931 Homofuraneol -> 2-ethyl-4-hydroxy-5-methyl-3(2h)-furanone; 61346 1-Octen-3-one -> 1-octen-3-one; 62465 4-Ethyl guaïacol -> 4-ethyl-2-methoxyphenol; 62465 4-Ethyl-2-methoxyphenol -> 4-ethyl-2-methoxyphenol; 62572 Ethyl 3-hydroxybutyrate -> ethyl 3-hydroxybutyrate; 62900 Whyskeylactone -> oaklactone; 92839 1-Phenoxy-2-propanol -> 1-phenoxy-2-propanol; 357781 Ethyl 6-hydroxyhexanoate -> ethyl 6-hydroxyhexanoate; 521348 3-Mercapto-1-hexanol -> 3-mercapto-1-hexanol; 638014 beta-Ionone -> beta-ionone; 5282108 alpha-Ionone -> alpha-ionone; 5366074 Damascenone -> beta-damascenone"
+  },
+  {
+   "check": "subjects",
+   "pass": true,
+   "detail": "24 = 16 panelists + 8 GC-O judges"
+  }
+ ]
+}
