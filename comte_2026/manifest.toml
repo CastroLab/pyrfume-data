@@ -1,0 +1,38 @@
+# Manifest for Comte et al., 2026: Spodoptera picta pheromone receptors SpicOR5 / SpicOR75 (SSR in Drosophila at1 neurons) — link-only
+[source]
+doi = "10.1186/s12915-026-02717-1"
+url = "https://github.com/chemosim-lab/Data_Phero_SpicOR5-75"
+title = "Odorant receptor structures predict the major female sex pheromone component in a moth"
+authors = "A Comte, Z Wei, H Li, W-Z Xing, R Moracci, J Zhang, S Fiorucci, E Jacquin-Joly"
+year = 2026
+tags = "moth;receptorResponse;electrophysiology;academic"
+license = "No license (GitHub data repository); article CC-BY-4.0"
+license_url = "https://github.com/chemosim-lab/Data_Phero_SpicOR5-75"
+license_class = "link_only"
+terms = "Data repository https://github.com/chemosim-lab/Data_Phero_SpicOR5-75 (commit 703877c36ff53be264f5933c6e456f7e3c7ff808) contains only README.md and SSR_SpicOR5_SpicOR75.xlsx: no LICENSE file and no license statement. The article (BMC Biology 24:193, 2026; PMC13591803) is licensed separately: \"This article is licensed under a Creative Commons Attribution 4.0 International License\" (https://creativecommons.org/licenses/by/4.0/). Its Data availability statement reads: \"The experimental data from single-sensillum recordings were deposited on GitHub (https://github.com/chemosim-lab/Data_Phero_SpicOR5-75). Raw data are accessible in this repository, and all other data are available from the corresponding authors upon reasonable request.\" The article's own supplement (Additional file 1, CC BY) holds figures S1-S5 and primer tables only, no SSR data."
+accessed = 2026-12-23
+extra = "LINK-ONLY (STANDARDS 12.2): the SSR data live only in an unlicensed GitHub repository, so no data files are committed; main.py downloads SSR_SpicOR5_SpicOR75.xlsx from raw.githubusercontent.com pinned to commit 703877c3 (sha256-verified) and builds molecules/stimuli/subjects/physiology_1/physiology_2 locally (default ~/pyrfume_downloads/comte_2026/build/). A byte-identical copy of the xlsx is also in https://github.com/arcomte/Data-from-Odorant-receptor-structures-predict-the-major-female-sex-pheromone-component-in-a-moth (commit 0e82fcbd, also unlicensed); the chemosim-lab repo is used because the article names it. If the maintainers judge the deposit covered by the article's CC BY licence, switch license_class to oa_supplement and commit the tables. DATA: SpicOR5 and SpicOR75 from Spodoptera picta, each expressed in Drosophila at1 OSNs (UAS-SpicORx; Or67d-GAL4), single-sensillum recordings, 8 flies per stimulus. Screen: 26 moth pheromone compounds (P1-P26) at 10 ug on the cartridge + controls (blank cartridge, hexane, cVA 10 ug). Dose-responses (0.001-100 ug, 6 doses): SpicOR5 to P14 (Z,E)-9,11-14:OAc; SpicOR75 to P3, P6, P13, P14, P17, P18, P19. Response = spontaneous-subtracted firing rate (spikes/s); the source computes it as 2 x (After Stim - Before Stim) (cell formulas, e.g. =(G31-F31)*2), consistent with spike counts in 0.5 s windows, but the window length is not stated, so before/after values are kept as before_stim_raw / after_stim_raw. Stimulus IDs: <code>_<dose>ug (e.g. P14_10ug), plus blank and hexane. SOURCE ISSUES (kept, not corrected): (1) sheet 'Dose response OR5 ' computes the mean and SEM over flies F#1-F#7 only (=AVERAGE(N3:T3)) although 8 flies are listed and 'Repeats' = 8; physiology_2 gives the recomputed 8-fly mean/SEM and the source values side by side. (2) In 6 cells the summary block's typed per-fly values differ in sign from the per-fly recording blocks (SpicOR5 screen P23 fly 8; SpicOR75 screen cVA fly 4, P3 fly 3, P10 fly 3, P16 fly 5; SpicOR75 dose-response P6 0.1 ug fly 6); physiology_1 follows the recording blocks (which carry the file numbers and before/after counts); physiology_2 column n_flies_differing_from_source_summary flags these. (3) Source label 'P7 / (Z,E)-7,9,12:OAc' read as (Z,E)-7,9-12:OAc, and '14:Oac' as 14:OAc (panel.py). CHEMISTRY: CIDs from the source abbreviations converted to isomeric SMILES (build_cids_cache.py) and matched by exact InChIKey in the PubChem bulk files; CAS numbers in stimuli.csv are NOT in this source: they come from the identical panel's Table S2 in Li et al. 2023 PNAS (doi:10.1073/pnas.2221166120; the article states the panel is the same) and were used only as a cross-check. Subjects: gene_symbol = source receptor names; no accession or variant is given by the source or article (sequences were annotated from the S. picta genome and are shown only in Additional file 1 Fig. S1), so those columns are omitted. Overlap: 0 rows in M2OR (M2OR_20230428 predates the paper) and none in DoOR (moth receptors)."
+
+[raw]
+"SSR_SpicOR5_SpicOR75.xlsx" = { description = "SSR data workbook (4 sheets: Screen panel OR5, Dose response OR5, Screen panel OR75, Dose response OR75), GitHub chemosim-lab/Data_Phero_SpicOR5-75 at commit 703877c36ff53be264f5933c6e456f7e3c7ff808; unlicensed, not committed", url = "https://raw.githubusercontent.com/chemosim-lab/Data_Phero_SpicOR5-75/703877c36ff53be264f5933c6e456f7e3c7ff808/SSR_SpicOR5_SpicOR75.xlsx", sha256 = "bd4af5100d7c59a46ad8e15df97a91972d7ef03aaf020238c8f950932d5e36c2", size_bytes = 110330 }
+
+[processed]
+# Built locally by main.py (link-only; not committed):
+#   molecules.csv     CID, MolecularWeight, IsomericSMILES, IUPACName, name
+#   stimuli.csv       Stimulus, CID, name, compound_code, abbreviation (as in source), CAS (from Li et al. 2023 Table S2), dose_ug_on_cartridge, solvent
+#   subjects.csv      Subject, gene_symbol, species, expression_system, genotype
+#   physiology_1.csv  per-fly long form: Stimulus, Subject, experiment (screen|dose_response), fly (1-8), fly_id, recording_file, before_stim_raw, after_stim_raw, net_firing_rate_Hz
+#   physiology_2.csv  summary: Stimulus, Subject, experiment, n_flies, mean_net_firing_rate_Hz, sem_net_firing_rate_Hz (recomputed over 8 flies), source_mean_net_firing_rate_Hz, source_sem_net_firing_rate_Hz, source_n_reported, n_flies_differing_from_source_summary
+
+[code]
+"main.py" = "Link-only workflow: downloads the pinned xlsx (sha256-verified) and builds the standard tables locally"
+"panel.py" = "Stimulus panel: source compound codes P1-P26 and controls, abbreviations, cross-check CAS numbers"
+"build_cids_cache.py" = "Builds cids_cache.json: pheromone abbreviation -> isomeric SMILES -> InChIKey match in PubChem bulk files (tools/pubchem_bulk.py)"
+
+[qc]  # counts of the locally built tables (link-only: not committed); validated with a temporary non-link manifest
+validator_version = "1.1"
+n_stimuli = 64
+n_molecules = 28
+n_rows = 1008
+unresolved_stimuli = 1
+notes = "physiology_1 896 per-fly rows + physiology_2 112 summary rows; the 1 unresolved stimulus is the blank (empty cartridge), which has no molecule. Local build: 0 errors, 0 warnings; main.py byte-identical across two clean runs."
