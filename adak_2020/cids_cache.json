@@ -1,0 +1,119 @@
+{
+ "lookups": {
+  "1-Octanol": {
+   "candidates": [
+    957
+   ],
+   "cid": 957,
+   "via": "name"
+  },
+  "1-Propanol": {
+   "candidates": [
+    1031
+   ],
+   "cid": 1031,
+   "via": "name"
+  },
+  "1-isobutanol": {
+   "candidates": [
+    131751222
+   ],
+   "cid": 131751222,
+   "note": "name-only cross-check, overridden: the sole synonym match 131751222 is an unrelated glycoside (spurious PubChem synonym); CID taken from the paper's formula (CH3)2CHCH2OH -> CC(C)CO -> 6560. See main.py NAME_CONFLICTS_ACCEPTED.",
+   "via": "name"
+  },
+  "2-Butanol": {
+   "candidates": [
+    6568
+   ],
+   "cid": 6568,
+   "via": "name"
+  },
+  "2-propanol": {
+   "candidates": [
+    3776
+   ],
+   "cid": 3776,
+   "via": "name"
+  },
+  "CC(C)CO": {
+   "candidates": [
+    6560
+   ],
+   "cid": 6560,
+   "inchikey": "ZXEKIIBDNHEJCQ-UHFFFAOYSA-N",
+   "via": "smiles"
+  },
+  "CC(C)O": {
+   "candidates": [
+    3776
+   ],
+   "cid": 3776,
+   "inchikey": "KFZMGEQAYNKOFK-UHFFFAOYSA-N",
+   "via": "smiles"
+  },
+  "CCC(C)O": {
+   "candidates": [
+    6568
+   ],
+   "cid": 6568,
+   "inchikey": "BTANRVKWQNVYAZ-UHFFFAOYSA-N",
+   "via": "smiles"
+  },
+  "CCCCCCCCO": {
+   "candidates": [
+    957
+   ],
+   "cid": 957,
+   "inchikey": "KBPLFHHGFOOTCA-UHFFFAOYSA-N",
+   "via": "smiles"
+  },
+  "CCCO": {
+   "candidates": [
+    1031
+   ],
+   "cid": 1031,
+   "inchikey": "BDERNNFJNOPAEC-UHFFFAOYSA-N",
+   "via": "smiles"
+  }
+ },
+ "properties": {
+  "1031": {
+   "CID": 1031,
+   "IUPACName": "propan-1-ol",
+   "IsomericSMILES": "CCCO",
+   "MolecularWeight": 60.1,
+   "name": "1-propanol"
+  },
+  "3776": {
+   "CID": 3776,
+   "IUPACName": "propan-2-ol",
+   "IsomericSMILES": "CC(C)O",
+   "MolecularWeight": 60.1,
+   "name": "isopropyl alcohol"
+  },
+  "6560": {
+   "CID": 6560,
+   "IUPACName": "2-methylpropan-1-ol",
+   "IsomericSMILES": "CC(C)CO",
+   "MolecularWeight": 74.12,
+   "name": "isobutanol"
+  },
+  "6568": {
+   "CID": 6568,
+   "IUPACName": "butan-2-ol",
+   "IsomericSMILES": "CCC(C)O",
+   "MolecularWeight": 74.12,
+   "name": "2-butanol"
+  },
+  "957": {
+   "CID": 957,
+   "IUPACName": "octan-1-ol",
+   "IsomericSMILES": "CCCCCCCCO",
+   "MolecularWeight": 130.23,
+   "name": "1-octanol"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

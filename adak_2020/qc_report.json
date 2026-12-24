@@ -1,0 +1,252 @@
+{
+ "archive": "adak_2020",
+ "n_checks": 17,
+ "n_pass": 17,
+ "checks": [
+  {
+   "check": "n_sensors",
+   "pass": true,
+   "expected": 5,
+   "observed": 5,
+   "source": "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset: 'Five different QCM gas sensors'"
+  },
+  {
+   "check": "n_alcohols",
+   "pass": true,
+   "expected": 5,
+   "observed": 5,
+   "source": "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset: '1-octanol, 1-propanol, 2-butanol, 2-propanol and 1-isobutanol'"
+  },
+  {
+   "check": "n_concentrations",
+   "pass": true,
+   "expected": 5,
+   "observed": 5,
+   "source": "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset / doi:10.1016/j.jestch.2019.06.011 Table 1"
+  },
+  {
+   "check": "n_stimuli",
+   "pass": true,
+   "expected": 25,
+   "observed": 25,
+   "source": "5 alcohols x 5 concentrations"
+  },
+  {
+   "check": "n_instances",
+   "pass": true,
+   "expected": 125,
+   "observed": 125,
+   "source": "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset: '# Instances 125'"
+  },
+  {
+   "check": "n_features_per_instance",
+   "pass": true,
+   "expected": 10,
+   "observed": 10,
+   "source": "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset: '# Features 8' is the UCI metadata value; the files carry 10 response columns (5 concentrations x 2 channels) + 5 class columns; this check uses the file structure"
+  },
+  {
+   "check": "samples_per_stimulus_sensor_channel",
+   "pass": true,
+   "expected": 5,
+   "observed": 5,
+   "source": "doi:10.1016/j.jestch.2019.06.011 \u00a72: 'five samples are taken in each gas concentration'"
+  },
+  {
+   "check": "n_measurement_rows",
+   "pass": true,
+   "expected": 1250,
+   "observed": 1250,
+   "source": "5 sensors x 5 alcohols x 5 conc x 5 samples x 2 channels"
+  },
+  {
+   "check": "no_missing",
+   "pass": true,
+   "expected": 0,
+   "observed": 0,
+   "source": "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset: 'Has Missing Values? No'"
+  },
+  {
+   "check": "all_values_match_raw",
+   "pass": true,
+   "expected": 0,
+   "observed": 0,
+   "source": "raw zip, re-parsed with csv module"
+  },
+  {
+   "check": "spot_check_10_random_measurements",
+   "pass": true,
+   "expected": "match",
+   "observed": [
+    {
+     "archive": "1-isobutanol_c5 QCM3 ch1 sample5 = -262.01",
+     "raw": "QCM3.csv line 26 col 9 (0.400_0.600) = -262.01"
+    },
+    {
+     "archive": "2-butanol_c3 QCM6 ch1 sample2 = -255.59",
+     "raw": "QCM6.csv line 13 col 5 (0.600_0.400) = -255.59"
+    },
+    {
+     "archive": "1-isobutanol_c1 QCM6 ch2 sample1 = -55.55",
+     "raw": "QCM6.csv line 22 col 2 (0.799_0.201) = -55.55"
+    },
+    {
+     "archive": "1-isobutanol_c2 QCM6 ch1 sample5 = -149.03",
+     "raw": "QCM6.csv line 26 col 3 (0.700_0.300) = -149.03"
+    },
+    {
+     "archive": "2-propanol_c1 QCM7 ch2 sample1 = -35.6",
+     "raw": "QCM7.csv line 17 col 2 (0.799_0.201) = -35.6"
+    },
+    {
+     "archive": "1-octanol_c2 QCM10 ch1 sample3 = -26.67",
+     "raw": "QCM10.csv line 4 col 3 (0.700_0.300) = -26.67"
+    },
+    {
+     "archive": "2-propanol_c3 QCM10 ch1 sample3 = -80.79",
+     "raw": "QCM10.csv line 19 col 5 (0.600_0.400) = -80.79"
+    },
+    {
+     "archive": "1-octanol_c4 QCM12 ch1 sample4 = -74.09",
+     "raw": "QCM12.csv line 5 col 7 (0.501_0.499) = -74.09"
+    },
+    {
+     "archive": "1-isobutanol_c5 QCM12 ch2 sample1 = -239.19",
+     "raw": "QCM12.csv line 22 col 10 (0.400_0.600) = -239.19"
+    },
+    {
+     "archive": "1-isobutanol_c1 QCM12 ch1 sample5 = -59.0",
+     "raw": "QCM12.csv line 26 col 1 (0.799_0.201) = -59.00"
+    }
+   ],
+   "source": "raw zip"
+  },
+  {
+   "check": "frequency_shift_negative",
+   "pass": true,
+   "expected": "all < 0 (mass loading lowers f, Sauerbrey Eq. 1)",
+   "observed": [
+    -447.74,
+    -7.95
+   ],
+   "source": "doi:10.1016/j.jestch.2019.06.011 Eq. (1); 'frequencies are measured in Hz'"
+  },
+  {
+   "check": "air_plus_gas_equals_1ml",
+   "pass": true,
+   "expected": [
+    1.0
+   ],
+   "observed": [
+    1.0
+   ],
+   "source": "doi:10.1016/j.jestch.2019.06.011 Table 1"
+  },
+  {
+   "check": "response_grows_with_concentration",
+   "pass": true,
+   "expected": "|\u0394f| increases with gas ratio for every sensor/channel/alcohol (informational)",
+   "observed": "all 50 monotonic",
+   "source": "paper Fig. 1 trend"
+  },
+  {
+   "check": "cids_match_source_formulas",
+   "pass": true,
+   "expected": "all 5",
+   "observed": [
+    {
+     "source": "1-Octanol CH3(CH2)7OH",
+     "CID": 957,
+     "IsomericSMILES": "CCCCCCCCO",
+     "IUPACName": "octan-1-ol",
+     "structure_matches_formula": true,
+     "iupac_as_expected": true
+    },
+    {
+     "source": "1-Propanol CH3CH2CH2OH",
+     "CID": 1031,
+     "IsomericSMILES": "CCCO",
+     "IUPACName": "propan-1-ol",
+     "structure_matches_formula": true,
+     "iupac_as_expected": true
+    },
+    {
+     "source": "2-Butanol CH3CH(OH)CH2CH3",
+     "CID": 6568,
+     "IsomericSMILES": "CCC(C)O",
+     "IUPACName": "butan-2-ol",
+     "structure_matches_formula": true,
+     "iupac_as_expected": true
+    },
+    {
+     "source": "2-propanol CH3CHOHCH3",
+     "CID": 3776,
+     "IsomericSMILES": "CC(C)O",
+     "IUPACName": "propan-2-ol",
+     "structure_matches_formula": true,
+     "iupac_as_expected": true
+    },
+    {
+     "source": "1-isobutanol (CH3)2CHCH2OH",
+     "CID": 6560,
+     "IsomericSMILES": "CC(C)CO",
+     "IUPACName": "2-methylpropan-1-ol",
+     "structure_matches_formula": true,
+     "iupac_as_expected": true
+    }
+   ],
+   "source": "doi:10.1016/j.jestch.2019.06.011 Introduction (formulas)"
+  },
+  {
+   "check": "name_lookups_agree_with_formulas",
+   "pass": true,
+   "expected": "only 1-isobutanol disagrees (known spurious PubChem synonym -> CID 131751222)",
+   "observed": {
+    "1-Octanol": {
+     "name_candidates": [
+      957
+     ],
+     "formula_cid": 957
+    },
+    "1-Propanol": {
+     "name_candidates": [
+      1031
+     ],
+     "formula_cid": 1031
+    },
+    "2-Butanol": {
+     "name_candidates": [
+      6568
+     ],
+     "formula_cid": 6568
+    },
+    "2-propanol": {
+     "name_candidates": [
+      3776
+     ],
+     "formula_cid": 3776
+    },
+    "1-isobutanol": {
+     "name_candidates": [
+      131751222
+     ],
+     "formula_cid": 6560
+    }
+   },
+   "source": "cids_cache.json"
+  },
+  {
+   "check": "molecules_only_used",
+   "pass": true,
+   "expected": "equal",
+   "observed": [
+    957,
+    1031,
+    3776,
+    6560,
+    6568
+   ],
+   "source": "STANDARDS \u00a75"
+  }
+ ]
+}

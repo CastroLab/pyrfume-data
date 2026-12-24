@@ -1,0 +1,62 @@
+# Manifest for Adak et al., 2020: 5 QCM gas sensors (2 channels, MIP/NP coatings) x 5 alcohols x 5 concentrations (UCI #496)
+[source]
+doi = "10.1016/j.jestch.2019.06.011"
+url = "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset"
+title = "Classification of alcohols obtained by QCM sensors with different characteristics using ABC based neural network"
+authors = "MF Adak, P Lieberzeit, P Jarujamrus, N Yumusak"
+year = 2020
+tags = "nonbiological;chemosensor;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/496/alcohol+qcm+sensor+dataset"
+license_class = "open"
+accessed = 2026-12-23
+extra = """\
+Data: UCI Machine Learning Repository #496 'Alcohol QCM Sensor' (donated 2019-07-21), data DOI 10.24432/C5KC7M, \
+creators M Adak, P Lieberzeit, P Jarujamrus, N Yumusak. UCI licence text: 'This dataset is licensed under a Creative \
+Commons Attribution 4.0 International (CC BY 4.0) license.' (The paper itself, Eng. Sci. Technol. Int. J. 23(3):463-469, \
+is CC BY-NC-ND 4.0; only the UCI data release is redistributed here, under CC BY 4.0.) \
+DESIGN: 5 quartz-crystal-microbalance sensors (QCM3, QCM6, QCM7, QCM10, QCM12) with MIP:NP ratios 1:1, 1:0, 1:0.5, 1:2, \
+0:1 (subjects.csv); each sensor has 2 channels. Liquid alcohol in a 50 ml glass tube; the gas is passed over the sensor \
+at 5 air:gas ratios (ml) 0.799:0.201, 0.700:0.300, 0.600:0.400, 0.501:0.499, 0.400:0.600, 25 C, pure-air cleaning 30 min \
+at start and 7 min between concentrations; 5 samples per concentration. Measured quantity: frequency shift in Hz \
+(paper: 'frequencies are measured in Hz', Sauerbrey Eq. 1); values kept exactly as released (all negative). \
+STIMULI: 25 = 5 alcohols x 5 concentration levels. Concentration is given by the source only as the air and gas volumes \
+(ml) of Table 1; gas_fraction_v_v = gas/(air+gas) is derived (air+gas = 1.000 ml at every level). The source does not \
+state the vapour concentration of the 'gas' (headspace of the liquid), so no ppm value is given. \
+ALCOHOL IDENTITY: CIDs come from SMILES transcribed 1:1 from the condensed formulas printed in the paper \
+(CH3(CH2)7OH, CH3CH2CH2OH, CH3CH(OH)CH2CH3, CH3CHOHCH3, (CH3)2CHCH2OH) and resolved via InChIKey with the offline \
+PubChem bulk resolver; the source names were looked up as a cross-check and must agree when they match. The source \
+name '1-isobutanol' is non-standard; its formula (CH3)2CHCH2OH is 2-methylpropan-1-ol (isobutanol, CID 6560). WARNING for reusers: in PubChem the synonym '1-isobutanol' matches only CID 131751222, an unrelated acetylated glycoside (C21H27NO10); a name-based lookup would silently give the wrong molecule. main.py overrides that one name lookup by the formula (NAME_CONFLICTS_ACCEPTED); the other 4 names agree with their formulas. \
+2-butanol has no stereo in the source and maps to the unspecified-stereo CID 6568. The source spelling is kept in \
+stimuli.csv 'name'. \
+INTERPRETATION (documented in main.py): each raw response header '<air>_<gas>' appears twice; the first is taken as \
+channel 1 and the second as channel 2 (UCI/paper only say data of 'channel 1 and 2' are collected). The 5 consecutive \
+rows per alcohol in each file are the 5 samples. The paper says 'One of these channel includes molecularly imprinted \
+polymers (MIP), and the other includes nanoparticles (NP)' but also that QCM6 is MIP-only and QCM12 NP-only, so channel \
+materials are not assigned; polymer, nanoparticle material and resonance frequency are not given by the source. \
+COUNTS: 125 instances (UCI '# Instances 125') = 5 sensors x 25 rows; 1250 measurement values in physiology_1.csv. UCI's \
+'# Features 8' metadata does not match the files (10 response columns + 5 one-hot class columns). \
+OVERLAP: none with existing pyrfume archives or other candidates in the chemdb/e-nose registry (third-party ML mirrors of UCI #496 may exist; they add no data). \
+Everything is committed; nothing is remote."""
+
+[raw]
+"uci496_alcohol_qcm_sensor_dataset.zip" = "Exact zip from https://archive.ics.uci.edu/static/public/496/alcohol+qcm+sensor+dataset.zip (renamed only), 5,704 bytes, sha256 70232d29cf0a8c52b1f128b24cccd631dae0eee5d894a9dcb183fea5df245fd7; contains 'QCM Sensor Alcohol Dataset/QCM{3,6,7,10,12}.csv'"
+
+[processed]
+"molecules.csv" = "The 5 alcohols (PubChem, offline bulk resolver)"
+"stimuli.csv" = "25 stimuli = alcohol x concentration level. Columns: Stimulus ('<source name lowercased>_c<level>'), CID, name (source spelling), formula_in_source (paper), concentration_level (1-5), air_ratio_ml and gas_ratio_ml (paper Table 1), gas_fraction_v_v (derived gas/(air+gas)), carrier_gas"
+"subjects.csv" = "5 QCM sensors: Subject (source sensor name), model, technology, coating, mip_ratio, np_ratio (paper Table 2), n_channels"
+"physiology_1.csv" = "Long form, 1250 rows: Stimulus, Subject (sensor), channel (1|2), sample (1-5 within alcohol x concentration), frequency_shift_Hz (as released), raw_row (1-based line in the sensor's raw CSV)"
+
+[code]
+"main.py" = "Processing workflow: raw zip + cids_cache.json -> processed tables (offline, deterministic)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (one resolve + one properties call)"
+"qc.py" = "QC checks against raw data, UCI page and paper; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 25
+n_molecules = 5
+n_rows = 1250
+unresolved_stimuli = 0
+notes = "All 1250 values re-checked against the raw zip; all 5 CIDs checked against the paper's formulas"
