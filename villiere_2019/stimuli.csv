@@ -1,0 +1,98 @@
+Stimulus,CID,Mixture,name,CAS,stimulus_type,identification,lri_apex,lri_source,grape_variety,vintage,pdo,source_id
+PN1,,,"red wine PN1 (Pinot Noir, 2010, Bourgogne)",,wine,,,,Pinot Noir,2010,Bourgogne,PN1
+PN2,,,"red wine PN2 (Pinot Noir, 2009, Bourgogne)",,wine,,,,Pinot Noir,2009,Bourgogne,PN2
+PN3,,,"red wine PN3 (Pinot Noir, 2009, Bourgogne)",,wine,,,,Pinot Noir,2009,Bourgogne,PN3
+PN4,,,"red wine PN4 (Pinot Noir, 2009, Bourgogne Hautes Côtes de Beaune)",,wine,,,,Pinot Noir,2009,Bourgogne Hautes Côtes de Beaune,PN4
+PN5,,,"red wine PN5 (Pinot Noir, 2009, Savigny-lès-Beaune)",,wine,,,,Pinot Noir,2009,Savigny-lès-Beaune,PN5
+PN6,,,"red wine PN6 (Pinot Noir, 2010, Maranges)",,wine,,,,Pinot Noir,2010,Maranges,PN6
+PN7,,,"red wine PN7 (Pinot Noir, 2009, Côte de Nuits-villages)",,wine,,,,Pinot Noir,2009,Côte de Nuits-villages,PN7
+PN8,,,"red wine PN8 (Pinot Noir, 2009, Ladoix)",,wine,,,,Pinot Noir,2009,Ladoix,PN8
+CF1,,,"red wine CF1 (Cabernet Franc, 2010, Bourgueil)",,wine,,,,Cabernet Franc,2010,Bourgueil,CF1
+CF2,,,"red wine CF2 (Cabernet Franc, 2010, Chinon)",,wine,,,,Cabernet Franc,2010,Chinon,CF2
+CF3,,,"red wine CF3 (Cabernet Franc, 2009, Chinon)",,wine,,,,Cabernet Franc,2009,Chinon,CF3
+CF4,,,"red wine CF4 (Cabernet Franc, 2010, St-Nicolas-de-Bourgueil)",,wine,,,,Cabernet Franc,2010,St-Nicolas-de-Bourgueil,CF4
+CF5,,,"red wine CF5 (Cabernet Franc, 2010, Bourgueil)",,wine,,,,Cabernet Franc,2010,Bourgueil,CF5
+CF6,,,"red wine CF6 (Cabernet Franc, 2010, Bourgueil)",,wine,,,,Cabernet Franc,2010,Bourgueil,CF6
+CF7,,,"red wine CF7 (Cabernet Franc, 2010, Bourgueil)",,wine,,,,Cabernet Franc,2010,Bourgueil,CF7
+CF8,,,"red wine CF8 (Cabernet Franc, 2010, Saumur Rouge)",,wine,,,,Cabernet Franc,2010,Saumur Rouge,CF8
+GCO_100-51-6,244,,Benzene methanol,100-51-6,gco_odorant_zone,identified,1902,article_table4,,,,100-51-6
+GCO_100-52-7,240,,Benzaldehyde,100-52-7,gco_odorant_zone,identified,1561,article_table4,,,,100-52-7
+GCO_103-45-7,7654,,Phenethyl acetate,103-45-7,gco_odorant_zone,identified,1828,article_table4,,,,103-45-7
+GCO_105-37-3,7749,,Ethyl propanoate,105-37-3,gco_odorant_zone,identified,964,article_table4,,,,105-37-3
+GCO_105-54-4,7762,,Ethyl butanoate,105-54-4,gco_odorant_zone,identified,1046,article_table4,,,,105-54-4
+GCO_106-32-1,7799,,Ethyl octanoate,106-32-1,gco_odorant_zone,identified,1437,article_table4,,,,106-32-1
+GCO_106-32-1+25773-40-4,,GCO_106-32-1+25773-40-4,Ethyl octanoate + 3-Isopropyl-2-methoxypyrazine,106-32-1;25773-40-4,gco_odorant_zone,coelution,1437,article_table4,,,,106-32-1 and 25773-40-4
+GCO_106-33-2,7800,,Ethyl dodecanoate,106-33-2,gco_odorant_zone,identified,1846,article_table4,,,,106-33-2
+GCO_106-44-5,2879,,p-Cresol,106-44-5,gco_odorant_zone,identified,,,,,,106-44-5
+GCO_107-92-6,264,,Butyric acid,107-92-6,gco_odorant_zone,identified,1632,article_table4,,,,107-92-6
+GCO_108-39-4|106-44-5,,,m-Cresol or p-Cresol,108-39-4 or 106-44-5,gco_odorant_zone,ambiguous_isomer,2080,article_table4,,,,108-39-4 or 106-44-5
+GCO_108-64-5,7945,,Ethyl-3-methylbutanoate,108-64-5,gco_odorant_zone,identified,1076,article_table4,,,,108-64-5
+GCO_108-95-2,996,,Phenol,108-95-2,gco_odorant_zone,identified,1998,article_table4,,,,108-95-2
+GCO_110-19-0,8038,,2-Methylpropyl acetate,110-19-0,gco_odorant_zone,identified,1020,article_table4,,,,110-19-0
+GCO_110-38-3,8048,,Ethyl decanoate,110-38-3,gco_odorant_zone,identified,,,,,,110-38-3
+GCO_122-78-1,998,,Benzene acetaldehyde,122-78-1,gco_odorant_zone,identified,1666,article_table4,,,,122-78-1
+GCO_123-07-9|620-17-7,,,4-Ethylphenol or 3-Ethylphenol,123-07-9 or 620-17-7,gco_odorant_zone,ambiguous_isomer,2179,article_table4,,,,123-07-9 and 620-17-7
+GCO_123-51-3,31260,,3-Methyl-1-butanol,123-51-3,gco_odorant_zone,identified,1216,article_table4,,,,123-51-3
+GCO_123-66-0,31265,,Ethyl hexanoate,123-66-0,gco_odorant_zone,identified,1241,article_table4,,,,123-66-0
+GCO_123-92-2,31276,,3-Methylbutyl acetate,123-92-2,gco_odorant_zone,identified,1134,article_table4,,,,123-92-2
+GCO_141-78-6+7446-09-5,,GCO_141-78-6+7446-09-5,Ethyl acetate + Sulphur dioxide,141-78-6;7446-09-5,gco_odorant_zone,coelution,,,,,,141-78-6 and 7446-09-5
+GCO_142-62-1+51755-83-0,,GCO_142-62-1+51755-83-0,Hexanoic acid + 3-Mercapto-1-hexanol,142-62-1;51755-83-0,gco_odorant_zone,coelution,1854,article_table4,,,,142-62-1 and 51755-83-0
+GCO_24683-00-9,32594,,3-Isobutyl-2-methoxypyrazine,24683-00-9,gco_odorant_zone,identified,1540,article_table4,,,,24683-00-9
+GCO_25773-40-4,33166,,3-Isopropyl-2-methoxypyrazine,25773-40-4,gco_odorant_zone,identified,1437,article_table4,,,,25773-40-4
+GCO_2785-89-9,62465,,4-Ethyl guaïacol,2785-89-9,gco_odorant_zone,identified,2039,article_table4,,,,2785-89-9
+GCO_3268-49-3,18635,,Methional,3268-49-3,gco_odorant_zone,identified,1470,article_table4,,,,3268-49-3
+GCO_334-48-5+91-10-1,,GCO_334-48-5+91-10-1,"Decanoic acid + 2,6-Dimethoxyphenol",334-48-5;91-10-1,gco_odorant_zone,coelution,2270,article_table4,,,,334-48-5 and 91-10-1
+GCO_39212-23-2,62900,,Whyskeylactone,39212-23-2,gco_odorant_zone,identified,1987,article_table4,,,,39212-23-2
+GCO_431-03-8,650,,"2,3-Butanedione",431-03-8,gco_odorant_zone,identified,979,article_table4,,,,431-03-8
+GCO_4312-99-6,61346,,1-Octen-3-one,4312-99-6,gco_odorant_zone,identified,1309,article_table4,,,,4312-99-6
+GCO_503-74-2,10430,,Isovaleric acid,503-74-2,gco_odorant_zone,identified,1671,article_table4,,,,503-74-2
+GCO_505-10-2,10448,,Methionol,505-10-2,gco_odorant_zone,identified,1729,article_table4,,,,505-10-2
+GCO_590-86-3,11552,,3-Methylbutanal,590-86-3,gco_odorant_zone,identified,927,article_table4,,,,590-86-3
+GCO_600-14-6,11747,,"2,3-Pentanedione",600-14-6,gco_odorant_zone,identified,1063,article_table4,,,,600-14-6
+GCO_60-12-8,6054,,Benzene ethanol,60-12-8,gco_odorant_zone,identified,1926,article_table4,,,,60-12-8
+GCO_626-89-1,12296,,4-Methyl-1-pentanol,626-89-1,gco_odorant_zone,identified,1321,article_table4,,,,626-89-1
+GCO_64-17-5,702,,Ethanol,64-17-5,gco_odorant_zone,identified,942,article_table4,,,,64-17-5
+GCO_64-19-7,176,,Acetic acid,64-19-7,gco_odorant_zone,identified,1450,article_table4,,,,64-19-7
+GCO_7446-09-5,1119,,Sulphur dioxide,7446-09-5,gco_odorant_zone,identified,867,article_table4,,,,7446-09-5
+GCO_7452-79-1,24020,,Ethyl-2-methylbutanoate,7452-79-1,gco_odorant_zone,identified,1061,article_table4,,,,7452-79-1
+GCO_74-93-1,878,,Methanethiol,74-93-1,gco_odorant_zone,identified,700,article_table4,,,,74-93-1
+GCO_75-07-0,177,,Acetaldehyde,75-07-0,gco_odorant_zone,identified,715,article_table4,,,,75-07-0
+GCO_75-18-3,1068,,Dimethyl sulfide,75-18-3,gco_odorant_zone,identified,764,article_table4,,,,75-18-3
+GCO_80-62-6,6658,,Methyl-2-methylpropenoate,80-62-6,gco_odorant_zone,identified,1017,article_table4,,,,80-62-6
+GCO_90-05-1,460,,2-Methoxyphenol,90-05-1,gco_odorant_zone,identified,1877,article_table4,,,,90-05-1
+GCO_96-48-0+122-78-1,,GCO_96-48-0+122-78-1,Butyrolactone + Benzene acetaldehyde,96-48-0;122-78-1,gco_odorant_zone,coelution,1666,article_table4,,,,96-48-0 and 122-78-1
+GCO_97-62-1,7342,,Ethyl-2-methylpropanoate,97-62-1,gco_odorant_zone,identified,970,article_table4,,,,97-62-1
+GCO_ApexI1001,,,unidentified odorant zone (apex LRI 1001),,gco_odorant_zone,unidentified,1001,apex_id,,,,ApexI1001
+GCO_ApexI1035,,,unidentified odorant zone (apex LRI 1035),,gco_odorant_zone,unidentified,1035,apex_id,,,,ApexI1035
+GCO_ApexI1051,,,unidentified odorant zone (apex LRI 1051),,gco_odorant_zone,unidentified,1051,apex_id,,,,ApexI1051
+GCO_ApexI1062,,,unidentified odorant zone (apex LRI 1062),,gco_odorant_zone,unidentified,1062,apex_id,,,,ApexI1062
+GCO_ApexI1090,,,unidentified odorant zone (apex LRI 1090),,gco_odorant_zone,unidentified,1090,apex_id,,,,ApexI1090
+GCO_ApexI1093,,,unidentified odorant zone (apex LRI 1093),,gco_odorant_zone,unidentified,1093,apex_id,,,,ApexI1093
+GCO_ApexI1118,,,unidentified odorant zone (apex LRI 1118),,gco_odorant_zone,unidentified,1118,apex_id,,,,ApexI1118
+GCO_ApexI1198,,,unidentified odorant zone (apex LRI 1198),,gco_odorant_zone,unidentified,1198,apex_id,,,,ApexI1198
+GCO_ApexI1199,,,unidentified odorant zone (apex LRI 1199),,gco_odorant_zone,unidentified,1199,apex_id,,,,ApexI1199
+GCO_ApexI1292,,,unidentified odorant zone (apex LRI 1292),,gco_odorant_zone,unidentified,1292,apex_id,,,,ApexI1292
+GCO_ApexI1321,,,unidentified odorant zone (apex LRI 1321),,gco_odorant_zone,unidentified,1321,apex_id,,,,ApexI1321
+GCO_ApexI1329,,,unidentified odorant zone (apex LRI 1329),,gco_odorant_zone,unidentified,1329,apex_id,,,,ApexI1329
+GCO_ApexI1370,,,unidentified odorant zone (apex LRI 1370),,gco_odorant_zone,unidentified,1370,apex_id,,,,ApexI1370
+GCO_ApexI1539,,,unidentified odorant zone (apex LRI 1539),,gco_odorant_zone,unidentified,1539,apex_id,,,,ApexI1539
+GCO_ApexI1694,,,unidentified odorant zone (apex LRI 1694),,gco_odorant_zone,unidentified,1694,apex_id,,,,ApexI1694
+GCO_ApexI1696,,,unidentified odorant zone (apex LRI 1696),,gco_odorant_zone,unidentified,1696,apex_id,,,,ApexI1696
+GCO_ApexI1746,,,unidentified odorant zone (apex LRI 1746),,gco_odorant_zone,unidentified,1746,apex_id,,,,ApexI1746
+GCO_ApexI1748,,,unidentified odorant zone (apex LRI 1748),,gco_odorant_zone,unidentified,1748,apex_id,,,,ApexI1748
+GCO_ApexI1765,,,unidentified odorant zone (apex LRI 1765),,gco_odorant_zone,unidentified,1765,apex_id,,,,ApexI1765
+GCO_ApexI1877,,,unidentified odorant zone (apex LRI 1877),,gco_odorant_zone,unidentified,1877,apex_id,,,,ApexI1877
+GCO_ApexI2039,,,unidentified odorant zone (apex LRI 2039),,gco_odorant_zone,unidentified,2039,apex_id,,,,ApexI2039
+GCO_ApexI2061,,,unidentified odorant zone (apex LRI 2061),,gco_odorant_zone,unidentified,2061,apex_id,,,,ApexI2061
+GCO_ApexI2100,,,unidentified odorant zone (apex LRI 2100),,gco_odorant_zone,unidentified,2100,apex_id,,,,ApexI2100
+GCO_ApexI2112,,,unidentified odorant zone (apex LRI 2112),,gco_odorant_zone,unidentified,2112,apex_id,,,,ApexI2112
+GCO_ApexI2119,,,unidentified odorant zone (apex LRI 2119),,gco_odorant_zone,unidentified,2119,apex_id,,,,ApexI2119
+GCO_ApexI2146,,,unidentified odorant zone (apex LRI 2146),,gco_odorant_zone,unidentified,2146,apex_id,,,,ApexI2146
+GCO_ApexI2149,,,unidentified odorant zone (apex LRI 2149),,gco_odorant_zone,unidentified,2149,apex_id,,,,ApexI2149
+GCO_ApexI2151,,,unidentified odorant zone (apex LRI 2151),,gco_odorant_zone,unidentified,2151,apex_id,,,,ApexI2151
+GCO_ApexI2177,,,unidentified odorant zone (apex LRI 2177),,gco_odorant_zone,unidentified,2177,apex_id,,,,ApexI2177
+GCO_ApexI2186,,,unidentified odorant zone (apex LRI 2186),,gco_odorant_zone,unidentified,2186,apex_id,,,,ApexI2186
+GCO_ApexI2238,,,unidentified odorant zone (apex LRI 2238),,gco_odorant_zone,unidentified,2238,apex_id,,,,ApexI2238
+GCO_ApexI2439,,,unidentified odorant zone (apex LRI 2439),,gco_odorant_zone,unidentified,2439,apex_id,,,,ApexI2439
+GCO_ApexI591,,,unidentified odorant zone (apex LRI 591),,gco_odorant_zone,unidentified,591,apex_id,,,,ApexI591
+GCO_ApexI993,,,unidentified odorant zone (apex LRI 993),,gco_odorant_zone,unidentified,993,apex_id,,,,ApexI993

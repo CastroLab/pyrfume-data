@@ -1,0 +1,721 @@
+Stimulus,CID,CAS,compound,concentration_ug_L_headspace,quant_ion_mz,retention_time_min
+PN1,8103,111-27-3,1-Hexanol,1400.0,56,10.77
+PN1,957,111-87-5,1-Octanol,14.2,56,16.24
+PN1,92839,770-35-4,1-Phenoxy-2-propanol,2.26,142,25.73
+PN1,650,431-03-8,"2,3-Butanedione",506.0,86,1.39
+PN1,7720,104-76-7,2-Ethylhexan-1-ol,0.153,57,14.33
+PN1,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00316,124,15.13
+PN1,8723,137-32-6,2-Methyl-1-butanol,66200.0,58,5.84
+PN1,12209,624-41-9,2-Methylbutyl acetate,73.3,57,2.95
+PN1,6054,60-12-8,2-Phenylethanol,3870.0,31,22.75
+PN1,31260,123-51-3,3-Methyl-1-butanol,109000.0,46,5.98
+PN1,62465,2785-89-9,4-Ethyl-2-methoxyphenol,62.7,137,24.74
+PN1,31242,123-07-9,4-Ethylphenol,105.0,107,26.97
+PN1,177,75-07-0,Acetaldehyde,67000.0,29,1.07
+PN1,176,64-19-7,Acetic acid,492000.0,60,15.99
+PN1,5282108,127-41-3,alpha-Ionone,0.072,121,21.47
+PN1,638014,79-77-6,beta-Ionone,0.49,177,22.97
+PN1,31272,123-86-4,Butyl acetate,0.516,73,2.16
+PN1,264,107-92-6,Butyric acid,466.0,60,17.7
+PN1,5366074,23726-93-4,Damascenone,0.721,121,20.94
+PN1,1068,75-18-3,Dimethyl Sulfide,103.0,62,1.13
+PN1,24020,7452-79-1,Ethyl 2-methylbutyrate,15.8,102,1.97
+PN1,62572,5405-41-4,Ethyl 3-hydroxybutyrate,326.0,117,15.15
+PN1,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,96.7,88,24.82
+PN1,8857,141-78-6,Ethyl acetate,23900.0,61,1.58
+PN1,7762,105-54-4,Ethyl butyrate,200.0,71,1.81
+PN1,31265,123-66-0,Ethyl caproate,654.0,88,6.31
+PN1,7342,97-62-1,Ethyl isobutyrate,220.0,71,1.3
+PN1,7945,108-64-5,Ethyl isovalerate,21.5,85,2.16
+PN1,7344,97-64-3,Ethyl lactate,165000.0,75,10.36
+PN1,7799,106-32-1,Ethyl octanoate,761.0,172,13.29
+PN1,7749,105-37-3,Ethyl propionate,197.0,57,1.27
+PN1,19309,3658-77-3,Furaneol,26.9,128,24.8
+PN1,8908,142-92-7,Hexyl acetate,3.33,43,7.7
+PN1,33931,27538-10-9,Homofuraneol,69.4,94,24.88
+PN1,31276,123-92-2,Isoamyl acetate,167.0,87,2.96
+PN1,7772,105-68-0,Isoamyl propionate,0.549,57,4.56
+PN1,10430,503-74-2,Isovaleric acid,848.0,60,18.48
+PN1,18635,3268-49-3,Methional,2.64,48,13.61
+PN1,10448,505-10-2,Methionol,1240.0,106,19.28
+PN1,12217,624-54-4,Pentyl propionate,0.0152,57,6.67
+PN1,996,108-95-2,Phenol,15.2,94,26.58
+PN1,998,122-78-1,Phenylacetaldehyde,3.02,91,17.68
+PN1,999,103-82-2,Phenylacetic acid,61.5,91,32.22
+PN1,1032,79-09-4,Propionic acid,1880.0,74,17.8
+PN1,10993,544-12-7,trans-3-Hexen-1-ol,18.5,67,11.65
+PN2,8103,111-27-3,1-Hexanol,1280.0,56,10.77
+PN2,957,111-87-5,1-Octanol,12.2,56,16.24
+PN2,92839,770-35-4,1-Phenoxy-2-propanol,0.811,142,25.73
+PN2,650,431-03-8,"2,3-Butanedione",1080.0,86,1.39
+PN2,7720,104-76-7,2-Ethylhexan-1-ol,0.159,57,14.33
+PN2,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.000908,124,15.13
+PN2,8723,137-32-6,2-Methyl-1-butanol,81100.0,58,5.84
+PN2,12209,624-41-9,2-Methylbutyl acetate,94.5,57,2.95
+PN2,6054,60-12-8,2-Phenylethanol,5590.0,31,22.75
+PN2,31260,123-51-3,3-Methyl-1-butanol,130000.0,46,5.98
+PN2,62465,2785-89-9,4-Ethyl-2-methoxyphenol,94.4,137,24.74
+PN2,31242,123-07-9,4-Ethylphenol,210.0,107,26.97
+PN2,177,75-07-0,Acetaldehyde,72100.0,29,1.07
+PN2,176,64-19-7,Acetic acid,476000.0,60,15.99
+PN2,5282108,127-41-3,alpha-Ionone,0.0472,121,21.47
+PN2,638014,79-77-6,beta-Ionone,0.512,177,22.97
+PN2,31272,123-86-4,Butyl acetate,0.137,73,2.16
+PN2,264,107-92-6,Butyric acid,334.0,60,17.7
+PN2,5366074,23726-93-4,Damascenone,0.623,121,20.94
+PN2,1068,75-18-3,Dimethyl Sulfide,187.0,62,1.13
+PN2,24020,7452-79-1,Ethyl 2-methylbutyrate,34.1,102,1.97
+PN2,62572,5405-41-4,Ethyl 3-hydroxybutyrate,285.0,117,15.15
+PN2,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,64.3,88,24.82
+PN2,8857,141-78-6,Ethyl acetate,30400.0,61,1.58
+PN2,7762,105-54-4,Ethyl butyrate,143.0,71,1.81
+PN2,31265,123-66-0,Ethyl caproate,393.0,88,6.31
+PN2,7342,97-62-1,Ethyl isobutyrate,386.0,71,1.3
+PN2,7945,108-64-5,Ethyl isovalerate,48.5,85,2.16
+PN2,7344,97-64-3,Ethyl lactate,155000.0,75,10.36
+PN2,7799,106-32-1,Ethyl octanoate,569.0,172,13.29
+PN2,7749,105-37-3,Ethyl propionate,187.0,57,1.27
+PN2,19309,3658-77-3,Furaneol,64.3,128,24.8
+PN2,8908,142-92-7,Hexyl acetate,4.35,43,7.7
+PN2,33931,27538-10-9,Homofuraneol,57.5,94,24.88
+PN2,31276,123-92-2,Isoamyl acetate,233.0,87,2.96
+PN2,7772,105-68-0,Isoamyl propionate,0.444,57,4.56
+PN2,10430,503-74-2,Isovaleric acid,1040.0,60,18.48
+PN2,18635,3268-49-3,Methional,0.517,48,13.61
+PN2,10448,505-10-2,Methionol,1740.0,106,19.28
+PN2,12217,624-54-4,Pentyl propionate,0.0222,57,6.67
+PN2,996,108-95-2,Phenol,21.9,94,26.58
+PN2,998,122-78-1,Phenylacetaldehyde,3.04,91,17.68
+PN2,999,103-82-2,Phenylacetic acid,102.0,91,32.22
+PN2,1032,79-09-4,Propionic acid,1740.0,74,17.8
+PN2,10993,544-12-7,trans-3-Hexen-1-ol,26.5,67,11.65
+PN3,8103,111-27-3,1-Hexanol,613.0,56,10.77
+PN3,957,111-87-5,1-Octanol,10.1,56,16.24
+PN3,92839,770-35-4,1-Phenoxy-2-propanol,0.815,142,25.73
+PN3,650,431-03-8,"2,3-Butanedione",301.0,86,1.39
+PN3,7720,104-76-7,2-Ethylhexan-1-ol,0.0854,57,14.33
+PN3,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00107,124,15.13
+PN3,8723,137-32-6,2-Methyl-1-butanol,61000.0,58,5.84
+PN3,12209,624-41-9,2-Methylbutyl acetate,102.0,57,2.95
+PN3,6054,60-12-8,2-Phenylethanol,4950.0,31,22.75
+PN3,31260,123-51-3,3-Methyl-1-butanol,101000.0,46,5.98
+PN3,62465,2785-89-9,4-Ethyl-2-methoxyphenol,73.1,137,24.74
+PN3,31242,123-07-9,4-Ethylphenol,202.0,107,26.97
+PN3,177,75-07-0,Acetaldehyde,84000.0,29,1.07
+PN3,176,64-19-7,Acetic acid,641000.0,60,15.99
+PN3,5282108,127-41-3,alpha-Ionone,0.0364,121,21.47
+PN3,638014,79-77-6,beta-Ionone,0.317,177,22.97
+PN3,31272,123-86-4,Butyl acetate,0.684,73,2.16
+PN3,264,107-92-6,Butyric acid,229.0,60,17.7
+PN3,5366074,23726-93-4,Damascenone,1.51,121,20.94
+PN3,1068,75-18-3,Dimethyl Sulfide,122.0,62,1.13
+PN3,24020,7452-79-1,Ethyl 2-methylbutyrate,24.7,102,1.97
+PN3,62572,5405-41-4,Ethyl 3-hydroxybutyrate,297.0,117,15.15
+PN3,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,49.0,88,24.82
+PN3,8857,141-78-6,Ethyl acetate,25500.0,61,1.58
+PN3,7762,105-54-4,Ethyl butyrate,151.0,71,1.81
+PN3,31265,123-66-0,Ethyl caproate,392.0,88,6.31
+PN3,7342,97-62-1,Ethyl isobutyrate,202.0,71,1.3
+PN3,7945,108-64-5,Ethyl isovalerate,27.8,85,2.16
+PN3,7344,97-64-3,Ethyl lactate,104000.0,75,10.36
+PN3,7799,106-32-1,Ethyl octanoate,605.0,172,13.29
+PN3,7749,105-37-3,Ethyl propionate,115.0,57,1.27
+PN3,19309,3658-77-3,Furaneol,64.7,128,24.8
+PN3,8908,142-92-7,Hexyl acetate,1.91,43,7.7
+PN3,33931,27538-10-9,Homofuraneol,25.8,94,24.88
+PN3,31276,123-92-2,Isoamyl acetate,300.0,87,2.96
+PN3,7772,105-68-0,Isoamyl propionate,0.601,57,4.56
+PN3,10430,503-74-2,Isovaleric acid,686.0,60,18.48
+PN3,18635,3268-49-3,Methional,0.386,48,13.61
+PN3,10448,505-10-2,Methionol,1400.0,106,19.28
+PN3,12217,624-54-4,Pentyl propionate,0.00795,57,6.67
+PN3,996,108-95-2,Phenol,6.86,94,26.58
+PN3,998,122-78-1,Phenylacetaldehyde,6.26,91,17.68
+PN3,999,103-82-2,Phenylacetic acid,61.1,91,32.22
+PN3,1032,79-09-4,Propionic acid,1710.0,74,17.8
+PN3,10993,544-12-7,trans-3-Hexen-1-ol,29.2,67,11.65
+PN4,8103,111-27-3,1-Hexanol,1360.0,56,10.77
+PN4,957,111-87-5,1-Octanol,17.4,56,16.24
+PN4,92839,770-35-4,1-Phenoxy-2-propanol,2.88,142,25.73
+PN4,650,431-03-8,"2,3-Butanedione",3100.0,86,1.39
+PN4,7720,104-76-7,2-Ethylhexan-1-ol,0.282,57,14.33
+PN4,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00119,124,15.13
+PN4,8723,137-32-6,2-Methyl-1-butanol,104000.0,58,5.84
+PN4,12209,624-41-9,2-Methylbutyl acetate,103.0,57,2.95
+PN4,6054,60-12-8,2-Phenylethanol,5530.0,31,22.75
+PN4,31260,123-51-3,3-Methyl-1-butanol,176000.0,46,5.98
+PN4,62465,2785-89-9,4-Ethyl-2-methoxyphenol,13.3,137,24.74
+PN4,31242,123-07-9,4-Ethylphenol,26.0,107,26.97
+PN4,177,75-07-0,Acetaldehyde,125000.0,29,1.07
+PN4,176,64-19-7,Acetic acid,289000.0,60,15.99
+PN4,5282108,127-41-3,alpha-Ionone,0.0713,121,21.47
+PN4,638014,79-77-6,beta-Ionone,0.672,177,22.97
+PN4,31272,123-86-4,Butyl acetate,0.741,73,2.16
+PN4,264,107-92-6,Butyric acid,412.0,60,17.7
+PN4,5366074,23726-93-4,Damascenone,1.01,121,20.94
+PN4,1068,75-18-3,Dimethyl Sulfide,146.0,62,1.13
+PN4,24020,7452-79-1,Ethyl 2-methylbutyrate,23.6,102,1.97
+PN4,62572,5405-41-4,Ethyl 3-hydroxybutyrate,285.0,117,15.15
+PN4,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,208.0,88,24.82
+PN4,8857,141-78-6,Ethyl acetate,24500.0,61,1.58
+PN4,7762,105-54-4,Ethyl butyrate,184.0,71,1.81
+PN4,31265,123-66-0,Ethyl caproate,771.0,88,6.31
+PN4,7342,97-62-1,Ethyl isobutyrate,427.0,71,1.3
+PN4,7945,108-64-5,Ethyl isovalerate,40.7,85,2.16
+PN4,7344,97-64-3,Ethyl lactate,246000.0,75,10.36
+PN4,7799,106-32-1,Ethyl octanoate,1080.0,172,13.29
+PN4,7749,105-37-3,Ethyl propionate,134.0,57,1.27
+PN4,19309,3658-77-3,Furaneol,208.0,128,24.8
+PN4,8908,142-92-7,Hexyl acetate,2.24,43,7.7
+PN4,33931,27538-10-9,Homofuraneol,110.0,94,24.88
+PN4,31276,123-92-2,Isoamyl acetate,285.0,87,2.96
+PN4,7772,105-68-0,Isoamyl propionate,0.643,57,4.56
+PN4,10430,503-74-2,Isovaleric acid,1250.0,60,18.48
+PN4,18635,3268-49-3,Methional,1.63,48,13.61
+PN4,10448,505-10-2,Methionol,3100.0,106,19.28
+PN4,12217,624-54-4,Pentyl propionate,0.0103,57,6.67
+PN4,996,108-95-2,Phenol,12.5,94,26.58
+PN4,998,122-78-1,Phenylacetaldehyde,2.78,91,17.68
+PN4,999,103-82-2,Phenylacetic acid,61.0,91,32.22
+PN4,1032,79-09-4,Propionic acid,1400.0,74,17.8
+PN4,10993,544-12-7,trans-3-Hexen-1-ol,24.9,67,11.65
+PN5,8103,111-27-3,1-Hexanol,1090.0,56,10.77
+PN5,957,111-87-5,1-Octanol,11.5,56,16.24
+PN5,92839,770-35-4,1-Phenoxy-2-propanol,1.1,142,25.73
+PN5,650,431-03-8,"2,3-Butanedione",1100.0,86,1.39
+PN5,7720,104-76-7,2-Ethylhexan-1-ol,0.0813,57,14.33
+PN5,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.0182,124,15.13
+PN5,8723,137-32-6,2-Methyl-1-butanol,77700.0,58,5.84
+PN5,12209,624-41-9,2-Methylbutyl acetate,89.3,57,2.95
+PN5,6054,60-12-8,2-Phenylethanol,3940.0,31,22.75
+PN5,31260,123-51-3,3-Methyl-1-butanol,128000.0,46,5.98
+PN5,62465,2785-89-9,4-Ethyl-2-methoxyphenol,37.8,137,24.74
+PN5,31242,123-07-9,4-Ethylphenol,52.4,107,26.97
+PN5,177,75-07-0,Acetaldehyde,61900.0,29,1.07
+PN5,176,64-19-7,Acetic acid,473000.0,60,15.99
+PN5,5282108,127-41-3,alpha-Ionone,0.0349,121,21.47
+PN5,638014,79-77-6,beta-Ionone,0.667,177,22.97
+PN5,31272,123-86-4,Butyl acetate,0.707,73,2.16
+PN5,264,107-92-6,Butyric acid,378.0,60,17.7
+PN5,5366074,23726-93-4,Damascenone,0.503,121,20.94
+PN5,1068,75-18-3,Dimethyl Sulfide,99.6,62,1.13
+PN5,24020,7452-79-1,Ethyl 2-methylbutyrate,23.1,102,1.97
+PN5,62572,5405-41-4,Ethyl 3-hydroxybutyrate,372.0,117,15.15
+PN5,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,53.8,88,24.82
+PN5,8857,141-78-6,Ethyl acetate,18500.0,61,1.58
+PN5,7762,105-54-4,Ethyl butyrate,158.0,71,1.81
+PN5,31265,123-66-0,Ethyl caproate,455.0,88,6.31
+PN5,7342,97-62-1,Ethyl isobutyrate,387.0,71,1.3
+PN5,7945,108-64-5,Ethyl isovalerate,34.8,85,2.16
+PN5,7344,97-64-3,Ethyl lactate,212000.0,75,10.36
+PN5,7799,106-32-1,Ethyl octanoate,463.0,172,13.29
+PN5,7749,105-37-3,Ethyl propionate,152.0,57,1.27
+PN5,19309,3658-77-3,Furaneol,53.8,128,24.8
+PN5,8908,142-92-7,Hexyl acetate,2.26,43,7.7
+PN5,33931,27538-10-9,Homofuraneol,66.9,94,24.88
+PN5,31276,123-92-2,Isoamyl acetate,210.0,87,2.96
+PN5,7772,105-68-0,Isoamyl propionate,0.473,57,4.56
+PN5,10430,503-74-2,Isovaleric acid,861.0,60,18.48
+PN5,18635,3268-49-3,Methional,0.604,48,13.61
+PN5,10448,505-10-2,Methionol,1990.0,106,19.28
+PN5,12217,624-54-4,Pentyl propionate,0.00495,57,6.67
+PN5,996,108-95-2,Phenol,13.1,94,26.58
+PN5,998,122-78-1,Phenylacetaldehyde,3.71,91,17.68
+PN5,999,103-82-2,Phenylacetic acid,58.0,91,32.22
+PN5,1032,79-09-4,Propionic acid,754.0,74,17.8
+PN5,10993,544-12-7,trans-3-Hexen-1-ol,31.2,67,11.65
+PN6,8103,111-27-3,1-Hexanol,1340.0,56,10.77
+PN6,957,111-87-5,1-Octanol,14.9,56,16.24
+PN6,92839,770-35-4,1-Phenoxy-2-propanol,1.47,142,25.73
+PN6,650,431-03-8,"2,3-Butanedione",1370.0,86,1.39
+PN6,7720,104-76-7,2-Ethylhexan-1-ol,0.0868,57,14.33
+PN6,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00152,124,15.13
+PN6,8723,137-32-6,2-Methyl-1-butanol,98400.0,58,5.84
+PN6,12209,624-41-9,2-Methylbutyl acetate,116.0,57,2.95
+PN6,6054,60-12-8,2-Phenylethanol,7310.0,31,22.75
+PN6,31260,123-51-3,3-Methyl-1-butanol,154000.0,46,5.98
+PN6,62465,2785-89-9,4-Ethyl-2-methoxyphenol,57.4,137,24.74
+PN6,31242,123-07-9,4-Ethylphenol,93.0,107,26.97
+PN6,177,75-07-0,Acetaldehyde,49600.0,29,1.07
+PN6,176,64-19-7,Acetic acid,480000.0,60,15.99
+PN6,5282108,127-41-3,alpha-Ionone,0.0499,121,21.47
+PN6,638014,79-77-6,beta-Ionone,0.382,177,22.97
+PN6,31272,123-86-4,Butyl acetate,0.895,73,2.16
+PN6,264,107-92-6,Butyric acid,303.0,60,17.7
+PN6,5366074,23726-93-4,Damascenone,1.08,121,20.94
+PN6,1068,75-18-3,Dimethyl Sulfide,83.2,62,1.13
+PN6,24020,7452-79-1,Ethyl 2-methylbutyrate,41.9,102,1.97
+PN6,62572,5405-41-4,Ethyl 3-hydroxybutyrate,323.0,117,15.15
+PN6,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,67.1,88,24.82
+PN6,8857,141-78-6,Ethyl acetate,23300.0,61,1.58
+PN6,7762,105-54-4,Ethyl butyrate,148.0,71,1.81
+PN6,31265,123-66-0,Ethyl caproate,474.0,88,6.31
+PN6,7342,97-62-1,Ethyl isobutyrate,402.0,71,1.3
+PN6,7945,108-64-5,Ethyl isovalerate,41.3,85,2.16
+PN6,7344,97-64-3,Ethyl lactate,147000.0,75,10.36
+PN6,7799,106-32-1,Ethyl octanoate,687.0,172,13.29
+PN6,7749,105-37-3,Ethyl propionate,178.0,57,1.27
+PN6,19309,3658-77-3,Furaneol,83.4,128,24.8
+PN6,8908,142-92-7,Hexyl acetate,3.15,43,7.7
+PN6,33931,27538-10-9,Homofuraneol,54.9,94,24.88
+PN6,31276,123-92-2,Isoamyl acetate,295.0,87,2.96
+PN6,7772,105-68-0,Isoamyl propionate,0.561,57,4.56
+PN6,10430,503-74-2,Isovaleric acid,1290.0,60,18.48
+PN6,18635,3268-49-3,Methional,0.547,48,13.61
+PN6,10448,505-10-2,Methionol,2620.0,106,19.28
+PN6,12217,624-54-4,Pentyl propionate,0.0096,57,6.67
+PN6,996,108-95-2,Phenol,8.64,94,26.58
+PN6,998,122-78-1,Phenylacetaldehyde,3.62,91,17.68
+PN6,999,103-82-2,Phenylacetic acid,78.7,91,32.22
+PN6,1032,79-09-4,Propionic acid,1890.0,74,17.8
+PN6,10993,544-12-7,trans-3-Hexen-1-ol,20.2,67,11.65
+PN7,8103,111-27-3,1-Hexanol,1150.0,56,10.77
+PN7,957,111-87-5,1-Octanol,10.9,56,16.24
+PN7,92839,770-35-4,1-Phenoxy-2-propanol,2.12,142,25.73
+PN7,650,431-03-8,"2,3-Butanedione",693.0,86,1.39
+PN7,7720,104-76-7,2-Ethylhexan-1-ol,0.197,57,14.33
+PN7,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00262,124,15.13
+PN7,8723,137-32-6,2-Methyl-1-butanol,88900.0,58,5.84
+PN7,12209,624-41-9,2-Methylbutyl acetate,100.0,57,2.95
+PN7,6054,60-12-8,2-Phenylethanol,7170.0,31,22.75
+PN7,31260,123-51-3,3-Methyl-1-butanol,160000.0,46,5.98
+PN7,62465,2785-89-9,4-Ethyl-2-methoxyphenol,278.0,137,24.74
+PN7,31242,123-07-9,4-Ethylphenol,319.0,107,26.97
+PN7,177,75-07-0,Acetaldehyde,43300.0,29,1.07
+PN7,176,64-19-7,Acetic acid,443000.0,60,15.99
+PN7,5282108,127-41-3,alpha-Ionone,0.051,121,21.47
+PN7,638014,79-77-6,beta-Ionone,0.544,177,22.97
+PN7,31272,123-86-4,Butyl acetate,1.59,73,2.16
+PN7,264,107-92-6,Butyric acid,310.0,60,17.7
+PN7,5366074,23726-93-4,Damascenone,1.12,121,20.94
+PN7,1068,75-18-3,Dimethyl Sulfide,46.2,62,1.13
+PN7,24020,7452-79-1,Ethyl 2-methylbutyrate,22.9,102,1.97
+PN7,62572,5405-41-4,Ethyl 3-hydroxybutyrate,337.0,117,15.15
+PN7,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,69.6,88,24.82
+PN7,8857,141-78-6,Ethyl acetate,25900.0,61,1.58
+PN7,7762,105-54-4,Ethyl butyrate,112.0,71,1.81
+PN7,31265,123-66-0,Ethyl caproate,384.0,88,6.31
+PN7,7342,97-62-1,Ethyl isobutyrate,254.0,71,1.3
+PN7,7945,108-64-5,Ethyl isovalerate,33.5,85,2.16
+PN7,7344,97-64-3,Ethyl lactate,177000.0,75,10.36
+PN7,7799,106-32-1,Ethyl octanoate,541.0,172,13.29
+PN7,7749,105-37-3,Ethyl propionate,117.0,57,1.27
+PN7,19309,3658-77-3,Furaneol,69.6,128,24.8
+PN7,8908,142-92-7,Hexyl acetate,1.76,43,7.7
+PN7,33931,27538-10-9,Homofuraneol,86.7,94,24.88
+PN7,31276,123-92-2,Isoamyl acetate,262.0,87,2.96
+PN7,7772,105-68-0,Isoamyl propionate,0.527,57,4.56
+PN7,10430,503-74-2,Isovaleric acid,1070.0,60,18.48
+PN7,18635,3268-49-3,Methional,2.68,48,13.61
+PN7,10448,505-10-2,Methionol,2650.0,106,19.28
+PN7,12217,624-54-4,Pentyl propionate,0.0219,57,6.67
+PN7,996,108-95-2,Phenol,9.52,94,26.58
+PN7,998,122-78-1,Phenylacetaldehyde,4.87,91,17.68
+PN7,999,103-82-2,Phenylacetic acid,71.9,91,32.22
+PN7,1032,79-09-4,Propionic acid,1470.0,74,17.8
+PN7,10993,544-12-7,trans-3-Hexen-1-ol,37.7,67,11.65
+PN8,8103,111-27-3,1-Hexanol,919.0,56,10.77
+PN8,957,111-87-5,1-Octanol,13.4,56,16.24
+PN8,92839,770-35-4,1-Phenoxy-2-propanol,0.76,142,25.73
+PN8,650,431-03-8,"2,3-Butanedione",638.0,86,1.39
+PN8,7720,104-76-7,2-Ethylhexan-1-ol,0.127,57,14.33
+PN8,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00288,124,15.13
+PN8,8723,137-32-6,2-Methyl-1-butanol,46100.0,58,5.84
+PN8,12209,624-41-9,2-Methylbutyl acetate,58.9,57,2.95
+PN8,6054,60-12-8,2-Phenylethanol,3660.0,31,22.75
+PN8,31260,123-51-3,3-Methyl-1-butanol,76700.0,46,5.98
+PN8,62465,2785-89-9,4-Ethyl-2-methoxyphenol,229.0,137,24.74
+PN8,31242,123-07-9,4-Ethylphenol,374.0,107,26.97
+PN8,177,75-07-0,Acetaldehyde,41200.0,29,1.07
+PN8,176,64-19-7,Acetic acid,596000.0,60,15.99
+PN8,5282108,127-41-3,alpha-Ionone,0.0506,121,21.47
+PN8,638014,79-77-6,beta-Ionone,0.455,177,22.97
+PN8,31272,123-86-4,Butyl acetate,0.293,73,2.16
+PN8,264,107-92-6,Butyric acid,357.0,60,17.7
+PN8,5366074,23726-93-4,Damascenone,0.761,121,20.94
+PN8,1068,75-18-3,Dimethyl Sulfide,63.6,62,1.13
+PN8,24020,7452-79-1,Ethyl 2-methylbutyrate,21.0,102,1.97
+PN8,62572,5405-41-4,Ethyl 3-hydroxybutyrate,187.0,117,15.15
+PN8,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,31.5,88,24.82
+PN8,8857,141-78-6,Ethyl acetate,21300.0,61,1.58
+PN8,7762,105-54-4,Ethyl butyrate,131.0,71,1.81
+PN8,31265,123-66-0,Ethyl caproate,351.0,88,6.31
+PN8,7342,97-62-1,Ethyl isobutyrate,254.0,71,1.3
+PN8,7945,108-64-5,Ethyl isovalerate,22.5,85,2.16
+PN8,7344,97-64-3,Ethyl lactate,129000.0,75,10.36
+PN8,7799,106-32-1,Ethyl octanoate,422.0,172,13.29
+PN8,7749,105-37-3,Ethyl propionate,182.0,57,1.27
+PN8,19309,3658-77-3,Furaneol,31.5,128,24.8
+PN8,8908,142-92-7,Hexyl acetate,2.92,43,7.7
+PN8,33931,27538-10-9,Homofuraneol,74.3,94,24.88
+PN8,31276,123-92-2,Isoamyl acetate,156.0,87,2.96
+PN8,7772,105-68-0,Isoamyl propionate,0.319,57,4.56
+PN8,10430,503-74-2,Isovaleric acid,682.0,60,18.48
+PN8,18635,3268-49-3,Methional,0.426,48,13.61
+PN8,10448,505-10-2,Methionol,909.0,106,19.28
+PN8,12217,624-54-4,Pentyl propionate,0.0137,57,6.67
+PN8,996,108-95-2,Phenol,7.23,94,26.58
+PN8,998,122-78-1,Phenylacetaldehyde,4.75,91,17.68
+PN8,999,103-82-2,Phenylacetic acid,71.6,91,32.22
+PN8,1032,79-09-4,Propionic acid,1140.0,74,17.8
+PN8,10993,544-12-7,trans-3-Hexen-1-ol,26.6,67,11.65
+CF1,8103,111-27-3,1-Hexanol,764.0,56,10.77
+CF1,957,111-87-5,1-Octanol,11.4,56,16.24
+CF1,92839,770-35-4,1-Phenoxy-2-propanol,1.61,142,25.73
+CF1,650,431-03-8,"2,3-Butanedione",2850.0,86,1.39
+CF1,7720,104-76-7,2-Ethylhexan-1-ol,0.149,57,14.33
+CF1,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.0073,124,15.13
+CF1,8723,137-32-6,2-Methyl-1-butanol,83800.0,58,5.84
+CF1,12209,624-41-9,2-Methylbutyl acetate,142.0,57,2.95
+CF1,6054,60-12-8,2-Phenylethanol,11700.0,31,22.75
+CF1,31260,123-51-3,3-Methyl-1-butanol,141000.0,46,5.98
+CF1,62465,2785-89-9,4-Ethyl-2-methoxyphenol,8.42,137,24.74
+CF1,31242,123-07-9,4-Ethylphenol,19.1,107,26.97
+CF1,177,75-07-0,Acetaldehyde,9740.0,29,1.07
+CF1,176,64-19-7,Acetic acid,525000.0,60,15.99
+CF1,5282108,127-41-3,alpha-Ionone,0.0194,121,21.47
+CF1,638014,79-77-6,beta-Ionone,0.233,177,22.97
+CF1,31272,123-86-4,Butyl acetate,0.693,73,2.16
+CF1,264,107-92-6,Butyric acid,342.0,60,17.7
+CF1,5366074,23726-93-4,Damascenone,1.98,121,20.94
+CF1,1068,75-18-3,Dimethyl Sulfide,157.0,62,1.13
+CF1,24020,7452-79-1,Ethyl 2-methylbutyrate,22.2,102,1.97
+CF1,62572,5405-41-4,Ethyl 3-hydroxybutyrate,177.0,117,15.15
+CF1,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,50.2,88,24.82
+CF1,8857,141-78-6,Ethyl acetate,27000.0,61,1.58
+CF1,7762,105-54-4,Ethyl butyrate,132.0,71,1.81
+CF1,31265,123-66-0,Ethyl caproate,418.0,88,6.31
+CF1,7342,97-62-1,Ethyl isobutyrate,112.0,71,1.3
+CF1,7945,108-64-5,Ethyl isovalerate,31.0,85,2.16
+CF1,7344,97-64-3,Ethyl lactate,99700.0,75,10.36
+CF1,7799,106-32-1,Ethyl octanoate,568.0,172,13.29
+CF1,7749,105-37-3,Ethyl propionate,151.0,57,1.27
+CF1,19309,3658-77-3,Furaneol,24.9,128,24.8
+CF1,8908,142-92-7,Hexyl acetate,5.85,43,7.7
+CF1,33931,27538-10-9,Homofuraneol,6.92,94,24.88
+CF1,31276,123-92-2,Isoamyl acetate,435.0,87,2.96
+CF1,7772,105-68-0,Isoamyl propionate,0.705,57,4.56
+CF1,10430,503-74-2,Isovaleric acid,1130.0,60,18.48
+CF1,18635,3268-49-3,Methional,0.575,48,13.61
+CF1,10448,505-10-2,Methionol,2660.0,106,19.28
+CF1,12217,624-54-4,Pentyl propionate,0.0312,57,6.67
+CF1,996,108-95-2,Phenol,6.74,94,26.58
+CF1,998,122-78-1,Phenylacetaldehyde,4.63,91,17.68
+CF1,999,103-82-2,Phenylacetic acid,115.0,91,32.22
+CF1,1032,79-09-4,Propionic acid,717.0,74,17.8
+CF1,10993,544-12-7,trans-3-Hexen-1-ol,20.1,67,11.65
+CF2,8103,111-27-3,1-Hexanol,921.0,56,10.77
+CF2,957,111-87-5,1-Octanol,11.7,56,16.24
+CF2,92839,770-35-4,1-Phenoxy-2-propanol,1.88,142,25.73
+CF2,650,431-03-8,"2,3-Butanedione",1420.0,86,1.39
+CF2,7720,104-76-7,2-Ethylhexan-1-ol,0.14,57,14.33
+CF2,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.0122,124,15.13
+CF2,8723,137-32-6,2-Methyl-1-butanol,92700.0,58,5.84
+CF2,12209,624-41-9,2-Methylbutyl acetate,112.0,57,2.95
+CF2,6054,60-12-8,2-Phenylethanol,9870.0,31,22.75
+CF2,31260,123-51-3,3-Methyl-1-butanol,157000.0,46,5.98
+CF2,62465,2785-89-9,4-Ethyl-2-methoxyphenol,0.646,137,24.74
+CF2,31242,123-07-9,4-Ethylphenol,2.68,107,26.97
+CF2,177,75-07-0,Acetaldehyde,52300.0,29,1.07
+CF2,176,64-19-7,Acetic acid,485000.0,60,15.99
+CF2,5282108,127-41-3,alpha-Ionone,0.0172,121,21.47
+CF2,638014,79-77-6,beta-Ionone,0.312,177,22.97
+CF2,31272,123-86-4,Butyl acetate,0.381,73,2.16
+CF2,264,107-92-6,Butyric acid,271.0,60,17.7
+CF2,5366074,23726-93-4,Damascenone,3.09,121,20.94
+CF2,1068,75-18-3,Dimethyl Sulfide,109.0,62,1.13
+CF2,24020,7452-79-1,Ethyl 2-methylbutyrate,8.83,102,1.97
+CF2,62572,5405-41-4,Ethyl 3-hydroxybutyrate,286.0,117,15.15
+CF2,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,55.1,88,24.82
+CF2,8857,141-78-6,Ethyl acetate,22000.0,61,1.58
+CF2,7762,105-54-4,Ethyl butyrate,127.0,71,1.81
+CF2,31265,123-66-0,Ethyl caproate,378.0,88,6.31
+CF2,7342,97-62-1,Ethyl isobutyrate,74.3,71,1.3
+CF2,7945,108-64-5,Ethyl isovalerate,14.0,85,2.16
+CF2,7344,97-64-3,Ethyl lactate,79700.0,75,10.36
+CF2,7799,106-32-1,Ethyl octanoate,581.0,172,13.29
+CF2,7749,105-37-3,Ethyl propionate,83.2,57,1.27
+CF2,19309,3658-77-3,Furaneol,18.8,128,24.8
+CF2,8908,142-92-7,Hexyl acetate,2.1,43,7.7
+CF2,33931,27538-10-9,Homofuraneol,6.39,94,24.88
+CF2,31276,123-92-2,Isoamyl acetate,347.0,87,2.96
+CF2,7772,105-68-0,Isoamyl propionate,0.589,57,4.56
+CF2,10430,503-74-2,Isovaleric acid,964.0,60,18.48
+CF2,18635,3268-49-3,Methional,1.08,48,13.61
+CF2,10448,505-10-2,Methionol,2620.0,106,19.28
+CF2,12217,624-54-4,Pentyl propionate,0.0469,57,6.67
+CF2,996,108-95-2,Phenol,6.93,94,26.58
+CF2,998,122-78-1,Phenylacetaldehyde,3.08,91,17.68
+CF2,999,103-82-2,Phenylacetic acid,83.3,91,32.22
+CF2,1032,79-09-4,Propionic acid,1450.0,74,17.8
+CF2,10993,544-12-7,trans-3-Hexen-1-ol,55.8,67,11.65
+CF3,8103,111-27-3,1-Hexanol,606.0,56,10.77
+CF3,957,111-87-5,1-Octanol,8.12,56,16.24
+CF3,92839,770-35-4,1-Phenoxy-2-propanol,2.61,142,25.73
+CF3,650,431-03-8,"2,3-Butanedione",4300.0,86,1.39
+CF3,7720,104-76-7,2-Ethylhexan-1-ol,0.161,57,14.33
+CF3,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00558,124,15.13
+CF3,8723,137-32-6,2-Methyl-1-butanol,90600.0,58,5.84
+CF3,12209,624-41-9,2-Methylbutyl acetate,83.1,57,2.95
+CF3,6054,60-12-8,2-Phenylethanol,7250.0,31,22.75
+CF3,31260,123-51-3,3-Methyl-1-butanol,164000.0,46,5.98
+CF3,62465,2785-89-9,4-Ethyl-2-methoxyphenol,37.5,137,24.74
+CF3,31242,123-07-9,4-Ethylphenol,305.0,107,26.97
+CF3,177,75-07-0,Acetaldehyde,55300.0,29,1.07
+CF3,176,64-19-7,Acetic acid,496000.0,60,15.99
+CF3,5282108,127-41-3,alpha-Ionone,0.0261,121,21.47
+CF3,638014,79-77-6,beta-Ionone,0.264,177,22.97
+CF3,31272,123-86-4,Butyl acetate,0.121,73,2.16
+CF3,264,107-92-6,Butyric acid,462.0,60,17.7
+CF3,5366074,23726-93-4,Damascenone,1.79,121,20.94
+CF3,1068,75-18-3,Dimethyl Sulfide,72.6,62,1.13
+CF3,24020,7452-79-1,Ethyl 2-methylbutyrate,17.1,102,1.97
+CF3,62572,5405-41-4,Ethyl 3-hydroxybutyrate,256.0,117,15.15
+CF3,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,51.5,88,24.82
+CF3,8857,141-78-6,Ethyl acetate,25500.0,61,1.58
+CF3,7762,105-54-4,Ethyl butyrate,199.0,71,1.81
+CF3,31265,123-66-0,Ethyl caproate,678.0,88,6.31
+CF3,7342,97-62-1,Ethyl isobutyrate,126.0,71,1.3
+CF3,7945,108-64-5,Ethyl isovalerate,29.3,85,2.16
+CF3,7344,97-64-3,Ethyl lactate,135000.0,75,10.36
+CF3,7799,106-32-1,Ethyl octanoate,915.0,172,13.29
+CF3,7749,105-37-3,Ethyl propionate,114.0,57,1.27
+CF3,19309,3658-77-3,Furaneol,15.4,128,24.8
+CF3,8908,142-92-7,Hexyl acetate,1.53,43,7.7
+CF3,33931,27538-10-9,Homofuraneol,8.38,94,24.88
+CF3,31276,123-92-2,Isoamyl acetate,250.0,87,2.96
+CF3,7772,105-68-0,Isoamyl propionate,0.597,57,4.56
+CF3,10430,503-74-2,Isovaleric acid,893.0,60,18.48
+CF3,18635,3268-49-3,Methional,0.782,48,13.61
+CF3,10448,505-10-2,Methionol,2400.0,106,19.28
+CF3,12217,624-54-4,Pentyl propionate,0.0357,57,6.67
+CF3,996,108-95-2,Phenol,9.07,94,26.58
+CF3,998,122-78-1,Phenylacetaldehyde,2.77,91,17.68
+CF3,999,103-82-2,Phenylacetic acid,74.7,91,32.22
+CF3,1032,79-09-4,Propionic acid,1080.0,74,17.8
+CF3,10993,544-12-7,trans-3-Hexen-1-ol,59.7,67,11.65
+CF4,8103,111-27-3,1-Hexanol,779.0,56,10.77
+CF4,957,111-87-5,1-Octanol,11.4,56,16.24
+CF4,92839,770-35-4,1-Phenoxy-2-propanol,1.74,142,25.73
+CF4,650,431-03-8,"2,3-Butanedione",3800.0,86,1.39
+CF4,7720,104-76-7,2-Ethylhexan-1-ol,0.17,57,14.33
+CF4,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00805,124,15.13
+CF4,8723,137-32-6,2-Methyl-1-butanol,78900.0,58,5.84
+CF4,12209,624-41-9,2-Methylbutyl acetate,124.0,57,2.95
+CF4,6054,60-12-8,2-Phenylethanol,7040.0,31,22.75
+CF4,31260,123-51-3,3-Methyl-1-butanol,138000.0,46,5.98
+CF4,62465,2785-89-9,4-Ethyl-2-methoxyphenol,0.164,137,24.74
+CF4,31242,123-07-9,4-Ethylphenol,0.717,107,26.97
+CF4,177,75-07-0,Acetaldehyde,50800.0,29,1.07
+CF4,176,64-19-7,Acetic acid,384000.0,60,15.99
+CF4,5282108,127-41-3,alpha-Ionone,0.0192,121,21.47
+CF4,638014,79-77-6,beta-Ionone,0.31,177,22.97
+CF4,31272,123-86-4,Butyl acetate,0.447,73,2.16
+CF4,264,107-92-6,Butyric acid,369.0,60,17.7
+CF4,5366074,23726-93-4,Damascenone,2.24,121,20.94
+CF4,1068,75-18-3,Dimethyl Sulfide,52.4,62,1.13
+CF4,24020,7452-79-1,Ethyl 2-methylbutyrate,9.63,102,1.97
+CF4,62572,5405-41-4,Ethyl 3-hydroxybutyrate,230.0,117,15.15
+CF4,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,96.4,88,24.82
+CF4,8857,141-78-6,Ethyl acetate,23400.0,61,1.58
+CF4,7762,105-54-4,Ethyl butyrate,134.0,71,1.81
+CF4,31265,123-66-0,Ethyl caproate,381.0,88,6.31
+CF4,7342,97-62-1,Ethyl isobutyrate,84.9,71,1.3
+CF4,7945,108-64-5,Ethyl isovalerate,17.1,85,2.16
+CF4,7344,97-64-3,Ethyl lactate,88600.0,75,10.36
+CF4,7799,106-32-1,Ethyl octanoate,539.0,172,13.29
+CF4,7749,105-37-3,Ethyl propionate,126.0,57,1.27
+CF4,19309,3658-77-3,Furaneol,14.4,128,24.8
+CF4,8908,142-92-7,Hexyl acetate,2.28,43,7.7
+CF4,33931,27538-10-9,Homofuraneol,5.35,94,24.88
+CF4,31276,123-92-2,Isoamyl acetate,373.0,87,2.96
+CF4,7772,105-68-0,Isoamyl propionate,0.525,57,4.56
+CF4,10430,503-74-2,Isovaleric acid,1200.0,60,18.48
+CF4,18635,3268-49-3,Methional,0.462,48,13.61
+CF4,10448,505-10-2,Methionol,2470.0,106,19.28
+CF4,12217,624-54-4,Pentyl propionate,0.0237,57,6.67
+CF4,996,108-95-2,Phenol,6.01,94,26.58
+CF4,998,122-78-1,Phenylacetaldehyde,4.43,91,17.68
+CF4,999,103-82-2,Phenylacetic acid,55.5,91,32.22
+CF4,1032,79-09-4,Propionic acid,883.0,74,17.8
+CF4,10993,544-12-7,trans-3-Hexen-1-ol,33.4,67,11.65
+CF5,8103,111-27-3,1-Hexanol,600.0,56,10.77
+CF5,957,111-87-5,1-Octanol,5.19,56,16.24
+CF5,92839,770-35-4,1-Phenoxy-2-propanol,1.42,142,25.73
+CF5,650,431-03-8,"2,3-Butanedione",3120.0,86,1.39
+CF5,7720,104-76-7,2-Ethylhexan-1-ol,0.102,57,14.33
+CF5,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.0029,124,15.13
+CF5,8723,137-32-6,2-Methyl-1-butanol,75700.0,58,5.84
+CF5,12209,624-41-9,2-Methylbutyl acetate,103.0,57,2.95
+CF5,6054,60-12-8,2-Phenylethanol,9580.0,31,22.75
+CF5,31260,123-51-3,3-Methyl-1-butanol,128000.0,46,5.98
+CF5,62465,2785-89-9,4-Ethyl-2-methoxyphenol,0.889,137,24.74
+CF5,31242,123-07-9,4-Ethylphenol,5.62,107,26.97
+CF5,177,75-07-0,Acetaldehyde,19000.0,29,1.07
+CF5,176,64-19-7,Acetic acid,558000.0,60,15.99
+CF5,5282108,127-41-3,alpha-Ionone,0.0192,121,21.47
+CF5,638014,79-77-6,beta-Ionone,0.191,177,22.97
+CF5,31272,123-86-4,Butyl acetate,1.92,73,2.16
+CF5,264,107-92-6,Butyric acid,234.0,60,17.7
+CF5,5366074,23726-93-4,Damascenone,1.78,121,20.94
+CF5,1068,75-18-3,Dimethyl Sulfide,72.7,62,1.13
+CF5,24020,7452-79-1,Ethyl 2-methylbutyrate,20.0,102,1.97
+CF5,62572,5405-41-4,Ethyl 3-hydroxybutyrate,187.0,117,15.15
+CF5,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,35.7,88,24.82
+CF5,8857,141-78-6,Ethyl acetate,21600.0,61,1.58
+CF5,7762,105-54-4,Ethyl butyrate,97.8,71,1.81
+CF5,31265,123-66-0,Ethyl caproate,316.0,88,6.31
+CF5,7342,97-62-1,Ethyl isobutyrate,135.0,71,1.3
+CF5,7945,108-64-5,Ethyl isovalerate,31.7,85,2.16
+CF5,7344,97-64-3,Ethyl lactate,112000.0,75,10.36
+CF5,7799,106-32-1,Ethyl octanoate,451.0,172,13.29
+CF5,7749,105-37-3,Ethyl propionate,128.0,57,1.27
+CF5,19309,3658-77-3,Furaneol,21.8,128,24.8
+CF5,8908,142-92-7,Hexyl acetate,1.81,43,7.7
+CF5,33931,27538-10-9,Homofuraneol,5.24,94,24.88
+CF5,31276,123-92-2,Isoamyl acetate,282.0,87,2.96
+CF5,7772,105-68-0,Isoamyl propionate,0.733,57,4.56
+CF5,10430,503-74-2,Isovaleric acid,1070.0,60,18.48
+CF5,18635,3268-49-3,Methional,0.347,48,13.61
+CF5,10448,505-10-2,Methionol,1810.0,106,19.28
+CF5,12217,624-54-4,Pentyl propionate,0.0605,57,6.67
+CF5,996,108-95-2,Phenol,7.15,94,26.58
+CF5,998,122-78-1,Phenylacetaldehyde,3.07,91,17.68
+CF5,999,103-82-2,Phenylacetic acid,69.6,91,32.22
+CF5,1032,79-09-4,Propionic acid,898.0,74,17.8
+CF5,10993,544-12-7,trans-3-Hexen-1-ol,35.8,67,11.65
+CF6,8103,111-27-3,1-Hexanol,623.0,56,10.77
+CF6,957,111-87-5,1-Octanol,6.86,56,16.24
+CF6,92839,770-35-4,1-Phenoxy-2-propanol,3.27,142,25.73
+CF6,650,431-03-8,"2,3-Butanedione",4810.0,86,1.39
+CF6,7720,104-76-7,2-Ethylhexan-1-ol,0.169,57,14.33
+CF6,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.0127,124,15.13
+CF6,8723,137-32-6,2-Methyl-1-butanol,91200.0,58,5.84
+CF6,12209,624-41-9,2-Methylbutyl acetate,119.0,57,2.95
+CF6,6054,60-12-8,2-Phenylethanol,11500.0,31,22.75
+CF6,31260,123-51-3,3-Methyl-1-butanol,153000.0,46,5.98
+CF6,62465,2785-89-9,4-Ethyl-2-methoxyphenol,28.1,137,24.74
+CF6,31242,123-07-9,4-Ethylphenol,76.4,107,26.97
+CF6,177,75-07-0,Acetaldehyde,8710.0,29,1.07
+CF6,176,64-19-7,Acetic acid,379000.0,60,15.99
+CF6,5282108,127-41-3,alpha-Ionone,0.0414,121,21.47
+CF6,638014,79-77-6,beta-Ionone,0.283,177,22.97
+CF6,31272,123-86-4,Butyl acetate,0.0807,73,2.16
+CF6,264,107-92-6,Butyric acid,289.0,60,17.7
+CF6,5366074,23726-93-4,Damascenone,2.23,121,20.94
+CF6,1068,75-18-3,Dimethyl Sulfide,96.5,62,1.13
+CF6,24020,7452-79-1,Ethyl 2-methylbutyrate,24.8,102,1.97
+CF6,62572,5405-41-4,Ethyl 3-hydroxybutyrate,220.0,117,15.15
+CF6,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,73.7,88,24.82
+CF6,8857,141-78-6,Ethyl acetate,26400.0,61,1.58
+CF6,7762,105-54-4,Ethyl butyrate,108.0,71,1.81
+CF6,31265,123-66-0,Ethyl caproate,308.0,88,6.31
+CF6,7342,97-62-1,Ethyl isobutyrate,173.0,71,1.3
+CF6,7945,108-64-5,Ethyl isovalerate,38.3,85,2.16
+CF6,7344,97-64-3,Ethyl lactate,111000.0,75,10.36
+CF6,7799,106-32-1,Ethyl octanoate,412.0,172,13.29
+CF6,7749,105-37-3,Ethyl propionate,142.0,57,1.27
+CF6,19309,3658-77-3,Furaneol,27.4,128,24.8
+CF6,8908,142-92-7,Hexyl acetate,2.41,43,7.7
+CF6,33931,27538-10-9,Homofuraneol,21.6,94,24.88
+CF6,31276,123-92-2,Isoamyl acetate,359.0,87,2.96
+CF6,7772,105-68-0,Isoamyl propionate,0.658,57,4.56
+CF6,10430,503-74-2,Isovaleric acid,1650.0,60,18.48
+CF6,18635,3268-49-3,Methional,1.43,48,13.61
+CF6,10448,505-10-2,Methionol,2600.0,106,19.28
+CF6,12217,624-54-4,Pentyl propionate,0.0328,57,6.67
+CF6,996,108-95-2,Phenol,6.96,94,26.58
+CF6,998,122-78-1,Phenylacetaldehyde,3.35,91,17.68
+CF6,999,103-82-2,Phenylacetic acid,141.0,91,32.22
+CF6,1032,79-09-4,Propionic acid,934.0,74,17.8
+CF6,10993,544-12-7,trans-3-Hexen-1-ol,21.6,67,11.65
+CF7,8103,111-27-3,1-Hexanol,539.0,56,10.77
+CF7,957,111-87-5,1-Octanol,10.5,56,16.24
+CF7,92839,770-35-4,1-Phenoxy-2-propanol,2.08,142,25.73
+CF7,650,431-03-8,"2,3-Butanedione",4530.0,86,1.39
+CF7,7720,104-76-7,2-Ethylhexan-1-ol,0.147,57,14.33
+CF7,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.0354,124,15.13
+CF7,8723,137-32-6,2-Methyl-1-butanol,108000.0,58,5.84
+CF7,12209,624-41-9,2-Methylbutyl acetate,48.3,57,2.95
+CF7,6054,60-12-8,2-Phenylethanol,12000.0,31,22.75
+CF7,31260,123-51-3,3-Methyl-1-butanol,177000.0,46,5.98
+CF7,62465,2785-89-9,4-Ethyl-2-methoxyphenol,0.243,137,24.74
+CF7,31242,123-07-9,4-Ethylphenol,0.728,107,26.97
+CF7,177,75-07-0,Acetaldehyde,5180.0,29,1.07
+CF7,176,64-19-7,Acetic acid,537000.0,60,15.99
+CF7,5282108,127-41-3,alpha-Ionone,0.0258,121,21.47
+CF7,638014,79-77-6,beta-Ionone,0.253,177,22.97
+CF7,31272,123-86-4,Butyl acetate,0.317,73,2.16
+CF7,264,107-92-6,Butyric acid,254.0,60,17.7
+CF7,5366074,23726-93-4,Damascenone,1.44,121,20.94
+CF7,1068,75-18-3,Dimethyl Sulfide,6.82,62,1.13
+CF7,24020,7452-79-1,Ethyl 2-methylbutyrate,3.49,102,1.97
+CF7,62572,5405-41-4,Ethyl 3-hydroxybutyrate,252.0,117,15.15
+CF7,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,232.0,88,24.82
+CF7,8857,141-78-6,Ethyl acetate,19600.0,61,1.58
+CF7,7762,105-54-4,Ethyl butyrate,42.7,71,1.81
+CF7,31265,123-66-0,Ethyl caproate,58.1,88,6.31
+CF7,7342,97-62-1,Ethyl isobutyrate,38.6,71,1.3
+CF7,7945,108-64-5,Ethyl isovalerate,6.01,85,2.16
+CF7,7344,97-64-3,Ethyl lactate,104000.0,75,10.36
+CF7,7799,106-32-1,Ethyl octanoate,48.3,172,13.29
+CF7,7749,105-37-3,Ethyl propionate,60.7,57,1.27
+CF7,19309,3658-77-3,Furaneol,21.2,128,24.8
+CF7,8908,142-92-7,Hexyl acetate,0.324,43,7.7
+CF7,33931,27538-10-9,Homofuraneol,6.18,94,24.88
+CF7,31276,123-92-2,Isoamyl acetate,135.0,87,2.96
+CF7,7772,105-68-0,Isoamyl propionate,0.213,57,4.56
+CF7,10430,503-74-2,Isovaleric acid,1450.0,60,18.48
+CF7,18635,3268-49-3,Methional,0.29,48,13.61
+CF7,10448,505-10-2,Methionol,3150.0,106,19.28
+CF7,12217,624-54-4,Pentyl propionate,0.0387,57,6.67
+CF7,996,108-95-2,Phenol,13.0,94,26.58
+CF7,998,122-78-1,Phenylacetaldehyde,5.87,91,17.68
+CF7,999,103-82-2,Phenylacetic acid,52.7,91,32.22
+CF7,1032,79-09-4,Propionic acid,1740.0,74,17.8
+CF7,10993,544-12-7,trans-3-Hexen-1-ol,12.7,67,11.65
+CF8,8103,111-27-3,1-Hexanol,523.0,56,10.77
+CF8,957,111-87-5,1-Octanol,8.66,56,16.24
+CF8,92839,770-35-4,1-Phenoxy-2-propanol,1.69,142,25.73
+CF8,650,431-03-8,"2,3-Butanedione",2970.0,86,1.39
+CF8,7720,104-76-7,2-Ethylhexan-1-ol,0.176,57,14.33
+CF8,32594,24683-00-9,2-Isobutyl-3-methoxypyrazine,0.00401,124,15.13
+CF8,8723,137-32-6,2-Methyl-1-butanol,69300.0,58,5.84
+CF8,12209,624-41-9,2-Methylbutyl acetate,148.0,57,2.95
+CF8,6054,60-12-8,2-Phenylethanol,6610.0,31,22.75
+CF8,31260,123-51-3,3-Methyl-1-butanol,118000.0,46,5.98
+CF8,62465,2785-89-9,4-Ethyl-2-methoxyphenol,0.488,137,24.74
+CF8,31242,123-07-9,4-Ethylphenol,1.45,107,26.97
+CF8,177,75-07-0,Acetaldehyde,50500.0,29,1.07
+CF8,176,64-19-7,Acetic acid,633000.0,60,15.99
+CF8,5282108,127-41-3,alpha-Ionone,0.022,121,21.47
+CF8,638014,79-77-6,beta-Ionone,0.218,177,22.97
+CF8,31272,123-86-4,Butyl acetate,0.333,73,2.16
+CF8,264,107-92-6,Butyric acid,349.0,60,17.7
+CF8,5366074,23726-93-4,Damascenone,1.27,121,20.94
+CF8,1068,75-18-3,Dimethyl Sulfide,116.0,62,1.13
+CF8,24020,7452-79-1,Ethyl 2-methylbutyrate,19.8,102,1.97
+CF8,62572,5405-41-4,Ethyl 3-hydroxybutyrate,198.0,117,15.15
+CF8,357781,5299-60-5,Ethyl 6-hydroxyhexanoate,45.2,88,24.82
+CF8,8857,141-78-6,Ethyl acetate,20100.0,61,1.58
+CF8,7762,105-54-4,Ethyl butyrate,164.0,71,1.81
+CF8,31265,123-66-0,Ethyl caproate,478.0,88,6.31
+CF8,7342,97-62-1,Ethyl isobutyrate,216.0,71,1.3
+CF8,7945,108-64-5,Ethyl isovalerate,29.2,85,2.16
+CF8,7344,97-64-3,Ethyl lactate,115000.0,75,10.36
+CF8,7799,106-32-1,Ethyl octanoate,938.0,172,13.29
+CF8,7749,105-37-3,Ethyl propionate,67.0,57,1.27
+CF8,19309,3658-77-3,Furaneol,29.8,128,24.8
+CF8,8908,142-92-7,Hexyl acetate,5.87,43,7.7
+CF8,33931,27538-10-9,Homofuraneol,20.6,94,24.88
+CF8,31276,123-92-2,Isoamyl acetate,456.0,87,2.96
+CF8,7772,105-68-0,Isoamyl propionate,0.606,57,4.56
+CF8,10430,503-74-2,Isovaleric acid,952.0,60,18.48
+CF8,18635,3268-49-3,Methional,0.778,48,13.61
+CF8,10448,505-10-2,Methionol,1430.0,106,19.28
+CF8,12217,624-54-4,Pentyl propionate,0.0457,57,6.67
+CF8,996,108-95-2,Phenol,7.85,94,26.58
+CF8,998,122-78-1,Phenylacetaldehyde,2.19,91,17.68
+CF8,999,103-82-2,Phenylacetic acid,89.2,91,32.22
+CF8,1032,79-09-4,Propionic acid,877.0,74,17.8
+CF8,10993,544-12-7,trans-3-Hexen-1-ol,53.4,67,11.65
