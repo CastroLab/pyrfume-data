@@ -1,0 +1,27 @@
+Hazardous Substances Data Bank (HSDB), U.S. National Library of Medicine (NLM), as distributed by PubChem.
+
+Status: U.S. Government work (public domain in the United States).
+
+PubChem lists, for the source "Hazardous Substances Data Bank (HSDB)" (DSN 11933, Organization:
+National Library of Medicine), the License URL https://www.nlm.nih.gov/web_policies.html. Every HSDB
+annotation in the committed raw files carries the same "LicenseURL".
+
+NLM Web Policies, Copyright section (https://www.nlm.nih.gov/web_policies.html):
+  "Works produced by the U.S. government are not subject to copyright protection in the United States.
+   Any such works found on National Library of Medicine (NLM) Web sites may be freely used or reproduced
+   without permission ..."
+(first sentence re-read verbatim on 2026-12-24; second sentence as recorded in the curator's source
+verification of 2026-12-23, which also noted the page metadata DC.Rights = "Public Domain").
+The same section asks users to acknowledge NLM as the source and cautions that NLM cannot guarantee the
+copyright status of every item, and that some material on NLM sites may come from non-government sources.
+
+HSDB statements quote or summarise published references (Merck Index, Fazzalari/ASTM DS 48A, Ruth 1986,
+Verschueren, etc.); each statement's reference is kept in the "reference" column. Short factual odor
+descriptions and threshold values are facts, compiled and peer-reviewed by the HSDB Scientific Review Panel.
+
+Annotations from other PubChem sources under the same headings (Haz-Map: "All rights reserved";
+U.S. Chemical Safety Board: "All Rights Reserved"; Pertti (Bert) Hakkinen's Toxicology and Other
+Annotations: no license stated) are NOT included in this archive (see fetch_raw.py, download_log.json).
+
+Please cite: Hazardous Substances Data Bank (HSDB), National Library of Medicine; accessed via PubChem
+(Kim S et al., PubChem 2025 update, Nucleic Acids Res 2025;53(D1):D1516-D1525, doi:10.1093/nar/gkae1059).

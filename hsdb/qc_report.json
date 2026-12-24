@@ -1,0 +1,554 @@
+{
+ "checks": {
+  "counts": {
+   "odor_annotations_hsdb": 2356,
+   "odor_records_in_raw": 2356,
+   "odor_statements_raw": 3133,
+   "behavior_1_rows": 3133,
+   "threshold_annotations_hsdb": 433,
+   "threshold_records_in_raw": 433,
+   "threshold_statements_raw": 848,
+   "behavior_2_statements": 848,
+   "behavior_2_rows": 1300,
+   "stimuli": 2413,
+   "stimuli_with_cid": 2239,
+   "stimuli_unresolved": 174,
+   "unresolved_reasons": {
+    "no CID linked by PubChem": 167,
+    "several CIDs linked by PubChem": 7
+   },
+   "molecules": 2233,
+   "excluded_non_hsdb_annotations": {
+    "Odor: Pertti (Bert) Hakkinen's Toxicology and Other Annotations": 2,
+    "Odor: U.S. Chemical Safety and Hazard Investigation Board (CSB)": 1
+   },
+   "expected_from_verification": "Odor ~2,356 HSDB annotations on ~2,260 CIDs; Odor Threshold 433 HSDB annotations",
+   "pass": true
+  },
+  "raw_text_identity": {
+   "behavior_1_dupe_keys": 0,
+   "behavior_1_mismatch": 0,
+   "behavior_2_mismatch": 0,
+   "pass": true
+  },
+  "spot_checks": [
+   {
+    "table": "behavior_1",
+    "Stimulus": 383,
+    "statement": 1,
+    "raw_json": "Penetrating odor",
+    "archive_raw_odor": "Penetrating odor",
+    "archive_descriptors": "",
+    "archive_odorless": "False",
+    "reference_match": true,
+    "match": true
+   },
+   {
+    "table": "behavior_1",
+    "Stimulus": 1960,
+    "statement": 2,
+    "raw_json": "BALSAMIC, PLEASANT ODOR REMINISCENT OF SPRUCE OR HEMLOCK OIL",
+    "archive_raw_odor": "BALSAMIC, PLEASANT ODOR REMINISCENT OF SPRUCE OR HEMLOCK OIL",
+    "archive_descriptors": "balsamic",
+    "archive_odorless": "False",
+    "reference_match": true,
+    "match": true
+   },
+   {
+    "table": "behavior_1",
+    "Stimulus": 8443,
+    "statement": 1,
+    "raw_json": "Sweet, ether-like",
+    "archive_raw_odor": "Sweet, ether-like",
+    "archive_descriptors": "ethereal;sweet",
+    "archive_odorless": "False",
+    "reference_match": true,
+    "match": true
+   },
+   {
+    "table": "behavior_1",
+    "Stimulus": 3296,
+    "statement": 1,
+    "raw_json": "CHARACTERISTIC",
+    "archive_raw_odor": "CHARACTERISTIC",
+    "archive_descriptors": "",
+    "archive_odorless": "False",
+    "reference_match": true,
+    "match": true
+   },
+   {
+    "table": "behavior_1",
+    "Stimulus": 5682,
+    "statement": 1,
+    "raw_json": "ODOR OF GASOLINE",
+    "archive_raw_odor": "ODOR OF GASOLINE",
+    "archive_descriptors": "gasoline",
+    "archive_odorless": "False",
+    "reference_match": true,
+    "match": true
+   },
+   {
+    "table": "behavior_1",
+    "Stimulus": 3913,
+    "statement": 1,
+    "raw_json": "Faint characteristic odor",
+    "archive_raw_odor": "Faint characteristic odor",
+    "archive_descriptors": "",
+    "archive_odorless": "False",
+    "reference_match": true,
+    "match": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 624,
+    "statement": 2,
+    "raw_json": "0.07 mg/cu m (odor low) 1260.00 mg/cu m (odor high).",
+    "archive": {
+     "statistic": "reported_high",
+     "qualifier": "",
+     "value": "1260.0",
+     "unit": "mg/m3",
+     "medium": "air",
+     "threshold_type": "unspecified",
+     "threshold_ppm_v_v": "",
+     "threshold_mg_m3": "1260.0",
+     "threshold_mg_L": "",
+     "value_text": "1260.00 mg/cu m"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 53,
+    "statement": 1,
+    "raw_json": "Odor recognition in air: 2.14X10 ppm (chemically pure)",
+    "archive": {
+     "statistic": "value",
+     "qualifier": "",
+     "value": "21.4",
+     "unit": "ppm",
+     "medium": "air",
+     "threshold_type": "recognition",
+     "threshold_ppm_v_v": "21.4",
+     "threshold_mg_m3": "",
+     "threshold_mg_L": "",
+     "value_text": "2.14X10 ppm"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 883,
+    "statement": 1,
+    "raw_json": "Odor recognition in air: 1.00x10+1 ppm (chemically pure)",
+    "archive": {
+     "statistic": "value",
+     "qualifier": "",
+     "value": "10.0",
+     "unit": "ppm",
+     "medium": "air",
+     "threshold_type": "recognition",
+     "threshold_ppm_v_v": "10.0",
+     "threshold_mg_m3": "",
+     "threshold_mg_L": "",
+     "value_text": "1.00x10+1 ppm"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 6464,
+    "statement": 2,
+    "raw_json": "Threshold for xylidine is 0.0240 mg/cu m",
+    "archive": {
+     "statistic": "value",
+     "qualifier": "",
+     "value": "0.024",
+     "unit": "mg/m3",
+     "medium": "air",
+     "threshold_type": "unspecified",
+     "threshold_ppm_v_v": "",
+     "threshold_mg_m3": "0.024",
+     "threshold_mg_L": "",
+     "value_text": "0.0240 mg/cu m"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 193,
+    "statement": 3,
+    "raw_json": "2.00x10-4 ppm (odor recognition in air, purity not specified)",
+    "archive": {
+     "statistic": "value",
+     "qualifier": "",
+     "value": "0.0002",
+     "unit": "ppm",
+     "medium": "air",
+     "threshold_type": "recognition",
+     "threshold_ppm_v_v": "0.0002",
+     "threshold_mg_m3": "",
+     "threshold_mg_L": "",
+     "value_text": "2.00x10-4 ppm"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 36,
+    "statement": 1,
+    "raw_json": "Aroma threshold values: Detection at 29 to 300 ppm",
+    "archive": {
+     "statistic": "range_min",
+     "qualifier": "",
+     "value": "29.0",
+     "unit": "ppm",
+     "medium": "",
+     "threshold_type": "detection",
+     "threshold_ppm_v_v": "",
+     "threshold_mg_m3": "",
+     "threshold_mg_L": "",
+     "value_text": "29 to 300 ppm"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 34,
+    "statement": 1,
+    "raw_json": "Odor low= 9.00 mg/cu m; Odor high= 9.00 mg/cu m; Irritating Concn= 2.0 mg/cu m",
+    "archive": {
+     "statistic": "reported_low",
+     "qualifier": "",
+     "value": "9.0",
+     "unit": "mg/m3",
+     "medium": "air",
+     "threshold_type": "unspecified",
+     "threshold_ppm_v_v": "",
+     "threshold_mg_m3": "9.0",
+     "threshold_mg_L": "",
+     "value_text": "9.00 mg/cu m"
+    },
+    "value_text_in_raw": true
+   },
+   {
+    "table": "behavior_2",
+    "Stimulus": 322,
+    "statement": 1,
+    "raw_json": "0.041 ppm",
+    "archive": {
+     "statistic": "value",
+     "qualifier": "",
+     "value": "0.041",
+     "unit": "ppm",
+     "medium": "",
+     "threshold_type": "unspecified",
+     "threshold_ppm_v_v": "",
+     "threshold_mg_m3": "",
+     "threshold_mg_L": "",
+     "value_text": "0.041 ppm"
+    },
+    "value_text_in_raw": true
+   }
+  ],
+  "cid_spot_checks": [
+   {
+    "Stimulus": 525,
+    "hsdb_name": "DIETHYLENETRIAMINE",
+    "CID": 8111,
+    "pubchem_name": "diethylenetriamine",
+    "IUPACName": "N'-(2-aminoethyl)ethane-1,2-diamine",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 1708,
+    "hsdb_name": "PHENTHOATE",
+    "CID": 17435,
+    "pubchem_name": "phenthoate",
+    "IUPACName": "ethyl 2-dimethoxyphosphinothioylsulfanyl-2-phenylacetate",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 3049,
+    "hsdb_name": "CYTARABINE",
+    "CID": 6253,
+    "pubchem_name": "cytarabine",
+    "IUPACName": "4-amino-1-[(2R,3S,4S,5R)-3,4-dihydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidin-2-one",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 3018,
+    "hsdb_name": "Butabarbital",
+    "CID": 2479,
+    "pubchem_name": "butabarbital",
+    "IUPACName": "5-butan-2-yl-5-ethyl-1,3-diazinane-2,4,6-trione",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 7514,
+    "hsdb_name": "Galaxolide",
+    "CID": 91497,
+    "pubchem_name": "galaxolide",
+    "IUPACName": "4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 1403,
+    "hsdb_name": "FENTHION",
+    "CID": 3346,
+    "pubchem_name": "fenthion",
+    "IUPACName": "dimethoxy-(3-methyl-4-methylsulfanylphenoxy)-sulfanylidene-λ5-phosphane",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 1717,
+    "hsdb_name": "FONOFOS",
+    "CID": 13676,
+    "pubchem_name": "fonofos",
+    "IUPACName": "ethoxy-ethyl-phenylsulfanyl-sulfanylidene-λ5-phosphane",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 854,
+    "hsdb_name": "TETRASODIUM PYROPHOSPHATE",
+    "CID": 24403,
+    "pubchem_name": "sodium pyrophosphate",
+    "IUPACName": "tetrasodium;phosphonato phosphate",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 6314,
+    "hsdb_name": "PENICILLIN V",
+    "CID": 6869,
+    "pubchem_name": "penicillin v",
+    "IUPACName": "(2S,5R,6R)-3,3-dimethyl-7-oxo-6-[(2-phenoxyacetyl)amino]-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 3228,
+    "hsdb_name": "FLUOROURACIL",
+    "CID": 3385,
+    "pubchem_name": "5-fluorouracil",
+    "IUPACName": "5-fluoro-1H-pyrimidine-2,4-dione",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 796,
+    "hsdb_name": "PHOSGENE",
+    "CID": 6371,
+    "pubchem_name": "phosgene",
+    "IUPACName": "carbonyl dichloride",
+    "name_crosscheck": "agrees"
+   },
+   {
+    "Stimulus": 821,
+    "hsdb_name": "OCTANOIC ACID",
+    "CID": 379,
+    "pubchem_name": "octanoic acid",
+    "IUPACName": "octanoic acid",
+    "name_crosscheck": "agrees"
+   }
+  ],
+  "name_crosscheck_summary": {
+   "agrees": 2211,
+   "no_hit": 23,
+   "disagrees": 5
+  },
+  "name_crosscheck_disagree_examples": [
+   {
+    "key": "hsdb:772",
+    "name": "SODIUM SULFIDE",
+    "name_candidates": [
+     237873
+    ],
+    "source_cid": 14804
+   },
+   {
+    "key": "hsdb:953",
+    "name": "CARBON BLACK",
+    "name_candidates": [
+     5462310
+    ],
+    "source_cid": 172866199
+   },
+   {
+    "key": "hsdb:2815",
+    "name": "CROTONIC ANHYDRIDE",
+    "name_candidates": [
+     6049834
+    ],
+    "source_cid": 12189
+   },
+   {
+    "key": "hsdb:7962",
+    "name": "Lactose",
+    "name_candidates": [
+     6134
+    ],
+    "source_cid": 440995
+   },
+   {
+    "key": "hsdb:8003",
+    "name": "alpha-Amyl cinnamaldehyde",
+    "name_candidates": [
+     1712058
+    ],
+    "source_cid": 31209
+   }
+  ],
+  "threshold_parse_coverage": {
+   "statements": 848,
+   "statements_with_ge1_parsed_value": 736,
+   "statement_status": {
+    "parsed": 736,
+    "excluded": 45,
+    "unparsed": 39,
+    "no_value": 28
+   },
+   "row_status": {
+    "parsed": 1078,
+    "excluded": 138,
+    "unparsed": 56,
+    "no_value": 28
+   },
+   "row_notes_top": {
+    "": 815,
+    "range": 148,
+    "low_high": 60,
+    "keyword:irritat": 49,
+    "equivalent_units": 38,
+    "multiple_values": 21,
+    "no_unit": 18,
+    "condition_stated": 18,
+    "keyword:taste": 15,
+    "number_without_unit": 14,
+    "keyword:tlv": 12,
+    "list": 12,
+    "keyword:strong": 9,
+    "keyword:odor index": 7,
+    "unit_not_convertible": 7,
+    "keyword:noticeable": 6,
+    "keyword:unpleasant": 5,
+    "equivalent_units;range": 4,
+    "keyword:intoler": 4,
+    "keyword:safety factor": 4
+   },
+   "parsed_values": 1078,
+   "parsed_with_medium": {
+    "air": 650,
+    "unspecified": 293,
+    "water": 135
+   },
+   "parsed_threshold_type": {
+    "unspecified": 719,
+    "detection": 267,
+    "recognition": 92
+   },
+   "converted_ppm_v_v": 179,
+   "converted_mg_m3": 453,
+   "converted_mg_L": 67,
+   "records_with_ge1_parsed_value": 395
+  },
+  "value_ranges": {
+   "min": 1.1e-13,
+   "max": 33000000000000.0,
+   "n_nonpositive": 0,
+   "units": {
+    "mg/m3": 422,
+    "ppm": 384,
+    "mg/L": 101,
+    "ppm_w_v": 3,
+    "uL/L": 30,
+    "ppm_v_v": 5,
+    "mol/L": 2,
+    "molecules/cm3": 15,
+    "mg/m": 7,
+    "g/L": 6,
+    "ug/L": 26,
+    "ug/m3": 7,
+    "mol/cm3 (as written)": 1,
+    "mg/kg": 18,
+    "ppb": 48,
+    "mg/mL": 2,
+    "mol/m3": 1
+   },
+   "threshold_ppm_v_v": {
+    "n": 179,
+    "min": 0.0001,
+    "median": 0.4,
+    "max": 16000.0
+   },
+   "threshold_mg_m3": {
+    "n": 453,
+    "min": 4.1e-05,
+    "median": 2.86,
+    "max": 36000.0
+   },
+   "threshold_mg_L": {
+    "n": 67,
+    "min": 5e-07,
+    "median": 0.26,
+    "max": 20000.0
+   }
+  },
+  "low_le_high": {
+   "pairs": 147,
+   "violations": [
+    {
+     "Stimulus": 536,
+     "statement": 1,
+     "low": 76.8,
+     "high": 62.5
+    }
+   ],
+   "note": "values as printed in HSDB; not corrected"
+  },
+  "odor_character": {
+   "statements": 3133,
+   "odorless_true": 887,
+   "with_ge1_descriptor": 1625,
+   "distinct_descriptors": 85,
+   "top_descriptors": {
+    "sweet": 224,
+    "pungent": 216,
+    "aromatic": 164,
+    "fruity": 97,
+    "ethereal": 85,
+    "sharp": 75,
+    "ammonia": 70,
+    "amine": 66,
+    "acrid": 59,
+    "irritating": 50,
+    "floral": 49,
+    "phenolic": 46,
+    "fishy": 41,
+    "garlic": 40,
+    "chloroform": 38
+   },
+   "review_status": {
+    "PEER REVIEWED": 3050,
+    "QC REVIEWED": 82,
+    "UNREVIEWED": 1
+   }
+  },
+  "overlap": {
+   "abraham_2012": {
+    "their_cids": 268,
+    "shared_cids": 196
+   },
+   "flavornet": {
+    "their_cids": 716,
+    "shared_cids": 186
+   },
+   "goodscents": {
+    "their_cids": 4565,
+    "shared_cids": 455
+   },
+   "hsdb_cids": 2233,
+   "hsdb_cids_in_none_of_the_three": 1697,
+   "threshold_cids_with_parsed_values": 379,
+   "threshold_cids_shared_with_abraham_2012": 131
+  }
+ },
+ "pass": true
+}

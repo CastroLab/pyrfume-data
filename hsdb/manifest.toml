@@ -1,0 +1,55 @@
+# Manifest for HSDB (Hazardous Substances Data Bank, US NLM) via PubChem: odor character (3,133 statements, 2,356 records) and odor thresholds (848 statements, 433 records), 2,233 PubChem CIDs
+[source]
+doi = "10.1093/nar/gkae1059"
+url = "https://pubchem.ncbi.nlm.nih.gov/source/11933"
+title = "Hazardous Substances Data Bank (HSDB): Odor and Odor Threshold (Complete) annotations, as distributed by PubChem"
+authors = "US National Library of Medicine (HSDB Scientific Review Panel); distributed by PubChem (S Kim et al.)"
+year = 2026
+tags = "human;odorCharacter;threshold;database"
+license = "US-Government-Public-Domain"
+license_url = "https://www.nlm.nih.gov/web_policies.html"
+license_class = "open"
+terms = "NLM Web Policies, Copyright: \"Works produced by the U.S. government are not subject to copyright protection in the United States. Any such works found on National Library of Medicine (NLM) Web sites may be freely used or reproduced without permission ...\" (NLM asks for acknowledgement as the source and notes it cannot guarantee the copyright status of every item). PubChem source table, HSDB (DSN 11933, National Library of Medicine): License URL https://www.nlm.nih.gov/web_policies.html; every committed annotation carries this LicenseURL. See LICENSE."
+accessed = 2026-12-24
+pubchem_citation = "S Kim, J Chen, T Cheng, A Gindulyte, J He, S He, Q Li, BA Shoemaker, PA Thiessen, B Yu, L Zaslavsky, J Zhang, EE Bolton (2025) PubChem 2025 update. Nucleic Acids Research 53(D1):D1516-D1525, doi 10.1093/nar/gkae1059"
+hsdb_last_updated = "2026-07-10 (PubChem source table 'Last Updated' for HSDB; HSDB content itself has been static since NLM retired TOXNET in 2019-2020)"
+extra = """
+NAME. Database archive named `hsdb` (STANDARDS 1, database-name form): needs reviewer approval.
+
+SOURCE AND SCOPE. HSDB is a peer-reviewed toxicology database of the US National Library of Medicine; since the retirement of TOXNET it is served only through PubChem. Data were taken from PubChem PUG-View heading endpoints (https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/<heading>/JSON?page=N): "Odor" (3 pages) and "Odor Threshold (Complete)" (1 page). fetch_raw.py records the original responses (url, sha256, size, time) in download_log.json and commits filtered copies that keep only SourceName == "Hazardous Substances Data Bank (HSDB)", each annotation object unchanged. Removed (not open): Odor heading, 2 annotations from "Pertti (Bert) Hakkinen's Toxicology and Other Annotations" (no license) and 1 from the U.S. Chemical Safety Board ("All Rights Reserved"). The "Odor Threshold" heading (819 annotations) also carries 386 Haz-Map annotations ("All rights reserved"); those are not used. The plain "Odor Threshold" heading shows only the first statements of each HSDB record (807 statements, 14 of them pointers "For more Odor Threshold (Complete) data ... visit the HSDB record page"); the "(Complete)" heading has all 848 statements and was verified to be a strict superset, so only it is used.
+
+STIMULI. Stimulus = HSDB record number (PubChem SourceID; record page https://pubchem.ncbi.nlm.nih.gov/source/hsdb/<Stimulus>). 2,413 records (2,356 with Odor, 433 with Odor Threshold, 376 with both). CID = the compound PubChem itself links to the record (LinkedRecords.CID, via "source_cid"), accepted only when exactly one CID is linked and present in the PubChem bulk snapshot (all were). 2,239 records -> 2,233 CIDs (6 CIDs are linked from two records each). 174 records unresolved: 167 link no CID (polymers, essential oils, gums, mixtures, minerals, e.g. TURPENTINE, PEPPERMINT OIL, POLYVINYL CHLORIDE), 7 link several CIDs (e.g. VITAMIN D2 links 29, FRUCTOSE 2); the linked CIDs are listed in pubchem_linked_cids, none was chosen. Independent check: the HSDB record name was resolved against PubChem synonyms (cids_cache.json name_crosscheck; stimuli.cid_name_check): 2,211 agree, 23 have no synonym hit (group or trade names, e.g. "DIMETHYL PHENOL" -> CID 10687 2,3-dimethylphenol, "MONONITROTOLUENES" -> 6944 2-nitrotoluene, "CHLORINATED PARAFFINS", "KAOLIN"), 5 disagree (salt/stereo-form differences: SODIUM SULFIDE, Lactose, alpha-Amyl cinnamaldehyde, CROTONIC ANHYDRIDE, CARBON BLACK). The source CID is kept in all cases; users needing strict single-substance identity should filter on cid_name_check == "agrees". Three inorganic molecules (perchloryl fluoride, bromine pentafluoride, chlorine trifluoride) have hypervalent PubChem SMILES that RDKit rejects (validator warning); SMILES are PubChem's, unchanged.
+
+BEHAVIOR_1 (odor character). One row per HSDB Odor statement (3,133). raw_odor is the exact text; reference is HSDB's literature reference (mostly Merck Index, Hawley's, Fenaroli, Sax, Budavari); review_status is HSDB's flag (PEER REVIEWED 3,050, QC REVIEWED 82, UNREVIEWED 1). Derived, by transparent rules in main.py: odorless (True when the text says odorless / no odor / none; 887 statements; qualifiers such as "practically" or "when pure" are not distinguished) and odor_descriptors (a fixed 85-term vocabulary of odor-quality words with listed variants, whole-word match, dropped after "not/no/non/without"; hedonic and intensity words such as pleasant, strong, faint, characteristic are deliberately not extracted; 1,625 statements yield >= 1 descriptor). The descriptors are a convenience index, not a curated mapping; use raw_odor for anything serious.
+
+BEHAVIOR_2 (odor thresholds). Free text parsed by the rules documented at THRESHOLD PARSER in main.py. One row per numeric value (ranges -> two rows range_min/range_max; Ruth 1986 "odor low"/"odor high" -> reported_low/reported_high, i.e. the lowest/highest literature value compiled by Ruth, Am Ind Hyg Assoc J 47:A142-51), plus one row for each clause that contained numbers but was not parsed (parse_status unparsed, numeric fields blank, reason in parse_note), each clause excluded because the number is not an odor threshold (excluded: irritation, taste, TLV/PEL, odor index, safety class, intensity levels such as "strong at", other media), and each statement without a number (no_value). Coverage: 736 of 848 statements (86.8%) give >= 1 parsed value; 1,078 parsed values on 395 records (379 CIDs); medium air 650, water 135, unspecified 293; type detection 267, recognition 92, unspecified 719. Common units only where unambiguous (no temperature or molecular-weight assumption): threshold_ppm_v_v (air: ppm, ppm v/v, uL/L, ppb) 179 values; threshold_mg_m3 (air: mg/m3, ug/m3, mg/L, ug/L, g/L) 453; threshold_mg_L (water: mg/L, ppm w/v, ug/L, g/L) 67. ppm/ppb in water (w/w vs w/v unstated), mg/kg, ppm with no stated medium, and the truncated units "mg/m" and "mg/mL" printed in a few Ruth rows keep value+unit only. medium_basis says whether the medium came from the text or from an air-concentration unit (mg/m3, ug/m3, uL/L, molecules/cm3). Values are as printed; one Ruth pair has low > high (record 536: 76.80 vs 62.50 mg/cu m), kept. Equivalent values in one clause ("3.0 mg/cu m = 1 ppm") appear as two rows with parse_note equivalent_units. HSDB threshold statements come from heterogeneous secondary compilations (Fazzalari/ASTM DS 48A, Ruth 1986, Verschueren, Amoore & Hautala 1983 (PMID 6376602), US Coast Guard CHRIS, Burdock/Fenaroli); methods, purity and panel sizes differ and are not harmonised.
+
+OVERLAP (by CID with molecules.csv of existing archives): abraham_2012 196 of its 268 CIDs (131 of them with a parsed HSDB threshold), flavornet 186 of 716, goodscents 455 of 4,565; 1,697 of the 2,233 HSDB CIDs are in none of the three. The text is HSDB's own and distinct from those sources, though some HSDB statements cite the same primary literature (e.g. Fenaroli).
+"""
+
+[raw]
+"hsdb_odor_p1.json" = "PUG-View heading 'Odor', page 1 of 3, HSDB annotations only (1,000), each annotation object as downloaded; original sha256 in download_log.json"
+"hsdb_odor_p2.json" = "PUG-View heading 'Odor', page 2 of 3, HSDB annotations only (1,000)"
+"hsdb_odor_p3.json" = "PUG-View heading 'Odor', page 3 of 3, HSDB annotations only (356; 3 non-HSDB annotations removed)"
+"hsdb_odor_threshold_complete_p1.json" = "PUG-View heading 'Odor Threshold (Complete)', page 1 of 1, 433 HSDB annotations (the page held only HSDB)"
+"download_log.json" = "Per page: url, retrieval time (UTC), original sha256 and size, annotations by source, committed file and its sha256"
+
+[processed]
+"stimuli.csv" = "2,413 HSDB records: Stimulus (HSDB record number), CID (source-linked, blank if 0 or >1 CIDs), name (HSDB record name), pubchem_linked_cids (when >1), unresolved_reason, cid_name_check (agrees/disagrees/no_hit), hsdb_url"
+"molecules.csv" = "2,233 PubChem compounds linked to HSDB records (offline bulk resolver, snapshot 2026-12-23)"
+"behavior_1.csv" = "Odor character, one row per HSDB Odor statement: Stimulus, statement (1..n within record), raw_odor, odorless (True/False, rule in main.py), odor_descriptors (';'-joined, fixed vocabulary in main.py), review_status, reference, anid (PubChem annotation id)"
+"behavior_2.csv" = "Odor thresholds, one row per parsed value or per unparsed/excluded clause: Stimulus, statement, clause, value_n, statistic (value/range_min/range_max/reported_low/reported_high), qualifier (</>/~), value, unit (as normalised from the text), medium (air/water/blank), medium_basis (text/unit), threshold_type (detection/recognition/unspecified), population_pct, threshold_ppm_v_v, threshold_mg_m3, threshold_mg_L (common units, only where unambiguous), parse_status (parsed/unparsed/excluded/no_value), parse_note, value_text, clause_text, raw_text, review_status, reference, anid"
+
+[code]
+"main.py" = "Processing workflow: raw JSON + cids_cache.json -> processed tables (offline, deterministic); contains the odor vocabulary and threshold parser rules"
+"fetch_raw.py" = "Downloads the PUG-View pages, logs originals, writes the HSDB-only raw files (curator step, network)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (source CIDs verified; name cross-check)"
+"qc.py" = "QC against the raw JSON; overlap with abraham_2012/flavornet/goodscents; writes qc_report.json"
+
+[qc]
+validator_version = "1.2"
+n_stimuli = 2413
+n_molecules = 2233
+n_rows = 4433
+unresolved_stimuli = 174
+notes = "174 HSDB records link 0 (167) or >1 (7) CIDs; behavior_1 3,133 rows; behavior_2 1,300 rows (1,078 parsed values from 736/848 statements)"
