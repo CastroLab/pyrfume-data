@@ -1,0 +1,13 @@
+Stimulus,CID,Mixture,name,sst_label,confirmed_monomolecular,composition_changed_years,n_listed_components,components_note
+orange,,orange,orange,ORANGE,False,,2,
+leather,,leather,leather,LEATHER,False,,7,
+cinnamon,637511,,cinnamon,CINNAMON,True,,1,
+peppermint,,peppermint,peppermint,PEPPERMINT,False,,9,
+banana,,banana,banana,BANANA,False,,13,
+lemon,,lemon,lemon,LEMON,False,,9,[6 add'l @ >0.1-<1%]
+liquorice,637563,,liquorice,LICORICE,True,,1,
+coffee,,coffee,coffee,COFFEE,False,,4,
+cloves,,cloves,cloves,CLOVE,True,2021,1,
+pineapple,,pineapple,pineapple,PINEAPPLE,False,,5,
+rose,,rose,rose,ROSE,False,,2,
+fish,,fish,fish,FISH,False,,1,
