@@ -1,0 +1,37 @@
+# Manifest for Lobmaier et al., 2018: attractiveness ratings of 28 women's axillary body odours (peak fertility) by 55 men, with donor salivary hormones
+[source]
+doi = "10.1098/rspb.2018.1520"
+url = "https://zenodo.org/records/4965736"
+title = "The scent of attractiveness: levels of reproductive hormones explain individual differences in women's body odour"
+authors = "JS Lobmaier, U Fischbacher, U Wirthmuller, D Knoch"
+year = 2018
+tags = "human;pleasantness;naturalProducts;academic"
+license = "CC0-1.0"
+license_url = "https://zenodo.org/records/4965736"
+license_class = "open"
+accessed = 2026-12-24
+extra = """Data: Zenodo record 4965736 ("Data from: The scent of attractiveness: ...", publication date 2018-08-17; Zenodo API metadata.license = {"id": "cc-zero"}; related identifier isCitedBy 10.1098/rspb.2018.1520). The paper's Data accessibility statement points to Dryad doi:10.5061/dryad.g5n1785 (Dryad blocks this environment); the Zenodo record carries the same title as a 'Data from:' Dryad package. Paper: Proc R Soc B 285:20181520 (PMC6158529).
+RAW FILE KEPT REMOTE ON PURPOSE: Lobmaier_Data.xlsb (the only file) contains the HLA genotypes (24 allele columns) of all donors and raters. Even though it is CC0, genetic data are not committed (privacy rule). main.py downloads it from Zenodo to a cache outside the repository and verifies size + sha256; processed tables drop the allele columns and keep only per-pair HLA similarity scores and the donor homozygosity count. Extra dependency: pyxlsb (xlsb workbook).
+Design (paper §2): 28 donors (from 42; peak-fertility pads only), 55 male raters (from 57; one dropout, one Sniffin' Sticks score 3/12), each rater smelled all 28 pads (half rated left-arm pads, half right-arm pads) in two sessions of 14 and rated attractiveness on a 0-100 VAS; 'I cannot smell the sample' gives no rating (not_perceivable = True, rating blank). The 'pleasantness' tag stands for this attractiveness rating. Stimulus = donor (the rated pad side is the pad_side column).
+Hormones (saliva, LC-MS/MS; units from paper §4(a)): donor oestradiol, progesterone, testosterone in pg/ml and cortisol in nmol/l (stimuli.csv); rater testosterone pg/ml, one value per rater x session in the file (behavior_1.csv; the paper's rater range 37.15-118.3 equals the range of per-rater means). log10 columns are dropped (redundant; verified).
+Discrepancies vs paper (kept as released): 106 not-perceivable ratings in the file vs 101 in the paper; donor age mean 22.96 in the file vs 26.9 in the paper (paper also says all but one donor were 18-28, so 26.9 looks like a typo); rater testosterone mean of per-rater means 70.66 vs 70.02."""
+
+[raw]
+"Lobmaier_Data.xlsb" = { description = "The single Zenodo file (md5 593e65662e578ae386724d47212cfaeb): sheet 'BodyOdour&Homrones_Data', 1,540 rater x donor rows with ratings, hormones, HLA alleles and HLA similarity. Not committed (contains HLA genotypes); main.py downloads it", url = "https://zenodo.org/records/4965736/files/Lobmaier_Data.xlsb?download=1", sha256 = "67720bd9ae3751af57171e3cf0fb23cef5ac460f35046bdcaa3b18ff0af3cb61", size_bytes = 89920 }
+
+[processed]
+"stimuli.csv" = "28 donors' pads: Stimulus (donor ID), name, stimulus_type, donor_age_years, donor_oestradiol_pg_ml, donor_progesterone_pg_ml, donor_testosterone_pg_ml, donor_cortisol_nmol_l, donor_hla_homozygous_loci"
+"subjects.csv" = "55 male raters: Subject (source ID), age_years, pad_side_rated (left/right), sex"
+"behavior_1.csv" = "1,540 rows, one per donor x rater: Stimulus, Subject, pad_side, attractiveness_0_100 (blank when not perceivable), not_perceivable, rater_testosterone_pg_ml (that session), hla_similarity_a/b/c/drb1/dqa1/dqb1/sum (shared alleles; blank for the 4 raters without HLA typing)"
+
+[code]
+"main.py" = "Processing workflow (downloads the remote xlsb once, sha256-checked; needs pyxlsb)"
+"qc.py" = "QC: counts and hormone ranges vs paper, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 28
+n_molecules = 0
+n_rows = 1540
+unresolved_stimuli = 28
+notes = "Stimuli are human body odours (no CID by nature). 106 not-perceivable ratings are blank. qc.py 11/11 pass."

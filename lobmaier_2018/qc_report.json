@@ -1,0 +1,126 @@
+{
+ "archive": "lobmaier_2018",
+ "n_checks": 11,
+ "n_pass": 11,
+ "checks": [
+  {
+   "check": "n_donors_28_raters_55_rows_1540",
+   "pass": true,
+   "detail": "28 x 55 = 1540"
+  },
+  {
+   "check": "not_perceivable_vs_paper_101",
+   "pass": true,
+   "detail": "106 in the file (6.9%) vs 101 (6.5%) in the paper; kept as released"
+  },
+  {
+   "check": "each_rater_rated_all_28",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "rating_range_0_100",
+   "pass": true,
+   "detail": "0.0-100.0"
+  },
+  {
+   "check": "donor_hormones_match_paper",
+   "pass": true,
+   "detail": {
+    "donor_oestradiol_pg_ml": [
+     3.2,
+     15.6,
+     7.1,
+     [
+      3.2,
+      15.6,
+      7.1
+     ]
+    ],
+    "donor_progesterone_pg_ml": [
+     2.5,
+     87.7,
+     21.3,
+     [
+      2.5,
+      87.7,
+      21.3
+     ]
+    ],
+    "donor_testosterone_pg_ml": [
+     3.2,
+     15.8,
+     7.7,
+     [
+      3.2,
+      15.8,
+      7.7
+     ]
+    ],
+    "donor_cortisol_nmol_l": [
+     0.3,
+     10.6,
+     2.1,
+     [
+      0.3,
+      10.6,
+      2.1
+     ]
+    ]
+   }
+  },
+  {
+   "check": "rater_testosterone_per_rater_mean_matches_paper",
+   "pass": true,
+   "detail": "per-rater mean of session values 37.15-118.30 (mean 70.66); paper 37.15-118.3 (70.02); raw per-session range 26.7-146.0"
+  },
+  {
+   "check": "rater_age_20_37_mean_23",
+   "pass": true,
+   "detail": "20-37 mean 23.04 (paper 20-37, mean 23)"
+  },
+  {
+   "check": "donor_age_vs_paper",
+   "pass": true,
+   "detail": "range 18-36 (paper 18-36); mean 22.96 vs paper 26.9 (paper also says all but one were 18-28, so 26.9 is likely a typo)"
+  },
+  {
+   "check": "raters_without_hla_4",
+   "pass": true,
+   "detail": "4 (paper: four raters gave no blood sample)"
+  },
+  {
+   "check": "no_genotype_columns",
+   "pass": true,
+   "detail": [
+    "Stimulus",
+    "Subject",
+    "pad_side",
+    "attractiveness_0_100",
+    "not_perceivable",
+    "rater_testosterone_pg_ml",
+    "hla_similarity_a",
+    "hla_similarity_b",
+    "hla_similarity_c",
+    "hla_similarity_drb1",
+    "hla_similarity_dqa1",
+    "hla_similarity_dqb1",
+    "hla_similarity_sum"
+   ]
+  },
+  {
+   "check": "behavior_spot_checks_8",
+   "pass": true,
+   "detail": [
+    "XW029_1 x 2472: rating xlsb 40.0 archive 40.0; Rater_T 54.8 -> 54.8",
+    "W008_1 x 1219: rating xlsb 20.0 archive 20.0; Rater_T 65.6 -> 65.6",
+    "W005_1 x 2011: rating xlsb 58.0 archive 58.0; Rater_T 109.0 -> 109.0",
+    "W040_1 x 1517: rating xlsb 63.0 archive 63.0; Rater_T 87.9 -> 87.9",
+    "W025_1 x 2235: rating xlsb 46.0 archive 46.0; Rater_T 94.1 -> 94.1",
+    "W024_1 x 2193: rating xlsb nan archive nan; Rater_T 63.8 -> 63.8",
+    "W006_1 x 1318: rating xlsb 39.0 archive 39.0; Rater_T 94.2 -> 94.2",
+    "W060_1 x 2515: rating xlsb 90.0 archive 90.0; Rater_T 111.0 -> 111.0"
+   ]
+  }
+ ]
+}
