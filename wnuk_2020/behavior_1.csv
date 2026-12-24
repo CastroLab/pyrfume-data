@@ -1,0 +1,232 @@
+StimulusA,StimulusB,chao_jaccard_similarity_0_1
+men khiaw,men ap cheun,0.106
+men khiaw,men tu tu,0.18
+men khiaw,ap,0.051
+men khiaw,heuun,0.116
+men khiaw,men heuun,0.143
+men khiaw,hoom,0.079
+men khiaw,tu tu,0.182
+men khiaw,men priaw,0.16
+men khiaw,khaao,0.067
+men khiaw,men saap,0.13
+men khiaw,men ap,0.086
+men khiaw,saap,0.157
+men khiaw,ap cheun,0.1
+men khiaw,chun,0.191
+men khiaw,men,0.234
+men khiaw,men khaao,0.112
+men khiaw,hoom krun,0.025
+men khiaw,men but,0.206
+men khiaw,hoom huan,0.068
+men khiaw,hoom waan,0.011
+men khiaw,hoom chuy,0.111
+men ap cheun,men tu tu,0.155
+men ap cheun,ap,0.495
+men ap cheun,heuun,0.043
+men ap cheun,men heuun,0.08
+men ap cheun,hoom,0.043
+men ap cheun,tu tu,0.23
+men ap cheun,men priaw,0.244
+men ap cheun,khaao,0.023
+men ap cheun,men saap,0.166
+men ap cheun,men ap,0.606
+men ap cheun,saap,0.13
+men ap cheun,ap cheun,0.639
+men ap cheun,chun,0.044
+men ap cheun,men,0.163
+men ap cheun,men khaao,0.029
+men ap cheun,hoom krun,0.016
+men ap cheun,men but,0.062
+men ap cheun,hoom huan,0.014
+men ap cheun,hoom waan,0.002
+men ap cheun,hoom chuy,0.002
+men tu tu,ap,0.119
+men tu tu,heuun,0.129
+men tu tu,men heuun,0.209
+men tu tu,hoom,0.044
+men tu tu,tu tu,0.693
+men tu tu,men priaw,0.436
+men tu tu,khaao,0.049
+men tu tu,men saap,0.308
+men tu tu,men ap,0.173
+men tu tu,saap,0.251
+men tu tu,ap cheun,0.128
+men tu tu,chun,0.222
+men tu tu,men,0.633
+men tu tu,men khaao,0.093
+men tu tu,hoom krun,0.043
+men tu tu,men but,0.47
+men tu tu,hoom huan,0.063
+men tu tu,hoom waan,0.008
+men tu tu,hoom chuy,0.057
+ap,heuun,0.027
+ap,men heuun,0.046
+ap,hoom,0.013
+ap,tu tu,0.153
+ap,men priaw,0.161
+ap,khaao,0.004
+ap,men saap,0.086
+ap,men ap,0.658
+ap,saap,0.084
+ap,ap cheun,0.513
+ap,chun,0.029
+ap,men,0.08
+ap,men khaao,0.007
+ap,hoom krun,0.0
+ap,men but,0.033
+ap,hoom huan,0.006
+ap,hoom waan,0.0
+ap,hoom chuy,0.0
+heuun,men heuun,0.472
+heuun,hoom,0.063
+heuun,tu tu,0.107
+heuun,men priaw,0.086
+heuun,khaao,0.019
+heuun,men saap,0.078
+heuun,men ap,0.031
+heuun,saap,0.049
+heuun,ap cheun,0.044
+heuun,chun,0.274
+heuun,men,0.158
+heuun,men khaao,0.042
+heuun,hoom krun,0.043
+heuun,men but,0.106
+heuun,hoom huan,0.039
+heuun,hoom waan,0.027
+heuun,hoom chuy,0.133
+men heuun,hoom,0.047
+men heuun,tu tu,0.153
+men heuun,men priaw,0.091
+men heuun,khaao,0.022
+men heuun,men saap,0.115
+men heuun,men ap,0.063
+men heuun,saap,0.084
+men heuun,ap cheun,0.071
+men heuun,chun,0.244
+men heuun,men,0.2
+men heuun,men khaao,0.056
+men heuun,hoom krun,0.029
+men heuun,men but,0.113
+men heuun,hoom huan,0.049
+men heuun,hoom waan,0.023
+men heuun,hoom chuy,0.113
+hoom,tu tu,0.03
+hoom,men priaw,0.057
+hoom,khaao,0.02
+hoom,men saap,0.009
+hoom,men ap,0.023
+hoom,saap,0.031
+hoom,ap cheun,0.077
+hoom,chun,0.233
+hoom,men,0.029
+hoom,men khaao,0.013
+hoom,hoom krun,0.431
+hoom,men but,0.05
+hoom,hoom huan,0.636
+hoom,hoom waan,0.535
+hoom,hoom chuy,0.44
+tu tu,men priaw,0.477
+tu tu,khaao,0.148
+tu tu,men saap,0.233
+tu tu,men ap,0.224
+tu tu,saap,0.198
+tu tu,ap cheun,0.209
+tu tu,chun,0.118
+tu tu,men,0.606
+tu tu,men khaao,0.164
+tu tu,hoom krun,0.04
+tu tu,men but,0.379
+tu tu,hoom huan,0.038
+tu tu,hoom waan,0.002
+tu tu,hoom chuy,0.039
+men priaw,khaao,0.088
+men priaw,men saap,0.171
+men priaw,men ap,0.311
+men priaw,saap,0.187
+men priaw,ap cheun,0.226
+men priaw,chun,0.092
+men priaw,men,0.401
+men priaw,men khaao,0.096
+men priaw,hoom krun,0.059
+men priaw,men but,0.601
+men priaw,hoom huan,0.052
+men priaw,hoom waan,0.007
+men priaw,hoom chuy,0.007
+khaao,men saap,0.132
+khaao,men ap,0.008
+khaao,saap,0.145
+khaao,ap cheun,0.013
+khaao,chun,0.057
+khaao,men,0.096
+khaao,men khaao,0.666
+khaao,hoom krun,0.026
+khaao,men but,0.043
+khaao,hoom huan,0.024
+khaao,hoom waan,0.013
+khaao,hoom chuy,0.019
+men saap,men ap,0.154
+men saap,saap,0.651
+men saap,ap cheun,0.111
+men saap,chun,0.061
+men saap,men,0.276
+men saap,men khaao,0.191
+men saap,hoom krun,0.003
+men saap,men but,0.077
+men saap,hoom huan,0.005
+men saap,hoom waan,0.002
+men saap,hoom chuy,0.001
+men ap,saap,0.148
+men ap,ap cheun,0.569
+men ap,chun,0.028
+men ap,men,0.107
+men ap,men khaao,0.019
+men ap,hoom krun,0.011
+men ap,men but,0.041
+men ap,hoom huan,0.014
+men ap,hoom waan,0.004
+men ap,hoom chuy,0.0
+saap,ap cheun,0.112
+saap,chun,0.065
+saap,men,0.235
+saap,men khaao,0.217
+saap,hoom krun,0.009
+saap,men but,0.137
+saap,hoom huan,0.022
+saap,hoom waan,0.004
+saap,hoom chuy,0.009
+ap cheun,chun,0.126
+ap cheun,men,0.139
+ap cheun,men khaao,0.021
+ap cheun,hoom krun,0.006
+ap cheun,men but,0.027
+ap cheun,hoom huan,0.043
+ap cheun,hoom waan,0.002
+ap cheun,hoom chuy,0.005
+chun,men,0.398
+chun,men khaao,0.036
+chun,hoom krun,0.078
+chun,men but,0.041
+chun,hoom huan,0.187
+chun,hoom waan,0.069
+chun,hoom chuy,0.39
+men,men khaao,0.144
+men,hoom krun,0.017
+men,men but,0.412
+men,hoom huan,0.046
+men,hoom waan,0.005
+men,hoom chuy,0.046
+men khaao,hoom krun,0.015
+men khaao,men but,0.084
+men khaao,hoom huan,0.02
+men khaao,hoom waan,0.004
+men khaao,hoom chuy,0.014
+hoom krun,men but,0.085
+hoom krun,hoom huan,0.442
+hoom krun,hoom waan,0.368
+hoom krun,hoom chuy,0.395
+men but,hoom huan,0.044
+men but,hoom waan,0.07
+men but,hoom chuy,0.049
+hoom huan,hoom waan,0.457
+hoom huan,hoom chuy,0.413
+hoom waan,hoom chuy,0.198

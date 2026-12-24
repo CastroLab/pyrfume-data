@@ -1,0 +1,47 @@
+{
+ "archive": "wnuk_2020",
+ "n_checks": 8,
+ "n_pass": 8,
+ "checks": [
+  {
+   "check": "n_terms_22",
+   "pass": true,
+   "detail": "same order as the matrix"
+  },
+  {
+   "check": "n_pairs_231",
+   "pass": true,
+   "detail": "231 = 22*21/2"
+  },
+  {
+   "check": "pairs_unique_unordered",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "source_symmetric_unit_diagonal",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "range_0_1",
+   "pass": true,
+   "detail": "0.0-0.693"
+  },
+  {
+   "check": "matrix_reconstructed_exactly",
+   "pass": true,
+   "detail": "long table -> 22x22 matrix equals chao_jaccard.csv"
+  },
+  {
+   "check": "spot_check_10",
+   "pass": true,
+   "detail": "rows [3, 9, 17, 40, 60, 69, 114, 142, 187, 188]"
+  },
+  {
+   "check": "readme_spellings_4",
+   "pass": true,
+   "detail": "heuun, men heuun, ap cheun, men ap cheun"
+  }
+ ]
+}
