@@ -269,7 +269,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 8794,117.15,C1=CC=C(C=C1)CC#N,2-phenylacetonitrile,phenylacetonitrile
 8821,100.12,CCOC(=O)C=C,ethyl prop-2-enoate,ethyl acrylate
 8842,156.27,CC(CCC=C(C)C)CCO,"3,7-dimethyloct-6-en-1-ol",citronellol
-8843,152.24,CC(=CCCC(=CC=O)C)C,"3,7-dimethylocta-2,6-dienal",citral
+8843,152.24,CC(=CCCC(=CC=O)C)C,"3,7-dimethylocta-2,6-dienal","3,7-dimethylocta-2,6-dienal"
 8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
 8892,116.16,CCCCCC(=O)O,hexanoic acid,hexanoic acid
 8900,100.2,CCCCCCC,heptane,heptane
@@ -582,6 +582,7 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 637920,84.12,C/C=C/C(=O)C,(E)-pent-3-en-2-one,3-penten-2-one
 638011,152.24,CC(=CCC/C(=C/C=O)/C)C,"(2E)-3,7-dimethylocta-2,6-dienal",citral
 638014,192.3,CC1=C(C(CCC1)(C)C)/C=C/C(=O)C,"(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",beta-ionone
+642039,114.14,CC(C)/C=C/C(=O)O,(E)-4-methylpent-2-enoic acid,3-isopropyl acrylic acid
 643820,154.25,CC(=CCC/C(=C\CO)/C)C,"(2Z)-3,7-dimethylocta-2,6-dien-1-ol",nerol
 643915,100.12,C/C=C(/C)\C(=O)O,(Z)-2-methylbut-2-enoic acid,angelic acid
 643941,98.14,CC/C=C\CC=O,(Z)-hex-3-enal,cis-3-hexenal
@@ -632,7 +633,6 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 5352837,128.22,CC/C=C\CCCCO,(Z)-oct-5-en-1-ol,cis-5-octen-1-ol
 5352973,198.31,CCCCCC(=O)OC/C=C/CCC,[(E)-hex-2-enyl] hexanoate,trans-2-hexenyl hexanoate
 5355152,114.14,CC/C=C\CC(=O)O,(Z)-hex-3-enoic acid,cis-3-hexenoic acid
-5362487,32.07,[S],sulfane,alpha-sulfur
 5362782,128.17,CC/C=C/CC(=O)OC,methyl (E)-hex-3-enoate,methyl trans-3-hexenoate
 5363229,126.2,CCCC/C=C/C(=O)C,(E)-oct-3-en-2-one,3-octen-2-one
 5363286,310.52,CCCCCC/C=C\CCCCCCCCCCOC(=O)C,[(Z)-octadec-11-enyl] acetate,cis-vaccenyl acetate
@@ -671,7 +671,6 @@ CID,MolecularWeight,IsomericSMILES,IUPACName,name
 11084068,152.24,CC1=CC[C@@H](CC1O)C(=C)C,(5S)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-ol,"carveol, (-)-"
 11106485,204.36,C[C@@H]1CC[C@@H]2[C@]13CCC(=C)[C@H](C3)C2(C)C,"(1S,2R,5S,7S)-2,6,6-trimethyl-8-methylidenetricyclo[5.3.1.01,5]undecane",beta-cedrene
 11821627,268.49,CCCCCC/C=C\CCCCCCCCCCO,(Z)-octadec-11-en-1-ol,(11z)-octadec-11-en-1-ol
-12216200,114.14,CC(C)/C=C\C(=O)O,(Z)-4-methylpent-2-enoic acid,4-methylpent-2-enoic acid
 14367296,322.62,CCCCCCCCCCCCCCC/C=C\CCCCCC,(Z)-tricos-7-ene,7z-tricosene
 14367348,404.77,CCCCCCCCCCCCCCCCC/C=C\CC/C=C\CCCCCC,"(7Z,11Z)-nonacosa-7,11-diene","nonacosadiene (7z,11z)"
 14464903,348.66,CCCCCCCCCCCCC/C=C\CC/C=C\CCCCCC,"(7Z,11Z)-pentacosa-7,11-diene","7(z),11(z)-pentacosadiene"

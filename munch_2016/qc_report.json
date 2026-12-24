@@ -534,7 +534,7 @@
   {
    "check": "cid_structure_vs_door_inchikey",
    "pass": true,
-   "n_resolved": 685,
+   "n_resolved": 684,
    "full_inchikey_equal": 654,
    "skeleton_equal": 683,
    "note": "differences are the documented CAS/name-confirmed overrides and stereo-unspecified mappings in cids_cache.json notes"
@@ -584,20 +584,20 @@
      "pubchem_iupac": "3,5,5,9-tetramethyl-1,2,4a,6,7,8-hexahydrobenzo[7]annulene"
     },
     {
-     "Stimulus": "RDOXTESZEPMUJZ-UHFFFAOYSA-N",
-     "door_name": "4-methoxybenzene",
-     "CAS": "100-66-3",
-     "CID": 7519,
-     "pubchem_name": "anisole",
-     "pubchem_iupac": "anisole"
+     "Stimulus": "QRGSTISKDZCDHV-XCVCLJGOSA-N",
+     "door_name": "benzyl trans-2-methyl-2-butenoate",
+     "CAS": "37526-88-8",
+     "CID": 250096,
+     "pubchem_name": "benzyl tiglate",
+     "pubchem_iupac": "benzyl (E)-2-methylbut-2-enoate"
     },
     {
-     "Stimulus": "TWLLPUMZVVGILS-UHFFFAOYSA-N",
-     "door_name": "ethyl 2-aminobenzoate",
-     "CAS": "87-25-2",
-     "CID": 6877,
-     "pubchem_name": "ethyl anthranilate",
-     "pubchem_iupac": "ethyl 2-aminobenzoate"
+     "Stimulus": "WTEVQBCEXWBHNA-JXMROGBWSA-N",
+     "door_name": "citral",
+     "CAS": "5392-40-5",
+     "CID": 638011,
+     "pubchem_name": "citral",
+     "pubchem_iupac": "(2E)-3,7-dimethylocta-2,6-dienal"
     },
     {
      "Stimulus": "CBJPZHSWLMJQRI-UHFFFAOYSA-N",
@@ -608,12 +608,12 @@
      "pubchem_iupac": "2-[(furan-2-ylmethyldisulfanyl)methyl]furan"
     },
     {
-     "Stimulus": "ULRDOMATUJWTEF-UHFFFAOYSA-N",
-     "door_name": "7-methyl tricosane",
-     "CAS": NaN,
-     "CID": 528562,
-     "pubchem_name": "7-methyltricosane",
-     "pubchem_iupac": "7-methyltricosane"
+     "Stimulus": "SNRUBQQJIBEYMU-UHFFFAOYSA-N",
+     "door_name": "dodecane",
+     "CAS": "112-40-3",
+     "CID": 8182,
+     "pubchem_name": "dodecane",
+     "pubchem_iupac": "dodecane"
     },
     {
      "Stimulus": "KEBDNKNVCHQIJU-UHFFFAOYSA-N",
@@ -624,12 +624,12 @@
      "pubchem_iupac": "2-methylpropyl 3-methylbutanoate"
     },
     {
-     "Stimulus": "QAOXMQCWUWZZNC-ONEGZZNKSA-M",
-     "door_name": "4-methyl-2-pentenoic acid",
-     "CAS": "10321-71-8",
-     "CID": 12216200,
-     "pubchem_name": "4-methylpent-2-enoic acid",
-     "pubchem_iupac": "(Z)-4-methylpent-2-enoic acid"
+     "Stimulus": "QAIPRVGONGVQAS-RQOWECAXSA-N",
+     "door_name": "caffeic acid",
+     "CAS": "331-39-5",
+     "CID": 689043,
+     "pubchem_name": "caffeic acid",
+     "pubchem_iupac": "(E)-3-(3,4-dihydroxyphenyl)prop-2-enoic acid"
     },
     {
      "Stimulus": "HUAZGNHGCJGYNP-UHFFFAOYSA-N",
@@ -688,7 +688,7 @@
   {
    "check": "unresolved_stimuli",
    "pass": true,
-   "n": 6,
+   "n": 7,
    "stimuli": [
     {
      "Stimulus": "HRHOWZHRCRZVCU-WAYWQWQTSA-N",
@@ -704,6 +704,11 @@
      "Stimulus": "KJSVCIRMHUQNGQ-ADYYPQGGSA-N",
      "name": "(Z,Z)-7,11-octacosadiene",
      "CAS": ""
+    },
+    {
+     "Stimulus": "RWSOTUBLDIXVET-UHFFFAOYSA-N",
+     "name": "sulfur",
+     "CAS": "7704-34-9"
     },
     {
      "Stimulus": "VLXDPFLIRFYIME-ZPWMNFGTSA-N",

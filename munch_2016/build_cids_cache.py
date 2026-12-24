@@ -24,6 +24,9 @@ n = the CID of DoOR's name (if unique), S = DoOR's own CID. skeleton = first InC
 DoOR's InChIKeys are not reliable for stereochemistry (e.g. its "oleic acid" key is elaidic acid,
 "E2-hexenyl acetate" is the 2Z isomer), hence the CAS/name cross-check above.
 Every overridden or conflicting case is recorded in the lookup's "note".
+Manual overrides (OVERRIDES below) fix cases where rule 3's "n == c" let a stereo-free or
+structure-free name "confirm" a CAS CID that contradicts every DoOR structure field. Each is
+documented; they came from the second-reader review of PR #32.
 DoOR's own CID is never used on its own: v2.0.1 carries CIDs that disagree with its InChIKey
 (e.g. 3-carene 443156 vs 26049), which upstream later corrected.
 """
@@ -42,6 +45,19 @@ from pubchem_bulk import cids_to_properties, resolve  # noqa: E402
 ZIP = HERE / "DoOR.data-v2.0.1.zip"
 PREFIX = "Dahaniel-DoOR.data-eea72d6/data/"
 SNAPSHOT = "2026-12-23"  # download date of the PubChem FTP bulk files used
+
+
+# InChIKey -> (cid or None, reason). Applied after decide(); the cid must have PubChem properties.
+OVERRIDES = {
+    # 4-methyl-2-pentenoic acid: DoOR InChI (b4-3+), SMILES, InChIKey and CID 6930847 all say E;
+    # CAS 10321-71-8 maps to the Z record 12216200 and the stereo-free name cannot confirm Z.
+    # Stimulus is the free acid, so use the E free acid (InChIKey QAOXMQCWUWZZNC-ONEGZZNKSA-N).
+    "QAOXMQCWUWZZNC-ONEGZZNKSA-M": (642039, "override: all DoOR structure fields say (E) (DoOR CID 6930847 is the E anion); E free acid 642039 = InChIKey of neutralised DoOR SMILES CC(C)/C=C/C(=O)O; CAS/name CID 12216200 is (Z)"),
+    # "sulfur": CAS 7704-34-9 and the name give elemental sulfur 5362487, but DoOR's InChI
+    # (InChI=1S/H2S/h1H2), InChIKey, formula and CID 402 say hydrogen sulfide. Two identifiers
+    # against two: ambiguous under STANDARDS §5, so unresolved.
+    "RWSOTUBLDIXVET-UHFFFAOYSA-N": (None, "override: CAS/name = elemental S (5362487), structure fields = H2S (402); ambiguous"),
+}
 
 
 def read_odor():
@@ -130,6 +146,7 @@ def main():
     allc = set()
     for k, c, n, s in rows:
         allc |= set(get(k)) | set(get(c)) | set(get(n)) | ({s} if s else set())
+    allc |= {v[0] for v in OVERRIDES.values() if v[0]}
     props = cids_to_properties(allc)
     keyof = {cid: smiles_key(p["IsomericSMILES"]) for cid, p in props.items()}
     lookups = {}
@@ -137,6 +154,9 @@ def main():
         K, C, N = get(k), get(c), get(n)
         S = s if s in props else None
         cid, via, note = decide(k, K, C, N, S, keyof)
+        if k in OVERRIDES:
+            cid, note = OVERRIDES[k][0], OVERRIDES[k][1] + (f" (rule-based result: {cid}; {note})" if note else f" (rule-based result: {cid})")
+            via = "source_cid" if cid is not None else via
         if cid is not None and cid not in props:  # a CID without bulk properties cannot be used
             cid, note = None, f"CID {cid} has no PubChem properties"
         lookups[k] = {"cid": cid, "via": via, "candidates": K, "cas": c, "cas_candidates": C,

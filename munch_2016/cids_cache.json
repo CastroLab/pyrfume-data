@@ -6930,14 +6930,14 @@
    "cas_candidates": [
     12216200
    ],
-   "cid": 12216200,
+   "cid": 642039,
    "name": "4-methyl-2-pentenoic acid",
    "name_candidates": [
     12216200
    ],
-   "note": "InChIKey maps to CID 6930847; CAS and name agree on CID 12216200",
+   "note": "override: all DoOR structure fields say (E) (DoOR CID 6930847 is the E anion); E free acid 642039 = InChIKey of neutralised DoOR SMILES CC(C)/C=C/C(=O)O; CAS/name CID 12216200 is (Z) (rule-based result: 12216200; InChIKey maps to CID 6930847; CAS and name agree on CID 12216200)",
    "source_cid": 6930847,
-   "via": "cas"
+   "via": "source_cid"
   },
   "QARVLSVVCXYDNA-UHFFFAOYSA-N": {
    "candidates": [
@@ -7983,12 +7983,12 @@
    "cas_candidates": [
     5362487
    ],
-   "cid": 5362487,
+   "cid": null,
    "name": "sulfur",
    "name_candidates": [
     5362487
    ],
-   "note": "InChIKey matches 2 CIDs; InChIKey maps to CID 402; CAS and name agree on CID 5362487",
+   "note": "override: CAS/name = elemental S (5362487), structure fields = H2S (402); ambiguous (rule-based result: 5362487; InChIKey matches 2 CIDs; InChIKey maps to CID 402; CAS and name agree on CID 5362487)",
    "source_cid": 402,
    "via": "cas"
   },
@@ -12174,13 +12174,6 @@
    "MolecularWeight": 130.19,
    "name": "2-methylbutyl acetate"
   },
-  "12216200": {
-   "CID": 12216200,
-   "IUPACName": "(Z)-4-methylpent-2-enoic acid",
-   "IsomericSMILES": "CC(C)/C=C\\C(=O)O",
-   "MolecularWeight": 114.14,
-   "name": "4-methylpent-2-enoic acid"
-  },
   "12232": {
    "CID": 12232,
    "IUPACName": "(methyldisulfanyl)methane",
@@ -12956,7 +12949,7 @@
    "IUPACName": "pent-3-enoic acid",
    "IsomericSMILES": "CC=CCC(=O)O",
    "MolecularWeight": 100.12,
-   "name": "refchem:1068460"
+   "name": "3-pentenoic acid"
   },
   "2214": {
    "CID": 2214,
@@ -14148,13 +14141,6 @@
    "MolecularWeight": 114.14,
    "name": "cis-3-hexenoic acid"
   },
-  "5362487": {
-   "CID": 5362487,
-   "IUPACName": "sulfane",
-   "IsomericSMILES": "[S]",
-   "MolecularWeight": 32.07,
-   "name": "alpha-sulfur"
-  },
   "5362782": {
    "CID": 5362782,
    "IUPACName": "methyl (E)-hex-3-enoate",
@@ -14700,6 +14686,13 @@
    "IsomericSMILES": "CCC(C)(C)O",
    "MolecularWeight": 88.15,
    "name": "2-methyl-2-butanol"
+  },
+  "642039": {
+   "CID": 642039,
+   "IUPACName": "(E)-4-methylpent-2-enoic acid",
+   "IsomericSMILES": "CC(C)/C=C/C(=O)O",
+   "MolecularWeight": 114.14,
+   "name": "3-isopropyl acrylic acid"
   },
   "6431015": {
    "CID": 6431015,
@@ -16225,7 +16218,7 @@
    "IUPACName": "3,7-dimethylocta-2,6-dienal",
    "IsomericSMILES": "CC(=CCCC(=CC=O)C)C",
    "MolecularWeight": 152.24,
-   "name": "refchem:1066155"
+   "name": "3,7-dimethylocta-2,6-dienal"
   },
   "8857": {
    "CID": 8857,

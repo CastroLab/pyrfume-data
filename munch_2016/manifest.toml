@@ -28,7 +28,7 @@ CIDs: resolved from DoOR's InChIKey with the PubChem bulk files, cross-checked a
 not trusted alone: v2.0.1 has CIDs that disagree with its InChIKey (e.g. 3-carene), later fixed upstream. \
 The upstream master branch after v2.0.1 drops two all-empty odorant rows and edits a few Or82a/Or83c values; this \
 archive follows the citable v2.0.1 release. door_dataset_info names the two Muench 2016 GC datasets "Muench.2015.*" \
-while the data tables use "Muench.2016.*"; harmonised to the latter in main.py."""
+while the data tables use "Muench.2016.*"; harmonised to the latter in main.py. CID corrections after second-reader review: 4-methyl-2-pentenoic acid -> (E) free acid 642039 (all DoOR structure fields say E; CAS maps to Z); 'sulfur' left unresolved (CAS/name = elemental S, DoOR InChI/CID = H2S). Kept via CAS where DoOR's InChIKey says Z: 3-penten-2-one (CAS 625-33-2) and 2,4,5-trimethoxy-1-propenylbenzene (CAS 2883-98-9 = alpha-asarone)."""
 
 [raw]
 "DoOR.data-v2.0.1.zip" = "DoOR.data R package v2.0.1 exactly as downloaded from https://zenodo.org/records/375618/files/Dahaniel/DoOR.data-v2.0.1.zip (sha256 e815a6c99f51024ed85a7feba603e74c5409a36d2a3e2ba1cd19b264eb6126d2, 2583219 bytes). Tables are ';'-separated text in data/: one file per responding unit (odorant x study), odor.csv, door_response_matrix*.csv, door_dataset_info.csv, door_mappings.csv, door_excluded_data.csv, door_response_range.csv"
