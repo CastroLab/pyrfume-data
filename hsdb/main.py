@@ -438,13 +438,18 @@ def main():
     recs = {}
     for r in odor + thr:
         recs.setdefault(r["Stimulus"], (r["_name"], r["_cids"]))
+    # Records whose PubChem-linked CID is not a usable structure for the named substance.
+    # HSDB 953 CARBON BLACK: PubChem links a 1,035 Da model fragment (CID 172866199, name check
+    # 'disagrees'); carbon black is not a discrete molecule, so the stimulus is left unresolved.
+    exclude = {953: "PubChem-linked CID 172866199 is a model fragment, not the substance (carbon black)"}
     st = []
     for sid in sorted(recs):
         name, cids = recs[sid]
         lk = cache["lookups"][f"hsdb:{sid}"]
-        reason = ("" if lk["cid"] is not None else
+        cid = None if int(sid) in exclude else lk["cid"]
+        reason = (exclude[int(sid)] if int(sid) in exclude else "" if cid is not None else
                   "no CID linked by PubChem" if not cids else f"{len(cids)} CIDs linked by PubChem")
-        st.append({"Stimulus": sid, "CID": lk["cid"], "name": name,
+        st.append({"Stimulus": sid, "CID": cid, "name": name,
                    "pubchem_linked_cids": ";".join(str(c) for c in cids) if len(cids) > 1 else "",
                    "unresolved_reason": reason,
                    # PubChem-name cross-check of the source CID (build_cids_cache.py): agrees / disagrees /
