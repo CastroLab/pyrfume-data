@@ -1,0 +1,39 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+2345,212.25,C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2,benzyl benzoate,benzyl benzoate
+4133,152.15,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,methyl salicylate
+4284,191.27,CCN(CC)C(=O)C1=CC=CC(=C1)C,"N,N-diethyl-3-methylbenzamide",diethyltoluamide
+6880,182.17,C1=CC=C(C(=C1)C(=O)OCCO)O,2-hydroxyethyl 2-hydroxybenzoate,2-hydroxyethyl salicylate
+6989,150.22,CC1=CC(=C(C=C1)C(C)C)O,5-methyl-2-propan-2-ylphenol,thymol
+7720,130.23,CCCCC(CC)CO,2-ethylhexan-1-ol,2-ethylhexan-1-ol
+8163,170.3,CCCCCCCCCC(=O)C,undecan-2-one,2-undecanone
+10364,150.22,CC1=C(C=C(C=C1)C(C)C)O,2-methyl-5-propan-2-ylphenol,carvacrol
+10723,148.2,C1CC(C2=CC=CC=C2C1)O,"1,2,3,4-tetrahydronaphthalen-1-ol","1,2,3,4-tetrahydro-1-naphthalenol"
+10747,148.2,C1CC2=CC=CC=C2CC1O,"1,2,3,4-tetrahydronaphthalen-2-ol","1,2,3,4-tetrahydro-2-naphthol"
+12367,144.26,CCCCCCCC(C)O,nonan-2-ol,2-nonanol
+13187,142.24,CCCCCCCC(=O)C,nonan-2-one,2-nonanone
+15046,176.26,C1CCC(C(C1)C2=CC=CC=C2)O,2-phenylcyclohexan-1-ol,2-phenylcyclohexanol
+15907,172.61,C1=CC(=CC=C1OCCO)Cl,2-(4-chlorophenoxy)ethanol,2-(4-chlorophenoxy)ethanol
+23466,211.26,CC1=CC=CC=C1C(=O)NC2=CC=CC=C2,2-methyl-N-phenylbenzamide,2-toluanilide
+31234,136.19,C1=CC=C(C=C1)CCCO,3-phenylpropan-1-ol,3-phenyl-1-propanol
+31235,137.18,C1=CC=C(C=C1)NCCO,2-anilinoethanol,2-anilinoethanol
+31236,138.17,C1=CC=C(C=C1)OCCO,2-phenoxyethanol,2-phenoxyethanol
+62338,165.24,CCN(CCO)C1=CC=CC=C1,2-(N-ethylanilino)ethanol,2-(n-ethylanilino)ethanol
+80790,164.25,CC1=C(C=C(C=C1)C(C)C)OC,2-methoxy-1-methyl-4-propan-2-ylbenzene,carvacrol methyl ether
+88266,156.61,C1=CC=C(C(=C1)CCO)Cl,2-(2-chlorophenyl)ethanol,2-chlorobenzeneethanol
+93000,104.15,CCCC(CO)O,"pentane-1,2-diol","1,2-pentanediol"
+94327,182.31,C1CCC(CC1)C2CCCCC2O,2-cyclohexylcyclohexan-1-ol,2-cyclohexylcyclohexanol
+107629,234.04,C1=CC=C(C(=C1)CO)I,(2-iodophenyl)methanol,2-iodobenzyl alcohol
+233656,213.37,CC(C)CC(=O)N(CC(C)C)CC(C)C,"3-methyl-N,N-bis(2-methylpropyl)butanamide","3-methyl-n,n-bis(2-methylpropyl)butanamide"
+246832,197.32,CCCCCC(=O)N1CCCCCC1,1-(azepan-1-yl)hexan-1-one,1-(azepan-1-yl)hexan-1-one
+553534,229.07,C1COC(O1)C2=CC=CC=C2Br,"2-(2-bromophenyl)-1,3-dioxolane","2-(2-bromophenyl)-1,3-dioxolane"
+670174,211.35,CCN(C1CCCCC1)C(=O)CC(C)C,N-cyclohexyl-N-ethyl-3-methylbutanamide,n-cyclohexyl-n-ethyl-3-methylbutanamide
+730569,211.26,CC1=CC=C(C=C1)C(=O)NC2=CC=CC=C2,4-methyl-N-phenylbenzamide,4-methyl-n-phenylbenzamide
+2734089,201.06,C1=CC=C(C(=C1)CCO)Br,2-(2-bromophenyl)ethanol,2-(2-bromophenyl)ethan-1-ol
+3266792,239.32,CCN(C1=CC=CC=C1)C(=O)C2=CC=CC=C2C,N-ethyl-2-methyl-N-phenylbenzamide,n-ethyl-2-methyl-n-phenylbenzamide
+3546331,195.31,CCCCCC(=O)N(CC=C)CC=C,"N,N-bis(prop-2-enyl)hexanamide","n,n-diallylhexanamide"
+3634955,199.34,CCCCN(CC)C(=O)C(CC)CC,"N-butyl-N,2-diethylbutanamide","n-butyl-n,2-diethylbutanamide"
+4563563,219.33,CCCCCC(=O)N(CC)C1=CC=CC=C1,N-ethyl-N-phenylhexanamide,n-ethyl-n-phenylhexanamide
+5271570,228.29,CCCCOC(=O)/C=C/C(=O)OCCCC,dibutyl (E)-but-2-enedioate,dibutyl fumarate
+9855795,204.36,C[C@@H]1CCC=C2[C@]1(C[C@@H](CC2)C(=C)C)C,"(3R,4aS,5R)-4a,5-dimethyl-3-prop-1-en-2-yl-2,3,4,5,6,7-hexahydro-1H-naphthalene",valencene
+20081710,199.34,CCCCCC(=O)N(CC)CCCC,N-butyl-N-ethylhexanamide,n-butyl-n-ethylhexanamide
+44890675,199.34,CCCCN(CC)C(=O)C(C)CCC,N-butyl-N-ethyl-2-methylpentanamide,n-butyl-n-ethyl-2-methylpentanamide
