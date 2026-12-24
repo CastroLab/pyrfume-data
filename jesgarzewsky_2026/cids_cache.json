@@ -1,0 +1,122 @@
+{
+ "lookups": {
+  "118-71-8": {
+   "candidates": [
+    8369
+   ],
+   "cid": 8369,
+   "name": "maltol",
+   "name_candidates": [
+    8369
+   ],
+   "note": "unique CAS hit; name agrees",
+   "via": "cas"
+  },
+  "140-11-4": {
+   "candidates": [
+    8785
+   ],
+   "cid": 8785,
+   "name": "benzyl acetate",
+   "name_candidates": [
+    8785
+   ],
+   "note": "unique CAS hit; name agrees",
+   "via": "cas"
+  },
+  "140-39-6": {
+   "candidates": [
+    8797
+   ],
+   "cid": 8797,
+   "name": "p-tolyl acetate",
+   "name_candidates": [
+    8797
+   ],
+   "note": "unique CAS hit; name agrees",
+   "via": "cas"
+  },
+  "540-07-8": {
+   "candidates": [
+    10886
+   ],
+   "cid": 10886,
+   "name": "amyl caproate",
+   "name_candidates": [
+    10886
+   ],
+   "note": "unique CAS hit; name agrees",
+   "via": "cas"
+  },
+  "6485-40-1": {
+   "candidates": [
+    439570
+   ],
+   "cid": 439570,
+   "name": "(R)-(-)-carvone",
+   "name_candidates": [
+    439570
+   ],
+   "note": "unique CAS hit; name agrees",
+   "via": "cas"
+  },
+  "706-14-9": {
+   "candidates": [
+    12813
+   ],
+   "cid": 12813,
+   "name": "4-decanolide",
+   "name_candidates": [
+    12813
+   ],
+   "note": "unique CAS hit; name agrees",
+   "via": "cas"
+  }
+ },
+ "properties": {
+  "10886": {
+   "CID": 10886,
+   "IUPACName": "pentyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OCCCCC",
+   "MolecularWeight": 186.29,
+   "name": "pentyl hexanoate"
+  },
+  "12813": {
+   "CID": 12813,
+   "IUPACName": "5-hexyloxolan-2-one",
+   "IsomericSMILES": "CCCCCCC1CCC(=O)O1",
+   "MolecularWeight": 170.25,
+   "name": "gamma-decalactone"
+  },
+  "439570": {
+   "CID": 439570,
+   "IUPACName": "(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one",
+   "IsomericSMILES": "CC1=CC[C@H](CC1=O)C(=C)C",
+   "MolecularWeight": 150.22,
+   "name": "(-)-carvone"
+  },
+  "8369": {
+   "CID": 8369,
+   "IUPACName": "3-hydroxy-2-methylpyran-4-one",
+   "IsomericSMILES": "CC1=C(C(=O)C=CO1)O",
+   "MolecularWeight": 126.11,
+   "name": "maltol"
+  },
+  "8785": {
+   "CID": 8785,
+   "IUPACName": "benzyl acetate",
+   "IsomericSMILES": "CC(=O)OCC1=CC=CC=C1",
+   "MolecularWeight": 150.18,
+   "name": "benzyl acetate"
+  },
+  "8797": {
+   "CID": 8797,
+   "IUPACName": "(4-methylphenyl) acetate",
+   "IsomericSMILES": "CC1=CC=C(C=C1)OC(=O)C",
+   "MolecularWeight": 150.18,
+   "name": "p-tolyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

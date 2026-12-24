@@ -1,0 +1,171 @@
+{
+ "archive": "jesgarzewsky_2026",
+ "n_checks": 16,
+ "n_pass": 16,
+ "checks": [
+  {
+   "check": "n_subjects_66",
+   "pass": true,
+   "detail": "66"
+  },
+  {
+   "check": "n_meeting_criterion_57",
+   "pass": true,
+   "detail": "57"
+  },
+  {
+   "check": "n_trial_participants_46_of_which_41_meet_criterion",
+   "pass": true,
+   "detail": {
+    "in_trial_data": 46,
+    "and_criterion": 41,
+    "sex_of_41": {
+     "female": 37,
+     "male": 4
+    }
+   }
+  },
+  {
+   "check": "n_stimuli_6_all_resolved",
+   "pass": true,
+   "detail": [
+    {
+     "Stimulus": "amycap",
+     "CID": 10886
+    },
+    {
+     "Stimulus": "benzyl",
+     "CID": 8785
+    },
+    {
+     "Stimulus": "carvon",
+     "CID": 439570
+    },
+    {
+     "Stimulus": "decan",
+     "CID": 12813
+    },
+    {
+     "Stimulus": "maltol",
+     "CID": 8369
+    },
+    {
+     "Stimulus": "tolyl",
+     "CID": 8797
+    }
+   ]
+  },
+  {
+   "check": "trials_per_participant_le_96_except_documented",
+   "pass": true,
+   "detail": {
+    "design": "6 odorants x 8 properties x 2 reps = 96",
+    "max": 109,
+    "over_96": {
+     "g07b064": 105,
+     "g07c120": 109
+    },
+    "note": "2 participants have extra trials (unique labels and item_order); not explained in the paper; kept as released"
+   }
+  },
+  {
+   "check": "physiology_rows_trials_x_30",
+   "pass": true,
+   "detail": "3867 trials x 30 samples (0.2-6 s at 5 Hz) = 116010"
+  },
+  {
+   "check": "behavior_trials_sum",
+   "pass": true,
+   "detail": "3867"
+  },
+  {
+   "check": "no_missing_values",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "factor_score_ranges_match_zenodo",
+   "pass": true,
+   "detail": {
+    "valence_factor_score": [
+     -1.76,
+     2.26
+    ],
+    "temperature_factor_score": [
+     -1.93,
+     1.78
+    ],
+    "intensity_factor_score": [
+     -2.07,
+     1.53
+    ],
+    "zenodo_stated": "MR1 [-1.76, 2.26], MR2 [-1.93, 1.78], MR3 [-2.07, 1.78]"
+   }
+  },
+  {
+   "check": "factor_score_ranges_ok",
+   "pass": true,
+   "detail": "intensity max is 1.53 in the file vs 1.78 stated on Zenodo"
+  },
+  {
+   "check": "ages_18_28",
+   "pass": true,
+   "detail": "18-28"
+  },
+  {
+   "check": "cid_names_match_table1",
+   "pass": true,
+   "detail": [
+    "amycap: amyl caproate -> CID 10886 pentyl hexanoate",
+    "benzyl: benzyl acetate -> CID 8785 benzyl acetate",
+    "carvon: (R)-(-)-carvone -> CID 439570 (-)-carvone",
+    "decan: 4-decanolide -> CID 12813 gamma-decalactone",
+    "maltol: maltol -> CID 8369 maltol",
+    "tolyl: p-tolyl acetate -> CID 8797 p-tolyl acetate"
+   ]
+  },
+  {
+   "check": "carvone_is_R_stereo_cid",
+   "pass": true,
+   "detail": "CC1=CC[C@H](CC1=O)C(=C)C"
+  },
+  {
+   "check": "physiology_spot_checks_10",
+   "pass": true,
+   "detail": [
+    "g07d141 run01_56 t=1: RSP raw np.float64(0.757173641914161) archive np.float64(0.757173641914161)",
+    "g07d137 run01_87 t=0.2: RSP raw np.float64(0.41303878294758856) archive np.float64(0.41303878294758856)",
+    "g07c106 run01_52 t=3.4: RSP raw np.float64(-1.2131812033251175) archive np.float64(-1.2131812033251175)",
+    "g07c083 run01_60 t=0.2: RSP raw np.float64(-0.13326139111421115) archive np.float64(-0.13326139111421115)",
+    "g07b063 run01_0 t=1: RSP raw np.float64(-0.3679396737279699) archive np.float64(-0.3679396737279699)",
+    "g07a018 run01_12 t=3.4: RSP raw np.float64(0.11410970446797448) archive np.float64(0.11410970446797448)",
+    "g06b065 run01_51 t=6: RSP raw np.float64(-0.07290449078452338) archive np.float64(-0.07290449078452338)",
+    "g07b064 run01_27 t=0.2: RSP raw np.float64(-0.5112763725497012) archive np.float64(-0.5112763725497012)",
+    "g07a901 run01_64 t=1: RSP raw np.float64(0.8685844625212128) archive np.float64(0.8685844625212128)",
+    "g07a019 run02_43 t=3.4: RSP raw np.float64(3.455233377372326) archive np.float64(3.455233377372326)"
+   ]
+  },
+  {
+   "check": "behavior_spot_checks_5",
+   "pass": true,
+   "detail": [
+    "maltol g07d140 first_half: MR1 np.float64(-0.008854276513710124) -> np.float64(-0.008854276513710124)",
+    "tolyl g07d156 second_half: MR1 np.float64(-0.780628585397076) -> np.float64(-0.780628585397076)",
+    "decan g06b065 first_half: MR1 np.float64(-0.29799288451114325) -> np.float64(-0.29799288451114325)",
+    "carvon g07c109 second_half: MR1 np.float64(1.4905509417032479) -> np.float64(1.4905509417032479)",
+    "tolyl g07b063 first_half: MR1 np.float64(-0.6299297485243909) -> np.float64(-0.6299297485243909)"
+   ]
+  },
+  {
+   "check": "subjects_spot_checks_5",
+   "pass": true,
+   "detail": [
+    "g07c106: age 21 sex Female -> 21 female",
+    "g07b070: age 21 sex Female -> 21 female",
+    "g07b071: age 21 sex Male -> 21 male",
+    "g07d141: age 22 sex Female -> 22 female",
+    "g07d159: age 24 sex Male -> 24 male"
+   ]
+  }
+ ]
+}

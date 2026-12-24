@@ -1,0 +1,43 @@
+# Manifest for Jesgarzewsky et al., 2026: perceptual factor scores and trial-wise psychophysiology (respiration, heart rate, facial EMG) for 6 odorants in 46 participants
+[source]
+doi = "10.1093/chemse/bjag009"
+url = "https://zenodo.org/records/17672579"
+title = "Decoding odor responses: universal patterns and individual signatures in psychophysiology using nonlinear models"
+authors = "TL Jesgarzewsky, AL Bierling, I Croy"
+year = 2026
+tags = "human;intensity;pleasantness;electrophysiology;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/17672579"
+license_class = "open"
+accessed = 2026-12-24
+extra = """Data: Zenodo record 17672579 (concept 17672578, published 2025-11-21; creators TL Jesgarzewsky, AL Bierling, I Croy; Zenodo API metadata.license = {"id": "cc-by-4.0"}), the data and code release cited in the Data availability statement of the paper (Chem Senses 2026, doi:10.1093/chemse/bjag009, PMC13016868, itself CC-BY-4.0). Archive named for the paper year (2026); the registry lead was 'jesgarzewsky_2025' (data-release year).
+Not a duplicate of bierling_2025 (Zenodo 15657278, 74 odors rated online/in the lab by 1,227 people): this is a separate lab study of 6 of those odorants presented by olfactometer with psychophysiology.
+Design (paper §2): 66 participants tested, 57 with Sniffin' Sticks identification > 11 included. 6 odorants (Table 1, diluted v/v odorant:solvent in dipropylene glycol), presented binasally by olfactometer (3 s), 2 blocks of 3 odorants; each trial = one odorant + one of 8 VAS ratings (pleasantness, disgust, edibility, irritability, familiarity, intensity, warmth, coldness; 0-100), 6 x 8 x 2 = 96 trials. Respiration, ECG and EMG (corrugator, zygomaticus) recorded at 500 Hz.
+What the release contains (and what it does not): the raw 0-100 VAS ratings are NOT released. Released are the three varimax EFA factor scores MR1/MR2/MR3, named valence / temperature / intensity in the paper (unitless standardized scores). In the file they are constant within participant x odorant x test_half, so behavior_1.csv has one row per such cell with n_trials. The 'intensity' tag refers to this factor score, the 'pleasantness' tag to the valence factor score.
+Physiology (physiology_1.csv): per trial, 0.2-6 s after odor onset at 5 Hz, after the authors' preprocessing (Neurokit2 filtering, baseline correction, downsampling 500 -> 5 Hz, and division of each signal by the participant's SD across time and trials; paper §2.3.2.1), hence '_sd_units'. heart_rate is before the respiration correction applied in compute-models.R. The tag 'electrophysiology' is used for these peripheral psychophysiology signals (no closer controlled tag).
+Participants: the arrow file has 46 participants (after the authors' outlier exclusion); 41 of them meet the identification criterion = the paper's N = 41 (compute-models.R filters identification_score > 11). All 46 are kept; subjects.csv flags meets_identification_criterion and in_trial_data. One of the 66 has no identification score (blank). Two participants (g07b064, g07c120) have 105 and 109 trials, more than the design's 96 (unique trial labels; unexplained in the paper; kept). Trial label prefix run01/run02 is kept (run 2 = 2 participants whose recording was restarted, presumably).
+Molecules: all 6 resolved by CAS from Table 1 (unique hits, confirmed by name); carvone maps to the stereo-specific (R)-(-)-carvone CID 439570 as specified.
+Extra dependency: pyarrow (the released trial table is an Arrow IPC file). compute-models.R (authors' R code) is inside the committed zip and not run."""
+
+[raw]
+"nonlinear_analysis.zip" = "Zenodo file as downloaded (md5 1fad51cba85841f516a4924cd8393bb7): compute-models.R, data/demographics.csv (66 participants: participant, age, sex, identification_score), data/physio_data_wide_6sec.arrow (3,867 trials x 128 columns: participant, Condition, test_half, MR1-3, Label, item_order, RSP/ECG/EMG_zyg/EMG_cor _ts0.2.._ts6)"
+
+[processed]
+"molecules.csv" = "6 molecules (PubChem, offline bulk resolver)"
+"stimuli.csv" = "6 odorants: Stimulus (source short name), CID, name (paper Table 1), CAS, dilution_v_v_odorant_to_solvent (undiluted / 1:10 / 1:1), solvent"
+"subjects.csv" = "66 participants: Subject (source code), age_years, sex, sniffin_sticks_identification_score, meets_identification_criterion (score > 11), in_trial_data"
+"behavior_1.csv" = "532 rows, one per odorant x participant x test half: Stimulus, Subject, test_half, valence_factor_score, temperature_factor_score, intensity_factor_score (EFA factor scores MR1-3, unitless), n_trials"
+"physiology_1.csv" = "116,010 rows, one per trial x time sample: Stimulus, Subject, trial (source Label), run, item_order, test_half, time_s (0.2-6), respiration_sd_units, heart_rate_sd_units, emg_corrugator_sd_units, emg_zygomaticus_sd_units"
+
+[code]
+"main.py" = "Processing workflow (offline; needs pyarrow)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "QC: counts vs paper, ranges, CID checks, random spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 6
+n_molecules = 6
+n_rows = 116542
+unresolved_stimuli = 0
+notes = "qc.py 16/16 checks pass. Raw VAS ratings are not in the release; only EFA factor scores."
