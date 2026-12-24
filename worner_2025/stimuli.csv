@@ -1,0 +1,6 @@
+Stimulus,CID,name,concentration_ppm,concentration_pct_v_v,solvent,n_recordings
+Diacetyl_0.1ppm,650,diacetyl,0.1,,5% v/v ethanol in water,117
+Diacetyl_1ppm,650,diacetyl,1.0,,5% v/v ethanol in water,117
+EtOH,702,ethanol,,5.0,water,232
+Phenylethanol_200ppm,6054,2-phenylethanol,200.0,,5% v/v ethanol in water,117
+Phenylethanol_1000ppm,6054,2-phenylethanol,1000.0,,5% v/v ethanol in water,117
