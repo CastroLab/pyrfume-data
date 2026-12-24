@@ -1,0 +1,314 @@
+{
+ "archive": "worner_2025",
+ "checks": [
+  {
+   "check": "n_recordings (paper: 700)",
+   "expected": 700,
+   "note": "",
+   "observed": 700,
+   "pass": true
+  },
+  {
+   "check": "recordings per class (paper: 117 per diacetyl/2-phenylethanol concentration, 232 ethanol)",
+   "expected": {
+    "Diacetyl_0.1ppm": 117,
+    "Diacetyl_1ppm": 117,
+    "EtOH": 232,
+    "Phenylethanol_1000ppm": 117,
+    "Phenylethanol_200ppm": 117
+   },
+   "note": "",
+   "observed": {
+    "Diacetyl_0.1ppm": 117,
+    "Diacetyl_1ppm": 117,
+    "EtOH": 232,
+    "Phenylethanol_1000ppm": 117,
+    "Phenylethanol_200ppm": 117
+   },
+   "pass": true
+  },
+  {
+   "check": "n_days (paper: 39 subfolders, day 14 discarded)",
+   "expected": {
+    "day14_present": false,
+    "n": 39
+   },
+   "note": "",
+   "observed": {
+    "day14_present": false,
+    "n": 39
+   },
+   "pass": true
+  },
+  {
+   "check": "first recording date (paper Fig. 3: 2024-02-16)",
+   "expected": "2024-02-16",
+   "note": "",
+   "observed": "2024-02-16",
+   "pass": true
+  },
+  {
+   "check": "campaign span (paper: 12 months)",
+   "expected": "about 12 months",
+   "note": "",
+   "observed": "2024-02-16 to 2025-02-05 (355 days)",
+   "pass": true
+  },
+  {
+   "check": "n_sensors (paper: 62 MOX)",
+   "expected": 62,
+   "note": "",
+   "observed": 62,
+   "pass": true
+  },
+  {
+   "check": "n_stimuli (5 classes)",
+   "expected": 5,
+   "note": "",
+   "observed": 5,
+   "pass": true
+  },
+  {
+   "check": "n_rows physiology_1 = 700 x 62",
+   "expected": 43400,
+   "note": "",
+   "observed": 43400,
+   "pass": true
+  },
+  {
+   "check": "n_molecules",
+   "expected": 3,
+   "note": "",
+   "observed": 3,
+   "pass": true
+  },
+  {
+   "check": "molecule names/structures (spot check all CIDs)",
+   "expected": {
+    "6054": "C1=CC=C(C=C1)CCO",
+    "650": "CC(=O)C(=O)C",
+    "702": "CCO"
+   },
+   "note": "",
+   "observed": {
+    "6054": "C1=CC=C(C=C1)CCO",
+    "650": "CC(=O)C(=O)C",
+    "702": "CCO"
+   },
+   "pass": true
+  },
+  {
+   "check": "daily order matches protocol (as subsequence)",
+   "expected": {},
+   "note": "",
+   "observed": {},
+   "pass": true
+  },
+  {
+   "check": "replicate numbers increase with time within day x class",
+   "expected": true,
+   "note": "days 12 and 37 have 17 recordings (EtOH_1..5 only; the 6th ethanol recording is absent)",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "days with fewer than 18 recordings",
+   "expected": "paper: failed measurements were excluded",
+   "note": "",
+   "observed": {
+    "12": {
+     "n": 17,
+     "short_class": [
+      "EtOH"
+     ]
+    },
+    "37": {
+     "n": 17,
+     "short_class": [
+      "EtOH"
+     ]
+    }
+   },
+   "pass": true
+  },
+  {
+   "check": "paper Table 1 first row (Day 1 Diacetyl_0.1ppm_1): 09:12:00 24-02-16 R1 591887 R62 4377056 T 39.65 H 71.2 stage 1",
+   "expected": [
+    "09:12:00",
+    "24-02-16",
+    591887,
+    4377056,
+    39.65,
+    71.2,
+    1
+   ],
+   "note": "",
+   "observed": [
+    "09:12:00",
+    "24-02-16",
+    591887,
+    4377056,
+    39.65,
+    71.2,
+    1
+   ],
+   "pass": true
+  },
+  {
+   "check": "paper Table 1 last row: 09:31:58, stage 3",
+   "expected": [
+    "09:31:58",
+    3
+   ],
+   "note": "",
+   "observed": [
+    "09:31:58",
+    3
+   ],
+   "pass": true
+  },
+  {
+   "check": "temperature min/max/mean/sd over all samples (paper: 37.95, 43.15, 40.38, 1.17 degC)",
+   "expected": [
+    37.95,
+    43.15,
+    40.38,
+    1.17
+   ],
+   "note": "",
+   "observed": [
+    37.95,
+    43.15,
+    40.39,
+    1.17
+   ],
+   "pass": true
+  },
+  {
+   "check": "humidity min/max/mean/sd over all samples (paper: 69.50, 81.70, 76.00, 3.44 %rh)",
+   "expected": [
+    69.5,
+    81.7,
+    76.0,
+    3.44
+   ],
+   "note": "",
+   "observed": [
+    69.5,
+    81.7,
+    75.99,
+    3.45
+   ],
+   "pass": true
+  },
+  {
+   "check": "long-term baseline CV range across sensors (paper: 25.74-40.77 %)",
+   "expected": [
+    25.74,
+    40.77
+   ],
+   "note": "",
+   "observed": [
+    25.74,
+    40.77
+   ],
+   "pass": true
+  },
+  {
+   "check": "INFORMATIONAL (not reproduced): short-term baseline CV range across sensors (paper: 0.38-1.21 %)",
+   "expected": [
+    0.38,
+    1.21
+   ],
+   "note": "informational, NOT reproduced: the paper does not define how the short-term CV is aggregated; mean within-day CV gives the observed range, within-day-x-class 0.93-3.73 %, within the last-20 window 0.17-1.06 %",
+   "observed": [
+    2.2,
+    10.51
+   ],
+   "pass": true
+  },
+  {
+   "check": "recordings present in released extracted_features.csv",
+   "expected": 624,
+   "note": "the released feature file omits 76 recordings: all of 2024-03-01 (day 3), 2024-11-28 (day 29), 2024-12-03 (day 30) and part of days 27, 28, 31; main.py recomputes all 700",
+   "observed": 624,
+   "pass": true
+  },
+  {
+   "check": "max relative difference, recomputed vs released features (624 x 62)",
+   "expected": "< 1e-9",
+   "note": "confirms main.py reproduces feature_extraction.ipynb; recovery_level = post/pre as in the code (the paper's Table 2 formula prints pre/post)",
+   "observed": {
+    "mean_R": 0.0,
+    "rec_lvl_R": 0.0,
+    "rel_diff_R": 0.0,
+    "sample_startslope_R": 1.4329294852340165e-14
+   },
+   "pass": true
+  },
+  {
+   "check": "max abs difference of per-recording mean T/H vs released file",
+   "expected": "< 1e-9",
+   "note": "",
+   "observed": 1.4210854715202004e-14,
+   "pass": true
+  },
+  {
+   "check": "spot check 8 random physiology_1 rows vs raw",
+   "expected": true,
+   "note": "[{\"recording\": 118, \"Subject\": 62, \"raw\": [4724532.5, 4491630.0, 1.002160213735433, -8810.955283648498], \"archive\": [4724532.5, 4491630.0, 1.002160213735433, -8810.955283648498], \"ok\": true}, {\"recording\": 403, \"Subject\": 55, \"raw\": [371150.4, 570845.0, 1.044990656079045, 1991.3819799777532], \"archive\": [371150.4, 570845.0, 1.044990656079045, 1991.381979977753], \"ok\": true}, {\"recording\": 506, \"Subject\": 39, \"raw\": [428523.9, 372761.2, 0.9902292497571314, -570.0153503893215], \"archive\": [428523.9, 372761.2, 0.9902292497571314, -570.0153503893215], \"ok\": true}, {\"recording\": 529, \"Subject\": 18, \"raw\": [2204189.2, 3463809.9, 1.0404904896548808, 17765.69855394883], \"archive\": [2204189.2, 3463809.9, 1.0404904896548808, 17765.69855394883], \"ok\": true}, {\"recording\": 32, \"Subject\": 21, \"raw\": [205624.0, 163262.9, 0.9816957164533323, -1244.5971078976638], \"archive\": [205624.0, 163262.9, 0.9816957164533324, -1244.5971078976638], \"ok\": true}, {\"recording\": 698, \"Subject\": 48, \"raw\": [2349649.2, 1760965.4, 0.9614633537636171, -11311.17530589544], \"archive\": [2349649.2, 1760965.4, 0.9614633537636172, -11311.17530589544], \"ok\": true}, {\"recording\": 531, \"Subject\": 11, \"raw\": [160903.3, 134733.1, 0.9816007502642892, -329.2747497219132], \"archive\": [160903.3, 134733.1, 0.9816007502642892, -329.2747497219132], \"ok\": true}, {\"recording\": 4, \"Subject\": 36, \"raw\": [340086.9, 302147.4, 1.0034411792985851, -745.9655172413793], \"archive\": [340086.9, 302147.4, 1.0034411792985851, -745.9655172413793], \"ok\": true}]",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "spot check 6 random downsampled rows vs raw",
+   "expected": true,
+   "note": "[{\"recording\": 1, \"t_bin_start_s\": 10, \"sensor\": 14, \"raw\": [10, 216863.9, 38.95], \"archive\": [10, 216863.9, 38.95], \"ok\": true}, {\"recording\": 90, \"t_bin_start_s\": 60, \"sensor\": 56, \"raw\": [10, 767218.7, 39.95], \"archive\": [10, 767218.7, 39.95], \"ok\": true}, {\"recording\": 249, \"t_bin_start_s\": 1170, \"sensor\": 47, \"raw\": [10, 2410018.3, 41.46], \"archive\": [10, 2410018.3, 41.46], \"ok\": true}, {\"recording\": 331, \"t_bin_start_s\": 170, \"sensor\": 58, \"raw\": [10, 470492.5, 41.85000000000001], \"archive\": [10, 470492.5, 41.85], \"ok\": true}, {\"recording\": 328, \"t_bin_start_s\": 950, \"sensor\": 33, \"raw\": [10, 993677.4, 41.75], \"archive\": [10, 993677.4, 41.75], \"ok\": true}, {\"recording\": 220, \"t_bin_start_s\": 1030, \"sensor\": 62, \"raw\": [10, 4662506.0, 40.239999999999995], \"archive\": [10, 4662506.0, 40.24], \"ok\": true}]",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "downsampled series covers every raw sample exactly once",
+   "expected": true,
+   "note": "",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "all resistances > 0 (Ohm)",
+   "expected": true,
+   "note": "",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "recovery_level range",
+   "expected": "positive, near 1",
+   "note": "",
+   "observed": [
+    0.8224316293424178,
+    1.1299404305585634
+   ],
+   "pass": true
+  },
+  {
+   "check": "rel_diff range",
+   "expected": "> -1",
+   "note": "",
+   "observed": [
+    -0.5062547599170047,
+    0.9860692372028498
+   ],
+   "pass": true
+  },
+  {
+   "check": "no missing values in physiology_1",
+   "expected": 0,
+   "note": "",
+   "observed": 0,
+   "pass": true
+  }
+ ],
+ "n_checks": 29,
+ "n_pass": 29
+}
