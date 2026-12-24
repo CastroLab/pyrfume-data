@@ -1,0 +1,1181 @@
+{
+ "lookups": {
+  "101-97-3": {
+   "cas_candidates": [
+    7590
+   ],
+   "cid": 7590,
+   "name": "ethyl phenylacetate",
+   "name_candidates": [
+    7590
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "103-26-4": {
+   "cas_candidates": [
+    637520
+   ],
+   "cid": 637520,
+   "name": "methyl cinnamate",
+   "name_candidates": [
+    637520
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "103-36-6": {
+   "cas_candidates": [
+    637758
+   ],
+   "cid": 637758,
+   "name": "ethyl cinnamate",
+   "name_candidates": [
+    637758
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "103-45-7": {
+   "cas_candidates": [
+    7654
+   ],
+   "cid": 7654,
+   "name": "2-phenylethyl acetate",
+   "name_candidates": [
+    7654
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "104-50-7": {
+   "cas_candidates": [
+    7704
+   ],
+   "cid": 7704,
+   "name": "(4R/4S)-γ-octalactone, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "104-54-1": {
+   "cas_candidates": [
+    5315892
+   ],
+   "cid": 5315892,
+   "name": "cinnamyl alcohol",
+   "name_candidates": [
+    5315892
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "104-61-0": {
+   "cas_candidates": [
+    7710
+   ],
+   "cid": 7710,
+   "name": "(4R/4S)-γ-nonalactone",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "104-67-6": {
+   "cas_candidates": [
+    7714
+   ],
+   "cid": 7714,
+   "name": "(4R/4S)-γ-undecalactone, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "105-54-4": {
+   "cas_candidates": [
+    7762
+   ],
+   "cid": 7762,
+   "name": "ethyl butanoate",
+   "name_candidates": [
+    7762
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "106-24-1": {
+   "cas_candidates": [
+    637566
+   ],
+   "cid": 637566,
+   "name": "geraniol",
+   "name_candidates": [
+    637566
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "107-92-6": {
+   "cas_candidates": [
+    264
+   ],
+   "cid": 264,
+   "name": "butanoic acid",
+   "name_candidates": [
+    264
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "110-38-3": {
+   "cas_candidates": [
+    8048
+   ],
+   "cid": 8048,
+   "name": "ethyl decanoat",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "111-27-3": {
+   "cas_candidates": [
+    8103
+   ],
+   "cid": 8103,
+   "name": "Hexan-1-ol",
+   "name_candidates": [
+    8103
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "118-71-8": {
+   "cas_candidates": [
+    8369
+   ],
+   "cid": 8369,
+   "name": "Maltol",
+   "name_candidates": [
+    8369
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "121-33-5": {
+   "cas_candidates": [
+    1183
+   ],
+   "cid": 1183,
+   "name": "4-hydroxy-3-methoxy benzaldehyde(vanillin)",
+   "name_candidates": [
+    1183
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "122-00-9": {
+   "cas_candidates": [
+    8500
+   ],
+   "cid": 8500,
+   "name": "4-methylacetophenone",
+   "name_candidates": [
+    8500
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "123-11-5": {
+   "cas_candidates": [
+    31244
+   ],
+   "cid": 31244,
+   "name": "4-methoxy-benzaldehyde(p-anisaldehyde)",
+   "name_candidates": [
+    31244
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "123-51-3": {
+   "cas_candidates": [
+    31260
+   ],
+   "cid": 31260,
+   "name": "3-methylbutan-1-ol",
+   "name_candidates": [
+    31260
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "123-66-0": {
+   "cas_candidates": [
+    31265
+   ],
+   "cid": 31265,
+   "name": "ethyl hexanoate",
+   "name_candidates": [
+    31265
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "123-92-2": {
+   "cas_candidates": [
+    31276
+   ],
+   "cid": 31276,
+   "name": "3-methylbutyl acetate",
+   "name_candidates": [
+    31276
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "124-19-6": {
+   "cas_candidates": [
+    31289
+   ],
+   "cid": 31289,
+   "name": "nonanal",
+   "name_candidates": [
+    31289
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "127-91-3": {
+   "cas_candidates": [
+    14896
+   ],
+   "cid": 14896,
+   "name": "(+/-)-β-pinene, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "13327-56-5": {
+   "cas_candidates": [
+    61592
+   ],
+   "cid": 61592,
+   "name": "ethyl 3-(methylsulfanyl)propanoate",
+   "name_candidates": [
+    61592
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "13925-07-0": {
+   "cas_candidates": [
+    26334
+   ],
+   "cid": 26334,
+   "name": "2-ethyl-3,5-dimethylpyrazine",
+   "name_candidates": [
+    26334
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "142-62-1": {
+   "cas_candidates": [
+    8892
+   ],
+   "cid": 8892,
+   "name": "hexanoic acid",
+   "name_candidates": [
+    8892
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "14667-55-1": {
+   "cas_candidates": [
+    26808
+   ],
+   "cid": 26808,
+   "name": "2,3,5-trimethylpyrazine",
+   "name_candidates": [
+    26808
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "14901-07-6": {
+   "cas_candidates": [
+    26955
+   ],
+   "cid": 26955,
+   "name": "(3E)-4-(2,6,6-trimethylcyclohex-1-en-1-yl)but-3-en-2-one(β-ionone)",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "17042-24-9": {
+   "cas_candidates": [
+    529635
+   ],
+   "cid": 529635,
+   "name": "(2R/2S)-2-sulfanylpentan-3-one, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "18138-04-0": {
+   "cas_candidates": [
+    28905
+   ],
+   "cid": 28905,
+   "name": "2,3-diethyl-5-methylpyrazine",
+   "name_candidates": [
+    28905
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "18368-95-1": {
+   "cas_candidates": [
+    176983
+   ],
+   "cid": 176983,
+   "name": "1-methyl-4-(prop-1-en-2-yl)cyclohexa-1,3-diene (p-mentha-1,3,8-triene)",
+   "name_candidates": [
+    176983
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "22047-25-2": {
+   "cas_candidates": [
+    30914
+   ],
+   "cid": 30914,
+   "name": "2-acetylpyrazine",
+   "name_candidates": [
+    30914
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "2294-76-0": {
+   "cas_candidates": [
+    16800
+   ],
+   "cid": 16800,
+   "name": "2-pentylpyridine",
+   "name_candidates": [
+    16800
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "23696-85-7": {
+   "cas_candidates": [
+    5366074
+   ],
+   "cid": 5366074,
+   "name": "(2E)-1-(2,6,6-trimethylcyclohexa-1,3-dien-1-yl)but-2-en-1-one (E-β-damascenone)",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "25773-40-4": {
+   "cas_candidates": [
+    33166
+   ],
+   "cid": 33166,
+   "name": "2-methoxy-3-(propan-2-yl)pyrazine",
+   "name_candidates": [
+    33166
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "28588-74-1": {
+   "cas_candidates": [
+    34286
+   ],
+   "cid": 34286,
+   "name": "2-methylfuran-3-thiol",
+   "name_candidates": [
+    34286
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "29926-41-8": {
+   "cas_candidates": [
+    169110
+   ],
+   "cid": 169110,
+   "name": "2-acetyl-2-thiazoline",
+   "name_candidates": [
+    169110
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "3289-28-9": {
+   "cas_candidates": [
+    18686
+   ],
+   "cid": 18686,
+   "name": "ethyl cyclohexanecarboxylate",
+   "name_candidates": [
+    18686
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "3658-77-3": {
+   "cas_candidates": [
+    19309
+   ],
+   "cid": 19309,
+   "name": "4-hydroxy-2,5-dimethyl-3(2H)-furanone (furaneol)",
+   "name_candidates": [
+    19309
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "3681-71-8": {
+   "cas_candidates": [
+    5363388
+   ],
+   "cid": 5363388,
+   "name": "(Z)-3-hexen-1-yl acetate",
+   "name_candidates": [
+    5363388
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "3913-81-3": {
+   "cas_candidates": [
+    5283345
+   ],
+   "cid": 5283345,
+   "name": "(E)-2-decenal",
+   "name_candidates": [
+    5283345
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "431-03-8": {
+   "cas_candidates": [
+    650
+   ],
+   "cid": 650,
+   "name": "butane-2,3-dione",
+   "name_candidates": [
+    650
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "505-10-2": {
+   "cas_candidates": [
+    10448
+   ],
+   "cid": 10448,
+   "name": "3-(methylsulfanyl)propanol (methionol)",
+   "name_candidates": [
+    10448
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "513-86-0": {
+   "cas_candidates": [
+    179
+   ],
+   "cid": 179,
+   "name": "(3R/3S)-3-hydroxybutan-2-one, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "557-48-2": {
+   "cas_candidates": [
+    11196,
+    636687,
+    643731,
+    6992048
+   ],
+   "cid": 643731,
+   "name": "(2E,6Z)-2,6-nonadienal",
+   "name_candidates": [
+    643731
+   ],
+   "note": "CAS ambiguous; the one CAS candidate the name confirms",
+   "via": "cas"
+  },
+  "5989-27-5": {
+   "cas_candidates": [
+    440917
+   ],
+   "cid": null,
+   "name": "(R/S)-limonene, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS 5989-27-5 is (R)-(+)-limonene (CID 440917) but the name is '(R/S)-limonene, sum of isomers' (racemate: CID 22311, CAS 138-86-3): stereo conflict, unresolved",
+   "via": "cas"
+  },
+  "60-12-8": {
+   "cas_candidates": [
+    6054
+   ],
+   "cid": 6054,
+   "name": "2-phenylethanol",
+   "name_candidates": [
+    6054
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "624-41-9": {
+   "cas_candidates": [
+    12209
+   ],
+   "cid": 12209,
+   "name": "(2R/2S)-2-methylbutyl acetate, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "6258-63-5": {
+   "cas_candidates": [
+    80408
+   ],
+   "cid": 80408,
+   "name": "thiophen-2-ylmethanethiol",
+   "name_candidates": [
+    80408
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "66-25-1": {
+   "cas_candidates": [
+    6184
+   ],
+   "cid": 6184,
+   "name": "hexanal",
+   "name_candidates": [
+    6184
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "6728-31-0": {
+   "cas_candidates": [
+    5362814
+   ],
+   "cid": 5362814,
+   "name": "(Z)-4-heptenal",
+   "name_candidates": [
+    5362814
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "67633-97-0": {
+   "cas_candidates": [
+    62237
+   ],
+   "cid": 62237,
+   "name": "(3R/3S)-3-sulfanylpentan-2-one, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "698-76-0": {
+   "cas_candidates": [
+    12777
+   ],
+   "cid": 12777,
+   "name": "(5R/5S)-δ-octalactone, sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "71159-90-5": {
+   "cas_candidates": [
+    6427135
+   ],
+   "cid": 6427135,
+   "name": "2-[(1R/1S)-4-methylcyclohex-3-en-1-yl]propane-2-thiol ((R/S)-1-p-menthene-8-thiol), sum of isomers",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "7786-61-0": {
+   "cas_candidates": [
+    332
+   ],
+   "cid": 332,
+   "name": "4-ethenyl-2-methoxyphenol",
+   "name_candidates": [
+    332
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "91-10-1": {
+   "cas_candidates": [
+    7041
+   ],
+   "cid": 7041,
+   "name": "2,6-dimethoxyphenol",
+   "name_candidates": [
+    7041
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "91-64-5": {
+   "cas_candidates": [
+    323
+   ],
+   "cid": 323,
+   "name": "coumarin",
+   "name_candidates": [
+    323
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "928-96-1": {
+   "cas_candidates": [
+    5281167
+   ],
+   "cid": 5281167,
+   "name": "(Z)-3-hexenol",
+   "name_candidates": [
+    5281167
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "93-51-6": {
+   "cas_candidates": [
+    7144
+   ],
+   "cid": 7144,
+   "name": "2-methoxy-4-methylphenol",
+   "name_candidates": [
+    7144
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "93-89-0": {
+   "cas_candidates": [
+    7165
+   ],
+   "cid": 7165,
+   "name": "ethyl benzoate",
+   "name_candidates": [
+    7165
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "96-17-3": {
+   "cas_candidates": [
+    7284
+   ],
+   "cid": 7284,
+   "name": "2-methylbutanal",
+   "name_candidates": [
+    7284
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "97-54-1": {
+   "cas_candidates": [
+    853433
+   ],
+   "cid": 853433,
+   "name": "2-methoxy-4-[(E)-prop-1-en-1-yl] phenol (trans isoeugenol)",
+   "name_candidates": [],
+   "note": "CAS: single PubChem match (name has no match)",
+   "via": "cas"
+  },
+  "97-62-1": {
+   "cas_candidates": [
+    7342
+   ],
+   "cid": 7342,
+   "name": "ethyl 2-methylpropanoate",
+   "name_candidates": [
+    7342
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "98-02-2": {
+   "cas_candidates": [
+    7363
+   ],
+   "cid": 7363,
+   "name": "furan-2-ylmethanethiol(2-furfurylthiol)",
+   "name_candidates": [
+    7363
+   ],
+   "note": "CAS: single PubChem match (name agrees)",
+   "via": "cas"
+  },
+  "99-83-2": {
+   "cas_candidates": [
+    7460
+   ],
+   "cid": null,
+   "name": "(R/S)-β-phellandrene",
+   "name_candidates": [],
+   "note": "CAS 99-83-2 is alpha-phellandrene (CID 7460) but the name is (R/S)-beta-phellandrene (CID 11142 by name/CAS 555-10-2): conflict, unresolved",
+   "via": "cas"
+  }
+ },
+ "properties": {
+  "10448": {
+   "CID": 10448,
+   "IUPACName": "3-methylsulfanylpropan-1-ol",
+   "IsomericSMILES": "CSCCCO",
+   "MolecularWeight": 106.19,
+   "name": "methionol"
+  },
+  "1183": {
+   "CID": 1183,
+   "IUPACName": "4-hydroxy-3-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)C=O)O",
+   "MolecularWeight": 152.15,
+   "name": "vanillin"
+  },
+  "12209": {
+   "CID": 12209,
+   "IUPACName": "2-methylbutyl acetate",
+   "IsomericSMILES": "CCC(C)COC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "2-methylbutyl acetate"
+  },
+  "12777": {
+   "CID": 12777,
+   "IUPACName": "6-propyloxan-2-one",
+   "IsomericSMILES": "CCCC1CCCC(=O)O1",
+   "MolecularWeight": 142.2,
+   "name": "delta-octanolactone"
+  },
+  "14896": {
+   "CID": 14896,
+   "IUPACName": "6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane",
+   "IsomericSMILES": "CC1(C2CCC(=C)C1C2)C",
+   "MolecularWeight": 136.24,
+   "name": "beta-pinene"
+  },
+  "16800": {
+   "CID": 16800,
+   "IUPACName": "2-pentylpyridine",
+   "IsomericSMILES": "CCCCCC1=CC=CC=N1",
+   "MolecularWeight": 149.24,
+   "name": "2-pentylpyridine"
+  },
+  "169110": {
+   "CID": 169110,
+   "IUPACName": "1-(4,5-dihydro-1,3-thiazol-2-yl)ethanone",
+   "IsomericSMILES": "CC(=O)C1=NCCS1",
+   "MolecularWeight": 129.18,
+   "name": "2-acetyl-2-thiazoline"
+  },
+  "176983": {
+   "CID": 176983,
+   "IUPACName": "1-methyl-4-prop-1-en-2-ylcyclohexa-1,3-diene",
+   "IsomericSMILES": "CC1=CC=C(CC1)C(=C)C",
+   "MolecularWeight": 134.22,
+   "name": "1,3,8-p-menthatriene"
+  },
+  "179": {
+   "CID": 179,
+   "IUPACName": "3-hydroxybutan-2-one",
+   "IsomericSMILES": "CC(C(=O)C)O",
+   "MolecularWeight": 88.11,
+   "name": "acetoin"
+  },
+  "18686": {
+   "CID": 18686,
+   "IUPACName": "ethyl cyclohexanecarboxylate",
+   "IsomericSMILES": "CCOC(=O)C1CCCCC1",
+   "MolecularWeight": 156.22,
+   "name": "ethyl cyclohexanoate"
+  },
+  "19309": {
+   "CID": 19309,
+   "IUPACName": "4-hydroxy-2,5-dimethylfuran-3-one",
+   "IsomericSMILES": "CC1C(=O)C(=C(O1)C)O",
+   "MolecularWeight": 128.13,
+   "name": "furaneol"
+  },
+  "26334": {
+   "CID": 26334,
+   "IUPACName": "2-ethyl-3,5-dimethylpyrazine",
+   "IsomericSMILES": "CCC1=NC=C(N=C1C)C",
+   "MolecularWeight": 136.2,
+   "name": "2-ethyl-3,5-dimethylpyrazine"
+  },
+  "264": {
+   "CID": 264,
+   "IUPACName": "butanoic acid",
+   "IsomericSMILES": "CCCC(=O)O",
+   "MolecularWeight": 88.11,
+   "name": "butyric acid"
+  },
+  "26808": {
+   "CID": 26808,
+   "IUPACName": "2,3,5-trimethylpyrazine",
+   "IsomericSMILES": "CC1=CN=C(C(=N1)C)C",
+   "MolecularWeight": 122.17,
+   "name": "2,3,5-trimethylpyrazine"
+  },
+  "26955": {
+   "CID": 26955,
+   "IUPACName": "4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+   "IsomericSMILES": "CC1=C(C(CCC1)(C)C)C=CC(=O)C",
+   "MolecularWeight": 192.3,
+   "name": "3-buten-2-one, 4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-"
+  },
+  "28905": {
+   "CID": 28905,
+   "IUPACName": "2,3-diethyl-5-methylpyrazine",
+   "IsomericSMILES": "CCC1=NC=C(N=C1CC)C",
+   "MolecularWeight": 150.22,
+   "name": "2,3-diethyl-5-methylpyrazine"
+  },
+  "30914": {
+   "CID": 30914,
+   "IUPACName": "1-pyrazin-2-ylethanone",
+   "IsomericSMILES": "CC(=O)C1=NC=CN=C1",
+   "MolecularWeight": 122.13,
+   "name": "acetylpyrazine"
+  },
+  "31244": {
+   "CID": 31244,
+   "IUPACName": "4-methoxybenzaldehyde",
+   "IsomericSMILES": "COC1=CC=C(C=C1)C=O",
+   "MolecularWeight": 136.15,
+   "name": "4-methoxybenzaldehyde"
+  },
+  "31260": {
+   "CID": 31260,
+   "IUPACName": "3-methylbutan-1-ol",
+   "IsomericSMILES": "CC(C)CCO",
+   "MolecularWeight": 88.15,
+   "name": "isoamyl alcohol"
+  },
+  "31265": {
+   "CID": 31265,
+   "IUPACName": "ethyl hexanoate",
+   "IsomericSMILES": "CCCCCC(=O)OCC",
+   "MolecularWeight": 144.21,
+   "name": "ethyl hexanoate"
+  },
+  "31276": {
+   "CID": 31276,
+   "IUPACName": "3-methylbutyl acetate",
+   "IsomericSMILES": "CC(C)CCOC(=O)C",
+   "MolecularWeight": 130.19,
+   "name": "isoamyl acetate"
+  },
+  "31289": {
+   "CID": 31289,
+   "IUPACName": "nonanal",
+   "IsomericSMILES": "CCCCCCCCC=O",
+   "MolecularWeight": 142.24,
+   "name": "nonanal"
+  },
+  "323": {
+   "CID": 323,
+   "IUPACName": "chromen-2-one",
+   "IsomericSMILES": "C1=CC=C2C(=C1)C=CC(=O)O2",
+   "MolecularWeight": 146.14,
+   "name": "coumarin"
+  },
+  "33166": {
+   "CID": 33166,
+   "IUPACName": "2-methoxy-3-propan-2-ylpyrazine",
+   "IsomericSMILES": "CC(C)C1=NC=CN=C1OC",
+   "MolecularWeight": 152.2,
+   "name": "2-isopropyl-3-methoxypyrazine"
+  },
+  "332": {
+   "CID": 332,
+   "IUPACName": "4-ethenyl-2-methoxyphenol",
+   "IsomericSMILES": "COC1=C(C=CC(=C1)C=C)O",
+   "MolecularWeight": 150.18,
+   "name": "2-methoxy-4-vinylphenol"
+  },
+  "34286": {
+   "CID": 34286,
+   "IUPACName": "2-methylfuran-3-thiol",
+   "IsomericSMILES": "CC1=C(C=CO1)S",
+   "MolecularWeight": 114.17,
+   "name": "2-methyl-3-furanthiol"
+  },
+  "5281167": {
+   "CID": 5281167,
+   "IUPACName": "(Z)-hex-3-en-1-ol",
+   "IsomericSMILES": "CC/C=C\\CCO",
+   "MolecularWeight": 100.16,
+   "name": "cis-3-hexen-1-ol"
+  },
+  "5283345": {
+   "CID": 5283345,
+   "IUPACName": "(E)-dec-2-enal",
+   "IsomericSMILES": "CCCCCCC/C=C/C=O",
+   "MolecularWeight": 154.25,
+   "name": "(2e)-decenal"
+  },
+  "529635": {
+   "CID": 529635,
+   "IUPACName": "2-sulfanylpentan-3-one",
+   "IsomericSMILES": "CCC(=O)C(C)S",
+   "MolecularWeight": 118.2,
+   "name": "2-mercapto-3-pentanone"
+  },
+  "5315892": {
+   "CID": 5315892,
+   "IUPACName": "(E)-3-phenylprop-2-en-1-ol",
+   "IsomericSMILES": "C1=CC=C(C=C1)/C=C/CO",
+   "MolecularWeight": 134.18,
+   "name": "cinnamyl alcohol"
+  },
+  "5362814": {
+   "CID": 5362814,
+   "IUPACName": "(Z)-hept-4-enal",
+   "IsomericSMILES": "CC/C=C\\CCC=O",
+   "MolecularWeight": 112.17,
+   "name": "cis-4-heptenal"
+  },
+  "5363388": {
+   "CID": 5363388,
+   "IUPACName": "[(Z)-hex-3-enyl] acetate",
+   "IsomericSMILES": "CC/C=C\\CCOC(=O)C",
+   "MolecularWeight": 142.2,
+   "name": "cis-3-hexenyl acetate"
+  },
+  "5366074": {
+   "CID": 5366074,
+   "IUPACName": "(E)-1-(2,6,6-trimethylcyclohexa-1,3-dien-1-yl)but-2-en-1-one",
+   "IsomericSMILES": "C/C=C/C(=O)C1=C(C=CCC1(C)C)C",
+   "MolecularWeight": 190.29,
+   "name": "beta-damascenone"
+  },
+  "6054": {
+   "CID": 6054,
+   "IUPACName": "2-phenylethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCO",
+   "MolecularWeight": 122.17,
+   "name": "2-phenylethanol"
+  },
+  "61592": {
+   "CID": 61592,
+   "IUPACName": "ethyl 3-methylsulfanylpropanoate",
+   "IsomericSMILES": "CCOC(=O)CCSC",
+   "MolecularWeight": 148.23,
+   "name": "ethyl 3-(methylthio)propionate"
+  },
+  "6184": {
+   "CID": 6184,
+   "IUPACName": "hexanal",
+   "IsomericSMILES": "CCCCCC=O",
+   "MolecularWeight": 100.16,
+   "name": "hexanal"
+  },
+  "62237": {
+   "CID": 62237,
+   "IUPACName": "3-sulfanylpentan-2-one",
+   "IsomericSMILES": "CCC(C(=O)C)S",
+   "MolecularWeight": 118.2,
+   "name": "3-mercapto-2-pentanone"
+  },
+  "637520": {
+   "CID": 637520,
+   "IUPACName": "methyl (E)-3-phenylprop-2-enoate",
+   "IsomericSMILES": "COC(=O)/C=C/C1=CC=CC=C1",
+   "MolecularWeight": 162.19,
+   "name": "methyl cinnamate"
+  },
+  "637566": {
+   "CID": 637566,
+   "IUPACName": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+   "IsomericSMILES": "CC(=CCC/C(=C/CO)/C)C",
+   "MolecularWeight": 154.25,
+   "name": "geraniol"
+  },
+  "637758": {
+   "CID": 637758,
+   "IUPACName": "ethyl (E)-3-phenylprop-2-enoate",
+   "IsomericSMILES": "CCOC(=O)/C=C/C1=CC=CC=C1",
+   "MolecularWeight": 176.21,
+   "name": "ethyl cinnamate"
+  },
+  "6427135": {
+   "CID": 6427135,
+   "IUPACName": "2-(4-methylcyclohex-3-en-1-yl)propane-2-thiol",
+   "IsomericSMILES": "CC1=CCC(CC1)C(C)(C)S",
+   "MolecularWeight": 170.32,
+   "name": "1-p-menthene-8-thiol"
+  },
+  "643731": {
+   "CID": 643731,
+   "IUPACName": "(2E,6Z)-nona-2,6-dienal",
+   "IsomericSMILES": "CC/C=C\\CC/C=C/C=O",
+   "MolecularWeight": 138.21,
+   "name": "trans-2,cis-6-nonadienal"
+  },
+  "650": {
+   "CID": 650,
+   "IUPACName": "butane-2,3-dione",
+   "IsomericSMILES": "CC(=O)C(=O)C",
+   "MolecularWeight": 86.09,
+   "name": "2,3-butanedione"
+  },
+  "7041": {
+   "CID": 7041,
+   "IUPACName": "2,6-dimethoxyphenol",
+   "IsomericSMILES": "COC1=C(C(=CC=C1)OC)O",
+   "MolecularWeight": 154.16,
+   "name": "2,6-dimethoxyphenol"
+  },
+  "7144": {
+   "CID": 7144,
+   "IUPACName": "2-methoxy-4-methylphenol",
+   "IsomericSMILES": "CC1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 138.17,
+   "name": "2-methoxy-4-methylphenol"
+  },
+  "7165": {
+   "CID": 7165,
+   "IUPACName": "ethyl benzoate",
+   "IsomericSMILES": "CCOC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 150.18,
+   "name": "ethyl benzoate"
+  },
+  "7284": {
+   "CID": 7284,
+   "IUPACName": "2-methylbutanal",
+   "IsomericSMILES": "CCC(C)C=O",
+   "MolecularWeight": 86.13,
+   "name": "2-methylbutyraldehyde"
+  },
+  "7342": {
+   "CID": 7342,
+   "IUPACName": "ethyl 2-methylpropanoate",
+   "IsomericSMILES": "CCOC(=O)C(C)C",
+   "MolecularWeight": 116.16,
+   "name": "ethyl isobutyrate"
+  },
+  "7363": {
+   "CID": 7363,
+   "IUPACName": "furan-2-ylmethanethiol",
+   "IsomericSMILES": "C1=COC(=C1)CS",
+   "MolecularWeight": 114.17,
+   "name": "furfuryl mercaptan"
+  },
+  "7590": {
+   "CID": 7590,
+   "IUPACName": "ethyl 2-phenylacetate",
+   "IsomericSMILES": "CCOC(=O)CC1=CC=CC=C1",
+   "MolecularWeight": 164.2,
+   "name": "ethyl phenylacetate"
+  },
+  "7654": {
+   "CID": 7654,
+   "IUPACName": "2-phenylethyl acetate",
+   "IsomericSMILES": "CC(=O)OCCC1=CC=CC=C1",
+   "MolecularWeight": 164.2,
+   "name": "phenethyl acetate"
+  },
+  "7704": {
+   "CID": 7704,
+   "IUPACName": "5-butyloxolan-2-one",
+   "IsomericSMILES": "CCCCC1CCC(=O)O1",
+   "MolecularWeight": 142.2,
+   "name": "gamma-octalactone"
+  },
+  "7710": {
+   "CID": 7710,
+   "IUPACName": "5-pentyloxolan-2-one",
+   "IsomericSMILES": "CCCCCC1CCC(=O)O1",
+   "MolecularWeight": 156.22,
+   "name": "gamma-nonalactone"
+  },
+  "7714": {
+   "CID": 7714,
+   "IUPACName": "5-heptyloxolan-2-one",
+   "IsomericSMILES": "CCCCCCCC1CCC(=O)O1",
+   "MolecularWeight": 184.28,
+   "name": "gamma-undecalactone"
+  },
+  "7762": {
+   "CID": 7762,
+   "IUPACName": "ethyl butanoate",
+   "IsomericSMILES": "CCCC(=O)OCC",
+   "MolecularWeight": 116.16,
+   "name": "ethyl butyrate"
+  },
+  "80408": {
+   "CID": 80408,
+   "IUPACName": "thiophen-2-ylmethanethiol",
+   "IsomericSMILES": "C1=CSC(=C1)CS",
+   "MolecularWeight": 130.24,
+   "name": "2-thenylmercaptan"
+  },
+  "8048": {
+   "CID": 8048,
+   "IUPACName": "ethyl decanoate",
+   "IsomericSMILES": "CCCCCCCCCC(=O)OCC",
+   "MolecularWeight": 200.32,
+   "name": "ethyl decanoate"
+  },
+  "8103": {
+   "CID": 8103,
+   "IUPACName": "hexan-1-ol",
+   "IsomericSMILES": "CCCCCCO",
+   "MolecularWeight": 102.18,
+   "name": "1-hexanol"
+  },
+  "8369": {
+   "CID": 8369,
+   "IUPACName": "3-hydroxy-2-methylpyran-4-one",
+   "IsomericSMILES": "CC1=C(C(=O)C=CO1)O",
+   "MolecularWeight": 126.11,
+   "name": "maltol"
+  },
+  "8500": {
+   "CID": 8500,
+   "IUPACName": "1-(4-methylphenyl)ethanone",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C(=O)C",
+   "MolecularWeight": 134.18,
+   "name": "4'-methylacetophenone"
+  },
+  "853433": {
+   "CID": 853433,
+   "IUPACName": "2-methoxy-4-[(E)-prop-1-enyl]phenol",
+   "IsomericSMILES": "C/C=C/C1=CC(=C(C=C1)O)OC",
+   "MolecularWeight": 164.2,
+   "name": "isoeugenol"
+  },
+  "8892": {
+   "CID": 8892,
+   "IUPACName": "hexanoic acid",
+   "IsomericSMILES": "CCCCCC(=O)O",
+   "MolecularWeight": 116.16,
+   "name": "hexanoic acid"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
