@@ -1,0 +1,5 @@
+Stimulus,CID,name,concentration_pct_v_v,concentration_pct_m_v,solvent
+PEA,6054,phenylethyl alcohol,1.0,,propylene glycol
+GUA,460,guaiacol,1.0,,propylene glycol
+IND,798,indole,,2.0,propylene glycol
+NONE,,"no odor (nasal partitioning ratio measurement, Experiment 4)",,,
