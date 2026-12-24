@@ -1,0 +1,14 @@
+Stimulus,CID,name,CAS,raw_CAS,source,is_control,delivery,dilution_pct_saturated_vapor_min,dilution_pct_saturated_vapor_max,solvent
+1,,air,,,,True,carbon-filtered air (blank),,,
+2,11527,3-octanol,589-98-0,589-98-0,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+3,8103,1-hexanol,111-27-3,111-27-34,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+4,7344,ethyl lactate,97-64-3,97-64-3,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+5,,citronella,,,Aura Cacia citronella java essential oil (191112),False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+6,8051,2-heptanone,110-43-0,110-43-0,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+7,6276,1-pentanol,71-41-0,71-41-0,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+8,702,ethanol,,,Decon Labs 200 proof ethanol (V1001),False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+9,1549026,geranyl acetate,105-87-3,105-87-3,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+10,8908,hexyl acetate,142-92-7,142-92-7,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+11,11524,4-methylcyclohexanol,589-91-3,589-91-3,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+12,12348,pentyl acetate,628-63-7,628-63-7,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
+13,263,1-butanol,71-36-3,71-36-3,MilliporeSigma,False,"headspace of 5 ml neat odorant in a 40 ml vial, diluted in carbon-filtered air",10.0,25.0,none
