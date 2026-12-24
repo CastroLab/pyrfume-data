@@ -26,6 +26,7 @@ Run (from the repository root):
 """
 import argparse
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -55,9 +56,10 @@ def connectivity(smiles):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--raw-dir", default=str(HERE / "raw_download"))
+    default = Path(os.environ.get("PYRFUME_BUILD_DIR", Path.home() / ".cache" / "pyrfume-data")) / HERE.name / "raw"
+    ap.add_argument("--raw-dir", type=Path, default=default, help="raw files, as main.py (outside the repo)")
     args = ap.parse_args()
-    paths = M.fetch_raw(Path(args.raw_dir))
+    paths = M.fetch_raw(args.raw_dir.expanduser().resolve())
     edger = pd.read_csv(paths["EdgeROutput_AllConditions.csv"])
     inter = pd.read_csv(paths["AllInteractionData.csv"])
     stim = sorted({M.clean_name(s) for s in set(edger["Odorant"]) | set(inter["Odorant"])})

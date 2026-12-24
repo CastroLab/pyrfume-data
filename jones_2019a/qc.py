@@ -2,10 +2,14 @@
 """QC for jones_2019a: checks the locally built tables against the raw files, the paper text,
 the legacy jones_2019 archive (paper Table mmc2.xlsx) and M2OR. Writes qc_report.json.
 
-Usage: python qc.py --built-dir DIR --raw-dir DIR [--m2or PATH_TO_M2OR_CSV] [--out qc_report.json]
+Usage: python qc.py [--built-dir DIR] [--raw-dir DIR] [--m2or PATH_TO_M2OR_CSV] [--out FILE]
+Defaults follow main.py: --built-dir $PYRFUME_BUILD_DIR/jones_2019a (default
+~/.cache/pyrfume-data/jones_2019a), --raw-dir <built-dir>/raw, --out <built-dir>/qc_report.json
+(outside the repository; link-only archives commit no data-derived files).
 """
 import argparse
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -17,12 +21,15 @@ DOI = "10.1016/j.cels.2019.02.009"
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--built-dir", required=True)
-    ap.add_argument("--raw-dir", required=True)
+    default = Path(os.environ.get("PYRFUME_BUILD_DIR", Path.home() / ".cache" / "pyrfume-data")) / HERE.name
+    ap.add_argument("--built-dir", type=Path, default=default)
+    ap.add_argument("--raw-dir", type=Path, help="default <built-dir>/raw")
     ap.add_argument("--m2or", default="")
-    ap.add_argument("--out", default="qc_report.json")  # link_only: do not write it into the archive
+    ap.add_argument("--out", type=Path, help="default <built-dir>/qc_report.json")  # never the archive dir
     a = ap.parse_args()
-    b, r = Path(a.built_dir), Path(a.raw_dir)
+    b = a.built_dir.expanduser().resolve()
+    r = (a.raw_dir or b / "raw").expanduser().resolve()
+    a.out = a.out or b / "qc_report.json"
     rd = lambda n, **k: pd.read_csv(b / n, **k)
     stim, subj, mol = rd("stimuli.csv"), rd("subjects.csv"), rd("molecules.csv")
     p1, p2, p3 = rd("physiology_1.csv"), rd("physiology_2.csv", dtype={"plate": str}), rd("physiology_3.csv", dtype={"plate": str})

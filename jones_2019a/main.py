@@ -8,7 +8,8 @@ barcode reporter screen of 181 odorants x 39 (+1 duplicate line, +3 filtered) mo
 The KosuriLab/olfaction GitHub repository has no license, so no data are committed here. This
 script downloads the authors' files from raw.githubusercontent.com pinned to commit
 97d11d8acd1e6ea3d35c8e20e5ad807034c913e9, verifies sha256 and size, and builds the standard
-pyrfume tables locally:
+pyrfume tables in a build directory OUTSIDE the repository, so a run never leaves data files in the
+git tree:
 
     molecules.csv     PubChem properties of resolved odorants (from cids_cache.json, offline)
     stimuli.csv       one row per source stimulus name (odorants, mixtures/products, controls)
@@ -17,22 +18,31 @@ pyrfume tables locally:
     physiology_2.csv  per well-condition barcode frequencies and corrected fold induction (28,683 rows)
     physiology_3.csv  per-replicate barcode read counts, long form (86,049 rows)
 
-Usage:
-    python main.py [--raw-dir DIR] [--out-dir DIR]
-Defaults: --raw-dir <archive>/raw_download, --out-dir <archive>. Neither output is committed.
+Usage
+    python main.py                 # raw files to $PYRFUME_BUILD_DIR/jones_2019a/raw/, tables to
+                                   # $PYRFUME_BUILD_DIR/jones_2019a/ (default ~/.cache/pyrfume-data)
+    python main.py --out DIR       # same, into DIR (raw files go to DIR/raw/)
+    python main.py --raw-dir R --out-dir O   # separate raw and table directories (override --out)
+    python main.py --in-place      # committed-archive mode: raw files to ./raw/, tables to ./
+                                   # Refused while manifest.toml says license_class = "link_only".
+Without --in-place, a directory inside the archive directory is refused.
 Deterministic; network is used only to fetch missing raw files. Needs ../jones_2019/mmc2.xlsx
 (the legacy archive in this repository) for the paper's OR names.
 """
 import argparse
 import hashlib
 import json
+import os
 import re
+import tomllib
 import urllib.request
 from pathlib import Path
 
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+ARCHIVE = HERE.name
+MANIFEST = HERE / "manifest.toml"
 CACHE = HERE / "cids_cache.json"
 CSV_KW = dict(lineterminator="\n", encoding="utf-8")
 
@@ -317,13 +327,32 @@ def build(paths):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--raw-dir", default=str(HERE / "raw_download"))
-    ap.add_argument("--out-dir", default=str(HERE))
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--out", type=Path, help="build directory (default $PYRFUME_BUILD_DIR/%s)" % ARCHIVE)
+    g.add_argument("--in-place", action="store_true",
+                   help="write raw/ and the tables into the archive directory (committed-archive mode)")
+    ap.add_argument("--raw-dir", type=Path, help="raw-file directory (default <build dir>/raw)")
+    ap.add_argument("--out-dir", type=Path, help="table directory (default <build dir>)")
     args = ap.parse_args(argv)
-    paths = fetch_raw(Path(args.raw_dir))
+    if args.in_place:
+        with open(MANIFEST, "rb") as fh:
+            cls = tomllib.load(fh)["source"]["license_class"]
+        if cls == "link_only":
+            raise SystemExit("manifest.toml says license_class = 'link_only': the data may not be "
+                             "committed, so --in-place is refused.")
+        base = HERE
+    else:
+        default = Path(os.environ.get("PYRFUME_BUILD_DIR", Path.home() / ".cache" / "pyrfume-data"))
+        base = (args.out or default / ARCHIVE).expanduser().resolve()
+    raw_dir = (args.raw_dir or base / "raw").expanduser().resolve()
+    out = (args.out_dir or base).expanduser().resolve()
+    if not args.in_place:
+        for d in (raw_dir, out):
+            if d == HERE or HERE in d.parents:
+                raise SystemExit(f"{d} is inside the archive directory; use --in-place (committed archives only)")
+    paths = fetch_raw(raw_dir)
     if sha256(LEGACY_MMC2) != LEGACY_MMC2_SHA256:
         raise SystemExit(f"{LEGACY_MMC2}: sha256 mismatch")
-    out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
     for name, df in build(paths).items():
         df.to_csv(out / name, **CSV_KW)
