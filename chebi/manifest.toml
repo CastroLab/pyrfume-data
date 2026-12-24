@@ -1,0 +1,43 @@
+# Manifest for ChEBI release 258: chemical entities with olfaction-related roles (fragrance, flavouring agent, pheromone, semiochemical, odorant receptor ligands, insect attractant/repellent)
+[source]
+doi = "10.1093/nar/gkaf1271"
+url = "https://www.ebi.ac.uk/chebi/"
+title = "ChEBI (Chemical Entities of Biological Interest) ontology, release 258 (2026-12-17); cite: ChEBI: re-engineered for a sustainable future"
+authors = "A Malik, M Arsalan, C Moreno, J Mosquera, E Felix, T Kiziloren, V Muthukrishnan, B Zdrazil, AR Leach, NM O'Boyle"
+year = 2026
+tags = "human;insect;celegans;odorCharacter;behavior;database"
+license = "CC-BY-4.0"
+license_url = "https://www.ebi.ac.uk/chebi/aboutChebiForward.do"
+license_class = "open"
+terms = "ChEBI about page (accessed 2026-12-24): 'The data on this website is available under the Creative Commons License (CC BY 4.0), and governed by EMBL-EBI's terms of use and Long-term data preservation policy.' chebi.obo header: 'property_value: terms:license https://creativecommons.org/licenses/by/4.0/'. ftp ontology/LICENSE = CC BY 4.0 legal code (copied to LICENSE). Required attribution per ftp ontology/README: 'ChEBI data is from http://www.ebi.ac.uk/chebi - the version of ChEBI is 258.' NOTE: the same ftp ontology/README also says once 'licensed under ... the \"CC Attribution-ShareAlike 4.0 International License.\"', contradicting its own LICENSE file, the obo header, the ftp top-level README ('CC Attribution 4.0 International License. (CC-BY 4.0)') and the about page; both readings are class open."
+accessed = 2026-12-24
+extra = """Database archive (name 'chebi' needs reviewer approval, STANDARDS §1). Annotation data, not experimental measurements: one row per (ChEBI entity, olfaction-related ChEBI role).
+Role selection (main.py ROLES, roles.csv): tier 'odor' = roles whose ChEBI definition names smell/odour/olfactory communication/odorant receptors (fragrance CHEBI:48318, flavouring agent CHEBI:35617, pheromone CHEBI:26013, alarm pheromone CHEBI:72575, odorant receptor agonist CHEBI:62873, odorant receptor antagonist CHEBI:76531, plastic odor agent CHEBI:747343); tier 'semiochemical' = semiochemical CHEBI:26645, kairomone CHEBI:83074 (sense not specified); tier 'insect_behavior' = insect attractant CHEBI:24850, insect repellent CHEBI:71692 (sense not specified). EXCLUDED: sweetening agent CHEBI:50505 (is_a flavouring agent, but a taste role with no odour link; entities whose only candidate role is sweetening agent are not stimuli, and sweetening agent is not used to infer flavouring agent). Not considered: cosmetic, volatile oil component, fumigant. No 'allomone', 'synomone', 'sex pheromone' or 'aggregation pheromone' role exists in release 258. A guard in main.py fails if a later release adds an undocumented sub-role.
+Relations: has_role (asserted RO:0000087), has_role_via_role_isa (asserted sub-role, e.g. alarm pheromone -> pheromone -> semiochemical), has_role_via_entity_isa (entity is_a+ an entity with the role; OWL entailment; 157 of these stem from the class 'hydroxy fatty acid ascaroside' (semiochemical)). Filter relation == 'has_role' for asserted annotations only.
+Molecules: ChEBI InChIKey -> PubChem CID (exact InChIKey match in PubChem bulk CID-InChI-Key, snapshot 2026-12-23); ChEBI CAS xrefs are used only to break ties between several CIDs sharing one InChIKey. Never names. ChEBI classes without a structure (e.g. 'hydroxy fatty acid ascaroside') and InChIKeys absent from PubChem keep CID blank (stimuli.cid_status). Several ChEBI entities may map to one CID only if they share an InChIKey.
+Raw: the full release file chebi.obo.gz (47.8 MB gz, 262 MB) stays remote; chebi_olfaction_extract.obo is a verbatim stanza subset produced by extract_chebi.py (see its docstring). The 'current' ftp URL is overwritten monthly; from release 259 on the identical file is expected at archive/rel258/ontology/chebi.obo.gz (extract_chebi.py tries both and verifies sha256).
+Behavior table naming: behavior_1.csv holds categorical functional/perceptual role annotations (fragrance, flavour, pheromone); no physiology is recorded, so behavior_* is the closest standard name."""
+
+[raw]
+"chebi.obo.gz" = { description = "ChEBI release 258 full ontology in OBO format (current-release path; after rel259 also at https://ftp.ebi.ac.uk/pub/databases/chebi/archive/rel258/ontology/chebi.obo.gz)", url = "https://ftp.ebi.ac.uk/pub/databases/chebi/ontology/chebi.obo.gz", sha256 = "6724a218f7d39ecfaa5f40619f886fd63766f05cd671835f607c5b7ac56bc91f", size_bytes = 47768313 }
+"chebi_olfaction_extract.obo" = "Verbatim [Term] stanzas of chebi.obo.gz (release 258) for the candidate olfaction-related role terms, every entity with has_role to one of them, and all is_a descendants of those entities; header kept. Produced by extract_chebi.py"
+
+[processed]
+"roles.csv" = "Role vocabulary: role_chebi_id, role_name, tier (odor|semiochemical|insect_behavior|taste), included (True/False), parent_chebi_id, n_stimuli_has_role (asserted), n_stimuli_total (all relations), rationale, chebi_definition"
+"stimuli.csv" = "One row per ChEBI entity with >=1 included role. Stimulus = ChEBI accession (CHEBI:n); CID (PubChem, blank if unresolved), name (ChEBI name), CAS (ChEBI CAS xrefs, ';'-joined), inchikey and chebi_smiles (as in ChEBI), chebi_star (ChEBI curation level 1-3), cid_status (inchikey | inchikey+cas | no_structure | inchikey_not_in_pubchem | inchikey_ambiguous)"
+"molecules.csv" = "PubChem molecules for resolved stimuli (pubchem_bulk, snapshot 2026-12-23)"
+"behavior_1.csv" = "Long form, one row per Stimulus x included role: Stimulus, role_chebi_id, role_name, role_tier, relation (has_role | has_role_via_role_isa | has_role_via_entity_isa), via_chebi_id (asserted sub-role(s) or asserting ancestor entity(ies), ';'-joined; blank for has_role), chebi_release"
+
+[code]
+"main.py" = "Processing workflow: extract + cids_cache.json -> roles.csv, stimuli.csv, molecules.csv, behavior_1.csv (offline, deterministic)"
+"extract_chebi.py" = "Downloads/verifies chebi.obo.gz (sha256) and writes chebi_olfaction_extract.obo"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (one resolve + one properties call)"
+"qc.py" = "QC checks -> qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 591
+n_molecules = 573
+n_rows = 839
+unresolved_stimuli = 18
+notes = "18 unresolved: 11 ChEBI classes/mixtures without a structure (e.g. hydroxy fatty acid ascaroside, peptide pheromone, schreckstoff, molasses, trisporic acid (generic R-group SMILES)); 6 InChIKeys with >1 PubChem CID and no ChEBI CAS to break the tie (4-hexen-3-one, decyl/octyl hydrogen sulfate, sodium citrate, monosodium L-glutamate, (+)-(S)-alapyridaine); 1 InChIKey absent from PubChem (1,8-cineole CHEBI:27961, ChEBI stereo-flagged key WEEGYLXZBRQIMU-WAAGHKOSSA-N). Asserted has_role counts per role equal OLS4 relatedFrom totals for all 12 candidate roles (qc_report.json)."

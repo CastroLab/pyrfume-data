@@ -1,0 +1,840 @@
+Stimulus,role_chebi_id,role_name,role_tier,relation,via_chebi_id,chebi_release
+CHEBI:20,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:3830,258
+CHEBI:28,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:17580,258
+CHEBI:89,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:3830,258
+CHEBI:98,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:17580,258
+CHEBI:149,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:1895,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:2091,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:2443,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:2443,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:3440,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:3830,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:3962,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:4559,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:4917,258
+CHEBI:4867,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:4867,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:4893,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:4896,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:4896,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:4896,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:4896,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:4917,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:5672,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:5672,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:6469,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:6857,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:6857,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:6857,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:7071,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:7518,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:7518,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:7518,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:7518,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:7519,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:7524,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:7524,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:7524,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:7524,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:8240,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:8240,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:8994,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:9053,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:9457,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:10357,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:10357,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:10418,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:10418,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:10418,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:15833,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:15833,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:16032,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:16032,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:16125,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:16188,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:16188,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:16310,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:16310,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:16310,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:16638,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:16731,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:17066,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:17066,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:17169,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:17169,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:17169,CHEBI:62873,odorant receptor agonist,odor,has_role,,258
+CHEBI:17221,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:17221,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:17447,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:17580,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:17663,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:17663,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:17745,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:17745,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:17987,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:18346,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:23292,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:23316,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:23316,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:25979,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:25979,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:27628,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:27628,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:27961,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:28235,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:28857,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:28857,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:28878,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:28878,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:28878,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:28903,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:28903,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:28913,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:29060,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:29452,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:31402,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:31457,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:31648,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:31648,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:31648,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:31832,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:31832,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:32325,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:32931,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:32931,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:32938,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:34118,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:35616,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:35986,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:37894,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:37894,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:38579,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:38579,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:39390,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:39390,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:39932,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:39932,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:39940,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:40116,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:40933,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:40933,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:41200,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:41200,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:42094,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:42438,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:42438,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:42438,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:42870,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:42870,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:43003,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:43003,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:44499,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:46099,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:46324,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:46735,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:34118,258
+CHEBI:48317,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48321,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48325,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48326,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48327,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48328,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48329,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48330,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48331,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48332,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48334,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48408,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:48569,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:48570,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:48569,258
+CHEBI:48571,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:48569,258
+CHEBI:48682,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48685,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48692,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48693,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48697,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:48699,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:49000,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:49105,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:49150,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:48697,258
+CHEBI:49237,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:49238,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:49237,258
+CHEBI:49239,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:49237,258
+CHEBI:50281,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:50281,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:50281,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:50282,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:50281,258
+CHEBI:50282,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:50281,258
+CHEBI:50282,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:50281,258
+CHEBI:50283,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:50281,258
+CHEBI:50283,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:50281,258
+CHEBI:50283,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:50281,258
+CHEBI:51603,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:52774,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:53220,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:53258,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:53459,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:59958,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59958,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59958,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59958,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59959,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59959,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59959,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:59959,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:63780,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:63781,258
+CHEBI:63780,CHEBI:62873,odorant receptor agonist,odor,has_role_via_entity_isa,CHEBI:63781,258
+CHEBI:63781,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:63781,CHEBI:62873,odorant receptor agonist,odor,has_role,,258
+CHEBI:64120,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:38579,258
+CHEBI:64120,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:38579,258
+CHEBI:64243,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:64502,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:64502,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:67125,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:67206,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:67206,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:67207,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:67251,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:67264,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:67264,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:68656,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:68656,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:68657,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:68657,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:71688,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:71688,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:72574,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:72574,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:72574,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:72775,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:73232,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:73232,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:73244,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:74039,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:74039,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:74299,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:74960,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:76046,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:76247,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:76247,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:76400,CHEBI:76531,odorant receptor antagonist,odor,has_role,,258
+CHEBI:77320,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:77322,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:77386,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:77417,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:77417,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:77518,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:77519,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:77519,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:77690,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:77700,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:77928,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:77930,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:77930,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:77930,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:78304,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78304,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78304,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:78317,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78317,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78317,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:78399,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:78399,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:78743,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78745,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78786,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78786,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78799,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:78812,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78812,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78821,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78821,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78828,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78828,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78829,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78829,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78830,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78830,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78834,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:78834,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:78838,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78841,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78851,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78852,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78905,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78950,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78952,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78955,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78957,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78958,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78959,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78960,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78961,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78962,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78963,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78964,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78965,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78966,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78967,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78968,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78969,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78970,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78971,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78972,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78973,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78974,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78975,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:78976,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79018,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79023,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79024,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79028,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79029,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79051,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79052,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79060,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79061,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79062,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79094,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79104,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79105,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79106,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79107,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79108,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79111,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79114,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79116,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79117,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79118,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79119,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79120,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79124,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79127,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79128,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79129,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79130,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79131,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79132,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79133,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79134,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79135,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79136,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79137,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79138,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79139,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79140,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79141,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79142,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79143,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79144,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79145,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79146,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79147,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79148,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79149,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79150,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79151,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79152,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79153,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79154,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79155,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79156,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79157,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79158,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79159,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79160,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79197,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79204,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79205,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79223,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79227,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79229,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79230,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79231,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79232,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79233,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79234,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79235,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79236,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79237,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79238,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79239,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79240,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79241,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79256,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79258,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79259,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79260,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79261,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79262,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79263,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79264,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79265,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79266,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79267,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79268,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79269,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79270,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79271,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79300,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79301,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79302,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79303,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79304,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79305,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79306,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79307,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79320,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79321,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79330,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79334,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79353,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79354,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79355,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79356,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79357,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79358,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79359,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79360,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79370,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79371,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79372,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79373,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79374,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79375,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:79376,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:80507,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:80945,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:80945,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:80945,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:80946,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:81257,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:81377,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:81377,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:82334,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:82377,CHEBI:747343,plastic odor agent,odor,has_role,,258
+CHEBI:82991,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82991,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82992,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82992,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82993,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82993,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82994,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82994,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82995,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82995,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82996,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82996,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82997,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82997,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82998,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82998,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:82999,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:82999,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83000,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83000,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83001,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83001,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83002,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83002,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83003,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83003,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83011,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:83107,258
+CHEBI:83011,CHEBI:83074,kairomone,semiochemical,has_role_via_entity_isa,CHEBI:83107,258
+CHEBI:83012,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:83107,258
+CHEBI:83012,CHEBI:83074,kairomone,semiochemical,has_role_via_entity_isa,CHEBI:83107,258
+CHEBI:83014,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83014,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83015,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83015,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83017,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83017,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83018,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83018,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83019,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83019,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83020,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83020,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83021,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83021,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83073,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83073,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83076,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83076,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83078,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83078,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83082,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83082,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83083,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83083,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83084,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83084,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83085,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83085,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83086,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83086,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83087,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83087,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83089,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83089,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83090,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83090,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83095,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83095,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83098,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83098,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83107,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83107,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83108,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83108,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83109,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:83108,258
+CHEBI:83109,CHEBI:83074,kairomone,semiochemical,has_role_via_entity_isa,CHEBI:83108,258
+CHEBI:83110,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:83108,258
+CHEBI:83110,CHEBI:83074,kairomone,semiochemical,has_role_via_entity_isa,CHEBI:83108,258
+CHEBI:83112,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83112,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83114,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83114,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83115,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83115,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83116,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83116,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83117,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83117,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83121,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83121,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83122,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:83074,258
+CHEBI:83122,CHEBI:83074,kairomone,semiochemical,has_role,,258
+CHEBI:83163,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:83784,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:86192,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:86192,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:86192,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:87299,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:87393,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:87393,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:87393,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:87393,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:87499,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:87506,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:87528,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:87529,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:87542,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:87592,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:87683,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88153,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88370,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:88452,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88452,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:88458,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88514,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88514,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:88549,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88590,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88617,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88653,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:88653,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:88653,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88838,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88845,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88912,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:88965,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89015,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89197,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89197,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:89199,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89199,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:89286,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89511,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89526,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89561,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:89561,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89598,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89598,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:89675,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:89719,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:89750,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89801,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89831,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:89831,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89875,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:89891,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:89945,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:90098,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:91017,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:91017,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:131396,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:131400,258
+CHEBI:131400,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:131403,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:131405,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:131407,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:131400,258
+CHEBI:131409,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:131400,258
+CHEBI:131456,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:132549,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:132752,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:132752,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:132752,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:132837,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:132845,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:132899,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:132932,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:133299,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:133299,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:133299,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:133455,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:133455,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:133455,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:133634,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:133679,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:133683,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:133683,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:133683,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:137709,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:137709,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:137709,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:138754,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:167501,258
+CHEBI:138772,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:139062,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:139062,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:139960,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:139971,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:78799,258
+CHEBI:141209,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:141210,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:141217,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:141221,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:141222,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:141283,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:141283,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:141283,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:141283,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:141542,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:141565,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:141567,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:141701,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:141702,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142078,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:142081,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142081,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:142274,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142603,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:142603,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:142603,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142604,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:142604,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:142604,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142615,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142615,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:142616,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142616,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:142625,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:142625,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:143870,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:144241,CHEBI:26645,semiochemical,semiochemical,has_role,,258
+CHEBI:144485,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:144485,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:144575,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:80507,258
+CHEBI:144576,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:80507,258
+CHEBI:144705,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:144706,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:144706,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:144708,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:144708,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:144708,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145236,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145276,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145352,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:145352,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145352,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:145716,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145738,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:145738,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145740,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:145958,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:146174,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:146174,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:146175,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:146175,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:146185,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:146185,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:147331,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:156070,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:156072,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:156074,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:156074,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:156144,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:156234,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:156236,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:156492,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:156492,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:165637,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:165742,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:232301,258
+CHEBI:165742,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:232301,258
+CHEBI:166495,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:166883,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167083,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167091,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167172,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167367,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167499,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167499,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:167500,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:167501,258
+CHEBI:167501,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167644,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:167644,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:167764,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:168238,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:168668,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:168892,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:168930,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:171966,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:172052,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:172060,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:172060,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:194237,258
+CHEBI:172109,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:172469,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:172781,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:172936,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:173119,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:173119,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:173119,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:173119,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:173120,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:173120,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:173121,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:173121,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:173382,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:173485,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:173589,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:173636,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:176336,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176336,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176336,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176336,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176337,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176337,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176337,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176337,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:7524,258
+CHEBI:176529,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:176781,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:177880,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:177980,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:178404,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:179888,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:179888,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:180202,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:180229,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:144708,258
+CHEBI:180229,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:144708,258
+CHEBI:180229,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:144708,258
+CHEBI:180233,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:144708,258
+CHEBI:180233,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:144708,258
+CHEBI:180233,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:144708,258
+CHEBI:180294,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:180466,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:180540,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:173382,258
+CHEBI:180541,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:173382,258
+CHEBI:180542,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:173382,258
+CHEBI:180937,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:167499,258
+CHEBI:180937,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:167499,258
+CHEBI:180938,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:167499,258
+CHEBI:180938,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:167499,258
+CHEBI:183229,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:89801,258
+CHEBI:183230,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:89801,258
+CHEBI:188253,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:188326,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:188346,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:188348,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:189083,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:180294,258
+CHEBI:189084,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:180294,258
+CHEBI:189405,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:88838,258
+CHEBI:189407,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:88838,258
+CHEBI:189588,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:190131,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:190131,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:190131,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:190513,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:191490,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:191951,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:191951,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:192524,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:192524,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:192524,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:193662,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:193974,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:194138,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:6857,258
+CHEBI:194138,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:6857,258
+CHEBI:194138,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:6857,258
+CHEBI:194139,CHEBI:24850,insect attractant,insect_behavior,has_role_via_entity_isa,CHEBI:6857,258
+CHEBI:194139,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:6857,258
+CHEBI:194139,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:6857,258
+CHEBI:194202,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:194202,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:194202,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:194237,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:194238,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:194237,258
+CHEBI:194455,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:194455,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:194509,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:194509,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:194509,CHEBI:35617,flavouring agent,odor,has_role_via_entity_isa,CHEBI:191490,258
+CHEBI:195228,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195229,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195230,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195232,CHEBI:26013,pheromone,odor,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:195232,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:72575,258
+CHEBI:195232,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195232,CHEBI:72575,alarm pheromone,odor,has_role,,258
+CHEBI:195233,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195390,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195392,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195405,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:195405,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:195405,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195606,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:195606,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:195621,CHEBI:24850,insect attractant,insect_behavior,has_role,,258
+CHEBI:195621,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:195621,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:195767,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:195767,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:197379,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:197379,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:229666,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:229666,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:229939,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:229939,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:231655,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:231656,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:231657,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:231758,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:232100,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:232100,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:232112,CHEBI:26013,pheromone,odor,has_role_via_entity_isa,CHEBI:232100,258
+CHEBI:232112,CHEBI:26645,semiochemical,semiochemical,has_role_via_entity_isa,CHEBI:232100,258
+CHEBI:232301,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:232301,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:232534,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:232534,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:232651,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:232651,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:232873,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:232873,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:233062,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:233234,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:233272,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:233573,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:233573,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:233575,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:233575,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:234043,CHEBI:71692,insect repellent,insect_behavior,has_role,,258
+CHEBI:234045,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:234045,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:234283,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:234289,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:234388,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:234573,CHEBI:26013,pheromone,odor,has_role,,258
+CHEBI:234573,CHEBI:26645,semiochemical,semiochemical,has_role_via_role_isa,CHEBI:26013,258
+CHEBI:421840,CHEBI:35617,flavouring agent,odor,has_role,,258
+CHEBI:425902,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:563586,CHEBI:48318,fragrance,odor,has_role,,258
+CHEBI:747902,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:77518,258
+CHEBI:747903,CHEBI:48318,fragrance,odor,has_role_via_entity_isa,CHEBI:77518,258
