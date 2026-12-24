@@ -1,0 +1,287 @@
+Stimulus,CID,Mixture,name,rice_vinegar_pct,cooking_wine_pct,soy_sauce_pct,water_pct,solvent,n_condiments,subset,n_samples
+0-0-0,962,,water,0,0,0,100,,0,SINGLE,50
+0-0-1,,,soy sauce,0,0,10,90,water,1,SINGLE,50
+0-0-2,,,soy sauce,0,0,20,80,water,1,SINGLE,50
+0-0-3,,,soy sauce,0,0,30,70,water,1,SINGLE,50
+0-0-4,,,soy sauce,0,0,40,60,water,1,SINGLE,50
+0-0-5,,,soy sauce,0,0,50,50,water,1,SINGLE,50
+0-0-6,,,soy sauce,0,0,60,40,water,1,SINGLE,50
+0-0-7,,,soy sauce,0,0,70,30,water,1,SINGLE,50
+0-0-8,,,soy sauce,0,0,80,20,water,1,SINGLE,50
+0-0-9,,,soy sauce,0,0,90,10,water,1,SINGLE,50
+0-0-10,,,soy sauce,0,0,100,0,,1,SINGLE,50
+0-1-0,,,cooking wine,0,10,0,90,water,1,SINGLE,50
+0-1-1,,0-1-1,cooking wine + soy sauce,0,10,10,80,water,2,MIXED,30
+0-1-2,,0-1-2,cooking wine + soy sauce,0,10,20,70,water,2,MIXED,30
+0-1-3,,0-1-3,cooking wine + soy sauce,0,10,30,60,water,2,MIXED,30
+0-1-4,,0-1-4,cooking wine + soy sauce,0,10,40,50,water,2,MIXED,30
+0-1-5,,0-1-5,cooking wine + soy sauce,0,10,50,40,water,2,MIXED,30
+0-1-6,,0-1-6,cooking wine + soy sauce,0,10,60,30,water,2,MIXED,30
+0-1-7,,0-1-7,cooking wine + soy sauce,0,10,70,20,water,2,MIXED,30
+0-1-8,,0-1-8,cooking wine + soy sauce,0,10,80,10,water,2,MIXED,30
+0-1-9,,0-1-9,cooking wine + soy sauce,0,10,90,0,,2,MIXED,30
+0-2-0,,,cooking wine,0,20,0,80,water,1,SINGLE,50
+0-2-1,,0-2-1,cooking wine + soy sauce,0,20,10,70,water,2,MIXED,30
+0-2-2,,0-2-2,cooking wine + soy sauce,0,20,20,60,water,2,MIXED,30
+0-2-3,,0-2-3,cooking wine + soy sauce,0,20,30,50,water,2,MIXED,30
+0-2-4,,0-2-4,cooking wine + soy sauce,0,20,40,40,water,2,MIXED,30
+0-2-5,,0-2-5,cooking wine + soy sauce,0,20,50,30,water,2,MIXED,30
+0-2-6,,0-2-6,cooking wine + soy sauce,0,20,60,20,water,2,MIXED,30
+0-2-7,,0-2-7,cooking wine + soy sauce,0,20,70,10,water,2,MIXED,30
+0-2-8,,0-2-8,cooking wine + soy sauce,0,20,80,0,,2,MIXED,30
+0-3-0,,,cooking wine,0,30,0,70,water,1,SINGLE,50
+0-3-1,,0-3-1,cooking wine + soy sauce,0,30,10,60,water,2,MIXED,30
+0-3-2,,0-3-2,cooking wine + soy sauce,0,30,20,50,water,2,MIXED,30
+0-3-3,,0-3-3,cooking wine + soy sauce,0,30,30,40,water,2,MIXED,30
+0-3-4,,0-3-4,cooking wine + soy sauce,0,30,40,30,water,2,MIXED,30
+0-3-5,,0-3-5,cooking wine + soy sauce,0,30,50,20,water,2,MIXED,30
+0-3-6,,0-3-6,cooking wine + soy sauce,0,30,60,10,water,2,MIXED,30
+0-3-7,,0-3-7,cooking wine + soy sauce,0,30,70,0,,2,MIXED,30
+0-4-0,,,cooking wine,0,40,0,60,water,1,SINGLE,50
+0-4-1,,0-4-1,cooking wine + soy sauce,0,40,10,50,water,2,MIXED,30
+0-4-2,,0-4-2,cooking wine + soy sauce,0,40,20,40,water,2,MIXED,30
+0-4-3,,0-4-3,cooking wine + soy sauce,0,40,30,30,water,2,MIXED,30
+0-4-4,,0-4-4,cooking wine + soy sauce,0,40,40,20,water,2,MIXED,30
+0-4-5,,0-4-5,cooking wine + soy sauce,0,40,50,10,water,2,MIXED,30
+0-4-6,,0-4-6,cooking wine + soy sauce,0,40,60,0,,2,MIXED,30
+0-5-0,,,cooking wine,0,50,0,50,water,1,SINGLE,50
+0-5-1,,0-5-1,cooking wine + soy sauce,0,50,10,40,water,2,MIXED,30
+0-5-2,,0-5-2,cooking wine + soy sauce,0,50,20,30,water,2,MIXED,30
+0-5-3,,0-5-3,cooking wine + soy sauce,0,50,30,20,water,2,MIXED,30
+0-5-4,,0-5-4,cooking wine + soy sauce,0,50,40,10,water,2,MIXED,30
+0-5-5,,0-5-5,cooking wine + soy sauce,0,50,50,0,,2,MIXED,30
+0-6-0,,,cooking wine,0,60,0,40,water,1,SINGLE,50
+0-6-1,,0-6-1,cooking wine + soy sauce,0,60,10,30,water,2,MIXED,30
+0-6-2,,0-6-2,cooking wine + soy sauce,0,60,20,20,water,2,MIXED,30
+0-6-3,,0-6-3,cooking wine + soy sauce,0,60,30,10,water,2,MIXED,30
+0-6-4,,0-6-4,cooking wine + soy sauce,0,60,40,0,,2,MIXED,30
+0-7-0,,,cooking wine,0,70,0,30,water,1,SINGLE,50
+0-7-1,,0-7-1,cooking wine + soy sauce,0,70,10,20,water,2,MIXED,30
+0-7-2,,0-7-2,cooking wine + soy sauce,0,70,20,10,water,2,MIXED,30
+0-7-3,,0-7-3,cooking wine + soy sauce,0,70,30,0,,2,MIXED,30
+0-8-0,,,cooking wine,0,80,0,20,water,1,SINGLE,50
+0-8-1,,0-8-1,cooking wine + soy sauce,0,80,10,10,water,2,MIXED,30
+0-8-2,,0-8-2,cooking wine + soy sauce,0,80,20,0,,2,MIXED,30
+0-9-0,,,cooking wine,0,90,0,10,water,1,SINGLE,50
+0-9-1,,0-9-1,cooking wine + soy sauce,0,90,10,0,,2,MIXED,30
+0-10-0,,,cooking wine,0,100,0,0,,1,SINGLE,50
+1-0-0,,,rice vinegar,10,0,0,90,water,1,SINGLE,50
+1-0-1,,1-0-1,rice vinegar + soy sauce,10,0,10,80,water,2,MIXED,30
+1-0-2,,1-0-2,rice vinegar + soy sauce,10,0,20,70,water,2,MIXED,30
+1-0-3,,1-0-3,rice vinegar + soy sauce,10,0,30,60,water,2,MIXED,30
+1-0-4,,1-0-4,rice vinegar + soy sauce,10,0,40,50,water,2,MIXED,30
+1-0-5,,1-0-5,rice vinegar + soy sauce,10,0,50,40,water,2,MIXED,30
+1-0-6,,1-0-6,rice vinegar + soy sauce,10,0,60,30,water,2,MIXED,30
+1-0-7,,1-0-7,rice vinegar + soy sauce,10,0,70,20,water,2,MIXED,30
+1-0-8,,1-0-8,rice vinegar + soy sauce,10,0,80,10,water,2,MIXED,30
+1-0-9,,1-0-9,rice vinegar + soy sauce,10,0,90,0,,2,MIXED,30
+1-1-0,,1-1-0,rice vinegar + cooking wine,10,10,0,80,water,2,MIXED,30
+1-1-1,,1-1-1,rice vinegar + cooking wine + soy sauce,10,10,10,70,water,3,MIXED,30
+1-1-2,,1-1-2,rice vinegar + cooking wine + soy sauce,10,10,20,60,water,3,MIXED,30
+1-1-3,,1-1-3,rice vinegar + cooking wine + soy sauce,10,10,30,50,water,3,MIXED,30
+1-1-4,,1-1-4,rice vinegar + cooking wine + soy sauce,10,10,40,40,water,3,MIXED,30
+1-1-5,,1-1-5,rice vinegar + cooking wine + soy sauce,10,10,50,30,water,3,MIXED,30
+1-1-6,,1-1-6,rice vinegar + cooking wine + soy sauce,10,10,60,20,water,3,MIXED,30
+1-1-7,,1-1-7,rice vinegar + cooking wine + soy sauce,10,10,70,10,water,3,MIXED,30
+1-1-8,,1-1-8,rice vinegar + cooking wine + soy sauce,10,10,80,0,,3,MIXED,30
+1-2-0,,1-2-0,rice vinegar + cooking wine,10,20,0,70,water,2,MIXED,30
+1-2-1,,1-2-1,rice vinegar + cooking wine + soy sauce,10,20,10,60,water,3,MIXED,30
+1-2-2,,1-2-2,rice vinegar + cooking wine + soy sauce,10,20,20,50,water,3,MIXED,30
+1-2-3,,1-2-3,rice vinegar + cooking wine + soy sauce,10,20,30,40,water,3,MIXED,30
+1-2-4,,1-2-4,rice vinegar + cooking wine + soy sauce,10,20,40,30,water,3,MIXED,30
+1-2-5,,1-2-5,rice vinegar + cooking wine + soy sauce,10,20,50,20,water,3,MIXED,30
+1-2-6,,1-2-6,rice vinegar + cooking wine + soy sauce,10,20,60,10,water,3,MIXED,30
+1-2-7,,1-2-7,rice vinegar + cooking wine + soy sauce,10,20,70,0,,3,MIXED,30
+1-3-0,,1-3-0,rice vinegar + cooking wine,10,30,0,60,water,2,MIXED,30
+1-3-1,,1-3-1,rice vinegar + cooking wine + soy sauce,10,30,10,50,water,3,MIXED,30
+1-3-2,,1-3-2,rice vinegar + cooking wine + soy sauce,10,30,20,40,water,3,MIXED,30
+1-3-3,,1-3-3,rice vinegar + cooking wine + soy sauce,10,30,30,30,water,3,MIXED,30
+1-3-4,,1-3-4,rice vinegar + cooking wine + soy sauce,10,30,40,20,water,3,MIXED,30
+1-3-5,,1-3-5,rice vinegar + cooking wine + soy sauce,10,30,50,10,water,3,MIXED,30
+1-3-6,,1-3-6,rice vinegar + cooking wine + soy sauce,10,30,60,0,,3,MIXED,30
+1-4-0,,1-4-0,rice vinegar + cooking wine,10,40,0,50,water,2,MIXED,30
+1-4-1,,1-4-1,rice vinegar + cooking wine + soy sauce,10,40,10,40,water,3,MIXED,30
+1-4-2,,1-4-2,rice vinegar + cooking wine + soy sauce,10,40,20,30,water,3,MIXED,30
+1-4-3,,1-4-3,rice vinegar + cooking wine + soy sauce,10,40,30,20,water,3,MIXED,30
+1-4-4,,1-4-4,rice vinegar + cooking wine + soy sauce,10,40,40,10,water,3,MIXED,30
+1-4-5,,1-4-5,rice vinegar + cooking wine + soy sauce,10,40,50,0,,3,MIXED,30
+1-5-0,,1-5-0,rice vinegar + cooking wine,10,50,0,40,water,2,MIXED,30
+1-5-1,,1-5-1,rice vinegar + cooking wine + soy sauce,10,50,10,30,water,3,MIXED,30
+1-5-2,,1-5-2,rice vinegar + cooking wine + soy sauce,10,50,20,20,water,3,MIXED,30
+1-5-3,,1-5-3,rice vinegar + cooking wine + soy sauce,10,50,30,10,water,3,MIXED,30
+1-5-4,,1-5-4,rice vinegar + cooking wine + soy sauce,10,50,40,0,,3,MIXED,30
+1-6-0,,1-6-0,rice vinegar + cooking wine,10,60,0,30,water,2,MIXED,30
+1-6-1,,1-6-1,rice vinegar + cooking wine + soy sauce,10,60,10,20,water,3,MIXED,30
+1-6-2,,1-6-2,rice vinegar + cooking wine + soy sauce,10,60,20,10,water,3,MIXED,30
+1-6-3,,1-6-3,rice vinegar + cooking wine + soy sauce,10,60,30,0,,3,MIXED,30
+1-7-0,,1-7-0,rice vinegar + cooking wine,10,70,0,20,water,2,MIXED,30
+1-7-1,,1-7-1,rice vinegar + cooking wine + soy sauce,10,70,10,10,water,3,MIXED,30
+1-7-2,,1-7-2,rice vinegar + cooking wine + soy sauce,10,70,20,0,,3,MIXED,30
+1-8-0,,1-8-0,rice vinegar + cooking wine,10,80,0,10,water,2,MIXED,30
+1-8-1,,1-8-1,rice vinegar + cooking wine + soy sauce,10,80,10,0,,3,MIXED,30
+1-9-0,,1-9-0,rice vinegar + cooking wine,10,90,0,0,,2,MIXED,30
+2-0-0,,,rice vinegar,20,0,0,80,water,1,SINGLE,50
+2-0-1,,2-0-1,rice vinegar + soy sauce,20,0,10,70,water,2,MIXED,30
+2-0-2,,2-0-2,rice vinegar + soy sauce,20,0,20,60,water,2,MIXED,30
+2-0-3,,2-0-3,rice vinegar + soy sauce,20,0,30,50,water,2,MIXED,30
+2-0-4,,2-0-4,rice vinegar + soy sauce,20,0,40,40,water,2,MIXED,30
+2-0-5,,2-0-5,rice vinegar + soy sauce,20,0,50,30,water,2,MIXED,30
+2-0-6,,2-0-6,rice vinegar + soy sauce,20,0,60,20,water,2,MIXED,30
+2-0-7,,2-0-7,rice vinegar + soy sauce,20,0,70,10,water,2,MIXED,30
+2-0-8,,2-0-8,rice vinegar + soy sauce,20,0,80,0,,2,MIXED,30
+2-1-0,,2-1-0,rice vinegar + cooking wine,20,10,0,70,water,2,MIXED,30
+2-1-1,,2-1-1,rice vinegar + cooking wine + soy sauce,20,10,10,60,water,3,MIXED,30
+2-1-2,,2-1-2,rice vinegar + cooking wine + soy sauce,20,10,20,50,water,3,MIXED,30
+2-1-3,,2-1-3,rice vinegar + cooking wine + soy sauce,20,10,30,40,water,3,MIXED,30
+2-1-4,,2-1-4,rice vinegar + cooking wine + soy sauce,20,10,40,30,water,3,MIXED,30
+2-1-5,,2-1-5,rice vinegar + cooking wine + soy sauce,20,10,50,20,water,3,MIXED,30
+2-1-6,,2-1-6,rice vinegar + cooking wine + soy sauce,20,10,60,10,water,3,MIXED,30
+2-1-7,,2-1-7,rice vinegar + cooking wine + soy sauce,20,10,70,0,,3,MIXED,30
+2-2-0,,2-2-0,rice vinegar + cooking wine,20,20,0,60,water,2,MIXED,30
+2-2-1,,2-2-1,rice vinegar + cooking wine + soy sauce,20,20,10,50,water,3,MIXED,30
+2-2-2,,2-2-2,rice vinegar + cooking wine + soy sauce,20,20,20,40,water,3,MIXED,30
+2-2-3,,2-2-3,rice vinegar + cooking wine + soy sauce,20,20,30,30,water,3,MIXED,30
+2-2-4,,2-2-4,rice vinegar + cooking wine + soy sauce,20,20,40,20,water,3,MIXED,30
+2-2-5,,2-2-5,rice vinegar + cooking wine + soy sauce,20,20,50,10,water,3,MIXED,30
+2-2-6,,2-2-6,rice vinegar + cooking wine + soy sauce,20,20,60,0,,3,MIXED,30
+2-3-0,,2-3-0,rice vinegar + cooking wine,20,30,0,50,water,2,MIXED,30
+2-3-1,,2-3-1,rice vinegar + cooking wine + soy sauce,20,30,10,40,water,3,MIXED,30
+2-3-2,,2-3-2,rice vinegar + cooking wine + soy sauce,20,30,20,30,water,3,MIXED,30
+2-3-3,,2-3-3,rice vinegar + cooking wine + soy sauce,20,30,30,20,water,3,MIXED,30
+2-3-4,,2-3-4,rice vinegar + cooking wine + soy sauce,20,30,40,10,water,3,MIXED,30
+2-3-5,,2-3-5,rice vinegar + cooking wine + soy sauce,20,30,50,0,,3,MIXED,30
+2-4-0,,2-4-0,rice vinegar + cooking wine,20,40,0,40,water,2,MIXED,30
+2-4-1,,2-4-1,rice vinegar + cooking wine + soy sauce,20,40,10,30,water,3,MIXED,30
+2-4-2,,2-4-2,rice vinegar + cooking wine + soy sauce,20,40,20,20,water,3,MIXED,30
+2-4-3,,2-4-3,rice vinegar + cooking wine + soy sauce,20,40,30,10,water,3,MIXED,30
+2-4-4,,2-4-4,rice vinegar + cooking wine + soy sauce,20,40,40,0,,3,MIXED,30
+2-5-0,,2-5-0,rice vinegar + cooking wine,20,50,0,30,water,2,MIXED,30
+2-5-1,,2-5-1,rice vinegar + cooking wine + soy sauce,20,50,10,20,water,3,MIXED,30
+2-5-2,,2-5-2,rice vinegar + cooking wine + soy sauce,20,50,20,10,water,3,MIXED,30
+2-5-3,,2-5-3,rice vinegar + cooking wine + soy sauce,20,50,30,0,,3,MIXED,30
+2-6-0,,2-6-0,rice vinegar + cooking wine,20,60,0,20,water,2,MIXED,30
+2-6-1,,2-6-1,rice vinegar + cooking wine + soy sauce,20,60,10,10,water,3,MIXED,30
+2-6-2,,2-6-2,rice vinegar + cooking wine + soy sauce,20,60,20,0,,3,MIXED,30
+2-7-0,,2-7-0,rice vinegar + cooking wine,20,70,0,10,water,2,MIXED,30
+2-7-1,,2-7-1,rice vinegar + cooking wine + soy sauce,20,70,10,0,,3,MIXED,30
+2-8-0,,2-8-0,rice vinegar + cooking wine,20,80,0,0,,2,MIXED,30
+3-0-0,,,rice vinegar,30,0,0,70,water,1,SINGLE,50
+3-0-1,,3-0-1,rice vinegar + soy sauce,30,0,10,60,water,2,MIXED,30
+3-0-2,,3-0-2,rice vinegar + soy sauce,30,0,20,50,water,2,MIXED,30
+3-0-3,,3-0-3,rice vinegar + soy sauce,30,0,30,40,water,2,MIXED,30
+3-0-4,,3-0-4,rice vinegar + soy sauce,30,0,40,30,water,2,MIXED,30
+3-0-5,,3-0-5,rice vinegar + soy sauce,30,0,50,20,water,2,MIXED,30
+3-0-6,,3-0-6,rice vinegar + soy sauce,30,0,60,10,water,2,MIXED,30
+3-0-7,,3-0-7,rice vinegar + soy sauce,30,0,70,0,,2,MIXED,30
+3-1-0,,3-1-0,rice vinegar + cooking wine,30,10,0,60,water,2,MIXED,30
+3-1-1,,3-1-1,rice vinegar + cooking wine + soy sauce,30,10,10,50,water,3,MIXED,30
+3-1-2,,3-1-2,rice vinegar + cooking wine + soy sauce,30,10,20,40,water,3,MIXED,30
+3-1-3,,3-1-3,rice vinegar + cooking wine + soy sauce,30,10,30,30,water,3,MIXED,30
+3-1-4,,3-1-4,rice vinegar + cooking wine + soy sauce,30,10,40,20,water,3,MIXED,30
+3-1-5,,3-1-5,rice vinegar + cooking wine + soy sauce,30,10,50,10,water,3,MIXED,30
+3-1-6,,3-1-6,rice vinegar + cooking wine + soy sauce,30,10,60,0,,3,MIXED,30
+3-2-0,,3-2-0,rice vinegar + cooking wine,30,20,0,50,water,2,MIXED,30
+3-2-1,,3-2-1,rice vinegar + cooking wine + soy sauce,30,20,10,40,water,3,MIXED,30
+3-2-2,,3-2-2,rice vinegar + cooking wine + soy sauce,30,20,20,30,water,3,MIXED,30
+3-2-3,,3-2-3,rice vinegar + cooking wine + soy sauce,30,20,30,20,water,3,MIXED,30
+3-2-4,,3-2-4,rice vinegar + cooking wine + soy sauce,30,20,40,10,water,3,MIXED,30
+3-2-5,,3-2-5,rice vinegar + cooking wine + soy sauce,30,20,50,0,,3,MIXED,30
+3-3-0,,3-3-0,rice vinegar + cooking wine,30,30,0,40,water,2,MIXED,30
+3-3-1,,3-3-1,rice vinegar + cooking wine + soy sauce,30,30,10,30,water,3,MIXED,30
+3-3-2,,3-3-2,rice vinegar + cooking wine + soy sauce,30,30,20,20,water,3,MIXED,30
+3-3-3,,3-3-3,rice vinegar + cooking wine + soy sauce,30,30,30,10,water,3,MIXED,30
+3-3-4,,3-3-4,rice vinegar + cooking wine + soy sauce,30,30,40,0,,3,MIXED,30
+3-4-0,,3-4-0,rice vinegar + cooking wine,30,40,0,30,water,2,MIXED,30
+3-4-1,,3-4-1,rice vinegar + cooking wine + soy sauce,30,40,10,20,water,3,MIXED,30
+3-4-2,,3-4-2,rice vinegar + cooking wine + soy sauce,30,40,20,10,water,3,MIXED,30
+3-4-3,,3-4-3,rice vinegar + cooking wine + soy sauce,30,40,30,0,,3,MIXED,30
+3-5-0,,3-5-0,rice vinegar + cooking wine,30,50,0,20,water,2,MIXED,30
+3-5-1,,3-5-1,rice vinegar + cooking wine + soy sauce,30,50,10,10,water,3,MIXED,30
+3-5-2,,3-5-2,rice vinegar + cooking wine + soy sauce,30,50,20,0,,3,MIXED,30
+3-6-0,,3-6-0,rice vinegar + cooking wine,30,60,0,10,water,2,MIXED,30
+3-6-1,,3-6-1,rice vinegar + cooking wine + soy sauce,30,60,10,0,,3,MIXED,30
+3-7-0,,3-7-0,rice vinegar + cooking wine,30,70,0,0,,2,MIXED,30
+4-0-0,,,rice vinegar,40,0,0,60,water,1,SINGLE,50
+4-0-1,,4-0-1,rice vinegar + soy sauce,40,0,10,50,water,2,MIXED,30
+4-0-2,,4-0-2,rice vinegar + soy sauce,40,0,20,40,water,2,MIXED,30
+4-0-3,,4-0-3,rice vinegar + soy sauce,40,0,30,30,water,2,MIXED,30
+4-0-4,,4-0-4,rice vinegar + soy sauce,40,0,40,20,water,2,MIXED,30
+4-0-5,,4-0-5,rice vinegar + soy sauce,40,0,50,10,water,2,MIXED,30
+4-0-6,,4-0-6,rice vinegar + soy sauce,40,0,60,0,,2,MIXED,30
+4-1-0,,4-1-0,rice vinegar + cooking wine,40,10,0,50,water,2,MIXED,30
+4-1-1,,4-1-1,rice vinegar + cooking wine + soy sauce,40,10,10,40,water,3,MIXED,30
+4-1-2,,4-1-2,rice vinegar + cooking wine + soy sauce,40,10,20,30,water,3,MIXED,30
+4-1-3,,4-1-3,rice vinegar + cooking wine + soy sauce,40,10,30,20,water,3,MIXED,30
+4-1-4,,4-1-4,rice vinegar + cooking wine + soy sauce,40,10,40,10,water,3,MIXED,30
+4-1-5,,4-1-5,rice vinegar + cooking wine + soy sauce,40,10,50,0,,3,MIXED,30
+4-2-0,,4-2-0,rice vinegar + cooking wine,40,20,0,40,water,2,MIXED,30
+4-2-1,,4-2-1,rice vinegar + cooking wine + soy sauce,40,20,10,30,water,3,MIXED,30
+4-2-2,,4-2-2,rice vinegar + cooking wine + soy sauce,40,20,20,20,water,3,MIXED,30
+4-2-3,,4-2-3,rice vinegar + cooking wine + soy sauce,40,20,30,10,water,3,MIXED,30
+4-2-4,,4-2-4,rice vinegar + cooking wine + soy sauce,40,20,40,0,,3,MIXED,30
+4-3-0,,4-3-0,rice vinegar + cooking wine,40,30,0,30,water,2,MIXED,30
+4-3-1,,4-3-1,rice vinegar + cooking wine + soy sauce,40,30,10,20,water,3,MIXED,30
+4-3-2,,4-3-2,rice vinegar + cooking wine + soy sauce,40,30,20,10,water,3,MIXED,30
+4-3-3,,4-3-3,rice vinegar + cooking wine + soy sauce,40,30,30,0,,3,MIXED,30
+4-4-0,,4-4-0,rice vinegar + cooking wine,40,40,0,20,water,2,MIXED,30
+4-4-1,,4-4-1,rice vinegar + cooking wine + soy sauce,40,40,10,10,water,3,MIXED,30
+4-4-2,,4-4-2,rice vinegar + cooking wine + soy sauce,40,40,20,0,,3,MIXED,30
+4-5-0,,4-5-0,rice vinegar + cooking wine,40,50,0,10,water,2,MIXED,30
+4-5-1,,4-5-1,rice vinegar + cooking wine + soy sauce,40,50,10,0,,3,MIXED,30
+4-6-0,,4-6-0,rice vinegar + cooking wine,40,60,0,0,,2,MIXED,30
+5-0-0,,,rice vinegar,50,0,0,50,water,1,SINGLE,50
+5-0-1,,5-0-1,rice vinegar + soy sauce,50,0,10,40,water,2,MIXED,30
+5-0-2,,5-0-2,rice vinegar + soy sauce,50,0,20,30,water,2,MIXED,30
+5-0-3,,5-0-3,rice vinegar + soy sauce,50,0,30,20,water,2,MIXED,30
+5-0-4,,5-0-4,rice vinegar + soy sauce,50,0,40,10,water,2,MIXED,30
+5-0-5,,5-0-5,rice vinegar + soy sauce,50,0,50,0,,2,MIXED,30
+5-1-0,,5-1-0,rice vinegar + cooking wine,50,10,0,40,water,2,MIXED,30
+5-1-1,,5-1-1,rice vinegar + cooking wine + soy sauce,50,10,10,30,water,3,MIXED,30
+5-1-2,,5-1-2,rice vinegar + cooking wine + soy sauce,50,10,20,20,water,3,MIXED,30
+5-1-3,,5-1-3,rice vinegar + cooking wine + soy sauce,50,10,30,10,water,3,MIXED,30
+5-1-4,,5-1-4,rice vinegar + cooking wine + soy sauce,50,10,40,0,,3,MIXED,30
+5-2-0,,5-2-0,rice vinegar + cooking wine,50,20,0,30,water,2,MIXED,30
+5-2-1,,5-2-1,rice vinegar + cooking wine + soy sauce,50,20,10,20,water,3,MIXED,30
+5-2-2,,5-2-2,rice vinegar + cooking wine + soy sauce,50,20,20,10,water,3,MIXED,30
+5-2-3,,5-2-3,rice vinegar + cooking wine + soy sauce,50,20,30,0,,3,MIXED,30
+5-3-0,,5-3-0,rice vinegar + cooking wine,50,30,0,20,water,2,MIXED,30
+5-3-1,,5-3-1,rice vinegar + cooking wine + soy sauce,50,30,10,10,water,3,MIXED,30
+5-3-2,,5-3-2,rice vinegar + cooking wine + soy sauce,50,30,20,0,,3,MIXED,30
+5-4-0,,5-4-0,rice vinegar + cooking wine,50,40,0,10,water,2,MIXED,30
+5-4-1,,5-4-1,rice vinegar + cooking wine + soy sauce,50,40,10,0,,3,MIXED,30
+5-5-0,,5-5-0,rice vinegar + cooking wine,50,50,0,0,,2,MIXED,30
+6-0-0,,,rice vinegar,60,0,0,40,water,1,SINGLE,50
+6-0-1,,6-0-1,rice vinegar + soy sauce,60,0,10,30,water,2,MIXED,30
+6-0-2,,6-0-2,rice vinegar + soy sauce,60,0,20,20,water,2,MIXED,30
+6-0-3,,6-0-3,rice vinegar + soy sauce,60,0,30,10,water,2,MIXED,30
+6-0-4,,6-0-4,rice vinegar + soy sauce,60,0,40,0,,2,MIXED,30
+6-1-0,,6-1-0,rice vinegar + cooking wine,60,10,0,30,water,2,MIXED,30
+6-1-1,,6-1-1,rice vinegar + cooking wine + soy sauce,60,10,10,20,water,3,MIXED,30
+6-1-2,,6-1-2,rice vinegar + cooking wine + soy sauce,60,10,20,10,water,3,MIXED,30
+6-1-3,,6-1-3,rice vinegar + cooking wine + soy sauce,60,10,30,0,,3,MIXED,30
+6-2-0,,6-2-0,rice vinegar + cooking wine,60,20,0,20,water,2,MIXED,30
+6-2-1,,6-2-1,rice vinegar + cooking wine + soy sauce,60,20,10,10,water,3,MIXED,30
+6-2-2,,6-2-2,rice vinegar + cooking wine + soy sauce,60,20,20,0,,3,MIXED,30
+6-3-0,,6-3-0,rice vinegar + cooking wine,60,30,0,10,water,2,MIXED,30
+6-3-1,,6-3-1,rice vinegar + cooking wine + soy sauce,60,30,10,0,,3,MIXED,30
+6-4-0,,6-4-0,rice vinegar + cooking wine,60,40,0,0,,2,MIXED,30
+7-0-0,,,rice vinegar,70,0,0,30,water,1,SINGLE,50
+7-0-1,,7-0-1,rice vinegar + soy sauce,70,0,10,20,water,2,MIXED,30
+7-0-2,,7-0-2,rice vinegar + soy sauce,70,0,20,10,water,2,MIXED,30
+7-0-3,,7-0-3,rice vinegar + soy sauce,70,0,30,0,,2,MIXED,30
+7-1-0,,7-1-0,rice vinegar + cooking wine,70,10,0,20,water,2,MIXED,30
+7-1-1,,7-1-1,rice vinegar + cooking wine + soy sauce,70,10,10,10,water,3,MIXED,30
+7-1-2,,7-1-2,rice vinegar + cooking wine + soy sauce,70,10,20,0,,3,MIXED,30
+7-2-0,,7-2-0,rice vinegar + cooking wine,70,20,0,10,water,2,MIXED,30
+7-2-1,,7-2-1,rice vinegar + cooking wine + soy sauce,70,20,10,0,,3,MIXED,30
+7-3-0,,7-3-0,rice vinegar + cooking wine,70,30,0,0,,2,MIXED,30
+8-0-0,,,rice vinegar,80,0,0,20,water,1,SINGLE,50
+8-0-1,,8-0-1,rice vinegar + soy sauce,80,0,10,10,water,2,MIXED,30
+8-0-2,,8-0-2,rice vinegar + soy sauce,80,0,20,0,,2,MIXED,30
+8-1-0,,8-1-0,rice vinegar + cooking wine,80,10,0,10,water,2,MIXED,30
+8-1-1,,8-1-1,rice vinegar + cooking wine + soy sauce,80,10,10,0,,3,MIXED,30
+8-2-0,,8-2-0,rice vinegar + cooking wine,80,20,0,0,,2,MIXED,30
+9-0-0,,,rice vinegar,90,0,0,10,water,1,SINGLE,50
+9-0-1,,9-0-1,rice vinegar + soy sauce,90,0,10,0,,2,MIXED,30
+9-1-0,,9-1-0,rice vinegar + cooking wine,90,10,0,0,,2,MIXED,30
+10-0-0,,,rice vinegar,100,0,0,0,,1,SINGLE,50

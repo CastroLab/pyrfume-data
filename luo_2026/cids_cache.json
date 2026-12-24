@@ -1,0 +1,31 @@
+{
+ "cas_crosscheck": {
+  "water": {
+   "agrees": true,
+   "candidates": [
+    962
+   ],
+   "cas": "7732-18-5"
+  }
+ },
+ "lookups": {
+  "water": {
+   "candidates": [
+    962
+   ],
+   "cid": 962,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "962": {
+   "CID": 962,
+   "IUPACName": "oxidane",
+   "IsomericSMILES": "O",
+   "MolecularWeight": 18.02,
+   "name": "water"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
