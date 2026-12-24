@@ -1,0 +1,13 @@
+role_chebi_id,role_name,tier,included,parent_chebi_id,n_stimuli_has_role,n_stimuli_total,rationale,chebi_definition
+CHEBI:24850,insect attractant,insect_behavior,True,CHEBI:24432,27,36,'chemical that attracts insects'; sensory channel not specified by ChEBI,A chemical that attracts insects.
+CHEBI:26013,pheromone,odor,True,CHEBI:26645,72,93,definition: 'semiochemical used in olfactory communication',A semiochemical used in olfactory communication between organisms of the same species eliciting a change in sexual or social behaviour.
+CHEBI:26645,semiochemical,semiochemical,True,CHEBI:33280,8,304,chemical messenger between organisms; sensory channel not specified by ChEBI,A molecular messenger released by an organism that affects the behaviour within or between species.
+CHEBI:35617,flavouring agent,odor,True,CHEBI:64047,180,213,definition: 'used to added improve the taste or odour of a food',A food additive that is used to added improve the taste or odour of a food.
+CHEBI:48318,fragrance,odor,True,CHEBI:33232,101,115,definition: 'imparting an agreeable or attractive smell',"A substance, extract, or preparation for diffusing or imparting an agreeable or attractive smell."
+CHEBI:50505,sweetening agent,taste,False,CHEBI:35617,0,0,EXCLUDED: gustatory role (sweetness) with no odour link in its definition; not propagated to flavouring agent,"Substance that sweeten food, beverages, medications, etc."
+CHEBI:62873,odorant receptor agonist,odor,True,CHEBI:48705,2,3,definition: 'binds to and activates an odorant receptor',An agonist that selectively binds to and activates an odorant receptor.
+CHEBI:71692,insect repellent,insect_behavior,True,CHEBI:24852,17,17,insecticide 'that acts as a repellent'; sensory channel not specified by ChEBI,An insecticide that acts as a repellent to insects.
+CHEBI:72575,alarm pheromone,odor,True,CHEBI:26013,8,8,is_a pheromone (olfactory communication),A pheromone which is released by an organism when damaged by a predator which warns other individuals that there is a danger.
+CHEBI:76531,odorant receptor antagonist,odor,True,CHEBI:48706,1,1,definition: 'antagonist at the odorant receptor',An antagonist at the odorant receptor.
+CHEBI:83074,kairomone,semiochemical,True,CHEBI:26645,44,48,inter-species semiochemical; sensory channel not specified by ChEBI,A semiochemical used for inter-species chemical communication in a way that benefits an individual of another species that receives the chemical signal.
+CHEBI:747343,plastic odor agent,odor,True,CHEBI:747326,1,1,definition: 'plastic additive that reduces odor',a plastic additive that reduces odor
