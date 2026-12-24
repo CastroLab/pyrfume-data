@@ -1,0 +1,1070 @@
+{
+ "archive": "delmarmol_2021",
+ "tools": {
+  "main.py extraction": "pdftotext version 24.02.0",
+  "qc re-extraction": "pdfplumber 0.11.10"
+ },
+ "n_checks": 33,
+ "n_failed": 0,
+ "checks": [
+  {
+   "check": "n_stimuli == 54 (Supp. Tables 1/6; 'panel of 54 small molecule ligands', Fig. 1b legend)",
+   "pass": true,
+   "archive": 54,
+   "paper": 54
+  },
+  {
+   "check": "rows per source table equal printed table lengths",
+   "pass": true,
+   "archive": {
+    "S1": 54,
+    "S6": 54,
+    "S5a": 40,
+    "S5b": 40,
+    "S2": 25,
+    "S11a": 17,
+    "S11b": 17,
+    "S10a": 13,
+    "S10b": 13,
+    "S3": 6,
+    "S4": 6
+   },
+   "paper": {
+    "S1": 54,
+    "S2": 25,
+    "S3": 6,
+    "S4": 6,
+    "S5a": 40,
+    "S5b": 40,
+    "S6": 54,
+    "S10a": 13,
+    "S10b": 13,
+    "S11a": 17,
+    "S11b": 17
+   }
+  },
+  {
+   "check": "total measurement rows == 285",
+   "pass": true,
+   "archive": 285,
+   "paper": 285
+  },
+  {
+   "check": "MhOR5 mutants == 24 (Supp. Table 2)",
+   "pass": true,
+   "archive": 24,
+   "paper": 24
+  },
+  {
+   "check": "MhOR1 mutants == 13 (12 in Supp. Table 10 + M231I in Supp. Table 11)",
+   "pass": true,
+   "archive": 13,
+   "paper": 13
+  },
+  {
+   "check": "subjects == 44 (MhOR5+24, MhOR1+13, 5 Orco/AgOR28 constructs of Supp. Table 3)",
+   "pass": true,
+   "archive": 44,
+   "paper": 44
+  },
+  {
+   "check": "every archive row (all values + N) matches a PDF row (pdfplumber re-extraction)",
+   "pass": true,
+   "n_archive_rows": 285,
+   "unmatched": []
+  },
+  {
+   "check": "every PDF table row is in the archive",
+   "pass": true,
+   "n_pdf_rows": 285,
+   "unmatched": []
+  },
+  {
+   "check": "row label in PDF (pdfplumber) matches archive stimulus / subject for every row",
+   "pass": true,
+   "mismatches": []
+  },
+  {
+   "check": "spot value S1 MhOR5 x eugenol",
+   "pass": true,
+   "paper": {
+    "activity_index": 5.701,
+    "log10_ec50_M": -5.702,
+    "max_dF_F_norm": 1.0,
+    "n_biological_replicates": 122
+   },
+   "archive": {
+    "activity_index": 5.701,
+    "log10_ec50_M": -5.702,
+    "max_dF_F_norm": 1.0,
+    "n_biological_replicates": 122
+   }
+  },
+  {
+   "check": "spot value S1 MhOR5 x denatonium benzoate",
+   "pass": true,
+   "paper": {
+    "activity_index": -0.035,
+    "log10_ec50_M": -3.963,
+    "log10_value_is_ic50": true,
+    "max_dF_F_norm": -0.009
+   },
+   "archive": {
+    "activity_index": -0.035,
+    "log10_ec50_M": -3.963,
+    "log10_value_is_ic50": true,
+    "max_dF_F_norm": -0.009
+   }
+  },
+  {
+   "check": "spot value S1 MhOR5 x VUAA1",
+   "pass": true,
+   "paper": {
+    "log10_ec50_M": -4.814,
+    "log10_value_is_ic50": true,
+    "n_biological_replicates": 7
+   },
+   "archive": {
+    "log10_ec50_M": -4.814,
+    "log10_value_is_ic50": true,
+    "n_biological_replicates": 7
+   }
+  },
+  {
+   "check": "spot value S2 MhOR5_Y91A x eugenol",
+   "pass": true,
+   "paper": {
+    "baseline_norm": 1.275,
+    "activity_index": 9.811,
+    "log10_ec50_M": -4.589,
+    "max_dF_F_norm": 2.133,
+    "n_biological_replicates": 6
+   },
+   "archive": {
+    "baseline_norm": 1.275,
+    "activity_index": 9.811,
+    "log10_ec50_M": -4.589,
+    "max_dF_F_norm": 2.133,
+    "n_biological_replicates": 6
+   }
+  },
+  {
+   "check": "spot value S3 AbOrco_Q472A+AgOR28 x acetophenone",
+   "pass": true,
+   "paper": {
+    "activity_index": 4.29,
+    "activity_index_sem": 0.652,
+    "log10_ec50_M": -3.989,
+    "max_dF_F_norm": 1.068,
+    "n_biological_replicates": 7
+   },
+   "archive": {
+    "activity_index": 4.29,
+    "activity_index_sem": 0.652,
+    "log10_ec50_M": -3.989,
+    "max_dF_F_norm": 1.068,
+    "n_biological_replicates": 7
+   }
+  },
+  {
+   "check": "spot value S4 MhOR5_M209A x DEET",
+   "pass": true,
+   "paper": {
+    "baseline_norm": 3.965,
+    "activity_index": 0.895,
+    "log10_ec50_M": -5.243,
+    "max_dF_F_norm": 0.173,
+    "n_biological_replicates": 9
+   },
+   "archive": {
+    "baseline_norm": 3.965,
+    "activity_index": 0.895,
+    "log10_ec50_M": -5.243,
+    "max_dF_F_norm": 0.173,
+    "n_biological_replicates": 9
+   }
+  },
+  {
+   "check": "spot value S5a MhOR5_M209V x octanoic acid",
+   "pass": true,
+   "paper": {
+    "activity_index": 0.07,
+    "max_dF_F_norm": -0.035
+   },
+   "archive": {
+    "activity_index": 0.07,
+    "max_dF_F_norm": -0.035
+   }
+  },
+  {
+   "check": "spot value S5b MhOR5_I213M x (±)-geosmin",
+   "pass": true,
+   "paper": {
+    "activity_index": 4.259,
+    "log10_ec50_M": -5.202,
+    "max_dF_F_norm": 0.816
+   },
+   "archive": {
+    "activity_index": 4.259,
+    "log10_ec50_M": -5.202,
+    "max_dF_F_norm": 0.816
+   }
+  },
+  {
+   "check": "spot value S6 MhOR1 x 1-octanol",
+   "pass": true,
+   "paper": {
+    "activity_index": 8.261,
+    "log10_ec50_M": -4.01,
+    "max_dF_F_norm": 2.057,
+    "n_biological_replicates": 7
+   },
+   "archive": {
+    "activity_index": 8.261,
+    "log10_ec50_M": -4.01,
+    "max_dF_F_norm": 2.057,
+    "n_biological_replicates": 7
+   }
+  },
+  {
+   "check": "spot value S6 MhOR1 x VUAA1",
+   "pass": true,
+   "paper": {
+    "activity_index": 0.196,
+    "max_dF_F_norm": 0.019,
+    "max_dF_F_norm_sem": 0.098
+   },
+   "archive": {
+    "activity_index": 0.196,
+    "max_dF_F_norm": 0.019,
+    "max_dF_F_norm_sem": 0.098
+   }
+  },
+  {
+   "check": "spot value S10a MhOR1_G169A x eugenol",
+   "pass": true,
+   "paper": {
+    "activity_index": -0.123,
+    "max_dF_F_norm": -0.062
+   },
+   "archive": {
+    "activity_index": -0.123,
+    "max_dF_F_norm": -0.062
+   }
+  },
+  {
+   "check": "spot value S10b MhOR1_G169A x 1-octanol",
+   "pass": true,
+   "paper": {
+    "activity_index": 2.019,
+    "log10_ec50_M": -5.403,
+    "n_biological_replicates": 3
+   },
+   "archive": {
+    "activity_index": 2.019,
+    "log10_ec50_M": -5.403,
+    "n_biological_replicates": 3
+   }
+  },
+  {
+   "check": "spot value S11b MhOR1_M231I x methyl benzoate",
+   "pass": true,
+   "paper": {
+    "activity_index": 7.111,
+    "activity_index_sem": 0.626,
+    "log10_ec50_M": -2.0
+   },
+   "archive": {
+    "activity_index": 7.111,
+    "activity_index_sem": 0.626,
+    "log10_ec50_M": -2.0
+   }
+  },
+  {
+   "check": "spot value S11a MhOR1 x eugenol",
+   "pass": true,
+   "paper": {
+    "activity_index": 4.058,
+    "log10_ec50_M": -4.087,
+    "n_biological_replicates": 15
+   },
+   "archive": {
+    "activity_index": 4.058,
+    "log10_ec50_M": -4.087,
+    "n_biological_replicates": 15
+   }
+  },
+  {
+   "check": "log10 EC50 within [-6, -2] M (highest tested 5e-4 M; -2 assigned when unfittable)",
+   "pass": true,
+   "min": -5.779,
+   "max": -2.0
+  },
+  {
+   "check": "all SEMs >= 0",
+   "pass": true
+  },
+  {
+   "check": "N >= 3",
+   "pass": true,
+   "min": 3
+  },
+  {
+   "check": "IC50-flagged values are exactly the two inhibitors of Supp. Table 1 (asterisks)",
+   "pass": true,
+   "n": 2
+  },
+  {
+   "check": "assigned -2 log EC50 rows counted",
+   "pass": true,
+   "n": 156
+  },
+  {
+   "check": "activity index vs -log(EC50)*max dF/F: rows deviating > 0.1 (source values, reported only)",
+   "pass": true,
+   "n_rows_checked": 251,
+   "n_deviating": 7,
+   "deviating": [
+    {
+     "source_table": "S2",
+     "Subject": "MhOR5_M209L",
+     "Stimulus": 30,
+     "activity_index": 9.586,
+     "log10_ec50_M": -5.0,
+     "max_dF_F_norm": 1.939,
+     "predicted": 9.695
+    },
+    {
+     "source_table": "S5a",
+     "Subject": "MhOR5_M209V",
+     "Stimulus": 47,
+     "activity_index": 0.07,
+     "log10_ec50_M": -2.0,
+     "max_dF_F_norm": -0.035,
+     "predicted": -0.07
+    },
+    {
+     "source_table": "S5b",
+     "Subject": "MhOR5_I213M",
+     "Stimulus": 20,
+     "activity_index": 1.347,
+     "log10_ec50_M": -3.926,
+     "max_dF_F_norm": 0.946,
+     "predicted": 3.714
+    },
+    {
+     "source_table": "S5b",
+     "Subject": "MhOR5_I213M",
+     "Stimulus": 11,
+     "activity_index": 1.439,
+     "log10_ec50_M": -2.0,
+     "max_dF_F_norm": 0.632,
+     "predicted": 1.264
+    },
+    {
+     "source_table": "S5b",
+     "Subject": "MhOR5_I213M",
+     "Stimulus": 3,
+     "activity_index": 1.588,
+     "log10_ec50_M": -2.0,
+     "max_dF_F_norm": 0.631,
+     "predicted": 1.262
+    },
+    {
+     "source_table": "S5b",
+     "Subject": "MhOR5_I213M",
+     "Stimulus": 36,
+     "activity_index": 1.656,
+     "log10_ec50_M": -2.0,
+     "max_dF_F_norm": 0.694,
+     "predicted": 1.388
+    },
+    {
+     "source_table": "S6",
+     "Subject": "MhOR1",
+     "Stimulus": 54,
+     "activity_index": 0.196,
+     "log10_ec50_M": -2.0,
+     "max_dF_F_norm": 0.019,
+     "predicted": 0.038
+    }
+   ]
+  },
+  {
+   "check": "subject x stimulus pairs printed in more than one table (kept, one row per table)",
+   "pass": true,
+   "n_pairs": 23,
+   "pairs": [
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 2,
+     "tables": [
+      "S6",
+      "S10b",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 5,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 6,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 10,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 12,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 13,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 16,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 19,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 25,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 30,
+     "tables": [
+      "S6",
+      "S10a",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 31,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 35,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 39,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 41,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 42,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 48,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR1",
+     "Stimulus": 51,
+     "tables": [
+      "S6",
+      "S11a"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR5",
+     "Stimulus": 25,
+     "tables": [
+      "S1",
+      "S4"
+     ],
+     "identical_values": true
+    },
+    {
+     "Subject": "MhOR5",
+     "Stimulus": 30,
+     "tables": [
+      "S1",
+      "S2"
+     ],
+     "identical_values": true
+    },
+    {
+     "Subject": "MhOR5_I213M",
+     "Stimulus": 25,
+     "tables": [
+      "S4",
+      "S5b"
+     ],
+     "identical_values": false
+    },
+    {
+     "Subject": "MhOR5_I213M",
+     "Stimulus": 30,
+     "tables": [
+      "S2",
+      "S5b"
+     ],
+     "identical_values": true
+    },
+    {
+     "Subject": "MhOR5_M209V",
+     "Stimulus": 25,
+     "tables": [
+      "S4",
+      "S5a"
+     ],
+     "identical_values": true
+    },
+    {
+     "Subject": "MhOR5_M209V",
+     "Stimulus": 30,
+     "tables": [
+      "S2",
+      "S5a"
+     ],
+     "identical_values": true
+    }
+   ]
+  },
+  {
+   "check": "52 of 54 stimuli resolved via CAS; the 2 unresolved are the documented stereo conflicts",
+   "pass": true,
+   "unresolved": [
+    {
+     "Stimulus": 3,
+     "name": "(R)-1-octen-3-ol",
+     "CAS": "3391-86-4",
+     "identifier_note": "unresolved: printed name is the (R)-enantiomer (name lookup -> CID 6992244, (3R)-oct-1-en-3-ol) but printed CAS 3391-86-4 is racemic 1-octen-3-ol (CID 18827)"
+    },
+    {
+     "Stimulus": 31,
+     "name": "(±)-geosmin",
+     "CAS": "16423-19-1",
+     "identifier_note": "unresolved: printed name is racemic but PubChem attaches printed CAS 16423-19-1 to the single enantiomer (+)-geosmin (CID 15559490); natural (-)-geosmin is CID 29746"
+    }
+   ]
+  },
+  {
+   "check": "molecules.csv CIDs == stimuli CIDs",
+   "pass": true
+  },
+  {
+   "check": "CID table (source name, CAS, CID, PubChem name, SMILES) for manual review",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 1,
+     "name": "1-hexanol",
+     "CAS": "111-27-3",
+     "CID": 8103.0,
+     "name_pubchem": "1-hexanol",
+     "IsomericSMILES": "CCCCCCO"
+    },
+    {
+     "Stimulus": 2,
+     "name": "1-octanol",
+     "CAS": "111-87-5",
+     "CID": 957.0,
+     "name_pubchem": "1-octanol",
+     "IsomericSMILES": "CCCCCCCCO"
+    },
+    {
+     "Stimulus": 3,
+     "name": "(R)-1-octen-3-ol",
+     "CAS": "3391-86-4",
+     "CID": NaN,
+     "name_pubchem": NaN,
+     "IsomericSMILES": NaN
+    },
+    {
+     "Stimulus": 4,
+     "name": "1-pentanol",
+     "CAS": "71-41-0",
+     "CID": 6276.0,
+     "name_pubchem": "1-pentanol",
+     "IsomericSMILES": "CCCCCO"
+    },
+    {
+     "Stimulus": 5,
+     "name": "2-acetylthiophene",
+     "CAS": "88-15-3",
+     "CID": 6920.0,
+     "name_pubchem": "2-acetylthiophene",
+     "IsomericSMILES": "CC(=O)C1=CC=CS1"
+    },
+    {
+     "Stimulus": 6,
+     "name": "2-ethylphenol",
+     "CAS": "90-00-6",
+     "CID": 6997.0,
+     "name_pubchem": "2-ethylphenol",
+     "IsomericSMILES": "CCC1=CC=CC=C1O"
+    },
+    {
+     "Stimulus": 7,
+     "name": "2-heptanone",
+     "CAS": "110-43-0",
+     "CID": 8051.0,
+     "name_pubchem": "2-heptanone",
+     "IsomericSMILES": "CCCCCC(=O)C"
+    },
+    {
+     "Stimulus": 8,
+     "name": "2-undecanone",
+     "CAS": "112-12-9",
+     "CID": 8163.0,
+     "name_pubchem": "2-undecanone",
+     "IsomericSMILES": "CCCCCCCCCC(=O)C"
+    },
+    {
+     "Stimulus": 9,
+     "name": "2,3-butanediol",
+     "CAS": "513-85-9",
+     "CID": 262.0,
+     "name_pubchem": "2,3-butanediol",
+     "IsomericSMILES": "CC(C(C)O)O"
+    },
+    {
+     "Stimulus": 10,
+     "name": "2,4,5-trimethylthiazole",
+     "CAS": "13623-11-5",
+     "CID": 61653.0,
+     "name_pubchem": "2,4,5-trimethylthiazole",
+     "IsomericSMILES": "CC1=C(SC(=N1)C)C"
+    },
+    {
+     "Stimulus": 11,
+     "name": "3-octanol",
+     "CAS": "589-98-0",
+     "CID": 11527.0,
+     "name_pubchem": "3-octanol",
+     "IsomericSMILES": "CCCCCC(CC)O"
+    },
+    {
+     "Stimulus": 12,
+     "name": "4-ethylphenol",
+     "CAS": "123-07-9",
+     "CID": 31242.0,
+     "name_pubchem": "4-ethylphenol",
+     "IsomericSMILES": "CCC1=CC=C(C=C1)O"
+    },
+    {
+     "Stimulus": 13,
+     "name": "4-methoxyphenylacetone",
+     "CAS": "122-84-9",
+     "CID": 31231.0,
+     "name_pubchem": "4-methoxyphenylacetone",
+     "IsomericSMILES": "CC(=O)CC1=CC=C(C=C1)OC"
+    },
+    {
+     "Stimulus": 14,
+     "name": "acetaldehyde diethyl acetal",
+     "CAS": "105-57-7",
+     "CID": 7765.0,
+     "name_pubchem": "acetal",
+     "IsomericSMILES": "CCOC(C)OCC"
+    },
+    {
+     "Stimulus": 15,
+     "name": "acetic acid",
+     "CAS": "64-19-7",
+     "CID": 176.0,
+     "name_pubchem": "acetic acid",
+     "IsomericSMILES": "CC(=O)O"
+    },
+    {
+     "Stimulus": 16,
+     "name": "acetophenone",
+     "CAS": "98-86-2",
+     "CID": 7410.0,
+     "name_pubchem": "acetophenone",
+     "IsomericSMILES": "CC(=O)C1=CC=CC=C1"
+    },
+    {
+     "Stimulus": 17,
+     "name": "alpha-pinene",
+     "CAS": "7785-70-8",
+     "CID": 82227.0,
+     "name_pubchem": "(+)-alpha-pinene",
+     "IsomericSMILES": "CC1=CC[C@@H]2C[C@H]1C2(C)C"
+    },
+    {
+     "Stimulus": 18,
+     "name": "L-(+)-arabinose",
+     "CAS": "5328-37-0",
+     "CID": 439195.0,
+     "name_pubchem": "l-arabinopyranose",
+     "IsomericSMILES": "C1[C@@H]([C@@H]([C@H](C(O1)O)O)O)O"
+    },
+    {
+     "Stimulus": 19,
+     "name": "benzaldehyde",
+     "CAS": "100-52-7",
+     "CID": 240.0,
+     "name_pubchem": "benzaldehyde",
+     "IsomericSMILES": "C1=CC=C(C=C1)C=O"
+    },
+    {
+     "Stimulus": 20,
+     "name": "butyl acetate",
+     "CAS": "123-86-4",
+     "CID": 31272.0,
+     "name_pubchem": "butyl acetate",
+     "IsomericSMILES": "CCCCOC(=O)C"
+    },
+    {
+     "Stimulus": 21,
+     "name": "butyric acid",
+     "CAS": "107-92-6",
+     "CID": 264.0,
+     "name_pubchem": "butyric acid",
+     "IsomericSMILES": "CCCC(=O)O"
+    },
+    {
+     "Stimulus": 22,
+     "name": "caffeine",
+     "CAS": "58-08-2",
+     "CID": 2519.0,
+     "name_pubchem": "caffeine",
+     "IsomericSMILES": "CN1C=NC2=C1C(=O)N(C(=O)N2C)C"
+    },
+    {
+     "Stimulus": 23,
+     "name": "citric acid",
+     "CAS": "77-92-9",
+     "CID": 311.0,
+     "name_pubchem": "citric acid",
+     "IsomericSMILES": "C(C(=O)O)C(CC(=O)O)(C(=O)O)O"
+    },
+    {
+     "Stimulus": 24,
+     "name": "decanal",
+     "CAS": "112-31-2",
+     "CID": 8175.0,
+     "name_pubchem": "decanal",
+     "IsomericSMILES": "CCCCCCCCCC=O"
+    },
+    {
+     "Stimulus": 25,
+     "name": "DEET",
+     "CAS": "134-62-3",
+     "CID": 4284.0,
+     "name_pubchem": "diethyltoluamide",
+     "IsomericSMILES": "CCN(CC)C(=O)C1=CC=CC(=C1)C"
+    },
+    {
+     "Stimulus": 26,
+     "name": "denatonium benzoate",
+     "CAS": "3734-33-6",
+     "CID": 19518.0,
+     "name_pubchem": "denatonium benzoate",
+     "IsomericSMILES": "CC[N+](CC)(CC1=CC=CC=C1)CC(=O)NC2=C(C=CC=C2C)C.C1=CC=C(C=C1)C(=O)[O-]"
+    },
+    {
+     "Stimulus": 27,
+     "name": "ethyl acetate",
+     "CAS": "141-78-6",
+     "CID": 8857.0,
+     "name_pubchem": "ethyl acetate",
+     "IsomericSMILES": "CCOC(=O)C"
+    },
+    {
+     "Stimulus": 28,
+     "name": "ethyl butyrate",
+     "CAS": "105-54-4",
+     "CID": 7762.0,
+     "name_pubchem": "ethyl butyrate",
+     "IsomericSMILES": "CCCC(=O)OCC"
+    },
+    {
+     "Stimulus": 29,
+     "name": "ethyl hexanoate",
+     "CAS": "123-66-0",
+     "CID": 31265.0,
+     "name_pubchem": "ethyl hexanoate",
+     "IsomericSMILES": "CCCCCC(=O)OCC"
+    },
+    {
+     "Stimulus": 30,
+     "name": "eugenol",
+     "CAS": "97-53-0",
+     "CID": 3314.0,
+     "name_pubchem": "eugenol",
+     "IsomericSMILES": "COC1=C(C=CC(=C1)CC=C)O"
+    },
+    {
+     "Stimulus": 31,
+     "name": "(±)-geosmin",
+     "CAS": "16423-19-1",
+     "CID": NaN,
+     "name_pubchem": NaN,
+     "IsomericSMILES": NaN
+    },
+    {
+     "Stimulus": 32,
+     "name": "D-(+)-glucose",
+     "CAS": "50-99-7",
+     "CID": 5793.0,
+     "name_pubchem": "d-glucopyranose",
+     "IsomericSMILES": "C([C@@H]1[C@H]([C@@H]([C@H](C(O1)O)O)O)O)O"
+    },
+    {
+     "Stimulus": 33,
+     "name": "heptanoic acid",
+     "CAS": "111-14-8",
+     "CID": 8094.0,
+     "name_pubchem": "heptanoic acid",
+     "IsomericSMILES": "CCCCCCC(=O)O"
+    },
+    {
+     "Stimulus": 34,
+     "name": "hexanal",
+     "CAS": "66-25-1",
+     "CID": 6184.0,
+     "name_pubchem": "hexanal",
+     "IsomericSMILES": "CCCCCC=O"
+    },
+    {
+     "Stimulus": 35,
+     "name": "indole",
+     "CAS": "120-72-9",
+     "CID": 798.0,
+     "name_pubchem": "indole",
+     "IsomericSMILES": "C1=CC=C2C(=C1)C=CN2"
+    },
+    {
+     "Stimulus": 36,
+     "name": "isobutyl acetate",
+     "CAS": "110-19-0",
+     "CID": 8038.0,
+     "name_pubchem": "isobutyl acetate",
+     "IsomericSMILES": "CC(C)COC(=O)C"
+    },
+    {
+     "Stimulus": 37,
+     "name": "isopropyl tiglate",
+     "CAS": "1733-25-1",
+     "CID": 5367745.0,
+     "name_pubchem": "isopropyl tiglate",
+     "IsomericSMILES": "C/C=C(\\C)/C(=O)OC(C)C"
+    },
+    {
+     "Stimulus": 38,
+     "name": "L-(+)-lactic acid",
+     "CAS": "79-33-4",
+     "CID": 107689.0,
+     "name_pubchem": "l-lactic acid",
+     "IsomericSMILES": "C[C@@H](C(=O)O)O"
+    },
+    {
+     "Stimulus": 39,
+     "name": "(R)-(+)-limonene",
+     "CAS": "5989-27-5",
+     "CID": 440917.0,
+     "name_pubchem": "d-limonene",
+     "IsomericSMILES": "CC1=CC[C@@H](CC1)C(=C)C"
+    },
+    {
+     "Stimulus": 40,
+     "name": "linalool",
+     "CAS": "78-70-6",
+     "CID": 6549.0,
+     "name_pubchem": "linalool",
+     "IsomericSMILES": "CC(=CCCC(C)(C=C)O)C"
+    },
+    {
+     "Stimulus": 41,
+     "name": "methyl benzoate",
+     "CAS": "93-58-3",
+     "CID": 7150.0,
+     "name_pubchem": "methyl benzoate",
+     "IsomericSMILES": "COC(=O)C1=CC=CC=C1"
+    },
+    {
+     "Stimulus": 42,
+     "name": "methyl hexanoate",
+     "CAS": "106-70-7",
+     "CID": 7824.0,
+     "name_pubchem": "methyl hexanoate",
+     "IsomericSMILES": "CCCCCC(=O)OC"
+    },
+    {
+     "Stimulus": 43,
+     "name": "methyl laurate",
+     "CAS": "111-82-0",
+     "CID": 8139.0,
+     "name_pubchem": "methyl laurate",
+     "IsomericSMILES": "CCCCCCCCCCCC(=O)OC"
+    },
+    {
+     "Stimulus": 44,
+     "name": "L-glutamic acid monosodium salt monohydrate (MSG)",
+     "CAS": "6106-04-3",
+     "CID": 87090819.0,
+     "name_pubchem": "sodium glutamate monohydrate",
+     "IsomericSMILES": "C(CC(=O)O)[C@@H](C(=O)O)N.O.[Na]"
+    },
+    {
+     "Stimulus": 45,
+     "name": "n-caproic acid",
+     "CAS": "142-62-1",
+     "CID": 8892.0,
+     "name_pubchem": "hexanoic acid",
+     "IsomericSMILES": "CCCCCC(=O)O"
+    },
+    {
+     "Stimulus": 46,
+     "name": "o-cresol",
+     "CAS": "95-48-7",
+     "CID": 335.0,
+     "name_pubchem": "o-cresol",
+     "IsomericSMILES": "CC1=CC=CC=C1O"
+    },
+    {
+     "Stimulus": 47,
+     "name": "octanoic acid",
+     "CAS": "124-07-2",
+     "CID": 379.0,
+     "name_pubchem": "octanoic acid",
+     "IsomericSMILES": "CCCCCCCC(=O)O"
+    },
+    {
+     "Stimulus": 48,
+     "name": "prenyl acetate",
+     "CAS": "1191-16-8",
+     "CID": 14489.0,
+     "name_pubchem": "prenyl acetate",
+     "IsomericSMILES": "CC(=CCOC(=O)C)C"
+    },
+    {
+     "Stimulus": 49,
+     "name": "propyl acetate",
+     "CAS": "109-60-4",
+     "CID": 7997.0,
+     "name_pubchem": "propyl acetate",
+     "IsomericSMILES": "CCCOC(=O)C"
+    },
+    {
+     "Stimulus": 50,
+     "name": "sucrose",
+     "CAS": "57-50-1",
+     "CID": 5988.0,
+     "name_pubchem": "sucrose",
+     "IsomericSMILES": "C([C@@H]1[C@H]([C@@H]([C@H]([C@H](O1)O[C@]2([C@H]([C@@H]([C@H](O2)CO)O)O)CO)O)O)O)O"
+    },
+    {
+     "Stimulus": 51,
+     "name": "sulcatone",
+     "CAS": "110-93-0",
+     "CID": 9862.0,
+     "name_pubchem": "6-methyl-5-hepten-2-one",
+     "IsomericSMILES": "CC(=CCCC(=O)C)C"
+    },
+    {
+     "Stimulus": 52,
+     "name": "thiazole",
+     "CAS": "288-47-1",
+     "CID": 9256.0,
+     "name_pubchem": "thiazole",
+     "IsomericSMILES": "C1=CSC=N1"
+    },
+    {
+     "Stimulus": 53,
+     "name": "trans-3-hexen-1-ol",
+     "CAS": "928-97-2",
+     "CID": 5284503.0,
+     "name_pubchem": "trans-3-hexen-1-ol",
+     "IsomericSMILES": "CC/C=C/CCO"
+    },
+    {
+     "Stimulus": 54,
+     "name": "VUAA1",
+     "CAS": "525582-84-7",
+     "CID": 1319135.0,
+     "name_pubchem": "vuaa1",
+     "IsomericSMILES": "CCC1=CC=C(C=C1)NC(=O)CSC2=NN=C(N2CC)C3=CN=CC=C3"
+    }
+   ]
+  }
+ ]
+}

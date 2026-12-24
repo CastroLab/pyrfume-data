@@ -1,0 +1,669 @@
+{
+ "archive": "shukla_2023",
+ "generated": "2026-12-23",
+ "checks": [
+  {
+   "check": "observation_count",
+   "pass": true,
+   "archive": 7852,
+   "source_nonempty_cells": 7852,
+   "exact": 4450,
+   "right_censored": 3402,
+   "note": "Every non-empty source cell is one row; none dropped or imputed."
+  },
+  {
+   "check": "stimulus_count",
+   "pass": true,
+   "archive": 621,
+   "source_rows": 621,
+   "paper": "abstract: '622 individual VOC targets'; Zenodo v1 has 621 rows (paper count is 1 higher; no further detail given)."
+  },
+  {
+   "check": "subject_count",
+   "pass": true,
+   "archive": 437,
+   "base_protein_names": 384,
+   "variants": 54,
+   "paper": "'382 unique OBPs from 91 insect species'; archive has 437 entries = 384 base names + point mutants/variants; species in data: 88"
+  },
+  {
+   "check": "source_studies",
+   "pass": true,
+   "archive_distinct_refs": 182,
+   "paper": "'Combining 181 functional studies' (abstract); '216 functional studies' (Methods)"
+  },
+  {
+   "check": "paper_fig4_value",
+   "pass": true,
+   "paper": "Fig. 4: ethyl butyrate (CAS 105-54-4) x AgosOBP3 binding affinity 30.20 (Ki, µM); AgosOBP3 accession AGP04977, UniProt M1KDI0, Classic OBP",
+   "archive": {
+    "stimulus": 44,
+    "ki_uM": 30.2,
+    "qualifier": "=",
+    "subject": [
+     "AGP04977",
+     "M1KDI0",
+     "Classic OBP"
+    ],
+    "stimulus_CAS": "105-54-4",
+    "CID": 7762
+   }
+  },
+  {
+   "check": "spot_physiology_vs_raw",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 13,
+     "Subject": "SfurCSP5",
+     "raw_cell": ">50",
+     "archive": "> 50.0",
+     "match": true
+    },
+    {
+     "Stimulus": 72,
+     "Subject": "AlinOBP1",
+     "raw_cell": "33.93",
+     "archive": "= 33.93",
+     "match": true
+    },
+    {
+     "Stimulus": 240,
+     "Subject": "MperOBP6",
+     "raw_cell": ">50",
+     "archive": "> 50.0",
+     "match": true
+    },
+    {
+     "Stimulus": 193,
+     "Subject": "LmigOBP1 S59A",
+     "raw_cell": "3.01",
+     "archive": "= 3.01",
+     "match": true
+    },
+    {
+     "Stimulus": 491,
+     "Subject": "CcapOBP83a-2",
+     "raw_cell": "3.20",
+     "archive": "= 3.2",
+     "match": true
+    },
+    {
+     "Stimulus": 13,
+     "Subject": "AlinOBP1",
+     "raw_cell": "41.38",
+     "archive": "= 41.38",
+     "match": true
+    },
+    {
+     "Stimulus": 277,
+     "Subject": "LstrOBP2",
+     "raw_cell": ">50",
+     "archive": "> 50.0",
+     "match": true
+    },
+    {
+     "Stimulus": 17,
+     "Subject": "AlinCSP2",
+     "raw_cell": ">50",
+     "archive": "> 50.0",
+     "match": true
+    }
+   ]
+  },
+  {
+   "check": "censored_formats",
+   "pass": true,
+   "distinct_raw_censored_strings": 22,
+   "examples": [
+    "'>4'",
+    "'>10'",
+    "'>12'",
+    "'>20'",
+    "'>24'",
+    "'>25'"
+   ],
+   "note": "'>50', '> 50' and '>\\xa050' all become ki_qualifier '>' with ki_uM 50.0"
+  },
+  {
+   "check": "value_range",
+   "pass": true,
+   "min_uM": 0.06,
+   "max_uM": 1000.0,
+   "median_exact_uM": 13.0,
+   "units": "all 437 OBP_info rows: assay '1-NPN', units 'Ki:(μM)'"
+  },
+  {
+   "check": "spot_stimuli_vs_raw",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 510,
+     "raw_CAS": "520-26-3",
+     "archive_CAS": "520-26-3",
+     "raw_name": "Hesperidin",
+     "archive_name": "Hesperidin",
+     "match": true
+    },
+    {
+     "Stimulus": 122,
+     "raw_CAS": "2497-18-9",
+     "archive_CAS": "2497-18-9",
+     "raw_name": "(E)-2-hexen-1-yl acetate / trans-2-hexenyl acetate",
+     "archive_name": "(E)-2-hexen-1-yl acetate / trans-2-hexenyl acetate",
+     "match": true
+    },
+    {
+     "Stimulus": 329,
+     "raw_CAS": "94134-32-4",
+     "archive_CAS": "94134-32-4",
+     "raw_name": "butyl p-tert- butylbenzoate",
+     "archive_name": "butyl p-tert- butylbenzoate",
+     "match": true
+    },
+    {
+     "Stimulus": 581,
+     "raw_CAS": "15806-20-9",
+     "archive_CAS": "15806-20-9",
+     "raw_name": " Phenylbenzylhydrazine",
+     "archive_name": "Phenylbenzylhydrazine",
+     "match": true
+    },
+    {
+     "Stimulus": 292,
+     "raw_CAS": "111-84-2",
+     "archive_CAS": "111-84-2",
+     "raw_name": "n-nonane ",
+     "archive_name": "n-nonane",
+     "match": true
+    }
+   ]
+  },
+  {
+   "check": "spot_subjects_vs_raw",
+   "pass": true,
+   "rows": [
+    {
+     "Subject": "GmolOBP16",
+     "species": "Grapholita molesta",
+     "raw_species": "Grapholita molesta",
+     "accession": "AVZ44709",
+     "raw_accession": "AVZ44709",
+     "target_type": "Classic OBP",
+     "match": true
+    },
+    {
+     "Subject": "rabOBP3",
+     "species": "Oryctolagus cuniculus",
+     "raw_species": "Oryctolagus cuniculus",
+     "accession": "CCC15303",
+     "raw_accession": "CCC15303",
+     "target_type": "Ver OBP",
+     "match": true
+    },
+    {
+     "Subject": "SexiOBP1",
+     "species": "Spodoptera exigua",
+     "raw_species": "Spodoptera exigua",
+     "accession": "ADY17883",
+     "raw_accession": "ADY17883",
+     "target_type": "Classic OBP",
+     "match": true
+    },
+    {
+     "Subject": "AgamSAP3",
+     "species": "Anopheles gambiae",
+     "raw_species": "Anopheles gambiae",
+     "accession": "CAG26922",
+     "raw_accession": "CAG26922",
+     "target_type": "CSP",
+     "match": true
+    },
+    {
+     "Subject": "PxylPBP3 F13A",
+     "species": "Plutella xylostella",
+     "raw_species": "Plutella xylostella",
+     "accession": NaN,
+     "raw_accession": "-",
+     "target_type": "PBP",
+     "match": true
+    }
+   ]
+  },
+  {
+   "check": "spot_cids_vs_source_names",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 257,
+     "source_name": "(1RS,4aSR,7SR,7sRS)-nepetalactol",
+     "CAS": "109215-55-6",
+     "CID": 11652906,
+     "pubchem_name": "cis-trans-nepetalactol",
+     "pubchem_smiles": "C[C@H]1CC[C@H]2[C@@H]1C(OC=C2C)O",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 476,
+     "source_name": "3-Nonen-1-ol, (3Z)-",
+     "CAS": "51494-28-1",
+     "CID": 66310,
+     "pubchem_name": "3-nonen-1-ol",
+     "pubchem_smiles": "CCCCCC=CCCO",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 152,
+     "source_name": "dodecane",
+     "CAS": "112-40-3",
+     "CID": 8182,
+     "pubchem_name": "dodecane",
+     "pubchem_smiles": "CCCCCCCCCCCC",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 390,
+     "source_name": "decanoic acid",
+     "CAS": "334-48-5",
+     "CID": 2969,
+     "pubchem_name": "decanoic acid",
+     "pubchem_smiles": "CCCCCCCCCC(=O)O",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 176,
+     "source_name": "(Z)-7-Tetradecenyl acetate / Z7-14:Ac",
+     "CAS": "16974-10-0",
+     "CID": 5363386,
+     "pubchem_name": "7-tetradecen-1-ol, 1-acetate, (7z)-",
+     "pubchem_smiles": "CCCCCC/C=C\\CCCCCCOC(=O)C",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 399,
+     "source_name": "hexadecanoic acid, butyl ester / Butyl palmitate",
+     "CAS": "111-06-8",
+     "CID": 8090,
+     "pubchem_name": "butyl palmitate",
+     "pubchem_smiles": "CCCCCCCCCCCCCCCC(=O)OCCCC",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 443,
+     "source_name": "methyl (E)-3-(4-ethylphenyl)-2-propenoate",
+     "CAS": "114498-64-5",
+     "CID": 1482761,
+     "pubchem_name": "methyl 3-(4-ethylphenyl)prop-2-enoate",
+     "pubchem_smiles": "CCC1=CC=C(C=C1)C=CC(=O)OC",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 274,
+     "source_name": "2-dodecanone",
+     "CAS": "6175-49-1",
+     "CID": 22556,
+     "pubchem_name": "2-dodecanone",
+     "pubchem_smiles": "CCCCCCCCCCC(=O)C",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 26,
+     "source_name": "cedrol / (+)-cedrol",
+     "CAS": "77-53-2",
+     "CID": 65575,
+     "pubchem_name": "cedrol",
+     "pubchem_smiles": "C[C@@H]1CC[C@@H]2[C@]13CC[C@@]([C@H](C3)C2(C)C)(C)O",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 350,
+     "source_name": "Oleate",
+     "CAS": "112-80-1",
+     "CID": 445639,
+     "pubchem_name": "oleic acid",
+     "pubchem_smiles": "CCCCCCCC/C=C\\CCCCCCCC(=O)O",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 232,
+     "source_name": "Ethyl phenylacetate",
+     "CAS": "101-97-3",
+     "CID": 7590,
+     "pubchem_name": "ethyl phenylacetate",
+     "pubchem_smiles": "CCOC(=O)CC1=CC=CC=C1",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 61,
+     "source_name": "(9Z,12Z)-9,12-octadecadienoic acid / Z9,Z12-18:Ald / linoleic acid",
+     "CAS": "60-33-3",
+     "CID": 5280450,
+     "pubchem_name": "linoleic acid",
+     "pubchem_smiles": "CCCCC/C=C\\C/C=C\\CCCCCCCC(=O)O",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 297,
+     "source_name": "1,3,5-trimethylbenzene / Mesitylene",
+     "CAS": "108-67-8",
+     "CID": 7947,
+     "pubchem_name": "mesitylene",
+     "pubchem_smiles": "CC1=CC(=CC(=C1)C)C",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 577,
+     "source_name": "N-butyl-benzenesulfonamide / nBBSA",
+     "CAS": "3622-84-2",
+     "CID": 19241,
+     "pubchem_name": "n-butylbenzenesulfonamide",
+     "pubchem_smiles": "CCCCNS(=O)(=O)C1=CC=CC=C1",
+     "via": "cas"
+    },
+    {
+     "Stimulus": 181,
+     "source_name": "E-3-hexen-1-ol / trans-3-Hexen-1-ol",
+     "CAS": "544-12-7",
+     "CID": 10993,
+     "pubchem_name": "hex-3-en-1-ol",
+     "pubchem_smiles": "CCC=CCCO",
+     "via": "cas"
+    }
+   ],
+   "note": "Reviewed by hand: all 15 PubChem records are the compound named in the source. 3 of 15 (476, 443, 181) are stereo-unspecified CIDs although the name gives E/Z: the source CAS is the generic one and the source SMILES' E/Z is unreliable (476's SMILES is E for a (3Z) name), so no stereo was added."
+  },
+  {
+   "check": "binding_header_mapping",
+   "pass": true,
+   "mappings": [
+    {
+     "binding_header": "CpunGOP1",
+     "OBP_info_name": "CpunGOBP1",
+     "app_repo_accession": "APG32536",
+     "zenodo_accession": "APG32536",
+     "same_sequence": true
+    },
+    {
+     "binding_header": "CpunGOP2",
+     "OBP_info_name": "CpunGOBP2",
+     "app_repo_accession": "AMY16433",
+     "zenodo_accession": "AMY16433",
+     "same_sequence": true
+    },
+    {
+     "binding_header": "OachPBP2",
+     "OBP_info_name": "OachGOBP2",
+     "app_repo_accession": "AEZ52491",
+     "zenodo_accession": "AEZ52491",
+     "same_sequence": true
+    },
+    {
+     "binding_header": "SexiOPB2",
+     "OBP_info_name": "SexiOBP2",
+     "app_repo_accession": "AGH70098",
+     "zenodo_accession": "ADY17884",
+     "same_sequence": false
+    }
+   ],
+   "evidence": "github.com/sshuklz/iobpdb_app OBP_info_new.csv (MIT; codeload zip sha256 49daf16eed682c4a05f4cc3a8f4bac3c026e9d37bfb39d14ffff0e0a983c59e4)",
+   "note": "SexiOPB2->SexiOBP2 is a letter transposition; the older app file gives it a different accession/sequence (AGH70098, GOBP2-like). Zenodo release followed; reviewer flag."
+  },
+  {
+   "check": "cid_resolution",
+   "pass": true,
+   "resolved": 613,
+   "unresolved": 8,
+   "unique_cids": 605,
+   "molecules_rows": 605,
+   "via": {
+    "cas": 587,
+    "smiles": 10,
+    "cas+smiles": 9,
+    "unresolved": 8,
+    "cas (identifier override)": 6,
+    "smiles (identifier override)": 1
+   },
+   "unresolved_rows": [
+    {
+     "Stimulus": 136,
+     "name": "(Z9,E12)‐tetradecadienyl acetate / Z9,E12–14:Ac / Prodenialure B",
+     "CAS": "30507-70-1",
+     "cid_note": "name 'Z9,E12' but the SMILES-selected CAS candidate is (9E,12Z)"
+    },
+    {
+     "Stimulus": 311,
+     "name": "(9E,12Z)-9,12-Tetradecadien-1-ol / Z9,E12-14:OH",
+     "CAS": "51937-00-9",
+     "cid_note": "name itself gives both '(9E,12Z)' and 'Z9,E12'"
+    },
+    {
+     "Stimulus": 339,
+     "name": "2-Pyrrolyl-p-methyl-azobenzene",
+     "CAS": "",
+     "cid_note": "no PubChem match for CAS or SMILES"
+    },
+    {
+     "Stimulus": 419,
+     "name": "undecanol",
+     "CAS": "30207-98-8",
+     "cid_note": "name 'undecanol' does not decide between CAS (1-undecanol) and SMILES (2-undecanol)"
+    },
+    {
+     "Stimulus": 434,
+     "name": "(E)-3-Tetradecenyl acetate / E3-14:Ac",
+     "CAS": "54897-65-3",
+     "cid_note": "CAS not in PubChem; source SMILES is acetic acid + tetradec-3-en-1-ol as two components, not the ester named"
+    },
+    {
+     "Stimulus": 576,
+     "name": "Berberine sulfate",
+     "CAS": "316-41-6",
+     "cid_note": "CAS (1:1) and SMILES (2:1) are both berberine sulfate records with different stoichiometry"
+    },
+    {
+     "Stimulus": 582,
+     "name": "N-p-isopropylphenyl-p-hydroxybenzimine",
+     "CAS": "390379-43-8",
+     "cid_note": "no PubChem match for CAS or SMILES"
+    },
+    {
+     "Stimulus": 612,
+     "name": "neroli oil",
+     "CAS": "8016-38-4",
+     "cid_note": "no PubChem match for CAS or SMILES"
+    }
+   ],
+   "overrides": {
+    "134": {
+     "use": "cas",
+     "reason": "name 'Phlorizin dihydrate' = CAS record 'phloridzin dihydrate'; source SMILES is an unrelated thiazolidinone"
+    },
+    "138": {
+     "use": "smiles",
+     "reason": "name '(Z)-8-Dodecenyl acetate' = SMILES record '(z)-8-dodecenyl acetate'; PubChem files the CAS under the 2-component product 'isomate-m'"
+    },
+    "387": {
+     "use": "cas",
+     "reason": "name says hydrochloride = CAS record 'isoleucine methyl ester hydrochloride'; source SMILES is the free base"
+    },
+    "394": {
+     "use": "cas",
+     "reason": "name 'Glycine ethyl ester' = CAS record 'ethyl glycinate'; source SMILES is a hydrochloride salt matching 3 CIDs"
+    },
+    "419": {
+     "use": null,
+     "reason": "name 'undecanol' does not decide between CAS (1-undecanol) and SMILES (2-undecanol)"
+    },
+    "453": {
+     "use": "cas",
+     "reason": "name 'Z7-14:OH' (alcohol) = CAS record '(z)-tetradec-7-en-1-ol'; source SMILES is the aldehyde"
+    },
+    "555": {
+     "use": "cas",
+     "reason": "name '3-(4-Isopropylphenyl)-2-methylpropanal' = CAS record 'cyclamen aldehyde'; source SMILES is the 3-aryl-butanal isomer"
+    },
+    "576": {
+     "use": null,
+     "reason": "CAS (1:1) and SMILES (2:1) are both berberine sulfate records with different stoichiometry"
+    },
+    "604": {
+     "use": "cas",
+     "reason": "name 'Limonene 1,2-epoxide' = CAS record 'limonene-1,2-epoxide'; source SMILES lacks the isopropenyl C=C"
+    },
+    "434": {
+     "use": null,
+     "reason": "CAS not in PubChem; source SMILES is acetic acid + tetradec-3-en-1-ol as two components, not the ester named"
+    },
+    "136": {
+     "use": null,
+     "reason": "name 'Z9,E12' but the SMILES-selected CAS candidate is (9E,12Z)"
+    },
+    "311": {
+     "use": null,
+     "reason": "name itself gives both '(9E,12Z)' and 'Z9,E12'"
+    }
+   }
+  },
+  {
+   "check": "stimuli_sharing_a_cid",
+   "pass": true,
+   "rows": [
+    {
+     "Stimulus": 270,
+     "CID": 12348.0,
+     "name": "Amyl acetate / pentyl acetate",
+     "CAS": "628-63-7"
+    },
+    {
+     "Stimulus": 537,
+     "CID": 12348.0,
+     "name": "acetic acid, pentyl ester",
+     "CAS": "628-63-7"
+    },
+    {
+     "Stimulus": 15,
+     "CID": 445070.0,
+     "name": "Farnesol",
+     "CAS": "4602-84-0"
+    },
+    {
+     "Stimulus": 100,
+     "CID": 445070.0,
+     "name": "(2E,6E)-3,7,11-trimethyldodeca-2,6,10-trien-1-ol / trans,trans-Farnesol",
+     "CAS": "106-28-5"
+    },
+    {
+     "Stimulus": 334,
+     "CID": 5280805.0,
+     "name": "Rutin hydrate",
+     "CAS": "207671-50-9"
+    },
+    {
+     "Stimulus": 411,
+     "CID": 5280805.0,
+     "name": "Rutin",
+     "CAS": "153-18-4"
+    },
+    {
+     "Stimulus": 124,
+     "CID": 5283335.0,
+     "name": "2-nonenal, (E)",
+     "CAS": "18829-56-6"
+    },
+    {
+     "Stimulus": 367,
+     "CID": 5283335.0,
+     "name": "2-nonenal",
+     "CAS": "2463-53-8"
+    },
+    {
+     "Stimulus": 220,
+     "CID": 5283345.0,
+     "name": "(E)-dec-2-enal / E2-10-Ald",
+     "CAS": "3913-71-1"
+    },
+    {
+     "Stimulus": 308,
+     "CID": 5283345.0,
+     "name": "2-decenal, (E)-",
+     "CAS": "3913-81-3"
+    },
+    {
+     "Stimulus": 8,
+     "CID": 5284507.0,
+     "name": "(+/-) nerolidol",
+     "CAS": "7212-44-4"
+    },
+    {
+     "Stimulus": 224,
+     "CID": 5284507.0,
+     "name": "trans-nerolidol",
+     "CAS": "40716-66-3"
+    },
+    {
+     "Stimulus": 35,
+     "CID": 5318042.0,
+     "name": "E-2-hexen-1-ol",
+     "CAS": "928-95-0"
+    },
+    {
+     "Stimulus": 472,
+     "CID": 5318042.0,
+     "name": "2-hexen-1-ol",
+     "CAS": "2305-21-7"
+    },
+    {
+     "Stimulus": 163,
+     "CID": 6431015.0,
+     "name": "(-)-α-Cedrene",
+     "CAS": "469-61-4"
+    },
+    {
+     "Stimulus": 378,
+     "CID": 6431015.0,
+     "name": "(-) -a-cedrene",
+     "CAS": "469-61-4"
+    }
+   ],
+   "note": "Kept as separate stimuli (source rows). Same CAS twice: 163/378 (469-61-4), 270/537 (628-63-7). Others are generic vs isomer-specific CAS that PubChem files under one CID, or rutin vs rutin hydrate."
+  },
+  {
+   "check": "source_smiles_corruption",
+   "pass": true,
+   "n": 4,
+   "stimuli": [
+    275,
+    500,
+    501,
+    551
+   ],
+   "note": "In these source SMILES halogen atoms (F, Br) were replaced by the word 'Yes' (the fluorine/bromine flag value); SMILES kept verbatim in stimuli.csv, CID from CAS."
+  },
+  {
+   "check": "compound_info_OBPs_column",
+   "pass": true,
+   "rows_matching_exact_count": 620,
+   "rows": 621,
+   "mismatching_stimuli": [
+    26
+   ],
+   "ethyl_butyrate": {
+    "OBPs_column": "22",
+    "exact_values_in_archive": 22,
+    "all_values_in_archive": 58,
+    "paper_fig4": "OBP interactors 22"
+   },
+   "note": "Compound_info 'OBPs' = number of proteins with an exact (non-censored) Ki; independent cross-check that the archive keeps every exact value and that censored cells are the '>' ones."
+  },
+  {
+   "check": "determinism",
+   "pass": true,
+   "note": "main.py run twice from clean: sha256 of all outputs identical"
+  },
+  {
+   "check": "validator",
+   "pass": true,
+   "output": "[PASS] shukla_2023: 0 errors, 0 warnings"
+  }
+ ]
+}

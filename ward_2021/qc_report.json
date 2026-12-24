@@ -1,0 +1,87 @@
+{
+ "archive": "ward_2021",
+ "n_checks": 16,
+ "n_pass": 16,
+ "checks": [
+  {
+   "check": "n_stimuli_10",
+   "pass": true,
+   "detail": "README: 10 different essential oils"
+  },
+  {
+   "check": "n_participants_68",
+   "pass": true,
+   "detail": "README/Heliyon: sixty-eight participants"
+  },
+  {
+   "check": "n_pitch_participants_60",
+   "pass": true,
+   "detail": "README: pitch ratings only from sixty participants"
+  },
+  {
+   "check": "behavior_1_rows",
+   "pass": true,
+   "detail": "680 = 68 x 10"
+  },
+  {
+   "check": "behavior_2_rows",
+   "pass": true,
+   "detail": "600 = 60 x 10"
+  },
+  {
+   "check": "no_missing",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "range_shape_angularity_1_9",
+   "pass": true,
+   "detail": "integers 1-9"
+  },
+  {
+   "check": "range_texture_1_9",
+   "pass": true,
+   "detail": "integers 1-9"
+  },
+  {
+   "check": "range_pleasantness_1_9",
+   "pass": true,
+   "detail": "integers 1-9"
+  },
+  {
+   "check": "range_colour_L_star_0_100",
+   "pass": true,
+   "detail": "0.5173-100.0"
+  },
+  {
+   "check": "range_colour_ab_star",
+   "pass": true,
+   "detail": "a* -103.48..91.817, b* -93.945..101.66"
+  },
+  {
+   "check": "range_pitch_20Hz_20kHz",
+   "pass": true,
+   "detail": "23.997-19358.0 Hz (slider 20 Hz - 20 kHz)"
+  },
+  {
+   "check": "info_means_by_odour",
+   "pass": true,
+   "detail": "{'shape_angularity_1_9': {'black_pepper': 5.44, 'caramel': 3.0, 'cherry': 4.87, 'coffee': 4.1, 'freshly_cut_grass': 5.53, 'lavender': 5.31, 'lemon': 6.24, 'orange': 4.9, 'peppermint': 7.07, 'pine': 5.94}, 'texture_1_9': {'black_pepper': 4.78, 'caramel': 6.69, 'cherry': 6.07, 'coffee': 6.24, 'freshly_cut_grass': 5.49, 'lavender': 5.34, 'lemon': 5.49, 'orange': 6.06, 'peppermint': 5.03, 'pine': 5.19}, 'pleasantness_1_9': {'black_pepper': 4.21, 'caramel': 6.12, 'cherry': 5.69, 'coffee': 5.63, 'freshly_cut_grass': 5.5, 'lavender': 5.4, 'lemon': 6.74, 'orange': 6.99, 'peppermint': 6.01, 'pine': 5.15}}"
+  },
+  {
+   "check": "spot_behavior_1",
+   "pass": true,
+   "detail": "60/60 cells (10 per raw file)"
+  },
+  {
+   "check": "spot_behavior_2",
+   "pass": true,
+   "detail": "10/10 cells"
+  },
+  {
+   "check": "column_means_match_raw",
+   "pass": true,
+   "detail": "per-odour means of every raw file reproduced"
+  }
+ ]
+}

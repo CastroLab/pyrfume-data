@@ -1,0 +1,102 @@
+Stimulus,CID,name,CAS,molcode,concentration_raw,concentration_ratio_odor_solvent,undiluted,solvent,volume_ml,purity,odor_sets,used_in,source_cid,source_smiles,source_iupac_name,catalogue
+1Hexa,8103,1-hexanol,111-27-3,1Hexa,1/10,0.1,False,dipropylene glycol,0.5,0.99,5,main;pilot,8103,CCCCCCO,hexan-1-ol,A18232.AP
+1Octa,957,1-octanol,111-87-5,1Octa,1/1,1.0,False,dipropylene glycol,0.5,0.99,5,main,957,CCCCCCCCO,octan-1-ol,ACRO150632500
+1Octa_1-10_0.5ml,957,1-octanol,111-87-5,1Octa,1/10,0.1,False,dipropylene glycol,0.5,0.99,,pilot,957,CCCCCCCCO,octan-1-ol,ACRO150632500
+1Unde,8184,1-undecanol,112-42-5,1Unde,1/10,0.1,False,dipropylene glycol,0.5,0.98,9,main;pilot,8184,CCCCCCCCCCCO,undecan-1-ol,ACRO140681000
+2Nona,13187,2-nonanone,821-55-6,2Nona,1/10,0.1,False,dipropylene glycol,0.5,0.99,2,main;pilot,13187,CCCCCCCC(C)=O,nonan-2-one,ACRO148781000
+2Penta,22386,2-pentanol,6032-29-7,2Penta,1/10,0.1,False,dipropylene glycol,0.5,0.98,5,main,22386,CCCC(C)O,pentan-2-ol,8075010100
+2Penta_1-100_0.5ml,22386,2-pentanol,6032-29-7,2Penta,1/100,0.01,False,dipropylene glycol,0.5,0.98,,pilot,22386,CCCC(C)O,pentan-2-ol,8075010100
+2Propa,3776,2-propanol,67-63-0,2Propa,1/10,0.1,False,dipropylene glycol,0.5,0.997,8,main;pilot,3776,CC(C)O,propan-2-ol,20842298
+3Hexa,12178,3-hexanol,623-37-0,3Hexa,1/10,0.1,False,dipropylene glycol,0.5,0.98,4,main,12178,CCCC(O)CC,hexan-3-ol,B20210.22
+3Hexa_1-100_0.5ml,12178,3-hexanol,623-37-0,3Hexa,1/100,0.01,False,dipropylene glycol,0.5,0.98,,pilot,12178,CCCC(O)CC,hexan-3-ol,B20210.22
+3Hexphen,5367698,cis-3-hexenyl phenylacetate,42436-07-7,3Hexphen,1/1g,,False,dipropylene glycol,0.5,0.99,6,main,5367698,CC\C=C/CCOC(=O)CC1=CC=CC=C1,[(Z)-hex-3-enyl] 2-phenylacetate,SIALW363308-100G-K
+3Hexphen_1-10_0.5ml,5367698,cis-3-hexenyl phenylacetate,42436-07-7,3Hexphen,1/10,0.1,False,dipropylene glycol,0.5,0.99,,pilot,5367698,CC\C=C/CCOC(=O)CC1=CC=CC=C1,[(Z)-hex-3-enyl] 2-phenylacetate,SIALW363308-100G-K
+4Carvo,11230,4-carvomenthol,562-74-3,4Carvo,1/10,0.1,False,dipropylene glycol,0.5,0.92,8,main;pilot,11230,CC(C)C1(O)CCC(C)=CC1,4-methyl-1-propan-2-ylcyclohex-3-en-1-ol,SAFAW224820-100G-K
+Acepyr,14286,2-acetylpyridine,1122-62-9,Acepyr,1/100,0.01,False,dipropylene glycol,0.5,0.98,7,main;pilot,14286,CC(=O)C1=CC=CC=N1,1-pyridin-2-ylethanone,A12688.22
+Aceto,7410,acetophenone,98-86-2,Aceto,1/100,0.01,False,dipropylene glycol,0.5,0.99,3,main;pilot,7410,CC(=O)C1=CC=CC=C1,1-phenylethanone,A12727.AP
+Allycap,10886,amyl caproate,540-07-8,Allycap,1/1,1.0,False,dipropylene glycol,0.5,0.98,6,main,10886,CCCCCC(=O)OCCCCC,pentyl hexanoate,SIALW207403-100G
+Allycap_1-10_0.5ml,10886,amyl caproate,540-07-8,Allycap,1/10,0.1,False,dipropylene glycol,0.5,0.98,,pilot,10886,CCCCCC(=O)OCCCCC,pentyl hexanoate,SIALW207403-100G
+Amino,11086,2'-aminoacetophenone,551-93-9,Amino,1/10,0.1,False,dipropylene glycol,0.5,0.98,5,main;pilot,11086,CC(=O)C1=CC=CC=C1N,1-(2-aminophenyl)ethanone,APOSOR28679-100G
+Amybut,10890,amyl butyrate,540-18-1,Amybut,1/10,0.1,False,dipropylene glycol,0.5,0.98,6,main;pilot,10890,CCCCCOC(=O)CCC,pentyl butanoate,SIALW205915-1KG-K
+Anisa,31244,p-anisaldehyde,123-11-5,Anisa,1/100,0.01,False,dipropylene glycol,0.5,0.975,1,main;pilot,31244,COC1=CC=C(C=O)C=C1,4-methoxybenzaldehyde,8223140250
+Anisol,7519,anisole,100-66-3,Anisol,1/100,0.01,False,dipropylene glycol,0.5,0.99,9,main,7519,COC1=CC=CC=C1,anisole,8014520100
+Anisol_1-10_0.5ml,7519,anisole,100-66-3,Anisol,1/10,0.1,False,dipropylene glycol,0.5,0.99,,pilot,7519,COC1=CC=CC=C1,anisole,8014520100
+Benzal,240,benzaldehyde,100-52-7,Benzal,1/100,0.01,False,dipropylene glycol,0.5,0.99,1,main;pilot,240,O=CC1=CC=CC=C1,benzaldehyde,SAFF12010-250ML-F
+Benzprop,31219,benzyl propionate,122-63-4,Benzprop,1/1,1.0,False,dipropylene glycol,0.5,0.99,4,main,31219,CCC(=O)OCC1=CC=CC=C1,benzyl propanoate,8437840100
+Benzprop_1-10_0.5ml,31219,benzyl propionate,122-63-4,Benzprop,1/10,0.1,False,dipropylene glycol,0.5,0.99,,pilot,31219,CCC(=O)OCC1=CC=CC=C1,benzyl propanoate,8437840100
+Benzyl,8785,benzyl acetate,140-11-4,Benzyl,1/100,0.01,False,dipropylene glycol,0.5,0.99,0,main;pilot,8785,CC(=O)OCC1=CC=CC=C1,benzyl acetate,8031811000
+Butald,261,butyraldehyde,123-72-8,Butald,1/100,0.01,False,dipropylene glycol,0.5,0.99,7,main;pilot,261,CCCC=O,butanal,8015550100
+Capron,8892,caproic acid,142-62-1,Capron,1/10,0.1,False,dipropylene glycol,0.75,0.98,9,main,8892,CCCCCC(O)=O,hexanoic acid,A13789AE
+Capron_1-100_0.5ml,8892,caproic acid,142-62-1,Capron,1/100,0.01,False,dipropylene glycol,0.5,0.98,,pilot,8892,CCCCCC(O)=O,hexanoic acid,A13789AE
+Carvon,439570,(R)-(-)-carvone,6485-40-1,Carvon,1/10,0.1,False,dipropylene glycol,0.5,0.98,1,main;pilot,439570,CC(=C)[C@@H]1CC=C(C)C(=O)C1,(5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,SAFA124931-100ML
+Citral,7794,citronellal,106-23-0,Citral,1/10,0.1,False,dipropylene glycol,0.5,0.935,5,main;pilot,7794,C[C@H](CCC=C(C)C)CC=O,"3,7-dimethyloct-6-enal",8145750100
+Citro,8842,(±)-beta-citronellol,106-22-9,Citro,1/10,0.1,False,dipropylene glycol,0.5,0.95,3,main;pilot,8842,C[C@@H](CCO)CCC=C(C)C,"3,7-dimethyloct-6-en-1-ol",ACRO110461000
+Cumin,326,cuminaldehyde,122-03-2,Cumin,1/10,0.1,False,dipropylene glycol,0.5,0.9,5,main;pilot,326,CC(C)C1=CC=C(C=O)C=C1,4-propan-2-ylbenzaldehyde,A14019.22
+Decalact,520296,delta-tetradecalactone,2721-22-4,Decalact,undiluted,,True,,0.75,0.98,2,main,520296,CCCCCCCCCC1CCCC(=O)O1,6-nonyloxan-2-one,B24794.14
+Decalact_undiluted_0.5ml,520296,delta-tetradecalactone,2721-22-4,Decalact,undiluted,,True,,0.5,0.98,,pilot,520296,CCCCCCCCCC1CCCC(=O)O1,6-nonyloxan-2-one,B24794.14
+Decan,12813,4-decanolide,706-14-9,Decan,1/10,0.1,False,dipropylene glycol,0.5,0.98,0,main;pilot,12813,CCCCCCC1CCC(=O)O1,5-hexyloxolan-2-one,SAFAW236004-1KG-K
+Decan_1-100_0.5ml,12813,4-decanolide,706-14-9,Decan,1/100,0.01,False,dipropylene glycol,0.5,0.98,,pilot,12813,CCCCCCC1CCC(=O)O1,5-hexyloxolan-2-one,SAFAW236004-1KG-K
+Decen,5363233,3-decen-2-one,10519-33-2,Decen,1/10,0.1,False,dipropylene glycol,0.5,0.97,7,main;pilot,5363233,CCCCCC\C=C\C(C)=O,(E)-dec-3-en-2-one,SIALW353205-100G-K
+Dibenzy,7657,dibenzyl ether,103-50-4,Dibenzy,1/1,1.0,False,dipropylene glycol,0.75,0.98,8,main,7657,C(OCC1=CC=CC=C1)C1=CC=CC=C1,phenylmethoxymethylbenzene,SAFF33630-250ML
+Dibenzy_1-1_0.5ml,7657,dibenzyl ether,103-50-4,Dibenzy,1/1,1.0,False,dipropylene glycol,0.5,0.98,,pilot,7657,C(OCC1=CC=CC=C1)C1=CC=CC=C1,phenylmethoxymethylbenzene,SAFF33630-250ML
+Dihydro,660,dihydrocoumarin,119-84-6,Dihydro,1/10,0.1,False,dipropylene glycol,0.5,0.99,2,main;pilot,660,O=C1CCC2=CC=CC=C2O1,"3,4-dihydrochromen-2-one",B21229.22
+Dimethoxy,9025,m-dimethoxybenzene,151-10-0,Dimethoxy,1/100,0.01,False,dipropylene glycol,0.5,0.98,3,main;pilot,9025,COC1=CC(OC)=CC=C1,"1,3-dimethoxybenzene",A1338022
+Diphenpro,7593,dibenzyl ketone,102-04-5,Diphenpro,1/10,0.1,False,dipropylene glycol,0.5,0.98,8,main;pilot,7593,O=C(CC1=CC=CC=C1)CC1=CC=CC=C1,"1,3-diphenylpropan-2-one",L02830.14
+E2Hex,2733294,E-hex-2-enylacetat,2497-18-9,E2Hex,1/10,0.1,False,dipropylene glycol,0.5,0.98,9,main;pilot,17243,[H]\C(CCC)=C(\[H])COC(C)=O,E-hex-2-enylacetat,A18786.18
+Ethoxy,24834,p-ethoxybenzaldehyde,10031-82-0,Ethoxy,1/10,0.1,False,dipropylene glycol,0.5,0.97,3,main;pilot,24834,CCOC1=CC=C(C=O)C=C1,4-ethoxybenzaldehyde,A11987.22
+Ethprop,7749,ethyl propionate,105-37-3,Ethprop,1/100,0.01,False,dipropylene glycol,0.5,0.99,4,main;pilot,7749,CCOC(=O)CC,ethyl propanoate,A16650.AK
+Ethsorb,1550470,ethyl sorbate,2396-84-1,Ethsorb,1/1,1.0,False,dipropylene glycol,0.5,0.97,7,main,1550470,CCOC(=O)\C=C\C=C\C,"ethyl (2E,4E)-hexa-2,4-dienoate",A11431.22
+Ethsorb_1-10_0.5ml,1550470,ethyl sorbate,2396-84-1,Ethsorb,1/10,0.1,False,dipropylene glycol,0.5,0.97,,pilot,1550470,CCOC(=O)\C=C\C=C\C,"ethyl (2E,4E)-hexa-2,4-dienoate",A11431.22
+Ethval,10882,ethyl valerate,539-82-2,Ethval,1/100,0.01,False,dipropylene glycol,0.5,0.98,5,main;pilot,10882,CCCCC(=O)OCC,ethyl pentanoate,A14854.AP
+Ethylfuroat,11980,ethyl 2-furoate,614-99-3,Ethylfuroat,1/10,0.1,False,dipropylene glycol,0.5,0.99,4,main;pilot,11980,CCOC(=O)C1=CC=CO1,ethyl furan-2-carboxylate,A13909.22
+Euca,2758,eucalyptol,470-82-6,Euca,1/100,0.01,False,dipropylene glycol,0.5,0.99,1,main;pilot,2758,CC12CCC(CC1)C(C)(C)O2,"1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",SAFAC80601-100ML
+Euge,3314,eugenol,97-53-0,Euge,1/10,0.1,False,dipropylene glycol,0.5,0.99,3,main;pilot,3314,COC1=CC(CC=C)=CC=C1O,2-methoxy-4-prop-2-enylphenol,8184550100
+Fench,1201521,(1S)-(+)-fenchone,4695-62-9,Fench,1/1,1.0,False,dipropylene glycol,0.75,0.98,8,main,1201521,CC1(C)[C@@H]2CC[C@@](C)(C2)C1=O,"(1S,4R)-1,3,3-trimethylbicyclo[2.2.1]heptan-2-one",46210-100ML-F
+Fench_1-1_0.5ml,1201521,(1S)-(+)-fenchone,4695-62-9,Fench,1/1,1.0,False,dipropylene glycol,0.5,0.98,,pilot,1201521,CC1(C)[C@@H]2CC[C@@](C)(C2)C1=O,"(1S,4R)-1,3,3-trimethylbicyclo[2.2.1]heptan-2-one",46210-100ML-F
+GUA,460,o-methoxyphenol,90-05-1,GUA,1/100,0.01,False,dipropylene glycol,0.5,0.98,2,main;pilot,460,COC1=CC=CC=C1O,2-methoxyphenol,8183390250
+Gera,637566,geraniol,106-24-1,Gera,1/10,0.1,False,dipropylene glycol,0.5,0.97,9,main;pilot,637566,CC(C)=CCC\C(C)=C\CO,"(2E)-3,7-dimethylocta-2,6-dien-1-ol",A1373630
+Guaphen,61331,guaiacyl phenylacetate,4112-89-4,Guaphen,1/1,1.0,False,dipropylene glycol,0.5,0.98,6,main,61331,COC1=CC=CC=C1OC(=O)CC1=CC=CC=C1,(2-methoxyphenyl) 2-phenylacetate,SIALW253502-100G-K
+Guaphen_1-10_0.5ml,61331,guaiacyl phenylacetate,4112-89-4,Guaphen,1/10,0.1,False,dipropylene glycol,0.5,0.98,,pilot,61331,COC1=CC=CC=C1OC(=O)CC1=CC=CC=C1,(2-methoxyphenyl) 2-phenylacetate,SIALW253502-100G-K
+Heptanal,8130,heptanal,111-71-7,Heptanal,1/100,0.01,False,dipropylene glycol,0.5,0.97,4,main;pilot,8130,CCCCCCC=O,heptanal,B23830.AK
+Heptanol,8129,heptyl alcohol,111-70-6,Heptanol,1/10,0.1,False,dipropylene glycol,0.5,0.98,2,main,8129,CCCCCCCO,heptan-1-ol,8206240100
+Heptanol_1-100_0.5ml,8129,heptyl alcohol,111-70-6,Heptanol,1/100,0.01,False,dipropylene glycol,0.5,0.98,,pilot,8129,CCCCCCCO,heptan-1-ol,8206240100
+Hexameth,89440,tonalide,21145-77-7,Hexameth,10/1g,,False,dipropylene glycol,0.5,0.98,6,main,89440,CC1CC(C)(C)C2=C(C=C(C)C(=C2)C(C)=O)C1(C)C,"1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone",SIALW526401-1KG
+Hexameth_1-1_0.5ml,89440,tonalide,21145-77-7,Hexameth,1/1,1.0,False,dipropylene glycol,0.5,0.98,,pilot,89440,CC1CC(C)(C)C2=C(C=C(C)C(=C2)C(C)=O)C1(C)C,"1-(3,5,5,6,8,8-hexamethyl-6,7-dihydronaphthalen-2-yl)ethanone",SIALW526401-1KG
+Hydrohex,61293,ethyl-3-hydroxyhexanoat,2305-25-1,Hydrohex,1/10,0.1,False,dipropylene glycol,0.5,0.97,7,main;pilot,61293,CCCC(O)CC(=O)OCC,ethyl 3-hydroxyhexanoate,A12060.22
+Isobut,6561,isobutyraldehyde,78-84-2,Isobut,1/100,0.01,False,dipropylene glycol,0.5,0.98,9,main,6561,CC(C)C=O,2-methylpropanal,A12106.AP
+Isobut_1-10_0.5ml,6561,isobutyraldehyde,78-84-2,Isobut,1/10,0.1,False,dipropylene glycol,0.5,0.98,,pilot,6561,CC(C)C=O,2-methylpropanal,A12106.AP
+Isocinna,778574,isobutyl cinnamate,122-67-8,Isocinna,undiluted,,True,,0.5,0.98,1,main;pilot,778574,CC(C)COC(=O)\C=C\C1=CC=CC=C1,2-methylpropyl (E)-3-phenylprop-2-enoate,SAFA537152-100G
+Isoeuge,637776,methyl isoeugenol,93-16-3,Isoeuge,undiluted,,True,,0.5,0.98,3,main,637776,COC1=CC=C(\C=C\C)C=C1OC,"1,2-dimethoxy-4-[(E)-prop-1-enyl]benzene",SAFAW247618-250G-K
+Isoeuge_1-10_0.5ml,637776,methyl isoeugenol,93-16-3,Isoeuge,1/10,0.1,False,dipropylene glycol,0.5,0.98,,pilot,637776,COC1=CC=C(\C=C\C)C=C1OC,"1,2-dimethoxy-4-[(E)-prop-1-enyl]benzene",SAFAW247618-250G-K
+Isometh,14104,2-isopropyl-5-methylanisole,1076-56-8,Isometh,1/10,0.1,False,dipropylene glycol,0.5,0.96,3,main,14104,COC1=CC(C)=CC=C1C(C)C,2-methoxy-4-methyl-1-propan-2-ylbenzene,APOSOR55037-100G
+Isometh_1-100_0.5ml,14104,2-isopropyl-5-methylanisole,1076-56-8,Isometh,1/100,0.01,False,dipropylene glycol,0.5,0.96,,pilot,14104,COC1=CC(C)=CC=C1C(C)C,2-methoxy-4-methyl-1-propan-2-ylbenzene,APOSOR55037-100G
+Jasmon,62378,dihydrojasmone,1128-08-1,Jasmon,1/10,0.1,False,dipropylene glycol,0.5,0.97,6,main;pilot,62378,CCCCCC1=C(C)CCC1=O,3-methyl-2-pentylcyclopent-2-en-1-one,SIALW376302-100G-K
+Maltol,8369,maltol,118-71-8,Maltol,1/100,0.01,False,dipropylene glycol,0.5,0.99,2,main;pilot,8369,CC1=C(O)C(=O)C=CO1,3-hydroxy-2-methylpyran-4-one,SAFAW265608-250G-K
+Menthiso,565690,menthyl isovalerate,16409-46-4,Menthiso,1/1,1.0,False,dipropylene glycol,0.5,0.98,8,main;pilot,565690,CCC(C)C(=O)OC1CC(C)CCC1C(C)C,(5-methyl-2-propan-2-ylcyclohexyl) 3-methylbutanoate,SAFAW266906-100G
+Methamin,8635,methyl anthranilate,134-20-3,Methamin,1/10,0.1,False,dipropylene glycol,0.5,0.99,4,main;pilot,8635,COC(=O)C1=CC=CC=C1N,methyl 2-aminobenzoate,ACRO126322500
+Methyl,4133,methyl salicylate,119-36-8,Methyl,1/10,0.1,False,dipropylene glycol,0.5,0.99,2,main;pilot,4133,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,SIALM6752-250ML
+Nonyla,8918,nonyl acetate,143-13-5,Nonyla,1/10,0.1,False,dipropylene glycol,0.5,0.97,7,main;pilot,8918,CCCCCCCCCOC(C)=O,nonyl acetate,W278807-1KG
+Octenol,18827,(±)-1-vinylhexanol,3391-86-4,Octenol,1/10,0.1,False,dipropylene glycol,0.5,0.98,1,main;pilot,18827,CCCCCC(O)C=C,oct-1-en-3-ol,ACRO129471000
+OmePenta,235414,cyclopentadecanolide,106-02-5,OmePenta,2/10,0.2,False,dipropylene glycol,0.5,0.98,8,main;pilot,235414,O=C1CCCCCCCCCCCCCCO1,oxacyclohexadecan-2-one,A11341.14
+PEA_1-10,6054,2-phenylethanol,60-12-8,PEA,1/10,0.1,False,dipropylene glycol,0.5,0.99,1;3,main,6054,OCCC1=CC=CC=C1,2-phenylethanol,8070060250
+PEA_1-100,6054,2-phenylethanol,60-12-8,PEA,1/100,0.01,False,dipropylene glycol,0.5,0.99,9,main;pilot,6054,OCCC1=CC=CC=C1,2-phenylethanol,8070060250
+PEA_set2,6054,2-phenylethanol,60-12-8,PEA,,,,,,0.99,2,main,6054,OCCC1=CC=CC=C1,2-phenylethanol,8070060250
+Phenbenz,7194,2-phenylethyl benzoate,94-47-3,Phenbenz,undiluted,,True,,0.5,0.99,7,main,7194,O=C(OCCC1=CC=CC=C1)C1=CC=CC=C1,2-phenylethyl benzoate,SIALW286001-1KG-K
+Phenbenz_1-1_0.5ml,7194,2-phenylethyl benzoate,94-47-3,Phenbenz,1/1,1.0,False,dipropylene glycol,0.5,0.99,,pilot,7194,O=C(OCCC1=CC=CC=C1)C1=CC=CC=C1,2-phenylethyl benzoate,SIALW286001-1KG-K
+Phenethyl,7601,phenethyl phenylacetate,102-20-5,Phenethyl,1/1,1.0,False,dipropylene glycol,0.75,0.98,2,main,7601,O=C(CC1=CC=CC=C1)OCCC1=CC=CC=C1,2-phenylethyl 2-phenylacetate,SAFAW286605-1KG-K
+Phenethyl_1-10_0.5ml,7601,phenethyl phenylacetate,102-20-5,Phenethyl,1/10,0.1,False,dipropylene glycol,0.5,0.98,,pilot,7601,O=C(CC1=CC=CC=C1)OCCC1=CC=CC=C1,2-phenylethyl 2-phenylacetate,SAFAW286605-1KG-K
+Propbut,7770,propyl butyrate,105-66-8,Propbut,1/10,0.1,False,dipropylene glycol,0.5,0.99,4,main;pilot,7770,CCCOC(=O)CCC,propyl butanoate,SIAL291838-100ML
+Pyrazin,26331,2-ethylpyrazine,13925-00-3,Pyrazin,1/100,0.01,False,dipropylene glycol,0.5,0.98,4,main;pilot,26331,CCC1=CN=CC=N1,2-ethylpyrazine,SIALW328103-100G-K
+Rcamph,159055,(R)-(+)-camphor,464-49-3,Rcamph,2g/10ml,,False,dipropylene glycol,0.75,0.98,9,main,159055,CC1(C)[C@H]2CC[C@@]1(C)C(=O)C2,"(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",A10708.14
+Rcamph_1-100_0.5ml,159055,(R)-(+)-camphor,464-49-3,Rcamph,1/100,0.01,False,dipropylene glycol,0.5,0.98,,pilot,159055,CC1(C)[C@H]2CC[C@@]1(C)C(=O)C2,"(1R,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-one",A10708.14
+Rlina,443158,(R)-(-)-Linalool,126-91-0,Rlina,1/10,0.1,False,dipropylene glycol,0.5,0.97,8,main;pilot,443158,C\C(C)=C\CC[C@@](C)(O)C=C,"(3R)-3,7-dimethylocta-1,6-dien-3-ol",SAFA62139-25ML
+Scitron,7793,(S)-(-)-beta-citronellol,7540-51-4,Scitron,1/10,0.1,False,dipropylene glycol,0.5,0.95,6,main;pilot,7793,C[C@H](CCO)CCC=C(C)C,"(3S)-3,7-dimethyloct-6-en-1-ol",APOSOR936732-100G
+Tolual,10722,o-tolualdehyde,529-20-4,Tolual,1/100,0.01,False,dipropylene glycol,0.5,0.97,5,main;pilot,10722,CC1=CC=CC=C1C=O,2-methylbenzaldehyde,SIAL117552-100G
+Tolyl,8797,p-tolyl acetate,140-39-6,Tolyl,1/100,0.01,False,dipropylene glycol,0.5,0.99,1,main;pilot,8797,CC(=O)OC1=CC=C(C)C=C1,(4-methylphenyl) acetate,SAFA291390-250ML
+Tolyl_1-10_0.5ml,8797,p-tolyl acetate,140-39-6,Tolyl,1/10,0.1,False,dipropylene glycol,0.5,0.99,,pilot,8797,CC(=O)OC1=CC=C(C)C=C1,(4-methylphenyl) acetate,SAFA291390-250ML
+Tribut,6050,tributyrin,60-01-5,Tribut,1/10,0.1,False,dipropylene glycol,0.75,0.97,1,main,6050,CCCC(=O)OCC(COC(=O)CCC)OC(=O)CCC,"2,3-di(butanoyloxy)propyl butanoate",ACRO150882500
+Tribut_undiluted_0.5ml,6050,tributyrin,60-01-5,Tribut,undiluted,,True,,0.5,0.97,,pilot,6050,CCCC(=O)OCC(COC(=O)CCC)OC(=O)CCC,"2,3-di(butanoyloxy)propyl butanoate",ACRO150882500
+Tribut_undiluted_0.75ml,6050,tributyrin,60-01-5,Tribut,undiluted,,True,,0.75,0.97,,pilot,6050,CCCC(=O)OCC(COC(=O)CCC)OC(=O)CCC,"2,3-di(butanoyloxy)propyl butanoate",ACRO150882500
+Triver,93375,trivertal,27939-60-2,Triver,1/10,0.1,False,dipropylene glycol,0.5,0.98,7,main;pilot,93375,CC1CC(CC(C)=C1)C=O,"2,4-dimethylcyclohex-3-ene-1-carbaldehyde",W524409-1KG
+Vanillon,2214,acetovanillone,498-02-2,Vanillon,1/1g,,False,dipropylene glycol,0.5,0.98,6,main,2214,COC1=CC(=CC=C1O)C(C)=O,1-(4-hydroxy-3-methoxyphenyl)ethanone,ACRO102421000
+Vanillon_1-1_0.5ml,2214,acetovanillone,498-02-2,Vanillon,1/1,1.0,False,dipropylene glycol,0.5,0.98,,pilot,2214,COC1=CC(=CC=C1O)C(C)=O,1-(4-hydroxy-3-methoxyphenyl)ethanone,ACRO102421000

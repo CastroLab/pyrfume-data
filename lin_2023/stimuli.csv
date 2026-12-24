@@ -1,0 +1,82 @@
+Stimulus,CID,name,dilution_log10,dilution_fold,solvent
+1-heptanol_1e-4,8129,1-heptanol,-4,10000,ctx buffer
+1-heptanol_1e-5,8129,1-heptanol,-5,100000,ctx buffer
+1-heptanol_1e-6,8129,1-heptanol,-6,1000000,ctx buffer
+1-hexanol_1e-4,8103,1-hexanol,-4,10000,ctx buffer
+1-hexanol_1e-5,8103,1-hexanol,-5,100000,ctx buffer
+1-hexanol_1e-6,8103,1-hexanol,-6,1000000,ctx buffer
+1-nonanol_1e-4,8914,1-nonanol,-4,10000,ctx buffer
+1-nonanol_1e-5,8914,1-nonanol,-5,100000,ctx buffer
+1-nonanol_1e-6,8914,1-nonanol,-6,1000000,ctx buffer
+1-octanol_1e-4,957,1-octanol,-4,10000,ctx buffer
+1-octanol_1e-5,957,1-octanol,-5,100000,ctx buffer
+1-octanol_1e-6,957,1-octanol,-6,1000000,ctx buffer
+1-octanol_1e-7,957,1-octanol,-7,10000000,ctx buffer
+1-octanol_1e-8,957,1-octanol,-8,100000000,ctx buffer
+1-pentanol_1e-4,6276,1-pentanol,-4,10000,ctx buffer
+1-pentanol_1e-5,6276,1-pentanol,-5,100000,ctx buffer
+1-pentanol_1e-6,6276,1-pentanol,-6,1000000,ctx buffer
+1-pentanol_1e-7,6276,1-pentanol,-7,10000000,ctx buffer
+1-pentanol_1e-8,6276,1-pentanol,-8,100000000,ctx buffer
+2-3-pentanedione_1e-4,11747,"2,3-pentanedione",-4,10000,ctx buffer
+2-3-pentanedione_1e-5,11747,"2,3-pentanedione",-5,100000,ctx buffer
+2-3-pentanedione_1e-6,11747,"2,3-pentanedione",-6,1000000,ctx buffer
+2-4-5-trimethylthiazole_1e-4,61653,"2,4,5-trimethylthiazole",-4,10000,ctx buffer
+2-4-5-trimethylthiazole_1e-5,61653,"2,4,5-trimethylthiazole",-5,100000,ctx buffer
+2-4-5-trimethylthiazole_1e-6,61653,"2,4,5-trimethylthiazole",-6,1000000,ctx buffer
+2-5-dimethyl-pyrazine_1e-4,31252,"2,5-dimethyl pyrazine",-4,10000,ctx buffer
+2-5-dimethyl-pyrazine_1e-5,31252,"2,5-dimethyl pyrazine",-5,100000,ctx buffer
+2-5-dimethyl-pyrazine_1e-6,31252,"2,5-dimethyl pyrazine",-6,1000000,ctx buffer
+2-butanone_1e-4,6569,2-butanone,-4,10000,ctx buffer
+2-butanone_1e-5,6569,2-butanone,-5,100000,ctx buffer
+2-butanone_1e-6,6569,2-butanone,-6,1000000,ctx buffer
+2-heptanone_1e-4,8051,2-heptanone,-4,10000,ctx buffer
+2-heptanone_1e-5,8051,2-heptanone,-5,100000,ctx buffer
+2-heptanone_1e-6,8051,2-heptanone,-6,1000000,ctx buffer
+2-isobutylthiazole_1e-4,62725,2-isobutylthiazole,-4,10000,ctx buffer
+2-isobutylthiazole_1e-5,62725,2-isobutylthiazole,-5,100000,ctx buffer
+2-isobutylthiazole_1e-6,62725,2-isobutylthiazole,-6,1000000,ctx buffer
+2-methyl-pyrazine_1e-4,7976,2-methyl pyrazine,-4,10000,ctx buffer
+2-methyl-pyrazine_1e-5,7976,2-methyl pyrazine,-5,100000,ctx buffer
+2-methyl-pyrazine_1e-6,7976,2-methyl pyrazine,-6,1000000,ctx buffer
+2-nonanone_1e-4,13187,2-nonanone,-4,10000,ctx buffer
+2-nonanone_1e-5,13187,2-nonanone,-5,100000,ctx buffer
+2-nonanone_1e-6,13187,2-nonanone,-6,1000000,ctx buffer
+benzaldehyde_1e-4,240,benzaldehyde,-4,10000,ctx buffer
+benzaldehyde_1e-5,240,benzaldehyde,-5,100000,ctx buffer
+benzaldehyde_1e-6,240,benzaldehyde,-6,1000000,ctx buffer
+benzaldehyde_1e-7,240,benzaldehyde,-7,10000000,ctx buffer
+benzaldehyde_1e-8,240,benzaldehyde,-8,100000000,ctx buffer
+butyl-butyrate_1e-4,7983,butyl butyrate,-4,10000,ctx buffer
+butyl-butyrate_1e-5,7983,butyl butyrate,-5,100000,ctx buffer
+butyl-butyrate_1e-6,7983,butyl butyrate,-6,1000000,ctx buffer
+diacetyl_1e-4,650,diacetyl,-4,10000,ctx buffer
+diacetyl_1e-5,650,diacetyl,-5,100000,ctx buffer
+diacetyl_1e-6,650,diacetyl,-6,1000000,ctx buffer
+diacetyl_1e-7,650,diacetyl,-7,10000000,ctx buffer
+diacetyl_1e-8,650,diacetyl,-8,100000000,ctx buffer
+ethyl-acetate_1e-4,8857,ethyl acetate,-4,10000,ctx buffer
+ethyl-acetate_1e-5,8857,ethyl acetate,-5,100000,ctx buffer
+ethyl-acetate_1e-6,8857,ethyl acetate,-6,1000000,ctx buffer
+ethyl-acetate_1e-7,8857,ethyl acetate,-7,10000000,ctx buffer
+ethyl-acetate_1e-8,8857,ethyl acetate,-8,100000000,ctx buffer
+ethyl-butyrate_1e-4,7762,ethyl butyrate,-4,10000,ctx buffer
+ethyl-butyrate_1e-5,7762,ethyl butyrate,-5,100000,ctx buffer
+ethyl-butyrate_1e-6,7762,ethyl butyrate,-6,1000000,ctx buffer
+ethyl-heptanoate_1e-4,7797,ethyl heptanoate,-4,10000,ctx buffer
+ethyl-heptanoate_1e-5,7797,ethyl heptanoate,-5,100000,ctx buffer
+ethyl-heptanoate_1e-6,7797,ethyl heptanoate,-6,1000000,ctx buffer
+geraniol_1e-4,637566,geraniol,-4,10000,ctx buffer
+geraniol_1e-5,637566,geraniol,-5,100000,ctx buffer
+geraniol_1e-6,637566,geraniol,-6,1000000,ctx buffer
+isoamyl-alcohol_1e-4,31260,isoamyl alcohol,-4,10000,ctx buffer
+isoamyl-alcohol_1e-5,31260,isoamyl alcohol,-5,100000,ctx buffer
+isoamyl-alcohol_1e-6,31260,isoamyl alcohol,-6,1000000,ctx buffer
+isoamyl-alcohol_1e-7,31260,isoamyl alcohol,-7,10000000,ctx buffer
+isoamyl-alcohol_1e-8,31260,isoamyl alcohol,-8,100000000,ctx buffer
+methyl-salicylate_1e-4,4133,methyl salicylate,-4,10000,ctx buffer
+methyl-salicylate_1e-5,4133,methyl salicylate,-5,100000,ctx buffer
+methyl-salicylate_1e-6,4133,methyl salicylate,-6,1000000,ctx buffer
+pentyl-acetate_1e-4,12348,pentyl acetate,-4,10000,ctx buffer
+pentyl-acetate_1e-5,12348,pentyl acetate,-5,100000,ctx buffer
+pentyl-acetate_1e-6,12348,pentyl acetate,-6,1000000,ctx buffer
