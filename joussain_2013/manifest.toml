@@ -1,0 +1,37 @@
+# Manifest for Joussain et al., 2013: mean pleasantness and intensity of 25 odorant molecules in young and older adults (two experiments)
+[source]
+doi = "10.1371/journal.pone.0061376"
+url = "https://doi.org/10.1371/journal.pone.0061376.t001"
+title = "Effect of aging on hedonic appreciation of pleasant and unpleasant odors"
+authors = "P Joussain, M Thevenet, C Rouby, M Bensafi"
+year = 2013
+tags = "human;pleasantness;intensity;academic"
+license = "CC-BY-4.0"
+license_url = "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3634785/"
+license_class = "oa_supplement"
+accessed = 2026-12-24
+extra = """Table 1 of a PLoS ONE article (PMC3634785: "This is an open-access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are properly credited."), as published on Figshare (article 690028, license CC BY 4.0).
+Per-stimulus aggregates only (no per-subject data released): mean and SEM of pleasantness and intensity ratings on 1-9 scales ("from 1 (not at all intense/pleasant) to 9 (very intense/pleasant)") for young and older adults. Experiment 1: 25 odorants, 19 young (mean age 20.8) + 19 older (59.8). Experiment 2 (EEG session): 20 of the 25 odorants (ABU, IVA, THA, SAN, TMA dropped); the paper says "Thirty-three participants were tested (17 young adults ...; 19 older subjects ...)" (17 + 19 = 36, inconsistent with 33); n_subjects reports the printed group sizes.
+Odorants (odorants.py): code, name, CAS and % v/v dilution in mineral oil exactly as printed in the Methods (Experiment 1; dilutions chosen for ~1 Pa gas-phase partial pressure; Experiment 2 presumably the same dilutions, not restated). All 25 resolve uniquely by CAS. Name/CAS conflicts in the paper, resolved by following the CAS: APA printed 'Amyl PhenylAcetate' but CAS 102-19-2 is isoamyl phenylacetate (CID 7600); CAR printed 'Carvone-l' but CAS 99-49-0 is carvone without stereo, so CID 7439 (stereo unspecified) rather than (R)-(-)-carvone. SAN 'Santalol' CAS 115-71-9 = alpha-santalol (CID 11085337)."""
+
+[raw]
+"Table_1.xls" = "Table 1 as downloaded from Figshare (file 1034110, md5 62e3589a4806fc3b878e9e9b94c73ef0): odorant code x (mean, sem) x experiment x measure x age group"
+
+[processed]
+"molecules.csv" = "25 molecules (PubChem, offline bulk resolver)"
+"stimuli.csv" = "25 odorants: Stimulus (paper code), CID, name (as printed), CAS, concentration_pct_v_v, solvent"
+"behavior_1.csv" = "90 rows, one per odorant x experiment x age group: Stimulus, experiment (1/2), age_group (young/old), n_subjects, pleasantness_mean_1_9, pleasantness_sem, intensity_mean_1_9, intensity_sem"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"odorants.py" = "Odorant codes, names, CAS and dilutions transcribed from the paper's Methods (imported by main.py and build_cids_cache.py)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "QC: counts, CID list, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 25
+n_molecules = 25
+n_rows = 90
+unresolved_stimuli = 0
+notes = "Group aggregates (mean, SEM) only. Two name/CAS conflicts in the paper resolved by CAS (APA, CAR). qc.py 7/7 pass."

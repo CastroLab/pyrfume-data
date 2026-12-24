@@ -1,0 +1,26 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+460,124.14,COC1=CC=CC=C1O,2-methoxyphenol,guaiacol
+1133,92.12,C(C(=O)O)S,2-sulfanylacetic acid,mercaptoacetic acid
+1146,59.11,CN(C)C,"N,N-dimethylmethanamine",trimethylamine
+3314,164.2,COC1=C(C=CC(=C1)CC=C)O,2-methoxy-4-prop-2-enylphenol,eugenol
+6054,122.17,C1=CC=C(C=C1)CCO,2-phenylethanol,2-phenylethanol
+7410,120.15,CC(=O)C1=CC=CC=C1,1-phenylethanone,acetophenone
+7439,150.22,CC1=CCC(CC1=O)C(=C)C,2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-one,carvone
+7583,170.21,C1=CC=C(C=C1)OC2=CC=CC=C2,phenoxybenzene,diphenyl ether
+7600,206.28,CC(C)CCOC(=O)CC1=CC=CC=C1,3-methylbutyl 2-phenylacetate,isoamyl phenylacetate
+7762,116.16,CCCC(=O)OCC,ethyl butanoate,ethyl butyrate
+8129,116.2,CCCCCCCO,heptan-1-ol,1-heptanol
+8130,114.19,CCCCCCC=O,heptanal,heptanal
+8174,158.28,CCCCCCCCCCO,decan-1-ol,1-decanol
+8194,184.32,CCCCCCCCCCCC=O,dodecanal,dodecanal
+8635,151.16,COC(=O)C1=CC=CC=C1N,methyl 2-aminobenzoate,methyl anthranilate
+8785,150.18,CC(=O)OCC1=CC=CC=C1,benzyl acetate,benzyl acetate
+8892,116.16,CCCCCC(=O)O,hexanoic acid,hexanoic acid
+10430,102.13,CC(C)CC(=O)O,3-methylbutanoic acid,isovaleric acid
+10890,158.24,CCCCCOC(=O)CCC,pentyl butanoate,amyl butyrate
+12178,102.18,CCCC(CC)O,hexan-3-ol,3-hexanol
+26955,192.3,CC1=C(C(CCC1)(C)C)C=CC(=O)C,"4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one","3-buten-2-one, 4-(2,6,6-trimethyl-1-cyclohexen-1-yl)-"
+31266,156.22,CCCCCC(=O)OCC=C,prop-2-enyl hexanoate,allyl hexanoate
+31276,130.19,CC(C)CCOC(=O)C,3-methylbutyl acetate,isoamyl acetate
+637566,154.25,CC(=CCC/C(=C/CO)/C)C,"(2E)-3,7-dimethylocta-2,6-dien-1-ol",geraniol
+11085337,220.36,C/C(=C/CC[C@@]1(C2C[C@H]3C1([C@H]3C2)C)C)/CO,"(Z)-5-[(1S,3R,6R)-2,3-dimethyl-3-tricyclo[2.2.1.02,6]heptanyl]-2-methylpent-2-en-1-ol",alpha-santalol
