@@ -66,7 +66,7 @@ def main():
         s = pd.DataFrame({"Subject": df["Subject"], "experiment": exp, "age_years": df["age"].astype(int),
                           "sex": df["gender"].map({"F": "female", "M": "male"})})
         if exp == 4:
-            s["exposed_nostril"] = df["nostril"].map({"L": "left", "R": "right"})
+            s["treated_nostril"] = df["nostril"].map({"L": "left", "R": "right"})
             s["day_order"] = df["order"].str.replace("SAL", "saline").str.replace("TTC", "tetracaine").str.replace(" -> ", "_then_")
         subj.append(s)
         for col in df.columns:

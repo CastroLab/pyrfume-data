@@ -1,4 +1,4 @@
-Subject,experiment,age_years,sex,exposed_nostril,day_order
+Subject,experiment,age_years,sex,treated_nostril,day_order
 E1_S01,1,21,female,,
 E1_S02,1,21,female,,
 E1_S03,1,22,male,,
