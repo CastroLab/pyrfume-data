@@ -1,0 +1,44 @@
+{
+ "lookups": {
+  "2,5-dihydro-2,4,5-trimethylthiazoline": {
+   "candidates": [
+    263626
+   ],
+   "cid": 263626,
+   "figure_inchikey": "CIEKNJJOENYFQL-UHFFFAOYSA-N",
+   "figure_smiles": "CC1=NC(C)C(C)S1",
+   "note": "unique name match confirmed by InChIKey of structure drawn in Fig. 2A",
+   "pubchem_inchikey": "CIEKNJJOENYFQL-UHFFFAOYSA-N",
+   "via": "name"
+  },
+  "acetophenone": {
+   "candidates": [
+    7410
+   ],
+   "cid": 7410,
+   "figure_inchikey": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+   "figure_smiles": "CC(=O)c1ccccc1",
+   "note": "unique name match confirmed by InChIKey of structure drawn in Fig. 2A",
+   "pubchem_inchikey": "KWOLFJPFCHCOCG-UHFFFAOYSA-N",
+   "via": "name"
+  }
+ },
+ "properties": {
+  "263626": {
+   "CID": 263626,
+   "IUPACName": "2,4,5-trimethyl-4,5-dihydro-1,3-thiazole",
+   "IsomericSMILES": "CC1C(SC(=N1)C)C",
+   "MolecularWeight": 129.23,
+   "name": "2,5-dihydro-2,4,5-trimethylthiazoline"
+  },
+  "7410": {
+   "CID": 7410,
+   "IUPACName": "1-phenylethanone",
+   "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+   "MolecularWeight": 120.15,
+   "name": "acetophenone"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

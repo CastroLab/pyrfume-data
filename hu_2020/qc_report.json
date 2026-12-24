@@ -1,0 +1,667 @@
+{
+ "archive": "hu_2020",
+ "n_checks": 30,
+ "n_failed": 1,
+ "checks": [
+  {
+   "check": "pS6 ORs per condition",
+   "paper": "1088 intact OR genes (Methods)",
+   "archive": {
+    "ACT_0.01pct": 1088,
+    "ACT_0.1pct": 1088,
+    "ACT_100pct": 1088,
+    "ACT_1pct": 1088,
+    "TMT_0.01pct": 1088,
+    "TMT_0.1pct": 1088,
+    "TMT_100pct": 1088,
+    "TMT_1pct": 1088
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "luciferase ORs",
+   "paper": "516 out of the 1088 ... ORs (Fig. 4A legend)",
+   "archive": 516,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "DREAM re-analysis ORs",
+   "paper": "1087 ORs (verification note; Ext. Data 5-3)",
+   "archive": 1087,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "stimuli",
+   "paper": "ACT, TMT x 0.01/0.1/1/100 % (pS6); ACT 3/30/300 uM (in vitro); 5 % ACT (DREAM); ACT 1/100 % (Jiang 2015 re-analysis)",
+   "archive": 14,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "measurement rows",
+   "paper": "8x1088 + 3x516 + 1087 + 2x87x2 = 11687",
+   "archive": 11687,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "ORs FDR<0.05 & logFC>0 per condition",
+   "paper": "Fig. 2B/D legends: {'ACT_0.01pct': 6, 'ACT_0.1pct': 9, 'ACT_1pct': 33, 'ACT_100pct': 115, 'TMT_0.01pct': 3, 'TMT_0.1pct': 15, 'TMT_1pct': 41, 'TMT_100pct': 68}",
+   "archive": {
+    "ACT_0.01pct": 6,
+    "ACT_0.1pct": 9,
+    "ACT_100pct": 115,
+    "ACT_1pct": 33,
+    "TMT_0.01pct": 3,
+    "TMT_0.1pct": 15,
+    "TMT_100pct": 68,
+    "TMT_1pct": 41
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "ORs FDR<0.001 & logFC>0 per condition",
+   "paper": "Fig. 2B/D legends (1% ACT not legible): {'ACT_0.01pct': 3, 'ACT_0.1pct': 8, 'ACT_100pct': 34, 'TMT_0.01pct': 3, 'TMT_0.1pct': 9, 'TMT_1pct': 30, 'TMT_100pct': 33}",
+   "archive": {
+    "ACT_0.01pct": 3,
+    "ACT_0.1pct": 8,
+    "ACT_100pct": 34,
+    "ACT_1pct": 4,
+    "TMT_0.01pct": 3,
+    "TMT_0.1pct": 9,
+    "TMT_100pct": 33,
+    "TMT_1pct": 30
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "union of enriched ORs",
+   "paper": "138 ACT enriched ORs (Ext. Data 3-3), 80 TMT (Ext. Data 3-4)",
+   "archive": {
+    "ACT": 138,
+    "TMT": 80
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "Olfr923 at 0.01% ACT",
+   "paper": "FDR corrected p = 1.56 x 10^-13, Log2FC = 2.96",
+   "archive": [
+    1.56310769357272e-13,
+    2.9585710125571
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "Olfr983 at 0.01% ACT",
+   "paper": "FDR corrected p = 2.55 x 10^-9, Log2FC = 1.88",
+   "archive": [
+    2.54941810094738e-09,
+    1.87601220098579
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "most significant OR",
+   "paper": "Olfr376 most significant at 1% ACT; Olfr30 at 100% ACT; Olfr531 at 100% TMT",
+   "archive": {
+    "ACT_1pct": "Olfr376",
+    "ACT_100pct": "Olfr30",
+    "TMT_100pct": "Olfr531"
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "Olfr923 rank in DREAM re-analysis",
+   "paper": "Olfr923 now ranks fifth ... 5% ACT DREAM (Discussion)",
+   "archive": 5,
+   "ok": true,
+   "note": "rank by log2FC (most negative first) among the 44 DREAM ORs of Ext. Data 5-2"
+  },
+  {
+   "check": "Ext. Data 5-2 DREAM logFC equals Ext. Data 5-3",
+   "paper": "same values",
+   "archive": 0.0,
+   "ok": true,
+   "note": "FDR values in Ext. Data 5-2 differ slightly from 5-3 (e.g. Olfr145 2.39e-10 vs 1.88e-10); archive uses 5-3, the full table"
+  },
+  {
+   "check": "luciferase normalization anchor",
+   "paper": "100% = Olfr1126 at 300 uM ACT (Fig. 4 legend)",
+   "archive": 100.0,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "in vitro activated ORs (300 uM > 2.33)",
+   "paper": "105 in vitro activated ORs (Results)",
+   "archive": 106,
+   "ok": false,
+   "note": "KNOWN DISCREPANCY: Ext. Data 4-1 gives 106 ORs above 2.33 at 300 uM (106th: Olfr736 = 2.48); the extra OR is not in vivo enriched, so the 46-overlap count still matches. Data kept as released."
+  },
+  {
+   "check": "Olfr923 in vitro rank at 300 uM",
+   "paper": "Olfr923 ranked 32nd out of the 105 responsive ORs (Discussion)",
+   "archive": 32,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "in vivo enriched tested / activated in vitro",
+   "paper": "89 out of the 138 ... tested in vitro and 46 (52%) were activated",
+   "archive": [
+    89,
+    46
+   ],
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "Jiang re-analysis rows vs source",
+   "paper": "Ext. Data 4-2: 86 Jiang ACT ORs + Olfr888 (87 rows) x 2 conc x 2 pipelines",
+   "archive": {
+    "rows": 348,
+    "raw_ORs": 87,
+    "ORs": 87,
+    "jiang_flagged": 86
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "Jiang 86 ORs also enriched here",
+   "paper": "Out of the total 86 ACT responsive ORs reported by Jiang et al. (2015), 51 of these ORs were also identified by our current study (Discussion)",
+   "archive": 51,
+   "ok": true,
+   "note": "enriched = FDR < 0.05 and logFC > 0 at any ACT concentration in physiology_1"
+  },
+  {
+   "check": "Ext. Data 4-2 '2019 fastq' columns equal physiology_1",
+   "paper": "same edgeR results",
+   "archive": 2.347292609857515e-13,
+   "ok": true,
+   "note": "max abs logFC diff or relative FDR diff; these columns are therefore not copied into physiology_4"
+  },
+  {
+   "check": "physiology_4 missing values",
+   "paper": "Ext. Data 4-2 has one literal 'NA' (edgeR NA logFC, FDR = 1)",
+   "archive": {
+    "raw_NA_cells": [
+     [
+      "Olfr1245",
+      1
+     ]
+    ],
+    "archive_blank": [
+     [
+      "ACT_1pct_Jiang2015",
+      "Olfr1245",
+      "CDS+Bowtie"
+     ]
+    ]
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_4 ranges",
+   "paper": "FDR in [0,1]; no blanks; unique Stimulus x Subject x pipeline",
+   "archive": {
+    "logFC_min": -1.53909069393025,
+    "logFC_max": 9.08137587201795
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "dorsal/ventral classification",
+   "paper": "412 and 558 ORs ... dorsal and ventral; 117 unclassified",
+   "archive": {
+    "ventral": 558,
+    "dorsal": 412,
+    "unclassified": 117
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_1 ranges",
+   "paper": "p, FDR in [0,1]; FDR >= raw p; reads >= 0 integers; no blanks",
+   "archive": {
+    "logFC_min": -5.5418816,
+    "logFC_max": 6.41265345744
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_3 ranges",
+   "paper": "p, FDR in [0,1]; FDR >= raw p; reads >= 0 integers; no blanks",
+   "archive": {
+    "logFC_min": -3.81043399469144,
+    "logFC_max": 2.7397659384243
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "physiology_2 range",
+   "paper": "normalized % (can be negative per source)",
+   "archive": {
+    "min": -6.38611239546053,
+    "max": 146.100836763575
+   },
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "per-condition files vs summary sheets (Ext. Data 2-11/2-12)",
+   "paper": "same edgeR results (summary has more digits)",
+   "archive": {
+    "ACT_0.01pct": 2.7021800587750235e-13,
+    "ACT_0.1pct": 3.022220251835961e-09,
+    "ACT_1pct": 7.884618516271148e-14,
+    "ACT_100pct": 1.780490913303262e-16,
+    "TMT_0.01pct": 0.0008017632421576883,
+    "TMT_0.1pct": 1.286518730245118e-16,
+    "TMT_1pct": 1.6209671244644627e-16,
+    "TMT_100pct": 1.6398455685847546e-16
+   },
+   "ok": true,
+   "note": "max abs logFC diff or relative FDR diff; non-zero only from rounding in s10/s13"
+  },
+  {
+   "check": "Ext. Data 3-3 '5% ACT' columns equal DREAM re-analysis",
+   "paper": "same values",
+   "archive": 4.9439619065339e-17,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "random row spot checks (5 per table)",
+   "paper": "raw xlsx",
+   "archive": "25/25 match",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "check": "CIDs",
+   "paper": "acetophenone; 2,5-dihydro-2,4,5-trimethylthiazoline (Fig. 2A structures)",
+   "archive": [
+    {
+     "CID": 7410,
+     "IsomericSMILES": "CC(=O)C1=CC=CC=C1",
+     "name": "acetophenone"
+    },
+    {
+     "CID": 263626,
+     "IsomericSMILES": "CC1C(SC(=N1)C)C",
+     "name": "2,5-dihydro-2,4,5-trimethylthiazoline"
+    }
+   ],
+   "ok": true,
+   "note": "both confirmed by InChIKey of Fig. 2A structure (cids_cache.json)"
+  }
+ ],
+ "spot_checks": [
+  {
+   "table": "physiology_1",
+   "Stimulus": "ACT_100pct",
+   "Subject": "Olfr502",
+   "archive": [
+    1.19421565863336,
+    0.0150486774398335,
+    0.10545153790326,
+    15.0,
+    147.0
+   ],
+   "raw": [
+    1.19421565863336,
+    0.0150486774398335,
+    0.10545153790326,
+    15,
+    147
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "TMT_100pct",
+   "Subject": "Olfr918",
+   "archive": [
+    -1.01080911380659,
+    0.147798056010985,
+    0.299383223637755,
+    19.0,
+    11.0
+   ],
+   "raw": [
+    -1.01080911380659,
+    0.147798056010985,
+    0.299383223637755,
+    19,
+    11
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "TMT_100pct",
+   "Subject": "Olfr547",
+   "archive": [
+    -1.43488691998574,
+    0.171762968961726,
+    0.324494267086413,
+    3.0,
+    4.0
+   ],
+   "raw": [
+    -1.43488691998574,
+    0.171762968961726,
+    0.324494267086413,
+    3,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "TMT_1pct",
+   "Subject": "Olfr1198",
+   "archive": [
+    0.130700087681682,
+    0.760001796876103,
+    1.0,
+    39.0,
+    38.0
+   ],
+   "raw": [
+    0.130700087681682,
+    0.760001796876103,
+    1,
+    39,
+    38
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_1",
+   "Stimulus": "TMT_0.1pct",
+   "Subject": "Olfr39",
+   "archive": [
+    -0.333228600486353,
+    0.582496279124543,
+    1.0,
+    20.0,
+    12.0
+   ],
+   "raw": [
+    -0.333228600486353,
+    0.582496279124543,
+    1,
+    20,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_3",
+   "Stimulus": "ACT_5pct_DREAM",
+   "Subject": "Olfr704",
+   "archive": [
+    0.0533397159484535,
+    0.885437551780414,
+    0.991999707158352,
+    23.0,
+    23.0
+   ],
+   "raw": [
+    0.0533397159484535,
+    0.885437551780414,
+    0.991999707158352,
+    23,
+    23
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_3",
+   "Stimulus": "ACT_5pct_DREAM",
+   "Subject": "Olfr1387",
+   "archive": [
+    -0.274881616093925,
+    0.102007523114683,
+    0.435368034326945,
+    201.0,
+    136.0
+   ],
+   "raw": [
+    -0.274881616093925,
+    0.102007523114683,
+    0.435368034326945,
+    201,
+    136
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_3",
+   "Stimulus": "ACT_5pct_DREAM",
+   "Subject": "Olfr1233",
+   "archive": [
+    -0.141504912536061,
+    0.687561744374235,
+    0.897214425131805,
+    28.0,
+    26.0
+   ],
+   "raw": [
+    -0.141504912536061,
+    0.687561744374235,
+    0.897214425131805,
+    28,
+    26
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_3",
+   "Stimulus": "ACT_5pct_DREAM",
+   "Subject": "Olfr805",
+   "archive": [
+    -0.435289799452595,
+    0.013224089300181,
+    0.179682313366209,
+    180.0,
+    155.0
+   ],
+   "raw": [
+    -0.435289799452595,
+    0.013224089300181,
+    0.179682313366209,
+    180,
+    155
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_3",
+   "Stimulus": "ACT_5pct_DREAM",
+   "Subject": "Olfr235",
+   "archive": [
+    -0.324244871371206,
+    0.0304395888201507,
+    0.274959162346642,
+    232.0,
+    242.0
+   ],
+   "raw": [
+    -0.324244871371206,
+    0.0304395888201507,
+    0.274959162346642,
+    232,
+    242
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "ACT_300uM",
+   "Subject": "Olfr76",
+   "archive": -0.172198557853666,
+   "raw": -0.172198557853666,
+   "ok": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "ACT_30uM",
+   "Subject": "Olfr51",
+   "archive": 0.94961959743104,
+   "raw": 0.94961959743104,
+   "ok": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "ACT_3uM",
+   "Subject": "Olfr550",
+   "archive": 1.54920609114044,
+   "raw": 1.54920609114044,
+   "ok": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "ACT_300uM",
+   "Subject": "Olfr738",
+   "archive": 35.7709700961345,
+   "raw": 35.7709700961345,
+   "ok": true
+  },
+  {
+   "table": "physiology_2",
+   "Stimulus": "ACT_3uM",
+   "Subject": "Olfr183",
+   "archive": -0.212773901364939,
+   "raw": -0.212773901364939,
+   "ok": true
+  },
+  {
+   "table": "physiology_4",
+   "Stimulus": "ACT_100pct_Jiang2015",
+   "Subject": "Olfr196",
+   "pipeline": "CDS+Bowtie",
+   "archive": [
+    1.67378051517471,
+    0.216399843585158
+   ],
+   "raw": [
+    1.67378051517471,
+    0.216399843585158
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_4",
+   "Stimulus": "ACT_1pct_Jiang2015",
+   "Subject": "Olfr1513",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    0.0961030517280922,
+    0.998098316425449
+   ],
+   "raw": [
+    0.0961030517280922,
+    0.998098316425449
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_4",
+   "Stimulus": "ACT_1pct_Jiang2015",
+   "Subject": "Olfr1463",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    1.378731862022,
+    0.129354137928186
+   ],
+   "raw": [
+    1.378731862022,
+    0.129354137928186
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_4",
+   "Stimulus": "ACT_100pct_Jiang2015",
+   "Subject": "Olfr1451",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    2.00692156791169,
+    0.20827457004093
+   ],
+   "raw": [
+    2.00692156791169,
+    0.20827457004093
+   ],
+   "ok": true
+  },
+  {
+   "table": "physiology_4",
+   "Stimulus": "ACT_1pct_Jiang2015",
+   "Subject": "Olfr937",
+   "pipeline": "UTR+STAR",
+   "archive": [
+    3.73799498107175,
+    0.0384754478741798
+   ],
+   "raw": [
+    3.73799498107175,
+    0.0384754478741798
+   ],
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr1393",
+   "archive": 2.64484110318696,
+   "raw": 2.64484110318696,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr894",
+   "archive": -0.278422395895819,
+   "raw": -0.278422395895819,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr850",
+   "archive": -0.70135932524929,
+   "raw": -0.70135932524929,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr111",
+   "archive": 1.27743465368938,
+   "raw": 1.27743465368938,
+   "ok": true
+  },
+  {
+   "table": "subjects",
+   "Subject": "Olfr768",
+   "archive": -0.0227600245099842,
+   "raw": -0.0227600245099842,
+   "ok": true
+  }
+ ]
+}

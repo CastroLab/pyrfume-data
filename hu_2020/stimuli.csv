@@ -1,0 +1,15 @@
+Stimulus,CID,name,concentration_pct_v_v,concentration_uM,solvent,assay
+ACT_0.01pct,7410,acetophenone,0.01,,water,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+ACT_0.1pct,7410,acetophenone,0.1,,water,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+ACT_100pct,7410,acetophenone,100.0,,,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+ACT_100pct_Jiang2015,7410,acetophenone,100.0,,,"pS6-IP-Seq in vivo (Jiang et al. 2015 data, fastq re-analysed)"
+ACT_1pct,7410,acetophenone,1.0,,water,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+ACT_1pct_Jiang2015,7410,acetophenone,1.0,,,"pS6-IP-Seq in vivo (Jiang et al. 2015 data, fastq re-analysed)"
+ACT_300uM,7410,acetophenone,,300.0,,cAMP luciferase reporter in Hana3A cells (data of Jiang et al. 2015)
+ACT_30uM,7410,acetophenone,,30.0,,cAMP luciferase reporter in Hana3A cells (data of Jiang et al. 2015)
+ACT_3uM,7410,acetophenone,,3.0,,cAMP luciferase reporter in Hana3A cells (data of Jiang et al. 2015)
+ACT_5pct_DREAM,7410,acetophenone,5.0,,,"DREAM in vivo (von der Weid et al. 2015 data, re-analysed)"
+TMT_0.01pct,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",0.01,,water,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+TMT_0.1pct,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",0.1,,water,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+TMT_100pct,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",100.0,,,pS6-IP-Seq in vivo (starting concentration on blotting paper)
+TMT_1pct,263626,"2,5-dihydro-2,4,5-trimethylthiazoline",1.0,,water,pS6-IP-Seq in vivo (starting concentration on blotting paper)
