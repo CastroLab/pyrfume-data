@@ -1,0 +1,82 @@
+{
+ "archive": "kittrell_2018",
+ "n_checks": 9,
+ "n_pass": 9,
+ "checks": [
+  {
+   "check": "n_pre_surgery_54",
+   "pass": true,
+   "detail": "54"
+  },
+  {
+   "check": "n_post_surgery_vs_paper_141",
+   "pass": true,
+   "detail": "143 post-surgery rows in the sheet (paper: 141); includes 1 'Band' (gastric band, not RYGB) and 1 further row; kept as released"
+  },
+  {
+   "check": "n_stimuli_4",
+   "pass": true,
+   "detail": [
+    "banana",
+    "coffee",
+    "gasoline",
+    "rose"
+   ]
+  },
+  {
+   "check": "behavior_rows_subjects_x_4",
+   "pass": true,
+   "detail": "788"
+  },
+  {
+   "check": "range_1_9",
+   "pass": true,
+   "detail": "min 1.0 max 9.0; non-integer values: [1.5, 5.5] (marks between boxes)"
+  },
+  {
+   "check": "n_missing_ratings",
+   "pass": true,
+   "detail": {
+    "banana": 6,
+    "coffee": 7,
+    "gasoline": 7,
+    "rose": 6
+   }
+  },
+  {
+   "check": "gasoline_least_pleasant",
+   "pass": true,
+   "detail": {
+    "banana": 3.11,
+    "coffee": 3.38,
+    "gasoline": 6.56,
+    "rose": 2.54
+   }
+  },
+  {
+   "check": "behavior_spot_checks_8",
+   "pass": true,
+   "detail": [
+    "survey 623 banana: xlsx 6 archive 6.0",
+    "survey 18 coffee: xlsx 9 archive 9.0",
+    "survey 49 gasoline: xlsx 5 archive 5.0",
+    "survey 21 coffee: xlsx 9 archive 9.0",
+    "survey 74 gasoline: xlsx 9 archive 9.0",
+    "survey 522 rose: xlsx 5 archive 5.0",
+    "survey 685 gasoline: xlsx 6 archive 6.0",
+    "survey 187 banana: xlsx 1 archive 1.0"
+   ]
+  },
+  {
+   "check": "subjects_spot_checks_5",
+   "pass": true,
+   "detail": [
+    "survey 582: BMI pre xlsx 63.4 archive 63.4; sex Female -> female",
+    "survey 110: BMI pre xlsx 41 archive 41.0; sex Female -> female",
+    "survey 118: BMI pre xlsx 39.7 archive 39.7; sex Female -> female",
+    "survey 601: BMI pre xlsx 42.1 archive 42.1; sex nan -> nan",
+    "survey 651: BMI pre xlsx 36.3 archive 36.3; sex Male -> male"
+   ]
+  }
+ ]
+}
