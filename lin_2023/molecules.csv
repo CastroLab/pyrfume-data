@@ -1,0 +1,24 @@
+CID,MolecularWeight,IsomericSMILES,IUPACName,name
+240,106.12,C1=CC=C(C=C1)C=O,benzaldehyde,benzaldehyde
+650,86.09,CC(=O)C(=O)C,"butane-2,3-dione","2,3-butanedione"
+957,130.23,CCCCCCCCO,octan-1-ol,1-octanol
+4133,152.15,COC(=O)C1=CC=CC=C1O,methyl 2-hydroxybenzoate,methyl salicylate
+6276,88.15,CCCCCO,pentan-1-ol,1-pentanol
+6569,72.11,CCC(=O)C,butan-2-one,2-butanone
+7762,116.16,CCCC(=O)OCC,ethyl butanoate,ethyl butyrate
+7797,158.24,CCCCCCC(=O)OCC,ethyl heptanoate,ethyl heptanoate
+7976,94.12,CC1=NC=CN=C1,2-methylpyrazine,2-methylpyrazine
+7983,144.21,CCCCOC(=O)CCC,butyl butanoate,butyl butyrate
+8051,114.19,CCCCCC(=O)C,heptan-2-one,2-heptanone
+8103,102.18,CCCCCCO,hexan-1-ol,1-hexanol
+8129,116.2,CCCCCCCO,heptan-1-ol,1-heptanol
+8857,88.11,CCOC(=O)C,ethyl acetate,ethyl acetate
+8914,144.26,CCCCCCCCCO,nonan-1-ol,1-nonanol
+11747,100.12,CCC(=O)C(=O)C,"pentane-2,3-dione","2,3-pentanedione"
+12348,130.19,CCCCCOC(=O)C,pentyl acetate,amyl acetate
+13187,142.24,CCCCCCCC(=O)C,nonan-2-one,2-nonanone
+31252,108.14,CC1=CN=C(C=N1)C,"2,5-dimethylpyrazine","2,5-dimethylpyrazine"
+31260,88.15,CC(C)CCO,3-methylbutan-1-ol,isoamyl alcohol
+61653,127.21,CC1=C(SC(=N1)C)C,"2,4,5-trimethyl-1,3-thiazole","2,4,5-trimethylthiazole"
+62725,141.24,CC(C)CC1=NC=CS1,"2-(2-methylpropyl)-1,3-thiazole",2-isobutylthiazole
+637566,154.25,CC(=CCC/C(=C/CO)/C)C,"(2E)-3,7-dimethylocta-2,6-dien-1-ol",geraniol
