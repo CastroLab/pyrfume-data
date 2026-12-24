@@ -1,0 +1,76 @@
+# Manifest for Huerta et al., 2016: MOX e-nose (8 Figaro sensors + temperature/humidity) in a home, wine and banana presentations vs background (UCI #362)
+[source]
+doi = "10.1016/j.chemolab.2016.07.004"
+url = "https://archive.ics.uci.edu/dataset/362/gas+sensors+for+home+activity+monitoring"
+title = "Online decorrelation of humidity and temperature in chemical sensors for continuous monitoring"
+authors = "R Huerta, T Mosqueiro, J Fonollosa, NF Rulkov, I Rodriguez-Lujan"
+year = 2016
+tags = "nonbiological;chemosensor;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://archive.ics.uci.edu/dataset/362/gas+sensors+for+home+activity+monitoring"
+license_class = "open"
+accessed = 2026-12-23
+extra = """\
+Paper: Chemometrics and Intelligent Laboratory Systems 157:169-176 (2016); preprint arXiv:1608.01719. \
+Data release: F Huerta, R Huerta (2016) Gas sensors for home activity monitoring [Dataset], UCI Machine Learning \
+Repository, doi 10.24432/C5BS4F, donated 2016-07-14; license on the UCI page: 'This dataset is licensed under a \
+Creative Commons Attribution 4.0 International (CC BY 4.0) license.' (The UB postprint of the paper is CC BY-NC-ND; \
+that applies to the article text, not to the data.) \
+DESIGN: a wireless array of 8 Figaro MOX sensors (R1 TGS2611, R2 TGS2612, R3 TGS2610, R4 TGS2600, R5/R6 TGS2602, \
+R7/R8 TGS2620) plus a Sensirion SHT75 temperature/humidity sensor, in the residence of one of the authors, \
+2015-07-04 to 2015-09-17. A banana or wine was placed close to the sensors (variety/type and amount not reported), \
+or no stimulus (background). Each induction has stimulus onset at t=0, duration dt (0.12-2.31 h), and 1 h of \
+recording before and after; ~1 sample/s (median step 1.0008 s). Resistances in kOhm (paper figure axes), \
+temperature in degC, relative humidity in %. \
+STIMULI: 3 (wine, banana, background control). None is a molecule, so there is no molecules.csv and no CID \
+column; nothing is unresolved in the PubChem sense. \
+COMMITTED vs REMOTE: the full UCI zip (29.1 MB, all 928,991 samples at full resolution) is committed as raw; \
+main.py reads it in memory. Processed tables are derived: inductions.csv (per-induction metadata), physiology_1.csv \
+(per induction x MOX sensor window features) and physiology_2.csv (10-s bin means of all channels). The \
+full-resolution series is not duplicated as a processed CSV (about 105 MB); it is in the committed raw zip. \
+FEATURE DEFINITIONS (physiology_1): windows relative to onset, times t in hours: pre = -1 <= t < 0; \
+stim = 0 <= t <= dt; post = dt < t <= dt + 1. R_pre_mean/R_stim_mean/R_post_mean = arithmetic mean of the \
+sensor resistance over the window; R_stim_min/R_stim_max = extreme sample in stim; R_stim_last = last stim sample; \
+R_stim_min_over_pre_mean = R_stim_min / R_pre_mean (dimensionless; MOX resistance falls for reducing volatiles); \
+n_pre/n_stim/n_post = samples in each window; temp_*/rh_* = SHT75 means over the pre and stim windows (same for \
+all 8 sensor rows of an induction). Empty post window -> blank R_post_mean. \
+BINNING (physiology_2): bin = floor(t*3600/10)*10 s relative to onset (time_bin_start_s, left-closed 10-s bins); \
+values are arithmetic means of the raw samples in the bin; n_samples = samples averaged. Wide form (one column per \
+channel), as in the source. Sum of n_samples equals the raw row count. \
+DISCREPANCIES: (1) UCI lists 919,438 instances; the released HT_Sensor_dataset.dat has 928,991 data rows (all kept). \
+(2) Induction 95 (background, 2015-09-11) is in the metadata but has no time-series rows (in_timeseries=False). \
+(3) Paper Sec. 6 says 34 banana, 36 wine, 30 baseline; the metadata and UCI page give 33 banana, 36 wine, \
+31 background; the archive follows the metadata. (4) Inductions 14 (wine) and 76 (background) end before t=dt \
+(stim_window_truncated=True); induction 76 ends 0.073 h after onset of a 0.30 h window. (5) 513 raw rows repeat the \
+printed timestamp of the previous row within an induction with different sensor values (timestamps are printed \
+with 6 decimals of an hour, 3.6 ms); all are kept (counted per induction in n_duplicate_timestamps). \
+(6) UCI says the mean duration is 42 min; the metadata dt values average 45.1 min. \
+Dates are printed mm-dd-yy in the source (UCI says 'day, month and year', but values such as 07-15-15 are only \
+valid month-first); ISO date in 'date', original in 'raw_date'. t0_hour_of_day is the clock time of onset in \
+decimal hours. \
+OVERLAPS: none known; this home-monitoring release is not part of the other UCI gas-sensor datasets \
+(vergara_2012, vergara_2013, fonollosa_2014/2015/2016 etc.). \
+RELEVANCE: odour sources are natural products (fruit, wine) measured by a non-biological e-nose; the long-term \
+home recordings of the paper (537 days) were not released."""
+
+[raw]
+"uci362_gas_sensors_for_home_activity_monitoring.zip" = "Exact UCI #362 download (https://archive.ics.uci.edu/static/public/362/gas+sensors+for+home+activity+monitoring.zip), renamed only; 29,055,749 bytes, sha256 7c143b9f4402a8205ebe8072c2ce0967c25741f1865e23d650e981053294f395. Contains HT_Sensor_metadata.dat, HT_Sensor_dataset.zip (-> HT_Sensor_dataset.dat, 112,716,095 bytes) and __MACOSX resource forks"
+
+[processed]
+"stimuli.csv" = "3 stimuli: Stimulus (wine, banana, background), name, description, source_class (value in the metadata 'class' column), is_control. No CID: natural products / no-stimulus control"
+"subjects.csv" = "10 channels: Subject (R1-R8 MOX, Temp, Humidity), source_column, manufacturer, model, technology, quantity, unit"
+"inductions.csv" = "100 inductions: Induction (source id), Stimulus, date (ISO), raw_date, t0_hour_of_day, dt_h, in_timeseries, n_samples, t_first_h, t_last_h (time relative to onset, h), n_duplicate_timestamps, stim_window_truncated"
+"physiology_1.csv" = "792 rows = 99 inductions x 8 MOX sensors, long form: Stimulus, Induction, Subject, window sample counts, resistance features in kOhm, ratio, and SHT75 temperature (degC) / RH (%) window means; definitions in [source].extra"
+"physiology_2.csv" = "10-s bin means of all channels, documented wide form: Stimulus, Induction, time_bin_start_s (relative to onset), n_samples, R1_kOhm..R8_kOhm, temp_C, rh_pct; 93,847 bins covering all 928,991 raw samples"
+
+[code]
+"main.py" = "Processing workflow: raw zip -> processed tables (offline, deterministic)"
+"qc.py" = "QC: independent stdlib re-parse of the raw files, reconciliation with UCI page and paper; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 3
+n_molecules = 0
+n_rows = 94752
+unresolved_stimuli = 0
+notes = "No molecules: stimuli are wine, banana and a background control. 17/20 QC checks pass; the 3 failures are documented source inconsistencies (paper vs metadata class counts, missing induction 95, UCI instance count)."

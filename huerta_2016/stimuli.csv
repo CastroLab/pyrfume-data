@@ -1,0 +1,4 @@
+Stimulus,name,description,source_class,is_control
+background,"background home activity, no stimulus presented",Recording of ambient home air with no stimulus placed near the array (control condition),background,True
+banana,banana,"A banana placed close to the sensor array; variety, ripeness and amount not reported",banana,False
+wine,wine,Wine placed close to the sensor array (paper: 'a banana or glass of wine'); type and volume not reported,wine,False
