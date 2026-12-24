@@ -1,0 +1,67 @@
+# Manifest for Carey et al., 2010: single-unit responses of 50 Anopheles gambiae odourant receptors (Drosophila empty neuron) to 110 odourants and 3 diluents
+# LINK-ONLY archive (STANDARDS §12.2): no data files are committed. main.py downloads the raw files from the
+# PMC Open Access bucket, verifies sha256, and builds the tables listed under [outputs] in a build directory outside
+# the repository ($PYRFUME_BUILD_DIR/carey_2010, default ~/.cache/pyrfume-data/carey_2010).
+[source]
+doi = "10.1038/nature08834"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC2833235/"
+title = "Odourant reception in the malaria mosquito Anopheles gambiae"
+authors = "AF Carey, G Wang, CY Su, LJ Zwiebel, JR Carlson"
+year = 2010
+tags = "mosquito;insect;receptorResponse;electrophysiology;academic"
+license = "NIH author manuscript under Nature terms: academic research use only (no open license)"
+license_url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=2833235"
+license_class = "link_only"
+terms = "Users may view, print, copy, download and text and data- mine the content in such documents, for the purposes of academic research, subject always to the full Conditions of use: http://www.nature.com/authors/editorial_policies/license.html#terms"
+accessed = 2026-12-23
+extra = """Nature 464:66-71 (2010), PMID 20130575, PMC2833235 (NIHMS171208, author manuscript). \
+LICENSE: the article <permissions> in the PMC JATS XML (license_url) carry only the Nature author-manuscript terms quoted in `terms`; \
+PMC OA metadata (s3://pmc-oa-opendata/PMC2833235.1/PMC2833235.1.json) gives license_code "TDM" (text and data mining). \
+No open license covers the article or its Supplementary Information, so per STANDARDS §12.2 nothing derived from it is committed; \
+main.py downloads the two SI files from the PMC Open Access bucket (same bytes as PMC's /bin/ links; md5 matches PMC's manifest) and builds the tables locally, by default in $PYRFUME_BUILD_DIR/carey_2010 (~/.cache/pyrfume-data/carey_2010; raw files in its raw/), outside the repository; --in-place is refused while license_class = link_only. \
+No openly licensed redistribution exists: DoOR.data (CC BY-SA 4.0) covers Drosophila receptors only and has no Anopheles/Carey 2010 data; M2OR (2023-04-28) has 0 rows from this DOI. \
+ASSAY: each AgOr expressed in the Drosophila ab3A 'empty neuron' (Or22a-GAL4 > UAS-AgOr); extracellular single-unit recording of the ab3A neuron, \
+response = spikes/s over a 0.5 s stimulus minus the spontaneous firing rate; n = 5-6 sensilla (n = 6 for responses >= 100 spikes/s). \
+STIMULI: 110 odourants at 1e-2 v/v (liquids) or 50 mg in 5 ml (solids) in water, ethanol or paraffin oil (stimuli.solvent, from Methods), \
+plus the three diluent controls (H2O, paraffin oil, 100% ethanol; stimulus_type = diluent) that Supp. Table 2c/2d print below the odourants. \
+Methods: all chiral odourants racemic except (+)/(-)-carvone, (+)/(-)-fenchone and L(+)-lactic acid; those five map to stereo-specific CIDs via their CAS. \
+Carbon dioxide was also tested against all AgOrs with no responses and is not in the tables. \
+VALUES: physiology_1.delta_firing_rate_Hz = Supp. Table 2c (mean; spontaneous rate subtracted, diluent response NOT subtracted), _sem = Supp. Table 2d, \
+full float precision as stored in the xls. response_category / raw_response_symbol = Supp. Table 2b (= 2a, reordered) bins of the diluent-subtracted response: \
+lt50 (·), 50_100 (+), 100_150 (++), 150_200 (+++), ge200 (++++), inhibited (-, inhibition to <= 50% of spontaneous rate); blank for the diluent rows (not in 2a/2b). \
+IDENTIFIERS: CAS, chemical_class and the four literature flags (human_emanation, oviposition_site_volatile, behavioral_activity, tested_in_hallem_2006) \
+are parsed from Supp. Table 1 in the SI PDF (pdftotext -layout; flags assigned by column position; 53 tested_in_hallem_2006 = the paper's 'Fifty-three of the 110 odourants'). \
+Three odourants have different names in Supp. Tables 1 and 2 (main.T2_TO_T1; name_supp_table1 keeps both). \
+CORRECTIONS (in main.py): Supp. Table 1 prints CAS 88-15-13 for 2-acetylthiophene (invalid check digit), corrected to 88-15-3 (CAS_printed keeps the original); \
+Supp. Table 2d header prints 'AgOr 11' for AgOr11. \
+CAVEATS: 2-oxohexenoic acid: the printed CAS 13022-85-0 is sodium 2-oxohexanoate (CID 23669158) and the CID follows the CAS; the printed name matches no PubChem synonym (reviewer: keep or blank). \
+'5α-androst-16-one' (Supp. Table 2 name) is androstenone by its CAS 18339-16-7. \
+MIXTURE: 3-methyl-2-hexenoic acid is a cis/trans mixture of unknown ratio (Supp. Table 1 footnote) -> mixtures.csv M1: trans CAS 27960-21-0 -> CID 6443739 ((E)); \
+cis CAS 35205-70-0 maps in PubChem only to the stereo-unspecified record CID 193087, so that component's CID is blank. \
+UNRESOLVED: paraffin oil (diluent; hydrocarbon mixture, no single CID). \
+SUBJECTS: the 50 functional AgOrs as named in the paper (gene_symbol = source name; the paper gives no gene IDs or accessions, so subjects.csv has no accession column); AgOr53 carries an N-terminal 3x myc tag (Methods). \
+OVERLAP: none in pyrfume-data; not in M2OR (mammalian) or DoOR (Drosophila). The odourant panel overlaps Hallem & Carlson 2006 (53 odourants, stimuli.tested_in_hallem_2006)."""
+
+[raw]
+"NIHMS171208-supplement-3.xls" = { description = "Supplementary Table 2a-d (Excel): 50 AgOrs x 110 odourants (+3 diluents); 2a/2b response symbols, 2c mean responses (spikes/s), 2d SEM. PMC Open Access bucket copy of the PMC supplementary file", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC2833235.1/NIHMS171208-supplement-3.xls", sha256 = "d700ebcc7adf5c431d092b9cce99ea47b7283e8ba7a8282a3bb27c0d5bf558b7", size_bytes = 392704 }
+"NIHMS171208-supplement-2.pdf" = { description = "Supplementary Information PDF: Supplementary Figures 1-8, Supplementary Table 1 (odourant CAS numbers, chemical class, literature flags) and Table 3 (kurtosis)", url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC2833235.1/NIHMS171208-supplement-2.pdf", sha256 = "f080d869d0859f94b07104d4b180ca498e6fd0d8c9d64f4885b9111f9debb1b8", size_bytes = 5673414 }
+
+[outputs]
+"molecules.csv" = "111 molecules (PubChem, offline bulk resolver)"
+"stimuli.csv" = "113 stimuli: Stimulus (1-110 odourants in Supp. Table 2 order, 111-113 diluents H2O / paraffin oil / 100% ethanol), CID, Mixture, name (Supp. Table 2), name_supp_table1, CAS (corrected), CAS_printed, stimulus_type (odourant | diluent), solvent, chemical_class, human_emanation, oviposition_site_volatile, behavioral_activity, tested_in_hallem_2006 (Supp. Table 1 flags), identifier_note"
+"mixtures.csv" = "Mixture M1 (3-methyl-2-hexenoic acid, cis/trans, ratio unknown): Mixture, CID, name, CAS, solvent, identifier_note"
+"subjects.csv" = "50 receptors: Subject (source name, e.g. AgOr1), gene_symbol, species, variant, expression_system (no accession column: none given by the source)"
+"physiology_1.csv" = "Long form, 5,650 rows = 113 stimuli x 50 receptors: Stimulus, Subject, delta_firing_rate_Hz (Supp. Table 2c: mean response, spontaneous rate subtracted, diluent not subtracted; spikes/s), delta_firing_rate_Hz_sem (Supp. Table 2d), response_category (Supp. Table 2b bin of the diluent-subtracted response; blank for diluents), raw_response_symbol"
+
+[code]
+"main.py" = "Workflow: downloads + sha256-verifies the raw files and builds the [outputs] tables in a build directory outside the repo (default $PYRFUME_BUILD_DIR/carey_2010 = ~/.cache/pyrfume-data/carey_2010, raw files in raw/; --out DIR; --in-place refused while link_only). Needs pandas, xlrd, poppler-utils pdftotext"
+"build_cids_cache.py" = "Builds cids_cache.json from the printed CAS numbers with tools/pubchem_bulk.py (one resolve + one properties call); names are a cross-check only"
+"qc.py" = "QC: counts vs paper, cross-table consistency (2a/2b symbols vs 2c minus diluent), spot checks, ranges -> qc_report.json in main.py's build directory (outside the repo; --out DIR)"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 113
+n_molecules = 111
+n_rows = 5650
+unresolved_stimuli = 1
+notes = "Link-only: counts are of the locally built tables. 1 unresolved stimulus (paraffin oil diluent); 1 mixture (3-methyl-2-hexenoic acid) with one stereo component CID blank"
