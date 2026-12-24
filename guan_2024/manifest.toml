@@ -1,0 +1,33 @@
+# Manifest for Guan et al., 2024: pleasantness, intensity and odor quality of 388 binary mixtures of maltol with key food odorants (link-only, no licence)
+[source]
+doi = "10.6084/m9.figshare.27991547.v1"
+url = "https://figshare.com/articles/dataset/27991547"
+title = "Datasets S1-S7 for \"The interaction law of odor intensity, pleasantness, and quality of binary mixtures in the process of olfactory perception\""
+authors = "W Guan, Y Zhou, P Guo, M Liang, R Xin, Z Miao, Y Liu"
+year = 2024
+tags = "human;pleasantness;intensity;odorCharacter;mixtures;academic"
+license = "none (no licence stated on the Figshare record)"
+license_url = "https://api.figshare.com/v2/articles/27991547"
+license_class = "link_only"
+terms = "No licence. The Figshare record 10.6084/m9.figshare.27991547.v1 (deposited by Wei Guan, published 2024-12-09; files 'Datasets S1-S7.xlsx' and 'SI addendix(1).docx') has no licence: the Figshare API returns \"license\": {\"value\": null, \"name\": null, \"url\": null}. No published article with a licence statement was found for these datasets (Europe PMC search, 2026-12-24); the SI cites the authors' earlier intensity report, W Guan et al., Food Chemistry 456, 139951 (2024). The data are therefore treated as all rights reserved and not redistributed."
+accessed = 2026-12-24
+extra = """Link-only archive: nothing from the source is committed except frozen PubChem lookups (cids_cache.json). main.py downloads 'Datasets S1-S7.xlsx' from Figshare, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/guan_2024). Authors and methods are from the SI document on the same record (SI addendix(1).docx, not used by main.py). \
+Design (SI): 63 key food odorants (KFOs, Datasets S1/S2; 1-4 dilutions each, 92 in all) each mixed with maltol at 4 OAVs (30, 60, 750, 1500). Each odorant solution (pre-diluted to 1% g/g in 1,2-propanediol, then water) sat in its own 200 ul cannula inside a 10 ml brown bottle, so vapours mixed only in the headspace. Each set had 4 mixtures, the KFO alone (4 bottles) and maltol alone at the 4 OAVs; 20-30 panellists per trial, ratings via a phone questionnaire. \
+Stimuli: one per released mixture code (388 = 368 mixtures + 20 duplicates, SI). Each Stimulus is a Mixture (mixtures.csv: KFO + maltol, concentration_OAV, solvent). The KFO identity comes from the S4 'group' column, mapped to the S1 name (and CAS) in code (GROUP_TO_S1). The KFO OAV is taken from S2 only when the code's KFO part (letter + digits, e.g. AM10301 -> A103) is an S2 dilution with the same CAS; this holds for 332 codes. The other 56 codes (S3/S4 codes that are not in S2, or that point to a different odorant, e.g. DM122101, HM125101) have a blank KFO OAV. The maltol OAV comes from the last two code digits (01-04 -> 30/60/750/1500). '-2' codes are second evaluations; 20 have their base code present (duplicate_of). Code fix: S3 GM9301-GM9304 = S4 FM9301-FM9304 (hexanoic acid, F93; values asserted equal). \
+Molecules (cids_cache.json, offline PubChem bulk snapshot 2026-12-23, build_cids_cache.py): CAS lookups, with the name as a check. 62 CIDs: 61 KFOs + maltol. 47 CAS hits are confirmed by the name. 14 CAS hits have no name match (IUPAC-style or stereo-prefixed names, e.g. '(4R/4S)-γ-nonalactone' -> 7710). For 1 ambiguous CAS ((2E,6Z)-2,6-nonadienal) the name picks 643731. p-mentha-1,3,8-triene: S1 gives CAS 8598-27-5 (no match) and S2 gives 18368-95-1; the S2 CAS is used (-> 176983, name agrees). Unresolved, so the CID is blank in mixtures.csv (name kept): '(R/S)-β-phellandrene' (its CAS 99-83-2 is alpha-phellandrene), '(R/S)-limonene, sum of isomers' (its CAS 5989-27-5 is (R)-limonene; the racemate is a different CID), and 'C58' (CM5801-CM5804: S4 gives a code, not a name). Together these are 12 of the 388 stimuli. Racemic 'sum of isomers' odorants map to the CID of their given CAS (non-stereo CIDs). \
+behavior_1 (Dataset S3, natively wide, kept wide): panel means per mixture code of pleasantness (0 = extremely unpleasant, 5 = middle, 10 = very pleasant) of the mixture, maltol alone and the KFO alone (same set), and intensity of the mixture, each component alone, and each component perceived within the mixture. The intensity scale is not restated in the SI (it is in the authors' earlier report), so those columns are *_unspecified_scale. behavior_2 (Dataset S4): frequency (% of panellists) with which each of 113 descriptors was chosen per mixture. Descriptors come from multiple-choice lists (Flavornet terms of the components plus 'other' with free text); 74 match Dravnieks' Atlas. The table is long form, descriptor lowercased with the original in raw_descriptor, 0% values kept. 8 blank 'toffee' cells (furaneol mixtures AM203xx/AM204xx) give no row. Datasets S5/S6 (OPLS training/prediction split of S4) and S7 (model computations) are derived and not used."""
+
+[raw]
+"Datasets S1-S7.xlsx" = { description = "Datasets S1 (67 odorants: CAS, purity, supplier), S2 (92 KFO dilutions: CAS, threshold, OAV, mixture codes), S3 (pleasantness/intensity per mixture), S4 (113 descriptor frequencies per mixture), S5-S7 (derived)", url = "https://ndownloader.figshare.com/files/51057134", sha256 = "2d94139ef957ed7cdd9bda0be1ca91ddecbc88d1eec2b23836528feedcdc265f", size_bytes = 508145 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] file and builds the [outputs] tables outside the repo (molecules from cids_cache.json, offline)"
+"build_cids_cache.py" = "One-off: builds cids_cache.json from Dataset S1 CAS numbers with tools/pubchem_bulk.py (one resolve + one properties call)"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"molecules.csv" = "62 molecules (61 KFOs + maltol; PubChem offline bulk snapshot via cids_cache.json)"
+"mixtures.csv" = "776 rows (388 mixtures x 2 components): Mixture, CID (blank for 3 unresolved KFOs), concentration_OAV (KFO OAV blank where S2 does not give it), solvent, name"
+"stimuli.csv" = "388 mixture stimuli: Stimulus (source code), Mixture, kfo_name, kfo_CAS, kfo_code, kfo_concentration_OAV, kfo_threshold_mg_kg_as_released (S2, van Gemert 2011; suffix letters as released), maltol_concentration_OAV, replicate, duplicate_of"
+"behavior_1.csv" = "Dataset S3, wide: Stimulus, pleasantness_mixture_0_10, pleasantness_maltol_alone_0_10, pleasantness_kfo_alone_0_10, intensity_{mixture,maltol_alone,kfo_alone,kfo_in_mixture,maltol_in_mixture}_unspecified_scale (panel means)"
+"behavior_2.csv" = "Dataset S4, long form: Stimulus, descriptor, raw_descriptor, frequency_pct (% of panellists choosing the descriptor)"
