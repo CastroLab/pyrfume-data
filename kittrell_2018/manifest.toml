@@ -1,0 +1,38 @@
+# Manifest for Kittrell et al., 2018: imagined-odor pleasantness (SAM) of 4 pictured odor sources in 197 bariatric patients before/after Roux-en-Y gastric bypass
+[source]
+doi = "10.1371/journal.pone.0199508"
+url = "https://doi.org/10.6084/m9.figshare.6745376"
+title = "Taste and odor preferences following Roux-en-Y surgery in humans"
+authors = "H Kittrell, W Graber, E Mariani, K Czaja, A Hajnal, PM Di Lorenzo"
+year = 2018
+tags = "human;pleasantness;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6033408/"
+license_class = "oa_supplement"
+accessed = 2026-12-24
+extra = """Supplement S3 Dataset of a PLoS ONE article (PMC6033408: "This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited."; Figshare API for collection 6745376: license "CC BY 4.0").
+NO PHYSICAL ODOR STIMULUS. The odor questionnaire (S2 File) showed pictures of a rose, a banana, a cup of coffee and a gasoline pump and asked participants to "imagine how you would feel while smelling the item presented in the picture", rating each with the Self-Assessment Manikin pleasure scale from 1 (extremely pleasant/satisfying) to 9 (completely unhappy/unsatisfied). Stimuli are therefore the pictured odor sources (stimulus_type = picture_imagined_odor); archived under the permissive scope rule. Values 1.5 and 5.5 occur (marks between boxes) and are kept.
+Only the odor part is archived: the 15 food-picture ratings (sweet/salty/sour/bitter/umami foods) are taste/food preference, not olfaction, and stay only in the committed raw xlsx.
+Counts: the sheet has 197 participant rows (54 awaiting surgery, 140 RYGB in two medication blocks, 3 less than 1 month post-surgery; one post-surgery row has surgery type 'Band'); the paper reports 195 (54 pre, 141 post). All rows are kept as released; 'group' and 'source_block' record the sheet blocks ('DRUGS' = mood-altering medication).
+Privacy: dropped from processed tables: free-text comments, race/ethnicity, smoking, alcohol, pregnancy, comorbidities, complications and the 'strawberries lowest' flag. Kept: survey number (clinic code), block, surgery type, time since surgery (months; blank for awaiting surgery, where the sheet has 0), BMI before surgery and today, sex. The committed raw xlsx is the journal supplement as published (it contains the comment and race columns as released by the authors)."""
+
+[raw]
+"pone.0199508.s003.xlsx" = "S3 Dataset as downloaded from Figshare (file 12305570, md5 2c1094da68c1c3288e7ec01b877fc324): sheet 'All data', five participant blocks with BMI, SAM food and odor ratings, clinical notes"
+"pone.0199508.s002.docx" = "S2 File as downloaded from Figshare (file 12305561): the food and odor preference questionnaire (defines the pictured items and the SAM scale)"
+
+[processed]
+"stimuli.csv" = "4 pictured odor sources: Stimulus, name, stimulus_type (picture_imagined_odor), source_column"
+"subjects.csv" = "197 participants: Subject (survey #), group, source_block, mood_altering_meds, surgery_type, time_since_surgery_months, bmi_pre_surgery, bmi_today, sex"
+"behavior_1.csv" = "788 rows, one per pictured item x participant: Stimulus, Subject, sam_pleasure_1_9_low_is_pleasant (1 = extremely pleasant .. 9 = completely unhappy; blank = not rated)"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts vs paper, ranges, random spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 4
+n_molecules = 0
+n_rows = 788
+unresolved_stimuli = 4
+notes = "Stimuli are pictures of odor sources (imagined smell); no molecules. 26 ratings blank in the source. qc.py 9/9 pass."
