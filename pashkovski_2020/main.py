@@ -95,6 +95,11 @@ def main():
     lookups = cache["lookups"]
     stim.insert(0, "CID", pd.array([lookups[str(c)]["cid"] for c in stim.index], dtype="Int64"))
     stim.insert(1, "source_cid", stim.index)
+    # Unresolved stimuli get string IDs so nobody joins them on Stimulus as if it were a CID: the
+    # source CIDs 62842/98781 belong to other compounds than the names say (second-reader nit).
+    sid = {c: (str(c) if lookups[str(c)]["cid"] is not None
+               else f"src{c}_{stim.loc[c, 'name']}") for c in stim.index}
+    stim.index = pd.Index([sid[c] for c in stim.index], name="Stimulus")
     stim["concentration_ppm_vapor"] = CONC_PPM
     stim["solvent"] = SOLVENT
 
@@ -122,7 +127,7 @@ def main():
                                       species="Mus musculus", n_trials=n_trials, h5_index=i))
             cids = set_cids[meta["odor_set"]]
             phys.append(pd.DataFrame({
-                "Stimulus": np.tile(cids, n_roi),
+                "Stimulus": np.tile([sid[c] for c in cids], n_roi),
                 "Subject": np.repeat(ids, n_odor),
                 "response_zscore_dF_F0": mean.reshape(-1),
             }))

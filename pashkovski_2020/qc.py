@@ -46,7 +46,10 @@ def main():
     mol = pd.read_csv(HERE / "molecules.csv")
     stim = pd.read_csv(HERE / "stimuli.csv")
     subj = pd.read_csv(HERE / "subjects.csv")
-    phys = pd.read_csv(HERE / "physiology_1.csv", float_precision="round_trip")
+    phys = pd.read_csv(HERE / "physiology_1.csv", float_precision="round_trip", dtype={"Stimulus": str})
+    stim["Stimulus"] = stim["Stimulus"].astype(str)
+    # Stimulus IDs are source CIDs, except string IDs for the unresolved ones; map back via source_cid.
+    src_of = dict(zip(stim["Stimulus"], stim["source_cid"].astype(int)))
     cache = json.loads((HERE / "cids_cache.json").read_text())
     odors = pd.read_csv(HERE / "odor_sets_with_cids.csv", index_col=0)
 
@@ -84,9 +87,9 @@ def main():
     samples = []
     for _, row in phys.sample(8, random_state=1).iterrows():
         m = s2.loc[row["Subject"]]
-        j = set_cids[m["odor_set"]].index(row["Stimulus"])
+        j = set_cids[m["odor_set"]].index(src_of[row["Stimulus"]])
         raw = float(arrs[m["dataset"]][:, int(m["h5_index"]), j].mean())
-        samples.append(dict(Subject=row["Subject"], Stimulus=int(row["Stimulus"]),
+        samples.append(dict(Subject=row["Subject"], Stimulus=row["Stimulus"],
                             archive=row["response_zscore_dF_F0"], raw_h5_trial_mean=raw))
     check("8 random physiology rows equal trial mean recomputed from h5 (rel. tol 1e-12)",
           all(np.isclose(s["archive"], s["raw_h5_trial_mean"], rtol=1e-12, atol=0) for s in samples),
