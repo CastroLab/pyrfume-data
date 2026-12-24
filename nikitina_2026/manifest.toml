@@ -1,0 +1,37 @@
+# Manifest for Nikitina, 2026: English olfactory lexicon (857 odor words tagged by evaluative valence and odour source)
+[source]
+doi = "10.5281/zenodo.18785880"
+url = "https://zenodo.org/records/18785880"
+title = "English Olfactory Lexicon for Natural Language Processing and Text Analysis"
+authors = "L Nikitina"
+year = 2026
+tags = "human;odorCharacter;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/18785880"
+license_class = "open"
+accessed = 2026-12-24
+extra = """Data: Zenodo record 18785880 (published 2026-02-26, sole creator Larisa Nikitina; Zenodo API metadata.license = {"id": "cc-by-4.0"}). The bundled README says "Please refer to the licence file included in this repository for terms of use", but the record contains no licence file; the Zenodo record license (CC-BY-4.0) is the applicable statement. Related (isDescribedBy): L Nikitina (2024), MethodsX 12:102627, doi:10.1016/j.mex.2024.102627 (CC BY-NC-ND article; not copied). Separate data release from nikitina_2024 (the Russian lexicon); named for this release's year.
+NO PHYSICAL ODOR STIMULUS (permissive scope: odor vocabulary). Stimulus = an English odor word or multi-word term (857 entries, incl. 20 multi-word terms and two suffix entries '-inducing', '-like'); stimulus_type 'odor word (lexicon entry)'. Measurements = the author's taxonomy assignments (terms drawn from perfumery/fragrance and botanical/gardening sites; British and American spelling variants kept as separate entries). Single annotator; not perception data.
+behavior_1.csv is natively wide: one boolean per tag, source names kept except 'source_flowers/plants/berries/fruits' -> source_flowers_plants_berries_fruits. Empty = False (README: 'empty cells indicate non-membership'). Derived column valence_unassigned = character_eval and no valence tag (README: valence 'intentionally unassigned due to documented cross-individual or cross-cultural variability'); 14 entries.
+The CSV used is identical in content to the xlsx sheet 'Olfactory Lexicon' (qc.py) and byte-identical to the .dicx (same md5 on Zenodo). Other Zenodo formats (.dicx, json, ndjson, jsonld, ttl, xml) are not copied."""
+
+[raw]
+"26_February_Eng_LIWC_Dictionary.csv" = "Zenodo file as downloaded (md5 0e8dbfe6579a869bdad4b8d76ace240a): Entry + 13 tag columns (1 / empty)"
+"26_February_Eng_LIWC_Dictionary.xlsx" = "Zenodo file as downloaded (md5 aada80b44af3489567d7478f4df435a1): sheets 'Olfactory Lexicon' (same content) and 'Legend' (column definitions)"
+"README_source.md" = "Zenodo file README.md as downloaded (md5 d6ebb10cf16564d4fee79d66e4574fea), renamed so it is not taken for the archive README"
+
+[processed]
+"stimuli.csv" = "857 odor words: Stimulus (the English term), name, language (en), stimulus_type"
+"behavior_1.csv" = "857 rows, wide: Stimulus + 13 boolean tags (character_eval, eval_positive/negative/neutral, source, source_natural/artificial/food_taste/drinks/flowers_plants_berries_fruits/animal/human/nature) + derived valence_unassigned"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts and README facts, CSV vs xlsx, spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 857
+n_molecules = 0
+n_rows = 857
+unresolved_stimuli = 857
+notes = "Stimuli are words (odor vocabulary), no CIDs by nature. qc.py 7/7 pass."
