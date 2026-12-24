@@ -1,0 +1,248 @@
+{
+ "archive": "zhao_2023",
+ "checks": [
+  {
+   "check": "n_samples (UCI: 'a total of 90 samples')",
+   "expected": 90,
+   "note": "",
+   "observed": 90,
+   "pass": true
+  },
+  {
+   "check": "n_gases (UCI: 6)",
+   "expected": 6,
+   "note": "",
+   "observed": 6,
+   "pass": true
+  },
+  {
+   "check": "n_molecules",
+   "expected": 6,
+   "note": "",
+   "observed": 6,
+   "pass": true
+  },
+  {
+   "check": "n_stimuli = 6 gases x 3 concentrations (UCI)",
+   "expected": 18,
+   "note": "",
+   "observed": 18,
+   "pass": true
+  },
+  {
+   "check": "concentrations ppb (UCI: 50, 100, 200)",
+   "expected": [
+    50,
+    100,
+    200
+   ],
+   "note": "",
+   "observed": [
+    50,
+    100,
+    200
+   ],
+   "pass": true
+  },
+  {
+   "check": "samples per stimulus (UCI: 'five samples were collected for each gas and concentration')",
+   "expected": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "10": 5,
+    "11": 5,
+    "12": 5,
+    "13": 5,
+    "14": 5,
+    "15": 5,
+    "16": 5,
+    "17": 5,
+    "18": 5
+   },
+   "note": "",
+   "observed": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5,
+    "9": 5,
+    "10": 5,
+    "11": 5,
+    "12": 5,
+    "13": 5,
+    "14": 5,
+    "15": 5,
+    "16": 5,
+    "17": 5,
+    "18": 5
+   },
+   "pass": true
+  },
+  {
+   "check": "n_sensors (UCI: 10)",
+   "expected": 10,
+   "note": "",
+   "observed": 10,
+   "pass": true
+  },
+  {
+   "check": "sensor order (UCI Variable Information)",
+   "expected": [
+    "TGS2603",
+    "TGS2630",
+    "TGS813",
+    "TGS822",
+    "MQ-135",
+    "MQ-137",
+    "MQ-138",
+    "2M012",
+    "VOCS-P",
+    "2SH12"
+   ],
+   "note": "",
+   "observed": [
+    "TGS2603",
+    "TGS2630",
+    "TGS813",
+    "TGS822",
+    "MQ-135",
+    "MQ-137",
+    "MQ-138",
+    "2M012",
+    "VOCS-P",
+    "2SH12"
+   ],
+   "pass": true
+  },
+  {
+   "check": "n_rows physiology_1 = 90 x 10 x 900",
+   "expected": 810000,
+   "note": "",
+   "observed": 810000,
+   "pass": true
+  },
+  {
+   "check": "n_rows physiology_2 = 90 x 10",
+   "expected": 900,
+   "note": "",
+   "observed": 900,
+   "pass": true
+  },
+  {
+   "check": "time_s range 0..899 (900 points at 1 Hz = 5 min baseline + 10 min injection)",
+   "expected": [
+    0,
+    899
+   ],
+   "note": "",
+   "observed": [
+    0,
+    899
+   ],
+   "pass": true
+  },
+  {
+   "check": "phase counts per sample x sensor",
+   "expected": {
+    "baseline": 300,
+    "injection": 600
+   },
+   "note": "",
+   "observed": {
+    "baseline": 300,
+    "injection": 600
+   },
+   "pass": true
+  },
+  {
+   "check": "no blank responses",
+   "expected": 0,
+   "note": "",
+   "observed": 0,
+   "pass": true
+  },
+  {
+   "check": "physiology_1 reproduces every raw value verbatim (as strings)",
+   "expected": true,
+   "note": "",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "every raw row's (gas, concentration) label maps to its Stimulus",
+   "expected": true,
+   "note": "",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "no duplicated sensor traces between samples",
+   "expected": [],
+   "note": "",
+   "observed": [],
+   "pass": true
+  },
+  {
+   "check": "response values positive and < 5 (consistent with a 0-5 V circuit; unit not stated)",
+   "expected": true,
+   "note": "{\"TGS2603\": [0.293, 0.398], \"TGS2630\": [0.2085, 0.5405], \"TGS813\": [1.1305, 1.641], \"TGS822\": [0.753, 1.227], \"MQ-135\": [0.808, 1.3905], \"MQ-137\": [0.306, 1.4515], \"MQ-138\": [0.56, 0.7655], \"2M012\": [0.846, 1.2], \"VOCS-P\": [1.112, 1.47], \"2SH12\": [3.7725, 4.039]}",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "largest mean step change occurs after the stated baseline (t >= 300 s)",
+   "expected": true,
+   "note": "argmax of mean |x[t]-x[t-1]| at t = 327 s",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "at least one sensor shows a clear injection response (median (injection_max - baseline_mean) / baseline_sd > 3)",
+   "expected": true,
+   "note": "{\"mean_injection_minus_baseline\": {\"TGS2603\": 0.0014, \"TGS2630\": -0.0277, \"TGS813\": 0.004, \"TGS822\": 0.0164, \"MQ-135\": 0.0177, \"MQ-137\": 0.1277, \"MQ-138\": -0.0069, \"2M012\": 0.0052, \"VOCS-P\": 0.0037, \"2SH12\": -0.0387}, \"median_peak_z\": {\"TGS2603\": 1.563, \"TGS2630\": -0.622, \"TGS813\": 1.432, \"TGS822\": 2.48, \"MQ-135\": 2.854, \"MQ-137\": 10.163, \"MQ-138\": 0.262, \"2M012\": 2.057, \"VOCS-P\": 2.312, \"2SH12\": 2.133}}",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "5 random physiology_2 rows recomputed from raw",
+   "expected": true,
+   "note": "[{\"sample\": 61, \"sensor\": \"MQ-135\", \"raw_baseline_mean\": 1.0723049999999998, \"archive_baseline_mean\": 1.0723050000000007, \"raw_injection_max\": 1.1425, \"archive_injection_max\": 1.1425, \"ok\": true}, {\"sample\": 65, \"sensor\": \"2SH12\", \"raw_baseline_mean\": 3.9357649999999995, \"archive_baseline_mean\": 3.935764999999991, \"raw_injection_max\": 3.9385, \"archive_injection_max\": 3.9385, \"ok\": true}, {\"sample\": 9, \"sensor\": \"2SH12\", \"raw_baseline_mean\": 3.9288433333333335, \"archive_baseline_mean\": 3.928843333333332, \"raw_injection_max\": 3.9325, \"archive_injection_max\": 3.9325, \"ok\": true}, {\"sample\": 26, \"sensor\": \"2M012\", \"raw_baseline_mean\": 0.8823466666666665, \"archive_baseline_mean\": 0.8823466666666638, \"raw_injection_max\": 0.8815, \"archive_injection_max\": 0.8815, \"ok\": true}, {\"sample\": 43, \"sensor\": \"MQ-137\", \"raw_baseline_mean\": 0.7271983333333334, \"archive_baseline_mean\": 0.7271983333333307, \"raw_injection_max\": 0.78, \"archive_injection_max\": 0.78, \"ok\": true}]",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "5 random physiology_1 rows vs raw cell",
+   "expected": true,
+   "note": "[{\"raw_row\": 31, \"raw_col\": 2152, \"raw\": \"1.409\", \"archive\": \"1.409\", \"ok\": true}, {\"raw_row\": 5, \"raw_col\": 8541, \"raw\": \"3.9425\", \"archive\": \"3.9425\", \"ok\": true}, {\"raw_row\": 77, \"raw_col\": 3347, \"raw\": \"1.09\", \"archive\": \"1.09\", \"ok\": true}, {\"raw_row\": 38, \"raw_col\": 3746, \"raw\": \"0.9155\", \"archive\": \"0.9155\", \"ok\": true}, {\"raw_row\": 49, \"raw_col\": 7892, \"raw\": \"1.365\", \"archive\": \"1.365\", \"ok\": true}]",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "all 6 CIDs: PubChem SMILES equals curator SMILES and CAS cross-check agrees",
+   "expected": true,
+   "note": "{\"ethanol\": {\"cid\": 702, \"smiles\": \"CCO\", \"expected_smiles\": \"CCO\", \"cas_crosscheck_agrees\": true}, \"acetone\": {\"cid\": 180, \"smiles\": \"CC(=O)C\", \"expected_smiles\": \"CC(=O)C\", \"cas_crosscheck_agrees\": true}, \"toluene\": {\"cid\": 1140, \"smiles\": \"CC1=CC=CC=C1\", \"expected_smiles\": \"CC1=CC=CC=C1\", \"cas_crosscheck_agrees\": true}, \"ethyl acetate\": {\"cid\": 8857, \"smiles\": \"CCOC(=O)C\", \"expected_smiles\": \"CCOC(=O)C\", \"cas_crosscheck_agrees\": true}, \"isopropanol\": {\"cid\": 3776, \"smiles\": \"CC(C)O\", \"expected_smiles\": \"CC(C)O\", \"cas_crosscheck_agrees\": true}, \"hexane\": {\"cid\": 8058, \"smiles\": \"CCCCCC\", \"expected_smiles\": \"CCCCCC\", \"cas_crosscheck_agrees\": true}}",
+   "observed": true,
+   "pass": true
+  },
+  {
+   "check": "'hexane' (file label) and 'n-hexane' (UCI text) resolve to the same CID",
+   "expected": true,
+   "note": "",
+   "observed": true,
+   "pass": true
+  }
+ ],
+ "n_checks": 23,
+ "n_pass": 23
+}

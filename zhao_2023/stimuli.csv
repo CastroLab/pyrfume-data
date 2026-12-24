@@ -1,0 +1,19 @@
+Stimulus,CID,name,concentration_ppb,raw_gas_label,raw_concentration_label
+1,702,ethanol,50,ethanol,50ppb
+2,702,ethanol,100,ethanol,100ppb
+3,702,ethanol,200,ethanol,200ppb
+4,180,acetone,50,acetone,50ppb
+5,180,acetone,100,acetone,100ppb
+6,180,acetone,200,acetone,200ppb
+7,1140,toluene,50,toluene,50ppb
+8,1140,toluene,100,toluene,100ppb
+9,1140,toluene,200,toluene,200ppb
+10,8857,ethyl acetate,50,ethyl acetate,50ppb
+11,8857,ethyl acetate,100,ethyl acetate,100ppb
+12,8857,ethyl acetate,200,ethyl acetate,200ppb
+13,3776,isopropanol,50,isopropanol,50ppb
+14,3776,isopropanol,100,isopropanol,100ppb
+15,3776,isopropanol,200,isopropanol,200ppb
+16,8058,n-hexane,50,hexane,50ppb
+17,8058,n-hexane,100,hexane,100ppb
+18,8058,n-hexane,200,hexane,200ppb

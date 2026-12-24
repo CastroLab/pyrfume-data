@@ -1,0 +1,11 @@
+Subject,sensor_model,technology,raw_point_first,raw_point_last
+1,TGS2603,metal oxide semiconductor (MOS),1,900
+2,TGS2630,metal oxide semiconductor (MOS),901,1800
+3,TGS813,metal oxide semiconductor (MOS),1801,2700
+4,TGS822,metal oxide semiconductor (MOS),2701,3600
+5,MQ-135,metal oxide semiconductor (MOS),3601,4500
+6,MQ-137,metal oxide semiconductor (MOS),4501,5400
+7,MQ-138,metal oxide semiconductor (MOS),5401,6300
+8,2M012,metal oxide semiconductor (MOS),6301,7200
+9,VOCS-P,metal oxide semiconductor (MOS),7201,8100
+10,2SH12,metal oxide semiconductor (MOS),8101,9000
