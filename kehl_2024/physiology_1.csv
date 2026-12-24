@@ -13,7 +13,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0001,12,1,rating,7,3.5
 16,Am_0001,13,1,rating,6,3.0
 9,Am_0001,14,1,rating,6,3.0
-2,Am_0001,15,1,rating,3,1.5
+17,Am_0001,15,1,rating,3,1.5
 15,Am_0001,16,1,rating,4,2.0
 13,Am_0001,17,2,rating,10,5.0
 7,Am_0001,18,2,rating,3,1.5
@@ -23,7 +23,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0001,22,2,rating,6,3.0
 4,Am_0001,23,2,rating,2,1.0
 15,Am_0001,24,2,rating,7,3.5
-2,Am_0001,25,2,rating,7,3.5
+17,Am_0001,25,2,rating,7,3.5
 12,Am_0001,26,2,rating,5,2.5
 6,Am_0001,27,2,rating,0,0.0
 11,Am_0001,28,2,rating,2,1.0
@@ -46,7 +46,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0001,45,3,rating,2,1.0
 7,Am_0001,46,3,rating,7,3.5
 5,Am_0001,47,3,rating,2,1.0
-2,Am_0001,48,3,rating,7,3.5
+17,Am_0001,48,3,rating,7,3.5
 8,Am_0001,49,4,rating,4,2.0
 16,Am_0001,50,4,rating,5,2.5
 10,Am_0001,51,4,rating,5,2.5
@@ -58,7 +58,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0001,57,4,rating,5,2.5
 15,Am_0001,58,4,rating,2,1.0
 13,Am_0001,59,4,rating,6,3.0
-2,Am_0001,60,4,rating,2,1.0
+17,Am_0001,60,4,rating,2,1.0
 11,Am_0001,61,4,rating,2,1.0
 4,Am_0001,62,4,rating,1,0.5
 5,Am_0001,63,4,rating,1,0.5
@@ -71,7 +71,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0001,70,5,identification,2,1.0
 16,Am_0001,71,5,identification,1,0.5
 13,Am_0001,72,5,identification,0,0.0
-2,Am_0001,73,5,identification,0,0.0
+17,Am_0001,73,5,identification,0,0.0
 4,Am_0001,74,5,identification,3,1.5
 6,Am_0001,75,5,identification,1,0.5
 7,Am_0001,76,5,identification,0,0.0
@@ -83,7 +83,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0001,82,6,identification,0,0.0
 3,Am_0001,83,6,identification,0,0.0
 11,Am_0001,84,6,identification,1,0.5
-2,Am_0001,85,6,identification,2,1.0
+17,Am_0001,85,6,identification,2,1.0
 12,Am_0001,86,6,identification,1,0.5
 5,Am_0001,87,6,identification,2,1.0
 9,Am_0001,88,6,identification,1,0.5
@@ -107,7 +107,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0001,106,7,identification,1,0.5
 13,Am_0001,107,7,identification,0,0.0
 5,Am_0001,108,7,identification,1,0.5
-2,Am_0001,109,7,identification,1,0.5
+17,Am_0001,109,7,identification,1,0.5
 9,Am_0001,110,7,identification,1,0.5
 14,Am_0001,111,7,identification,1,0.5
 4,Am_0001,112,7,identification,1,0.5
@@ -117,7 +117,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0001,116,8,identification,2,1.0
 11,Am_0001,117,8,identification,1,0.5
 8,Am_0001,118,8,identification,1,0.5
-2,Am_0001,119,8,identification,1,0.5
+17,Am_0001,119,8,identification,1,0.5
 14,Am_0001,120,8,identification,3,1.5
 10,Am_0001,121,8,identification,3,1.5
 5,Am_0001,122,8,identification,0,0.0
@@ -141,7 +141,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0002,12,1,rating,1,0.5
 16,Am_0002,13,1,rating,0,0.0
 9,Am_0002,14,1,rating,0,0.0
-2,Am_0002,15,1,rating,0,0.0
+17,Am_0002,15,1,rating,0,0.0
 15,Am_0002,16,1,rating,0,0.0
 13,Am_0002,17,2,rating,0,0.0
 7,Am_0002,18,2,rating,0,0.0
@@ -151,7 +151,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0002,22,2,rating,0,0.0
 4,Am_0002,23,2,rating,0,0.0
 15,Am_0002,24,2,rating,1,0.5
-2,Am_0002,25,2,rating,0,0.0
+17,Am_0002,25,2,rating,0,0.0
 12,Am_0002,26,2,rating,0,0.0
 6,Am_0002,27,2,rating,0,0.0
 11,Am_0002,28,2,rating,0,0.0
@@ -174,7 +174,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0002,45,3,rating,0,0.0
 7,Am_0002,46,3,rating,0,0.0
 5,Am_0002,47,3,rating,0,0.0
-2,Am_0002,48,3,rating,0,0.0
+17,Am_0002,48,3,rating,0,0.0
 8,Am_0002,49,4,rating,0,0.0
 16,Am_0002,50,4,rating,1,0.5
 10,Am_0002,51,4,rating,0,0.0
@@ -186,7 +186,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0002,57,4,rating,0,0.0
 15,Am_0002,58,4,rating,0,0.0
 13,Am_0002,59,4,rating,0,0.0
-2,Am_0002,60,4,rating,0,0.0
+17,Am_0002,60,4,rating,0,0.0
 11,Am_0002,61,4,rating,0,0.0
 4,Am_0002,62,4,rating,0,0.0
 5,Am_0002,63,4,rating,0,0.0
@@ -199,7 +199,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0002,70,5,identification,0,0.0
 16,Am_0002,71,5,identification,1,0.5
 13,Am_0002,72,5,identification,1,0.5
-2,Am_0002,73,5,identification,0,0.0
+17,Am_0002,73,5,identification,0,0.0
 4,Am_0002,74,5,identification,0,0.0
 6,Am_0002,75,5,identification,0,0.0
 7,Am_0002,76,5,identification,0,0.0
@@ -211,7 +211,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0002,82,6,identification,0,0.0
 3,Am_0002,83,6,identification,0,0.0
 11,Am_0002,84,6,identification,0,0.0
-2,Am_0002,85,6,identification,0,0.0
+17,Am_0002,85,6,identification,0,0.0
 12,Am_0002,86,6,identification,0,0.0
 5,Am_0002,87,6,identification,0,0.0
 9,Am_0002,88,6,identification,0,0.0
@@ -235,7 +235,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0002,106,7,identification,1,0.5
 13,Am_0002,107,7,identification,0,0.0
 5,Am_0002,108,7,identification,0,0.0
-2,Am_0002,109,7,identification,0,0.0
+17,Am_0002,109,7,identification,0,0.0
 9,Am_0002,110,7,identification,0,0.0
 14,Am_0002,111,7,identification,0,0.0
 4,Am_0002,112,7,identification,0,0.0
@@ -245,7 +245,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0002,116,8,identification,0,0.0
 11,Am_0002,117,8,identification,0,0.0
 8,Am_0002,118,8,identification,0,0.0
-2,Am_0002,119,8,identification,0,0.0
+17,Am_0002,119,8,identification,0,0.0
 14,Am_0002,120,8,identification,0,0.0
 10,Am_0002,121,8,identification,1,0.5
 5,Am_0002,122,8,identification,0,0.0
@@ -1549,7 +1549,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0013,12,1,rating,1,0.5
 16,Am_0013,13,1,rating,9,4.5
 9,Am_0013,14,1,rating,0,0.0
-2,Am_0013,15,1,rating,0,0.0
+17,Am_0013,15,1,rating,0,0.0
 15,Am_0013,16,1,rating,1,0.5
 13,Am_0013,17,2,rating,3,1.5
 7,Am_0013,18,2,rating,3,1.5
@@ -1559,7 +1559,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0013,22,2,rating,1,0.5
 4,Am_0013,23,2,rating,3,1.5
 15,Am_0013,24,2,rating,3,1.5
-2,Am_0013,25,2,rating,1,0.5
+17,Am_0013,25,2,rating,1,0.5
 12,Am_0013,26,2,rating,0,0.0
 6,Am_0013,27,2,rating,0,0.0
 11,Am_0013,28,2,rating,1,0.5
@@ -1582,7 +1582,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0013,45,3,rating,0,0.0
 7,Am_0013,46,3,rating,0,0.0
 5,Am_0013,47,3,rating,0,0.0
-2,Am_0013,48,3,rating,0,0.0
+17,Am_0013,48,3,rating,0,0.0
 8,Am_0013,49,4,rating,0,0.0
 16,Am_0013,50,4,rating,0,0.0
 10,Am_0013,51,4,rating,0,0.0
@@ -1594,7 +1594,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0013,57,4,rating,0,0.0
 15,Am_0013,58,4,rating,1,0.5
 13,Am_0013,59,4,rating,3,1.5
-2,Am_0013,60,4,rating,2,1.0
+17,Am_0013,60,4,rating,2,1.0
 11,Am_0013,61,4,rating,0,0.0
 4,Am_0013,62,4,rating,1,0.5
 5,Am_0013,63,4,rating,0,0.0
@@ -1607,7 +1607,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0013,70,5,identification,0,0.0
 16,Am_0013,71,5,identification,0,0.0
 13,Am_0013,72,5,identification,1,0.5
-2,Am_0013,73,5,identification,0,0.0
+17,Am_0013,73,5,identification,0,0.0
 4,Am_0013,74,5,identification,0,0.0
 6,Am_0013,75,5,identification,0,0.0
 7,Am_0013,76,5,identification,0,0.0
@@ -1619,7 +1619,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0013,82,6,identification,0,0.0
 3,Am_0013,83,6,identification,0,0.0
 11,Am_0013,84,6,identification,0,0.0
-2,Am_0013,85,6,identification,0,0.0
+17,Am_0013,85,6,identification,0,0.0
 12,Am_0013,86,6,identification,0,0.0
 5,Am_0013,87,6,identification,0,0.0
 9,Am_0013,88,6,identification,0,0.0
@@ -1643,7 +1643,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0013,106,7,identification,0,0.0
 13,Am_0013,107,7,identification,0,0.0
 5,Am_0013,108,7,identification,0,0.0
-2,Am_0013,109,7,identification,1,0.5
+17,Am_0013,109,7,identification,1,0.5
 9,Am_0013,110,7,identification,1,0.5
 14,Am_0013,111,7,identification,2,1.0
 4,Am_0013,112,7,identification,0,0.0
@@ -1653,7 +1653,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0013,116,8,identification,1,0.5
 11,Am_0013,117,8,identification,0,0.0
 8,Am_0013,118,8,identification,0,0.0
-2,Am_0013,119,8,identification,0,0.0
+17,Am_0013,119,8,identification,0,0.0
 14,Am_0013,120,8,identification,0,0.0
 10,Am_0013,121,8,identification,0,0.0
 5,Am_0013,122,8,identification,0,0.0
@@ -2957,7 +2957,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0024,12,1,rating,2,1.0
 16,Am_0024,13,1,rating,1,0.5
 9,Am_0024,14,1,rating,3,1.5
-2,Am_0024,15,1,rating,0,0.0
+17,Am_0024,15,1,rating,0,0.0
 15,Am_0024,16,1,rating,0,0.0
 13,Am_0024,17,2,rating,0,0.0
 7,Am_0024,18,2,rating,1,0.5
@@ -2967,7 +2967,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0024,22,2,rating,0,0.0
 4,Am_0024,23,2,rating,1,0.5
 15,Am_0024,24,2,rating,0,0.0
-2,Am_0024,25,2,rating,4,2.0
+17,Am_0024,25,2,rating,4,2.0
 12,Am_0024,26,2,rating,0,0.0
 6,Am_0024,27,2,rating,4,2.0
 11,Am_0024,28,2,rating,2,1.0
@@ -2990,7 +2990,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0024,45,3,rating,4,2.0
 7,Am_0024,46,3,rating,3,1.5
 5,Am_0024,47,3,rating,3,1.5
-2,Am_0024,48,3,rating,6,3.0
+17,Am_0024,48,3,rating,6,3.0
 8,Am_0024,49,4,rating,0,0.0
 16,Am_0024,50,4,rating,3,1.5
 10,Am_0024,51,4,rating,1,0.5
@@ -3002,7 +3002,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0024,57,4,rating,6,3.0
 15,Am_0024,58,4,rating,1,0.5
 13,Am_0024,59,4,rating,1,0.5
-2,Am_0024,60,4,rating,2,1.0
+17,Am_0024,60,4,rating,2,1.0
 11,Am_0024,61,4,rating,0,0.0
 4,Am_0024,62,4,rating,0,0.0
 5,Am_0024,63,4,rating,2,1.0
@@ -3015,7 +3015,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0024,70,5,identification,1,0.5
 16,Am_0024,71,5,identification,1,0.5
 13,Am_0024,72,5,identification,0,0.0
-2,Am_0024,73,5,identification,0,0.0
+17,Am_0024,73,5,identification,0,0.0
 4,Am_0024,74,5,identification,1,0.5
 6,Am_0024,75,5,identification,2,1.0
 7,Am_0024,76,5,identification,2,1.0
@@ -3027,7 +3027,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0024,82,6,identification,1,0.5
 3,Am_0024,83,6,identification,2,1.0
 11,Am_0024,84,6,identification,1,0.5
-2,Am_0024,85,6,identification,0,0.0
+17,Am_0024,85,6,identification,0,0.0
 12,Am_0024,86,6,identification,0,0.0
 5,Am_0024,87,6,identification,2,1.0
 9,Am_0024,88,6,identification,1,0.5
@@ -3051,7 +3051,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0024,106,7,identification,0,0.0
 13,Am_0024,107,7,identification,0,0.0
 5,Am_0024,108,7,identification,0,0.0
-2,Am_0024,109,7,identification,0,0.0
+17,Am_0024,109,7,identification,0,0.0
 9,Am_0024,110,7,identification,2,1.0
 14,Am_0024,111,7,identification,0,0.0
 4,Am_0024,112,7,identification,1,0.5
@@ -3061,7 +3061,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0024,116,8,identification,2,1.0
 11,Am_0024,117,8,identification,1,0.5
 8,Am_0024,118,8,identification,1,0.5
-2,Am_0024,119,8,identification,0,0.0
+17,Am_0024,119,8,identification,0,0.0
 14,Am_0024,120,8,identification,1,0.5
 10,Am_0024,121,8,identification,0,0.0
 5,Am_0024,122,8,identification,0,0.0
@@ -4365,7 +4365,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0035,12,1,rating,0,0.0
 16,Am_0035,13,1,rating,0,0.0
 9,Am_0035,14,1,rating,2,1.0
-2,Am_0035,15,1,rating,2,1.0
+17,Am_0035,15,1,rating,2,1.0
 15,Am_0035,16,1,rating,2,1.0
 13,Am_0035,17,2,rating,0,0.0
 7,Am_0035,18,2,rating,0,0.0
@@ -4375,7 +4375,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0035,22,2,rating,0,0.0
 4,Am_0035,23,2,rating,0,0.0
 15,Am_0035,24,2,rating,0,0.0
-2,Am_0035,25,2,rating,4,2.0
+17,Am_0035,25,2,rating,4,2.0
 12,Am_0035,26,2,rating,5,2.5
 6,Am_0035,27,2,rating,6,3.0
 11,Am_0035,28,2,rating,2,1.0
@@ -4398,7 +4398,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0035,45,3,rating,3,1.5
 7,Am_0035,46,3,rating,2,1.0
 5,Am_0035,47,3,rating,1,0.5
-2,Am_0035,48,3,rating,4,2.0
+17,Am_0035,48,3,rating,4,2.0
 8,Am_0035,49,4,rating,2,1.0
 16,Am_0035,50,4,rating,2,1.0
 10,Am_0035,51,4,rating,1,0.5
@@ -4410,7 +4410,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0035,57,4,rating,5,2.5
 15,Am_0035,58,4,rating,1,0.5
 13,Am_0035,59,4,rating,0,0.0
-2,Am_0035,60,4,rating,4,2.0
+17,Am_0035,60,4,rating,4,2.0
 11,Am_0035,61,4,rating,3,1.5
 4,Am_0035,62,4,rating,2,1.0
 5,Am_0035,63,4,rating,1,0.5
@@ -4423,7 +4423,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0035,70,5,identification,2,1.0
 16,Am_0035,71,5,identification,1,0.5
 13,Am_0035,72,5,identification,0,0.0
-2,Am_0035,73,5,identification,1,0.5
+17,Am_0035,73,5,identification,1,0.5
 4,Am_0035,74,5,identification,2,1.0
 6,Am_0035,75,5,identification,5,2.5
 7,Am_0035,76,5,identification,1,0.5
@@ -4435,7 +4435,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0035,82,6,identification,1,0.5
 3,Am_0035,83,6,identification,6,3.0
 11,Am_0035,84,6,identification,1,0.5
-2,Am_0035,85,6,identification,2,1.0
+17,Am_0035,85,6,identification,2,1.0
 12,Am_0035,86,6,identification,2,1.0
 5,Am_0035,87,6,identification,0,0.0
 9,Am_0035,88,6,identification,0,0.0
@@ -4459,7 +4459,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0035,106,7,identification,0,0.0
 13,Am_0035,107,7,identification,0,0.0
 5,Am_0035,108,7,identification,1,0.5
-2,Am_0035,109,7,identification,1,0.5
+17,Am_0035,109,7,identification,1,0.5
 9,Am_0035,110,7,identification,2,1.0
 14,Am_0035,111,7,identification,3,1.5
 4,Am_0035,112,7,identification,0,0.0
@@ -4469,7 +4469,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0035,116,8,identification,1,0.5
 11,Am_0035,117,8,identification,0,0.0
 8,Am_0035,118,8,identification,0,0.0
-2,Am_0035,119,8,identification,1,0.5
+17,Am_0035,119,8,identification,1,0.5
 14,Am_0035,120,8,identification,0,0.0
 10,Am_0035,121,8,identification,3,1.5
 5,Am_0035,122,8,identification,2,1.0
@@ -5773,7 +5773,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0046,12,1,rating,3,1.5
 16,Am_0046,13,1,rating,1,0.5
 9,Am_0046,14,1,rating,0,0.0
-2,Am_0046,15,1,rating,7,3.5
+17,Am_0046,15,1,rating,7,3.5
 15,Am_0046,16,1,rating,1,0.5
 13,Am_0046,17,2,rating,0,0.0
 7,Am_0046,18,2,rating,1,0.5
@@ -5783,7 +5783,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0046,22,2,rating,0,0.0
 4,Am_0046,23,2,rating,1,0.5
 15,Am_0046,24,2,rating,0,0.0
-2,Am_0046,25,2,rating,3,1.5
+17,Am_0046,25,2,rating,3,1.5
 12,Am_0046,26,2,rating,2,1.0
 6,Am_0046,27,2,rating,1,0.5
 11,Am_0046,28,2,rating,1,0.5
@@ -5806,7 +5806,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0046,45,3,rating,5,2.5
 7,Am_0046,46,3,rating,1,0.5
 5,Am_0046,47,3,rating,1,0.5
-2,Am_0046,48,3,rating,0,0.0
+17,Am_0046,48,3,rating,0,0.0
 8,Am_0046,49,4,rating,1,0.5
 16,Am_0046,50,4,rating,2,1.0
 10,Am_0046,51,4,rating,1,0.5
@@ -5818,7 +5818,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0046,57,4,rating,0,0.0
 15,Am_0046,58,4,rating,1,0.5
 13,Am_0046,59,4,rating,1,0.5
-2,Am_0046,60,4,rating,2,1.0
+17,Am_0046,60,4,rating,2,1.0
 11,Am_0046,61,4,rating,1,0.5
 4,Am_0046,62,4,rating,0,0.0
 5,Am_0046,63,4,rating,0,0.0
@@ -5831,7 +5831,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0046,70,5,identification,2,1.0
 16,Am_0046,71,5,identification,0,0.0
 13,Am_0046,72,5,identification,0,0.0
-2,Am_0046,73,5,identification,3,1.5
+17,Am_0046,73,5,identification,3,1.5
 4,Am_0046,74,5,identification,3,1.5
 6,Am_0046,75,5,identification,0,0.0
 7,Am_0046,76,5,identification,2,1.0
@@ -5843,7 +5843,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0046,82,6,identification,1,0.5
 3,Am_0046,83,6,identification,4,2.0
 11,Am_0046,84,6,identification,0,0.0
-2,Am_0046,85,6,identification,2,1.0
+17,Am_0046,85,6,identification,2,1.0
 12,Am_0046,86,6,identification,0,0.0
 5,Am_0046,87,6,identification,2,1.0
 9,Am_0046,88,6,identification,0,0.0
@@ -5867,7 +5867,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0046,106,7,identification,2,1.0
 13,Am_0046,107,7,identification,0,0.0
 5,Am_0046,108,7,identification,1,0.5
-2,Am_0046,109,7,identification,1,0.5
+17,Am_0046,109,7,identification,1,0.5
 9,Am_0046,110,7,identification,1,0.5
 14,Am_0046,111,7,identification,3,1.5
 4,Am_0046,112,7,identification,1,0.5
@@ -5877,7 +5877,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0046,116,8,identification,0,0.0
 11,Am_0046,117,8,identification,2,1.0
 8,Am_0046,118,8,identification,1,0.5
-2,Am_0046,119,8,identification,0,0.0
+17,Am_0046,119,8,identification,0,0.0
 14,Am_0046,120,8,identification,0,0.0
 10,Am_0046,121,8,identification,2,1.0
 5,Am_0046,122,8,identification,1,0.5
@@ -14221,7 +14221,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0112,12,1,rating,1,0.5
 16,Am_0112,13,1,rating,0,0.0
 9,Am_0112,14,1,rating,0,0.0
-2,Am_0112,15,1,rating,0,0.0
+17,Am_0112,15,1,rating,0,0.0
 15,Am_0112,16,1,rating,0,0.0
 13,Am_0112,17,2,rating,0,0.0
 7,Am_0112,18,2,rating,0,0.0
@@ -14231,7 +14231,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0112,22,2,rating,0,0.0
 4,Am_0112,23,2,rating,1,0.5
 15,Am_0112,24,2,rating,0,0.0
-2,Am_0112,25,2,rating,0,0.0
+17,Am_0112,25,2,rating,0,0.0
 12,Am_0112,26,2,rating,1,0.5
 6,Am_0112,27,2,rating,0,0.0
 11,Am_0112,28,2,rating,0,0.0
@@ -14254,7 +14254,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0112,45,3,rating,0,0.0
 7,Am_0112,46,3,rating,0,0.0
 5,Am_0112,47,3,rating,0,0.0
-2,Am_0112,48,3,rating,0,0.0
+17,Am_0112,48,3,rating,0,0.0
 8,Am_0112,49,4,rating,0,0.0
 16,Am_0112,50,4,rating,0,0.0
 10,Am_0112,51,4,rating,0,0.0
@@ -14266,7 +14266,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0112,57,4,rating,1,0.5
 15,Am_0112,58,4,rating,0,0.0
 13,Am_0112,59,4,rating,0,0.0
-2,Am_0112,60,4,rating,1,0.5
+17,Am_0112,60,4,rating,1,0.5
 11,Am_0112,61,4,rating,0,0.0
 4,Am_0112,62,4,rating,0,0.0
 5,Am_0112,63,4,rating,0,0.0
@@ -14279,7 +14279,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0112,70,5,identification,0,0.0
 16,Am_0112,71,5,identification,0,0.0
 13,Am_0112,72,5,identification,0,0.0
-2,Am_0112,73,5,identification,0,0.0
+17,Am_0112,73,5,identification,0,0.0
 4,Am_0112,74,5,identification,0,0.0
 6,Am_0112,75,5,identification,0,0.0
 7,Am_0112,76,5,identification,0,0.0
@@ -14291,7 +14291,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0112,82,6,identification,0,0.0
 3,Am_0112,83,6,identification,1,0.5
 11,Am_0112,84,6,identification,1,0.5
-2,Am_0112,85,6,identification,0,0.0
+17,Am_0112,85,6,identification,0,0.0
 12,Am_0112,86,6,identification,1,0.5
 5,Am_0112,87,6,identification,1,0.5
 9,Am_0112,88,6,identification,0,0.0
@@ -14315,7 +14315,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0112,106,7,identification,0,0.0
 13,Am_0112,107,7,identification,1,0.5
 5,Am_0112,108,7,identification,0,0.0
-2,Am_0112,109,7,identification,0,0.0
+17,Am_0112,109,7,identification,0,0.0
 9,Am_0112,110,7,identification,0,0.0
 14,Am_0112,111,7,identification,0,0.0
 4,Am_0112,112,7,identification,1,0.5
@@ -14325,7 +14325,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0112,116,8,identification,0,0.0
 11,Am_0112,117,8,identification,0,0.0
 8,Am_0112,118,8,identification,0,0.0
-2,Am_0112,119,8,identification,0,0.0
+17,Am_0112,119,8,identification,0,0.0
 14,Am_0112,120,8,identification,0,0.0
 10,Am_0112,121,8,identification,0,0.0
 5,Am_0112,122,8,identification,1,0.5
@@ -28429,7 +28429,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0223,12,1,rating,0,0.0
 16,Am_0223,13,1,rating,0,0.0
 9,Am_0223,14,1,rating,0,0.0
-2,Am_0223,15,1,rating,0,0.0
+17,Am_0223,15,1,rating,0,0.0
 15,Am_0223,16,1,rating,0,0.0
 13,Am_0223,17,2,rating,0,0.0
 7,Am_0223,18,2,rating,0,0.0
@@ -28439,7 +28439,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0223,22,2,rating,0,0.0
 4,Am_0223,23,2,rating,0,0.0
 15,Am_0223,24,2,rating,0,0.0
-2,Am_0223,25,2,rating,0,0.0
+17,Am_0223,25,2,rating,0,0.0
 12,Am_0223,26,2,rating,0,0.0
 6,Am_0223,27,2,rating,0,0.0
 11,Am_0223,28,2,rating,0,0.0
@@ -28462,7 +28462,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0223,45,3,rating,0,0.0
 7,Am_0223,46,3,rating,0,0.0
 5,Am_0223,47,3,rating,0,0.0
-2,Am_0223,48,3,rating,1,0.5
+17,Am_0223,48,3,rating,1,0.5
 8,Am_0223,49,4,rating,1,0.5
 16,Am_0223,50,4,rating,1,0.5
 10,Am_0223,51,4,rating,0,0.0
@@ -28474,7 +28474,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0223,57,4,rating,1,0.5
 15,Am_0223,58,4,rating,0,0.0
 13,Am_0223,59,4,rating,0,0.0
-2,Am_0223,60,4,rating,1,0.5
+17,Am_0223,60,4,rating,1,0.5
 11,Am_0223,61,4,rating,1,0.5
 4,Am_0223,62,4,rating,0,0.0
 5,Am_0223,63,4,rating,0,0.0
@@ -28487,7 +28487,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0223,70,5,identification,0,0.0
 16,Am_0223,71,5,identification,0,0.0
 13,Am_0223,72,5,identification,0,0.0
-2,Am_0223,73,5,identification,0,0.0
+17,Am_0223,73,5,identification,0,0.0
 4,Am_0223,74,5,identification,0,0.0
 6,Am_0223,75,5,identification,1,0.5
 7,Am_0223,76,5,identification,0,0.0
@@ -28499,7 +28499,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0223,82,6,identification,1,0.5
 3,Am_0223,83,6,identification,0,0.0
 11,Am_0223,84,6,identification,0,0.0
-2,Am_0223,85,6,identification,0,0.0
+17,Am_0223,85,6,identification,0,0.0
 12,Am_0223,86,6,identification,0,0.0
 5,Am_0223,87,6,identification,0,0.0
 9,Am_0223,88,6,identification,0,0.0
@@ -28523,7 +28523,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0223,106,7,identification,0,0.0
 13,Am_0223,107,7,identification,0,0.0
 5,Am_0223,108,7,identification,1,0.5
-2,Am_0223,109,7,identification,0,0.0
+17,Am_0223,109,7,identification,0,0.0
 9,Am_0223,110,7,identification,1,0.5
 14,Am_0223,111,7,identification,0,0.0
 4,Am_0223,112,7,identification,0,0.0
@@ -28533,7 +28533,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0223,116,8,identification,0,0.0
 11,Am_0223,117,8,identification,0,0.0
 8,Am_0223,118,8,identification,1,0.5
-2,Am_0223,119,8,identification,0,0.0
+17,Am_0223,119,8,identification,0,0.0
 14,Am_0223,120,8,identification,0,0.0
 10,Am_0223,121,8,identification,1,0.5
 5,Am_0223,122,8,identification,0,0.0
@@ -42637,7 +42637,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0334,12,1,rating,0,0.0
 16,Am_0334,13,1,rating,0,0.0
 9,Am_0334,14,1,rating,0,0.0
-2,Am_0334,15,1,rating,0,0.0
+17,Am_0334,15,1,rating,0,0.0
 15,Am_0334,16,1,rating,0,0.0
 13,Am_0334,17,2,rating,0,0.0
 7,Am_0334,18,2,rating,0,0.0
@@ -42647,7 +42647,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0334,22,2,rating,0,0.0
 4,Am_0334,23,2,rating,0,0.0
 15,Am_0334,24,2,rating,0,0.0
-2,Am_0334,25,2,rating,0,0.0
+17,Am_0334,25,2,rating,0,0.0
 12,Am_0334,26,2,rating,0,0.0
 6,Am_0334,27,2,rating,0,0.0
 11,Am_0334,28,2,rating,0,0.0
@@ -42670,7 +42670,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0334,45,3,rating,0,0.0
 7,Am_0334,46,3,rating,0,0.0
 5,Am_0334,47,3,rating,1,0.5
-2,Am_0334,48,3,rating,0,0.0
+17,Am_0334,48,3,rating,0,0.0
 8,Am_0334,49,4,rating,0,0.0
 16,Am_0334,50,4,rating,0,0.0
 10,Am_0334,51,4,rating,1,0.5
@@ -42682,7 +42682,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0334,57,4,rating,0,0.0
 15,Am_0334,58,4,rating,0,0.0
 13,Am_0334,59,4,rating,0,0.0
-2,Am_0334,60,4,rating,0,0.0
+17,Am_0334,60,4,rating,0,0.0
 11,Am_0334,61,4,rating,0,0.0
 4,Am_0334,62,4,rating,0,0.0
 5,Am_0334,63,4,rating,0,0.0
@@ -42695,7 +42695,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0334,70,5,identification,0,0.0
 16,Am_0334,71,5,identification,0,0.0
 13,Am_0334,72,5,identification,0,0.0
-2,Am_0334,73,5,identification,0,0.0
+17,Am_0334,73,5,identification,0,0.0
 4,Am_0334,74,5,identification,0,0.0
 6,Am_0334,75,5,identification,1,0.5
 7,Am_0334,76,5,identification,0,0.0
@@ -42707,7 +42707,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0334,82,6,identification,0,0.0
 3,Am_0334,83,6,identification,0,0.0
 11,Am_0334,84,6,identification,1,0.5
-2,Am_0334,85,6,identification,0,0.0
+17,Am_0334,85,6,identification,0,0.0
 12,Am_0334,86,6,identification,1,0.5
 5,Am_0334,87,6,identification,1,0.5
 9,Am_0334,88,6,identification,0,0.0
@@ -42731,7 +42731,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0334,106,7,identification,1,0.5
 13,Am_0334,107,7,identification,1,0.5
 5,Am_0334,108,7,identification,0,0.0
-2,Am_0334,109,7,identification,0,0.0
+17,Am_0334,109,7,identification,0,0.0
 9,Am_0334,110,7,identification,2,1.0
 14,Am_0334,111,7,identification,0,0.0
 4,Am_0334,112,7,identification,0,0.0
@@ -42741,7 +42741,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0334,116,8,identification,0,0.0
 11,Am_0334,117,8,identification,1,0.5
 8,Am_0334,118,8,identification,1,0.5
-2,Am_0334,119,8,identification,1,0.5
+17,Am_0334,119,8,identification,1,0.5
 14,Am_0334,120,8,identification,0,0.0
 10,Am_0334,121,8,identification,1,0.5
 5,Am_0334,122,8,identification,0,0.0
@@ -56845,7 +56845,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0445,12,1,rating,0,0.0
 16,Am_0445,13,1,rating,0,0.0
 9,Am_0445,14,1,rating,0,0.0
-2,Am_0445,15,1,rating,0,0.0
+17,Am_0445,15,1,rating,0,0.0
 15,Am_0445,16,1,rating,0,0.0
 13,Am_0445,17,2,rating,0,0.0
 7,Am_0445,18,2,rating,0,0.0
@@ -56855,7 +56855,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0445,22,2,rating,0,0.0
 4,Am_0445,23,2,rating,0,0.0
 15,Am_0445,24,2,rating,0,0.0
-2,Am_0445,25,2,rating,0,0.0
+17,Am_0445,25,2,rating,0,0.0
 12,Am_0445,26,2,rating,0,0.0
 6,Am_0445,27,2,rating,1,0.5
 11,Am_0445,28,2,rating,0,0.0
@@ -56878,7 +56878,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0445,45,3,rating,1,0.5
 7,Am_0445,46,3,rating,0,0.0
 5,Am_0445,47,3,rating,1,0.5
-2,Am_0445,48,3,rating,0,0.0
+17,Am_0445,48,3,rating,0,0.0
 8,Am_0445,49,4,rating,1,0.5
 16,Am_0445,50,4,rating,1,0.5
 10,Am_0445,51,4,rating,0,0.0
@@ -56890,7 +56890,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0445,57,4,rating,3,1.5
 15,Am_0445,58,4,rating,0,0.0
 13,Am_0445,59,4,rating,0,0.0
-2,Am_0445,60,4,rating,0,0.0
+17,Am_0445,60,4,rating,0,0.0
 11,Am_0445,61,4,rating,1,0.5
 4,Am_0445,62,4,rating,0,0.0
 5,Am_0445,63,4,rating,1,0.5
@@ -56903,7 +56903,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0445,70,5,identification,1,0.5
 16,Am_0445,71,5,identification,0,0.0
 13,Am_0445,72,5,identification,0,0.0
-2,Am_0445,73,5,identification,0,0.0
+17,Am_0445,73,5,identification,0,0.0
 4,Am_0445,74,5,identification,0,0.0
 6,Am_0445,75,5,identification,1,0.5
 7,Am_0445,76,5,identification,0,0.0
@@ -56915,7 +56915,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0445,82,6,identification,0,0.0
 3,Am_0445,83,6,identification,0,0.0
 11,Am_0445,84,6,identification,0,0.0
-2,Am_0445,85,6,identification,0,0.0
+17,Am_0445,85,6,identification,0,0.0
 12,Am_0445,86,6,identification,1,0.5
 5,Am_0445,87,6,identification,0,0.0
 9,Am_0445,88,6,identification,0,0.0
@@ -56939,7 +56939,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0445,106,7,identification,0,0.0
 13,Am_0445,107,7,identification,1,0.5
 5,Am_0445,108,7,identification,0,0.0
-2,Am_0445,109,7,identification,0,0.0
+17,Am_0445,109,7,identification,0,0.0
 9,Am_0445,110,7,identification,0,0.0
 14,Am_0445,111,7,identification,0,0.0
 4,Am_0445,112,7,identification,0,0.0
@@ -56949,7 +56949,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0445,116,8,identification,2,1.0
 11,Am_0445,117,8,identification,1,0.5
 8,Am_0445,118,8,identification,1,0.5
-2,Am_0445,119,8,identification,0,0.0
+17,Am_0445,119,8,identification,0,0.0
 14,Am_0445,120,8,identification,0,0.0
 10,Am_0445,121,8,identification,0,0.0
 5,Am_0445,122,8,identification,0,0.0
@@ -71053,7 +71053,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0556,12,1,rating,0,0.0
 16,Am_0556,13,1,rating,0,0.0
 9,Am_0556,14,1,rating,0,0.0
-2,Am_0556,15,1,rating,0,0.0
+17,Am_0556,15,1,rating,0,0.0
 15,Am_0556,16,1,rating,0,0.0
 13,Am_0556,17,2,rating,0,0.0
 7,Am_0556,18,2,rating,0,0.0
@@ -71063,7 +71063,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0556,22,2,rating,0,0.0
 4,Am_0556,23,2,rating,0,0.0
 15,Am_0556,24,2,rating,0,0.0
-2,Am_0556,25,2,rating,0,0.0
+17,Am_0556,25,2,rating,0,0.0
 12,Am_0556,26,2,rating,0,0.0
 6,Am_0556,27,2,rating,0,0.0
 11,Am_0556,28,2,rating,0,0.0
@@ -71086,7 +71086,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0556,45,3,rating,0,0.0
 7,Am_0556,46,3,rating,0,0.0
 5,Am_0556,47,3,rating,0,0.0
-2,Am_0556,48,3,rating,0,0.0
+17,Am_0556,48,3,rating,0,0.0
 8,Am_0556,49,4,rating,0,0.0
 16,Am_0556,50,4,rating,1,0.5
 10,Am_0556,51,4,rating,0,0.0
@@ -71098,7 +71098,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0556,57,4,rating,0,0.0
 15,Am_0556,58,4,rating,1,0.5
 13,Am_0556,59,4,rating,1,0.5
-2,Am_0556,60,4,rating,0,0.0
+17,Am_0556,60,4,rating,0,0.0
 11,Am_0556,61,4,rating,0,0.0
 4,Am_0556,62,4,rating,0,0.0
 5,Am_0556,63,4,rating,0,0.0
@@ -71111,7 +71111,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0556,70,5,identification,0,0.0
 16,Am_0556,71,5,identification,1,0.5
 13,Am_0556,72,5,identification,0,0.0
-2,Am_0556,73,5,identification,0,0.0
+17,Am_0556,73,5,identification,0,0.0
 4,Am_0556,74,5,identification,0,0.0
 6,Am_0556,75,5,identification,0,0.0
 7,Am_0556,76,5,identification,0,0.0
@@ -71123,7 +71123,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0556,82,6,identification,0,0.0
 3,Am_0556,83,6,identification,1,0.5
 11,Am_0556,84,6,identification,0,0.0
-2,Am_0556,85,6,identification,1,0.5
+17,Am_0556,85,6,identification,1,0.5
 12,Am_0556,86,6,identification,0,0.0
 5,Am_0556,87,6,identification,1,0.5
 9,Am_0556,88,6,identification,0,0.0
@@ -71147,7 +71147,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0556,106,7,identification,0,0.0
 13,Am_0556,107,7,identification,1,0.5
 5,Am_0556,108,7,identification,0,0.0
-2,Am_0556,109,7,identification,0,0.0
+17,Am_0556,109,7,identification,0,0.0
 9,Am_0556,110,7,identification,1,0.5
 14,Am_0556,111,7,identification,0,0.0
 4,Am_0556,112,7,identification,1,0.5
@@ -71157,7 +71157,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0556,116,8,identification,0,0.0
 11,Am_0556,117,8,identification,0,0.0
 8,Am_0556,118,8,identification,0,0.0
-2,Am_0556,119,8,identification,0,0.0
+17,Am_0556,119,8,identification,0,0.0
 14,Am_0556,120,8,identification,0,0.0
 10,Am_0556,121,8,identification,0,0.0
 5,Am_0556,122,8,identification,0,0.0
@@ -75405,7 +75405,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0590,12,1,rating,0,0.0
 16,Am_0590,13,1,rating,0,0.0
 9,Am_0590,14,1,rating,0,0.0
-2,Am_0590,15,1,rating,0,0.0
+17,Am_0590,15,1,rating,0,0.0
 15,Am_0590,16,1,rating,0,0.0
 13,Am_0590,17,2,rating,0,0.0
 7,Am_0590,18,2,rating,0,0.0
@@ -75415,7 +75415,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0590,22,2,rating,0,0.0
 4,Am_0590,23,2,rating,0,0.0
 15,Am_0590,24,2,rating,0,0.0
-2,Am_0590,25,2,rating,0,0.0
+17,Am_0590,25,2,rating,0,0.0
 12,Am_0590,26,2,rating,0,0.0
 6,Am_0590,27,2,rating,0,0.0
 11,Am_0590,28,2,rating,0,0.0
@@ -75438,7 +75438,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0590,45,3,rating,0,0.0
 7,Am_0590,46,3,rating,0,0.0
 5,Am_0590,47,3,rating,0,0.0
-2,Am_0590,48,3,rating,0,0.0
+17,Am_0590,48,3,rating,0,0.0
 8,Am_0590,49,4,rating,1,0.5
 16,Am_0590,50,4,rating,0,0.0
 10,Am_0590,51,4,rating,0,0.0
@@ -75450,7 +75450,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0590,57,4,rating,0,0.0
 15,Am_0590,58,4,rating,0,0.0
 13,Am_0590,59,4,rating,0,0.0
-2,Am_0590,60,4,rating,0,0.0
+17,Am_0590,60,4,rating,0,0.0
 11,Am_0590,61,4,rating,0,0.0
 4,Am_0590,62,4,rating,0,0.0
 5,Am_0590,63,4,rating,0,0.0
@@ -75463,7 +75463,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0590,70,5,identification,0,0.0
 16,Am_0590,71,5,identification,0,0.0
 13,Am_0590,72,5,identification,0,0.0
-2,Am_0590,73,5,identification,0,0.0
+17,Am_0590,73,5,identification,0,0.0
 4,Am_0590,74,5,identification,0,0.0
 6,Am_0590,75,5,identification,0,0.0
 7,Am_0590,76,5,identification,0,0.0
@@ -75475,7 +75475,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0590,82,6,identification,0,0.0
 3,Am_0590,83,6,identification,0,0.0
 11,Am_0590,84,6,identification,0,0.0
-2,Am_0590,85,6,identification,0,0.0
+17,Am_0590,85,6,identification,0,0.0
 12,Am_0590,86,6,identification,1,0.5
 5,Am_0590,87,6,identification,0,0.0
 9,Am_0590,88,6,identification,0,0.0
@@ -75499,7 +75499,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0590,106,7,identification,1,0.5
 13,Am_0590,107,7,identification,1,0.5
 5,Am_0590,108,7,identification,0,0.0
-2,Am_0590,109,7,identification,0,0.0
+17,Am_0590,109,7,identification,0,0.0
 9,Am_0590,110,7,identification,1,0.5
 14,Am_0590,111,7,identification,0,0.0
 4,Am_0590,112,7,identification,0,0.0
@@ -75509,7 +75509,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0590,116,8,identification,1,0.5
 11,Am_0590,117,8,identification,0,0.0
 8,Am_0590,118,8,identification,0,0.0
-2,Am_0590,119,8,identification,0,0.0
+17,Am_0590,119,8,identification,0,0.0
 14,Am_0590,120,8,identification,0,0.0
 10,Am_0590,121,8,identification,0,0.0
 5,Am_0590,122,8,identification,1,0.5
@@ -76813,7 +76813,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0601,12,1,rating,0,0.0
 16,Am_0601,13,1,rating,0,0.0
 9,Am_0601,14,1,rating,0,0.0
-2,Am_0601,15,1,rating,0,0.0
+17,Am_0601,15,1,rating,0,0.0
 15,Am_0601,16,1,rating,0,0.0
 13,Am_0601,17,2,rating,0,0.0
 7,Am_0601,18,2,rating,0,0.0
@@ -76823,7 +76823,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0601,22,2,rating,0,0.0
 4,Am_0601,23,2,rating,0,0.0
 15,Am_0601,24,2,rating,0,0.0
-2,Am_0601,25,2,rating,0,0.0
+17,Am_0601,25,2,rating,0,0.0
 12,Am_0601,26,2,rating,0,0.0
 6,Am_0601,27,2,rating,0,0.0
 11,Am_0601,28,2,rating,1,0.5
@@ -76846,7 +76846,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0601,45,3,rating,1,0.5
 7,Am_0601,46,3,rating,0,0.0
 5,Am_0601,47,3,rating,0,0.0
-2,Am_0601,48,3,rating,0,0.0
+17,Am_0601,48,3,rating,0,0.0
 8,Am_0601,49,4,rating,0,0.0
 16,Am_0601,50,4,rating,0,0.0
 10,Am_0601,51,4,rating,1,0.5
@@ -76858,7 +76858,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0601,57,4,rating,0,0.0
 15,Am_0601,58,4,rating,0,0.0
 13,Am_0601,59,4,rating,0,0.0
-2,Am_0601,60,4,rating,1,0.5
+17,Am_0601,60,4,rating,1,0.5
 11,Am_0601,61,4,rating,0,0.0
 4,Am_0601,62,4,rating,0,0.0
 5,Am_0601,63,4,rating,0,0.0
@@ -76871,7 +76871,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0601,70,5,identification,0,0.0
 16,Am_0601,71,5,identification,0,0.0
 13,Am_0601,72,5,identification,0,0.0
-2,Am_0601,73,5,identification,0,0.0
+17,Am_0601,73,5,identification,0,0.0
 4,Am_0601,74,5,identification,0,0.0
 6,Am_0601,75,5,identification,0,0.0
 7,Am_0601,76,5,identification,0,0.0
@@ -76883,7 +76883,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0601,82,6,identification,0,0.0
 3,Am_0601,83,6,identification,0,0.0
 11,Am_0601,84,6,identification,0,0.0
-2,Am_0601,85,6,identification,0,0.0
+17,Am_0601,85,6,identification,0,0.0
 12,Am_0601,86,6,identification,0,0.0
 5,Am_0601,87,6,identification,0,0.0
 9,Am_0601,88,6,identification,0,0.0
@@ -76907,7 +76907,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0601,106,7,identification,0,0.0
 13,Am_0601,107,7,identification,0,0.0
 5,Am_0601,108,7,identification,0,0.0
-2,Am_0601,109,7,identification,0,0.0
+17,Am_0601,109,7,identification,0,0.0
 9,Am_0601,110,7,identification,1,0.5
 14,Am_0601,111,7,identification,1,0.5
 4,Am_0601,112,7,identification,0,0.0
@@ -76917,7 +76917,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0601,116,8,identification,0,0.0
 11,Am_0601,117,8,identification,0,0.0
 8,Am_0601,118,8,identification,1,0.5
-2,Am_0601,119,8,identification,1,0.5
+17,Am_0601,119,8,identification,1,0.5
 14,Am_0601,120,8,identification,1,0.5
 10,Am_0601,121,8,identification,1,0.5
 5,Am_0601,122,8,identification,1,0.5
@@ -78221,7 +78221,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0612,12,1,rating,0,0.0
 16,Am_0612,13,1,rating,0,0.0
 9,Am_0612,14,1,rating,0,0.0
-2,Am_0612,15,1,rating,0,0.0
+17,Am_0612,15,1,rating,0,0.0
 15,Am_0612,16,1,rating,0,0.0
 13,Am_0612,17,2,rating,0,0.0
 7,Am_0612,18,2,rating,0,0.0
@@ -78231,7 +78231,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Am_0612,22,2,rating,0,0.0
 4,Am_0612,23,2,rating,0,0.0
 15,Am_0612,24,2,rating,0,0.0
-2,Am_0612,25,2,rating,0,0.0
+17,Am_0612,25,2,rating,0,0.0
 12,Am_0612,26,2,rating,0,0.0
 6,Am_0612,27,2,rating,1,0.5
 11,Am_0612,28,2,rating,1,0.5
@@ -78254,7 +78254,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Am_0612,45,3,rating,0,0.0
 7,Am_0612,46,3,rating,0,0.0
 5,Am_0612,47,3,rating,0,0.0
-2,Am_0612,48,3,rating,2,1.0
+17,Am_0612,48,3,rating,2,1.0
 8,Am_0612,49,4,rating,0,0.0
 16,Am_0612,50,4,rating,1,0.5
 10,Am_0612,51,4,rating,1,0.5
@@ -78266,7 +78266,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Am_0612,57,4,rating,1,0.5
 15,Am_0612,58,4,rating,0,0.0
 13,Am_0612,59,4,rating,0,0.0
-2,Am_0612,60,4,rating,0,0.0
+17,Am_0612,60,4,rating,0,0.0
 11,Am_0612,61,4,rating,0,0.0
 4,Am_0612,62,4,rating,0,0.0
 5,Am_0612,63,4,rating,1,0.5
@@ -78279,7 +78279,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Am_0612,70,5,identification,1,0.5
 16,Am_0612,71,5,identification,0,0.0
 13,Am_0612,72,5,identification,1,0.5
-2,Am_0612,73,5,identification,0,0.0
+17,Am_0612,73,5,identification,0,0.0
 4,Am_0612,74,5,identification,0,0.0
 6,Am_0612,75,5,identification,1,0.5
 7,Am_0612,76,5,identification,0,0.0
@@ -78291,7 +78291,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Am_0612,82,6,identification,1,0.5
 3,Am_0612,83,6,identification,0,0.0
 11,Am_0612,84,6,identification,1,0.5
-2,Am_0612,85,6,identification,0,0.0
+17,Am_0612,85,6,identification,0,0.0
 12,Am_0612,86,6,identification,0,0.0
 5,Am_0612,87,6,identification,0,0.0
 9,Am_0612,88,6,identification,0,0.0
@@ -78315,7 +78315,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Am_0612,106,7,identification,0,0.0
 13,Am_0612,107,7,identification,0,0.0
 5,Am_0612,108,7,identification,0,0.0
-2,Am_0612,109,7,identification,1,0.5
+17,Am_0612,109,7,identification,1,0.5
 9,Am_0612,110,7,identification,0,0.0
 14,Am_0612,111,7,identification,1,0.5
 4,Am_0612,112,7,identification,0,0.0
@@ -78325,7 +78325,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Am_0612,116,8,identification,3,1.5
 11,Am_0612,117,8,identification,0,0.0
 8,Am_0612,118,8,identification,3,1.5
-2,Am_0612,119,8,identification,0,0.0
+17,Am_0612,119,8,identification,0,0.0
 14,Am_0612,120,8,identification,1,0.5
 10,Am_0612,121,8,identification,2,1.0
 5,Am_0612,122,8,identification,5,2.5
@@ -79629,7 +79629,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,EC_0001,12,1,rating,0,0.0
 16,EC_0001,13,1,rating,0,0.0
 9,EC_0001,14,1,rating,1,0.5
-2,EC_0001,15,1,rating,0,0.0
+17,EC_0001,15,1,rating,0,0.0
 15,EC_0001,16,1,rating,0,0.0
 13,EC_0001,17,2,rating,0,0.0
 7,EC_0001,18,2,rating,0,0.0
@@ -79639,7 +79639,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,EC_0001,22,2,rating,1,0.5
 4,EC_0001,23,2,rating,1,0.5
 15,EC_0001,24,2,rating,4,2.0
-2,EC_0001,25,2,rating,0,0.0
+17,EC_0001,25,2,rating,0,0.0
 12,EC_0001,26,2,rating,0,0.0
 6,EC_0001,27,2,rating,0,0.0
 11,EC_0001,28,2,rating,1,0.5
@@ -79662,7 +79662,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,EC_0001,45,3,rating,2,1.0
 7,EC_0001,46,3,rating,2,1.0
 5,EC_0001,47,3,rating,1,0.5
-2,EC_0001,48,3,rating,0,0.0
+17,EC_0001,48,3,rating,0,0.0
 8,EC_0001,49,4,rating,0,0.0
 16,EC_0001,50,4,rating,0,0.0
 10,EC_0001,51,4,rating,1,0.5
@@ -79674,7 +79674,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,EC_0001,57,4,rating,3,1.5
 15,EC_0001,58,4,rating,0,0.0
 13,EC_0001,59,4,rating,1,0.5
-2,EC_0001,60,4,rating,3,1.5
+17,EC_0001,60,4,rating,3,1.5
 11,EC_0001,61,4,rating,2,1.0
 4,EC_0001,62,4,rating,0,0.0
 5,EC_0001,63,4,rating,0,0.0
@@ -79687,7 +79687,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,EC_0001,70,5,identification,0,0.0
 16,EC_0001,71,5,identification,1,0.5
 13,EC_0001,72,5,identification,2,1.0
-2,EC_0001,73,5,identification,2,1.0
+17,EC_0001,73,5,identification,2,1.0
 4,EC_0001,74,5,identification,1,0.5
 6,EC_0001,75,5,identification,1,0.5
 7,EC_0001,76,5,identification,0,0.0
@@ -79699,7 +79699,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,EC_0001,82,6,identification,1,0.5
 3,EC_0001,83,6,identification,3,1.5
 11,EC_0001,84,6,identification,1,0.5
-2,EC_0001,85,6,identification,0,0.0
+17,EC_0001,85,6,identification,0,0.0
 12,EC_0001,86,6,identification,0,0.0
 5,EC_0001,87,6,identification,1,0.5
 9,EC_0001,88,6,identification,0,0.0
@@ -79723,7 +79723,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,EC_0001,106,7,identification,1,0.5
 13,EC_0001,107,7,identification,0,0.0
 5,EC_0001,108,7,identification,0,0.0
-2,EC_0001,109,7,identification,3,1.5
+17,EC_0001,109,7,identification,3,1.5
 9,EC_0001,110,7,identification,0,0.0
 14,EC_0001,111,7,identification,0,0.0
 4,EC_0001,112,7,identification,1,0.5
@@ -79733,7 +79733,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,EC_0001,116,8,identification,0,0.0
 11,EC_0001,117,8,identification,0,0.0
 8,EC_0001,118,8,identification,0,0.0
-2,EC_0001,119,8,identification,2,1.0
+17,EC_0001,119,8,identification,2,1.0
 14,EC_0001,120,8,identification,1,0.5
 10,EC_0001,121,8,identification,0,0.0
 5,EC_0001,122,8,identification,0,0.0
@@ -93837,7 +93837,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,EC_0112,12,1,rating,0,0.0
 16,EC_0112,13,1,rating,0,0.0
 9,EC_0112,14,1,rating,1,0.5
-2,EC_0112,15,1,rating,0,0.0
+17,EC_0112,15,1,rating,0,0.0
 15,EC_0112,16,1,rating,0,0.0
 13,EC_0112,17,2,rating,0,0.0
 7,EC_0112,18,2,rating,0,0.0
@@ -93847,7 +93847,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,EC_0112,22,2,rating,0,0.0
 4,EC_0112,23,2,rating,0,0.0
 15,EC_0112,24,2,rating,0,0.0
-2,EC_0112,25,2,rating,0,0.0
+17,EC_0112,25,2,rating,0,0.0
 12,EC_0112,26,2,rating,0,0.0
 6,EC_0112,27,2,rating,0,0.0
 11,EC_0112,28,2,rating,0,0.0
@@ -93870,7 +93870,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,EC_0112,45,3,rating,0,0.0
 7,EC_0112,46,3,rating,0,0.0
 5,EC_0112,47,3,rating,0,0.0
-2,EC_0112,48,3,rating,0,0.0
+17,EC_0112,48,3,rating,0,0.0
 8,EC_0112,49,4,rating,0,0.0
 16,EC_0112,50,4,rating,0,0.0
 10,EC_0112,51,4,rating,0,0.0
@@ -93882,7 +93882,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,EC_0112,57,4,rating,1,0.5
 15,EC_0112,58,4,rating,0,0.0
 13,EC_0112,59,4,rating,0,0.0
-2,EC_0112,60,4,rating,0,0.0
+17,EC_0112,60,4,rating,0,0.0
 11,EC_0112,61,4,rating,0,0.0
 4,EC_0112,62,4,rating,0,0.0
 5,EC_0112,63,4,rating,0,0.0
@@ -93895,7 +93895,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,EC_0112,70,5,identification,0,0.0
 16,EC_0112,71,5,identification,0,0.0
 13,EC_0112,72,5,identification,0,0.0
-2,EC_0112,73,5,identification,0,0.0
+17,EC_0112,73,5,identification,0,0.0
 4,EC_0112,74,5,identification,1,0.5
 6,EC_0112,75,5,identification,0,0.0
 7,EC_0112,76,5,identification,0,0.0
@@ -93907,7 +93907,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,EC_0112,82,6,identification,1,0.5
 3,EC_0112,83,6,identification,1,0.5
 11,EC_0112,84,6,identification,0,0.0
-2,EC_0112,85,6,identification,1,0.5
+17,EC_0112,85,6,identification,1,0.5
 12,EC_0112,86,6,identification,0,0.0
 5,EC_0112,87,6,identification,0,0.0
 9,EC_0112,88,6,identification,2,1.0
@@ -93931,7 +93931,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,EC_0112,106,7,identification,0,0.0
 13,EC_0112,107,7,identification,0,0.0
 5,EC_0112,108,7,identification,1,0.5
-2,EC_0112,109,7,identification,0,0.0
+17,EC_0112,109,7,identification,0,0.0
 9,EC_0112,110,7,identification,0,0.0
 14,EC_0112,111,7,identification,0,0.0
 4,EC_0112,112,7,identification,0,0.0
@@ -93941,7 +93941,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,EC_0112,116,8,identification,0,0.0
 11,EC_0112,117,8,identification,0,0.0
 8,EC_0112,118,8,identification,0,0.0
-2,EC_0112,119,8,identification,0,0.0
+17,EC_0112,119,8,identification,0,0.0
 14,EC_0112,120,8,identification,0,0.0
 10,EC_0112,121,8,identification,0,0.0
 5,EC_0112,122,8,identification,0,0.0
@@ -108045,7 +108045,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,EC_0223,12,1,rating,3,1.5
 16,EC_0223,13,1,rating,0,0.0
 9,EC_0223,14,1,rating,0,0.0
-2,EC_0223,15,1,rating,1,0.5
+17,EC_0223,15,1,rating,1,0.5
 15,EC_0223,16,1,rating,0,0.0
 13,EC_0223,17,2,rating,0,0.0
 7,EC_0223,18,2,rating,0,0.0
@@ -108055,7 +108055,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,EC_0223,22,2,rating,1,0.5
 4,EC_0223,23,2,rating,0,0.0
 15,EC_0223,24,2,rating,0,0.0
-2,EC_0223,25,2,rating,0,0.0
+17,EC_0223,25,2,rating,0,0.0
 12,EC_0223,26,2,rating,0,0.0
 6,EC_0223,27,2,rating,0,0.0
 11,EC_0223,28,2,rating,0,0.0
@@ -108078,7 +108078,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,EC_0223,45,3,rating,0,0.0
 7,EC_0223,46,3,rating,1,0.5
 5,EC_0223,47,3,rating,0,0.0
-2,EC_0223,48,3,rating,0,0.0
+17,EC_0223,48,3,rating,0,0.0
 8,EC_0223,49,4,rating,0,0.0
 16,EC_0223,50,4,rating,0,0.0
 10,EC_0223,51,4,rating,0,0.0
@@ -108090,7 +108090,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,EC_0223,57,4,rating,1,0.5
 15,EC_0223,58,4,rating,0,0.0
 13,EC_0223,59,4,rating,0,0.0
-2,EC_0223,60,4,rating,0,0.0
+17,EC_0223,60,4,rating,0,0.0
 11,EC_0223,61,4,rating,0,0.0
 4,EC_0223,62,4,rating,0,0.0
 5,EC_0223,63,4,rating,0,0.0
@@ -108103,7 +108103,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,EC_0223,70,5,identification,1,0.5
 16,EC_0223,71,5,identification,0,0.0
 13,EC_0223,72,5,identification,0,0.0
-2,EC_0223,73,5,identification,0,0.0
+17,EC_0223,73,5,identification,0,0.0
 4,EC_0223,74,5,identification,0,0.0
 6,EC_0223,75,5,identification,0,0.0
 7,EC_0223,76,5,identification,0,0.0
@@ -108115,7 +108115,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,EC_0223,82,6,identification,0,0.0
 3,EC_0223,83,6,identification,1,0.5
 11,EC_0223,84,6,identification,0,0.0
-2,EC_0223,85,6,identification,0,0.0
+17,EC_0223,85,6,identification,0,0.0
 12,EC_0223,86,6,identification,0,0.0
 5,EC_0223,87,6,identification,0,0.0
 9,EC_0223,88,6,identification,1,0.5
@@ -108139,7 +108139,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,EC_0223,106,7,identification,0,0.0
 13,EC_0223,107,7,identification,0,0.0
 5,EC_0223,108,7,identification,0,0.0
-2,EC_0223,109,7,identification,0,0.0
+17,EC_0223,109,7,identification,0,0.0
 9,EC_0223,110,7,identification,1,0.5
 14,EC_0223,111,7,identification,1,0.5
 4,EC_0223,112,7,identification,0,0.0
@@ -108149,7 +108149,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,EC_0223,116,8,identification,1,0.5
 11,EC_0223,117,8,identification,0,0.0
 8,EC_0223,118,8,identification,0,0.0
-2,EC_0223,119,8,identification,0,0.0
+17,EC_0223,119,8,identification,0,0.0
 14,EC_0223,120,8,identification,0,0.0
 10,EC_0223,121,8,identification,0,0.0
 5,EC_0223,122,8,identification,0,0.0
@@ -139021,7 +139021,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0001,12,1,rating,0,0.0
 16,Hp_0001,13,1,rating,1,0.5
 9,Hp_0001,14,1,rating,0,0.0
-2,Hp_0001,15,1,rating,0,0.0
+17,Hp_0001,15,1,rating,0,0.0
 15,Hp_0001,16,1,rating,0,0.0
 13,Hp_0001,17,2,rating,0,0.0
 7,Hp_0001,18,2,rating,0,0.0
@@ -139031,7 +139031,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0001,22,2,rating,1,0.5
 4,Hp_0001,23,2,rating,2,1.0
 15,Hp_0001,24,2,rating,2,1.0
-2,Hp_0001,25,2,rating,2,1.0
+17,Hp_0001,25,2,rating,2,1.0
 12,Hp_0001,26,2,rating,1,0.5
 6,Hp_0001,27,2,rating,1,0.5
 11,Hp_0001,28,2,rating,1,0.5
@@ -139054,7 +139054,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0001,45,3,rating,0,0.0
 7,Hp_0001,46,3,rating,4,2.0
 5,Hp_0001,47,3,rating,3,1.5
-2,Hp_0001,48,3,rating,2,1.0
+17,Hp_0001,48,3,rating,2,1.0
 8,Hp_0001,49,4,rating,2,1.0
 16,Hp_0001,50,4,rating,1,0.5
 10,Hp_0001,51,4,rating,1,0.5
@@ -139066,7 +139066,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0001,57,4,rating,1,0.5
 15,Hp_0001,58,4,rating,2,1.0
 13,Hp_0001,59,4,rating,4,2.0
-2,Hp_0001,60,4,rating,0,0.0
+17,Hp_0001,60,4,rating,0,0.0
 11,Hp_0001,61,4,rating,2,1.0
 4,Hp_0001,62,4,rating,1,0.5
 5,Hp_0001,63,4,rating,0,0.0
@@ -139079,7 +139079,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0001,70,5,identification,1,0.5
 16,Hp_0001,71,5,identification,0,0.0
 13,Hp_0001,72,5,identification,1,0.5
-2,Hp_0001,73,5,identification,0,0.0
+17,Hp_0001,73,5,identification,0,0.0
 4,Hp_0001,74,5,identification,3,1.5
 6,Hp_0001,75,5,identification,1,0.5
 7,Hp_0001,76,5,identification,1,0.5
@@ -139091,7 +139091,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0001,82,6,identification,0,0.0
 3,Hp_0001,83,6,identification,0,0.0
 11,Hp_0001,84,6,identification,1,0.5
-2,Hp_0001,85,6,identification,2,1.0
+17,Hp_0001,85,6,identification,2,1.0
 12,Hp_0001,86,6,identification,0,0.0
 5,Hp_0001,87,6,identification,1,0.5
 9,Hp_0001,88,6,identification,1,0.5
@@ -139115,7 +139115,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0001,106,7,identification,1,0.5
 13,Hp_0001,107,7,identification,1,0.5
 5,Hp_0001,108,7,identification,1,0.5
-2,Hp_0001,109,7,identification,0,0.0
+17,Hp_0001,109,7,identification,0,0.0
 9,Hp_0001,110,7,identification,0,0.0
 14,Hp_0001,111,7,identification,1,0.5
 4,Hp_0001,112,7,identification,1,0.5
@@ -139125,7 +139125,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0001,116,8,identification,0,0.0
 11,Hp_0001,117,8,identification,4,2.0
 8,Hp_0001,118,8,identification,0,0.0
-2,Hp_0001,119,8,identification,2,1.0
+17,Hp_0001,119,8,identification,2,1.0
 14,Hp_0001,120,8,identification,4,2.0
 10,Hp_0001,121,8,identification,0,0.0
 5,Hp_0001,122,8,identification,1,0.5
@@ -139149,7 +139149,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0002,12,1,rating,2,1.0
 16,Hp_0002,13,1,rating,1,0.5
 9,Hp_0002,14,1,rating,1,0.5
-2,Hp_0002,15,1,rating,0,0.0
+17,Hp_0002,15,1,rating,0,0.0
 15,Hp_0002,16,1,rating,0,0.0
 13,Hp_0002,17,2,rating,0,0.0
 7,Hp_0002,18,2,rating,0,0.0
@@ -139159,7 +139159,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0002,22,2,rating,0,0.0
 4,Hp_0002,23,2,rating,0,0.0
 15,Hp_0002,24,2,rating,0,0.0
-2,Hp_0002,25,2,rating,0,0.0
+17,Hp_0002,25,2,rating,0,0.0
 12,Hp_0002,26,2,rating,1,0.5
 6,Hp_0002,27,2,rating,0,0.0
 11,Hp_0002,28,2,rating,0,0.0
@@ -139182,7 +139182,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0002,45,3,rating,0,0.0
 7,Hp_0002,46,3,rating,0,0.0
 5,Hp_0002,47,3,rating,1,0.5
-2,Hp_0002,48,3,rating,1,0.5
+17,Hp_0002,48,3,rating,1,0.5
 8,Hp_0002,49,4,rating,0,0.0
 16,Hp_0002,50,4,rating,0,0.0
 10,Hp_0002,51,4,rating,0,0.0
@@ -139194,7 +139194,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0002,57,4,rating,1,0.5
 15,Hp_0002,58,4,rating,0,0.0
 13,Hp_0002,59,4,rating,0,0.0
-2,Hp_0002,60,4,rating,0,0.0
+17,Hp_0002,60,4,rating,0,0.0
 11,Hp_0002,61,4,rating,0,0.0
 4,Hp_0002,62,4,rating,0,0.0
 5,Hp_0002,63,4,rating,0,0.0
@@ -139207,7 +139207,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0002,70,5,identification,0,0.0
 16,Hp_0002,71,5,identification,1,0.5
 13,Hp_0002,72,5,identification,1,0.5
-2,Hp_0002,73,5,identification,1,0.5
+17,Hp_0002,73,5,identification,1,0.5
 4,Hp_0002,74,5,identification,0,0.0
 6,Hp_0002,75,5,identification,0,0.0
 7,Hp_0002,76,5,identification,0,0.0
@@ -139219,7 +139219,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0002,82,6,identification,1,0.5
 3,Hp_0002,83,6,identification,0,0.0
 11,Hp_0002,84,6,identification,0,0.0
-2,Hp_0002,85,6,identification,2,1.0
+17,Hp_0002,85,6,identification,2,1.0
 12,Hp_0002,86,6,identification,1,0.5
 5,Hp_0002,87,6,identification,0,0.0
 9,Hp_0002,88,6,identification,0,0.0
@@ -139243,7 +139243,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0002,106,7,identification,0,0.0
 13,Hp_0002,107,7,identification,0,0.0
 5,Hp_0002,108,7,identification,1,0.5
-2,Hp_0002,109,7,identification,0,0.0
+17,Hp_0002,109,7,identification,0,0.0
 9,Hp_0002,110,7,identification,0,0.0
 14,Hp_0002,111,7,identification,0,0.0
 4,Hp_0002,112,7,identification,0,0.0
@@ -139253,7 +139253,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0002,116,8,identification,0,0.0
 11,Hp_0002,117,8,identification,0,0.0
 8,Hp_0002,118,8,identification,0,0.0
-2,Hp_0002,119,8,identification,0,0.0
+17,Hp_0002,119,8,identification,0,0.0
 14,Hp_0002,120,8,identification,1,0.5
 10,Hp_0002,121,8,identification,0,0.0
 5,Hp_0002,122,8,identification,0,0.0
@@ -140557,7 +140557,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0013,12,1,rating,1,0.5
 16,Hp_0013,13,1,rating,1,0.5
 9,Hp_0013,14,1,rating,0,0.0
-2,Hp_0013,15,1,rating,0,0.0
+17,Hp_0013,15,1,rating,0,0.0
 15,Hp_0013,16,1,rating,0,0.0
 13,Hp_0013,17,2,rating,0,0.0
 7,Hp_0013,18,2,rating,0,0.0
@@ -140567,7 +140567,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0013,22,2,rating,0,0.0
 4,Hp_0013,23,2,rating,0,0.0
 15,Hp_0013,24,2,rating,0,0.0
-2,Hp_0013,25,2,rating,0,0.0
+17,Hp_0013,25,2,rating,0,0.0
 12,Hp_0013,26,2,rating,0,0.0
 6,Hp_0013,27,2,rating,0,0.0
 11,Hp_0013,28,2,rating,0,0.0
@@ -140590,7 +140590,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0013,45,3,rating,0,0.0
 7,Hp_0013,46,3,rating,0,0.0
 5,Hp_0013,47,3,rating,0,0.0
-2,Hp_0013,48,3,rating,1,0.5
+17,Hp_0013,48,3,rating,1,0.5
 8,Hp_0013,49,4,rating,1,0.5
 16,Hp_0013,50,4,rating,0,0.0
 10,Hp_0013,51,4,rating,0,0.0
@@ -140602,7 +140602,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0013,57,4,rating,1,0.5
 15,Hp_0013,58,4,rating,0,0.0
 13,Hp_0013,59,4,rating,0,0.0
-2,Hp_0013,60,4,rating,0,0.0
+17,Hp_0013,60,4,rating,0,0.0
 11,Hp_0013,61,4,rating,1,0.5
 4,Hp_0013,62,4,rating,0,0.0
 5,Hp_0013,63,4,rating,0,0.0
@@ -140615,7 +140615,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0013,70,5,identification,0,0.0
 16,Hp_0013,71,5,identification,2,1.0
 13,Hp_0013,72,5,identification,0,0.0
-2,Hp_0013,73,5,identification,0,0.0
+17,Hp_0013,73,5,identification,0,0.0
 4,Hp_0013,74,5,identification,0,0.0
 6,Hp_0013,75,5,identification,1,0.5
 7,Hp_0013,76,5,identification,0,0.0
@@ -140627,7 +140627,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0013,82,6,identification,1,0.5
 3,Hp_0013,83,6,identification,1,0.5
 11,Hp_0013,84,6,identification,0,0.0
-2,Hp_0013,85,6,identification,0,0.0
+17,Hp_0013,85,6,identification,0,0.0
 12,Hp_0013,86,6,identification,0,0.0
 5,Hp_0013,87,6,identification,0,0.0
 9,Hp_0013,88,6,identification,0,0.0
@@ -140651,7 +140651,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0013,106,7,identification,0,0.0
 13,Hp_0013,107,7,identification,0,0.0
 5,Hp_0013,108,7,identification,0,0.0
-2,Hp_0013,109,7,identification,0,0.0
+17,Hp_0013,109,7,identification,0,0.0
 9,Hp_0013,110,7,identification,0,0.0
 14,Hp_0013,111,7,identification,1,0.5
 4,Hp_0013,112,7,identification,0,0.0
@@ -140661,7 +140661,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0013,116,8,identification,0,0.0
 11,Hp_0013,117,8,identification,0,0.0
 8,Hp_0013,118,8,identification,0,0.0
-2,Hp_0013,119,8,identification,0,0.0
+17,Hp_0013,119,8,identification,0,0.0
 14,Hp_0013,120,8,identification,0,0.0
 10,Hp_0013,121,8,identification,0,0.0
 5,Hp_0013,122,8,identification,0,0.0
@@ -141965,7 +141965,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0024,12,1,rating,30,15.0
 16,Hp_0024,13,1,rating,26,13.0
 9,Hp_0024,14,1,rating,19,9.5
-2,Hp_0024,15,1,rating,38,19.0
+17,Hp_0024,15,1,rating,38,19.0
 15,Hp_0024,16,1,rating,22,11.0
 13,Hp_0024,17,2,rating,38,19.0
 7,Hp_0024,18,2,rating,29,14.5
@@ -141975,7 +141975,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0024,22,2,rating,20,10.0
 4,Hp_0024,23,2,rating,26,13.0
 15,Hp_0024,24,2,rating,27,13.5
-2,Hp_0024,25,2,rating,12,6.0
+17,Hp_0024,25,2,rating,12,6.0
 12,Hp_0024,26,2,rating,14,7.0
 6,Hp_0024,27,2,rating,14,7.0
 11,Hp_0024,28,2,rating,22,11.0
@@ -141998,7 +141998,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0024,45,3,rating,21,10.5
 7,Hp_0024,46,3,rating,22,11.0
 5,Hp_0024,47,3,rating,23,11.5
-2,Hp_0024,48,3,rating,13,6.5
+17,Hp_0024,48,3,rating,13,6.5
 8,Hp_0024,49,4,rating,14,7.0
 16,Hp_0024,50,4,rating,28,14.0
 10,Hp_0024,51,4,rating,17,8.5
@@ -142010,7 +142010,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0024,57,4,rating,20,10.0
 15,Hp_0024,58,4,rating,21,10.5
 13,Hp_0024,59,4,rating,17,8.5
-2,Hp_0024,60,4,rating,15,7.5
+17,Hp_0024,60,4,rating,15,7.5
 11,Hp_0024,61,4,rating,19,9.5
 4,Hp_0024,62,4,rating,17,8.5
 5,Hp_0024,63,4,rating,22,11.0
@@ -142023,7 +142023,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0024,70,5,identification,20,10.0
 16,Hp_0024,71,5,identification,14,7.0
 13,Hp_0024,72,5,identification,6,3.0
-2,Hp_0024,73,5,identification,22,11.0
+17,Hp_0024,73,5,identification,22,11.0
 4,Hp_0024,74,5,identification,11,5.5
 6,Hp_0024,75,5,identification,14,7.0
 7,Hp_0024,76,5,identification,28,14.0
@@ -142035,7 +142035,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0024,82,6,identification,17,8.5
 3,Hp_0024,83,6,identification,16,8.0
 11,Hp_0024,84,6,identification,11,5.5
-2,Hp_0024,85,6,identification,17,8.5
+17,Hp_0024,85,6,identification,17,8.5
 12,Hp_0024,86,6,identification,12,6.0
 5,Hp_0024,87,6,identification,11,5.5
 9,Hp_0024,88,6,identification,16,8.0
@@ -142059,7 +142059,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0024,106,7,identification,21,10.5
 13,Hp_0024,107,7,identification,4,2.0
 5,Hp_0024,108,7,identification,7,3.5
-2,Hp_0024,109,7,identification,10,5.0
+17,Hp_0024,109,7,identification,10,5.0
 9,Hp_0024,110,7,identification,11,5.5
 14,Hp_0024,111,7,identification,10,5.0
 4,Hp_0024,112,7,identification,6,3.0
@@ -142069,7 +142069,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0024,116,8,identification,10,5.0
 11,Hp_0024,117,8,identification,20,10.0
 8,Hp_0024,118,8,identification,15,7.5
-2,Hp_0024,119,8,identification,15,7.5
+17,Hp_0024,119,8,identification,15,7.5
 14,Hp_0024,120,8,identification,11,5.5
 10,Hp_0024,121,8,identification,14,7.0
 5,Hp_0024,122,8,identification,9,4.5
@@ -143373,7 +143373,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0035,12,1,rating,3,1.5
 16,Hp_0035,13,1,rating,2,1.0
 9,Hp_0035,14,1,rating,2,1.0
-2,Hp_0035,15,1,rating,1,0.5
+17,Hp_0035,15,1,rating,1,0.5
 15,Hp_0035,16,1,rating,0,0.0
 13,Hp_0035,17,2,rating,2,1.0
 7,Hp_0035,18,2,rating,0,0.0
@@ -143383,7 +143383,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0035,22,2,rating,0,0.0
 4,Hp_0035,23,2,rating,1,0.5
 15,Hp_0035,24,2,rating,0,0.0
-2,Hp_0035,25,2,rating,1,0.5
+17,Hp_0035,25,2,rating,1,0.5
 12,Hp_0035,26,2,rating,1,0.5
 6,Hp_0035,27,2,rating,2,1.0
 11,Hp_0035,28,2,rating,1,0.5
@@ -143406,7 +143406,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0035,45,3,rating,0,0.0
 7,Hp_0035,46,3,rating,1,0.5
 5,Hp_0035,47,3,rating,0,0.0
-2,Hp_0035,48,3,rating,1,0.5
+17,Hp_0035,48,3,rating,1,0.5
 8,Hp_0035,49,4,rating,0,0.0
 16,Hp_0035,50,4,rating,1,0.5
 10,Hp_0035,51,4,rating,0,0.0
@@ -143418,7 +143418,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0035,57,4,rating,2,1.0
 15,Hp_0035,58,4,rating,0,0.0
 13,Hp_0035,59,4,rating,0,0.0
-2,Hp_0035,60,4,rating,0,0.0
+17,Hp_0035,60,4,rating,0,0.0
 11,Hp_0035,61,4,rating,0,0.0
 4,Hp_0035,62,4,rating,3,1.5
 5,Hp_0035,63,4,rating,0,0.0
@@ -143431,7 +143431,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0035,70,5,identification,4,2.0
 16,Hp_0035,71,5,identification,1,0.5
 13,Hp_0035,72,5,identification,0,0.0
-2,Hp_0035,73,5,identification,1,0.5
+17,Hp_0035,73,5,identification,1,0.5
 4,Hp_0035,74,5,identification,1,0.5
 6,Hp_0035,75,5,identification,1,0.5
 7,Hp_0035,76,5,identification,1,0.5
@@ -143443,7 +143443,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0035,82,6,identification,2,1.0
 3,Hp_0035,83,6,identification,0,0.0
 11,Hp_0035,84,6,identification,1,0.5
-2,Hp_0035,85,6,identification,1,0.5
+17,Hp_0035,85,6,identification,1,0.5
 12,Hp_0035,86,6,identification,1,0.5
 5,Hp_0035,87,6,identification,2,1.0
 9,Hp_0035,88,6,identification,0,0.0
@@ -143467,7 +143467,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0035,106,7,identification,1,0.5
 13,Hp_0035,107,7,identification,0,0.0
 5,Hp_0035,108,7,identification,0,0.0
-2,Hp_0035,109,7,identification,0,0.0
+17,Hp_0035,109,7,identification,0,0.0
 9,Hp_0035,110,7,identification,0,0.0
 14,Hp_0035,111,7,identification,0,0.0
 4,Hp_0035,112,7,identification,0,0.0
@@ -143477,7 +143477,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0035,116,8,identification,0,0.0
 11,Hp_0035,117,8,identification,0,0.0
 8,Hp_0035,118,8,identification,2,1.0
-2,Hp_0035,119,8,identification,1,0.5
+17,Hp_0035,119,8,identification,1,0.5
 14,Hp_0035,120,8,identification,0,0.0
 10,Hp_0035,121,8,identification,1,0.5
 5,Hp_0035,122,8,identification,0,0.0
@@ -144781,7 +144781,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0046,12,1,rating,1,0.5
 16,Hp_0046,13,1,rating,0,0.0
 9,Hp_0046,14,1,rating,0,0.0
-2,Hp_0046,15,1,rating,1,0.5
+17,Hp_0046,15,1,rating,1,0.5
 15,Hp_0046,16,1,rating,0,0.0
 13,Hp_0046,17,2,rating,0,0.0
 7,Hp_0046,18,2,rating,0,0.0
@@ -144791,7 +144791,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0046,22,2,rating,0,0.0
 4,Hp_0046,23,2,rating,0,0.0
 15,Hp_0046,24,2,rating,1,0.5
-2,Hp_0046,25,2,rating,0,0.0
+17,Hp_0046,25,2,rating,0,0.0
 12,Hp_0046,26,2,rating,0,0.0
 6,Hp_0046,27,2,rating,0,0.0
 11,Hp_0046,28,2,rating,0,0.0
@@ -144814,7 +144814,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0046,45,3,rating,0,0.0
 7,Hp_0046,46,3,rating,1,0.5
 5,Hp_0046,47,3,rating,1,0.5
-2,Hp_0046,48,3,rating,1,0.5
+17,Hp_0046,48,3,rating,1,0.5
 8,Hp_0046,49,4,rating,1,0.5
 16,Hp_0046,50,4,rating,1,0.5
 10,Hp_0046,51,4,rating,2,1.0
@@ -144826,7 +144826,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0046,57,4,rating,0,0.0
 15,Hp_0046,58,4,rating,1,0.5
 13,Hp_0046,59,4,rating,0,0.0
-2,Hp_0046,60,4,rating,2,1.0
+17,Hp_0046,60,4,rating,2,1.0
 11,Hp_0046,61,4,rating,1,0.5
 4,Hp_0046,62,4,rating,0,0.0
 5,Hp_0046,63,4,rating,3,1.5
@@ -144839,7 +144839,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0046,70,5,identification,1,0.5
 16,Hp_0046,71,5,identification,0,0.0
 13,Hp_0046,72,5,identification,0,0.0
-2,Hp_0046,73,5,identification,0,0.0
+17,Hp_0046,73,5,identification,0,0.0
 4,Hp_0046,74,5,identification,0,0.0
 6,Hp_0046,75,5,identification,0,0.0
 7,Hp_0046,76,5,identification,1,0.5
@@ -144851,7 +144851,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0046,82,6,identification,0,0.0
 3,Hp_0046,83,6,identification,0,0.0
 11,Hp_0046,84,6,identification,0,0.0
-2,Hp_0046,85,6,identification,1,0.5
+17,Hp_0046,85,6,identification,1,0.5
 12,Hp_0046,86,6,identification,0,0.0
 5,Hp_0046,87,6,identification,0,0.0
 9,Hp_0046,88,6,identification,0,0.0
@@ -144875,7 +144875,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0046,106,7,identification,0,0.0
 13,Hp_0046,107,7,identification,0,0.0
 5,Hp_0046,108,7,identification,0,0.0
-2,Hp_0046,109,7,identification,0,0.0
+17,Hp_0046,109,7,identification,0,0.0
 9,Hp_0046,110,7,identification,1,0.5
 14,Hp_0046,111,7,identification,0,0.0
 4,Hp_0046,112,7,identification,0,0.0
@@ -144885,7 +144885,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0046,116,8,identification,0,0.0
 11,Hp_0046,117,8,identification,0,0.0
 8,Hp_0046,118,8,identification,0,0.0
-2,Hp_0046,119,8,identification,0,0.0
+17,Hp_0046,119,8,identification,0,0.0
 14,Hp_0046,120,8,identification,0,0.0
 10,Hp_0046,121,8,identification,0,0.0
 5,Hp_0046,122,8,identification,0,0.0
@@ -146189,7 +146189,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0057,12,1,rating,6,3.0
 16,Hp_0057,13,1,rating,2,1.0
 9,Hp_0057,14,1,rating,14,7.0
-2,Hp_0057,15,1,rating,8,4.0
+17,Hp_0057,15,1,rating,8,4.0
 15,Hp_0057,16,1,rating,12,6.0
 13,Hp_0057,17,2,rating,7,3.5
 7,Hp_0057,18,2,rating,12,6.0
@@ -146199,7 +146199,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0057,22,2,rating,6,3.0
 4,Hp_0057,23,2,rating,3,1.5
 15,Hp_0057,24,2,rating,4,2.0
-2,Hp_0057,25,2,rating,9,4.5
+17,Hp_0057,25,2,rating,9,4.5
 12,Hp_0057,26,2,rating,8,4.0
 6,Hp_0057,27,2,rating,13,6.5
 11,Hp_0057,28,2,rating,10,5.0
@@ -146222,7 +146222,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0057,45,3,rating,9,4.5
 7,Hp_0057,46,3,rating,3,1.5
 5,Hp_0057,47,3,rating,4,2.0
-2,Hp_0057,48,3,rating,9,4.5
+17,Hp_0057,48,3,rating,9,4.5
 8,Hp_0057,49,4,rating,14,7.0
 16,Hp_0057,50,4,rating,5,2.5
 10,Hp_0057,51,4,rating,6,3.0
@@ -146234,7 +146234,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0057,57,4,rating,10,5.0
 15,Hp_0057,58,4,rating,10,5.0
 13,Hp_0057,59,4,rating,10,5.0
-2,Hp_0057,60,4,rating,9,4.5
+17,Hp_0057,60,4,rating,9,4.5
 11,Hp_0057,61,4,rating,4,2.0
 4,Hp_0057,62,4,rating,4,2.0
 5,Hp_0057,63,4,rating,7,3.5
@@ -146247,7 +146247,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0057,70,5,identification,5,2.5
 16,Hp_0057,71,5,identification,12,6.0
 13,Hp_0057,72,5,identification,2,1.0
-2,Hp_0057,73,5,identification,10,5.0
+17,Hp_0057,73,5,identification,10,5.0
 4,Hp_0057,74,5,identification,6,3.0
 6,Hp_0057,75,5,identification,6,3.0
 7,Hp_0057,76,5,identification,12,6.0
@@ -146259,7 +146259,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0057,82,6,identification,7,3.5
 3,Hp_0057,83,6,identification,3,1.5
 11,Hp_0057,84,6,identification,7,3.5
-2,Hp_0057,85,6,identification,4,2.0
+17,Hp_0057,85,6,identification,4,2.0
 12,Hp_0057,86,6,identification,9,4.5
 5,Hp_0057,87,6,identification,6,3.0
 9,Hp_0057,88,6,identification,4,2.0
@@ -146283,7 +146283,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0057,106,7,identification,8,4.0
 13,Hp_0057,107,7,identification,6,3.0
 5,Hp_0057,108,7,identification,6,3.0
-2,Hp_0057,109,7,identification,5,2.5
+17,Hp_0057,109,7,identification,5,2.5
 9,Hp_0057,110,7,identification,6,3.0
 14,Hp_0057,111,7,identification,6,3.0
 4,Hp_0057,112,7,identification,5,2.5
@@ -146293,7 +146293,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0057,116,8,identification,6,3.0
 11,Hp_0057,117,8,identification,5,2.5
 8,Hp_0057,118,8,identification,4,2.0
-2,Hp_0057,119,8,identification,9,4.5
+17,Hp_0057,119,8,identification,9,4.5
 14,Hp_0057,120,8,identification,4,2.0
 10,Hp_0057,121,8,identification,1,0.5
 5,Hp_0057,122,8,identification,7,3.5
@@ -147597,7 +147597,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0068,12,1,rating,1,0.5
 16,Hp_0068,13,1,rating,2,1.0
 9,Hp_0068,14,1,rating,1,0.5
-2,Hp_0068,15,1,rating,3,1.5
+17,Hp_0068,15,1,rating,3,1.5
 15,Hp_0068,16,1,rating,3,1.5
 13,Hp_0068,17,2,rating,5,2.5
 7,Hp_0068,18,2,rating,2,1.0
@@ -147607,7 +147607,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0068,22,2,rating,3,1.5
 4,Hp_0068,23,2,rating,6,3.0
 15,Hp_0068,24,2,rating,1,0.5
-2,Hp_0068,25,2,rating,2,1.0
+17,Hp_0068,25,2,rating,2,1.0
 12,Hp_0068,26,2,rating,2,1.0
 6,Hp_0068,27,2,rating,3,1.5
 11,Hp_0068,28,2,rating,7,3.5
@@ -147630,7 +147630,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0068,45,3,rating,7,3.5
 7,Hp_0068,46,3,rating,5,2.5
 5,Hp_0068,47,3,rating,1,0.5
-2,Hp_0068,48,3,rating,10,5.0
+17,Hp_0068,48,3,rating,10,5.0
 8,Hp_0068,49,4,rating,6,3.0
 16,Hp_0068,50,4,rating,4,2.0
 10,Hp_0068,51,4,rating,2,1.0
@@ -147642,7 +147642,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0068,57,4,rating,1,0.5
 15,Hp_0068,58,4,rating,3,1.5
 13,Hp_0068,59,4,rating,6,3.0
-2,Hp_0068,60,4,rating,6,3.0
+17,Hp_0068,60,4,rating,6,3.0
 11,Hp_0068,61,4,rating,3,1.5
 4,Hp_0068,62,4,rating,2,1.0
 5,Hp_0068,63,4,rating,2,1.0
@@ -147655,7 +147655,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0068,70,5,identification,1,0.5
 16,Hp_0068,71,5,identification,3,1.5
 13,Hp_0068,72,5,identification,8,4.0
-2,Hp_0068,73,5,identification,3,1.5
+17,Hp_0068,73,5,identification,3,1.5
 4,Hp_0068,74,5,identification,1,0.5
 6,Hp_0068,75,5,identification,12,6.0
 7,Hp_0068,76,5,identification,7,3.5
@@ -147667,7 +147667,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0068,82,6,identification,1,0.5
 3,Hp_0068,83,6,identification,1,0.5
 11,Hp_0068,84,6,identification,9,4.5
-2,Hp_0068,85,6,identification,12,6.0
+17,Hp_0068,85,6,identification,12,6.0
 12,Hp_0068,86,6,identification,8,4.0
 5,Hp_0068,87,6,identification,5,2.5
 9,Hp_0068,88,6,identification,9,4.5
@@ -147691,7 +147691,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0068,106,7,identification,6,3.0
 13,Hp_0068,107,7,identification,7,3.5
 5,Hp_0068,108,7,identification,4,2.0
-2,Hp_0068,109,7,identification,11,5.5
+17,Hp_0068,109,7,identification,11,5.5
 9,Hp_0068,110,7,identification,1,0.5
 14,Hp_0068,111,7,identification,5,2.5
 4,Hp_0068,112,7,identification,12,6.0
@@ -147701,7 +147701,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0068,116,8,identification,2,1.0
 11,Hp_0068,117,8,identification,3,1.5
 8,Hp_0068,118,8,identification,5,2.5
-2,Hp_0068,119,8,identification,4,2.0
+17,Hp_0068,119,8,identification,4,2.0
 14,Hp_0068,120,8,identification,10,5.0
 10,Hp_0068,121,8,identification,8,4.0
 5,Hp_0068,122,8,identification,2,1.0
@@ -149005,7 +149005,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0079,12,1,rating,0,0.0
 16,Hp_0079,13,1,rating,0,0.0
 9,Hp_0079,14,1,rating,0,0.0
-2,Hp_0079,15,1,rating,0,0.0
+17,Hp_0079,15,1,rating,0,0.0
 15,Hp_0079,16,1,rating,1,0.5
 13,Hp_0079,17,2,rating,1,0.5
 7,Hp_0079,18,2,rating,0,0.0
@@ -149015,7 +149015,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0079,22,2,rating,0,0.0
 4,Hp_0079,23,2,rating,0,0.0
 15,Hp_0079,24,2,rating,0,0.0
-2,Hp_0079,25,2,rating,3,1.5
+17,Hp_0079,25,2,rating,3,1.5
 12,Hp_0079,26,2,rating,0,0.0
 6,Hp_0079,27,2,rating,0,0.0
 11,Hp_0079,28,2,rating,1,0.5
@@ -149038,7 +149038,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0079,45,3,rating,1,0.5
 7,Hp_0079,46,3,rating,4,2.0
 5,Hp_0079,47,3,rating,2,1.0
-2,Hp_0079,48,3,rating,2,1.0
+17,Hp_0079,48,3,rating,2,1.0
 8,Hp_0079,49,4,rating,1,0.5
 16,Hp_0079,50,4,rating,1,0.5
 10,Hp_0079,51,4,rating,1,0.5
@@ -149050,7 +149050,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0079,57,4,rating,3,1.5
 15,Hp_0079,58,4,rating,1,0.5
 13,Hp_0079,59,4,rating,2,1.0
-2,Hp_0079,60,4,rating,0,0.0
+17,Hp_0079,60,4,rating,0,0.0
 11,Hp_0079,61,4,rating,1,0.5
 4,Hp_0079,62,4,rating,1,0.5
 5,Hp_0079,63,4,rating,1,0.5
@@ -149063,7 +149063,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0079,70,5,identification,0,0.0
 16,Hp_0079,71,5,identification,0,0.0
 13,Hp_0079,72,5,identification,3,1.5
-2,Hp_0079,73,5,identification,3,1.5
+17,Hp_0079,73,5,identification,3,1.5
 4,Hp_0079,74,5,identification,0,0.0
 6,Hp_0079,75,5,identification,1,0.5
 7,Hp_0079,76,5,identification,2,1.0
@@ -149075,7 +149075,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0079,82,6,identification,1,0.5
 3,Hp_0079,83,6,identification,0,0.0
 11,Hp_0079,84,6,identification,4,2.0
-2,Hp_0079,85,6,identification,1,0.5
+17,Hp_0079,85,6,identification,1,0.5
 12,Hp_0079,86,6,identification,1,0.5
 5,Hp_0079,87,6,identification,3,1.5
 9,Hp_0079,88,6,identification,2,1.0
@@ -149099,7 +149099,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0079,106,7,identification,0,0.0
 13,Hp_0079,107,7,identification,0,0.0
 5,Hp_0079,108,7,identification,1,0.5
-2,Hp_0079,109,7,identification,0,0.0
+17,Hp_0079,109,7,identification,0,0.0
 9,Hp_0079,110,7,identification,3,1.5
 14,Hp_0079,111,7,identification,3,1.5
 4,Hp_0079,112,7,identification,1,0.5
@@ -149109,7 +149109,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0079,116,8,identification,3,1.5
 11,Hp_0079,117,8,identification,1,0.5
 8,Hp_0079,118,8,identification,2,1.0
-2,Hp_0079,119,8,identification,2,1.0
+17,Hp_0079,119,8,identification,2,1.0
 14,Hp_0079,120,8,identification,2,1.0
 10,Hp_0079,121,8,identification,1,0.5
 5,Hp_0079,122,8,identification,2,1.0
@@ -150413,7 +150413,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0090,12,1,rating,1,0.5
 16,Hp_0090,13,1,rating,0,0.0
 9,Hp_0090,14,1,rating,1,0.5
-2,Hp_0090,15,1,rating,1,0.5
+17,Hp_0090,15,1,rating,1,0.5
 15,Hp_0090,16,1,rating,0,0.0
 13,Hp_0090,17,2,rating,0,0.0
 7,Hp_0090,18,2,rating,2,1.0
@@ -150423,7 +150423,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0090,22,2,rating,0,0.0
 4,Hp_0090,23,2,rating,1,0.5
 15,Hp_0090,24,2,rating,1,0.5
-2,Hp_0090,25,2,rating,3,1.5
+17,Hp_0090,25,2,rating,3,1.5
 12,Hp_0090,26,2,rating,0,0.0
 6,Hp_0090,27,2,rating,0,0.0
 11,Hp_0090,28,2,rating,0,0.0
@@ -150446,7 +150446,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0090,45,3,rating,0,0.0
 7,Hp_0090,46,3,rating,0,0.0
 5,Hp_0090,47,3,rating,0,0.0
-2,Hp_0090,48,3,rating,4,2.0
+17,Hp_0090,48,3,rating,4,2.0
 8,Hp_0090,49,4,rating,3,1.5
 16,Hp_0090,50,4,rating,0,0.0
 10,Hp_0090,51,4,rating,0,0.0
@@ -150458,7 +150458,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0090,57,4,rating,1,0.5
 15,Hp_0090,58,4,rating,0,0.0
 13,Hp_0090,59,4,rating,5,2.5
-2,Hp_0090,60,4,rating,2,1.0
+17,Hp_0090,60,4,rating,2,1.0
 11,Hp_0090,61,4,rating,1,0.5
 4,Hp_0090,62,4,rating,1,0.5
 5,Hp_0090,63,4,rating,0,0.0
@@ -150471,7 +150471,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0090,70,5,identification,0,0.0
 16,Hp_0090,71,5,identification,0,0.0
 13,Hp_0090,72,5,identification,1,0.5
-2,Hp_0090,73,5,identification,0,0.0
+17,Hp_0090,73,5,identification,0,0.0
 4,Hp_0090,74,5,identification,0,0.0
 6,Hp_0090,75,5,identification,3,1.5
 7,Hp_0090,76,5,identification,0,0.0
@@ -150483,7 +150483,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0090,82,6,identification,1,0.5
 3,Hp_0090,83,6,identification,0,0.0
 11,Hp_0090,84,6,identification,0,0.0
-2,Hp_0090,85,6,identification,2,1.0
+17,Hp_0090,85,6,identification,2,1.0
 12,Hp_0090,86,6,identification,2,1.0
 5,Hp_0090,87,6,identification,1,0.5
 9,Hp_0090,88,6,identification,1,0.5
@@ -150507,7 +150507,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0090,106,7,identification,1,0.5
 13,Hp_0090,107,7,identification,1,0.5
 5,Hp_0090,108,7,identification,2,1.0
-2,Hp_0090,109,7,identification,7,3.5
+17,Hp_0090,109,7,identification,7,3.5
 9,Hp_0090,110,7,identification,0,0.0
 14,Hp_0090,111,7,identification,1,0.5
 4,Hp_0090,112,7,identification,1,0.5
@@ -150517,7 +150517,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0090,116,8,identification,0,0.0
 11,Hp_0090,117,8,identification,1,0.5
 8,Hp_0090,118,8,identification,0,0.0
-2,Hp_0090,119,8,identification,0,0.0
+17,Hp_0090,119,8,identification,0,0.0
 14,Hp_0090,120,8,identification,0,0.0
 10,Hp_0090,121,8,identification,0,0.0
 5,Hp_0090,122,8,identification,0,0.0
@@ -151821,7 +151821,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0101,12,1,rating,12,6.0
 16,Hp_0101,13,1,rating,13,6.5
 9,Hp_0101,14,1,rating,13,6.5
-2,Hp_0101,15,1,rating,12,6.0
+17,Hp_0101,15,1,rating,12,6.0
 15,Hp_0101,16,1,rating,13,6.5
 13,Hp_0101,17,2,rating,6,3.0
 7,Hp_0101,18,2,rating,12,6.0
@@ -151831,7 +151831,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0101,22,2,rating,6,3.0
 4,Hp_0101,23,2,rating,7,3.5
 15,Hp_0101,24,2,rating,15,7.5
-2,Hp_0101,25,2,rating,7,3.5
+17,Hp_0101,25,2,rating,7,3.5
 12,Hp_0101,26,2,rating,13,6.5
 6,Hp_0101,27,2,rating,9,4.5
 11,Hp_0101,28,2,rating,10,5.0
@@ -151854,7 +151854,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0101,45,3,rating,15,7.5
 7,Hp_0101,46,3,rating,12,6.0
 5,Hp_0101,47,3,rating,10,5.0
-2,Hp_0101,48,3,rating,8,4.0
+17,Hp_0101,48,3,rating,8,4.0
 8,Hp_0101,49,4,rating,12,6.0
 16,Hp_0101,50,4,rating,6,3.0
 10,Hp_0101,51,4,rating,11,5.5
@@ -151866,7 +151866,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0101,57,4,rating,8,4.0
 15,Hp_0101,58,4,rating,11,5.5
 13,Hp_0101,59,4,rating,12,6.0
-2,Hp_0101,60,4,rating,10,5.0
+17,Hp_0101,60,4,rating,10,5.0
 11,Hp_0101,61,4,rating,6,3.0
 4,Hp_0101,62,4,rating,12,6.0
 5,Hp_0101,63,4,rating,6,3.0
@@ -151879,7 +151879,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0101,70,5,identification,3,1.5
 16,Hp_0101,71,5,identification,14,7.0
 13,Hp_0101,72,5,identification,6,3.0
-2,Hp_0101,73,5,identification,8,4.0
+17,Hp_0101,73,5,identification,8,4.0
 4,Hp_0101,74,5,identification,5,2.5
 6,Hp_0101,75,5,identification,10,5.0
 7,Hp_0101,76,5,identification,16,8.0
@@ -151891,7 +151891,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0101,82,6,identification,7,3.5
 3,Hp_0101,83,6,identification,11,5.5
 11,Hp_0101,84,6,identification,6,3.0
-2,Hp_0101,85,6,identification,9,4.5
+17,Hp_0101,85,6,identification,9,4.5
 12,Hp_0101,86,6,identification,10,5.0
 5,Hp_0101,87,6,identification,5,2.5
 9,Hp_0101,88,6,identification,7,3.5
@@ -151915,7 +151915,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0101,106,7,identification,6,3.0
 13,Hp_0101,107,7,identification,8,4.0
 5,Hp_0101,108,7,identification,9,4.5
-2,Hp_0101,109,7,identification,9,4.5
+17,Hp_0101,109,7,identification,9,4.5
 9,Hp_0101,110,7,identification,6,3.0
 14,Hp_0101,111,7,identification,9,4.5
 4,Hp_0101,112,7,identification,11,5.5
@@ -151925,7 +151925,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0101,116,8,identification,5,2.5
 11,Hp_0101,117,8,identification,6,3.0
 8,Hp_0101,118,8,identification,10,5.0
-2,Hp_0101,119,8,identification,6,3.0
+17,Hp_0101,119,8,identification,6,3.0
 14,Hp_0101,120,8,identification,8,4.0
 10,Hp_0101,121,8,identification,5,2.5
 5,Hp_0101,122,8,identification,4,2.0
@@ -153229,7 +153229,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0112,12,1,rating,0,0.0
 16,Hp_0112,13,1,rating,0,0.0
 9,Hp_0112,14,1,rating,0,0.0
-2,Hp_0112,15,1,rating,0,0.0
+17,Hp_0112,15,1,rating,0,0.0
 15,Hp_0112,16,1,rating,1,0.5
 13,Hp_0112,17,2,rating,0,0.0
 7,Hp_0112,18,2,rating,0,0.0
@@ -153239,7 +153239,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0112,22,2,rating,1,0.5
 4,Hp_0112,23,2,rating,0,0.0
 15,Hp_0112,24,2,rating,0,0.0
-2,Hp_0112,25,2,rating,1,0.5
+17,Hp_0112,25,2,rating,1,0.5
 12,Hp_0112,26,2,rating,0,0.0
 6,Hp_0112,27,2,rating,0,0.0
 11,Hp_0112,28,2,rating,0,0.0
@@ -153262,7 +153262,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0112,45,3,rating,0,0.0
 7,Hp_0112,46,3,rating,4,2.0
 5,Hp_0112,47,3,rating,0,0.0
-2,Hp_0112,48,3,rating,0,0.0
+17,Hp_0112,48,3,rating,0,0.0
 8,Hp_0112,49,4,rating,1,0.5
 16,Hp_0112,50,4,rating,0,0.0
 10,Hp_0112,51,4,rating,0,0.0
@@ -153274,7 +153274,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0112,57,4,rating,0,0.0
 15,Hp_0112,58,4,rating,2,1.0
 13,Hp_0112,59,4,rating,0,0.0
-2,Hp_0112,60,4,rating,0,0.0
+17,Hp_0112,60,4,rating,0,0.0
 11,Hp_0112,61,4,rating,0,0.0
 4,Hp_0112,62,4,rating,0,0.0
 5,Hp_0112,63,4,rating,0,0.0
@@ -153287,7 +153287,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0112,70,5,identification,0,0.0
 16,Hp_0112,71,5,identification,0,0.0
 13,Hp_0112,72,5,identification,0,0.0
-2,Hp_0112,73,5,identification,0,0.0
+17,Hp_0112,73,5,identification,0,0.0
 4,Hp_0112,74,5,identification,2,1.0
 6,Hp_0112,75,5,identification,1,0.5
 7,Hp_0112,76,5,identification,0,0.0
@@ -153299,7 +153299,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0112,82,6,identification,0,0.0
 3,Hp_0112,83,6,identification,0,0.0
 11,Hp_0112,84,6,identification,0,0.0
-2,Hp_0112,85,6,identification,0,0.0
+17,Hp_0112,85,6,identification,0,0.0
 12,Hp_0112,86,6,identification,0,0.0
 5,Hp_0112,87,6,identification,0,0.0
 9,Hp_0112,88,6,identification,0,0.0
@@ -153323,7 +153323,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0112,106,7,identification,0,0.0
 13,Hp_0112,107,7,identification,0,0.0
 5,Hp_0112,108,7,identification,0,0.0
-2,Hp_0112,109,7,identification,0,0.0
+17,Hp_0112,109,7,identification,0,0.0
 9,Hp_0112,110,7,identification,0,0.0
 14,Hp_0112,111,7,identification,0,0.0
 4,Hp_0112,112,7,identification,0,0.0
@@ -153333,7 +153333,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0112,116,8,identification,0,0.0
 11,Hp_0112,117,8,identification,0,0.0
 8,Hp_0112,118,8,identification,0,0.0
-2,Hp_0112,119,8,identification,0,0.0
+17,Hp_0112,119,8,identification,0,0.0
 14,Hp_0112,120,8,identification,0,0.0
 10,Hp_0112,121,8,identification,0,0.0
 5,Hp_0112,122,8,identification,0,0.0
@@ -153357,7 +153357,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0113,12,1,rating,22,11.0
 16,Hp_0113,13,1,rating,37,18.5
 9,Hp_0113,14,1,rating,26,13.0
-2,Hp_0113,15,1,rating,24,12.0
+17,Hp_0113,15,1,rating,24,12.0
 15,Hp_0113,16,1,rating,21,10.5
 13,Hp_0113,17,2,rating,26,13.0
 7,Hp_0113,18,2,rating,21,10.5
@@ -153367,7 +153367,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0113,22,2,rating,25,12.5
 4,Hp_0113,23,2,rating,21,10.5
 15,Hp_0113,24,2,rating,29,14.5
-2,Hp_0113,25,2,rating,24,12.0
+17,Hp_0113,25,2,rating,24,12.0
 12,Hp_0113,26,2,rating,20,10.0
 6,Hp_0113,27,2,rating,29,14.5
 11,Hp_0113,28,2,rating,26,13.0
@@ -153390,7 +153390,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0113,45,3,rating,25,12.5
 7,Hp_0113,46,3,rating,26,13.0
 5,Hp_0113,47,3,rating,24,12.0
-2,Hp_0113,48,3,rating,22,11.0
+17,Hp_0113,48,3,rating,22,11.0
 8,Hp_0113,49,4,rating,24,12.0
 16,Hp_0113,50,4,rating,16,8.0
 10,Hp_0113,51,4,rating,35,17.5
@@ -153402,7 +153402,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0113,57,4,rating,21,10.5
 15,Hp_0113,58,4,rating,26,13.0
 13,Hp_0113,59,4,rating,27,13.5
-2,Hp_0113,60,4,rating,23,11.5
+17,Hp_0113,60,4,rating,23,11.5
 11,Hp_0113,61,4,rating,28,14.0
 4,Hp_0113,62,4,rating,22,11.0
 5,Hp_0113,63,4,rating,33,16.5
@@ -153415,7 +153415,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0113,70,5,identification,19,9.5
 16,Hp_0113,71,5,identification,16,8.0
 13,Hp_0113,72,5,identification,19,9.5
-2,Hp_0113,73,5,identification,14,7.0
+17,Hp_0113,73,5,identification,14,7.0
 4,Hp_0113,74,5,identification,28,14.0
 6,Hp_0113,75,5,identification,16,8.0
 7,Hp_0113,76,5,identification,18,9.0
@@ -153427,7 +153427,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0113,82,6,identification,24,12.0
 3,Hp_0113,83,6,identification,12,6.0
 11,Hp_0113,84,6,identification,12,6.0
-2,Hp_0113,85,6,identification,19,9.5
+17,Hp_0113,85,6,identification,19,9.5
 12,Hp_0113,86,6,identification,16,8.0
 5,Hp_0113,87,6,identification,13,6.5
 9,Hp_0113,88,6,identification,19,9.5
@@ -153451,7 +153451,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0113,106,7,identification,13,6.5
 13,Hp_0113,107,7,identification,18,9.0
 5,Hp_0113,108,7,identification,12,6.0
-2,Hp_0113,109,7,identification,18,9.0
+17,Hp_0113,109,7,identification,18,9.0
 9,Hp_0113,110,7,identification,16,8.0
 14,Hp_0113,111,7,identification,21,10.5
 4,Hp_0113,112,7,identification,26,13.0
@@ -153461,7 +153461,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0113,116,8,identification,13,6.5
 11,Hp_0113,117,8,identification,10,5.0
 8,Hp_0113,118,8,identification,18,9.0
-2,Hp_0113,119,8,identification,14,7.0
+17,Hp_0113,119,8,identification,14,7.0
 14,Hp_0113,120,8,identification,12,6.0
 10,Hp_0113,121,8,identification,19,9.5
 5,Hp_0113,122,8,identification,15,7.5
@@ -154765,7 +154765,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0124,12,1,rating,12,6.0
 16,Hp_0124,13,1,rating,17,8.5
 9,Hp_0124,14,1,rating,11,5.5
-2,Hp_0124,15,1,rating,8,4.0
+17,Hp_0124,15,1,rating,8,4.0
 15,Hp_0124,16,1,rating,11,5.5
 13,Hp_0124,17,2,rating,13,6.5
 7,Hp_0124,18,2,rating,17,8.5
@@ -154775,7 +154775,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0124,22,2,rating,13,6.5
 4,Hp_0124,23,2,rating,18,9.0
 15,Hp_0124,24,2,rating,17,8.5
-2,Hp_0124,25,2,rating,17,8.5
+17,Hp_0124,25,2,rating,17,8.5
 12,Hp_0124,26,2,rating,17,8.5
 6,Hp_0124,27,2,rating,7,3.5
 11,Hp_0124,28,2,rating,14,7.0
@@ -154798,7 +154798,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0124,45,3,rating,8,4.0
 7,Hp_0124,46,3,rating,14,7.0
 5,Hp_0124,47,3,rating,18,9.0
-2,Hp_0124,48,3,rating,11,5.5
+17,Hp_0124,48,3,rating,11,5.5
 8,Hp_0124,49,4,rating,13,6.5
 16,Hp_0124,50,4,rating,13,6.5
 10,Hp_0124,51,4,rating,14,7.0
@@ -154810,7 +154810,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0124,57,4,rating,12,6.0
 15,Hp_0124,58,4,rating,17,8.5
 13,Hp_0124,59,4,rating,19,9.5
-2,Hp_0124,60,4,rating,26,13.0
+17,Hp_0124,60,4,rating,26,13.0
 11,Hp_0124,61,4,rating,15,7.5
 4,Hp_0124,62,4,rating,12,6.0
 5,Hp_0124,63,4,rating,8,4.0
@@ -154823,7 +154823,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0124,70,5,identification,15,7.5
 16,Hp_0124,71,5,identification,12,6.0
 13,Hp_0124,72,5,identification,8,4.0
-2,Hp_0124,73,5,identification,8,4.0
+17,Hp_0124,73,5,identification,8,4.0
 4,Hp_0124,74,5,identification,9,4.5
 6,Hp_0124,75,5,identification,15,7.5
 7,Hp_0124,76,5,identification,15,7.5
@@ -154835,7 +154835,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0124,82,6,identification,12,6.0
 3,Hp_0124,83,6,identification,9,4.5
 11,Hp_0124,84,6,identification,11,5.5
-2,Hp_0124,85,6,identification,9,4.5
+17,Hp_0124,85,6,identification,9,4.5
 12,Hp_0124,86,6,identification,14,7.0
 5,Hp_0124,87,6,identification,12,6.0
 9,Hp_0124,88,6,identification,8,4.0
@@ -154859,7 +154859,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0124,106,7,identification,13,6.5
 13,Hp_0124,107,7,identification,11,5.5
 5,Hp_0124,108,7,identification,12,6.0
-2,Hp_0124,109,7,identification,14,7.0
+17,Hp_0124,109,7,identification,14,7.0
 9,Hp_0124,110,7,identification,9,4.5
 14,Hp_0124,111,7,identification,16,8.0
 4,Hp_0124,112,7,identification,12,6.0
@@ -154869,7 +154869,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0124,116,8,identification,10,5.0
 11,Hp_0124,117,8,identification,15,7.5
 8,Hp_0124,118,8,identification,5,2.5
-2,Hp_0124,119,8,identification,7,3.5
+17,Hp_0124,119,8,identification,7,3.5
 14,Hp_0124,120,8,identification,11,5.5
 10,Hp_0124,121,8,identification,13,6.5
 5,Hp_0124,122,8,identification,8,4.0
@@ -156173,7 +156173,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0135,12,1,rating,13,6.5
 16,Hp_0135,13,1,rating,13,6.5
 9,Hp_0135,14,1,rating,15,7.5
-2,Hp_0135,15,1,rating,15,7.5
+17,Hp_0135,15,1,rating,15,7.5
 15,Hp_0135,16,1,rating,10,5.0
 13,Hp_0135,17,2,rating,12,6.0
 7,Hp_0135,18,2,rating,15,7.5
@@ -156183,7 +156183,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0135,22,2,rating,9,4.5
 4,Hp_0135,23,2,rating,8,4.0
 15,Hp_0135,24,2,rating,8,4.0
-2,Hp_0135,25,2,rating,12,6.0
+17,Hp_0135,25,2,rating,12,6.0
 12,Hp_0135,26,2,rating,6,3.0
 6,Hp_0135,27,2,rating,15,7.5
 11,Hp_0135,28,2,rating,9,4.5
@@ -156206,7 +156206,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0135,45,3,rating,11,5.5
 7,Hp_0135,46,3,rating,6,3.0
 5,Hp_0135,47,3,rating,6,3.0
-2,Hp_0135,48,3,rating,12,6.0
+17,Hp_0135,48,3,rating,12,6.0
 8,Hp_0135,49,4,rating,9,4.5
 16,Hp_0135,50,4,rating,13,6.5
 10,Hp_0135,51,4,rating,15,7.5
@@ -156218,7 +156218,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0135,57,4,rating,12,6.0
 15,Hp_0135,58,4,rating,10,5.0
 13,Hp_0135,59,4,rating,13,6.5
-2,Hp_0135,60,4,rating,9,4.5
+17,Hp_0135,60,4,rating,9,4.5
 11,Hp_0135,61,4,rating,11,5.5
 4,Hp_0135,62,4,rating,10,5.0
 5,Hp_0135,63,4,rating,13,6.5
@@ -156231,7 +156231,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0135,70,5,identification,8,4.0
 16,Hp_0135,71,5,identification,11,5.5
 13,Hp_0135,72,5,identification,9,4.5
-2,Hp_0135,73,5,identification,6,3.0
+17,Hp_0135,73,5,identification,6,3.0
 4,Hp_0135,74,5,identification,5,2.5
 6,Hp_0135,75,5,identification,7,3.5
 7,Hp_0135,76,5,identification,6,3.0
@@ -156243,7 +156243,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0135,82,6,identification,7,3.5
 3,Hp_0135,83,6,identification,10,5.0
 11,Hp_0135,84,6,identification,4,2.0
-2,Hp_0135,85,6,identification,10,5.0
+17,Hp_0135,85,6,identification,10,5.0
 12,Hp_0135,86,6,identification,4,2.0
 5,Hp_0135,87,6,identification,9,4.5
 9,Hp_0135,88,6,identification,8,4.0
@@ -156267,7 +156267,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0135,106,7,identification,7,3.5
 13,Hp_0135,107,7,identification,9,4.5
 5,Hp_0135,108,7,identification,8,4.0
-2,Hp_0135,109,7,identification,5,2.5
+17,Hp_0135,109,7,identification,5,2.5
 9,Hp_0135,110,7,identification,7,3.5
 14,Hp_0135,111,7,identification,5,2.5
 4,Hp_0135,112,7,identification,8,4.0
@@ -156277,7 +156277,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0135,116,8,identification,6,3.0
 11,Hp_0135,117,8,identification,8,4.0
 8,Hp_0135,118,8,identification,9,4.5
-2,Hp_0135,119,8,identification,8,4.0
+17,Hp_0135,119,8,identification,8,4.0
 14,Hp_0135,120,8,identification,7,3.5
 10,Hp_0135,121,8,identification,2,1.0
 5,Hp_0135,122,8,identification,6,3.0
@@ -157581,7 +157581,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0146,12,1,rating,8,4.0
 16,Hp_0146,13,1,rating,5,2.5
 9,Hp_0146,14,1,rating,9,4.5
-2,Hp_0146,15,1,rating,5,2.5
+17,Hp_0146,15,1,rating,5,2.5
 15,Hp_0146,16,1,rating,5,2.5
 13,Hp_0146,17,2,rating,8,4.0
 7,Hp_0146,18,2,rating,4,2.0
@@ -157591,7 +157591,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0146,22,2,rating,10,5.0
 4,Hp_0146,23,2,rating,11,5.5
 15,Hp_0146,24,2,rating,7,3.5
-2,Hp_0146,25,2,rating,6,3.0
+17,Hp_0146,25,2,rating,6,3.0
 12,Hp_0146,26,2,rating,9,4.5
 6,Hp_0146,27,2,rating,8,4.0
 11,Hp_0146,28,2,rating,7,3.5
@@ -157614,7 +157614,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0146,45,3,rating,8,4.0
 7,Hp_0146,46,3,rating,9,4.5
 5,Hp_0146,47,3,rating,6,3.0
-2,Hp_0146,48,3,rating,4,2.0
+17,Hp_0146,48,3,rating,4,2.0
 8,Hp_0146,49,4,rating,6,3.0
 16,Hp_0146,50,4,rating,5,2.5
 10,Hp_0146,51,4,rating,5,2.5
@@ -157626,7 +157626,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0146,57,4,rating,5,2.5
 15,Hp_0146,58,4,rating,6,3.0
 13,Hp_0146,59,4,rating,2,1.0
-2,Hp_0146,60,4,rating,11,5.5
+17,Hp_0146,60,4,rating,11,5.5
 11,Hp_0146,61,4,rating,7,3.5
 4,Hp_0146,62,4,rating,9,4.5
 5,Hp_0146,63,4,rating,10,5.0
@@ -157639,7 +157639,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0146,70,5,identification,5,2.5
 16,Hp_0146,71,5,identification,8,4.0
 13,Hp_0146,72,5,identification,4,2.0
-2,Hp_0146,73,5,identification,7,3.5
+17,Hp_0146,73,5,identification,7,3.5
 4,Hp_0146,74,5,identification,3,1.5
 6,Hp_0146,75,5,identification,6,3.0
 7,Hp_0146,76,5,identification,4,2.0
@@ -157651,7 +157651,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0146,82,6,identification,5,2.5
 3,Hp_0146,83,6,identification,3,1.5
 11,Hp_0146,84,6,identification,8,4.0
-2,Hp_0146,85,6,identification,3,1.5
+17,Hp_0146,85,6,identification,3,1.5
 12,Hp_0146,86,6,identification,11,5.5
 5,Hp_0146,87,6,identification,7,3.5
 9,Hp_0146,88,6,identification,5,2.5
@@ -157675,7 +157675,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0146,106,7,identification,8,4.0
 13,Hp_0146,107,7,identification,3,1.5
 5,Hp_0146,108,7,identification,4,2.0
-2,Hp_0146,109,7,identification,4,2.0
+17,Hp_0146,109,7,identification,4,2.0
 9,Hp_0146,110,7,identification,6,3.0
 14,Hp_0146,111,7,identification,4,2.0
 4,Hp_0146,112,7,identification,6,3.0
@@ -157685,7 +157685,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0146,116,8,identification,7,3.5
 11,Hp_0146,117,8,identification,1,0.5
 8,Hp_0146,118,8,identification,4,2.0
-2,Hp_0146,119,8,identification,7,3.5
+17,Hp_0146,119,8,identification,7,3.5
 14,Hp_0146,120,8,identification,4,2.0
 10,Hp_0146,121,8,identification,5,2.5
 5,Hp_0146,122,8,identification,5,2.5
@@ -158989,7 +158989,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0157,12,1,rating,4,2.0
 16,Hp_0157,13,1,rating,5,2.5
 9,Hp_0157,14,1,rating,5,2.5
-2,Hp_0157,15,1,rating,4,2.0
+17,Hp_0157,15,1,rating,4,2.0
 15,Hp_0157,16,1,rating,10,5.0
 13,Hp_0157,17,2,rating,4,2.0
 7,Hp_0157,18,2,rating,5,2.5
@@ -158999,7 +158999,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0157,22,2,rating,8,4.0
 4,Hp_0157,23,2,rating,4,2.0
 15,Hp_0157,24,2,rating,6,3.0
-2,Hp_0157,25,2,rating,4,2.0
+17,Hp_0157,25,2,rating,4,2.0
 12,Hp_0157,26,2,rating,7,3.5
 6,Hp_0157,27,2,rating,6,3.0
 11,Hp_0157,28,2,rating,6,3.0
@@ -159022,7 +159022,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0157,45,3,rating,9,4.5
 7,Hp_0157,46,3,rating,7,3.5
 5,Hp_0157,47,3,rating,7,3.5
-2,Hp_0157,48,3,rating,6,3.0
+17,Hp_0157,48,3,rating,6,3.0
 8,Hp_0157,49,4,rating,3,1.5
 16,Hp_0157,50,4,rating,4,2.0
 10,Hp_0157,51,4,rating,5,2.5
@@ -159034,7 +159034,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0157,57,4,rating,5,2.5
 15,Hp_0157,58,4,rating,4,2.0
 13,Hp_0157,59,4,rating,6,3.0
-2,Hp_0157,60,4,rating,2,1.0
+17,Hp_0157,60,4,rating,2,1.0
 11,Hp_0157,61,4,rating,5,2.5
 4,Hp_0157,62,4,rating,5,2.5
 5,Hp_0157,63,4,rating,5,2.5
@@ -159047,7 +159047,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0157,70,5,identification,7,3.5
 16,Hp_0157,71,5,identification,5,2.5
 13,Hp_0157,72,5,identification,3,1.5
-2,Hp_0157,73,5,identification,3,1.5
+17,Hp_0157,73,5,identification,3,1.5
 4,Hp_0157,74,5,identification,10,5.0
 6,Hp_0157,75,5,identification,4,2.0
 7,Hp_0157,76,5,identification,3,1.5
@@ -159059,7 +159059,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0157,82,6,identification,5,2.5
 3,Hp_0157,83,6,identification,4,2.0
 11,Hp_0157,84,6,identification,9,4.5
-2,Hp_0157,85,6,identification,8,4.0
+17,Hp_0157,85,6,identification,8,4.0
 12,Hp_0157,86,6,identification,5,2.5
 5,Hp_0157,87,6,identification,3,1.5
 9,Hp_0157,88,6,identification,4,2.0
@@ -159083,7 +159083,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0157,106,7,identification,3,1.5
 13,Hp_0157,107,7,identification,3,1.5
 5,Hp_0157,108,7,identification,6,3.0
-2,Hp_0157,109,7,identification,4,2.0
+17,Hp_0157,109,7,identification,4,2.0
 9,Hp_0157,110,7,identification,8,4.0
 14,Hp_0157,111,7,identification,4,2.0
 4,Hp_0157,112,7,identification,3,1.5
@@ -159093,7 +159093,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0157,116,8,identification,5,2.5
 11,Hp_0157,117,8,identification,4,2.0
 8,Hp_0157,118,8,identification,5,2.5
-2,Hp_0157,119,8,identification,4,2.0
+17,Hp_0157,119,8,identification,4,2.0
 14,Hp_0157,120,8,identification,5,2.5
 10,Hp_0157,121,8,identification,2,1.0
 5,Hp_0157,122,8,identification,6,3.0
@@ -167437,7 +167437,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0223,12,1,rating,5,2.5
 16,Hp_0223,13,1,rating,4,2.0
 9,Hp_0223,14,1,rating,3,1.5
-2,Hp_0223,15,1,rating,6,3.0
+17,Hp_0223,15,1,rating,6,3.0
 15,Hp_0223,16,1,rating,5,2.5
 13,Hp_0223,17,2,rating,3,1.5
 7,Hp_0223,18,2,rating,2,1.0
@@ -167447,7 +167447,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0223,22,2,rating,4,2.0
 4,Hp_0223,23,2,rating,2,1.0
 15,Hp_0223,24,2,rating,9,4.5
-2,Hp_0223,25,2,rating,1,0.5
+17,Hp_0223,25,2,rating,1,0.5
 12,Hp_0223,26,2,rating,3,1.5
 6,Hp_0223,27,2,rating,5,2.5
 11,Hp_0223,28,2,rating,4,2.0
@@ -167470,7 +167470,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0223,45,3,rating,4,2.0
 7,Hp_0223,46,3,rating,4,2.0
 5,Hp_0223,47,3,rating,2,1.0
-2,Hp_0223,48,3,rating,3,1.5
+17,Hp_0223,48,3,rating,3,1.5
 8,Hp_0223,49,4,rating,1,0.5
 16,Hp_0223,50,4,rating,4,2.0
 10,Hp_0223,51,4,rating,2,1.0
@@ -167482,7 +167482,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0223,57,4,rating,1,0.5
 15,Hp_0223,58,4,rating,2,1.0
 13,Hp_0223,59,4,rating,2,1.0
-2,Hp_0223,60,4,rating,4,2.0
+17,Hp_0223,60,4,rating,4,2.0
 11,Hp_0223,61,4,rating,1,0.5
 4,Hp_0223,62,4,rating,5,2.5
 5,Hp_0223,63,4,rating,1,0.5
@@ -167495,7 +167495,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0223,70,5,identification,4,2.0
 16,Hp_0223,71,5,identification,2,1.0
 13,Hp_0223,72,5,identification,3,1.5
-2,Hp_0223,73,5,identification,6,3.0
+17,Hp_0223,73,5,identification,6,3.0
 4,Hp_0223,74,5,identification,3,1.5
 6,Hp_0223,75,5,identification,7,3.5
 7,Hp_0223,76,5,identification,4,2.0
@@ -167507,7 +167507,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0223,82,6,identification,3,1.5
 3,Hp_0223,83,6,identification,3,1.5
 11,Hp_0223,84,6,identification,8,4.0
-2,Hp_0223,85,6,identification,7,3.5
+17,Hp_0223,85,6,identification,7,3.5
 12,Hp_0223,86,6,identification,3,1.5
 5,Hp_0223,87,6,identification,7,3.5
 9,Hp_0223,88,6,identification,8,4.0
@@ -167531,7 +167531,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0223,106,7,identification,4,2.0
 13,Hp_0223,107,7,identification,6,3.0
 5,Hp_0223,108,7,identification,3,1.5
-2,Hp_0223,109,7,identification,2,1.0
+17,Hp_0223,109,7,identification,2,1.0
 9,Hp_0223,110,7,identification,4,2.0
 14,Hp_0223,111,7,identification,4,2.0
 4,Hp_0223,112,7,identification,9,4.5
@@ -167541,7 +167541,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0223,116,8,identification,6,3.0
 11,Hp_0223,117,8,identification,4,2.0
 8,Hp_0223,118,8,identification,4,2.0
-2,Hp_0223,119,8,identification,7,3.5
+17,Hp_0223,119,8,identification,7,3.5
 14,Hp_0223,120,8,identification,8,4.0
 10,Hp_0223,121,8,identification,5,2.5
 5,Hp_0223,122,8,identification,5,2.5
@@ -181645,7 +181645,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0334,12,1,rating,2,1.0
 16,Hp_0334,13,1,rating,1,0.5
 9,Hp_0334,14,1,rating,0,0.0
-2,Hp_0334,15,1,rating,1,0.5
+17,Hp_0334,15,1,rating,1,0.5
 15,Hp_0334,16,1,rating,0,0.0
 13,Hp_0334,17,2,rating,0,0.0
 7,Hp_0334,18,2,rating,0,0.0
@@ -181655,7 +181655,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0334,22,2,rating,0,0.0
 4,Hp_0334,23,2,rating,0,0.0
 15,Hp_0334,24,2,rating,1,0.5
-2,Hp_0334,25,2,rating,0,0.0
+17,Hp_0334,25,2,rating,0,0.0
 12,Hp_0334,26,2,rating,0,0.0
 6,Hp_0334,27,2,rating,0,0.0
 11,Hp_0334,28,2,rating,0,0.0
@@ -181678,7 +181678,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0334,45,3,rating,3,1.5
 7,Hp_0334,46,3,rating,0,0.0
 5,Hp_0334,47,3,rating,0,0.0
-2,Hp_0334,48,3,rating,0,0.0
+17,Hp_0334,48,3,rating,0,0.0
 8,Hp_0334,49,4,rating,1,0.5
 16,Hp_0334,50,4,rating,0,0.0
 10,Hp_0334,51,4,rating,0,0.0
@@ -181690,7 +181690,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0334,57,4,rating,0,0.0
 15,Hp_0334,58,4,rating,0,0.0
 13,Hp_0334,59,4,rating,0,0.0
-2,Hp_0334,60,4,rating,0,0.0
+17,Hp_0334,60,4,rating,0,0.0
 11,Hp_0334,61,4,rating,0,0.0
 4,Hp_0334,62,4,rating,0,0.0
 5,Hp_0334,63,4,rating,0,0.0
@@ -181703,7 +181703,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0334,70,5,identification,0,0.0
 16,Hp_0334,71,5,identification,0,0.0
 13,Hp_0334,72,5,identification,0,0.0
-2,Hp_0334,73,5,identification,0,0.0
+17,Hp_0334,73,5,identification,0,0.0
 4,Hp_0334,74,5,identification,0,0.0
 6,Hp_0334,75,5,identification,0,0.0
 7,Hp_0334,76,5,identification,0,0.0
@@ -181715,7 +181715,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0334,82,6,identification,0,0.0
 3,Hp_0334,83,6,identification,0,0.0
 11,Hp_0334,84,6,identification,0,0.0
-2,Hp_0334,85,6,identification,0,0.0
+17,Hp_0334,85,6,identification,0,0.0
 12,Hp_0334,86,6,identification,0,0.0
 5,Hp_0334,87,6,identification,0,0.0
 9,Hp_0334,88,6,identification,0,0.0
@@ -181739,7 +181739,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0334,106,7,identification,0,0.0
 13,Hp_0334,107,7,identification,0,0.0
 5,Hp_0334,108,7,identification,0,0.0
-2,Hp_0334,109,7,identification,0,0.0
+17,Hp_0334,109,7,identification,0,0.0
 9,Hp_0334,110,7,identification,0,0.0
 14,Hp_0334,111,7,identification,0,0.0
 4,Hp_0334,112,7,identification,0,0.0
@@ -181749,7 +181749,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0334,116,8,identification,1,0.5
 11,Hp_0334,117,8,identification,0,0.0
 8,Hp_0334,118,8,identification,0,0.0
-2,Hp_0334,119,8,identification,0,0.0
+17,Hp_0334,119,8,identification,0,0.0
 14,Hp_0334,120,8,identification,0,0.0
 10,Hp_0334,121,8,identification,1,0.5
 5,Hp_0334,122,8,identification,0,0.0
@@ -195853,7 +195853,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0445,12,1,rating,0,0.0
 16,Hp_0445,13,1,rating,1,0.5
 9,Hp_0445,14,1,rating,1,0.5
-2,Hp_0445,15,1,rating,0,0.0
+17,Hp_0445,15,1,rating,0,0.0
 15,Hp_0445,16,1,rating,1,0.5
 13,Hp_0445,17,2,rating,1,0.5
 7,Hp_0445,18,2,rating,0,0.0
@@ -195863,7 +195863,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0445,22,2,rating,1,0.5
 4,Hp_0445,23,2,rating,6,3.0
 15,Hp_0445,24,2,rating,0,0.0
-2,Hp_0445,25,2,rating,0,0.0
+17,Hp_0445,25,2,rating,0,0.0
 12,Hp_0445,26,2,rating,0,0.0
 6,Hp_0445,27,2,rating,0,0.0
 11,Hp_0445,28,2,rating,0,0.0
@@ -195886,7 +195886,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0445,45,3,rating,2,1.0
 7,Hp_0445,46,3,rating,0,0.0
 5,Hp_0445,47,3,rating,0,0.0
-2,Hp_0445,48,3,rating,0,0.0
+17,Hp_0445,48,3,rating,0,0.0
 8,Hp_0445,49,4,rating,0,0.0
 16,Hp_0445,50,4,rating,2,1.0
 10,Hp_0445,51,4,rating,2,1.0
@@ -195898,7 +195898,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0445,57,4,rating,0,0.0
 15,Hp_0445,58,4,rating,0,0.0
 13,Hp_0445,59,4,rating,0,0.0
-2,Hp_0445,60,4,rating,0,0.0
+17,Hp_0445,60,4,rating,0,0.0
 11,Hp_0445,61,4,rating,0,0.0
 4,Hp_0445,62,4,rating,4,2.0
 5,Hp_0445,63,4,rating,0,0.0
@@ -195911,7 +195911,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0445,70,5,identification,3,1.5
 16,Hp_0445,71,5,identification,0,0.0
 13,Hp_0445,72,5,identification,0,0.0
-2,Hp_0445,73,5,identification,1,0.5
+17,Hp_0445,73,5,identification,1,0.5
 4,Hp_0445,74,5,identification,0,0.0
 6,Hp_0445,75,5,identification,0,0.0
 7,Hp_0445,76,5,identification,0,0.0
@@ -195923,7 +195923,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0445,82,6,identification,0,0.0
 3,Hp_0445,83,6,identification,0,0.0
 11,Hp_0445,84,6,identification,0,0.0
-2,Hp_0445,85,6,identification,0,0.0
+17,Hp_0445,85,6,identification,0,0.0
 12,Hp_0445,86,6,identification,0,0.0
 5,Hp_0445,87,6,identification,1,0.5
 9,Hp_0445,88,6,identification,1,0.5
@@ -195947,7 +195947,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0445,106,7,identification,0,0.0
 13,Hp_0445,107,7,identification,0,0.0
 5,Hp_0445,108,7,identification,0,0.0
-2,Hp_0445,109,7,identification,0,0.0
+17,Hp_0445,109,7,identification,0,0.0
 9,Hp_0445,110,7,identification,1,0.5
 14,Hp_0445,111,7,identification,0,0.0
 4,Hp_0445,112,7,identification,0,0.0
@@ -195957,7 +195957,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0445,116,8,identification,1,0.5
 11,Hp_0445,117,8,identification,0,0.0
 8,Hp_0445,118,8,identification,0,0.0
-2,Hp_0445,119,8,identification,1,0.5
+17,Hp_0445,119,8,identification,1,0.5
 14,Hp_0445,120,8,identification,1,0.5
 10,Hp_0445,121,8,identification,0,0.0
 5,Hp_0445,122,8,identification,0,0.0
@@ -210061,7 +210061,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0556,12,1,rating,3,1.5
 16,Hp_0556,13,1,rating,2,1.0
 9,Hp_0556,14,1,rating,1,0.5
-2,Hp_0556,15,1,rating,4,2.0
+17,Hp_0556,15,1,rating,4,2.0
 15,Hp_0556,16,1,rating,1,0.5
 13,Hp_0556,17,2,rating,0,0.0
 7,Hp_0556,18,2,rating,3,1.5
@@ -210071,7 +210071,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0556,22,2,rating,1,0.5
 4,Hp_0556,23,2,rating,2,1.0
 15,Hp_0556,24,2,rating,3,1.5
-2,Hp_0556,25,2,rating,2,1.0
+17,Hp_0556,25,2,rating,2,1.0
 12,Hp_0556,26,2,rating,2,1.0
 6,Hp_0556,27,2,rating,0,0.0
 11,Hp_0556,28,2,rating,1,0.5
@@ -210094,7 +210094,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0556,45,3,rating,1,0.5
 7,Hp_0556,46,3,rating,1,0.5
 5,Hp_0556,47,3,rating,1,0.5
-2,Hp_0556,48,3,rating,0,0.0
+17,Hp_0556,48,3,rating,0,0.0
 8,Hp_0556,49,4,rating,1,0.5
 16,Hp_0556,50,4,rating,2,1.0
 10,Hp_0556,51,4,rating,1,0.5
@@ -210106,7 +210106,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0556,57,4,rating,1,0.5
 15,Hp_0556,58,4,rating,0,0.0
 13,Hp_0556,59,4,rating,0,0.0
-2,Hp_0556,60,4,rating,0,0.0
+17,Hp_0556,60,4,rating,0,0.0
 11,Hp_0556,61,4,rating,0,0.0
 4,Hp_0556,62,4,rating,1,0.5
 5,Hp_0556,63,4,rating,5,2.5
@@ -210119,7 +210119,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0556,70,5,identification,1,0.5
 16,Hp_0556,71,5,identification,3,1.5
 13,Hp_0556,72,5,identification,1,0.5
-2,Hp_0556,73,5,identification,0,0.0
+17,Hp_0556,73,5,identification,0,0.0
 4,Hp_0556,74,5,identification,1,0.5
 6,Hp_0556,75,5,identification,6,3.0
 7,Hp_0556,76,5,identification,4,2.0
@@ -210131,7 +210131,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0556,82,6,identification,1,0.5
 3,Hp_0556,83,6,identification,1,0.5
 11,Hp_0556,84,6,identification,0,0.0
-2,Hp_0556,85,6,identification,0,0.0
+17,Hp_0556,85,6,identification,0,0.0
 12,Hp_0556,86,6,identification,2,1.0
 5,Hp_0556,87,6,identification,0,0.0
 9,Hp_0556,88,6,identification,3,1.5
@@ -210155,7 +210155,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0556,106,7,identification,0,0.0
 13,Hp_0556,107,7,identification,0,0.0
 5,Hp_0556,108,7,identification,2,1.0
-2,Hp_0556,109,7,identification,1,0.5
+17,Hp_0556,109,7,identification,1,0.5
 9,Hp_0556,110,7,identification,0,0.0
 14,Hp_0556,111,7,identification,0,0.0
 4,Hp_0556,112,7,identification,1,0.5
@@ -210165,7 +210165,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0556,116,8,identification,2,1.0
 11,Hp_0556,117,8,identification,2,1.0
 8,Hp_0556,118,8,identification,1,0.5
-2,Hp_0556,119,8,identification,1,0.5
+17,Hp_0556,119,8,identification,1,0.5
 14,Hp_0556,120,8,identification,1,0.5
 10,Hp_0556,121,8,identification,0,0.0
 5,Hp_0556,122,8,identification,1,0.5
@@ -215949,7 +215949,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0602,12,1,rating,0,0.0
 16,Hp_0602,13,1,rating,0,0.0
 9,Hp_0602,14,1,rating,1,0.5
-2,Hp_0602,15,1,rating,1,0.5
+17,Hp_0602,15,1,rating,1,0.5
 15,Hp_0602,16,1,rating,2,1.0
 13,Hp_0602,17,2,rating,0,0.0
 7,Hp_0602,18,2,rating,1,0.5
@@ -215959,7 +215959,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0602,22,2,rating,0,0.0
 4,Hp_0602,23,2,rating,4,2.0
 15,Hp_0602,24,2,rating,0,0.0
-2,Hp_0602,25,2,rating,1,0.5
+17,Hp_0602,25,2,rating,1,0.5
 12,Hp_0602,26,2,rating,12,6.0
 6,Hp_0602,27,2,rating,0,0.0
 11,Hp_0602,28,2,rating,0,0.0
@@ -215982,7 +215982,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0602,45,3,rating,0,0.0
 7,Hp_0602,46,3,rating,0,0.0
 5,Hp_0602,47,3,rating,1,0.5
-2,Hp_0602,48,3,rating,0,0.0
+17,Hp_0602,48,3,rating,0,0.0
 8,Hp_0602,49,4,rating,0,0.0
 16,Hp_0602,50,4,rating,3,1.5
 10,Hp_0602,51,4,rating,0,0.0
@@ -215994,7 +215994,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0602,57,4,rating,0,0.0
 15,Hp_0602,58,4,rating,0,0.0
 13,Hp_0602,59,4,rating,0,0.0
-2,Hp_0602,60,4,rating,1,0.5
+17,Hp_0602,60,4,rating,1,0.5
 11,Hp_0602,61,4,rating,0,0.0
 4,Hp_0602,62,4,rating,0,0.0
 5,Hp_0602,63,4,rating,0,0.0
@@ -216007,7 +216007,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0602,70,5,identification,0,0.0
 16,Hp_0602,71,5,identification,2,1.0
 13,Hp_0602,72,5,identification,0,0.0
-2,Hp_0602,73,5,identification,0,0.0
+17,Hp_0602,73,5,identification,0,0.0
 4,Hp_0602,74,5,identification,0,0.0
 6,Hp_0602,75,5,identification,4,2.0
 7,Hp_0602,76,5,identification,1,0.5
@@ -216019,7 +216019,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0602,82,6,identification,0,0.0
 3,Hp_0602,83,6,identification,1,0.5
 11,Hp_0602,84,6,identification,0,0.0
-2,Hp_0602,85,6,identification,1,0.5
+17,Hp_0602,85,6,identification,1,0.5
 12,Hp_0602,86,6,identification,0,0.0
 5,Hp_0602,87,6,identification,1,0.5
 9,Hp_0602,88,6,identification,0,0.0
@@ -216043,7 +216043,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0602,106,7,identification,0,0.0
 13,Hp_0602,107,7,identification,0,0.0
 5,Hp_0602,108,7,identification,0,0.0
-2,Hp_0602,109,7,identification,1,0.5
+17,Hp_0602,109,7,identification,1,0.5
 9,Hp_0602,110,7,identification,0,0.0
 14,Hp_0602,111,7,identification,0,0.0
 4,Hp_0602,112,7,identification,0,0.0
@@ -216053,7 +216053,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0602,116,8,identification,1,0.5
 11,Hp_0602,117,8,identification,0,0.0
 8,Hp_0602,118,8,identification,0,0.0
-2,Hp_0602,119,8,identification,0,0.0
+17,Hp_0602,119,8,identification,0,0.0
 14,Hp_0602,120,8,identification,2,1.0
 10,Hp_0602,121,8,identification,0,0.0
 5,Hp_0602,122,8,identification,0,0.0
@@ -217357,7 +217357,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0613,12,1,rating,1,0.5
 16,Hp_0613,13,1,rating,0,0.0
 9,Hp_0613,14,1,rating,0,0.0
-2,Hp_0613,15,1,rating,3,1.5
+17,Hp_0613,15,1,rating,3,1.5
 15,Hp_0613,16,1,rating,1,0.5
 13,Hp_0613,17,2,rating,0,0.0
 7,Hp_0613,18,2,rating,0,0.0
@@ -217367,7 +217367,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0613,22,2,rating,0,0.0
 4,Hp_0613,23,2,rating,0,0.0
 15,Hp_0613,24,2,rating,0,0.0
-2,Hp_0613,25,2,rating,0,0.0
+17,Hp_0613,25,2,rating,0,0.0
 12,Hp_0613,26,2,rating,1,0.5
 6,Hp_0613,27,2,rating,0,0.0
 11,Hp_0613,28,2,rating,0,0.0
@@ -217390,7 +217390,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0613,45,3,rating,0,0.0
 7,Hp_0613,46,3,rating,1,0.5
 5,Hp_0613,47,3,rating,0,0.0
-2,Hp_0613,48,3,rating,0,0.0
+17,Hp_0613,48,3,rating,0,0.0
 8,Hp_0613,49,4,rating,1,0.5
 16,Hp_0613,50,4,rating,1,0.5
 10,Hp_0613,51,4,rating,0,0.0
@@ -217402,7 +217402,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0613,57,4,rating,0,0.0
 15,Hp_0613,58,4,rating,3,1.5
 13,Hp_0613,59,4,rating,0,0.0
-2,Hp_0613,60,4,rating,0,0.0
+17,Hp_0613,60,4,rating,0,0.0
 11,Hp_0613,61,4,rating,0,0.0
 4,Hp_0613,62,4,rating,0,0.0
 5,Hp_0613,63,4,rating,0,0.0
@@ -217415,7 +217415,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0613,70,5,identification,0,0.0
 16,Hp_0613,71,5,identification,0,0.0
 13,Hp_0613,72,5,identification,0,0.0
-2,Hp_0613,73,5,identification,0,0.0
+17,Hp_0613,73,5,identification,0,0.0
 4,Hp_0613,74,5,identification,0,0.0
 6,Hp_0613,75,5,identification,0,0.0
 7,Hp_0613,76,5,identification,0,0.0
@@ -217427,7 +217427,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0613,82,6,identification,0,0.0
 3,Hp_0613,83,6,identification,0,0.0
 11,Hp_0613,84,6,identification,0,0.0
-2,Hp_0613,85,6,identification,0,0.0
+17,Hp_0613,85,6,identification,0,0.0
 12,Hp_0613,86,6,identification,0,0.0
 5,Hp_0613,87,6,identification,0,0.0
 9,Hp_0613,88,6,identification,0,0.0
@@ -217451,7 +217451,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0613,106,7,identification,0,0.0
 13,Hp_0613,107,7,identification,0,0.0
 5,Hp_0613,108,7,identification,0,0.0
-2,Hp_0613,109,7,identification,0,0.0
+17,Hp_0613,109,7,identification,0,0.0
 9,Hp_0613,110,7,identification,0,0.0
 14,Hp_0613,111,7,identification,0,0.0
 4,Hp_0613,112,7,identification,0,0.0
@@ -217461,7 +217461,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0613,116,8,identification,0,0.0
 11,Hp_0613,117,8,identification,0,0.0
 8,Hp_0613,118,8,identification,0,0.0
-2,Hp_0613,119,8,identification,0,0.0
+17,Hp_0613,119,8,identification,0,0.0
 14,Hp_0613,120,8,identification,0,0.0
 10,Hp_0613,121,8,identification,0,0.0
 5,Hp_0613,122,8,identification,0,0.0
@@ -218765,7 +218765,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0624,12,1,rating,2,1.0
 16,Hp_0624,13,1,rating,1,0.5
 9,Hp_0624,14,1,rating,1,0.5
-2,Hp_0624,15,1,rating,0,0.0
+17,Hp_0624,15,1,rating,0,0.0
 15,Hp_0624,16,1,rating,0,0.0
 13,Hp_0624,17,2,rating,0,0.0
 7,Hp_0624,18,2,rating,2,1.0
@@ -218775,7 +218775,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,Hp_0624,22,2,rating,0,0.0
 4,Hp_0624,23,2,rating,2,1.0
 15,Hp_0624,24,2,rating,1,0.5
-2,Hp_0624,25,2,rating,1,0.5
+17,Hp_0624,25,2,rating,1,0.5
 12,Hp_0624,26,2,rating,0,0.0
 6,Hp_0624,27,2,rating,0,0.0
 11,Hp_0624,28,2,rating,1,0.5
@@ -218798,7 +218798,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,Hp_0624,45,3,rating,0,0.0
 7,Hp_0624,46,3,rating,0,0.0
 5,Hp_0624,47,3,rating,0,0.0
-2,Hp_0624,48,3,rating,1,0.5
+17,Hp_0624,48,3,rating,1,0.5
 8,Hp_0624,49,4,rating,0,0.0
 16,Hp_0624,50,4,rating,4,2.0
 10,Hp_0624,51,4,rating,1,0.5
@@ -218810,7 +218810,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,Hp_0624,57,4,rating,0,0.0
 15,Hp_0624,58,4,rating,1,0.5
 13,Hp_0624,59,4,rating,0,0.0
-2,Hp_0624,60,4,rating,1,0.5
+17,Hp_0624,60,4,rating,1,0.5
 11,Hp_0624,61,4,rating,0,0.0
 4,Hp_0624,62,4,rating,0,0.0
 5,Hp_0624,63,4,rating,1,0.5
@@ -218823,7 +218823,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,Hp_0624,70,5,identification,0,0.0
 16,Hp_0624,71,5,identification,0,0.0
 13,Hp_0624,72,5,identification,0,0.0
-2,Hp_0624,73,5,identification,0,0.0
+17,Hp_0624,73,5,identification,0,0.0
 4,Hp_0624,74,5,identification,1,0.5
 6,Hp_0624,75,5,identification,5,2.5
 7,Hp_0624,76,5,identification,1,0.5
@@ -218835,7 +218835,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,Hp_0624,82,6,identification,0,0.0
 3,Hp_0624,83,6,identification,3,1.5
 11,Hp_0624,84,6,identification,0,0.0
-2,Hp_0624,85,6,identification,0,0.0
+17,Hp_0624,85,6,identification,0,0.0
 12,Hp_0624,86,6,identification,2,1.0
 5,Hp_0624,87,6,identification,0,0.0
 9,Hp_0624,88,6,identification,2,1.0
@@ -218859,7 +218859,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,Hp_0624,106,7,identification,0,0.0
 13,Hp_0624,107,7,identification,0,0.0
 5,Hp_0624,108,7,identification,0,0.0
-2,Hp_0624,109,7,identification,0,0.0
+17,Hp_0624,109,7,identification,0,0.0
 9,Hp_0624,110,7,identification,0,0.0
 14,Hp_0624,111,7,identification,0,0.0
 4,Hp_0624,112,7,identification,0,0.0
@@ -218869,7 +218869,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,Hp_0624,116,8,identification,0,0.0
 11,Hp_0624,117,8,identification,0,0.0
 8,Hp_0624,118,8,identification,0,0.0
-2,Hp_0624,119,8,identification,1,0.5
+17,Hp_0624,119,8,identification,1,0.5
 14,Hp_0624,120,8,identification,2,1.0
 10,Hp_0624,121,8,identification,0,0.0
 5,Hp_0624,122,8,identification,0,0.0
@@ -255629,7 +255629,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0001,12,1,rating,3,1.5
 16,PHC_0001,13,1,rating,8,4.0
 9,PHC_0001,14,1,rating,6,3.0
-2,PHC_0001,15,1,rating,4,2.0
+17,PHC_0001,15,1,rating,4,2.0
 15,PHC_0001,16,1,rating,6,3.0
 13,PHC_0001,17,2,rating,3,1.5
 7,PHC_0001,18,2,rating,6,3.0
@@ -255639,7 +255639,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0001,22,2,rating,9,4.5
 4,PHC_0001,23,2,rating,7,3.5
 15,PHC_0001,24,2,rating,7,3.5
-2,PHC_0001,25,2,rating,9,4.5
+17,PHC_0001,25,2,rating,9,4.5
 12,PHC_0001,26,2,rating,11,5.5
 6,PHC_0001,27,2,rating,8,4.0
 11,PHC_0001,28,2,rating,3,1.5
@@ -255662,7 +255662,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,PHC_0001,45,3,rating,8,4.0
 7,PHC_0001,46,3,rating,9,4.5
 5,PHC_0001,47,3,rating,10,5.0
-2,PHC_0001,48,3,rating,9,4.5
+17,PHC_0001,48,3,rating,9,4.5
 8,PHC_0001,49,4,rating,7,3.5
 16,PHC_0001,50,4,rating,8,4.0
 10,PHC_0001,51,4,rating,11,5.5
@@ -255674,7 +255674,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,PHC_0001,57,4,rating,4,2.0
 15,PHC_0001,58,4,rating,12,6.0
 13,PHC_0001,59,4,rating,9,4.5
-2,PHC_0001,60,4,rating,9,4.5
+17,PHC_0001,60,4,rating,9,4.5
 11,PHC_0001,61,4,rating,11,5.5
 4,PHC_0001,62,4,rating,6,3.0
 5,PHC_0001,63,4,rating,8,4.0
@@ -255687,7 +255687,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,PHC_0001,70,5,identification,13,6.5
 16,PHC_0001,71,5,identification,9,4.5
 13,PHC_0001,72,5,identification,7,3.5
-2,PHC_0001,73,5,identification,9,4.5
+17,PHC_0001,73,5,identification,9,4.5
 4,PHC_0001,74,5,identification,17,8.5
 6,PHC_0001,75,5,identification,9,4.5
 7,PHC_0001,76,5,identification,9,4.5
@@ -255699,7 +255699,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,PHC_0001,82,6,identification,6,3.0
 3,PHC_0001,83,6,identification,3,1.5
 11,PHC_0001,84,6,identification,6,3.0
-2,PHC_0001,85,6,identification,13,6.5
+17,PHC_0001,85,6,identification,13,6.5
 12,PHC_0001,86,6,identification,8,4.0
 5,PHC_0001,87,6,identification,5,2.5
 9,PHC_0001,88,6,identification,4,2.0
@@ -255723,7 +255723,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,PHC_0001,106,7,identification,7,3.5
 13,PHC_0001,107,7,identification,4,2.0
 5,PHC_0001,108,7,identification,7,3.5
-2,PHC_0001,109,7,identification,6,3.0
+17,PHC_0001,109,7,identification,6,3.0
 9,PHC_0001,110,7,identification,5,2.5
 14,PHC_0001,111,7,identification,9,4.5
 4,PHC_0001,112,7,identification,9,4.5
@@ -255733,7 +255733,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,PHC_0001,116,8,identification,8,4.0
 11,PHC_0001,117,8,identification,4,2.0
 8,PHC_0001,118,8,identification,7,3.5
-2,PHC_0001,119,8,identification,8,4.0
+17,PHC_0001,119,8,identification,8,4.0
 14,PHC_0001,120,8,identification,8,4.0
 10,PHC_0001,121,8,identification,6,3.0
 5,PHC_0001,122,8,identification,7,3.5
@@ -269837,7 +269837,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0112,12,1,rating,0,0.0
 16,PHC_0112,13,1,rating,0,0.0
 9,PHC_0112,14,1,rating,0,0.0
-2,PHC_0112,15,1,rating,0,0.0
+17,PHC_0112,15,1,rating,0,0.0
 15,PHC_0112,16,1,rating,0,0.0
 13,PHC_0112,17,2,rating,0,0.0
 7,PHC_0112,18,2,rating,0,0.0
@@ -269847,7 +269847,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0112,22,2,rating,0,0.0
 4,PHC_0112,23,2,rating,0,0.0
 15,PHC_0112,24,2,rating,0,0.0
-2,PHC_0112,25,2,rating,0,0.0
+17,PHC_0112,25,2,rating,0,0.0
 12,PHC_0112,26,2,rating,0,0.0
 6,PHC_0112,27,2,rating,0,0.0
 11,PHC_0112,28,2,rating,0,0.0
@@ -269870,7 +269870,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,PHC_0112,45,3,rating,0,0.0
 7,PHC_0112,46,3,rating,0,0.0
 5,PHC_0112,47,3,rating,0,0.0
-2,PHC_0112,48,3,rating,1,0.5
+17,PHC_0112,48,3,rating,1,0.5
 8,PHC_0112,49,4,rating,0,0.0
 16,PHC_0112,50,4,rating,0,0.0
 10,PHC_0112,51,4,rating,0,0.0
@@ -269882,7 +269882,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,PHC_0112,57,4,rating,1,0.5
 15,PHC_0112,58,4,rating,0,0.0
 13,PHC_0112,59,4,rating,0,0.0
-2,PHC_0112,60,4,rating,1,0.5
+17,PHC_0112,60,4,rating,1,0.5
 11,PHC_0112,61,4,rating,0,0.0
 4,PHC_0112,62,4,rating,0,0.0
 5,PHC_0112,63,4,rating,3,1.5
@@ -269895,7 +269895,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,PHC_0112,70,5,identification,0,0.0
 16,PHC_0112,71,5,identification,0,0.0
 13,PHC_0112,72,5,identification,1,0.5
-2,PHC_0112,73,5,identification,1,0.5
+17,PHC_0112,73,5,identification,1,0.5
 4,PHC_0112,74,5,identification,1,0.5
 6,PHC_0112,75,5,identification,0,0.0
 7,PHC_0112,76,5,identification,0,0.0
@@ -269907,7 +269907,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,PHC_0112,82,6,identification,0,0.0
 3,PHC_0112,83,6,identification,0,0.0
 11,PHC_0112,84,6,identification,0,0.0
-2,PHC_0112,85,6,identification,0,0.0
+17,PHC_0112,85,6,identification,0,0.0
 12,PHC_0112,86,6,identification,0,0.0
 5,PHC_0112,87,6,identification,1,0.5
 9,PHC_0112,88,6,identification,0,0.0
@@ -269931,7 +269931,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,PHC_0112,106,7,identification,0,0.0
 13,PHC_0112,107,7,identification,0,0.0
 5,PHC_0112,108,7,identification,0,0.0
-2,PHC_0112,109,7,identification,2,1.0
+17,PHC_0112,109,7,identification,2,1.0
 9,PHC_0112,110,7,identification,0,0.0
 14,PHC_0112,111,7,identification,0,0.0
 4,PHC_0112,112,7,identification,0,0.0
@@ -269941,7 +269941,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,PHC_0112,116,8,identification,0,0.0
 11,PHC_0112,117,8,identification,0,0.0
 8,PHC_0112,118,8,identification,0,0.0
-2,PHC_0112,119,8,identification,0,0.0
+17,PHC_0112,119,8,identification,0,0.0
 14,PHC_0112,120,8,identification,0,0.0
 10,PHC_0112,121,8,identification,0,0.0
 5,PHC_0112,122,8,identification,0,0.0
@@ -284045,7 +284045,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0223,12,1,rating,0,0.0
 16,PHC_0223,13,1,rating,5,2.5
 9,PHC_0223,14,1,rating,5,2.5
-2,PHC_0223,15,1,rating,4,2.0
+17,PHC_0223,15,1,rating,4,2.0
 15,PHC_0223,16,1,rating,4,2.0
 13,PHC_0223,17,2,rating,3,1.5
 7,PHC_0223,18,2,rating,5,2.5
@@ -284055,7 +284055,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0223,22,2,rating,11,5.5
 4,PHC_0223,23,2,rating,5,2.5
 15,PHC_0223,24,2,rating,10,5.0
-2,PHC_0223,25,2,rating,21,10.5
+17,PHC_0223,25,2,rating,21,10.5
 12,PHC_0223,26,2,rating,13,6.5
 6,PHC_0223,27,2,rating,12,6.0
 11,PHC_0223,28,2,rating,20,10.0
@@ -284078,7 +284078,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,PHC_0223,45,3,rating,14,7.0
 7,PHC_0223,46,3,rating,13,6.5
 5,PHC_0223,47,3,rating,16,8.0
-2,PHC_0223,48,3,rating,24,12.0
+17,PHC_0223,48,3,rating,24,12.0
 8,PHC_0223,49,4,rating,19,9.5
 16,PHC_0223,50,4,rating,19,9.5
 10,PHC_0223,51,4,rating,19,9.5
@@ -284090,7 +284090,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,PHC_0223,57,4,rating,22,11.0
 15,PHC_0223,58,4,rating,14,7.0
 13,PHC_0223,59,4,rating,14,7.0
-2,PHC_0223,60,4,rating,19,9.5
+17,PHC_0223,60,4,rating,19,9.5
 11,PHC_0223,61,4,rating,18,9.0
 4,PHC_0223,62,4,rating,17,8.5
 5,PHC_0223,63,4,rating,10,5.0
@@ -284103,7 +284103,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,PHC_0223,70,5,identification,10,5.0
 16,PHC_0223,71,5,identification,20,10.0
 13,PHC_0223,72,5,identification,17,8.5
-2,PHC_0223,73,5,identification,7,3.5
+17,PHC_0223,73,5,identification,7,3.5
 4,PHC_0223,74,5,identification,14,7.0
 6,PHC_0223,75,5,identification,11,5.5
 7,PHC_0223,76,5,identification,10,5.0
@@ -284115,7 +284115,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,PHC_0223,82,6,identification,5,2.5
 3,PHC_0223,83,6,identification,15,7.5
 11,PHC_0223,84,6,identification,15,7.5
-2,PHC_0223,85,6,identification,10,5.0
+17,PHC_0223,85,6,identification,10,5.0
 12,PHC_0223,86,6,identification,13,6.5
 5,PHC_0223,87,6,identification,13,6.5
 9,PHC_0223,88,6,identification,19,9.5
@@ -284139,7 +284139,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,PHC_0223,106,7,identification,13,6.5
 13,PHC_0223,107,7,identification,7,3.5
 5,PHC_0223,108,7,identification,7,3.5
-2,PHC_0223,109,7,identification,7,3.5
+17,PHC_0223,109,7,identification,7,3.5
 9,PHC_0223,110,7,identification,8,4.0
 14,PHC_0223,111,7,identification,7,3.5
 4,PHC_0223,112,7,identification,14,7.0
@@ -284149,7 +284149,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,PHC_0223,116,8,identification,9,4.5
 11,PHC_0223,117,8,identification,17,8.5
 8,PHC_0223,118,8,identification,12,6.0
-2,PHC_0223,119,8,identification,11,5.5
+17,PHC_0223,119,8,identification,11,5.5
 14,PHC_0223,120,8,identification,15,7.5
 10,PHC_0223,121,8,identification,6,3.0
 5,PHC_0223,122,8,identification,9,4.5
@@ -298253,7 +298253,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0334,12,1,rating,0,0.0
 16,PHC_0334,13,1,rating,0,0.0
 9,PHC_0334,14,1,rating,0,0.0
-2,PHC_0334,15,1,rating,0,0.0
+17,PHC_0334,15,1,rating,0,0.0
 15,PHC_0334,16,1,rating,0,0.0
 13,PHC_0334,17,2,rating,0,0.0
 7,PHC_0334,18,2,rating,0,0.0
@@ -298263,7 +298263,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0334,22,2,rating,1,0.5
 4,PHC_0334,23,2,rating,0,0.0
 15,PHC_0334,24,2,rating,2,1.0
-2,PHC_0334,25,2,rating,8,4.0
+17,PHC_0334,25,2,rating,8,4.0
 12,PHC_0334,26,2,rating,4,2.0
 6,PHC_0334,27,2,rating,5,2.5
 11,PHC_0334,28,2,rating,5,2.5
@@ -298286,7 +298286,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,PHC_0334,45,3,rating,4,2.0
 7,PHC_0334,46,3,rating,3,1.5
 5,PHC_0334,47,3,rating,4,2.0
-2,PHC_0334,48,3,rating,0,0.0
+17,PHC_0334,48,3,rating,0,0.0
 8,PHC_0334,49,4,rating,3,1.5
 16,PHC_0334,50,4,rating,3,1.5
 10,PHC_0334,51,4,rating,4,2.0
@@ -298298,7 +298298,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,PHC_0334,57,4,rating,3,1.5
 15,PHC_0334,58,4,rating,1,0.5
 13,PHC_0334,59,4,rating,2,1.0
-2,PHC_0334,60,4,rating,1,0.5
+17,PHC_0334,60,4,rating,1,0.5
 11,PHC_0334,61,4,rating,1,0.5
 4,PHC_0334,62,4,rating,1,0.5
 5,PHC_0334,63,4,rating,3,1.5
@@ -298311,7 +298311,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,PHC_0334,70,5,identification,6,3.0
 16,PHC_0334,71,5,identification,3,1.5
 13,PHC_0334,72,5,identification,6,3.0
-2,PHC_0334,73,5,identification,4,2.0
+17,PHC_0334,73,5,identification,4,2.0
 4,PHC_0334,74,5,identification,11,5.5
 6,PHC_0334,75,5,identification,4,2.0
 7,PHC_0334,76,5,identification,5,2.5
@@ -298323,7 +298323,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,PHC_0334,82,6,identification,2,1.0
 3,PHC_0334,83,6,identification,2,1.0
 11,PHC_0334,84,6,identification,6,3.0
-2,PHC_0334,85,6,identification,4,2.0
+17,PHC_0334,85,6,identification,4,2.0
 12,PHC_0334,86,6,identification,3,1.5
 5,PHC_0334,87,6,identification,0,0.0
 9,PHC_0334,88,6,identification,3,1.5
@@ -298347,7 +298347,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,PHC_0334,106,7,identification,4,2.0
 13,PHC_0334,107,7,identification,0,0.0
 5,PHC_0334,108,7,identification,2,1.0
-2,PHC_0334,109,7,identification,4,2.0
+17,PHC_0334,109,7,identification,4,2.0
 9,PHC_0334,110,7,identification,2,1.0
 14,PHC_0334,111,7,identification,0,0.0
 4,PHC_0334,112,7,identification,0,0.0
@@ -298357,7 +298357,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,PHC_0334,116,8,identification,3,1.5
 11,PHC_0334,117,8,identification,5,2.5
 8,PHC_0334,118,8,identification,3,1.5
-2,PHC_0334,119,8,identification,4,2.0
+17,PHC_0334,119,8,identification,4,2.0
 14,PHC_0334,120,8,identification,1,0.5
 10,PHC_0334,121,8,identification,0,0.0
 5,PHC_0334,122,8,identification,2,1.0
@@ -302221,7 +302221,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0365,12,1,rating,3,1.5
 16,PHC_0365,13,1,rating,1,0.5
 9,PHC_0365,14,1,rating,0,0.0
-2,PHC_0365,15,1,rating,3,1.5
+17,PHC_0365,15,1,rating,3,1.5
 15,PHC_0365,16,1,rating,2,1.0
 13,PHC_0365,17,2,rating,0,0.0
 7,PHC_0365,18,2,rating,1,0.5
@@ -302231,7 +302231,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0365,22,2,rating,2,1.0
 4,PHC_0365,23,2,rating,0,0.0
 15,PHC_0365,24,2,rating,0,0.0
-2,PHC_0365,25,2,rating,3,1.5
+17,PHC_0365,25,2,rating,3,1.5
 12,PHC_0365,26,2,rating,1,0.5
 6,PHC_0365,27,2,rating,2,1.0
 11,PHC_0365,28,2,rating,1,0.5
@@ -302254,7 +302254,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,PHC_0365,45,3,rating,3,1.5
 7,PHC_0365,46,3,rating,4,2.0
 5,PHC_0365,47,3,rating,3,1.5
-2,PHC_0365,48,3,rating,1,0.5
+17,PHC_0365,48,3,rating,1,0.5
 8,PHC_0365,49,4,rating,2,1.0
 16,PHC_0365,50,4,rating,0,0.0
 10,PHC_0365,51,4,rating,1,0.5
@@ -302266,7 +302266,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,PHC_0365,57,4,rating,0,0.0
 15,PHC_0365,58,4,rating,0,0.0
 13,PHC_0365,59,4,rating,0,0.0
-2,PHC_0365,60,4,rating,1,0.5
+17,PHC_0365,60,4,rating,1,0.5
 11,PHC_0365,61,4,rating,0,0.0
 4,PHC_0365,62,4,rating,1,0.5
 5,PHC_0365,63,4,rating,0,0.0
@@ -302279,7 +302279,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,PHC_0365,70,5,identification,4,2.0
 16,PHC_0365,71,5,identification,1,0.5
 13,PHC_0365,72,5,identification,2,1.0
-2,PHC_0365,73,5,identification,3,1.5
+17,PHC_0365,73,5,identification,3,1.5
 4,PHC_0365,74,5,identification,4,2.0
 6,PHC_0365,75,5,identification,2,1.0
 7,PHC_0365,76,5,identification,1,0.5
@@ -302291,7 +302291,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,PHC_0365,82,6,identification,0,0.0
 3,PHC_0365,83,6,identification,0,0.0
 11,PHC_0365,84,6,identification,0,0.0
-2,PHC_0365,85,6,identification,1,0.5
+17,PHC_0365,85,6,identification,1,0.5
 12,PHC_0365,86,6,identification,2,1.0
 5,PHC_0365,87,6,identification,1,0.5
 9,PHC_0365,88,6,identification,1,0.5
@@ -302315,7 +302315,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,PHC_0365,106,7,identification,2,1.0
 13,PHC_0365,107,7,identification,6,3.0
 5,PHC_0365,108,7,identification,2,1.0
-2,PHC_0365,109,7,identification,0,0.0
+17,PHC_0365,109,7,identification,0,0.0
 9,PHC_0365,110,7,identification,0,0.0
 14,PHC_0365,111,7,identification,2,1.0
 4,PHC_0365,112,7,identification,1,0.5
@@ -302325,7 +302325,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,PHC_0365,116,8,identification,2,1.0
 11,PHC_0365,117,8,identification,2,1.0
 8,PHC_0365,118,8,identification,1,0.5
-2,PHC_0365,119,8,identification,2,1.0
+17,PHC_0365,119,8,identification,2,1.0
 14,PHC_0365,120,8,identification,5,2.5
 10,PHC_0365,121,8,identification,3,1.5
 5,PHC_0365,122,8,identification,3,1.5
@@ -303629,7 +303629,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0376,12,1,rating,0,0.0
 16,PHC_0376,13,1,rating,0,0.0
 9,PHC_0376,14,1,rating,0,0.0
-2,PHC_0376,15,1,rating,0,0.0
+17,PHC_0376,15,1,rating,0,0.0
 15,PHC_0376,16,1,rating,0,0.0
 13,PHC_0376,17,2,rating,0,0.0
 7,PHC_0376,18,2,rating,1,0.5
@@ -303639,7 +303639,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 5,PHC_0376,22,2,rating,0,0.0
 4,PHC_0376,23,2,rating,0,0.0
 15,PHC_0376,24,2,rating,0,0.0
-2,PHC_0376,25,2,rating,3,1.5
+17,PHC_0376,25,2,rating,3,1.5
 12,PHC_0376,26,2,rating,4,2.0
 6,PHC_0376,27,2,rating,4,2.0
 11,PHC_0376,28,2,rating,9,4.5
@@ -303662,7 +303662,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 8,PHC_0376,45,3,rating,0,0.0
 7,PHC_0376,46,3,rating,1,0.5
 5,PHC_0376,47,3,rating,0,0.0
-2,PHC_0376,48,3,rating,0,0.0
+17,PHC_0376,48,3,rating,0,0.0
 8,PHC_0376,49,4,rating,1,0.5
 16,PHC_0376,50,4,rating,0,0.0
 10,PHC_0376,51,4,rating,0,0.0
@@ -303674,7 +303674,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 12,PHC_0376,57,4,rating,1,0.5
 15,PHC_0376,58,4,rating,3,1.5
 13,PHC_0376,59,4,rating,0,0.0
-2,PHC_0376,60,4,rating,0,0.0
+17,PHC_0376,60,4,rating,0,0.0
 11,PHC_0376,61,4,rating,0,0.0
 4,PHC_0376,62,4,rating,1,0.5
 5,PHC_0376,63,4,rating,1,0.5
@@ -303687,7 +303687,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 14,PHC_0376,70,5,identification,0,0.0
 16,PHC_0376,71,5,identification,0,0.0
 13,PHC_0376,72,5,identification,0,0.0
-2,PHC_0376,73,5,identification,2,1.0
+17,PHC_0376,73,5,identification,2,1.0
 4,PHC_0376,74,5,identification,1,0.5
 6,PHC_0376,75,5,identification,0,0.0
 7,PHC_0376,76,5,identification,0,0.0
@@ -303699,7 +303699,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 4,PHC_0376,82,6,identification,2,1.0
 3,PHC_0376,83,6,identification,3,1.5
 11,PHC_0376,84,6,identification,1,0.5
-2,PHC_0376,85,6,identification,1,0.5
+17,PHC_0376,85,6,identification,1,0.5
 12,PHC_0376,86,6,identification,2,1.0
 5,PHC_0376,87,6,identification,5,2.5
 9,PHC_0376,88,6,identification,2,1.0
@@ -303723,7 +303723,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 15,PHC_0376,106,7,identification,1,0.5
 13,PHC_0376,107,7,identification,0,0.0
 5,PHC_0376,108,7,identification,0,0.0
-2,PHC_0376,109,7,identification,3,1.5
+17,PHC_0376,109,7,identification,3,1.5
 9,PHC_0376,110,7,identification,1,0.5
 14,PHC_0376,111,7,identification,1,0.5
 4,PHC_0376,112,7,identification,2,1.0
@@ -303733,7 +303733,7 @@ Stimulus,Subject,trial,presentation_cycle,task_phase,spike_count_0_2s,firing_rat
 9,PHC_0376,116,8,identification,2,1.0
 11,PHC_0376,117,8,identification,2,1.0
 8,PHC_0376,118,8,identification,0,0.0
-2,PHC_0376,119,8,identification,1,0.5
+17,PHC_0376,119,8,identification,1,0.5
 14,PHC_0376,120,8,identification,3,1.5
 10,PHC_0376,121,8,identification,1,0.5
 5,PHC_0376,122,8,identification,3,1.5

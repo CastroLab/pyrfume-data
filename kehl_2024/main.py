@@ -13,6 +13,8 @@ Raw -> processed:
   odor_names.mat                     same 16 names (MATLAB string object); cross-checked in qc.py
   Fig-1-f-behavior.mat               27 sessions x 16 odours: % liked, % correctly identified
   participant_id.mat                 27 sessions -> participant number (17 participants)
+  Fig-1-h-fraction-odor-...mat       27 sessions x 5 regions: fraction of odour-modulated units
+                                     (NaN = no units); used only to map trial orders to sessions
   Fig-2-b-binned-<region>.mat        per unit: 128 trials, odour label, binned [0, 2 s] spiking
 """
 from pathlib import Path
@@ -35,6 +37,7 @@ REGIONS = [
 ]
 BIN_MS = 2000  # binning_parameters.bin_width in every binned file (checked below)
 PRODUCT = "Sniffin' Sticks Identification-16 pen (Burghart Messtechnik)"
+NEUTRAL, LEATHER = 2, 17  # source odorID of the blank pen; archive-assigned ID for leather
 
 
 def loadmat(name):
@@ -50,8 +53,18 @@ def stimuli_table():
     # Identification-16 set was replaced by a blank odourless pen ("Neutral", column 2),
     # used as control in 26 of 27 recordings.
     st["odorless_control"] = st["source_name"].eq("Neutral")
+    assert st.loc[st["odorless_control"], "Stimulus"].tolist() == [NEUTRAL]
     st["product"] = np.where(st["odorless_control"], "blank odourless pen (replaces the leather pen)", PRODUCT)
-    return st.set_index("Stimulus")[["name", "source_name", "product", "odorless_control"]]
+    st["source_odorID"] = st["Stimulus"]
+    # Stimulus 17 (archive-assigned): the leather pen. The blank replaced the leather pen in
+    # "26 of 27 recordings" (paper, Methods); the source code says the first session "had no
+    # odorless control" (Fig_1_f, Fig_1_i). So in session 1 slot 2 (source odorID 2) held the
+    # standard Identification-16 leather pen. The source keeps label 2 for it; see
+    # relabel_session1() and source_odorID.
+    leather = pd.DataFrame([{"Stimulus": LEATHER, "source_name": "", "name": "leather",
+                             "odorless_control": False, "product": PRODUCT, "source_odorID": NEUTRAL}])
+    st = pd.concat([st, leather], ignore_index=True)
+    return st.set_index("Stimulus")[["name", "source_name", "product", "odorless_control", "source_odorID"]]
 
 
 def behavior_table():
@@ -76,7 +89,48 @@ def behavior_table():
     empty = df[["liked_pct_0_100", "correct_identification_pct_0_100"]].isna().all(axis=1)
     assert empty.sum() == 1 and df.loc[empty, ["Stimulus", "session"]].values.tolist() == [[2, 1]]
     df = df[~empty]
-    return df.sort_values(["Stimulus", "session"]).set_index("Stimulus")
+    return df.sort_values(["Stimulus", "session"]).set_index("Stimulus"), pid
+
+
+def session_map(seq_counts):
+    """Map each distinct trial order to its recording session (row of the Fig-1-h/Fig-1-f files).
+
+    seq_counts: {seq_id: [n_units per region in REGIONS order]}. Fig-1-h gives, per session and
+    region, the fraction of odour-modulated units (NaN when the session has no unit there). A
+    session is a candidate for a trial order when its NaN pattern equals the order's empty regions
+    and fraction x n_units is a whole number in every region. The assignment must be the one and
+    only perfect matching (checked exhaustively), else the script stops.
+    """
+    frac = loadmat("Fig-1-h-fraction-odor-modulated-neurons.mat")["odor_modulated_cells_per_session"]
+    assert frac.shape == (27, len(REGIONS)) and len(seq_counts) == 27
+    seqs = sorted(seq_counts)
+    cand = {}
+    for q in seqs:
+        n = np.array(seq_counts[q], dtype=float)
+        ok = []
+        for s in range(27):
+            f = frac[s]
+            if not np.array_equal(np.isnan(f), n == 0):
+                continue
+            k = f[n > 0] * n[n > 0]
+            if np.all(np.abs(k - np.round(k)) < 1e-6):
+                ok.append(s + 1)
+        cand[q] = ok
+    matchings = []
+
+    def search(i, used, acc):
+        if i == len(seqs):
+            matchings.append(dict(acc))
+            return
+        for s in cand[seqs[i]]:
+            if s not in used:
+                acc[seqs[i]] = s
+                search(i + 1, used | {s}, acc)
+                del acc[seqs[i]]
+
+    search(0, frozenset(), {})
+    assert len(matchings) == 1, f"trial-order -> session map not unique ({len(matchings)} matchings)"
+    return matchings[0], cand
 
 
 def physiology_tables():
@@ -111,11 +165,24 @@ def physiology_tables():
     # these orders to the session numbers of behavior_1.csv, so they are kept separate.
     seqs = sorted({u[5] for u in raw_units})
     seq_id = {s: f"seq{k + 1:02d}" for k, s in enumerate(seqs)}
+    counts = {q: [0] * len(REGIONS) for q in seq_id.values()}
+    for _, _, code, _, _, lab in raw_units:
+        counts[seq_id[lab]][code - 1] += 1
+    # Link each trial order to its session with Fig-1-h (see session_map); the session number is
+    # the row of Fig-1-f-behavior.mat / participant_id.mat, i.e. behavior_1.csv 'session'.
+    seq_session, _ = session_map(counts)
     for uid, abbr, code, full, idx, lab in raw_units:
         units.append({"Subject": uid, "subject_type": "unit", "region": full, "region_abbr": abbr,
                       "source_region_idx": code, "source_unit_index": idx,
-                      "trial_sequence_id": seq_id[lab]})
+                      "trial_sequence_id": seq_id[lab], "session": seq_session[seq_id[lab]]})
     ph = pd.concat(phys, ignore_index=True)
+    # Session 1 had no odourless control (paper: blank in 26 of 27 recordings; source code
+    # comments), but the binned files label its slot-2 trials odorID 2 like every other session.
+    # Relabel them as the leather pen (Stimulus 17), which the blank replaced in the other sessions.
+    s1_units = {u[0] for u in raw_units if seq_session[seq_id[u[5]]] == 1}
+    fix = ph["Subject"].isin(s1_units) & ph["Stimulus"].eq(NEUTRAL)
+    assert fix.sum() == len(s1_units) * 8
+    ph.loc[fix, "Stimulus"] = LEATHER
     # 8 presentation cycles of 16 trials, each cycle containing every stimulus once (checked in qc.py).
     ph["presentation_cycle"] = (ph["trial"] - 1) // 16 + 1
     # Fig. 1e legend: rating (like/dislike) during the first four cycles, identification after.
@@ -129,12 +196,14 @@ def physiology_tables():
 
 def main():
     stimuli = stimuli_table()
-    behavior = behavior_table()
+    behavior, pid = behavior_table()
     units, physiology = physiology_tables()
+    # Participant of each unit via its session; same session order assumption as behavior_1.csv.
+    units["participant"] = [f"P{int(pid[s - 1]):02d}" for s in units["session"]]
     participants = pd.DataFrame({"Subject": sorted(behavior["Subject"].unique()), "subject_type": "participant"})
     subjects = pd.concat([participants, units], ignore_index=True)
-    subjects["source_region_idx"] = subjects["source_region_idx"].astype("Int64")
-    subjects["source_unit_index"] = subjects["source_unit_index"].astype("Int64")
+    for c in ["source_region_idx", "source_unit_index", "session"]:
+        subjects[c] = subjects[c].astype("Int64")
     subjects = subjects.set_index("Subject")
 
     stimuli.to_csv(HERE / "stimuli.csv", **CSV_KW)

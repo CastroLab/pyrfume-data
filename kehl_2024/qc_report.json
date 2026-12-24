@@ -2,9 +2,37 @@
  "archive": "kehl_2024",
  "checks": [
   {
-   "check": "n_stimuli (15 odours + 1 control)",
-   "expected": 16,
-   "observed": 16,
+   "check": "n_stimuli (15 odours + 1 control + leather in session 1)",
+   "expected": 17,
+   "observed": 17,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stimulus 17 is leather, not a control, source odorID 2",
+   "expected": [
+    17,
+    "leather",
+    false,
+    2
+   ],
+   "observed": [
+    17,
+    "leather",
+    false,
+    2
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "only stimulus 2 is the odourless control",
+   "expected": [
+    2
+   ],
+   "observed": [
+    2
+   ],
    "pass": true,
    "note": ""
   },
@@ -126,7 +154,7 @@
    "note": ""
   },
   {
-   "check": "every cycle of every unit holds stimuli 1..16 once",
+   "check": "every cycle of every unit holds the 16 stimuli once (session 1: leather 17 replaces blank 2)",
    "expected": true,
    "observed": true,
    "pass": true,
@@ -140,9 +168,148 @@
    "note": ""
   },
   {
+   "check": "each trial order maps to one session and vice versa",
+   "expected": [
+    27,
+    27,
+    1,
+    1
+   ],
+   "observed": [
+    27,
+    27,
+    1,
+    1
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "session 1 = seq08, 47 units (Hp 24, Am 14, PHC 6, EC 3)",
+   "expected": [
+    [
+     "seq08"
+    ],
+    47,
+    {
+     "Am": 14,
+     "EC": 3,
+     "Hp": 24,
+     "PHC": 6
+    }
+   ],
+   "observed": [
+    [
+     "seq08"
+    ],
+    47,
+    {
+     "Am": 14,
+     "EC": 3,
+     "Hp": 24,
+     "PHC": 6
+    }
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "stimulus 17 rows = 47 session-1 units x 8; no stimulus 2 rows in session 1; no 17 elsewhere",
+   "expected": [
+    376,
+    0,
+    0
+   ],
+   "observed": [
+    376,
+    0,
+    0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "Fig-1-h: NaN exactly where a session has no units; fraction x n_units integral",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "sessions with units per region (PC, Am, EC, Hp, PHC)",
+   "expected": [
+    17,
+    27,
+    22,
+    27,
+    26
+   ],
+   "observed": [
+    17,
+    27,
+    22,
+    27,
+    26
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "odour-modulated units per region excluding session 1 (paper Fig. 1i: 99,129,74,73,29)",
+   "expected": [
+    99,
+    129,
+    74,
+    73,
+    29
+   ],
+   "observed": [
+    99,
+    129,
+    74,
+    73,
+    29
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "odour-modulated units in session 1 (Am 1, Hp 1: the 406 - 404 units without a control)",
+   "expected": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "observed": [
+    0,
+    1,
+    0,
+    1,
+    0
+   ],
+   "pass": true,
+   "note": ""
+  },
+  {
    "check": "sessions per participant sum",
    "expected": 27,
    "observed": 27,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "unit participant == participant_id.mat[session]",
+   "expected": true,
+   "observed": true,
+   "pass": true,
+   "note": ""
+  },
+  {
+   "check": "participants with units",
+   "expected": 17,
+   "observed": 17,
    "pass": true,
    "note": ""
   },
@@ -161,9 +328,9 @@
    "note": ""
   },
   {
-   "check": "spot checks (16 random rows vs raw)",
-   "expected": 16,
-   "observed": 16,
+   "check": "spot checks (16 random rows + 1 relabelled session-1 row vs raw)",
+   "expected": 17,
+   "observed": 17,
    "pass": true,
    "note": ""
   }
@@ -424,8 +591,25 @@
     "odorID": 1
    },
    "pass": true
+  },
+  {
+   "table": "physiology_1",
+   "row": {
+    "Stimulus": 17,
+    "Subject": "Am_0001",
+    "trial": 15,
+    "presentation_cycle": 1,
+    "task_phase": "rating",
+    "spike_count_0_2s": 3,
+    "firing_rate_Hz": 1.5
+   },
+   "raw": {
+    "binned_value": 0.0015,
+    "odorID": 2
+   },
+   "pass": true
   }
  ],
- "n_pass": 22,
- "n_checks": 22
+ "n_pass": 33,
+ "n_checks": 33
 }
