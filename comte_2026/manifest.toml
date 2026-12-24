@@ -16,13 +16,12 @@ extra = "LINK-ONLY (STANDARDS 12.2): the SSR data live only in an unlicensed Git
 [raw]
 "SSR_SpicOR5_SpicOR75.xlsx" = { description = "SSR data workbook (4 sheets: Screen panel OR5, Dose response OR5, Screen panel OR75, Dose response OR75), GitHub chemosim-lab/Data_Phero_SpicOR5-75 at commit 703877c36ff53be264f5933c6e456f7e3c7ff808; unlicensed, not committed", url = "https://raw.githubusercontent.com/chemosim-lab/Data_Phero_SpicOR5-75/703877c36ff53be264f5933c6e456f7e3c7ff808/SSR_SpicOR5_SpicOR75.xlsx", sha256 = "bd4af5100d7c59a46ad8e15df97a91972d7ef03aaf020238c8f950932d5e36c2", size_bytes = 110330 }
 
-[processed]
-# Built locally by main.py (link-only; not committed):
-#   molecules.csv     CID, MolecularWeight, IsomericSMILES, IUPACName, name
-#   stimuli.csv       Stimulus, CID, name, compound_code, abbreviation (as in source), CAS (from Li et al. 2023 Table S2), dose_ug_on_cartridge, solvent
-#   subjects.csv      Subject, gene_symbol, species, expression_system, genotype
-#   physiology_1.csv  per-fly long form: Stimulus, Subject, experiment (screen|dose_response), fly (1-8), fly_id, recording_file, before_stim_raw, after_stim_raw, net_firing_rate_Hz
-#   physiology_2.csv  summary: Stimulus, Subject, experiment, n_flies, mean_net_firing_rate_Hz, sem_net_firing_rate_Hz (recomputed over 8 flies), source_mean_net_firing_rate_Hz, source_sem_net_firing_rate_Hz, source_n_reported, n_flies_differing_from_source_summary
+[outputs]
+"molecules.csv" = "28 molecules (PubChem, offline bulk resolver): CID, MolecularWeight, IsomericSMILES, IUPACName, name"
+"stimuli.csv" = "64 stimuli: Stimulus, CID, name, compound_code, abbreviation (as in source), CAS (cross-check from Li et al. 2023 Table S2), dose_ug_on_cartridge, solvent"
+"subjects.csv" = "2 receptors (SpicOR5, SpicOR75): Subject, gene_symbol, species, expression_system, genotype"
+"physiology_1.csv" = "per-fly SSR responses, 896 rows: Stimulus, Subject, experiment (screen|dose_response), fly (1-8), fly_id, recording_file, before_stim_raw, after_stim_raw (as given in the source), net_firing_rate_Hz (spikes/s)"
+"physiology_2.csv" = "summary, 112 rows: Stimulus, Subject, experiment, n_flies, mean_net_firing_rate_Hz, sem_net_firing_rate_Hz (recomputed over 8 flies), source_mean_net_firing_rate_Hz, source_sem_net_firing_rate_Hz, source_n_reported, n_flies_differing_from_source_summary"
 
 [code]
 "main.py" = "Link-only workflow: downloads the pinned xlsx (sha256-verified) and builds the standard tables locally"
