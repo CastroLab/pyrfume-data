@@ -35,7 +35,7 @@ Behavior table naming: behavior_1.csv holds categorical functional/perceptual ro
 "qc.py" = "QC checks -> qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 591
 n_molecules = 573
 n_rows = 839

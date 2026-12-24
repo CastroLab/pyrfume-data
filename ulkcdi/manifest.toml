@@ -42,7 +42,7 @@ CAVEATS for users. Single device, single day (fw_3_0_1), one office; classes are
 "qc.py" = "Independent re-parse of the raw files; checks counts, ranges, channel mapping and random spot checks; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 17
 n_molecules = 0
 n_rows = 162048

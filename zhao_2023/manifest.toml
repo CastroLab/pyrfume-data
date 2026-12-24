@@ -43,7 +43,7 @@ CAVEATS. Concentrations are below the sensors' minimum detection limits by desig
 "qc.py" = "QC against raw and UCI-stated counts; writes qc_report.json"
 
 [qc]
-validator_version = "1.1"
+validator_version = "1.2"
 n_stimuli = 18
 n_molecules = 6
 n_rows = 810900
