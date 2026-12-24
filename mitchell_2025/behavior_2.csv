@@ -1,0 +1,41 @@
+Stimulus,p_value_chi2,raw_p_value_chi2,p_value_adjusted_bh,p_value_adjusted_is_upper_bound,raw_p_value_adjusted
+Pine,0.0,0.0000,0.0001,True,<0.0001
+Cinnamon,0.0004,0.0004,0.0087,False,0.0087
+Soap,0.0055,0.0055,0.0735,False,0.0735
+Dill Pickle,0.0183,0.0183,0.1544,False,0.1544
+Grape Candy,0.0193,0.0193,0.1544,False,0.1544
+Chocolate,0.0324,0.0324,0.2161,False,0.2161
+Licorice/Anise,0.0487,0.0487,0.2663,False,0.2663
+Cedar,0.0533,0.0533,0.2663,False,0.2663
+Motor Oil,0.0676,0.0676,0.3003,False,0.3003
+Peach,0.1248,0.1248,0.4993,False,0.4993
+Rubber Tire,0.1893,0.1893,0.6365,False,0.6365
+Watermelon,0.1942,0.1942,0.6365,False,0.6365
+Menthol/Eucalyptus,0.2228,0.2228,0.6365,False,0.6365
+Peanut,0.2228,0.2228,0.6365,False,0.6365
+Cotton Candy,0.2515,0.2515,0.6556,False,0.6556
+Smoke,0.264,0.2640,0.6556,False,0.6556
+Baby Powder,0.3065,0.3065,0.6556,False,0.6556
+Onion,0.3524,0.3524,0.6556,False,0.6556
+Pizza,0.3547,0.3547,0.6556,False,0.6556
+Rose,0.355,0.3550,0.6556,False,0.6556
+Leather,0.3558,0.3558,0.6556,False,0.6556
+Sandalwood/Incense,0.3714,0.3714,0.6556,False,0.6556
+Pineapple,0.3867,0.3867,0.6556,False,0.6556
+Strawberry,0.4059,0.4059,0.6556,False,0.6556
+Wintergreen Gum,0.4098,0.4098,0.6556,False,0.6556
+Flower,0.4749,0.4749,0.7058,False,0.7058
+Raspberry,0.4764,0.4764,0.7058,False,0.7058
+Coconut,0.5069,0.5069,0.7241,False,0.7241
+Clove,0.5417,0.5417,0.7472,False,0.7472
+Lemon,0.5847,0.5847,0.7796,False,0.7796
+Apple,0.6549,0.6549,0.845,False,0.8450
+Bubble Gum,0.6832,0.6832,0.854,False,0.8540
+Grass,0.8358,0.8358,1.0,False,1.0000
+Natural Gas,0.9163,0.9163,1.0,False,1.0000
+Cherry,0.9174,0.9174,1.0,False,1.0000
+Gasoline,0.918,0.9180,1.0,False,1.0000
+Orange,1.0,1.0000,1.0,False,1.0000
+Garlic,1.0,1.0000,1.0,False,1.0000
+Banana,1.0,1.0000,1.0,False,1.0000
+Mint,1.0,1.0000,1.0,False,1.0000

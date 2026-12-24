@@ -1,0 +1,105 @@
+Subject,age_group,gender,usage_freq_1_5,usage_freq_label,n_evaluations,demographics_inconsistent,raw_gender,raw_usage_freq_label
+1,25-29,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+2,19-24,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+3,19-24,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+4,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+5,19-24,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+6,25-29,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+7,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+8,19-24,male,5,daily,10,False,남성,매일 사용함
+9,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+10,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+11,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+12,25-29,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+13,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+14,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+15,19-24,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+16,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+17,19-24,female,2,occasionally (1-2x/month),10,False,여성,가끔 (월 1-2회)
+18,19-24,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+19,19-24,female,1,rarely,10,False,여성,거의 사용하지 않음
+20,19-24,male,5,daily,10,False,남성,매일 사용함
+21,30+,male,1,rarely,10,False,남성,거의 사용하지 않음
+22,30+,male,1,rarely,10,False,남성,거의 사용하지 않음
+23,25-29,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+24,30+,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+25,25-29,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+26,25-29,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+27,25-29,male,5,daily,10,False,남성,매일 사용함
+28,30+,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+29,25-29,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+30,25-29,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+31,19-24,female,2,occasionally (1-2x/month),10,False,여성,가끔 (월 1-2회)
+32,25-29,female,4,often (almost daily),7,False,여성,자주 (거의 매일)
+33,25-29,female,2,occasionally (1-2x/month),7,False,여성,가끔 (월 1-2회)
+34,25-29,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+35,25-29,female,2,occasionally (1-2x/month),10,False,여성,가끔 (월 1-2회)
+36,25-29,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+37,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+38,25-29,male,2,occasionally (1-2x/month),9,False,남성,가끔 (월 1-2회)
+39,30+,male,3,sometimes (1-2x/week),10,True,남성,종종 (주 1-2회)
+40,25-29,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+41,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+42,25-29,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+43,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+44,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+45,30+,female,5,daily,10,False,여성,매일 사용함
+46,19-24,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+47,19-24,male,1,rarely,10,True,남성,거의 사용하지 않음
+48,19-24,female,2,occasionally (1-2x/month),10,False,여성,가끔 (월 1-2회)
+49,19-24,male,2,occasionally (1-2x/month),10,True,남성,가끔 (월 1-2회)
+50,19-24,female,1,rarely,10,False,여성,거의 사용하지 않음
+51,19-24,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+52,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+53,25-29,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+54,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+55,19-24,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+56,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+57,19-24,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+58,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+59,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+60,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+61,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+62,19-24,female,1,rarely,10,False,여성,거의 사용하지 않음
+63,25-29,male,3,sometimes (1-2x/week),10,False,남성,종종 (주 1-2회)
+64,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+65,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+66,25-29,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+67,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+68,19-24,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+69,25-29,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+70,19-24,female,3,sometimes (1-2x/week),10,False,여성,종종 (주 1-2회)
+71,25-29,female,5,daily,10,False,여성,매일 사용함
+72,25-29,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+73,19-24,female,5,daily,10,False,여성,매일 사용함
+74,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+75,19-24,female,4,often (almost daily),5,False,여성,자주 (거의 매일)
+76,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+77,19-24,female,1,rarely,10,False,여성,거의 사용하지 않음
+78,19-24,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+79,19-24,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+80,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+81,19-24,female,4,often (almost daily),9,False,여성,자주 (거의 매일)
+82,19-24,male,2,occasionally (1-2x/month),10,False,남성,가끔 (월 1-2회)
+83,19-24,male,2,occasionally (1-2x/month),6,False,남성,가끔 (월 1-2회)
+84,19-24,male,2,occasionally (1-2x/month),9,False,남성,가끔 (월 1-2회)
+85,19-24,female,4,often (almost daily),8,False,여성,자주 (거의 매일)
+86,19-24,female,4,often (almost daily),8,False,여성,자주 (거의 매일)
+87,19-24,female,5,daily,10,False,여성,매일 사용함
+88,25-29,male,5,daily,10,False,남성,매일 사용함
+89,19-24,female,4,often (almost daily),10,False,여성,자주 (거의 매일)
+90,25-29,male,1,rarely,10,False,남성,거의 사용하지 않음
+91,25-29,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+92,25-29,male,5,daily,10,False,남성,매일 사용함
+93,19-24,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+94,19-24,female,2,occasionally (1-2x/month),10,False,여성,가끔 (월 1-2회)
+95,19-24,male,1,rarely,10,False,남성,거의 사용하지 않음
+96,19-24,female,5,daily,10,False,여성,매일 사용함
+97,25-29,male,4,often (almost daily),10,False,남성,자주 (거의 매일)
+98,25-29,male,5,daily,10,False,남성,매일 사용함
+99,25-29,female,1,rarely,10,False,여성,거의 사용하지 않음
+100,30+,male,5,daily,10,False,남성,매일 사용함
+101,30+,male,5,daily,10,False,남성,매일 사용함
+102,30+,female,5,daily,10,False,여성,매일 사용함
+103,25-29,male,2,occasionally (1-2x/month),1,False,남성,가끔 (월 1-2회)
+104,25-29,female,5,daily,1,False,여성,매일 사용함

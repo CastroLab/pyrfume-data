@@ -1,0 +1,211 @@
+Stimulus,Odorant,CID,name,paper_name,CAS,concentration_log10_dilution,concentration_dilution,solvent
+O01,O01,6276,1-pentanol,1-pentanol,71-41-0,,,water
+O01_-8,O01,6276,1-pentanol,1-pentanol,71-41-0,-8,1e-08,water
+O01_-7,O01,6276,1-pentanol,1-pentanol,71-41-0,-7,1e-07,water
+O01_-6,O01,6276,1-pentanol,1-pentanol,71-41-0,-6,1e-06,water
+O01_-5,O01,6276,1-pentanol,1-pentanol,71-41-0,-5,1e-05,water
+O01_-4,O01,6276,1-pentanol,1-pentanol,71-41-0,-4,0.0001,water
+O02,O02,11428,3-pentanol,3-Pentanol,584-02-1,,,water
+O02_-8,O02,11428,3-pentanol,3-Pentanol,584-02-1,-8,1e-08,water
+O02_-7,O02,11428,3-pentanol,3-Pentanol,584-02-1,-7,1e-07,water
+O02_-6,O02,11428,3-pentanol,3-Pentanol,584-02-1,-6,1e-06,water
+O02_-5,O02,11428,3-pentanol,3-Pentanol,584-02-1,-5,1e-05,water
+O02_-4,O02,11428,3-pentanol,3-Pentanol,584-02-1,-4,0.0001,water
+O03,O03,20745,6-methyl-5-hepten-2-ol,6-methyl-5-hepten-2-ol,1569-60-4,,,water
+O03_-8,O03,20745,6-methyl-5-hepten-2-ol,6-methyl-5-hepten-2-ol,1569-60-4,-8,1e-08,water
+O03_-7,O03,20745,6-methyl-5-hepten-2-ol,6-methyl-5-hepten-2-ol,1569-60-4,-7,1e-07,water
+O03_-6,O03,20745,6-methyl-5-hepten-2-ol,6-methyl-5-hepten-2-ol,1569-60-4,-6,1e-06,water
+O03_-5,O03,20745,6-methyl-5-hepten-2-ol,6-methyl-5-hepten-2-ol,1569-60-4,-5,1e-05,water
+O03_-4,O03,20745,6-methyl-5-hepten-2-ol,6-methyl-5-hepten-2-ol,1569-60-4,-4,0.0001,water
+O04,O04,11527,3-octanol,3-octanol,589-98-0,,,water
+O04_-8,O04,11527,3-octanol,3-octanol,589-98-0,-8,1e-08,water
+O04_-7,O04,11527,3-octanol,3-octanol,589-98-0,-7,1e-07,water
+O04_-6,O04,11527,3-octanol,3-octanol,589-98-0,-6,1e-06,water
+O04_-5,O04,11527,3-octanol,3-octanol,589-98-0,-5,1e-05,water
+O04_-4,O04,11527,3-octanol,3-octanol,589-98-0,-4,0.0001,water
+O05,O05,5284503,trans-3-hexen-1-ol,Trans-3-Hexen-1-ol,928-97-2,,,water
+O05_-8,O05,5284503,trans-3-hexen-1-ol,Trans-3-Hexen-1-ol,928-97-2,-8,1e-08,water
+O05_-7,O05,5284503,trans-3-hexen-1-ol,Trans-3-Hexen-1-ol,928-97-2,-7,1e-07,water
+O05_-6,O05,5284503,trans-3-hexen-1-ol,Trans-3-Hexen-1-ol,928-97-2,-6,1e-06,water
+O05_-5,O05,5284503,trans-3-hexen-1-ol,Trans-3-Hexen-1-ol,928-97-2,-5,1e-05,water
+O05_-4,O05,5284503,trans-3-hexen-1-ol,Trans-3-Hexen-1-ol,928-97-2,-4,0.0001,water
+O06,O06,7520,methyl phenyl sulfide,Methyl phenyl sulfide (Thioanisole),100-68-5,,,water
+O06_-8,O06,7520,methyl phenyl sulfide,Methyl phenyl sulfide (Thioanisole),100-68-5,-8,1e-08,water
+O06_-7,O06,7520,methyl phenyl sulfide,Methyl phenyl sulfide (Thioanisole),100-68-5,-7,1e-07,water
+O06_-6,O06,7520,methyl phenyl sulfide,Methyl phenyl sulfide (Thioanisole),100-68-5,-6,1e-06,water
+O06_-5,O06,7520,methyl phenyl sulfide,Methyl phenyl sulfide (Thioanisole),100-68-5,-5,1e-05,water
+O06_-4,O06,7520,methyl phenyl sulfide,Methyl phenyl sulfide (Thioanisole),100-68-5,-4,0.0001,water
+O07,O07,7519,anisole,Anisole,100-66-3,,,water
+O07_-8,O07,7519,anisole,Anisole,100-66-3,-8,1e-08,water
+O07_-7,O07,7519,anisole,Anisole,100-66-3,-7,1e-07,water
+O07_-6,O07,7519,anisole,Anisole,100-66-3,-6,1e-06,water
+O07_-5,O07,7519,anisole,Anisole,100-66-3,-5,1e-05,water
+O07_-4,O07,7519,anisole,Anisole,100-66-3,-4,0.0001,water
+O08,O08,14286,2-acetylpyridine,2-acetylpyridine,1122-62-9,,,water
+O08_-8,O08,14286,2-acetylpyridine,2-acetylpyridine,1122-62-9,-8,1e-08,water
+O08_-7,O08,14286,2-acetylpyridine,2-acetylpyridine,1122-62-9,-7,1e-07,water
+O08_-6,O08,14286,2-acetylpyridine,2-acetylpyridine,1122-62-9,-6,1e-06,water
+O08_-5,O08,14286,2-acetylpyridine,2-acetylpyridine,1122-62-9,-5,1e-05,water
+O08_-4,O08,14286,2-acetylpyridine,2-acetylpyridine,1122-62-9,-4,0.0001,water
+O09,O09,31252,"2,5-dimethylpyrazine","2,5-dimethylpyrazine",123-32-0,,,water
+O09_-8,O09,31252,"2,5-dimethylpyrazine","2,5-dimethylpyrazine",123-32-0,-8,1e-08,water
+O09_-7,O09,31252,"2,5-dimethylpyrazine","2,5-dimethylpyrazine",123-32-0,-7,1e-07,water
+O09_-6,O09,31252,"2,5-dimethylpyrazine","2,5-dimethylpyrazine",123-32-0,-6,1e-06,water
+O09_-5,O09,31252,"2,5-dimethylpyrazine","2,5-dimethylpyrazine",123-32-0,-5,1e-05,water
+O09_-4,O09,31252,"2,5-dimethylpyrazine","2,5-dimethylpyrazine",123-32-0,-4,0.0001,water
+O10,O10,12348,pentyl acetate,Pentyl acetate,628-63-7,,,water
+O10_-8,O10,12348,pentyl acetate,Pentyl acetate,628-63-7,-8,1e-08,water
+O10_-7,O10,12348,pentyl acetate,Pentyl acetate,628-63-7,-7,1e-07,water
+O10_-6,O10,12348,pentyl acetate,Pentyl acetate,628-63-7,-6,1e-06,water
+O10_-5,O10,12348,pentyl acetate,Pentyl acetate,628-63-7,-5,1e-05,water
+O10_-4,O10,12348,pentyl acetate,Pentyl acetate,628-63-7,-4,0.0001,water
+O11,O11,1549026,geranyl acetate,Geranyl acetate,105-87-3,,,water
+O11_-8,O11,1549026,geranyl acetate,Geranyl acetate,105-87-3,-8,1e-08,water
+O11_-7,O11,1549026,geranyl acetate,Geranyl acetate,105-87-3,-7,1e-07,water
+O11_-6,O11,1549026,geranyl acetate,Geranyl acetate,105-87-3,-6,1e-06,water
+O11_-5,O11,1549026,geranyl acetate,Geranyl acetate,105-87-3,-5,1e-05,water
+O11_-4,O11,1549026,geranyl acetate,Geranyl acetate,105-87-3,-4,0.0001,water
+O12,O12,61155,2-methoxyphenyl acetate,2-Methoxyphenyl acetate,613-70-7,,,water
+O12_-8,O12,61155,2-methoxyphenyl acetate,2-Methoxyphenyl acetate,613-70-7,-8,1e-08,water
+O12_-7,O12,61155,2-methoxyphenyl acetate,2-Methoxyphenyl acetate,613-70-7,-7,1e-07,water
+O12_-6,O12,61155,2-methoxyphenyl acetate,2-Methoxyphenyl acetate,613-70-7,-6,1e-06,water
+O12_-5,O12,61155,2-methoxyphenyl acetate,2-Methoxyphenyl acetate,613-70-7,-5,1e-05,water
+O12_-4,O12,61155,2-methoxyphenyl acetate,2-Methoxyphenyl acetate,613-70-7,-4,0.0001,water
+O13,O13,5283339,"trans,trans-2,4-nonadienal","Trans, trans-2,4-Nonadienal",5910-87-2,,,water
+O13_-8,O13,5283339,"trans,trans-2,4-nonadienal","Trans, trans-2,4-Nonadienal",5910-87-2,-8,1e-08,water
+O13_-7,O13,5283339,"trans,trans-2,4-nonadienal","Trans, trans-2,4-Nonadienal",5910-87-2,-7,1e-07,water
+O13_-6,O13,5283339,"trans,trans-2,4-nonadienal","Trans, trans-2,4-Nonadienal",5910-87-2,-6,1e-06,water
+O13_-5,O13,5283339,"trans,trans-2,4-nonadienal","Trans, trans-2,4-Nonadienal",5910-87-2,-5,1e-05,water
+O13_-4,O13,5283339,"trans,trans-2,4-nonadienal","Trans, trans-2,4-Nonadienal",5910-87-2,-4,0.0001,water
+O14,O14,15654,4-methyl-5-vinylthiazole,4-Methyl-5-vinylthiazole,1759-28-0,,,water
+O14_-8,O14,15654,4-methyl-5-vinylthiazole,4-Methyl-5-vinylthiazole,1759-28-0,-8,1e-08,water
+O14_-7,O14,15654,4-methyl-5-vinylthiazole,4-Methyl-5-vinylthiazole,1759-28-0,-7,1e-07,water
+O14_-6,O14,15654,4-methyl-5-vinylthiazole,4-Methyl-5-vinylthiazole,1759-28-0,-6,1e-06,water
+O14_-5,O14,15654,4-methyl-5-vinylthiazole,4-Methyl-5-vinylthiazole,1759-28-0,-5,1e-05,water
+O14_-4,O14,15654,4-methyl-5-vinylthiazole,4-Methyl-5-vinylthiazole,1759-28-0,-4,0.0001,water
+O15,O15,62510,"4,5-dimethylthiazole","4,5-Dimethylthiazole",3581-91-7,,,water
+O15_-8,O15,62510,"4,5-dimethylthiazole","4,5-Dimethylthiazole",3581-91-7,-8,1e-08,water
+O15_-7,O15,62510,"4,5-dimethylthiazole","4,5-Dimethylthiazole",3581-91-7,-7,1e-07,water
+O15_-6,O15,62510,"4,5-dimethylthiazole","4,5-Dimethylthiazole",3581-91-7,-6,1e-06,water
+O15_-5,O15,62510,"4,5-dimethylthiazole","4,5-Dimethylthiazole",3581-91-7,-5,1e-05,water
+O15_-4,O15,62510,"4,5-dimethylthiazole","4,5-Dimethylthiazole",3581-91-7,-4,0.0001,water
+O16,O16,5365811,4-hexen-3-one,4-Hexen-3-one,2497-21-4,,,water
+O16_-8,O16,5365811,4-hexen-3-one,4-Hexen-3-one,2497-21-4,-8,1e-08,water
+O16_-7,O16,5365811,4-hexen-3-one,4-Hexen-3-one,2497-21-4,-7,1e-07,water
+O16_-6,O16,5365811,4-hexen-3-one,4-Hexen-3-one,2497-21-4,-6,1e-06,water
+O16_-5,O16,5365811,4-hexen-3-one,4-Hexen-3-one,2497-21-4,-5,1e-05,water
+O16_-4,O16,5365811,4-hexen-3-one,4-Hexen-3-one,2497-21-4,-4,0.0001,water
+O17,O17,13187,2-nonanone,2-Nonanone,821-55-6,,,water
+O17_-8,O17,13187,2-nonanone,2-Nonanone,821-55-6,-8,1e-08,water
+O17_-7,O17,13187,2-nonanone,2-Nonanone,821-55-6,-7,1e-07,water
+O17_-6,O17,13187,2-nonanone,2-Nonanone,821-55-6,-6,1e-06,water
+O17_-5,O17,13187,2-nonanone,2-Nonanone,821-55-6,-5,1e-05,water
+O17_-4,O17,13187,2-nonanone,2-Nonanone,821-55-6,-4,0.0001,water
+O18,O18,7765,acetal,Acetal,105-57-7,,,water
+O18_-8,O18,7765,acetal,Acetal,105-57-7,-8,1e-08,water
+O18_-7,O18,7765,acetal,Acetal,105-57-7,-7,1e-07,water
+O18_-6,O18,7765,acetal,Acetal,105-57-7,-6,1e-06,water
+O18_-5,O18,7765,acetal,Acetal,105-57-7,-5,1e-05,water
+O18_-4,O18,7765,acetal,Acetal,105-57-7,-4,0.0001,water
+O19,O19,6054,2-phenyl ethanol,2-phenylethanol,60-12-8,,,water
+O19_-8,O19,6054,2-phenyl ethanol,2-phenylethanol,60-12-8,-8,1e-08,water
+O19_-7,O19,6054,2-phenyl ethanol,2-phenylethanol,60-12-8,-7,1e-07,water
+O19_-6,O19,6054,2-phenyl ethanol,2-phenylethanol,60-12-8,-6,1e-06,water
+O19_-5,O19,6054,2-phenyl ethanol,2-phenylethanol,60-12-8,-5,1e-05,water
+O19_-4,O19,6054,2-phenyl ethanol,2-phenylethanol,60-12-8,-4,0.0001,water
+O20,O20,31272,butyl acetate,Butyl acetate,123-86-4,,,water
+O20_-8,O20,31272,butyl acetate,Butyl acetate,123-86-4,-8,1e-08,water
+O20_-7,O20,31272,butyl acetate,Butyl acetate,123-86-4,-7,1e-07,water
+O20_-6,O20,31272,butyl acetate,Butyl acetate,123-86-4,-6,1e-06,water
+O20_-5,O20,31272,butyl acetate,Butyl acetate,123-86-4,-5,1e-05,water
+O20_-4,O20,31272,butyl acetate,Butyl acetate,123-86-4,-4,0.0001,water
+O21,O21,8857,ethyl acetate,Ethyl acetate,141-78-6,,,water
+O21_-8,O21,8857,ethyl acetate,Ethyl acetate,141-78-6,-8,1e-08,water
+O21_-7,O21,8857,ethyl acetate,Ethyl acetate,141-78-6,-7,1e-07,water
+O21_-6,O21,8857,ethyl acetate,Ethyl acetate,141-78-6,-6,1e-06,water
+O21_-5,O21,8857,ethyl acetate,Ethyl acetate,141-78-6,-5,1e-05,water
+O21_-4,O21,8857,ethyl acetate,Ethyl acetate,141-78-6,-4,0.0001,water
+O22,O22,240,benzaldehyde,Benzaldehyde,100-52-7,,,water
+O22_-8,O22,240,benzaldehyde,Benzaldehyde,100-52-7,-8,1e-08,water
+O22_-7,O22,240,benzaldehyde,Benzaldehyde,100-52-7,-7,1e-07,water
+O22_-6,O22,240,benzaldehyde,Benzaldehyde,100-52-7,-6,1e-06,water
+O22_-5,O22,240,benzaldehyde,Benzaldehyde,100-52-7,-5,1e-05,water
+O22_-4,O22,240,benzaldehyde,Benzaldehyde,100-52-7,-4,0.0001,water
+O23,O23,8051,2-heptanone,2-heptanone,110-43-0,,,water
+O23_-11,O23,8051,2-heptanone,2-heptanone,110-43-0,-11,1e-11,water
+O23_-10,O23,8051,2-heptanone,2-heptanone,110-43-0,-10,1e-10,water
+O23_-9,O23,8051,2-heptanone,2-heptanone,110-43-0,-9,1e-09,water
+O23_-8,O23,8051,2-heptanone,2-heptanone,110-43-0,-8,1e-08,water
+O23_-7,O23,8051,2-heptanone,2-heptanone,110-43-0,-7,1e-07,water
+O23_-6,O23,8051,2-heptanone,2-heptanone,110-43-0,-6,1e-06,water
+O23_-5,O23,8051,2-heptanone,2-heptanone,110-43-0,-5,1e-05,water
+O23_-4,O23,8051,2-heptanone,2-heptanone,110-43-0,-4,0.0001,water
+O24,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,,,water
+O24_-11,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-11,1e-11,water
+O24_-10,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-10,1e-10,water
+O24_-9,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-9,1e-09,water
+O24_-8,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-8,1e-08,water
+O24_-7,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-7,1e-07,water
+O24_-6,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-6,1e-06,water
+O24_-5,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-5,1e-05,water
+O24_-4,O24,4133,methyl salicylate,Methyl salicylate,119-36-8,-4,0.0001,water
+O25,O25,7762,ethyl butyrate,Ethyl butyrate,105-54-4,,,water
+O25_-8,O25,7762,ethyl butyrate,Ethyl butyrate,105-54-4,-8,1e-08,water
+O25_-7,O25,7762,ethyl butyrate,Ethyl butyrate,105-54-4,-7,1e-07,water
+O25_-6,O25,7762,ethyl butyrate,Ethyl butyrate,105-54-4,-6,1e-06,water
+O25_-5,O25,7762,ethyl butyrate,Ethyl butyrate,105-54-4,-5,1e-05,water
+O25_-4,O25,7762,ethyl butyrate,Ethyl butyrate,105-54-4,-4,0.0001,water
+O26,O26,31276,isoamyl acetate,Isoamyl acetate,123-92-2,,,water
+O26_-8,O26,31276,isoamyl acetate,Isoamyl acetate,123-92-2,-8,1e-08,water
+O26_-7,O26,31276,isoamyl acetate,Isoamyl acetate,123-92-2,-7,1e-07,water
+O26_-6,O26,31276,isoamyl acetate,Isoamyl acetate,123-92-2,-6,1e-06,water
+O26_-5,O26,31276,isoamyl acetate,Isoamyl acetate,123-92-2,-5,1e-05,water
+O26_-4,O26,31276,isoamyl acetate,Isoamyl acetate,123-92-2,-4,0.0001,water
+O27,O27,11524,4-methylcyclohexanol,4-methylcyclohexanol,5899-91-3,,,water
+O27_-8,O27,11524,4-methylcyclohexanol,4-methylcyclohexanol,5899-91-3,-8,1e-08,water
+O27_-7,O27,11524,4-methylcyclohexanol,4-methylcyclohexanol,5899-91-3,-7,1e-07,water
+O27_-6,O27,11524,4-methylcyclohexanol,4-methylcyclohexanol,5899-91-3,-6,1e-06,water
+O27_-5,O27,11524,4-methylcyclohexanol,4-methylcyclohexanol,5899-91-3,-5,1e-05,water
+O27_-4,O27,11524,4-methylcyclohexanol,4-methylcyclohexanol,5899-91-3,-4,0.0001,water
+O28,O28,8908,hexyl acetate,Hexyl acetate,142-92-7,,,water
+O28_-8,O28,8908,hexyl acetate,Hexyl acetate,142-92-7,-8,1e-08,water
+O28_-7,O28,8908,hexyl acetate,Hexyl acetate,142-92-7,-7,1e-07,water
+O28_-6,O28,8908,hexyl acetate,Hexyl acetate,142-92-7,-6,1e-06,water
+O28_-5,O28,8908,hexyl acetate,Hexyl acetate,142-92-7,-5,1e-05,water
+O28_-4,O28,8908,hexyl acetate,Hexyl acetate,142-92-7,-4,0.0001,water
+O29,O29,6549,linalool,Linalool,78-70-6,,,water
+O29_-8,O29,6549,linalool,Linalool,78-70-6,-8,1e-08,water
+O29_-7,O29,6549,linalool,Linalool,78-70-6,-7,1e-07,water
+O29_-6,O29,6549,linalool,Linalool,78-70-6,-6,1e-06,water
+O29_-5,O29,6549,linalool,Linalool,78-70-6,-5,1e-05,water
+O29_-4,O29,6549,linalool,Linalool,78-70-6,-4,0.0001,water
+O30,O30,8785,benzyl acetate,Benzyl acetate,140-11-4,,,water
+O30_-8,O30,8785,benzyl acetate,Benzyl acetate,140-11-4,-8,1e-08,water
+O30_-7,O30,8785,benzyl acetate,Benzyl acetate,140-11-4,-7,1e-07,water
+O30_-6,O30,8785,benzyl acetate,Benzyl acetate,140-11-4,-6,1e-06,water
+O30_-5,O30,8785,benzyl acetate,Benzyl acetate,140-11-4,-5,1e-05,water
+O30_-4,O30,8785,benzyl acetate,Benzyl acetate,140-11-4,-4,0.0001,water
+O31,O31,61302,4-phenyl-2-butanol,4-phenyl-2-butanol,2344-70-9,,,water
+O31_-8,O31,61302,4-phenyl-2-butanol,4-phenyl-2-butanol,2344-70-9,-8,1e-08,water
+O31_-7,O31,61302,4-phenyl-2-butanol,4-phenyl-2-butanol,2344-70-9,-7,1e-07,water
+O31_-6,O31,61302,4-phenyl-2-butanol,4-phenyl-2-butanol,2344-70-9,-6,1e-06,water
+O31_-5,O31,61302,4-phenyl-2-butanol,4-phenyl-2-butanol,2344-70-9,-5,1e-05,water
+O31_-4,O31,61302,4-phenyl-2-butanol,4-phenyl-2-butanol,2344-70-9,-4,0.0001,water
+O32,O32,1201529,myrtenal,(1R)-(-)-myrtenal,18484-69-6,,,water
+O32_-8,O32,1201529,myrtenal,(1R)-(-)-myrtenal,18484-69-6,-8,1e-08,water
+O32_-7,O32,1201529,myrtenal,(1R)-(-)-myrtenal,18484-69-6,-7,1e-07,water
+O32_-6,O32,1201529,myrtenal,(1R)-(-)-myrtenal,18484-69-6,-6,1e-06,water
+O32_-5,O32,1201529,myrtenal,(1R)-(-)-myrtenal,18484-69-6,-5,1e-05,water
+O32_-4,O32,1201529,myrtenal,(1R)-(-)-myrtenal,18484-69-6,-4,0.0001,water
+O33,O33,1254,menthol,Menthol,89-78-1,,,water
+O33_-8,O33,1254,menthol,Menthol,89-78-1,-8,1e-08,water
+O33_-7,O33,1254,menthol,Menthol,89-78-1,-7,1e-07,water
+O33_-6,O33,1254,menthol,Menthol,89-78-1,-6,1e-06,water
+O33_-5,O33,1254,menthol,Menthol,89-78-1,-5,1e-05,water
+O33_-4,O33,1254,menthol,Menthol,89-78-1,-4,0.0001,water
+O34,O34,8141,nonane,Nonane,111-84-2,,,water
+O34_-8,O34,8141,nonane,Nonane,111-84-2,-8,1e-08,water
+O34_-7,O34,8141,nonane,Nonane,111-84-2,-7,1e-07,water
+O34_-6,O34,8141,nonane,Nonane,111-84-2,-6,1e-06,water
+O34_-5,O34,8141,nonane,Nonane,111-84-2,-5,1e-05,water
+O34_-4,O34,8141,nonane,Nonane,111-84-2,-4,0.0001,water

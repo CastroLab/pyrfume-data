@@ -1,0 +1,444 @@
+{
+ "archive": "seyedolmohadesin_2026",
+ "date": "2026-12-23",
+ "validator": "0 errors, 0 warnings",
+ "license": {
+  "license": "CC-BY-4.0",
+  "evidence": "https://api.dandiarchive.org/api/dandisets/000981/versions/0.260910.1747/ -> \"license\": [\"spdx:CC-BY-4.0\"]; also https://raw.githubusercontent.com/dandisets/000981/draft/dandiset.yaml (license: spdx:CC-BY-4.0). Analysis code repo: MIT."
+ },
+ "determinism": {
+  "main_py": "two clean runs -> identical sha256 for all 5 processed files",
+  "extract_nwb_py": "two independent streaming runs -> identical sha256 for nwb_sessions.csv and nwb_window_means.csv.gz"
+ },
+ "counts": {
+  "paper": {
+   "animals": "22 hermaphrodites + 25 males = 47",
+   "neurons": "196 sex-shared + 6 male-specific",
+   "stimuli": "8 cues + buffer Control + fluorescein = 10",
+   "presentations_per_animal": 30
+  },
+  "dandi": {
+   "nwb_files": 47,
+   "total_bytes": 82267067651,
+   "animals": 47
+  },
+  "archive": {
+   "animals": 45,
+   "hermaphrodites": 21,
+   "males": 24,
+   "subjects_neuron_x_animal": 7976,
+   "distinct_neuron_labels": 195,
+   "neuron_classes": 93,
+   "stimuli": 10,
+   "molecules": 6,
+   "unresolved_stimuli": 2,
+   "physiology_1_rows": 239280,
+   "physiology_2_rows": 79760
+  },
+  "reconciliation": "2 animals excluded (20220403_h3, 20220403_m3: duplicated ActivityTraces upload). Released NWB files contain 195 distinct neuron labels vs 202 stated in the paper text; the files are taken as released. physiology_1 rows = subjects x 30 presentations exactly; physiology_2 = subjects x 10 stimuli exactly."
+ },
+ "exclusion_evidence": {
+  "finding": "sub-20220403-h3 and sub-20220403-m3 NWB files have byte-identical processing/CalciumActivity/ActivityTraces (382 x 4979; every neuron label appears twice: rows 0-186 without male-specific neurons, rows 187-381 including CEMDL/CEMDR/CEMVL/CEMVR/MCML/MCMR). Their StimulusInfo sequences differ. No other cross-file identical rows among the 47 files.",
+  "informal_check": "Using ASH (polymodal nociceptor) onset responses, rows 0-186 look stimulus-locked with the h3 sequence (CuSO4 0.95 vs Control -0.16) and rows 187-381 with the m3 sequence (CuSO4 2.07 vs Control -0.07). Not used to re-assign rows; reported for an upstream fix.",
+  "action": "both sessions excluded in main.py (generic duplicate-activity-hash rule, asserted to be exactly these two)"
+ },
+ "cid_checks": [
+  {
+   "stimulus": "1uM ascr#3",
+   "cid": 16066476,
+   "pubchem_name": "ascaroside c9",
+   "check": "ascr#3 = asc-deltaC9: (E,8R)-8-(ascarylosyloxy)non-2-enoic acid; matches SMILES/IUPAC"
+  },
+  {
+   "stimulus": "e-2 IAA / e-6 IAA",
+   "cid": 31260,
+   "pubchem_name": "isoamyl alcohol",
+   "check": "3-methylbutan-1-ol CC(C)CCO"
+  },
+  {
+   "stimulus": "100mM NaCl / 450mM NaCl",
+   "cid": 5234,
+   "pubchem_name": "sodium chloride",
+   "check": "[Na+].[Cl-]"
+  },
+  {
+   "stimulus": "800mM Sorbitol",
+   "cid": 5780,
+   "pubchem_name": "d-sorbitol",
+   "check": "D-glucitol; only PubChem synonym match for 'sorbitol'; stereo not stated in paper"
+  },
+  {
+   "stimulus": "10mM CuSO4",
+   "cid": 24462,
+   "pubchem_name": "copper sulfate",
+   "check": "anhydrous Cu(2+) sulfate; hydrate not stated in paper"
+  },
+  {
+   "stimulus": "Fluorescein",
+   "cid": 16850,
+   "pubchem_name": "fluorescein",
+   "check": "neutral fluorescein; salt form not stated"
+  }
+ ],
+ "unresolved_stimuli": {
+  "OP50": "E. coli OP50 food suspension (no single molecule)",
+  "Control": "CTX buffer-to-buffer switch control (buffer of several salts; no single molecule)"
+ },
+ "spot_checks": {
+  "intermediate_vs_independent_fetch": {
+   "rows": 262200,
+   "max_abs_diff_F_during": 2.842170943040401e-14
+  },
+  "physiology_1_vs_authors_code": [
+   {
+    "Stimulus": "OP50",
+    "Subject": "20220427_h5_CEPDL",
+    "cycle": 2,
+    "archive": {
+     "before": -0.0117305551137267,
+     "during": -0.0419118816605694,
+     "after": -0.0736440273580405,
+     "off": -0.0251088048208903
+    },
+    "authors_code": {
+     "before": -0.01173055511372686,
+     "during": -0.04191188166056956,
+     "after": -0.07364402735804051,
+     "off": -0.025108804820890417
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "Fluorescein",
+    "Subject": "20220327_h2_RMFR",
+    "cycle": 1,
+    "archive": {
+     "before": 0.0603679165491963,
+     "during": 0.1354665914857626,
+     "after": 0.0230828869467152,
+     "off": -0.1441332547169812
+    },
+    "authors_code": {
+     "before": 0.060367916549196335,
+     "during": 0.1354665914857624,
+     "after": 0.023082886946715373,
+     "off": -0.14413325471698119
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "Control",
+    "Subject": "20220428_m6_RMGR",
+    "cycle": 3,
+    "archive": {
+     "before": -0.0068493150684936,
+     "during": 0.1244292237442923,
+     "after": -0.045662100456621,
+     "off": -0.1504065040650406
+    },
+    "authors_code": {
+     "before": -0.0068493150684931,
+     "during": 0.12442922374429229,
+     "after": -0.04566210045662097,
+     "off": -0.15040650406504077
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "OP50",
+    "Subject": "20220427_h3_SIADR",
+    "cycle": 2,
+    "archive": {
+     "before": 0.0084557804269476,
+     "during": 0.0376004990296643,
+     "after": 0.1200790130302191,
+     "off": 0.0228164556962029
+    },
+    "authors_code": {
+     "before": 0.008455780426947548,
+     "during": 0.037600499029664475,
+     "after": 0.12007901303021895,
+     "off": 0.02281645569620271
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "100mM NaCl",
+    "Subject": "20220701_m1_RMEL",
+    "cycle": 1,
+    "archive": {
+     "before": 0.0151515151515151,
+     "during": -0.0458888245512447,
+     "after": -0.10543331403204,
+     "off": -0.0275388166177087
+    },
+    "authors_code": {
+     "before": 0.015151515151515147,
+     "during": -0.04588882455124494,
+     "after": -0.10543331403204015,
+     "off": -0.02753881661770876
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "Fluorescein",
+    "Subject": "20220329_m7_ASHR",
+    "cycle": 2,
+    "archive": {
+     "before": -0.0343693962940824,
+     "during": 0.190824865511058,
+     "after": 0.167214584578601,
+     "off": -0.1231477323753932
+    },
+    "authors_code": {
+     "before": -0.0343693962940825,
+     "during": 0.19082486551105796,
+     "after": 0.16721458457860128,
+     "off": -0.12314773237539303
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "e-2 IAA",
+    "Subject": "20220327_h2_RIBL",
+    "cycle": 2,
+    "archive": {
+     "before": 0.0376644736842106,
+     "during": -0.0726973684210524,
+     "after": -0.1318530701754384,
+     "off": -0.0083291583166331
+    },
+    "authors_code": {
+     "before": 0.03766447368421062,
+     "during": -0.07269736842105254,
+     "after": -0.1318530701754385,
+     "off": -0.00832915831663326
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "e-2 IAA",
+    "Subject": "20220630_h4_URXR",
+    "cycle": 1,
+    "archive": {
+     "before": -0.069062915374391,
+     "during": -0.0157288435976962,
+     "after": -0.0243132476739034,
+     "off": -0.0169084821428573
+    },
+    "authors_code": {
+     "before": -0.06906291537439084,
+     "during": -0.015728843597696097,
+     "after": -0.02431324767390345,
+     "off": -0.016908482142857423
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "10mM CuSO4",
+    "Subject": "20220329_m8_RIFR",
+    "cycle": 3,
+    "archive": {
+     "before": 0.0310026385224273,
+     "during": -0.0120382585751979,
+     "after": 0.0334762532981531,
+     "off": 0.0827574291637871
+    },
+    "authors_code": {
+     "before": 0.031002638522427427,
+     "during": -0.012038258575197903,
+     "after": 0.03347625329815304,
+     "off": 0.08275742916378712
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "10mM CuSO4",
+    "Subject": "20220329_m7_SIADR",
+    "cycle": 3,
+    "archive": {
+     "before": -0.0395550972304068,
+     "during": -0.025633470830878,
+     "after": -0.0713759575721862,
+     "off": -0.0472339782345828
+    },
+    "authors_code": {
+     "before": -0.039555097230406504,
+     "during": -0.025633470830877924,
+     "after": -0.07137595757218612,
+     "off": -0.04723397823458279
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "10mM CuSO4",
+    "Subject": "20220427_h4_AVEL",
+    "cycle": 1,
+    "archive": {
+     "before": -0.1660629386461399,
+     "during": 4.321739868689156,
+     "after": 5.203333710663347,
+     "off": -0.06361174239188
+    },
+    "authors_code": {
+     "before": -0.16606293864613988,
+     "during": 4.321739868689155,
+     "after": 5.203333710663346,
+     "off": -0.06361174239188017
+    },
+    "match": true
+   },
+   {
+    "Stimulus": "10mM CuSO4",
+    "Subject": "20220701_m5_URAVL",
+    "cycle": 1,
+    "archive": {
+     "before": 0.014831573655103,
+     "during": 0.0189793866264453,
+     "after": 0.0046086810792693,
+     "off": -0.0096646291095322
+    },
+    "authors_code": {
+     "before": 0.014831573655102981,
+     "during": 0.01897938662644536,
+     "after": 0.004608681079269222,
+     "off": -0.009664629109532311
+    },
+    "match": true
+   }
+  ],
+  "physiology_2_recomputed": [
+   {
+    "Stimulus": "e-6 IAA",
+    "Subject": "20220329_m6_SIBDL",
+    "archive": -0.0260781534313565,
+    "recomputed": -0.026078153431356565,
+    "n": 3,
+    "match": true
+   },
+   {
+    "Stimulus": "800mM Sorbitol",
+    "Subject": "20220428_m4_ASKL",
+    "archive": -0.4208931527427753,
+    "recomputed": -0.42089315274277533,
+    "n": 3,
+    "match": true
+   },
+   {
+    "Stimulus": "e-2 IAA",
+    "Subject": "20220428_m1_DD1",
+    "archive": 0.1026208008249621,
+    "recomputed": 0.10262080082496211,
+    "n": 3,
+    "match": true
+   },
+   {
+    "Stimulus": "100mM NaCl",
+    "Subject": "20220428_m2_ASKL",
+    "archive": -0.0243076558265369,
+    "recomputed": -0.024307655826537003,
+    "n": 3,
+    "match": true
+   },
+   {
+    "Stimulus": "Control",
+    "Subject": "20220630_h3_FLPL",
+    "archive": 0.534615318828681,
+    "recomputed": 0.534615318828681,
+    "n": 3,
+    "match": true
+   },
+   {
+    "Stimulus": "100mM NaCl",
+    "Subject": "20220701_m1_RIH",
+    "archive": 0.0198189721174375,
+    "recomputed": 0.019818972117437567,
+    "n": 3,
+    "match": true
+   }
+  ],
+  "subjects_vs_nwb": [
+   {
+    "Subject": "20220630_h6_AIZL",
+    "neuron_matches_nwb_row": true,
+    "group_matches": true,
+    "sex_desc": "Adult hermaphrodite. []",
+    "sex": "hermaphrodite"
+   },
+   {
+    "Subject": "20220427_h5_AFDR",
+    "neuron_matches_nwb_row": true,
+    "group_matches": true,
+    "sex_desc": "Adult hermaphrodite. []",
+    "sex": "hermaphrodite"
+   },
+   {
+    "Subject": "20220428_m5_ADLL",
+    "neuron_matches_nwb_row": true,
+    "group_matches": true,
+    "sex_desc": "Adult male. []",
+    "sex": "male"
+   },
+   {
+    "Subject": "20220327_h4_RMDDR",
+    "neuron_matches_nwb_row": true,
+    "group_matches": true,
+    "sex_desc": "Adult hermaphrodite. []",
+    "sex": "hermaphrodite"
+   },
+   {
+    "Subject": "20220329_m6_IL1DR",
+    "neuron_matches_nwb_row": true,
+    "group_matches": true,
+    "sex_desc": "Adult male. []",
+    "sex": "male"
+   },
+   {
+    "Subject": "20221006_h1_IL1DR",
+    "neuron_matches_nwb_row": true,
+    "group_matches": true,
+    "sex_desc": "Adult hermaphrodite. []",
+    "sex": "hermaphrodite"
+   }
+  ]
+ },
+ "value_ranges_physiology_1": {
+  "F0_onset_au": {
+   "min": 0.0,
+   "median": 3.3000000000000007,
+   "max": 178.42000000000002,
+   "blank": 736
+  },
+  "dF_F0_before_mean_neg15_0s": {
+   "min": -0.75,
+   "median": 0.00601546027736495,
+   "max": 49.56382978723404,
+   "blank": 1058
+  },
+  "dF_F0_during_mean_0_15s": {
+   "min": -1.0,
+   "median": -0.00136547792068705,
+   "max": 71.99056603773585,
+   "blank": 1062
+  },
+  "dF_F0_after_mean_15_30s": {
+   "min": -1.0,
+   "median": -0.010963706055115749,
+   "max": 149.45370370370372,
+   "blank": 1644
+  },
+  "F0_offset_au": {
+   "min": 0.0,
+   "median": 3.354,
+   "max": 161.1,
+   "blank": 1327
+  },
+  "dF_F0_offset_mean_15_30s": {
+   "min": -1.0,
+   "median": -0.0106901725431358,
+   "max": 133.22058823529412,
+   "blank": 1625
+  }
+ },
+ "value_range_notes": "dF/F0 is dimensionless (fraction, not %). Minimum -1 occurs when the window mean F is 0 (traces are background-floored at 0). Large positive values (max ~150) arise when F0 is near 0 for dim neurons; F0_onset_au / F0_offset_au are provided for filtering. Medians ~0 as expected. Biological sanity: median class responses (physiology_2) ASH to CuSO4 1.45, sorbitol 0.76, 450 mM NaCl 0.59, 1e-2 IAA 0.59 and ~0 to Control; AWA to OP50 1.52 and 1e-2 IAA 0.92; BAG to OP50/1e-2 IAA ~4.2; ASER offset response positive to NaCl removal - consistent with the paper and literature."
+}

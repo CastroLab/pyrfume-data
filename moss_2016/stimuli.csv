@@ -1,0 +1,201 @@
+Stimulus,name,supplier,caution_contaminated
+1,Almonds,Dale Air Ltd,False
+2,Aniseed Balls,Dale Air Ltd,False
+3,Apples Green,Dale Air Ltd,False
+4,Bacon,Dale Air Ltd,False
+5,Banana,Dale Air Ltd,False
+6,Barbecue,Dale Air Ltd,False
+7,Basil,Dale Air Ltd,False
+8,Beef,Dale Air Ltd,False
+9,Biscuit,Dale Air Ltd,False
+10,Blackberry,Dale Air Ltd,False
+11,Blackcurrant,Dale Air Ltd,False
+12,Blue Cheese,Dale Air Ltd,False
+13,Brandy,Dale Air Ltd,False
+14,Bubble Gum,Dale Air Ltd,False
+15,Butter Cream,Dale Air Ltd,False
+16,Buttered Popcorn,Dale Air Ltd,False
+17,Cabbage,Dale Air Ltd,True
+18,Candy Floss,Dale Air Ltd,False
+19,Caramel Toffee,Dale Air Ltd,False
+20,Cardamom,Dale Air Ltd,False
+21,Carrot,Dale Air Ltd,False
+22,Celery,Dale Air Ltd,False
+23,Cereal,Dale Air Ltd,False
+24,Cheddar Cheese,Dale Air Ltd,False
+25,Cherry,Dale Air Ltd,False
+26,Chewing Gum,Dale Air Ltd,False
+27,Chicken,Dale Air Ltd,False
+28,Chilli Pepper,Dale Air Ltd,False
+29,Chocolate,Dale Air Ltd,False
+30,Chocolate (Mint),Dale Air Ltd,False
+31,Chocolate (Orange),Dale Air Ltd,False
+32,Cinder Toffee,Dale Air Ltd,False
+33,Cinnamon,Dale Air Ltd,False
+34,Coco-mango,Dale Air Ltd,False
+35,Coconut,Dale Air Ltd,False
+36,Coffee,Dale Air Ltd,False
+37,Cola,Dale Air Ltd,False
+38,Cookie,Dale Air Ltd,False
+39,Cookies & Cream,Dale Air Ltd,False
+40,Coriander,Dale Air Ltd,False
+41,Cranberry,Dale Air Ltd,False
+42,Crusty Bread,Dale Air Ltd,False
+43,Cucumber & Lime,Dale Air Ltd,False
+44,Cumin,Dale Air Ltd,False
+45,Curry,Dale Air Ltd,False
+46,Fermented Fruit,Dale Air Ltd,False
+47,Fish,Dale Air Ltd,False
+48,Fruit Punch,Dale Air Ltd,False
+49,Fruity Sweets,Dale Air Ltd,False
+50,Garden Mint,Dale Air Ltd,False
+51,Antiseptic,Dale Air Ltd,False
+52,Baby powder,Dale Air Ltd,False
+53,Beauty Soap,Dale Air Ltd,False
+54,Black Pepper,Dale Air Ltd,False
+55,Boiler Room,Dale Air Ltd,False
+56,Brewery,Dale Air Ltd,False
+57,Burning Peat,Dale Air Ltd,False
+58,Burnt Wood,Dale Air Ltd,False
+59,Cannon,Dale Air Ltd,False
+60,Carbolic Soap,Dale Air Ltd,False
+61,Casbah,Dale Air Ltd,False
+62,Cedar,Dale Air Ltd,False
+63,Church Incense,Dale Air Ltd,False
+64,Cloisters,Dale Air Ltd,False
+65,Clove Oil,Dale Air Ltd,False
+66,Clover,Dale Air Ltd,False
+67,Club,Dale Air Ltd,False
+68,Coal Pit,Dale Air Ltd,False
+69,Coal Soot,Dale Air Ltd,False
+70,Cuban Cigar Smoke,Dale Air Ltd,False
+71,Dentist,Dale Air Ltd,False
+72,Earthy,Dale Air Ltd,False
+73,Eau de Cologne,Dale Air Ltd,False
+74,Eucalyptus,Dale Air Ltd,False
+75,Fabric Softener,Dale Air Ltd,False
+76,Farmyard,Dale Air Ltd,False
+77,Firework,Dale Air Ltd,False
+78,Football Pitch,Dale Air Ltd,False
+79,Forest,Dale Air Ltd,False
+80,Fox,Dale Air Ltd,False
+81,Frosty,Dale Air Ltd,False
+82,Gambia,Dale Air Ltd,False
+83,Garden Shed,Dale Air Ltd,False
+84,Ginseng,Dale Air Ltd,False
+85,Grass/Hay,Dale Air Ltd,False
+86,Havana Cigar,Dale Air Ltd,False
+87,Hawthorn,Dale Air Ltd,False
+88,Heather/Bracken,Dale Air Ltd,False
+89,Honeysuckle,Dale Air Ltd,False
+90,Hospital Modern Day,Dale Air Ltd,False
+91,Hot Stuff Male,Dale Air Ltd,False
+92,Hunter,Dale Air Ltd,False
+93,Lavender,Dale Air Ltd,False
+94,Leather,Dale Air Ltd,False
+95,Leather Cream,Dale Air Ltd,False
+96,Leather/Hide,Dale Air Ltd,False
+97,Leaves,Dale Air Ltd,False
+98,Lemon Cream,Dale Air Ltd,False
+99,Mahogany,Dale Air Ltd,False
+100,Man-o'-War,Dale Air Ltd,False
+101,Garlic,Dale Air Ltd,False
+102,Ginger,Dale Air Ltd,False
+103,Gingerbread,Dale Air Ltd,False
+104,Grapefruit,Dale Air Ltd,False
+105,Hazelnut,Dale Air Ltd,False
+106,Herring,Dale Air Ltd,False
+107,Honey,Dale Air Ltd,False
+108,Ice Cream,Dale Air Ltd,False
+109,Iced Lemon,Dale Air Ltd,False
+110,Irish Cream,Dale Air Ltd,False
+111,Jelly Beans,Dale Air Ltd,False
+112,"Lemon, Eucalyptus & Mint",Dale Air Ltd,False
+113,Lime,Dale Air Ltd,False
+114,Liquorice,Dale Air Ltd,False
+115,Lychee,Dale Air Ltd,False
+116,Malted Barley,Dale Air Ltd,False
+117,Mango & Sweet Orange,Dale Air Ltd,False
+118,Mango Delight,Dale Air Ltd,False
+119,Marzipan,Dale Air Ltd,False
+120,Melon,Dale Air Ltd,False
+121,Mixed Spice,Dale Air Ltd,False
+122,Mulled Wine,Dale Air Ltd,False
+123,Onion,Dale Air Ltd,False
+124,Orange & Cinnamon,Dale Air Ltd,False
+125,Orange (Seville),Dale Air Ltd,False
+126,Parma Violets,Dale Air Ltd,False
+127,Passion Fruit,Dale Air Ltd,False
+128,Peach Flesh,Dale Air Ltd,False
+129,Peach Schnapps,Dale Air Ltd,False
+130,Peanut,Dale Air Ltd,False
+131,Pear,Dale Air Ltd,False
+132,Pear Drops,Dale Air Ltd,False
+133,Peppermint,Dale Air Ltd,False
+134,Pineapple,Dale Air Ltd,False
+135,Potato,Dale Air Ltd,False
+136,Raspberry,Dale Air Ltd,False
+137,Rhubarb,Dale Air Ltd,False
+138,Rosemary,Dale Air Ltd,False
+139,Rum,Dale Air Ltd,False
+140,Sage,Dale Air Ltd,False
+141,Shea & Butter,Dale Air Ltd,False
+142,Spearmint,Dale Air Ltd,False
+143,Strawberry,Dale Air Ltd,False
+144,Sweet Sherry,Dale Air Ltd,False
+145,Tea Leaf,Dale Air Ltd,False
+146,Toffee Apple,Dale Air Ltd,False
+147,Vanilla,Dale Air Ltd,False
+148,Watermelon,Dale Air Ltd,False
+149,Whisky,Dale Air Ltd,False
+150,Tomato Plant,Dale Air Ltd,False
+151,Menthol,Dale Air Ltd,False
+152,Methane,Dale Air Ltd,False
+153,Mountain Heather,Dale Air Ltd,False
+154,Mouse,Dale Air Ltd,False
+155,Myrrh,Dale Air Ltd,False
+156,Nag Champa,Dale Air Ltd,False
+157,New Car,Dale Air Ltd,False
+158,Nutmeg,Dale Air Ltd,False
+159,Oak,Dale Air Ltd,False
+160,Old Drifter (Ship),Dale Air Ltd,False
+161,Old Inn,Dale Air Ltd,False
+162,Old Smithy,Dale Air Ltd,False
+163,Out At Sea,Dale Air Ltd,False
+164,Ozone,Dale Air Ltd,False
+165,Patchouli,Dale Air Ltd,False
+166,Peat,Dale Air Ltd,False
+167,Pencils,Dale Air Ltd,False
+168,Pine/Heather/Peat,Dale Air Ltd,False
+169,Polish/Wax,Dale Air Ltd,False
+170,Practical Man,Dale Air Ltd,False
+171,Racing Car,Dale Air Ltd,False
+172,Rockpools,Dale Air Ltd,False
+173,Roselle,Dale Air Ltd,False
+174,Rum Barrel,Dale Air Ltd,False
+175,Sandalwood,Dale Air Ltd,False
+176,Sea Breeze,Dale Air Ltd,False
+177,Sea Mineral,Dale Air Ltd,False
+178,Sea Shore,Dale Air Ltd,False
+179,Smugglers,Dale Air Ltd,False
+180,Sports Changing Room,Dale Air Ltd,False
+181,Sports Rub,Dale Air Ltd,False
+182,Stars Dressing Room,Dale Air Ltd,False
+183,Sun tan lotion,Dale Air Ltd,False
+184,Tarmac,Dale Air Ltd,False
+185,Tea Tree Oil,Dale Air Ltd,False
+186,Tobacco Leaf,Dale Air Ltd,False
+187,Toothpaste,Dale Air Ltd,False
+188,Train Smoke,Dale Air Ltd,False
+189,Trophy Room,Dale Air Ltd,False
+190,Turpentine,Dale Air Ltd,False
+191,Tyres,Dale Air Ltd,False
+192,Victorian Street,Dale Air Ltd,False
+193,Washday,Dale Air Ltd,False
+194,Washing Up Liquid,Dale Air Ltd,False
+195,Wood Chip,Dale Air Ltd,False
+196,Woodsmoke,Dale Air Ltd,False
+197,"Ylang, Jasmine & Myrrh",Dale Air Ltd,False
+198,Aftershave,Dale Air Ltd,False
+199,Soap Suds,Dale Air Ltd,False
+200,Rubber,Dale Air Ltd,False

@@ -1,0 +1,34 @@
+# Manifest for Cook et al., 2014: n-butanol detection thresholds (dynamic olfactometer) for 182 young adults of East Asian, European and South Asian ancestry
+[source]
+doi = "10.7717/peerj.643"
+url = "https://doi.org/10.7717/peerj.643/supp-1"
+title = "Quantitative measurement of odor detection thresholds using an air dilution olfactometer, and association with genetic variants in a sample of diverse ancestry"
+authors = "GR Cook, S Krithika, M Edwards, P Kavanagh, EJ Parra"
+year = 2014
+tags = "human;threshold;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = "PeerJ 2:e643 (2014), PMC4226646. Article license: 'This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, reproduction and adaptation in any medium and for any purpose provided that it is properly attributed.' Raw file = Supplemental Information 1 'Raw data' (10.7717/peerj.643/supp-1). peerj.com and the PMC CDN were blocked by the proxy, so the file was taken from the Europe PMC supplementary-files package (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4226646/supplementaryFiles); its zip CRC32 verified, and its md5 (b96783e8bce7...) matches the content hash in the PMC blob path for peerj-02-643-s001.xlsx. Threshold = AvgScentroidPPB: n-butanol detection threshold in ppb (v/v, in air), mean of three consecutive ascending-limits tests on a Scentroid SM110C dynamic olfactometer (IDES SK5 n-butanol kit), birhinal, 15 steps covering 5.5-100 ppb. The 29-person retest sample is not in the file. The workbook's per-subject SNP genotypes (6 SNPs) and population genotype frequencies are not exported (not odor responses/demographics); they remain only in the committed raw file. Stimulus ID = CID. Archive reproduces the paper's sample table (N, sex by ancestry, mean age) and threshold means/SDs exactly."
+
+[raw]
+"peerj-02-643-s001.xlsx" = "Supplemental Information 1 'Raw data' exactly as published (33,335 B, md5 b96783e8bce7ab92862a735021f6f922, sha256 8a550edff9cafce89cff5d851b16ce62f09b813a7d91af075f762eeee389a7d1): sheets 'Phenotype Stat Data', 'Olfactory Genotypes', 'Genotype Frequencies'"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver): n-butanol, CID 263"
+"stimuli.csv" = "Stimulus (= CID), CID, name as in source, solvent (air), delivery"
+"subjects.csv" = "Subject (source SubjectID), age_years, sex, ancestry (as released)"
+"behavior_1.csv" = "Stimulus, Subject, threshold_ppb (n-butanol detection threshold, ppb v/v in air, mean of 3 tests). 182 rows"
+
+[code]
+"main.py" = "Processing workflow (offline; molecules from cids_cache.json)"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 1
+n_molecules = 1
+n_rows = 182
+unresolved_stimuli = 0
+notes = "Single stimulus n-butanol resolved by exact PubChem synonym (unique hit, CID 263)"

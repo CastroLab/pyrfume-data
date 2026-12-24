@@ -1,0 +1,59 @@
+# Manifest for del Marmol et al., 2021: dose-response summaries of jumping-bristletail ORs MhOR5 / MhOR1 (and binding-pocket mutants) to 54 ligands, HEK293 GCaMP6s assay
+[source]
+doi = "10.1038/s41586-021-03794-8"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8410599/"
+title = "The structural basis of odorant recognition in insect olfactory receptors"
+authors = "J del Mármol, MA Yedlin, V Ruta"
+year = 2021
+tags = "insect;invitro;receptorResponse;imaging;academic"
+license = "CC-BY-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC8410599/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Nature 597:126-131 (2021), PMID 34349260. License evidence: article <permissions> in the PMC Open Access JATS XML (s3://pmc-oa-opendata/PMC8410599.1/PMC8410599.1.xml): \
+"This article is licensed under a Creative Commons Attribution 4.0 International License" (https://creativecommons.org/licenses/by/4.0/); \
+the PMC OA metadata gives license_code "CC BY". The raw file is the article's Supplementary Information PDF, downloaded from the PMC OA bucket \
+(https://pmc-oa-opendata.s3.amazonaws.com/PMC8410599.1/41586_2021_3794_MOESM1_ESM.pdf; md5 matches the PMC manifest). \
+ASSAY: receptors expressed in HEK293 cells with GCaMP6s, FDSS plate reader; 7 ligand concentrations in 3-fold steps, highest final 0.5 mM \
+(adjusted for more sensitive ligands); ligands from 150 mM DMSO stocks except the 6 water-soluble ones (stimuli.stock_solvent). \
+dF/F per plate is normalised to the plate's positive control (column max_dF_F_normalized_to); each biological replicate = mean of 4 technical wells. \
+Hill fits in GraphPad Prism 8. Activity Index = -log10(EC50) x max dF/F. When the curve did not saturate the authors ASSIGNED log10 EC50 = -2 \
+(printed as -2.000 +/- 0.000; flagged in log10_ec50_assigned_not_fitted, 156 of 285 rows); it is not a measured EC50. For the two inhibitors in Supp. Table 1 \
+(VUAA1, denatonium benzoate) the printed value carries an asterisk and is an IC50 (Extended Data Fig. 2 legend; log10_value_is_ic50). \
+TABLES USED: Supplementary Tables 1, 2, 3, 4, 5a, 5b, 6, 10a, 10b, 11a, 11b (285 rows; source_table/source_row give the printed position). \
+Not used: Supp. Table 7 (lifetime sparseness, derived, includes D. melanogaster values from published data), Table 8 (ligand ordering), Table 9 \
+(molecular descriptors compiled from PubChem/Sigma/ChemSpider/EPA/Good Scents). \
+REPEATS: some subject x stimulus curves are printed in two tables (e.g. wild-type MhOR5 x eugenol in S1 and S2; M209V/I213M x eugenol/DEET in S2/S4 and S5); \
+they are kept as one row per table and listed in qc_report.json. MhOR1 x eugenol / 1-octanol appear in S6, S10 and S11 with different values (separate experiments). \
+SOURCE CAVEATS (kept as printed, not corrected): Supp. Table 4's caption says max dF/F is normalised to wild-type MhOR5 with DEET, but its values equal Tables 1/5a \
+(normalised to MhOR5 + eugenol, as in Methods), so max_dF_F_normalized_to follows Methods; a few rows violate AI = -logEC50 x maxdF/F by more than rounding \
+(7 rows, listed in qc_report.json, e.g. S6 VUAA1 AI 0.196 vs 0.038; S5a octanoic acid AI +0.070 with max dF/F -0.035), and MhOR5 I213M x DEET is printed with AI 0.042 +/- 0.007 in S4 but 0.058 +/- 0.019 in S5b (other values equal). \
+SUBJECTS: MhOR5 / MhOR1 (Machilis hrabei) wild type and point mutants (variant column), plus the Apocrypta bakeri Orco / Anopheles gambiae OR28 constructs of Supp. Table 3. \
+The paper gives no sequence accessions (only PDB 6C70 for A. bakeri Orco); accession is blank otherwise. \
+UNRESOLVED: 2 of 54 stimuli have CID blank because the printed name and printed CAS disagree on stereochemistry ((R)-1-octen-3-ol vs racemic CAS; (+/-)-geosmin vs \
+single-enantiomer CID for the CAS); see stimuli.identifier_note. \
+OVERLAP: none. M2OR (2023-04-28) has 0 rows from this DOI (vertebrate receptors only); no insect OR from this paper is in DoOR or in any existing pyrfume archive. \
+EXTRACTION: main.py runs poppler `pdftotext -layout` (tested with poppler 24.02.0) and asserts per-table row counts and ligand lists; qc.py re-extracts every row \
+independently with pdfplumber and requires an exact match."""
+
+[raw]
+"41586_2021_3794_MOESM1_ESM.pdf" = "Supplementary Information PDF (Supplementary Fig. 1, Supplementary Tables 1-11), as downloaded from the PMC OA bucket; sha256 dd361d984548ab27ece7b78246c190387f644d9ae9717b4c17cafde906086312, 1883100 bytes"
+
+[processed]
+"molecules.csv" = "Molecules used (PubChem, offline bulk resolver; 52 CIDs)"
+"stimuli.csv" = "Stimulus (1-54, order of Supp. Table 1), CID (blank if unresolved), name and CAS as printed, stock_solvent (dmso | reading buffer), identifier_note"
+"subjects.csv" = "Receptor / receptor-complex constructs: Subject, gene_symbol, species, accession, variant (wild-type or point mutation), target_type, source_name (as printed)"
+"physiology_1.csv" = "Long form, one row per printed dose-response summary: Stimulus, Subject, source_table (S1..S11b), source_row, activity_index(_sem), log10_ec50_M(_sem; log10 molar), log10_value_is_ic50, log10_ec50_assigned_not_fitted, max_dF_F_norm(_sem; normalised dF/F, reference in max_dF_F_normalized_to; blank for S11), baseline_norm(_sem; GCaMP baseline / GCaMP-only control, S2 and S4 only), n_biological_replicates. All +/- values are SEM."
+
+[code]
+"main.py" = "Processing workflow: SI PDF -> processed tables (needs poppler-utils pdftotext, pandas)"
+"build_cids_cache.py" = "Builds cids_cache.json from the printed CAS numbers with tools/pubchem_bulk.py (one resolve + one properties call)"
+"qc.py" = "QC: independent pdfplumber re-extraction of every row, counts, spot checks, ranges -> qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 54
+n_molecules = 52
+n_rows = 285
+unresolved_stimuli = 2
+notes = "2 stimuli unresolved by stereo conflict between printed name and CAS; 156/285 log10 EC50 values are the authors' assigned -2 (flagged)"
