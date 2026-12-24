@@ -1,0 +1,48 @@
+# Manifest for Burns & Rogers, 2023: QuantumScents, DFT (PBE0/aug-cc-pVDZ) properties and 3D geometries for 3,522 Leffingwell odorant molecules
+[source]
+doi = "10.1021/acs.jcim.3c01338"
+url = "https://zenodo.org/records/8239854"
+title = "QuantumScents: Quantum-Mechanical Properties for 3.5k Olfactory Molecules"
+authors = "JW Burns, DM Rogers"
+year = 2023
+tags = "nonbiological;physicochemical;academic"
+license = "CC-BY-NC-4.0"
+license_url = "https://zenodo.org/records/8239854"
+license_class = "nc"
+terms = """Conflicting statements; the more restrictive (CC BY-NC 4.0, the authors' own statement inside the deposit) is applied. \
+(1) Zenodo record 10.5281/zenodo.8239854 metadata (https://zenodo.org/api/records/8239854, accessed 2026-12-24): license id "cc-by-4.0". \
+(2) README.md inside quantumscents.zip, section License: "The original dataset is made available under the [CC-BY-NC](https://creativecommons.org/licenses/by-nc/4.0/) license, which allows for free user for research purposes. By extension, QuantumScents is released under the same license ([CC-BY-NC](https://creativecommons.org/licenses/by-nc/4.0/)) since it is derived from the original dataset." \
+(3) LICENSE inside quantumscents.zip (copied verbatim to LICENSE here): "Attribution-NonCommercial 4.0 International" ... "Attribution-NonCommercial 4.0 International Public License". \
+Non-commercial use only; attribution to Burns & Rogers 2023 (J Chem Inf Model 63(23):7330-7337) and the Zenodo deposit is required. NC data approved for inclusion by the maintainer."""
+accessed = 2026-12-24
+extra = """Data release: Zenodo 10.5281/zenodo.8239854 (concept 10.5281/zenodo.8239853, version 1.0.0, the only version), authors J Burns, D Rogers, published 2023-08-11. Paper: JW Burns, DM Rogers, J Chem Inf Model 2023, 63(23):7330-7337, PMID 37988325. \
+Computational chemistry, not a perception experiment: one stimulus per molecule, no subjects. The 3,522 molecules are exactly the pyrfume-data leffingwell/molecules.csv set (the authors built it from that file); Stimulus is the source's molecule key (HDF5 group / xyz file name), which is the pyrfume leffingwell Stimulus ID: a PubChem CID when positive (3,487) and a pyrfume placeholder ID when negative (35). \
+Method (source dataset/main.py and converttoxyz.sh): SMILES -> 3D with Open Babel --gen3d best (a few geometries were taken from PubChem; listed in converttoxyz.sh), then a single-point PySCF RKS PBE0/aug-cc-pVDZ calculation (no geometry optimisation), neutral singlet, with Hirshfeld analysis. \
+physiology_1.csv / physiology_2.csv hold computed properties; the physiology_N name is used only because the validator requires a behavior*/physiology* measurement table. \
+Units are from the source code (the deposit has no unit metadata): total energy Hartree (mf.e_tot), dipole Debye (PySCF dip_moment default), Hirshfeld charge e, Hirshfeld atomic dipole = dipole_eff (a.u.) x 0.529177 i.e. e*Angstrom, Hirshfeld volume ratio V_eff/V_free (dimensionless). dipole_norm_debye is derived here (vector norm). Coordinates are the xyz input geometry in Angstrom (the HDF5 atom_coords are the same in Bohr, verified to 1e-5 A). atom_index is 0-based in xyz/HDF5 order. \
+CIDs 65575 and 3085845 did not converge (README; empty HDF5 groups): stimuli with qm_converged=False, geometry rows in physiology_2 with blank QM columns, no physiology_1 row. The authors' loader also skips 11967982, 155724, 247573, 442355, 61060 for their ML models ("cannot be built by rdkit from xyz coords"); their QM values are present and kept here, flagged in stimuli.csv source_rdkit_xyz_failure. These 5, plus 230921 and 244483 (manual Open Babel fallbacks in converttoxyz.sh), have total energies 0.4-5.7 Hartree above a per-element linear fit (median residual 0.016 Hartree), consistent with distorted input geometries; treat their values with caution. \
+The AO dipole/quadrupole integral matrices named in the driver are not in the deposit (quantumscents.h5.xz, quantumscents_womultipoles.hdf5 and its .bak are byte-identical). \
+Not ingested: the bundled copies of pyrfume leffingwell molecules/stimuli/behavior.csv (byte-identical to leffingwell/ here; read only for source SMILES/name/CAS), the trained chemprop/CNN models and dataset partitions. \
+Molecules: positive keys are source CIDs (via source_cid); negative keys were resolved from the source SMILES (RDKit standard InChIKey, exact match in PubChem bulk CID-InChI-Key; CAS as second identifier). 3,487 of 3,522 stimuli have a CID. Unresolved (35, CID blank, source SMILES/name/CAS kept): 29 negative-key molecules whose SMILES has no PubChem record, and 6 positive source CIDs that no longer exist in PubChem (12244492, 154236401, 154241350, 161504856, 85431481, 86194442; their SMILES also match no current CID). 6 negative keys now resolve to CIDs not in leffingwell/ (168154421, 171716145, 173201685, 173665670, 173797189, 176371293). For every assigned CID the xyz elemental formula (with H) equals the PubChem formula, and for the 3,481 positive keys the source SMILES InChIKey equals the CID's InChIKey (qc_report.json)."""
+
+[raw]
+"quantumscents.zip" = { description = "QuantumScents deposit as downloaded from Zenodo (zip, md5 00b8b2346393ea5d11a12a6d731efcbf as on the record). main.py reads members dataset/quantumscents_womultipoles.hdf5, dataset/xyzfiles/*.xyz and dataset/leffingwell/stimuli.csv directly from it and checks per-member sha256s", url = "https://zenodo.org/records/8239854/files/quantumscents.zip?download=1", sha256 = "49b92432c95aa14bbfbff7cbf36a787f29032b0b3fd7b672d707966944f8a2c7", size_bytes = 825678076 }
+
+[processed]
+"molecules.csv" = "Molecules (PubChem, via the offline bulk resolver)"
+"stimuli.csv" = "One row per molecule key: Stimulus (source key = pyrfume leffingwell ID), CID (blank if unresolved), name and CAS (as in the bundled leffingwell stimuli.csv), SMILES (source SMILES converted to 3D by the authors), n_atoms, n_heavy_atoms (from the xyz geometry), qm_converged (True/False), source_rdkit_xyz_failure (True for the 5 keys the source loader skips because RDKit cannot rebuild them from the xyz coordinates)"
+"physiology_1.csv" = "Per-molecule PBE0/aug-cc-pVDZ properties, one row per converged molecule: Stimulus, total_energy_hartree, dipole_x_debye, dipole_y_debye, dipole_z_debye, dipole_norm_debye (derived)"
+"physiology_2.csv" = "Per-atom geometry and Hirshfeld analysis, one row per atom: Stimulus, atom_index (0-based), element, x_angstrom, y_angstrom, z_angstrom (input geometry), hirshfeld_charge_e, hirshfeld_dipole_x_e_angstrom, hirshfeld_dipole_y_e_angstrom, hirshfeld_dipole_z_e_angstrom, hirshfeld_volume_ratio (V_eff/V_free); QM columns blank for the 2 non-converged molecules"
+
+[code]
+"main.py" = "Processing workflow: verifies the cached zip (sha256 + member sha256s) and builds all processed tables"
+"build_cids_cache.py" = "Builds cids_cache.json with tools/pubchem_bulk.py (run once)"
+"qc.py" = "QC checks against the raw zip, the paper and PubChem; writes qc_report.json (needs RDKit)"
+
+[qc]
+validator_version = "1.1"
+n_stimuli = 3522
+n_molecules = 3487
+n_rows = 109322
+unresolved_stimuli = 35
+notes = "29 placeholder-ID molecules without a PubChem record and 6 source CIDs withdrawn from PubChem; 2 molecules without QM results (not converged in the source)"
