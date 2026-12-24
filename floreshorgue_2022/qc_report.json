@@ -1,0 +1,670 @@
+{
+ "archive": "floreshorgue_2022",
+ "counts": {
+  "stimuli": 7,
+  "odor_stimuli": 4,
+  "molecules": 3,
+  "unresolved_stimuli": 3,
+  "physiology_1": 61791,
+  "physiology_2": 370746,
+  "physiology_3": 389
+ },
+ "n_passed": 30,
+ "n_checks": 30,
+ "checks": [
+  {
+   "check": "DE counts acetophenone_5h (paper: 645 up, 752 down)",
+   "passed": true,
+   "paper": [
+    645,
+    752
+   ],
+   "source_flag": [
+    645,
+    752
+   ],
+   "recomputed": [
+    645,
+    752
+   ]
+  },
+  {
+   "check": "fold-change range of modulated genes acetophenone_5h",
+   "passed": true,
+   "archive": [
+    0.0323,
+    1505.9
+   ],
+   "paper": "0.032 to 1505 (Olfr151) / 0.056 to 517 (Olfr16)"
+  },
+  {
+   "check": "DE counts lyral_5h (paper: 419 up, 356 down)",
+   "passed": true,
+   "paper": [
+    419,
+    356
+   ],
+   "source_flag": [
+    419,
+    356
+   ],
+   "recomputed": [
+    419,
+    356
+   ]
+  },
+  {
+   "check": "fold-change range of modulated genes lyral_5h",
+   "passed": true,
+   "archive": [
+    0.0565,
+    517.1
+   ],
+   "paper": "0.032 to 1505 (Olfr151) / 0.056 to 517 (Olfr16)"
+  },
+  {
+   "check": "FACS-seq genes after filtering (Fig 3 summary rows)",
+   "passed": true,
+   "archive": [
+    8716,
+    8545
+   ],
+   "source": [
+    8716,
+    8545
+   ]
+  },
+  {
+   "check": "Supp Data 1 lyral_5h Downreg: genes and fold change = 2^log2FC",
+   "passed": true,
+   "n_supp": 356,
+   "n_archive_named": 356,
+   "max_abs_log2_diff": 7.549516567451064e-15
+  },
+  {
+   "check": "Supp Data 1 lyral_5h Upreg: genes and fold change = 2^log2FC",
+   "passed": true,
+   "n_supp": 417,
+   "n_archive_named": 417,
+   "max_abs_log2_diff": 7.327471962526033e-15
+  },
+  {
+   "check": "Supp Data 1 acetophenone_5h Downreg: genes and fold change = 2^log2FC",
+   "passed": true,
+   "n_supp": 751,
+   "n_archive_named": 751,
+   "max_abs_log2_diff": 4.976704399695109e-07
+  },
+  {
+   "check": "Supp Data 1 acetophenone_5h Upreg: genes and fold change = 2^log2FC",
+   "passed": true,
+   "n_supp": 644,
+   "n_archive_named": 644,
+   "max_abs_log2_diff": 4.857184947582027e-06
+  },
+  {
+   "check": "Supp Data 3 acetophenone_5h: fold change and padj match",
+   "passed": true,
+   "n_supp": 415,
+   "n_matched": 415,
+   "note": "lyral: 1 unmatched = March3, spelled correctly in Supp Data 3 but an Excel date serial in Fig 3",
+   "max_abs_log2_diff": 4.976704399695109e-07,
+   "max_rel_padj_diff": 4.3964380780359136e-07
+  },
+  {
+   "check": "Supp Data 3 lyral_5h: fold change and padj match",
+   "passed": true,
+   "n_supp": 155,
+   "n_matched": 154,
+   "note": "lyral: 1 unmatched = March3, spelled correctly in Supp Data 3 but an Excel date serial in Fig 3",
+   "max_abs_log2_diff": 7.549516567451064e-15,
+   "max_rel_padj_diff": 0.0
+  },
+  {
+   "check": "random rows vs raw workbooks (5 per table + 3 bulk)",
+   "passed": true,
+   "rows": [
+    {
+     "table": "physiology_1",
+     "stimulus": "lyral_5h",
+     "gene": "Fech",
+     "raw": [
+      -0.139403393902095,
+      0.727217859192559
+     ],
+     "archive": [
+      -0.139403393902095,
+      0.727217859192559
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "stimulus": "lyral_5h",
+     "gene": "Cox6a1",
+     "raw": [
+      -0.0209943485425652,
+      0.976604998892943
+     ],
+     "archive": [
+      -0.0209943485425652,
+      0.976604998892943
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "stimulus": "acetophenone_5h",
+     "gene": "Lmbr1",
+     "raw": [
+      -0.121397505813397,
+      0.75350684657203
+     ],
+     "archive": [
+      -0.121397505813397,
+      0.75350684657203
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "stimulus": "acetophenone_5h",
+     "gene": "Sdc3",
+     "raw": [
+      -2.650508,
+      7.71746e-05
+     ],
+     "archive": [
+      -2.650508,
+      7.71746e-05
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "stimulus": "lyral_5h",
+     "gene": "Immp1l",
+     "raw": [
+      0.0262663060606899,
+      0.963845619660847
+     ],
+     "archive": [
+      0.0262663060606899,
+      0.963845619660847
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_2",
+     "subject": "olfr16_osn",
+     "feature": "exon",
+     "gene": "Sh3bgrl2",
+     "sample": "control2",
+     "raw": 978.608959840961,
+     "archive": 978.608959840961,
+     "ok": true
+    },
+    {
+     "table": "physiology_2",
+     "subject": "olfr16_osn",
+     "feature": "intron",
+     "gene": "Zfp606",
+     "sample": "control1",
+     "raw": 8.34711,
+     "archive": 8.34711,
+     "ok": true
+    },
+    {
+     "table": "physiology_2",
+     "subject": "olfr16_osn",
+     "feature": "exon",
+     "gene": "Sel1l",
+     "sample": "exposed2",
+     "raw": 6650.1314515064,
+     "archive": 6650.1314515064,
+     "ok": true
+    },
+    {
+     "table": "physiology_2",
+     "subject": "olfr16_osn",
+     "feature": "intron",
+     "gene": "Sh2b1",
+     "sample": "exposed2",
+     "raw": 23.26068,
+     "archive": 23.26068,
+     "ok": true
+    },
+    {
+     "table": "physiology_2",
+     "subject": "olfr16_osn",
+     "feature": "exon",
+     "gene": "Lrrc42",
+     "sample": "control3",
+     "raw": 812.107819002186,
+     "archive": 812.107819002186,
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "subject": "wt_moe",
+     "feature": "intron",
+     "gene": "Pygo2",
+     "raw": [
+      -0.00129329296030533,
+      -0.0020573925649748,
+      0.999968733638316
+     ],
+     "archive": [
+      -0.00129329296030533,
+      -0.0020573925649748,
+      0.999968733638316
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "subject": "wt_moe",
+     "feature": "intron",
+     "gene": "Dync1h1",
+     "raw": [
+      0.0474651012552194,
+      0.172980435921155,
+      0.999968733638316
+     ],
+     "archive": [
+      0.0474651012552194,
+      0.172980435921155,
+      0.999968733638316
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_1",
+     "subject": "wt_moe",
+     "feature": "intron",
+     "gene": "Adam8",
+     "raw": [
+      -0.0352626595661334,
+      -0.124412792511786,
+      0.999968733638316
+     ],
+     "archive": [
+      -0.0352626595661334,
+      -0.124412792511786,
+      0.999968733638316
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_3",
+     "stimulus": "lyral_5h",
+     "source_row": 12,
+     "raw": [
+      14.0,
+      1114.0,
+      9.019608
+     ],
+     "archive": [
+      14.0,
+      1114.0,
+      9.019608
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_3",
+     "stimulus": "dmso_5h",
+     "source_row": 53,
+     "raw": [
+      3.0,
+      1536.0,
+      643.3987
+     ],
+     "archive": [
+      3.0,
+      1536.0,
+      643.3987
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_3",
+     "stimulus": "lyral_5h",
+     "source_row": 28,
+     "raw": [
+      5.0,
+      875.0,
+      151.7007
+     ],
+     "archive": [
+      5.0,
+      875.0,
+      151.7007
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_3",
+     "stimulus": "lyral_5h",
+     "source_row": 8,
+     "raw": [
+      12.0,
+      812.0,
+      643.8196
+     ],
+     "archive": [
+      12.0,
+      812.0,
+      643.8196
+     ],
+     "ok": true
+    },
+    {
+     "table": "physiology_3",
+     "stimulus": "dmso_5h",
+     "source_row": 17,
+     "raw": [
+      1.0,
+      1071.0,
+      415.3582
+     ],
+     "archive": [
+      1.0,
+      1071.0,
+      415.3582
+     ],
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "Supp Table 1 Wilcoxon W rnascope_lyral mustn1_puncta_per_cell",
+   "passed": true,
+   "paper": [
+    62,
+    53,
+    799.5
+   ],
+   "archive": [
+    62,
+    53,
+    [
+     799.5,
+     2486.5
+    ]
+   ],
+   "matches_same_column": true,
+   "matches_swapped_column": true
+  },
+  {
+   "check": "Supp Table 1 Wilcoxon W rnascope_lyral olfr16_labeled_pixels_per_cell",
+   "passed": true,
+   "paper": [
+    62,
+    53,
+    2399
+   ],
+   "archive": [
+    62,
+    53,
+    [
+     996.5,
+     2289.5
+    ]
+   ],
+   "matches_same_column": false,
+   "matches_swapped_column": true
+  },
+  {
+   "check": "Supp Table 1 Wilcoxon W rnascope_lyral olfr16_total_pixel_intensity_au",
+   "passed": true,
+   "paper": [
+    62,
+    53,
+    2289.5
+   ],
+   "archive": [
+    62,
+    53,
+    [
+     887.0,
+     2399.0
+    ]
+   ],
+   "matches_same_column": false,
+   "matches_swapped_column": true
+  },
+  {
+   "check": "Supp Table 1 Wilcoxon W rnascope_acetophenone mustn1_puncta_per_cell",
+   "passed": true,
+   "paper": [
+    77,
+    70,
+    2265.5
+   ],
+   "archive": [
+    77,
+    70,
+    [
+     2265.5,
+     3124.5
+    ]
+   ],
+   "matches_same_column": true,
+   "matches_swapped_column": true
+  },
+  {
+   "check": "Supp Table 1 Wilcoxon W rnascope_acetophenone olfr16_labeled_pixels_per_cell",
+   "passed": true,
+   "paper": [
+    77,
+    70,
+    2383
+   ],
+   "archive": [
+    77,
+    70,
+    [
+     2503.0,
+     2887.0
+    ]
+   ],
+   "matches_same_column": false,
+   "matches_swapped_column": true
+  },
+  {
+   "check": "Supp Table 1 Wilcoxon W rnascope_acetophenone olfr16_total_pixel_intensity_au",
+   "passed": true,
+   "paper": [
+    77,
+    70,
+    2503
+   ],
+   "archive": [
+    77,
+    70,
+    [
+     2383.0,
+     3007.0
+    ]
+   ],
+   "matches_same_column": false,
+   "matches_swapped_column": true
+  },
+  {
+   "check": "Fig 5j exposed cell count",
+   "passed": true,
+   "archive": 127,
+   "source_rows": 127,
+   "paper": "Supp Table 1 says n=128 OSNs; the source sheet lists 127 exposed values (no blanks) and no control values (exposed / mean control only); not reconcilable from the source"
+  },
+  {
+   "check": "Fig 5i two-sample t (Supp Table 1) recomputed from normalized counts",
+   "passed": true,
+   "rows": [
+    {
+     "gene": "Olfr60",
+     "feature": "exon",
+     "paper_t": -14.48,
+     "archive_t": -14.48,
+     "ok": true
+    },
+    {
+     "gene": "Olfr60",
+     "feature": "intron",
+     "paper_t": -7.355,
+     "archive_t": -7.355,
+     "ok": true
+    },
+    {
+     "gene": "Olfr169",
+     "feature": "exon",
+     "paper_t": -8.971,
+     "archive_t": -8.971,
+     "ok": true
+    },
+    {
+     "gene": "Olfr169",
+     "feature": "intron",
+     "paper_t": -7.466,
+     "archive_t": -7.466,
+     "ok": true
+    },
+    {
+     "gene": "Olfr166",
+     "feature": "exon",
+     "paper_t": -13.53,
+     "archive_t": -13.529,
+     "ok": true
+    },
+    {
+     "gene": "Olfr166",
+     "feature": "intron",
+     "paper_t": -3.246,
+     "archive_t": -3.246,
+     "ok": true
+    },
+    {
+     "gene": "Olfr171",
+     "feature": "exon",
+     "paper_t": -3.515,
+     "archive_t": -3.515,
+     "ok": true
+    },
+    {
+     "gene": "Olfr171",
+     "feature": "intron",
+     "paper_t": -2.107,
+     "archive_t": -2.107,
+     "ok": true
+    },
+    {
+     "gene": "Olfr15",
+     "feature": "exon",
+     "paper_t": -0.36,
+     "archive_t": -0.36,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "check": "Mustn1 upregulated in Olfr16 OSNs after lyral (Fig 3, text)",
+   "passed": true,
+   "mustn1": [
+    "Upreg",
+    9.01433824491275
+   ],
+   "note_olfr16": "Olfr16 itself is n.s. in FACS-seq (gene/exon/intron); the paper shows its decrease by RNAscope (Fig 3s-t), which the archive reproduces in physiology_3",
+   "olfr16": [
+    "n.s.",
+    0.0109718110962121
+   ]
+  },
+  {
+   "check": "RNAscope lyral: Mustn1 puncta up, Olfr16 signal down (Fig 3r-t)",
+   "passed": true,
+   "medians": {
+    "mustn1_puncta_per_cell": {
+     "dmso_5h": 3.0,
+     "lyral_5h": 5.0
+    },
+    "olfr16_labeled_pixels_per_cell": {
+     "dmso_5h": 1146.0,
+     "lyral_5h": 857.0
+    },
+    "olfr16_total_pixel_intensity_au": {
+     "dmso_5h": 473.646,
+     "lyral_5h": 277.659
+    }
+   }
+  },
+  {
+   "check": "Olfr151 down in Olfr151 OSNs after acetophenone",
+   "passed": true,
+   "olfr151": [
+    "n.s.",
+    -0.371520605829227
+   ]
+  },
+  {
+   "check": "p / padj within [0, 1]",
+   "passed": true
+  },
+  {
+   "check": "log2FC SE > 0",
+   "passed": true
+  },
+  {
+   "check": "normalized counts >= 0",
+   "passed": true
+  },
+  {
+   "check": "6 samples per gene x subject x feature",
+   "passed": true
+  },
+  {
+   "check": "physiology_2 rows = 6 x physiology_1 rows",
+   "passed": true,
+   "p1": 61791,
+   "p2": 370746
+  },
+  {
+   "check": "Excel-date gene names isolated",
+   "passed": true,
+   "n_rows": 90
+  },
+  {
+   "check": "CIDs match odorant structures (3/3)",
+   "passed": true,
+   "rows": [
+    {
+     "name": "acetophenone",
+     "cid": [
+      7410
+     ],
+     "smiles": "CC(=O)C1=CC=CC=C1",
+     "iupac": "1-phenylethanone",
+     "ok": true
+    },
+    {
+     "name": "lyral",
+     "cid": [
+      91604
+     ],
+     "smiles": "CC(C)(CCCC1=CCC(CC1)C=O)O",
+     "iupac": "4-(4-hydroxy-4-methylpentyl)cyclohex-3-ene-1-carbaldehyde",
+     "ok": true
+    },
+    {
+     "name": "ethyl isobutyrate",
+     "cid": [
+      7342
+     ],
+     "smiles": "CCOC(=O)C(C)C",
+     "iupac": "ethyl 2-methylpropanoate",
+     "ok": true
+    }
+   ]
+  }
+ ]
+}

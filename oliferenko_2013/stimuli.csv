@@ -1,0 +1,95 @@
+Stimulus,CID,name,compound_set,source_table
+5a,,N-butyl-N-methyl-hexanamide,carboxamide,Table 1
+5b,20081710,N-butyl-N-ethylhexanamide,carboxamide,Table 1
+5c,3546331,"N,N-diallylhexanamide",carboxamide,Table 1
+5g,44890675,N-butyl-N-ethyl-2-methylpentanamide,carboxamide,Table 1
+5i,3634955,"N-butyl-N,2-diethylbutanamide",carboxamide,Table 1
+5j,,"N,2-diethyl-N-(2-methyl-2-propenyl)butanimide",carboxamide,Table 1
+5k,,N-butyl-N-ethyl-3-methylbutanamide,carboxamide,Table 1
+5l,233656,"N,N-diisobutyl-3-methylbutanamide",carboxamide,Table 1
+5n,,"N-butyl-N-ethyl-2,2-dimethylpropanamide",carboxamide,Table 1
+5o,,"N-ethyl-2,2-dimethyl-N-(2-methyl-2-propenyl)propanamide",carboxamide,Table 1
+5p,,"1-(1-azepanyl)-2,2-dimethyl-1-propanone",carboxamide,Table 1
+5r,,(E)-N-butyl-N-ethyl-2-methyl-2-pentenamide,carboxamide,Table 1
+5s,,(E)-N-ethyl-2-methyl-N-(2-methyl-2-propenyl)-2-pentenamide,carboxamide,Table 1
+5u,,"(E)-2-methyl-N,N-di-2-propenyl-2-pentenamide",carboxamide,Table 1
+5x,,N-butyl-N-ethyl-3-methyl-2-butenamide,carboxamide,Table 1
+5y,,N-ethyl-3-methyl-N-(2-methyl-2-propenyl)-2-butenamide,carboxamide,Table 1
+5z,,"N,N-diisobutyl-3-methylcrotonamide",carboxamide,Table 1
+5e',,(E)-N-n-butyl-N-ethyl-2-hexenamide,carboxamide,Table 1
+5g',,(E)-N-cyclohexyl-N-ethyl-2-hexenamide,carboxamide,Table 1
+5h',,N-butyl-N-methyl-5-hexynamide,carboxamide,Table 1
+5j',,"(E)-N,2-dimethyl-N-octylpent-2-enamide",carboxamide,Table 1
+5e,,N-cyclohexyl-N-ethylhexanamide,carboxamide,Table 1
+5f',,"(E)-N,N-di-(2-methylpropyl)-2-hexenamide",carboxamide,Table 1
+5f,4563563,N-ethyl-N-phenylhexanamide,carboxamide,Table 1
+5m,670174,N-cyclohexyl-N-ethyl-3-methylbutanamide,carboxamide,Table 1
+5q,,N-butyl-N-ethyl-2-methylbenzamide,carboxamide,Table 1
+5v,,N-ethyl-2-methyl-N-(2-methyl-2-propenyl)benzamide,carboxamide,Table 1
+5w,3266792,N-ethyl-2-methyl-N-phenylbenzamide,carboxamide,Table 1
+5k',,N-cyclohexyl-N-methylheptanamide,carboxamide,Table 1
+5l',,(E)-N-cyclohexyl-N-ethyl-2-methylpent-2-enamide,carboxamide,Table 1
+5d,246832,Hexahydro-1-(1-oxohexyl)-1H-azepine,carboxamide,Table 1
+5h,,1-(1-azepanyl)-2-methyl-1-pentanone,carboxamide,Table 1
+5t,,(E)-1-(1-azepanyl)-2-methyl-2-penten-1-one,carboxamide,Table 1
+5a',,hexahydro-1-(3-methylcrotonoyl)-1H-azepine,carboxamide,Table 1
+5b',,N-butyl-N-ethyl-cinnamamide,carboxamide,Table 1
+5c',,"N,N-bis(2-methylpropyl)-3-phenyl-2-propenamide",carboxamide,Table 1
+5d',,"N-ethyl-N,3-diphenyl-2-propenamide",carboxamide,Table 1
+5i',,"N,3-dicyclohexyl-N-ethylpropanamide",carboxamide,Table 1
+C39,,3-cyclohexyl-N-methyl-N-octylpropanamide,carboxamide,Table 1
+C40,730569,4-methyl-N-phenylbenzamide,carboxamide,Table 1
+C41,23466,2-methyl-N-phenylbenzamide,carboxamide,Table 1
+C42,,N-cyclohexyl-N-isopropyl-4-methyloctanamide,carboxamide,Table 1
+C43,,"N,N-dicyclohexyl-4-methyloctanamide",carboxamide,Table 1
+DEET,4284,"N,N-diethyl-3-methylbenzamide",carboxamide,Table 1
+YF2,,2-methyl-4-nitro-3-nonanol,assorted,Table 2
+YF4,5271570,dibutyl fumarate,assorted,Table 2
+YF6,6880,2-hydroxyethyl 2-hydroxybenzoate,assorted,Table 2
+YF7,88266,2-chlorophenethyl alcohol,assorted,Table 2
+YF8,2734089,2-bromophenethyl alcohol,assorted,Table 2
+YF12,7720,2-ethyl-1-hexanol,assorted,Table 2
+YF15,31235,2-anilinoethanol,assorted,Table 2
+YF16,31234,3-phenyl-1-propanol,assorted,Table 2
+YF18,93000,"1,2-pentanediol",assorted,Table 2
+YF19,10723,"1,2,3,4-tetrahydro-1-naphthol",assorted,Table 2
+YF20,31236,2-phenoxyethanol,assorted,Table 2
+YF21,62338,2-(N-ethylanilino)-ethanol,assorted,Table 2
+YF22,15907,2-(p-chlorophenoxy)-ethanol,assorted,Table 2
+YF23,94327,2-cyclohexyl-cyclohexanol,assorted,Table 2
+YF24,15046,2-phenyl-cyclohexanol,assorted,Table 2
+YF25,10747,"1,2,3,4-tetrahydro-2-naphthol",assorted,Table 2
+YF27,553534,"2-(2-bromophenyl)-1,3-dioxolane",assorted,Table 2
+YF39,107629,(2-iodophenyl)methanol,assorted,Table 2
+NR1,13187,2-nonanone,assorted,Table 2
+NR2,8163,2-undecanone,assorted,Table 2
+NR3,9855795,valencene,assorted,Table 2
+NR4,4133,methyl salicylate,assorted,Table 2
+NR5,10364,carvacrol,assorted,Table 2
+NR6,2345,benzyl benzoate,assorted,Table 2
+NR7,6989,thymol,assorted,Table 2
+NR8,80790,carvacrol methyl ether,assorted,Table 2
+NR9,12367,2-nonanol,assorted,Table 2
+X1,,,hit_expansion,Table 5
+X2,,,hit_expansion,Table 5
+X4,,,hit_expansion,Table 5
+X5,,,hit_expansion,Table 5
+X7,,,hit_expansion,Table 5
+X8,,,hit_expansion,Table 5
+X9,,,hit_expansion,Table 5
+X10,,,hit_expansion,Table 5
+X11,,,hit_expansion,Table 5
+X12,,,hit_expansion,Table 5
+X14,,,hit_expansion,Table 5
+X15,,,hit_expansion,Table 5
+X16,,,hit_expansion,Table 5
+X17,,,hit_expansion,Table 5
+X18,,,hit_expansion,Table 5
+X19,,,hit_expansion,Table 5
+X20,,,hit_expansion,Table 5
+X21,,,hit_expansion,Table 5
+X23,,,hit_expansion,Table 5
+X24,,,hit_expansion,Table 5
+X25,,,hit_expansion,Table 5
+X26,,,hit_expansion,Table 5
+X27,,,hit_expansion,Table 5

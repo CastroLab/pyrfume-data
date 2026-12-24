@@ -1,0 +1,11 @@
+Stimulus,CID,name,abbreviation,event_label,CAS,cid_lookup,concentration_pct,solvent,supplier
+2,31266,allyl caproate,Ally,1-2,,name,10,propylene glycol,TCI
+3,80865,fructone,Fru,1-8,,name,10,propylene glycol,TCI
+6,638011,citral,Cit,4-2,,name,1,propylene glycol,TCI
+7,6549,linalool,Lin,4-6,,name,1,propylene glycol,Santa
+9,1183,vanillin,Van,7-16,,name,8,propylene glycol,TCI
+10,7410,acetophenone,Ace,7-2,,name,1,propylene glycol,TCI
+16,6184,hexanal,Hex,6-10,,name,1,propylene glycol,TCI
+17,6654,alpha-pinene,Pin,6-17,,name,10,propylene glycol,Sigma
+21,62105,cyclodithalfarol,Cyc,9-2,55704-78-4,cas_from_dravnieks_atlas,1,propylene glycol,TCI
+22,,4-pentanoic acid,4Pe,10-8,,unresolved,10,propylene glycol,TCI

@@ -1,0 +1,712 @@
+{
+ "lookups": {
+  "(2-iodophenyl)methanol": {
+   "candidates": [
+    107629
+   ],
+   "cid": 107629,
+   "via": "name"
+  },
+  "(E)-1-(1-azepanyl)-2-methyl-2-penten-1-one": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-2-methyl-N,N-di-2-propenyl-2-pentenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N,2-dimethyl-N-octylpent-2-enamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N,N-di-(2-methylpropyl)-2-hexenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N-butyl-N-ethyl-2-methyl-2-pentenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N-cyclohexyl-N-ethyl-2-hexenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N-cyclohexyl-N-ethyl-2-methylpent-2-enamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N-ethyl-2-methyl-N-(2-methyl-2-propenyl)-2-pentenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "(E)-N-n-butyl-N-ethyl-2-hexenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "1,2,3,4-tetrahydro-1-naphthol": {
+   "candidates": [
+    10723
+   ],
+   "cid": 10723,
+   "via": "name"
+  },
+  "1,2,3,4-tetrahydro-2-naphthol": {
+   "candidates": [
+    10747
+   ],
+   "cid": 10747,
+   "via": "name"
+  },
+  "1,2-pentanediol": {
+   "candidates": [
+    93000
+   ],
+   "cid": 93000,
+   "via": "name"
+  },
+  "1-(1-azepanyl)-2,2-dimethyl-1-propanone": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "1-(1-azepanyl)-2-methyl-1-pentanone": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "2-(2-bromophenyl)-1,3-dioxolane": {
+   "candidates": [
+    553534
+   ],
+   "cid": 553534,
+   "via": "name"
+  },
+  "2-(N-ethylanilino)-ethanol": {
+   "candidates": [
+    62338
+   ],
+   "cid": 62338,
+   "query": "2-(N-ethylanilino)ethanol",
+   "via": "name"
+  },
+  "2-(p-chlorophenoxy)-ethanol": {
+   "candidates": [
+    15907
+   ],
+   "cid": 15907,
+   "query": "2-(p-chlorophenoxy)ethanol",
+   "via": "name"
+  },
+  "2-anilinoethanol": {
+   "candidates": [
+    31235
+   ],
+   "cid": 31235,
+   "via": "name"
+  },
+  "2-bromophenethyl alcohol": {
+   "candidates": [
+    2734089
+   ],
+   "cid": 2734089,
+   "via": "name"
+  },
+  "2-chlorophenethyl alcohol": {
+   "candidates": [
+    88266
+   ],
+   "cid": 88266,
+   "via": "name"
+  },
+  "2-cyclohexyl-cyclohexanol": {
+   "candidates": [
+    94327
+   ],
+   "cid": 94327,
+   "query": "2-cyclohexylcyclohexanol",
+   "via": "name"
+  },
+  "2-ethyl-1-hexanol": {
+   "candidates": [
+    7720
+   ],
+   "cid": 7720,
+   "via": "name"
+  },
+  "2-hydroxyethyl 2-hydroxybenzoate": {
+   "candidates": [
+    6880
+   ],
+   "cid": 6880,
+   "via": "name"
+  },
+  "2-methyl-4-nitro-3-nonanol": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "2-methyl-N-phenylbenzamide": {
+   "candidates": [
+    23466
+   ],
+   "cid": 23466,
+   "via": "name"
+  },
+  "2-nonanol": {
+   "candidates": [
+    12367
+   ],
+   "cid": 12367,
+   "via": "name"
+  },
+  "2-nonanone": {
+   "candidates": [
+    13187
+   ],
+   "cid": 13187,
+   "via": "name"
+  },
+  "2-phenoxyethanol": {
+   "candidates": [
+    31236
+   ],
+   "cid": 31236,
+   "via": "name"
+  },
+  "2-phenyl-cyclohexanol": {
+   "candidates": [
+    15046
+   ],
+   "cid": 15046,
+   "query": "2-phenylcyclohexanol",
+   "via": "name"
+  },
+  "2-undecanone": {
+   "candidates": [
+    8163
+   ],
+   "cid": 8163,
+   "via": "name"
+  },
+  "3-cyclohexyl-N-methyl-N-octylpropanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "3-phenyl-1-propanol": {
+   "candidates": [
+    31234
+   ],
+   "cid": 31234,
+   "via": "name"
+  },
+  "4-methyl-N-phenylbenzamide": {
+   "candidates": [
+    730569
+   ],
+   "cid": 730569,
+   "via": "name"
+  },
+  "Hexahydro-1-(1-oxohexyl)-1H-azepine": {
+   "candidates": [
+    246832
+   ],
+   "cid": 246832,
+   "via": "name"
+  },
+  "N,2-diethyl-N-(2-methyl-2-propenyl)butanimide": {
+   "candidates": [],
+   "cid": null,
+   "query": "N,2-diethyl-N-(2-methyl-2-propenyl)butanamide",
+   "via": "name"
+  },
+  "N,3-dicyclohexyl-N-ethylpropanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N,N-bis(2-methylpropyl)-3-phenyl-2-propenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N,N-diallylhexanamide": {
+   "candidates": [
+    3546331
+   ],
+   "cid": 3546331,
+   "via": "name"
+  },
+  "N,N-dicyclohexyl-4-methyloctanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N,N-diethyl-3-methylbenzamide": {
+   "candidates": [
+    4284
+   ],
+   "cid": 4284,
+   "via": "name"
+  },
+  "N,N-diisobutyl-3-methylbutanamide": {
+   "candidates": [
+    233656
+   ],
+   "cid": 233656,
+   "via": "name"
+  },
+  "N,N-diisobutyl-3-methylcrotonamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-butyl-N,2-diethylbutanamide": {
+   "candidates": [
+    3634955
+   ],
+   "cid": 3634955,
+   "via": "name"
+  },
+  "N-butyl-N-ethyl-2,2-dimethylpropanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-butyl-N-ethyl-2-methylbenzamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-butyl-N-ethyl-2-methylpentanamide": {
+   "candidates": [
+    44890675
+   ],
+   "cid": 44890675,
+   "via": "name"
+  },
+  "N-butyl-N-ethyl-3-methyl-2-butenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-butyl-N-ethyl-3-methylbutanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-butyl-N-ethyl-cinnamamide": {
+   "candidates": [],
+   "cid": null,
+   "query": "N-butyl-N-ethylcinnamamide",
+   "via": "name"
+  },
+  "N-butyl-N-ethylhexanamide": {
+   "candidates": [
+    20081710
+   ],
+   "cid": 20081710,
+   "via": "name"
+  },
+  "N-butyl-N-methyl-5-hexynamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-butyl-N-methyl-hexanamide": {
+   "candidates": [],
+   "cid": null,
+   "query": "N-butyl-N-methylhexanamide",
+   "via": "name"
+  },
+  "N-cyclohexyl-N-ethyl-3-methylbutanamide": {
+   "candidates": [
+    670174
+   ],
+   "cid": 670174,
+   "via": "name"
+  },
+  "N-cyclohexyl-N-ethylhexanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-cyclohexyl-N-isopropyl-4-methyloctanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-cyclohexyl-N-methylheptanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-ethyl-2,2-dimethyl-N-(2-methyl-2-propenyl)propanamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-ethyl-2-methyl-N-(2-methyl-2-propenyl)benzamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-ethyl-2-methyl-N-phenylbenzamide": {
+   "candidates": [
+    3266792
+   ],
+   "cid": 3266792,
+   "via": "name"
+  },
+  "N-ethyl-3-methyl-N-(2-methyl-2-propenyl)-2-butenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-ethyl-N,3-diphenyl-2-propenamide": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "N-ethyl-N-phenylhexanamide": {
+   "candidates": [
+    4563563
+   ],
+   "cid": 4563563,
+   "via": "name"
+  },
+  "benzyl benzoate": {
+   "candidates": [
+    2345
+   ],
+   "cid": 2345,
+   "via": "name"
+  },
+  "carvacrol": {
+   "candidates": [
+    10364
+   ],
+   "cid": 10364,
+   "via": "name"
+  },
+  "carvacrol methyl ether": {
+   "candidates": [
+    80790
+   ],
+   "cid": 80790,
+   "via": "name"
+  },
+  "dibutyl fumarate": {
+   "candidates": [
+    5271570
+   ],
+   "cid": 5271570,
+   "via": "name"
+  },
+  "hexahydro-1-(3-methylcrotonoyl)-1H-azepine": {
+   "candidates": [],
+   "cid": null,
+   "via": "name"
+  },
+  "methyl salicylate": {
+   "candidates": [
+    4133
+   ],
+   "cid": 4133,
+   "via": "name"
+  },
+  "thymol": {
+   "candidates": [
+    6989
+   ],
+   "cid": 6989,
+   "via": "name"
+  },
+  "valencene": {
+   "candidates": [
+    9855795
+   ],
+   "cid": 9855795,
+   "via": "name"
+  }
+ },
+ "properties": {
+  "10364": {
+   "CID": 10364,
+   "IUPACName": "2-methyl-5-propan-2-ylphenol",
+   "IsomericSMILES": "CC1=C(C=C(C=C1)C(C)C)O",
+   "MolecularWeight": 150.22,
+   "name": "carvacrol"
+  },
+  "10723": {
+   "CID": 10723,
+   "IUPACName": "1,2,3,4-tetrahydronaphthalen-1-ol",
+   "IsomericSMILES": "C1CC(C2=CC=CC=C2C1)O",
+   "MolecularWeight": 148.2,
+   "name": "1,2,3,4-tetrahydro-1-naphthalenol"
+  },
+  "10747": {
+   "CID": 10747,
+   "IUPACName": "1,2,3,4-tetrahydronaphthalen-2-ol",
+   "IsomericSMILES": "C1CC2=CC=CC=C2CC1O",
+   "MolecularWeight": 148.2,
+   "name": "1,2,3,4-tetrahydro-2-naphthol"
+  },
+  "107629": {
+   "CID": 107629,
+   "IUPACName": "(2-iodophenyl)methanol",
+   "IsomericSMILES": "C1=CC=C(C(=C1)CO)I",
+   "MolecularWeight": 234.04,
+   "name": "2-iodobenzyl alcohol"
+  },
+  "12367": {
+   "CID": 12367,
+   "IUPACName": "nonan-2-ol",
+   "IsomericSMILES": "CCCCCCCC(C)O",
+   "MolecularWeight": 144.26,
+   "name": "2-nonanol"
+  },
+  "13187": {
+   "CID": 13187,
+   "IUPACName": "nonan-2-one",
+   "IsomericSMILES": "CCCCCCCC(=O)C",
+   "MolecularWeight": 142.24,
+   "name": "2-nonanone"
+  },
+  "15046": {
+   "CID": 15046,
+   "IUPACName": "2-phenylcyclohexan-1-ol",
+   "IsomericSMILES": "C1CCC(C(C1)C2=CC=CC=C2)O",
+   "MolecularWeight": 176.26,
+   "name": "2-phenylcyclohexanol"
+  },
+  "15907": {
+   "CID": 15907,
+   "IUPACName": "2-(4-chlorophenoxy)ethanol",
+   "IsomericSMILES": "C1=CC(=CC=C1OCCO)Cl",
+   "MolecularWeight": 172.61,
+   "name": "2-(4-chlorophenoxy)ethanol"
+  },
+  "20081710": {
+   "CID": 20081710,
+   "IUPACName": "N-butyl-N-ethylhexanamide",
+   "IsomericSMILES": "CCCCCC(=O)N(CC)CCCC",
+   "MolecularWeight": 199.34,
+   "name": "n-butyl-n-ethylhexanamide"
+  },
+  "233656": {
+   "CID": 233656,
+   "IUPACName": "3-methyl-N,N-bis(2-methylpropyl)butanamide",
+   "IsomericSMILES": "CC(C)CC(=O)N(CC(C)C)CC(C)C",
+   "MolecularWeight": 213.37,
+   "name": "3-methyl-n,n-bis(2-methylpropyl)butanamide"
+  },
+  "2345": {
+   "CID": 2345,
+   "IUPACName": "benzyl benzoate",
+   "IsomericSMILES": "C1=CC=C(C=C1)COC(=O)C2=CC=CC=C2",
+   "MolecularWeight": 212.25,
+   "name": "benzyl benzoate"
+  },
+  "23466": {
+   "CID": 23466,
+   "IUPACName": "2-methyl-N-phenylbenzamide",
+   "IsomericSMILES": "CC1=CC=CC=C1C(=O)NC2=CC=CC=C2",
+   "MolecularWeight": 211.26,
+   "name": "2-toluanilide"
+  },
+  "246832": {
+   "CID": 246832,
+   "IUPACName": "1-(azepan-1-yl)hexan-1-one",
+   "IsomericSMILES": "CCCCCC(=O)N1CCCCCC1",
+   "MolecularWeight": 197.32,
+   "name": "1-(azepan-1-yl)hexan-1-one"
+  },
+  "2734089": {
+   "CID": 2734089,
+   "IUPACName": "2-(2-bromophenyl)ethanol",
+   "IsomericSMILES": "C1=CC=C(C(=C1)CCO)Br",
+   "MolecularWeight": 201.06,
+   "name": "2-(2-bromophenyl)ethan-1-ol"
+  },
+  "31234": {
+   "CID": 31234,
+   "IUPACName": "3-phenylpropan-1-ol",
+   "IsomericSMILES": "C1=CC=C(C=C1)CCCO",
+   "MolecularWeight": 136.19,
+   "name": "3-phenyl-1-propanol"
+  },
+  "31235": {
+   "CID": 31235,
+   "IUPACName": "2-anilinoethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)NCCO",
+   "MolecularWeight": 137.18,
+   "name": "2-anilinoethanol"
+  },
+  "31236": {
+   "CID": 31236,
+   "IUPACName": "2-phenoxyethanol",
+   "IsomericSMILES": "C1=CC=C(C=C1)OCCO",
+   "MolecularWeight": 138.17,
+   "name": "2-phenoxyethanol"
+  },
+  "3266792": {
+   "CID": 3266792,
+   "IUPACName": "N-ethyl-2-methyl-N-phenylbenzamide",
+   "IsomericSMILES": "CCN(C1=CC=CC=C1)C(=O)C2=CC=CC=C2C",
+   "MolecularWeight": 239.32,
+   "name": "n-ethyl-2-methyl-n-phenylbenzamide"
+  },
+  "3546331": {
+   "CID": 3546331,
+   "IUPACName": "N,N-bis(prop-2-enyl)hexanamide",
+   "IsomericSMILES": "CCCCCC(=O)N(CC=C)CC=C",
+   "MolecularWeight": 195.31,
+   "name": "n,n-diallylhexanamide"
+  },
+  "3634955": {
+   "CID": 3634955,
+   "IUPACName": "N-butyl-N,2-diethylbutanamide",
+   "IsomericSMILES": "CCCCN(CC)C(=O)C(CC)CC",
+   "MolecularWeight": 199.34,
+   "name": "n-butyl-n,2-diethylbutanamide"
+  },
+  "4133": {
+   "CID": 4133,
+   "IUPACName": "methyl 2-hydroxybenzoate",
+   "IsomericSMILES": "COC(=O)C1=CC=CC=C1O",
+   "MolecularWeight": 152.15,
+   "name": "methyl salicylate"
+  },
+  "4284": {
+   "CID": 4284,
+   "IUPACName": "N,N-diethyl-3-methylbenzamide",
+   "IsomericSMILES": "CCN(CC)C(=O)C1=CC=CC(=C1)C",
+   "MolecularWeight": 191.27,
+   "name": "diethyltoluamide"
+  },
+  "44890675": {
+   "CID": 44890675,
+   "IUPACName": "N-butyl-N-ethyl-2-methylpentanamide",
+   "IsomericSMILES": "CCCCN(CC)C(=O)C(C)CCC",
+   "MolecularWeight": 199.34,
+   "name": "n-butyl-n-ethyl-2-methylpentanamide"
+  },
+  "4563563": {
+   "CID": 4563563,
+   "IUPACName": "N-ethyl-N-phenylhexanamide",
+   "IsomericSMILES": "CCCCCC(=O)N(CC)C1=CC=CC=C1",
+   "MolecularWeight": 219.33,
+   "name": "n-ethyl-n-phenylhexanamide"
+  },
+  "5271570": {
+   "CID": 5271570,
+   "IUPACName": "dibutyl (E)-but-2-enedioate",
+   "IsomericSMILES": "CCCCOC(=O)/C=C/C(=O)OCCCC",
+   "MolecularWeight": 228.29,
+   "name": "dibutyl fumarate"
+  },
+  "553534": {
+   "CID": 553534,
+   "IUPACName": "2-(2-bromophenyl)-1,3-dioxolane",
+   "IsomericSMILES": "C1COC(O1)C2=CC=CC=C2Br",
+   "MolecularWeight": 229.07,
+   "name": "2-(2-bromophenyl)-1,3-dioxolane"
+  },
+  "62338": {
+   "CID": 62338,
+   "IUPACName": "2-(N-ethylanilino)ethanol",
+   "IsomericSMILES": "CCN(CCO)C1=CC=CC=C1",
+   "MolecularWeight": 165.24,
+   "name": "2-(n-ethylanilino)ethanol"
+  },
+  "670174": {
+   "CID": 670174,
+   "IUPACName": "N-cyclohexyl-N-ethyl-3-methylbutanamide",
+   "IsomericSMILES": "CCN(C1CCCCC1)C(=O)CC(C)C",
+   "MolecularWeight": 211.35,
+   "name": "n-cyclohexyl-n-ethyl-3-methylbutanamide"
+  },
+  "6880": {
+   "CID": 6880,
+   "IUPACName": "2-hydroxyethyl 2-hydroxybenzoate",
+   "IsomericSMILES": "C1=CC=C(C(=C1)C(=O)OCCO)O",
+   "MolecularWeight": 182.17,
+   "name": "2-hydroxyethyl salicylate"
+  },
+  "6989": {
+   "CID": 6989,
+   "IUPACName": "5-methyl-2-propan-2-ylphenol",
+   "IsomericSMILES": "CC1=CC(=C(C=C1)C(C)C)O",
+   "MolecularWeight": 150.22,
+   "name": "thymol"
+  },
+  "730569": {
+   "CID": 730569,
+   "IUPACName": "4-methyl-N-phenylbenzamide",
+   "IsomericSMILES": "CC1=CC=C(C=C1)C(=O)NC2=CC=CC=C2",
+   "MolecularWeight": 211.26,
+   "name": "4-methyl-n-phenylbenzamide"
+  },
+  "7720": {
+   "CID": 7720,
+   "IUPACName": "2-ethylhexan-1-ol",
+   "IsomericSMILES": "CCCCC(CC)CO",
+   "MolecularWeight": 130.23,
+   "name": "2-ethylhexan-1-ol"
+  },
+  "80790": {
+   "CID": 80790,
+   "IUPACName": "2-methoxy-1-methyl-4-propan-2-ylbenzene",
+   "IsomericSMILES": "CC1=C(C=C(C=C1)C(C)C)OC",
+   "MolecularWeight": 164.25,
+   "name": "carvacrol methyl ether"
+  },
+  "8163": {
+   "CID": 8163,
+   "IUPACName": "undecan-2-one",
+   "IsomericSMILES": "CCCCCCCCCC(=O)C",
+   "MolecularWeight": 170.3,
+   "name": "2-undecanone"
+  },
+  "88266": {
+   "CID": 88266,
+   "IUPACName": "2-(2-chlorophenyl)ethanol",
+   "IsomericSMILES": "C1=CC=C(C(=C1)CCO)Cl",
+   "MolecularWeight": 156.61,
+   "name": "2-chlorobenzeneethanol"
+  },
+  "93000": {
+   "CID": 93000,
+   "IUPACName": "pentane-1,2-diol",
+   "IsomericSMILES": "CCCC(CO)O",
+   "MolecularWeight": 104.15,
+   "name": "1,2-pentanediol"
+  },
+  "94327": {
+   "CID": 94327,
+   "IUPACName": "2-cyclohexylcyclohexan-1-ol",
+   "IsomericSMILES": "C1CCC(CC1)C2CCCCC2O",
+   "MolecularWeight": 182.31,
+   "name": "2-cyclohexylcyclohexanol"
+  },
+  "9855795": {
+   "CID": 9855795,
+   "IUPACName": "(3R,4aS,5R)-4a,5-dimethyl-3-prop-1-en-2-yl-2,3,4,5,6,7-hexahydro-1H-naphthalene",
+   "IsomericSMILES": "C[C@@H]1CCC=C2[C@]1(C[C@@H](CC2)C(=C)C)C",
+   "MolecularWeight": 204.36,
+   "name": "valencene"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}

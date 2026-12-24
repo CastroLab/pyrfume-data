@@ -1,0 +1,7 @@
+Mixture,CID,name,concentration_mM,solvent
+carvone_heptanal_10wk,439570,(R)-carvone,1.0,water
+carvone_heptanal_10wk,8130,heptanal,1.0,water
+mix4_24wk,439570,(R)-carvone,1.0,mineral oil
+mix4_24wk,7410,acetophenone,1.0,mineral oil
+mix4_24wk,3314,eugenol,1.0,mineral oil
+mix4_24wk,8130,heptanal,1.0,mineral oil

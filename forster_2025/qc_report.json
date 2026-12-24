@@ -1,0 +1,784 @@
+{
+ "archive": "forster_2025",
+ "generated_by": "scratch qc.py (not part of the archive workflow)",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "n_stimuli",
+   "paper_or_source": "12 odours (Methods: 'the twelve odours that intersected across all four studies')",
+   "archive": 12,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "n_subjects_score",
+   "paper_or_source": "21,495 (9909 males, 11,586 females) in the identification score analysis (Results)",
+   "archive": "21495 (9909 males, 11586 females) = sum of subjects.csv n_score_*",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "n_subjects_single_odour",
+   "paper_or_source": "18,895 (8757 males, 10,138 females) in the 12 single odour analyses (Results)",
+   "archive": "18895 (8757 males, 10138 females) = sum of subjects.csv n_all/n_male/n_female",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "n_cohorts",
+   "paper_or_source": "4 cohorts (LIFE-Adult, CHRIS, ARIC, Rhineland Study)",
+   "archive": 4,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "behavior_1_rows",
+   "paper_or_source": "SD2: 12 odours x 3 subgroups x 4 cohorts = 144 cells pairs",
+   "archive": 144,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "behavior_2_rows",
+   "paper_or_source": "SD4: 13 traits x 3 subgroups = 39 rows, minus 3 SCORE rows",
+   "archive": 36,
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "n_tested_equals_SD1_sample (LIFE-Adult, CHRIS, ARIC)",
+   "paper_or_source": "SD1 'Number of samples' per cohort and sex",
+   "archive": "108/108 rows equal",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "n_tested_vs_SD1_sample (Rhineland)",
+   "paper_or_source": "SD1: all = 6580, men = 2936, women = 3644",
+   "archive": "n_tested <= SD1 n in 36/36 rows; shortfall 0-15 per odour/sex (2-15 in 'all')",
+   "pass_": true,
+   "note": "SD2 counts for Rhineland sum to slightly fewer than the SD1 sample: a few participants lack an answer for some pens. Source values kept as published; n_tested is the per-odour total."
+  },
+  {
+   "check": "female_plus_male_equals_all",
+   "paper_or_source": "SD2",
+   "archive": "48 stimulus x cohort pairs",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_1 orange/LIFE-Adult/all",
+   "paper_or_source": "SD2 correct=4428 incorrect=343",
+   "archive": "n_correct=4428 n_incorrect=343",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_1 lemon/Rhineland/all",
+   "paper_or_source": "SD2 correct=2176 incorrect=4390",
+   "archive": "n_correct=2176 n_incorrect=4390",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_1 fish/CHRIS/male",
+   "paper_or_source": "SD2 correct=2953 incorrect=165",
+   "archive": "n_correct=2953 n_incorrect=165",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_1 cinnamon/ARIC/female",
+   "paper_or_source": "SD2 correct=348 incorrect=143",
+   "archive": "n_correct=348 n_incorrect=143",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_1 pineapple/LIFE-Adult/male",
+   "paper_or_source": "SD2 correct=1600 incorrect=721",
+   "archive": "n_correct=1600 n_incorrect=721",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_1 rose/ARIC/male",
+   "paper_or_source": "SD2 correct=225 incorrect=157",
+   "archive": "n_correct=225 n_incorrect=157",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_2 coffee/all",
+   "paper_or_source": "SD4 coffee_all h2=0.0731 h2_se=0.026",
+   "archive": "h2_snp_ldsc=0.0731 se=0.026",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_2 pineapple/female",
+   "paper_or_source": "SD4 pineapple_female h2=0.1157 h2_se=0.075",
+   "archive": "h2_snp_ldsc=0.1157 se=0.075",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_2 peppermint/male",
+   "paper_or_source": "SD4 peppermint_male h2=-0.0989 h2_se=0.0485",
+   "archive": "h2_snp_ldsc=-0.0989 se=0.0485",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_2 banana/all",
+   "paper_or_source": "SD4 banana_all h2=-0.0128 h2_se=0.0196",
+   "archive": "h2_snp_ldsc=-0.0128 se=0.0196",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_behavior_2 rose/male",
+   "paper_or_source": "SD4 rose_male h2=0.0513 h2_se=0.0657",
+   "archive": "h2_snp_ldsc=0.0513 se=0.0657",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_subjects CHRIS score",
+   "paper_or_source": "SD2 median=11 IQR=1 (all)",
+   "archive": "11 / 1",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_subjects ARIC score",
+   "paper_or_source": "SD2 median=10 IQR=2 (all)",
+   "archive": "10 / 2",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_subjects LIFE-Adult score",
+   "paper_or_source": "SD2 median=10 IQR=2 (all)",
+   "archive": "10 / 2",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_stimuli cinnamon",
+   "paper_or_source": "SD14 Monomolecular=YES, trans cinnamaldehyde CAS 14371-10-9",
+   "archive": "CID 637511.0",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_stimuli liquorice",
+   "paper_or_source": "SD14 Monomolecular=YES, Trans anethol CAS 4180-23-8",
+   "archive": "CID 637563.0",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_mixtures lemon#1",
+   "paper_or_source": "SD14 CAS 138-86-3, proportion >50-100%",
+   "archive": "CAS 138-86-3, raw_proportion >50-100%",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_mixtures rose#2",
+   "paper_or_source": "SD14 CAS 106-24-1, proportion 5-25%",
+   "archive": "CAS 106-24-1, raw_proportion 5-25%",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_mixtures banana#13",
+   "paper_or_source": "SD14 CAS 624-41-9, proportion >0.1-<1%",
+   "archive": "CAS 624-41-9, raw_proportion >0.1-<1%",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_mixtures peppermint#2",
+   "paper_or_source": "SD14 CAS 89-78-1, proportion 30-50%",
+   "archive": "CAS 89-78-1, raw_proportion 30-50%",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "spot_mixtures pineapple#3",
+   "paper_or_source": "SD14 CAS 4940-11-8, proportion 1-5%",
+   "archive": "CAS 4940-11-8, raw_proportion 1-5%",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "proportion_correct_range",
+   "paper_or_source": "0-1",
+   "archive": "0.3263-0.9719",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "concentration_pct_range",
+   "paper_or_source": "0-100 percent, min <= max",
+   "archive": "min 0.1..80.0, max 0.1..100.0",
+   "pass_": true,
+   "note": ""
+  },
+  {
+   "check": "h2_se_positive",
+   "paper_or_source": "SE > 0",
+   "archive": "0.0196",
+   "pass_": true,
+   "note": "18 negative h2 point estimates, as printed in SD4 (LDSC can return them)"
+  },
+  {
+   "check": "cid_name_agreement",
+   "paper_or_source": "SD14 Name/Synonyms for each CAS",
+   "archive": "39/43 CAS-derived CIDs are also hit by a source name in PubChem synonyms",
+   "pass_": true,
+   "note": "the rest were checked by hand against PubChem name/IUPAC (see cid_checks): 127-91-3 beta-pinene, 165184-98-5 (E)-alpha-hexylcinnamaldehyde, 69929-17-5 1-(2,4-dimethylcyclohex-3-en-1-yl)-2,2-dimethylpropan-1-one, 87-44-5 beta-caryophyllene: all match the source row; mismatch is spelling only"
+  },
+  {
+   "check": "molecules_cover_all_cids",
+   "paper_or_source": "stimuli + mixtures CIDs",
+   "archive": 43,
+   "pass_": true,
+   "note": ""
+  }
+ ],
+ "cid_checks": [
+  {
+   "CAS": "100-51-6",
+   "CID": 244,
+   "pubchem_name": "benzyl alcohol",
+   "pubchem_iupac": "phenylmethanol",
+   "source_names": [
+    "Benzenemethanol",
+    "Benzyl alcohol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "103-26-4",
+   "CID": 637520,
+   "pubchem_name": "methyl cinnamate",
+   "pubchem_iupac": "methyl (E)-3-phenylprop-2-enoate",
+   "source_names": [
+    "Methyl cinnamate",
+    "cinnamic acid methyl ester"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "106-24-1",
+   "CID": 637566,
+   "pubchem_name": "geraniol",
+   "pubchem_iupac": "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+   "source_names": [
+    "Geraniol",
+    "trans-3,7-Dimethyl-2,6-octadien-1-ol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "110-43-0",
+   "CID": 8051,
+   "pubchem_name": "2-heptanone",
+   "pubchem_iupac": "heptan-2-one",
+   "source_names": [
+    "2-heptanone",
+    "heptan-2-one; methyl amyl ketone"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "111879-80-2",
+   "CID": 9856149,
+   "pubchem_name": "oxacyclohexadec-12-en-2-one, (12e)-",
+   "pubchem_iupac": "(12E)-1-oxacyclohexadec-12-en-2-one",
+   "source_names": [
+    "(12E)-1-oxacyclohexadec-12-en-2-one",
+    "e- and z- oxacyclohexadec-12(+13)-en-2-one"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "1222-05-5",
+   "CID": 91497,
+   "pubchem_name": "galaxolide",
+   "pubchem_iupac": "4,6,6,7,8,8-hexamethyl-1,3,4,7-tetrahydrocyclopenta[g]isochromene",
+   "source_names": [
+    "1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylcyclopenta[g]-2-benzopyran",
+    "1,3,4,6,7,8-Hexahydro-4,6,6,7,8,8-hexamethylindeno[5,6-c]pyran, Hexamethylindanopyran",
+    "Galaxolide",
+    "galaxolide 50 DEP",
+    "musk gx 50% in DEP"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "123-35-3",
+   "CID": 31253,
+   "pubchem_name": "myrcene",
+   "pubchem_iupac": "7-methyl-3-methylideneocta-1,6-diene",
+   "source_names": [
+    "7-Methyl-3-methylene-1,6-octadiene",
+    "Myrcene",
+    "β-Myrcene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "123-68-2",
+   "CID": 31266,
+   "pubchem_name": "allyl hexanoate",
+   "pubchem_iupac": "prop-2-enyl hexanoate",
+   "source_names": [
+    "Allyl caproate, Allyl hexanoate",
+    "Allyl hexanoate"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "123-92-2",
+   "CID": 31276,
+   "pubchem_name": "isoamyl acetate",
+   "pubchem_iupac": "3-methylbutyl acetate",
+   "source_names": [
+    "isopentyl acetate"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "127-91-3",
+   "CID": 14896,
+   "pubchem_name": "beta-pinene",
+   "pubchem_iupac": "6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane",
+   "source_names": [
+    "2,2,6-trimethyl bicyclo(3.1.1)hept-2-ene",
+    "β-Pinene"
+   ],
+   "source_name_hits_cid": false
+  },
+  {
+   "CAS": "138-86-3",
+   "CID": 22311,
+   "pubchem_name": "1-methyl-4-prop-1-en-2-ylcyclohexene",
+   "pubchem_iupac": "1-methyl-4-prop-1-en-2-ylcyclohexene",
+   "source_names": [
+    "1-methyl-4-prop-1-en-2-ylcyclohexene",
+    "Dipentene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "14371-10-9",
+   "CID": 637511,
+   "pubchem_name": "cinnamaldehyde",
+   "pubchem_iupac": "(E)-3-phenylprop-2-enal",
+   "source_names": [
+    "trans cinnamaldehyde",
+    "trans-3-Phenyl-2-propenal"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "165184-98-5",
+   "CID": 1550884,
+   "pubchem_name": "alpha-hexylcinnamaldehyde",
+   "pubchem_iupac": "(2E)-2-benzylideneoctanal",
+   "source_names": [
+    "(E)-alpha-hexyl cinnamaldehyde",
+    "α-Hexylcinnamaldehyde"
+   ],
+   "source_name_hits_cid": false
+  },
+  {
+   "CAS": "18172-67-3",
+   "CID": 440967,
+   "pubchem_name": "(-)-beta-pinene",
+   "pubchem_iupac": "(1S,5S)-6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane",
+   "source_names": [
+    "(-)-beta-Pinene",
+    "(1S)-(−)-β-Pinene",
+    "(1S,5S)-2(10)-Pinene",
+    "(1S,5S)-6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane",
+    "L-beta-pinene",
+    "laevo-beta-pinene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "27939-60-2",
+   "CID": 3034463,
+   "pubchem_name": "ivy carbaldehyde",
+   "pubchem_iupac": "1,2-dimethylcyclohex-3-ene-1-carbaldehyde",
+   "source_names": [
+    "Dimethylcyclohex-3-ene-1-carbaldehyde",
+    "Trivertal",
+    "ivy carbaldehyde"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "32388-55-9",
+   "CID": 16220111,
+   "pubchem_name": "acetyl cedrene",
+   "pubchem_iupac": "1-[(1R,2R,5S,7R)-2,6,6,8-tetramethyl-9-tricyclo[5.3.1.01,5]undec-8-enyl]ethanone",
+   "source_names": [
+    "acetyl cedrene",
+    "methyl cedryl ketone"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "3338-55-4",
+   "CID": 5320250,
+   "pubchem_name": "cis-beta-ocimene",
+   "pubchem_iupac": "(3Z)-3,7-dimethylocta-1,3,6-triene",
+   "source_names": [
+    "(Z)-3,7-Dimethylocta-1,3,6,-triene",
+    "(Z)-beta-ocimene",
+    "cis-3,7-dimethyl-1,3,6-octatriene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "3658-77-3",
+   "CID": 19309,
+   "pubchem_name": "furaneol",
+   "pubchem_iupac": "4-hydroxy-2,5-dimethylfuran-3-one",
+   "source_names": [
+    "2,5-Dimethyl-4-hydroxy-3(2H)-furanone",
+    "4-Hydroxy-2,5-dimethyl-3(2H)-furanone",
+    "4-hydroxy-2,5-dimethylfuran-2(3H)-one",
+    "Furaneol",
+    "Strawberry furanone"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "4180-23-8",
+   "CID": 637563,
+   "pubchem_name": "anethole",
+   "pubchem_iupac": "1-methoxy-4-[(E)-prop-1-enyl]benzene",
+   "source_names": [
+    "(E)-anethol",
+    "4-Propenylanisole",
+    "Trans anethol",
+    "trans-1-Methoxy-4-(1-propenyl)benzene",
+    "trans-Anethole"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "470-82-6",
+   "CID": 2758,
+   "pubchem_name": "eucalyptol",
+   "pubchem_iupac": "1,3,3-trimethyl-2-oxabicyclo[2.2.2]octane",
+   "source_names": [
+    "1,8-Cineole",
+    "Eucalyptol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "4707-47-5",
+   "CID": 78435,
+   "pubchem_name": "atraric acid",
+   "pubchem_iupac": "methyl 2,4-dihydroxy-3,6-dimethylbenzoate",
+   "source_names": [
+    "Methyl 2,4-dihydroxy-3,6-dimethylbenzoate",
+    "Verymoss",
+    "methyl atrarate"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "4940-11-8",
+   "CID": 21059,
+   "pubchem_name": "ethyl maltol",
+   "pubchem_iupac": "2-ethyl-3-hydroxypyran-4-one",
+   "source_names": [
+    "2-Ethyl-3-hydroxy-4H-pyran-4-one, Ethyl maltol",
+    "Ethyl maltol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "499-75-2",
+   "CID": 10364,
+   "pubchem_name": "carvacrol",
+   "pubchem_iupac": "2-methyl-5-propan-2-ylphenol",
+   "source_names": [
+    "5-isopropyl-2-methylphenol",
+    "carvacrol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "5392-40-5",
+   "CID": 638011,
+   "pubchem_name": "citral",
+   "pubchem_iupac": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "source_names": [
+    "3,7-Dimethyl-2,6-octadien-1-al (cis und trans)",
+    "Citral"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "541-85-5",
+   "CID": 7822,
+   "pubchem_name": "5-methylheptan-3-one",
+   "pubchem_iupac": "5-methylheptan-3-one",
+   "source_names": [
+    "5-Methyl-3-heptanone",
+    "5-methylheptan-3-one",
+    "Ethyl isoamyl ketone"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "586-62-9",
+   "CID": 11463,
+   "pubchem_name": "terpinolene",
+   "pubchem_iupac": "1-methyl-4-propan-2-ylidenecyclohexene",
+   "source_names": [
+    "4-isopropilidene-1-metilcicloesene, p-ment-1,4(8)-diene, p-met-1-en-8-il-formato",
+    "Terpinolene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "60-12-8",
+   "CID": 6054,
+   "pubchem_name": "2-phenylethanol",
+   "pubchem_iupac": "2-phenylethanol",
+   "source_names": [
+    "2-Phenylethanol, β-PEA",
+    "2-Phenylethyl alcohol",
+    "2-feniletanolo",
+    "Benzyl carbinol, PEA",
+    "Phenethyl alcohol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "624-41-9",
+   "CID": 12209,
+   "pubchem_name": "2-methylbutyl acetate",
+   "pubchem_iupac": "2-methylbutyl acetate",
+   "source_names": [
+    "2-methylbutyl acetat",
+    "Acetic Acid 2-Methylbutyl Ester"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "659-70-1",
+   "CID": 12613,
+   "pubchem_name": "isoamyl isovalerate",
+   "pubchem_iupac": "3-methylbutyl 3-methylbutanoate",
+   "source_names": [
+    "3-Methylbutyl isovalerate",
+    "Isoamyl isovalerate",
+    "Isopentyl 3-methylbutyrate",
+    "Isopentyl isovalerate"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "67633-96-9",
+   "CID": 5365699,
+   "pubchem_name": "(3z)-hex-3-en-1-yl methyl carbonate",
+   "pubchem_iupac": "[(Z)-hex-3-enyl] methyl carbonate",
+   "source_names": [
+    "cis-Hex-3-en-1-yl methyl carbonate",
+    "liffarome"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "69929-17-5",
+   "CID": 112185,
+   "pubchem_name": "1-(2,4-dimethyl-3-cyclohexenyl)-2,2-dimethylpropan-1-one",
+   "pubchem_iupac": "1-(2,4-dimethylcyclohex-3-en-1-yl)-2,2-dimethylpropan-1-one",
+   "source_names": [
+    "1-(2,4-dimethyl-1-cyclohex-3-enyl)-2,2-dimethylpropan-1-one",
+    "crysanthemum ketone"
+   ],
+   "source_name_hits_cid": false
+  },
+  {
+   "CAS": "78-70-6",
+   "CID": 6549,
+   "pubchem_name": "linalool",
+   "pubchem_iupac": "3,7-dimethylocta-1,6-dien-3-ol",
+   "source_names": [
+    "(±)-3,7-Dimethyl-1,6-octadien-3-ol",
+    "(±)-3,7-Dimethyl-3-hydroxy-1,6-octadiene",
+    "Linalool"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "80-56-8",
+   "CID": 6654,
+   "pubchem_name": "alpha-pinene",
+   "pubchem_iupac": "2,6,6-trimethylbicyclo[3.1.1]hept-2-ene",
+   "source_names": [
+    "(±)-2-Pinene, 2,6,6-Trimethylbicyclo[3.1.1]hept-2-ene",
+    "alpha-Pinene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "81782-77-6",
+   "CID": 163336,
+   "pubchem_name": "4-methyl-3-decen-5-ol",
+   "pubchem_iupac": "4-methyldec-3-en-5-ol",
+   "source_names": [
+    "4-Methyl-3-decen-5-ol",
+    "undecavertol",
+    "violet decenol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "84-66-2",
+   "CID": 6781,
+   "pubchem_name": "diethyl phthalate",
+   "pubchem_iupac": "diethyl benzene-1,2-dicarboxylate",
+   "source_names": [
+    "Diethyl phthalate",
+    "diethyl benzene-1,2-dicarboxylate",
+    "diethyl ester",
+    "phthalic acid"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "87-44-5",
+   "CID": 5281515,
+   "pubchem_name": "beta-caryophyllene",
+   "pubchem_iupac": "(1R,4E,9S)-4,11,11-trimethyl-8-methylidenebicyclo[7.2.0]undec-4-ene",
+   "source_names": [
+    "(−)-trans-Caryophyllene",
+    "caryophelene crude",
+    "trans-(1R,9S)-8-Methylene-4,11,11-trimethylbicyclo[7.2.0]undec-4-ene",
+    "β-Caryophyllene",
+    "β-caryophyllene"
+   ],
+   "source_name_hits_cid": false
+  },
+  {
+   "CAS": "89-80-5",
+   "CID": 26447,
+   "pubchem_name": "menthone",
+   "pubchem_iupac": "trans-(2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-one",
+   "source_names": [
+    "Menthon"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "928-96-1",
+   "CID": 5281167,
+   "pubchem_name": "cis-3-hexen-1-ol",
+   "pubchem_iupac": "(Z)-hex-3-en-1-ol",
+   "source_names": [
+    "Alcol delle foglie",
+    "cis-Hex-3-en-1-ol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "97-53-0",
+   "CID": 3314,
+   "pubchem_name": "eugenol",
+   "pubchem_iupac": "2-methoxy-4-prop-2-enylphenol",
+   "source_names": [
+    "2-Methoxy-4-(2-propenyl)phenol",
+    "4-Allyl-2-methoxyphenol",
+    "4-Allylguaiacol",
+    "Eugenol",
+    "phenol, 4allyl-2-methoxy"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "98-52-2",
+   "CID": 7391,
+   "pubchem_name": "4-tert-butylcyclohexanol",
+   "pubchem_iupac": "4-tert-butylcyclohexan-1-ol",
+   "source_names": [
+    "4-tert-Butylcyclohexanol, mixture of cis and trans",
+    "4-tert-butylcyclohexanol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "98-55-5",
+   "CID": 17100,
+   "pubchem_name": "alpha-terpineol",
+   "pubchem_iupac": "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+   "source_names": [
+    "2-(4-methyl-3-cyclohexen-1-yl)-2-propanol",
+    "α-Terpineol"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "99-85-4",
+   "CID": 7461,
+   "pubchem_name": "gamma-terpinene",
+   "pubchem_iupac": "1-methyl-4-propan-2-ylcyclohexa-1,4-diene",
+   "source_names": [
+    "1-Isopropyl-4-methyl-1,4-cyclohexadiene",
+    "Crithmene",
+    "p-Mentha-1,4-diene",
+    "γ-Terpinene"
+   ],
+   "source_name_hits_cid": true
+  },
+  {
+   "CAS": "99-87-6",
+   "CID": 7463,
+   "pubchem_name": "p-cymene",
+   "pubchem_iupac": "1-methyl-4-propan-2-ylbenzene",
+   "source_names": [
+    "1-Isopropyl-4-methylbenzene, 4-Isopropyltoluene",
+    "p-Cymene",
+    "p-cymene",
+    "para-cymene"
+   ],
+   "source_name_hits_cid": true
+  }
+ ],
+ "unresolved_components": [
+  {
+   "Mixture": "peppermint",
+   "name": "Peppermint oil",
+   "CAS": "8006-90-4"
+  },
+  {
+   "Mixture": "peppermint",
+   "name": "Menthol",
+   "CAS": "89-78-1"
+  },
+  {
+   "Mixture": "coffee",
+   "name": "Isoalcanoles, C11-14, C13-rich",
+   "CAS": "68526-86-3"
+  },
+  {
+   "Mixture": "fish",
+   "name": "Fish Flavoring Herring Type",
+   "CAS": ""
+  }
+ ]
+}

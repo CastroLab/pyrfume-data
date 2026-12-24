@@ -1,0 +1,36 @@
+# Manifest for Oleszkiewicz et al., 2019: Sniffin' Sticks normative data (threshold, discrimination, identification, TDI) by age group and sex, n = 9139
+[source]
+doi = "10.1007/s00405-018-5248-1"
+url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6411676/"
+title = "Updated Sniffin' Sticks normative data based on an extended sample of 9139 subjects"
+authors = "A Oleszkiewicz, VA Schriever, I Croy, A Hähner, T Hummel"
+year = 2019
+tags = "human;threshold;discrimination;identification;academic"
+license = "CC-BY-4.0"
+license_url = "https://pmc.ncbi.nlm.nih.gov/articles/PMC6411676/"
+license_class = "oa_supplement"
+accessed = 2026-12-23
+extra = """Data are Tables 1 and 2 of the CC-BY-4.0 article itself (Eur Arch Otorhinolaryngol 276:719-728, published online 2018-12-15, issue 2019); there are no supplementary files and no individual data. license_class = oa_supplement for lack of a class for article tables. \
+Stimuli are the Sniffin' Sticks test components, not single odorants: THR (odor threshold), DIS (odor discrimination), ID (odor identification) and the composite TDI (sum). THR POOLS TWO ODORANTS: 'Phenylethanol (dissolved in propylene glycol) or n-butanol (dissolved in water) were used, with both odorants having been found equivalent in olfactory sensitivity testing'; the article does not report which subjects had which, so no CID is assigned (no molecules.csv). DIS and ID odorants are not listed in the article. \
+behavior_1.csv = Table 1, wide per (test, age group A-I, sex): N, mean, SD, min, max and the 5/10/25/50/75/90/95th percentiles, all in test score points (THR 1-16, DIS 0-16, ID 0-16, TDI 1-48). Per-test N is smaller than the age-group size given in the text (A 889 ... I 143) because not every subject did every subtest. behavior_2.csv = Table 2, % of each age group with functional anosmia (TDI <= 16), hyposmia (16.25-30.5), normosmia (30.75-41.25) and supersmellers (>= 41.5), cut-offs quoted from the Results text; sexes pooled. \
+Source quirks: four cells of Table 1 are empty in the source (group I: p50 DIS all; p95 DIS female, DIS male, TDI male), kept blank. Group I p25 DIS 'all' is printed as 69 (also in the PMC HTML), impossible on a 0-16 scale, next to an empty p50 cell; main.py blanks it. Table 1 ID group B: N female 759 + male 645 = 1404 vs N all 1405, kept. Upper age of group I ('over 81 years') is left blank (oldest subjects 96 F / 91 M per the text)."""
+
+[raw]
+"PMC6411676.xml" = "JATS full text of the article from Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6411676/fullTextXML), unchanged; Table 1 (id Tab1) and Table 2 (id Tab2) are the data source"
+
+[processed]
+"stimuli.csv" = "4 Sniffin' Sticks test components: Stimulus (THR, DIS, ID, TDI), name, stimulus_type, score_min, score_max, odorants, description (procedure from the Methods)"
+"behavior_1.csv" = "Table 1, one row per test x age group x sex (108): Stimulus, age_group (A-I), age_min_years, age_max_years (blank for 'over 81'), sex (female, male, all), n_subjects, mean_score, sd_score, min_score, max_score, p05_score ... p95_score (test score points)"
+"behavior_2.csv" = "Table 2, one row per age group (9): Stimulus (TDI), age_group, age_min_years, age_max_years, sex (all), pct_functional_anosmia, pct_hyposmia, pct_normosmia, pct_supersmellers (percent of the age group, 0-100), raw_age_group (label as printed)"
+
+[code]
+"main.py" = "Processing workflow: parses Tables 1-2 from the JATS XML (offline, no PubChem)"
+"qc.py" = "QC checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 4
+n_molecules = 0
+n_rows = 117
+unresolved_stimuli = 4
+notes = "Stimuli are test components (THR pools 2-phenylethanol / n-butanol; DIS/ID odorants not listed), no CIDs"

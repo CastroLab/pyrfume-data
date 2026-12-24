@@ -1,0 +1,5 @@
+Subject,cohort_name,country,ancestry_included,study_type,sniffin_sticks_test,n_all,n_female,n_male,n_score_all,n_score_female,n_score_male,age_mean_years,age_sd_years,n_current_smokers,id_score_median_0_12_all,id_score_iqr_all,id_score_median_0_12_female,id_score_iqr_female,id_score_median_0_12_male,id_score_iqr_male
+LIFE-Adult,LIFE-Adult,Germany,European,population-based,screening 12,4771,2450,2321,4771,2450,2321,57.4,12.97,970,10,2,10,2,10,2
+CHRIS,CHRIS,Italy,European,population-based,screening 16,6671,3553,3118,6671,3553,3118,45.1,16.51,571,11,1,11,2,11,2
+ARIC,ARIC,USA,European,population-based,screening 12,873,491,382,3473,1939,1534,76.14,4.97,55,10,2,10,2,10,3
+Rhineland,Rhineland Study,Germany,European,population-based,screening 12,6580,3644,2936,6580,3644,2936,55.9,13.5,749,10,2,10,2,10,2

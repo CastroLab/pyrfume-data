@@ -1,0 +1,85 @@
+{
+ "all_pass": true,
+ "archive": "gilbert_2018",
+ "checks": [
+  {
+   "check": "n_subjects_61",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "sex_33_28",
+   "detail": "{\"male\": 33, \"female\": 28}",
+   "pass": true
+  },
+  {
+   "check": "mean_age_28.2_sd_8.4",
+   "detail": "28.23 \u00b1 8.43",
+   "pass": true
+  },
+  {
+   "check": "n_stimuli_13",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "n_evaluations_793",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "earthy_328",
+   "detail": "328",
+   "pass": true
+  },
+  {
+   "check": "tar_17",
+   "detail": "17",
+   "pass": true
+  },
+  {
+   "check": "earthy_7.9pct",
+   "detail": "7.92% of 4142",
+   "pass": true
+  },
+  {
+   "check": "descriptors_per_evaluation_5.2_sd_2.8",
+   "detail": "5.22 \u00b1 2.82",
+   "pass": true
+  },
+  {
+   "check": "participant_mean_range_1.9_11.8",
+   "detail": "1.846-11.846 (paper 1.9-11.8; 1.846 printed as 1.9 by the paper)",
+   "pass": true
+  },
+  {
+   "check": "per_evaluation_range_1_18",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "count_3_4_5_is_423",
+   "detail": "",
+   "pass": true
+  },
+  {
+   "check": "table2_durban_poison_1",
+   "detail": "8.28 8.84 14.00",
+   "pass": true
+  },
+  {
+   "check": "spot_checks",
+   "detail": "[{\"row\": {\"Stimulus\": 845, \"Subject\": 38, \"descriptor\": \"woody\", \"present\": false, \"raw_descriptor\": \"Woody\"}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": 883, \"Subject\": 26, \"descriptor\": \"citrus\", \"present\": false, \"raw_descriptor\": \"Citrus\"}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": 328, \"Subject\": 56, \"descriptor\": \"earthy\", \"present\": true, \"raw_descriptor\": \"Earthy\"}, \"raw\": 1, \"ok\": true}, {\"row\": {\"Stimulus\": 629, \"Subject\": 49, \"descriptor\": \"mint\", \"present\": false, \"raw_descriptor\": \"Mint\"}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": 918, \"Subject\": 28, \"descriptor\": \"apricot\", \"present\": false, \"raw_descriptor\": \"Apricot\"}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": 897, \"Subject\": 54, \"descriptor\": \"lime\", \"present\": false, \"raw_descriptor\": \"Lime\"}, \"raw\": 0, \"ok\": true}, {\"row\": {\"Stimulus\": 691, \"Subject\": 49, \"potency_0_10\": 7, \"interest_0_10\": 7, \"expected_price_usd_per_g\": 8}, \"raw\": [7, 7, 8], \"ok\": true}, {\"row\": {\"Stimulus\": 629, \"Subject\": 6, \"potency_0_10\": 8, \"interest_0_10\": 8, \"expected_price_usd_per_g\": 10}, \"raw\": [8, 8, 10], \"ok\": true}, {\"row\": {\"Stimulus\": 845, \"Subject\": 1, \"potency_0_10\": 8, \"interest_0_10\": 9, \"expected_price_usd_per_g\": 16}, \"raw\": [8, 9, 16], \"ok\": true}, {\"row\": {\"Stimulus\": 691, \"Subject\": 1, \"potency_0_10\": 8, \"interest_0_10\": 9, \"expected_price_usd_per_g\": 18}, \"raw\": [8, 9, 18], \"ok\": true}, {\"row\": {\"Stimulus\": 883, \"Subject\": 49, \"potency_0_10\": 7, \"interest_0_10\": 7, \"expected_price_usd_per_g\": 8}, \"raw\": [7, 7, 8], \"ok\": true}]",
+   "pass": true
+  },
+  {
+   "check": "ranges",
+   "detail": "",
+   "pass": true
+  }
+ ],
+ "observations": {
+  "evaluations_with_10plus_descriptors": 72,
+  "paper_says": 71
+ }
+}

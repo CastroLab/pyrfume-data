@@ -1,0 +1,45 @@
+# Manifest for Forster et al., 2025: Sniffin' Sticks odour identification counts (12 odours x 4 cohorts x sex) from a GWAS meta-analysis of 21,495 adults
+[source]
+doi = "10.1038/s41467-025-61330-y"
+url = "https://pmc-oa-opendata.s3.amazonaws.com/PMC12219263.1/41467_2025_61330_MOESM3_ESM.xlsx"
+title = "Genome-wide association meta-analysis of human olfactory identification discovers sex-specific and sex-differential genetic variants"
+authors = "F Förster, D Emmert, K Horn, J Pott, J Frasnelli, MA Imtiaz, K Melas, V Talevi, H Chen, C Engel, M Filosi, M Fornage, M Gögele, M Löffler, TH Mosley, C Pattaro, P Pramstaller, S Shrestha, NA Aziz, MMB Breteler, K Wirkner, M Scholz, C Fuchsberger"
+year = 2025
+tags = "human;identification;mixtures;academic"
+license = "CC-BY-4.0"
+license_url = "https://creativecommons.org/licenses/by/4.0/"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Nature Communications 16:5434 (2025), PMC12219263. License, quoted from <permissions> of the committed JATS XML (PMC12219263.1.xml): "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if changes were made." Supplementary Data are part of the article under the same licence. Files fetched from PMC Cloud (s3 pmc-oa-opendata, PMC12219263.1/).
+
+Design: four European-ancestry population cohorts (LIFE-Adult, CHRIS, ARIC European Americans, Rhineland Study), forced-choice identification (4 alternatives) of the 12 Sniffin' Sticks pens common to all cohorts. CHRIS used the 16-item screening kit, the other three the 12-item kit (Methods). Cohort-level aggregates only; no individual data are released or included.
+
+Stimuli: the 12 pens are odour objects named by the target odour. Composition comes from Supplementary Data 14 (manufacturer safety data sheets, 16-item kit); the paper warns the lists may be incomplete (non-hazardous compounds need not be reported) and that compositions changed over time. CIDs are given only for cinnamon (trans-cinnamaldehyde, CAS 14371-10-9) and liquorice (trans-anethole, CAS 4180-23-8), which SD14 marks monomolecular with no composition change. Cloves is marked monomolecular (eugenol 80-100%) but its composition changed in 2021, so it is kept as a one-component mixture without a stimulus CID. Other pens are mixtures (mixtures.csv). Unresolved components: peppermint oil (CAS 8006-90-4, essential oil), menthol (CAS 89-78-1 maps to 8 PubChem CIDs, source names do not narrow it to one), isoalkanols C11-14 (CAS 68526-86-3, UVCB substance, no PubChem match), fish ('Fish Flavoring Herring Type', no CAS), and LEMON's '[6 add'l @ >0.1-<1%]' (unnamed, recorded in stimuli.csv components_note). Two CAS numbers that the source describes as E/Z mixtures map in PubChem to the single (E) isomer (citral 5392-40-5, oxacyclohexadecenone 111879-80-2): kept and flagged in mixtures.csv cid_note. Source typo fixed in code: ethyl maltol CAS '4940-11-8-' -> 4940-11-8 (raw_cas keeps the original). Two proportion strings are malformed in the source ('1=>2.5%', '>-.1-<1%') and are left unparsed (raw_proportion only). Proportion unit (w/w vs v/v) is not stated in the source.
+
+Subject count: up to 21,495 participants (paper) = 4,771 + 6,671 + 3,473 (ARIC 'smell score' sample) + 6,580. The per-odour item analyses in ARIC used a smaller sample (873), so the item-level total is 18,895; behavior_1 n_tested equals the SD1 sample size for every odour and sex in LIFE-Adult, CHRIS and ARIC; for the Rhineland Study the SD2 counts sum to 2-15 fewer than the SD1 sample (6,580) depending on the odour (a few missing answers), kept as published.
+
+Not included: genome-wide summary statistics (13 traits x all/female/male, about 8.5 M variants each, about 15 GB, CC BY 4.0) are deposited at the Leipzig Health Atlas, accession 8VK7H50F6P-6, https://www.health-atlas.de/assays/88 (identification score: https://www.health-atlas.de/data_files/640), and mirrored in the GWAS Catalog as GCST90627994-GCST90628032 (39 studies; EBI terms of use). Variant-level association tables in the Supplementary Data (SD5 index variants, SD8 odds ratios, SD9 sex comparison, SD15-17 suggestive loci) are not ingested because STANDARDS v1.0 has no table shape for variant x trait association results. SD3 SNP counts, SD6-7 annotation, SD10-13 and SD18-27 (eQTL colocalisation, Mendelian randomisation, genetic correlation) are outside pyrfume's scope. The supplementary information PDF (MOESM1) is not used."""
+
+[raw]
+"41467_2025_61330_MOESM3_ESM.xlsx" = "Supplementary Data 1-27 (one sheet each), as downloaded from https://pmc-oa-opendata.s3.amazonaws.com/PMC12219263.1/41467_2025_61330_MOESM3_ESM.xlsx (sha256 20e9671559f4bc292e9132c0cb0778cc4eaccb7603e44f9866bc13e1835b806e, 2404814 bytes). Sheets used: 1 Study characteristics, 2 Odour identification, 4 Heritability, 14 SST components"
+"PMC12219263.1.xml" = "JATS full-text article as downloaded from https://pmc-oa-opendata.s3.amazonaws.com/PMC12219263.1/PMC12219263.1.xml (sha256 4938f80d0004959517ffdfbaabf1a725e42cf300beb9f1edd5841bec17f94d0f, 266652 bytes): licence statement and Methods (test version per cohort)"
+
+[processed]
+"molecules.csv" = "Molecules (PubChem, offline bulk resolver): the 2 monomolecular pens and the resolved components of the mixture pens; 43 CIDs"
+"stimuli.csv" = "The 12 Sniffin' Sticks identification pens. Stimulus = odour name as in SD2; CID only for confirmed monomolecular pens with unchanged composition, else Mixture; sst_label = SD14 pen label; confirmed_monomolecular and composition_changed_years from SD14; n_listed_components = components named in SD14; components_note = unnamed components in SD14"
+"mixtures.csv" = "Pen composition from SD14, long form, one row per listed component in source order: Mixture, component (1..n), CID (blank if unresolved), name (source spelling), CAS (cleaned), concentration_pct_min / concentration_pct_max (bounds of the SDS proportion range, percent; whether a bound is exclusive is kept only in raw_proportion), raw_proportion (source text), raw_cas (source text where it differs from CAS), cid_note"
+"subjects.csv" = "Subject = cohort (LIFE-Adult, CHRIS, ARIC, Rhineland), cohort-level descriptors from SD1 and SD2: country, ancestry_included, study_type, sniffin_sticks_test (screening 12/16, from Methods), n_all/n_female/n_male (single-odour analyses), n_score_* (sum-score analyses; differ only for ARIC), age_mean_years/age_sd_years and n_current_smokers (single-odour sample), id_score_median_0_12_* and id_score_iqr_* (median and IQR of the 0-12 identification score, SD2 lower block)"
+"behavior_1.csv" = "SD2: identification outcome counts, long form, one row per Stimulus x Subject (cohort) x sex: n_correct, n_incorrect (all wrong alternatives pooled, as in the paper), n_tested = n_correct + n_incorrect (derived), proportion_correct = n_correct / n_tested (derived, 0-1); sex in all/female/male, raw_sex keeps the source label (all/women/men)"
+"behavior_2.csv" = "SD4: LD-score regression on the GWAS meta-analysis of each odour trait, one row per Stimulus x sex (all/female/male): h2_snp_ldsc (observed-scale SNP heritability; negative estimates are reported as in the source), h2_snp_ldsc_se, ldsc_intercept, ldsc_intercept_se, lambda_gc (genomic inflation), mean_chisq. The SD4 rows for the 12-item sum score (SCORE_*) are not a stimulus and are omitted"
+
+[code]
+"main.py" = "Processing workflow: raw -> processed, offline, deterministic"
+"build_cids_cache.py" = "Builds cids_cache.json from the SD14 CAS numbers with tools/pubchem_bulk.py (run once; needs PUBCHEM_BULK_DIR)"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 12
+n_molecules = 43
+n_rows = 180
+unresolved_stimuli = 10
+notes = "10 of 12 stimuli have no stimulus-level CID; all 10 are Mixture rows (cloves is a one-component mixture, see extra; fish has one component named only as 'Fish Flavoring Herring Type'). 4 of 53 mixture component rows have no CID (peppermint oil, menthol, isoalkanols C11-14, fish flavouring); LEMON also lists 6 unnamed components. n_rows = 144 behavior_1 + 36 behavior_2 measurement rows."

@@ -1,0 +1,44 @@
+# Manifest for Woggon, 2024: intensity, pleasantness and perceived-stress ratings of axillary sweat odours from 60 donors
+[source]
+doi = "10.5281/zenodo.13909675"
+url = "https://zenodo.org/records/13909675"
+title = "Smell the stress: Subjective ratings of body odors reliably indicate stress levels"
+authors = "V Woggon"
+year = 2024
+tags = "human;intensity;pleasantness;naturalProducts;academic"
+license = "CC-BY-4.0"
+license_url = "https://zenodo.org/records/13909675"
+license_class = "open"
+accessed = 2026-12-23
+extra = """Data release only: Zenodo record 13909675 (single version, published 2024-10-12, sole creator Vivien Woggon; Zenodo API metadata.license = {"id": "cc-by-4.0"}). No associated journal article was found in Europe PMC (search 'smell the stress', author 'Woggon V', 2026-12-23); citation is the data record.
+Design (Zenodo description + the authors' statistical_analysis.R): 60 odour donors (30 men, 30 women; vp01-vp60) performed a standardized social-stress protocol while wearing axillary pads; saliva cortisol, blood adrenaline and heart rate were recorded. 40 naive raters (16 men, 24 women) each smelled 15 samples ('glasses') twice (run 1, run 2) and rated 'The sample smells intense / pleasant / stressed' on 0-100 visual analogue scales (Figure1_visual_analogue_scales.png: 0 = no odor .. 100 = very strong odor; 0 = very unpleasant .. 100 = very pleasant; 0 = not at all stressed .. 100 = very stressed). Each donor was rated by 10 raters (x 2 runs).
+Stimulus = donor pad (vp01..vp60). The valence scale is archived as pleasantness_0_100. Ratings come from complete_data.csv, where Int/Val/Str_1..20 are 10 raters x 2 runs in consecutive (run 1, run 2) pairs (verified against the other two files).
+Rater identity is not in complete_data.csv; main.py links each donor x rater pair to a rater x glass row of data_retestreliability.csv by the six rating values (592 exact; 7 with exactly one value different; 1 by elimination, corroborated by data_ICC_Sex.csv). Column rater_link records the method.
+Cross-file discrepancies: 24 of 3,600 rating values in complete_data.csv differ from data_ICC_Sex.csv (21 rows) and 10 from data_retestreliability.csv (8 rows, all also flagged against ICC_Sex, where the two other files agree with each other). Values are kept as in complete_data.csv; column values_differ_in names the disagreeing file(s); qc_report.json lists every differing value. One run-2 rating is blank in the source and stays blank.
+Donor attributes in stimuli.csv are exactly as released: donor_group ('s' / 'x'; codes are not defined in the release, 30 each), donor_HGSHS (column 'HGSHS', 0-10, presumably the Harvard Group Scale of Hypnotic Susceptibility; not defined in the release), donor_suggestibility (low/medium/high).
+physiology_1.csv holds the donor measurements (not odour responses) in long form with values in the source's units, which the release does not state: adrenaline x4, cortisol x6 timepoints, heart rate (baseline1/2, TSST anticipation/job/math, recovery1/2, TSST_max), and donor_vas 1-7 (seven unlabelled VAS columns, likely donor self-reports during the protocol; meaning not documented). Figures 2 and 3 of the release (derived plots) are not copied. No molecules: stimuli are human body odours (no molecules.csv, no PubChem lookup)."""
+
+[raw]
+"complete_data.csv" = "Zenodo file as downloaded: one row per donor (ID, Alter, Gruppe, HGSHS, Sugg, Geschlecht, VAS_1-7, Int/Val/Str_1-20, Adrenalin_1-4, Cortisol_1-6, heart rate columns); ';'-separated, decimal comma"
+"data_retestreliability.csv" = "Zenodo file as downloaded: one row per rater x glass (VP_Glas = rater_glass, Geschlecht 0 = men / 1 = women), Int/Val/Str for run 1 and 2"
+"data_ICC_Sex.csv" = "Zenodo file as downloaded: one row per donor, ratings split by rater sex (Int_w_1-14, Int_m_1-10, ...)"
+"statistical_analysis.R" = "Zenodo file as downloaded: the authors' R analysis script (documents column meanings; not run)"
+"Figure1_visual_analogue_scales.png" = "Zenodo file as downloaded: the three rating scales as shown to raters"
+
+[processed]
+"stimuli.csv" = "60 axillary sweat-pad stimuli: Stimulus (donor ID), name, stimulus_type, donor_sex, donor_age_years, donor_group, donor_HGSHS, donor_suggestibility"
+"subjects.csv" = "40 raters: Subject (source rater number 1-40), sex, raw_Geschlecht"
+"behavior_1.csv" = "1,200 rows, one per donor x rater x run: Stimulus, Subject, run (1/2), intensity_0_100, pleasantness_0_100 (source 'valence'), stress_0_100, rater_slot (1-10, position in complete_data.csv), glass (1-15, rater's sample number), rater_link (exact / one_value_differs / elimination), values_differ_in (other source file(s) whose value differs; blank = all agree)"
+"physiology_1.csv" = "1,499 rows, donor measurements during the stress protocol, long form: Stimulus, measure (adrenaline / cortisol / heart_rate / donor_vas), timepoint, value_source_units (units not stated in the release), raw_column"
+
+[code]
+"main.py" = "Processing workflow (offline)"
+"qc.py" = "QC: counts, design, cross-file agreement, random spot checks; writes qc_report.json"
+
+[qc]
+validator_version = "1.0"
+n_stimuli = 60
+n_molecules = 0
+n_rows = 2699
+unresolved_stimuli = 60
+notes = "All 60 stimuli are human axillary sweat samples (no CID by nature; stimuli.csv has no CID column). qc.py 19/19 checks pass. 24 of 3,600 rating values differ between source files and are flagged in values_differ_in."

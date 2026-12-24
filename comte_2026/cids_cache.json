@@ -1,0 +1,752 @@
+{
+ "lookups": {
+  "(E)-11-14:OAc": {
+   "candidates": [
+    5367650
+   ],
+   "cas": "33189-72-9",
+   "cas_candidates": [
+    5367650
+   ],
+   "cid": 5367650,
+   "inchikey": "YJINQJFQLQIYHX-SNAWJCMRSA-N",
+   "name": "(E)-11-tetradecenyl acetate",
+   "name_candidates": [
+    5367650
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCC/C=C/CC",
+   "stimulus_code": "P13",
+   "via": "smiles"
+  },
+  "(E)-7-12:OAc": {
+   "candidates": [
+    5352789
+   ],
+   "cas": "16677-06-8",
+   "cas_candidate_smiles": {
+    "26983": "CCCCC=CCCCCCCOC(=O)C"
+   },
+   "cas_candidates": [
+    26983
+   ],
+   "cid": 5352789,
+   "inchikey": "MUZGQHWTRUVFLG-VOTSOKGWSA-N",
+   "name": "(E)-7-dodecenyl acetate",
+   "name_candidates": [
+    5352789
+   ],
+   "note": "CAS synonym is on a same-constitution record with other/unspecified double-bond geometry; stereo-specific structure CID used",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCC/C=C/CCCC",
+   "stimulus_code": "P3",
+   "via": "smiles"
+  },
+  "(E,E)-10,12-14:OAc": {
+   "candidates": [
+    5363514
+   ],
+   "cas": "69775-61-7",
+   "cas_candidate_smiles": {
+    "71367196": "CC=CC=CCCCCCCCCCO.CC(=O)O"
+   },
+   "cas_candidates": [
+    71367196
+   ],
+   "cid": 5363514,
+   "inchikey": "BJAQMNWCYXNBJY-VNKDHWASSA-N",
+   "name": "(E,E)-10,12-tetradecadienyl acetate",
+   "name_candidates": [
+    5363514
+   ],
+   "note": "CAS synonym only on a multi-component record; full-name lookup confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCC/C=C/C=C/C",
+   "stimulus_code": "P21",
+   "via": "smiles"
+  },
+  "(E,E)-9,12-14:OAc": {
+   "candidates": [
+    6256685
+   ],
+   "cas": "",
+   "cas_candidates": [],
+   "cid": 6256685,
+   "inchikey": "ZZGJZGSVLNSDPG-FZWLCVONSA-N",
+   "name": "(E,E)-9,12-tetradecadienyl acetate",
+   "name_candidates": [],
+   "note": "structure match only (CAS absent or not a PubChem synonym)",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C/C/C=C/C",
+   "stimulus_code": "P18",
+   "via": "smiles"
+  },
+  "(Z)-11-14:OAc": {
+   "candidates": [
+    5367692
+   ],
+   "cas": "20711-10-8",
+   "cas_candidates": [
+    5367692
+   ],
+   "cid": 5367692,
+   "inchikey": "YJINQJFQLQIYHX-PLNGDYQASA-N",
+   "name": "(Z)-11-tetradecenyl acetate",
+   "name_candidates": [
+    5367692
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCC/C=C\\CC",
+   "stimulus_code": "P16",
+   "via": "smiles"
+  },
+  "(Z)-11-16:Al": {
+   "candidates": [
+    5364495
+   ],
+   "cas": "53939-28-9",
+   "cas_candidates": [
+    5364495
+   ],
+   "cid": 5364495,
+   "inchikey": "AMTITFMUKRZZEE-WAYWQWQTSA-N",
+   "name": "(Z)-11-hexadecenal",
+   "name_candidates": [
+    5364495
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "O=CCCCCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P26",
+   "via": "smiles"
+  },
+  "(Z)-11-16:OAc": {
+   "candidates": [
+    5364711
+   ],
+   "cas": "34010-21-4",
+   "cas_candidates": [
+    5364711
+   ],
+   "cid": 5364711,
+   "inchikey": "BTKXLQSCEOHKTF-SREVYHEPSA-N",
+   "name": "(Z)-11-hexadecenyl acetate",
+   "name_candidates": [
+    5364711
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P24",
+   "via": "smiles"
+  },
+  "(Z)-11-16:OH": {
+   "candidates": [
+    5283305
+   ],
+   "cas": "56683-54-6",
+   "cas_candidates": [
+    5283305
+   ],
+   "cid": 5283305,
+   "inchikey": "RHVMNRHQWXIJIS-WAYWQWQTSA-N",
+   "name": "(Z)-11-hexadecen-1-ol",
+   "name_candidates": [
+    5283305
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "OCCCCCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P25",
+   "via": "smiles"
+  },
+  "(Z)-5-10:OAc": {
+   "candidates": [
+    5363513
+   ],
+   "cas": "67446-07-5",
+   "cas_candidates": [
+    5363513
+   ],
+   "cid": 5363513,
+   "inchikey": "VTUFOIHYMMMNOM-SREVYHEPSA-N",
+   "name": "(Z)-5-decenyl acetate",
+   "name_candidates": [
+    5363513
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCC/C=C\\CCCC",
+   "stimulus_code": "P1",
+   "via": "smiles"
+  },
+  "(Z)-7-12:OAc": {
+   "candidates": [
+    5363527
+   ],
+   "cas": "14959-86-5",
+   "cas_candidates": [
+    5363527
+   ],
+   "cid": 5363527,
+   "inchikey": "MUZGQHWTRUVFLG-SREVYHEPSA-N",
+   "name": "(Z)-7-dodecenyl acetate",
+   "name_candidates": [
+    5363527
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P4",
+   "via": "smiles"
+  },
+  "(Z)-7-12:OH": {
+   "candidates": [
+    5362794
+   ],
+   "cas": "20056-92-2",
+   "cas_candidate_smiles": {
+    "29925": "CCCCC=CCCCCCCO"
+   },
+   "cas_candidates": [
+    29925
+   ],
+   "cid": 5362794,
+   "inchikey": "WWDOVTHLTQFGOZ-WAYWQWQTSA-N",
+   "name": "(Z)-7-dodecen-1-ol",
+   "name_candidates": [
+    29925
+   ],
+   "note": "CAS synonym is on a same-constitution record with other/unspecified double-bond geometry; stereo-specific structure CID used",
+   "smiles_from_abbreviation": "OCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P5",
+   "via": "smiles"
+  },
+  "(Z)-9-12:OAc": {
+   "candidates": [
+    5363405
+   ],
+   "cas": "16974-11-1",
+   "cas_candidates": [
+    5363405
+   ],
+   "cid": 5363405,
+   "inchikey": "MFFQOUCMBNXSBK-PLNGDYQASA-N",
+   "name": "(Z)-9-dodecenyl acetate",
+   "name_candidates": [
+    5363405
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C\\CC",
+   "stimulus_code": "P6",
+   "via": "smiles"
+  },
+  "(Z)-9-14:Al": {
+   "candidates": [
+    5364471
+   ],
+   "cas": "53939-27-8",
+   "cas_candidates": [
+    5364471
+   ],
+   "cid": 5364471,
+   "inchikey": "ANJAOCICJSRZSR-WAYWQWQTSA-N",
+   "name": "(Z)-9-tetradecenal",
+   "name_candidates": [
+    5364471
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "O=CCCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P12",
+   "via": "smiles"
+  },
+  "(Z)-9-14:OAc": {
+   "candidates": [
+    5364714
+   ],
+   "cas": "16725-53-4",
+   "cas_candidates": [
+    5364714
+   ],
+   "cid": 5364714,
+   "inchikey": "XXPBOEBNDHAAQH-SREVYHEPSA-N",
+   "name": "(Z)-9-tetradecenyl acetate",
+   "name_candidates": [
+    5364714
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P10",
+   "via": "smiles"
+  },
+  "(Z)-9-14:OH": {
+   "candidates": [
+    5364712
+   ],
+   "cas": "35153-15-2",
+   "cas_candidates": [
+    5364712
+   ],
+   "cid": 5364712,
+   "inchikey": "GSAAJQNJNPBBSX-WAYWQWQTSA-N",
+   "name": "(Z)-9-tetradecen-1-ol",
+   "name_candidates": [
+    5364712
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "OCCCCCCCC/C=C\\CCCC",
+   "stimulus_code": "P11",
+   "via": "smiles"
+  },
+  "(Z)-9-16:Al": {
+   "candidates": [
+    5364643
+   ],
+   "cas": "56219-04-6",
+   "cas_candidates": [
+    5364643
+   ],
+   "cid": 5364643,
+   "inchikey": "QFPVVMKZTVQDTL-FPLPWBNLSA-N",
+   "name": "(Z)-9-hexadecenal",
+   "name_candidates": [
+    5364643
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "O=CCCCCCCC/C=C\\CCCCCC",
+   "stimulus_code": "P23",
+   "via": "smiles"
+  },
+  "(Z,E)-7,9,12:OAc": {
+   "candidates": [
+    6437401
+   ],
+   "cas": "55774-32-8",
+   "cas_candidates": [
+    6437401
+   ],
+   "cid": 6437401,
+   "inchikey": "LLRZUAWETKPZJO-DEQVHDEQSA-N",
+   "name": "(Z,E)-7,9-dodecadienyl acetate",
+   "name_candidates": [
+    6437401
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCC/C=C\\C=C\\CC",
+   "stimulus_code": "P7",
+   "via": "smiles"
+  },
+  "(Z,E)-9,11-14:OAc": {
+   "candidates": [
+    6441057
+   ],
+   "cas": "50767-79-8",
+   "cas_candidates": [
+    6441057
+   ],
+   "cid": 6441057,
+   "inchikey": "RFEQLTBBKNKGGJ-DEQVHDEQSA-N",
+   "name": "(Z,E)-9,11-tetradecadienyl acetate",
+   "name_candidates": [
+    6441057
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C\\C=C\\CC",
+   "stimulus_code": "P14",
+   "via": "smiles"
+  },
+  "(Z,E)-9,11-14:OH": {
+   "candidates": [
+    13699784
+   ],
+   "cas": "63025-02-5",
+   "cas_candidate_smiles": {
+    "6437763": "CC/C=C\\C=C\\CCCCCCCCO"
+   },
+   "cas_candidates": [
+    6437763
+   ],
+   "cid": 13699784,
+   "inchikey": "ZKCFLTTYWFSLDK-ICWBMWKASA-N",
+   "name": "(Z,E)-9,11-tetradecadien-1-ol",
+   "name_candidates": [
+    13699784
+   ],
+   "note": "CAS synonym is on a same-constitution record with other/unspecified double-bond geometry; stereo-specific structure CID used",
+   "smiles_from_abbreviation": "OCCCCCCCC/C=C\\C=C\\CC",
+   "stimulus_code": "P15",
+   "via": "smiles"
+  },
+  "(Z,E)-9,12-14:OAc": {
+   "candidates": [
+    5365642
+   ],
+   "cas": "30507-70-1",
+   "cas_candidates": [
+    92280,
+    5365642,
+    6256685,
+    6436633,
+    134689001
+   ],
+   "cid": 5365642,
+   "inchikey": "ZZGJZGSVLNSDPG-FDTUMDBZSA-N",
+   "name": "(Z,E)-9,12-tetradecadienyl acetate",
+   "name_candidates": [
+    5365642
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C\\C/C=C/C",
+   "stimulus_code": "P19",
+   "via": "smiles"
+  },
+  "(Z,E)-9,12-14:OH": {
+   "candidates": [
+    5365760
+   ],
+   "cas": "51937-00-9",
+   "cas_candidates": [
+    94548,
+    5352283,
+    5365760,
+    6436736
+   ],
+   "cid": 5365760,
+   "inchikey": "IHRPKOQVBCPMQH-OHAITUNLSA-N",
+   "name": "(Z,E)-9,12-tetradecadien-1-ol",
+   "name_candidates": [],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "OCCCCCCCC/C=C\\C/C=C/C",
+   "stimulus_code": "P20",
+   "via": "smiles"
+  },
+  "(Z,Z)-9,11-14:OAc": {
+   "candidates": [
+    6437402
+   ],
+   "cas": "54664-98-1",
+   "cas_candidate_smiles": {
+    "6115849": "CC/C=C/C=C/CCCCCCCCOC(=O)C"
+   },
+   "cas_candidates": [
+    6115849
+   ],
+   "cid": 6437402,
+   "inchikey": "RFEQLTBBKNKGGJ-RZSVFLSASA-N",
+   "name": "(Z,Z)-9,11-tetradecadienyl acetate",
+   "name_candidates": [],
+   "note": "CAS synonym is on a same-constitution record with other/unspecified double-bond geometry; stereo-specific structure CID used",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C\\C=C/CC",
+   "stimulus_code": "P17",
+   "via": "smiles"
+  },
+  "(Z,Z)-9,12-14:OAc": {
+   "candidates": [
+    12888606
+   ],
+   "cas": "51354-22-4",
+   "cas_candidates": [
+    92280,
+    12888606
+   ],
+   "cid": 12888606,
+   "inchikey": "ZZGJZGSVLNSDPG-CWWKMNTPSA-N",
+   "name": "(Z,Z)-9,12-tetradecadienyl acetate",
+   "name_candidates": [
+    92280,
+    12888606
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCC/C=C\\C/C=C\\C",
+   "stimulus_code": "P22",
+   "via": "smiles"
+  },
+  "12:OAc": {
+   "candidates": [
+    8205
+   ],
+   "cas": "112-66-3",
+   "cas_candidates": [
+    8205
+   ],
+   "cid": 8205,
+   "inchikey": "VZWGRQBCURJOMT-UHFFFAOYSA-N",
+   "name": "dodecyl acetate",
+   "name_candidates": [
+    8205
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCCCC",
+   "stimulus_code": "P2",
+   "via": "smiles"
+  },
+  "14:Oac": {
+   "candidates": [
+    12531
+   ],
+   "cas": "638-59-5",
+   "cas_candidates": [
+    12531
+   ],
+   "cid": 12531,
+   "inchikey": "IOUUIFSIQMVYKP-UHFFFAOYSA-N",
+   "name": "tetradecyl acetate",
+   "name_candidates": [
+    12531
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCCCCCC",
+   "stimulus_code": "P9",
+   "via": "smiles"
+  },
+  "cVA": {
+   "candidates": [
+    5363286
+   ],
+   "cas": "6186-98-7",
+   "cas_candidates": [
+    5363286
+   ],
+   "cid": 5363286,
+   "inchikey": "QSZKEDWVAOAFQY-HJWRWDBZSA-N",
+   "name": "cis-vaccenyl acetate",
+   "name_candidates": [
+    5363286
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCC/C=C\\CCCCCC",
+   "stimulus_code": "cVA",
+   "via": "smiles"
+  },
+  "hexane": {
+   "candidates": [
+    8058
+   ],
+   "cas": "110-54-3",
+   "cas_candidates": [
+    8058
+   ],
+   "cid": 8058,
+   "inchikey": "VLKZOEOYAKHREP-UHFFFAOYSA-N",
+   "name": "hexane",
+   "name_candidates": [
+    8058
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CCCCCC",
+   "stimulus_code": "hexane",
+   "via": "smiles"
+  },
+  "Δ11-12:OAc": {
+   "candidates": [
+    520717
+   ],
+   "cas": "35153-10-7",
+   "cas_candidates": [
+    520717
+   ],
+   "cid": 520717,
+   "inchikey": "ANBOMSJGDBBKMR-UHFFFAOYSA-N",
+   "name": "11-dodecenyl acetate",
+   "name_candidates": [
+    520717
+   ],
+   "note": "CAS confirms structure CID",
+   "smiles_from_abbreviation": "CC(=O)OCCCCCCCCCCC=C",
+   "stimulus_code": "P8",
+   "via": "smiles"
+  }
+ },
+ "properties": {
+  "12531": {
+   "CID": 12531,
+   "IUPACName": "tetradecyl acetate",
+   "IsomericSMILES": "CCCCCCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 256.43,
+   "name": "tetradecyl acetate"
+  },
+  "12888606": {
+   "CID": 12888606,
+   "IUPACName": "[(9Z,12Z)-tetradeca-9,12-dienyl] acetate",
+   "IsomericSMILES": "C/C=C\\C/C=C\\CCCCCCCCOC(=O)C",
+   "MolecularWeight": 252.4,
+   "name": "9z,12z-tetradecadienyl acetate"
+  },
+  "13699784": {
+   "CID": 13699784,
+   "IUPACName": "(9Z,11E)-tetradeca-9,11-dien-1-ol",
+   "IsomericSMILES": "CC/C=C/C=C\\CCCCCCCCO",
+   "MolecularWeight": 210.36,
+   "name": "(9z,11e)-tetradeca-9,11-dien-1-ol"
+  },
+  "520717": {
+   "CID": 520717,
+   "IUPACName": "dodec-11-enyl acetate",
+   "IsomericSMILES": "CC(=O)OCCCCCCCCCCC=C",
+   "MolecularWeight": 226.36,
+   "name": "11-dodecenyl acetate"
+  },
+  "5283305": {
+   "CID": 5283305,
+   "IUPACName": "(Z)-hexadec-11-en-1-ol",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCCCCCO",
+   "MolecularWeight": 240.43,
+   "name": "(z)-hexadec-11-en-1-ol"
+  },
+  "5352789": {
+   "CID": 5352789,
+   "IUPACName": "[(E)-dodec-7-enyl] acetate",
+   "IsomericSMILES": "CCCC/C=C/CCCCCCOC(=O)C",
+   "MolecularWeight": 226.36,
+   "name": "7-dodecen-1-ol, 1-acetate, (7e)-"
+  },
+  "5362794": {
+   "CID": 5362794,
+   "IUPACName": "(Z)-dodec-7-en-1-ol",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCO",
+   "MolecularWeight": 184.32,
+   "name": "(z)-dodec-7-enol"
+  },
+  "5363286": {
+   "CID": 5363286,
+   "IUPACName": "[(Z)-octadec-11-enyl] acetate",
+   "IsomericSMILES": "CCCCCC/C=C\\CCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 310.52,
+   "name": "cis-vaccenyl acetate"
+  },
+  "5363405": {
+   "CID": 5363405,
+   "IUPACName": "[(Z)-dodec-9-enyl] acetate",
+   "IsomericSMILES": "CC/C=C\\CCCCCCCCOC(=O)C",
+   "MolecularWeight": 226.36,
+   "name": "(z)-9-dodecenyl acetate"
+  },
+  "5363513": {
+   "CID": 5363513,
+   "IUPACName": "[(Z)-dec-5-enyl] acetate",
+   "IsomericSMILES": "CCCC/C=C\\CCCCOC(=O)C",
+   "MolecularWeight": 198.31,
+   "name": "(z)-5-decenyl acetate"
+  },
+  "5363514": {
+   "CID": 5363514,
+   "IUPACName": "[(10E,12E)-tetradeca-10,12-dienyl] acetate",
+   "IsomericSMILES": "C/C=C/C=C/CCCCCCCCCOC(=O)C",
+   "MolecularWeight": 252.4,
+   "name": "10e,12e-tetradecadienyl acetate"
+  },
+  "5363527": {
+   "CID": 5363527,
+   "IUPACName": "[(Z)-dodec-7-enyl] acetate",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCOC(=O)C",
+   "MolecularWeight": 226.36,
+   "name": "looplure"
+  },
+  "5364471": {
+   "CID": 5364471,
+   "IUPACName": "(Z)-tetradec-9-enal",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCCC=O",
+   "MolecularWeight": 210.36,
+   "name": "(z)-9-tetradecenal"
+  },
+  "5364495": {
+   "CID": 5364495,
+   "IUPACName": "(Z)-hexadec-11-enal",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCCCCC=O",
+   "MolecularWeight": 238.41,
+   "name": "(z)-11-hexadecenal"
+  },
+  "5364643": {
+   "CID": 5364643,
+   "IUPACName": "(Z)-hexadec-9-enal",
+   "IsomericSMILES": "CCCCCC/C=C\\CCCCCCCC=O",
+   "MolecularWeight": 238.41,
+   "name": "(z)-9-hexadecenal"
+  },
+  "5364711": {
+   "CID": 5364711,
+   "IUPACName": "[(Z)-hexadec-11-enyl] acetate",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 282.47,
+   "name": "(z)-11-hexadecenyl acetate"
+  },
+  "5364712": {
+   "CID": 5364712,
+   "IUPACName": "(Z)-tetradec-9-en-1-ol",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCCCO",
+   "MolecularWeight": 212.38,
+   "name": "myristoleyl alcohol"
+  },
+  "5364714": {
+   "CID": 5364714,
+   "IUPACName": "[(Z)-tetradec-9-enyl] acetate",
+   "IsomericSMILES": "CCCC/C=C\\CCCCCCCCOC(=O)C",
+   "MolecularWeight": 254.41,
+   "name": "(z)-9-tetradecenyl acetate"
+  },
+  "5365642": {
+   "CID": 5365642,
+   "IUPACName": "[(9Z,12E)-tetradeca-9,12-dienyl] acetate",
+   "IsomericSMILES": "C/C=C/C/C=C\\CCCCCCCCOC(=O)C",
+   "MolecularWeight": 252.4,
+   "name": "(z,e)-9,12-tetradecadienyl acetate"
+  },
+  "5365760": {
+   "CID": 5365760,
+   "IUPACName": "(9Z,12E)-tetradeca-9,12-dien-1-ol",
+   "IsomericSMILES": "C/C=C/C/C=C\\CCCCCCCCO",
+   "MolecularWeight": 210.36,
+   "name": "(9z,12e)-tetradecadien-1-ol"
+  },
+  "5367650": {
+   "CID": 5367650,
+   "IUPACName": "[(E)-tetradec-11-enyl] acetate",
+   "IsomericSMILES": "CC/C=C/CCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 254.41,
+   "name": "(e)-11-tetradecenyl acetate"
+  },
+  "5367692": {
+   "CID": 5367692,
+   "IUPACName": "[(Z)-tetradec-11-enyl] acetate",
+   "IsomericSMILES": "CC/C=C\\CCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 254.41,
+   "name": "(z)-11-tetradecenyl acetate"
+  },
+  "6256685": {
+   "CID": 6256685,
+   "IUPACName": "[(9E,12E)-tetradeca-9,12-dienyl] acetate",
+   "IsomericSMILES": "C/C=C/C/C=C/CCCCCCCCOC(=O)C",
+   "MolecularWeight": 252.4,
+   "name": "9e,12e-tetradecadienyl acetate"
+  },
+  "6437401": {
+   "CID": 6437401,
+   "IUPACName": "[(7Z,9E)-dodeca-7,9-dienyl] acetate",
+   "IsomericSMILES": "CC/C=C/C=C\\CCCCCCOC(=O)C",
+   "MolecularWeight": 224.34,
+   "name": "(7z,9e)-dodecadienyl acetate"
+  },
+  "6437402": {
+   "CID": 6437402,
+   "IUPACName": "[(9Z,11Z)-tetradeca-9,11-dienyl] acetate",
+   "IsomericSMILES": "CC/C=C\\C=C/CCCCCCCCOC(=O)C",
+   "MolecularWeight": 252.4,
+   "name": "9,11-tetradecadien-1-ol, 1-acetate, (9z,11z)-"
+  },
+  "6441057": {
+   "CID": 6441057,
+   "IUPACName": "[(9Z,11E)-tetradeca-9,11-dienyl] acetate",
+   "IsomericSMILES": "CC/C=C/C=C\\CCCCCCCCOC(=O)C",
+   "MolecularWeight": 252.4,
+   "name": "prodlure"
+  },
+  "8058": {
+   "CID": 8058,
+   "IUPACName": "hexane",
+   "IsomericSMILES": "CCCCCC",
+   "MolecularWeight": 86.18,
+   "name": "hexane"
+  },
+  "8205": {
+   "CID": 8205,
+   "IUPACName": "dodecyl acetate",
+   "IsomericSMILES": "CCCCCCCCCCCCOC(=O)C",
+   "MolecularWeight": 228.38,
+   "name": "dodecyl acetate"
+  }
+ },
+ "pubchem_snapshot": "2026-12-23",
+ "resolver": "pubchem_bulk"
+}
