@@ -8,7 +8,8 @@ year = 2015
 tags = "nonbiological;chemosensor;mixtures;academic"
 license = "CC-BY-4.0"
 license_url = "https://archive.ics.uci.edu/dataset/322/gas+sensor+array+under+dynamic+gas+mixtures"
-license_class = "open"
+license_class = "nc"
+terms = "UCI: \"This dataset is licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.\" Donor description on the same page: \"The data set can be used exclusively for research purposes. Commercial purposes are fully excluded.\" Classed nc (more restrictive statement wins, STANDARDS 12.1)."
 accessed = 2026-12-23
 extra = """
 Paper: Sensors and Actuators B: Chemical 215:618-629 (2015). Data release: J Fonollosa (2015), Gas sensor array under dynamic gas mixtures [Dataset], UCI Machine Learning Repository, doi 10.24432/C5WP4C (donated 2015-03-19).
