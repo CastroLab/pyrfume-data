@@ -1,0 +1,30 @@
+# Manifest for Flegr et al., 2018: pleasantness/intensity of perfume animal notes and cat urine vs latent toxoplasmosis (link-only, no licence)
+[source]
+doi = "10.1371/journal.pone.0209773"
+url = "https://doi.org/10.6084/m9.figshare.5531863.v1"
+title = "Latent toxoplasmosis and olfactory functions of Rh positive and Rh negative subjects"
+authors = "J Flegr, M Milinski, Š Kaňková, M Hůla, J Hlaváčová, K Sýkorová"
+year = 2018
+tags = "human;pleasantness;intensity;naturalProducts;academic"
+license = "none (no licence stated on the Figshare record)"
+license_url = "https://api.figshare.com/v2/articles/5531863"
+license_class = "link_only"
+terms = "No licence. The Figshare record 10.6084/m9.figshare.5531863.v1 ('Raw data for the study \"Effects of latent toxoplasmosis and Rh factor on olfactory functions of men and women\"', J Flegr, published 2017-10-24) has no licence: the Figshare API returns \"license\": {\"value\": null, \"name\": null, \"url\": null}. Its description says only: \"For data description see the paper: Effects of latent toxoplasmosis and Rh factor on olfactory functions of men and women\". The article (PLoS ONE 13(12): e0209773, PMC6307871) is CC BY: \"This is an open access article distributed under the terms of the Creative Commons Attribution License, which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited.\" That licence covers the article, not the separately deposited data file, so the data are treated as all rights reserved and not redistributed. Note: the article's Data Availability statement (\"All relevant data are available at DOI: 10.6084/m9.figshare.6291512\") points to a different, unrelated Figshare record (raw data of a red-hair study); 5531863 is the record whose design matches the article (123 subjects, variants A/B, jasmine, musk, ambergris, civet, solvent, cat urine)."
+accessed = 2026-12-24
+extra = """Link-only archive: nothing from the source is committed. main.py downloads S1rawData.xls from Figshare, verifies sha256 and size, and builds the tables in [outputs] outside the repository (default ~/.pyrfume-link-only/flegr_2018). \
+Archive name: the registry id was flegr_2017 (Figshare deposit year); the article is 2018, so flegr_2018. The Figshare title names the bioRxiv preprint (10.1101/231795, 2017); the published article reports the same 123 participants (62 Toxoplasma-infected, 61 not; 63 men, 60 women). \
+Stimuli (6): four perfume ingredients (jasmine absolute, musk, ambergris, civet absolute), the solvent alone, and undiluted cat urine (10 ul for women, 20 ul for men). Preparations and dilutions are quoted from the article in stimuli.csv. All are natural products or a blank, so there is no CID column and no molecules.csv. The perfume ingredients were presented twice per session (variant A or B order) and the released values for them are non-integers in steps of 2.5 or 1.25, consistent with the mean of the two presentations; the file does not say so. \
+Scales: 9 cm continuous graphic scales on paper. Pleasantness ('How pleasurable would it be to use perfume containing this ingredient and to smell like this?') runs from 'very unpleasurable' (left) to 'very pleasurable'. Intensity ('How intensive is this smell?') runs from 'very intensive' (left) to 'very weak/I do not smell anything', so a higher intensity value means a WEAKER smell (the solvent blank has the highest mean); the column is named intensity_reversed_unspecified_unit. The unit of the released numbers is not stated (range 0-700; a 9 cm line would be 0-90 mm). Colour: participants chose one of 12 colour pencils per smell (chromassociation); color_code_as_released is the released number (0-11, with non-integer values that look like means of two choices); the code-to-colour key is not released. \
+Subjects: the source has no IDs, so Subject = source row order (1-123). sex is recoded from 1/0 to M/F (1 = men: the crosstab gives 17 Rh-negative men and 30 Rh-negative women, as the article reports). Identification test totals (Sniffin' Sticks Screening 12, free and forced-choice) are released only as totals and are kept in subjects.csv. Health status (latent toxoplasmosis, Rh) is kept as released; there are no names, dates or locations to drop. 12 cells are missing in the source (9 subjects) and stay empty."""
+
+[raw]
+"S1rawData.xls" = { description = "Raw data, one row per participant (123 x 25): variant, sex, toxoplasmosis, Rh, age, identification totals, pleasantness/intensity/colour for 6 stimuli", url = "https://ndownloader.figshare.com/files/9577711", sha256 = "9228bae9bb3e7b9e4246e3e3718ff9f50e99e348cc371a85b55ffe7f1f75d64c", size_bytes = 65536 }
+
+[code]
+"main.py" = "Downloads and verifies the [raw] file and builds the [outputs] tables outside the repo"
+
+# Tables main.py builds locally (STANDARDS §12.2: not committed, so not in [processed]).
+[outputs]
+"stimuli.csv" = "6 stimuli: Stimulus, name, raw_name (source column prefix), preparation (quoted from the article), presentations_per_session, stimulus_type (natural_product | solvent_blank)"
+"subjects.csv" = "123 participants: Subject (row order), presentation_order_variant (A/B), sex, toxoplasmosis, age, sniffin_sticks_12_free_identification_score, sniffin_sticks_12_forced_choice_score_0_12, Rh_positive"
+"behavior_1.csv" = "Long form, one row per stimulus x subject: Stimulus, Subject, pleasantness_unspecified_unit (higher = more pleasant), intensity_reversed_unspecified_unit (higher = weaker), color_code_as_released"
